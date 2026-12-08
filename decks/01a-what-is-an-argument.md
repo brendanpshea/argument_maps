@@ -2,7 +2,7 @@
 
 Unit 1: Arguments and explanations
 
-Note: 75 minutes. Opener 8 · Socrates 12 · The pattern 15 · The classic 15 · Your turn 15 · Counterfeits 7 · Return 3. Questions marked Q are for discussion in class and for annotation online.
+Note: 75 minutes. Opener 8 · The trial 8 · The tools 17 · Back to the trial 12 · Why he lost 6 · Your turn 14 · Counterfeits 7 · Return 3. Questions marked Q are for discussion in class and for annotation online.
 
 ---
 
@@ -71,12 +71,12 @@ Note: Take three or four answers. Sort them aloud into "reasons" and "other". No
 
 <p class="credit">Jacques-Louis David, <em>The Death of Socrates</em> (1787). Metropolitan Museum of Art. Public domain, via Wikimedia Commons.</p>
 
-A seventy-year-old stonemason's son is on trial for his life.
+A seventy-year-old man is on trial for his life. His accusers want to **win**. He insists on giving **reasons**.
 
 Reading:
-We begin with the most famous trial in the history of philosophy. Socrates was about seventy. He had written nothing, held no office, and spent his days talking with people in the streets of Athens. The painting shows his death, a month after the trial, as imagined by a French painter more than two thousand years later.
+You have just had to decide who, out of Ana, Ben and Cam, was really arguing. People have been mixing up *winning people over* and *giving them reasons* for a very long time, and the most famous case is a trial held in Athens twenty-four centuries ago. We are going to use one short passage from that trial as our test piece for the whole lecture. Socrates was about seventy. He had written nothing, held no office, and spent his days talking with people in the streets of Athens. The painting shows his death, a month after the trial, as imagined by a French painter more than two thousand years later.
 
-Note: The painting shows his death, a month after the trial. David painted it more than two thousand years later; nobody knows what Socrates looked like, though ancient writers say he was famously ugly, which David has politely ignored.
+Note: Say out loud why we are going to Athens: the trial is the test piece for today's tools, and it is the oldest clear case of someone insisting on reasons when everyone else was playing to win. The painting shows his death, a month after the trial. David painted it more than two thousand years later; nobody knows what Socrates looked like, though ancient writers say he was famously ugly, which David has politely ignored.
 
 ---
 
@@ -106,7 +106,7 @@ For decades he stood in the marketplace asking people questions.
 - "You're a priest. What is holiness?"
 - Then: "Why do you think so?"
 
-Powerful people did not enjoy this.
+Powerful people did not enjoy this. Now he has to give reasons of his own.
 
 Reading:
 Socrates' habit was to find someone who was supposed to be an expert and ask a simple-sounding question. Whatever answer came back, he asked for the reasons behind it, and then tested them. Usually the expert turned out to have no good reasons, often in front of a crowd. You can see why he made enemies.
@@ -115,58 +115,39 @@ Note: The method matters more than the biography. He asks for a definition, then
 
 ---
 
-## The competition: the sophists
-
-Travelling teachers who taught rich young men to **win**.
-
-- How to sound confident.
-- How to make the weaker case look stronger.
-- How to move a crowd.
-
-Socrates' question was different: not "Did it work?" but "**Is it a good reason?**"
-
-Q: Where do you see people today being trained to win rather than to be right?
-
-Reading:
-Athens was a democracy in which a good speech could win you a lawsuit or an election, so teachers of public speaking did well. These teachers were called sophists. They taught how to win. Socrates asked a different question about any speech: leaving aside whether it worked, were the reasons in it any good?
-
-Note: Debate clubs, advertising, courtroom drama, social media. Be fair to the sophists: persuasion is a real skill and democracy needs it. The distinction we want is between what persuades and what supports.
-
----
-
-## Persuading vs. giving reasons
-
-| | Persuasion | Argument |
-|---|---|---|
-| Aim | You agree | You have a reason to agree |
-| Works by | Whatever works | Premises that support a conclusion |
-| Test | Did they change their mind? | Do the reasons hold up? |
-
-An argument can persuade. Plenty of persuasion contains no argument.
-
-Q: Can you think of something that persuaded you without giving you any reason at all?
-
-Reading:
-This table marks a distinction we use for the rest of the course. Persuasion is measured by its result: did the listener come round? An argument is measured by its reasons: do they give you grounds to accept the conclusion? The two can come apart in both directions. Bad reasons often persuade, and good reasons often fail to.
-
-Note: Ads are the easy example: a car on an empty mountain road gives no reason to buy the car. Keep this table in view; we come back to it in "counterfeits".
-
----
-
 ## What he said about death
 
-The jury can have him killed. He tells them he is not afraid, and gives a reason:
+The jury can have him killed. He tells them he is not afraid, and says why:
 
 > To fear death is to think you know something you don't. Nobody knows whether death might turn out to be the best thing that can happen to a person. Yet people fear it as if they were sure it is the worst.
 
 <p class="credit">Plato, <em>Apology</em> 29a (paraphrased)</p>
 
-Q: What is Socrates trying to get the jury to believe? Say it in one sentence of your own.
+Q: Write down exactly what he wants the jury to believe, and exactly what reasons he gives. Then compare with a neighbour. Did you write the same thing?
 
 Reading:
-The jury had the power to put Socrates to death, and he knew it. Here is part of what he said to them, in a loose modern paraphrase of Plato's report. Read it twice. On the second reading, ask what he wants the jury to end up believing. We come back to this passage and take it apart later in the lecture.
+The jury had the power to put Socrates to death, and he knew it. Here is part of what he said to them, in a loose modern paraphrase of Plato's report. Try the exercise on the slide properly, in writing. Most people find it harder than it looks: you can feel that there is reasoning here, yet it is hard to point to the sentence that states his point, and two readers rarely write down the same reasons. That difficulty is what the next part of the lecture is for.
 
-Note: Collect a few versions. Good answers: "We shouldn't fear death", "Fearing death is a mistake". Hold on to these; we map the argument in twenty minutes.
+Note: Three minutes. Let pairs discover that they disagree, about the conclusion and about how many reasons there are. Do not resolve it. Being stuck here is the motivation for everything up to "Back to the trial".
+
+---
+
+## What we need
+
+You can tell he is reasoning. Saying exactly **how** is harder.
+
+To take the passage apart we need three things:
+
+1. A way to find the **conclusion**, even when it is never stated.
+2. A way to pick out the **reasons**.
+3. A way to **draw** how they connect.
+
+We build these on easy cases. Then we come back and finish the job.
+
+Reading:
+This slide is the plan for the next part of the lecture. The examples that follow are deliberately simple, about umbrellas and flu shots. Keep the Socrates passage in the back of your mind as you go: each tool is one you will need for it.
+
+Note: One minute. Point at the passage, then at the list. From here to "Back to the trial" is the toolkit; say so, so nobody wonders where Socrates went.
 
 ---
 
@@ -317,7 +298,7 @@ Note: Click to add the second premise. Each has its own arrow because each is a 
 Q: Pick one of these and add a sentence that turns it into an argument.
 
 Reading:
-Plenty of speech and writing contains no argument, and there is nothing wrong with that. A report tells you what happened. A description tells you what something is like. A bare opinion gives a view and no reason for it. An "if" sentence doesn't say that either of its parts is true. An explanation says why something happened. Each can be turned into an argument by adding a conclusion or a reason.
+Plenty of speech and writing contains no argument, and there is nothing wrong with that. A report tells you what happened. A description tells you what something is like. A bare opinion gives a view and no reason for it. An "if" sentence doesn't say that either of its parts is true. An explanation says why something happened. Each can be turned into an argument by adding a conclusion or a reason. The Athenian courtroom had its own example: defendants often brought their weeping children before the jury. It moved juries, and it contained no claim and no reason.
 
 Note: The conditional is the subtle one: it asserts neither part. It becomes an argument when someone adds "and the library is closing" or "so we shouldn't close it". Explanations get all of next lecture.
 
@@ -327,12 +308,12 @@ Note: The conditional is the subtle one: it asserts neither part. It becomes an 
 
 > To fear death is to think you know something you don't. Nobody knows whether death might turn out to be the best thing that can happen to a person. Yet people fear it as if they were sure it is the worst.
 
-Q: Which sentence is the conclusion? Is it stated outright?
+Q: Now use the tools. What is he trying to get the jury to believe? Is that a sentence in the passage?
 
 Reading:
-Here is the passage about death again. Try to point to the sentence that states the conclusion. You will find you can't: Socrates never says it outright. He leaves the jury to draw it for themselves. Arguments in real life often leave the conclusion unspoken.
+Here is the passage you got stuck on. Start with the first tool: ask what he wants the jury to believe. Then try to point to the sentence that says it. You will find you can't. Socrates never states his conclusion; he leaves the jury to draw it. That is one reason the exercise was hard, and it is common in real arguments.
 
-Note: Let them struggle. The conclusion is not a sentence in the passage; it's implied: "We should not fear death" or "Fearing death is a mistake". Real arguments often leave the conclusion for the listener to draw.
+Note: This time they have the question to ask. The conclusion is implied: "We should not fear death" or "Fearing death is a mistake". Name the earlier difficulty: you disagreed because the conclusion was never stated.
 
 ---
 
@@ -409,7 +390,45 @@ Q: He had good arguments and lost. What does that tell you about the difference 
 Reading:
 Socrates was convicted. Athenian law then let each side propose a penalty. His accusers proposed death. Socrates proposed that the city reward him with free meals for life. More jurors voted for death than had voted him guilty. He drank the poison a month later.
 
-Note: Tie back to the persuasion table. A good argument is not guaranteed to win, and a winning speech is not guaranteed to be good. The ballots are worth showing: a solid axle for acquittal, a hollow one for conviction, held so nobody could see which you dropped.
+Note: Take a few answers and don't settle it; the next two slides are the answer. The ballots are worth showing: a solid axle for acquittal, a hollow one for conviction, held so nobody could see which you dropped.
+
+---
+
+## Why he lost: what Athens was used to
+
+The jury had grown up on the **sophists**: travelling teachers who taught rich young men to **win**.
+
+- How to sound confident.
+- How to make the weaker case look stronger.
+- How to move a crowd.
+
+Socrates' question was different: not "Did it work?" but "**Is it a good reason?**"
+
+Q: Where do you see people today being trained to win rather than to be right?
+
+Reading:
+Why would a jury condemn a man whose reasoning they could not fault? Part of the answer is what they were used to hearing. Athens was a democracy in which a good speech could win you a lawsuit or an election, so teachers of public speaking did well. These teachers were called sophists, and they taught how to win. A jury raised on such speeches got, from Socrates, no flattery, no tears and no weeping children. Socrates asked a different question about any speech: leaving aside whether it worked, were the reasons in it any good?
+
+Note: Debate clubs, advertising, courtroom drama, social media. Be fair to the sophists: persuasion is a real skill and democracy needs it. The distinction we want is between what persuades and what supports.
+
+---
+
+## Persuading vs. giving reasons
+
+| | Persuasion | Argument |
+|---|---|---|
+| Aim | You agree | You have a reason to agree |
+| Works by | Whatever works | Premises that support a conclusion |
+| Test | Did they change their mind? | Do the reasons hold up? |
+
+An argument can persuade. Plenty of persuasion contains no argument.
+
+Q: Can you think of something that persuaded you without giving you any reason at all?
+
+Reading:
+Here is the lesson of the trial as a table, and it marks a distinction we use for the rest of the course. Persuasion is measured by its result: did the listener come round? An argument is measured by its reasons: do they give you grounds to accept the conclusion? The two can come apart in both directions. Bad reasons often persuade, and good reasons often fail to.
+
+Note: Ads are the easy example: a car on an empty mountain road gives no reason to buy the car. Socrates gave the right-hand column to a jury that judged by the left. We come back to this table in "counterfeits", after the practice.
 
 ---
 
@@ -422,7 +441,7 @@ Many schools and several countries have recently restricted phones in classrooms
 Q: What is the conclusion? How many separate reasons are given for it?
 
 Reading:
-Now a current debate. Read the passage and find the conclusion first. Then count the reasons. Ask of each sentence whether it would still be a reason if the other sentences were deleted.
+Back to the present, and to a debate where you can use everything from today. Read the passage and find the conclusion first. Then count the reasons. Ask of each sentence whether it would still be a reason if the other sentences were deleted.
 
 Note: Individual work, three minutes, on paper or in the mapping tool. Then compare with a neighbour. Check the current state of phone policies in your region before class so the framing is accurate.
 
