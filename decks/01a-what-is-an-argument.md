@@ -67,7 +67,9 @@ Note: Take three or four answers. Sort them aloud into "reasons" and "other". No
 
 ## Athens, 399 BCE
 
-IMAGE: Jacques-Louis David, The Death of Socrates (1787) | Public domain. Metropolitan Museum of Art open access, or Wikimedia Commons "David - The Death of Socrates.jpg"
+![Jacques-Louis David, The Death of Socrates: Socrates, sitting up on a bed among grieving friends, reaches for a cup of poison](https://commons.wikimedia.org/wiki/Special:FilePath/David_-_The_Death_of_Socrates.jpg?width=1600)
+
+<p class="credit">Jacques-Louis David, <em>The Death of Socrates</em> (1787). Metropolitan Museum of Art. Public domain, via Wikimedia Commons.</p>
 
 A seventy-year-old stonemason's son is on trial for his life.
 
@@ -584,12 +586,12 @@ These five points are what you need from today. If one of them is unclear, find 
 
 ## Before next time
 
-- **Practice activity:** find the conclusion and map three short arguments.
+- **Practice:** try one of the ungraded lessons on the course site to get used to the mapping tool.
 - **Next lecture:** arguments vs. explanations. "The glass broke because it fell" uses the word *because*. Why isn't it an argument?
 
 Q: One thing from today that is still unclear, or that you'd argue with.
 
 Reading:
-The practice activity lets you try this with instant feedback. Next lecture takes up the loose end from the slide on signal words: sentences that use "because" without arguing for anything.
+The practice lessons let you try this with instant feedback. The graded activity for this unit comes after the next lecture. Next lecture takes up the loose end from the slide on signal words: sentences that use "because" without arguing for anything.
 
 Note: The last question is the exit ticket in class and the final annotation prompt online.

@@ -46,7 +46,9 @@ Note: Take a few answers. You want someone to say "it tells you why" or "how it 
 
 ## Vienna, 1847
 
-IMAGE: Ignaz Semmelweis, portrait from 1860, or an engraving of the Vienna General Hospital | Public domain; Wikimedia Commons "Ignaz Semmelweis 1860.jpg"
+![Portrait of Ignaz Semmelweis in 1860](https://commons.wikimedia.org/wiki/Special:FilePath/Ignaz_Semmelweis_1860.jpg?width=800)
+
+<p class="credit">Ignaz Semmelweis in 1860. Public domain, via Wikimedia Commons.</p>
 
 Ignaz Semmelweis is 28, a junior doctor in the largest maternity hospital in the world.
 
