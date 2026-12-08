@@ -1,5 +1,5 @@
 import { parseMap } from '../model/validate';
-import type { ArgumentMap } from '../model/types';
+import { emptyMap, type ArgumentMap, type QuizState } from '../model/types';
 
 /** Everything we remember about one student's work on one lesson. */
 export interface LessonProgress {
@@ -13,6 +13,12 @@ export interface LessonProgress {
    * counted only until the step is first passed. Never shorter than `scores`.
    */
   misses: number[];
+  /**
+   * Quiz steps: the student's picks, which questions are right, and per-question wrong tries.
+   * One entry per step (null for steps that are not quizzes or have no quiz work yet); never
+   * shorter than `scores`. Progress saved before quiz steps existed has none.
+   */
+  quiz: (QuizState | null)[];
   completed: boolean;
 }
 
@@ -31,8 +37,38 @@ export interface ProgressStore {
   keepsCredit?: boolean;
 }
 
+/** Progress for a lesson not yet started. */
+export const freshProgress = (): LessonProgress => ({ stepIndex: 0, maps: [emptyMap()], scores: [null], misses: [0], quiz: [null], completed: false });
+
+/**
+ * Progress after "Reset lesson" where credit is kept (a course): maps, picks and scores are cleared, but
+ * the wrong-try counts stay (steps and quiz questions alike), so a reset cannot be used to retry for full credit.
+ */
+export const resetKeepingCredit = (p: LessonProgress): LessonProgress => ({
+  ...freshProgress(),
+  misses: p.misses,
+  quiz: p.quiz.map((s) => s && { picks: s.picks.map(() => []), right: s.right.map(() => false), misses: [...s.misses] }),
+});
+
 const key = (lessonId: string) => `argument-maps:lesson:${lessonId}`;
 
+
+const isCount = (n: unknown) => Number.isInteger(n) && (n as number) >= 0;
+
+function validQuizState(q: unknown): q is QuizState {
+  if (!q || typeof q !== 'object') return false;
+  const { picks, right, misses } = q as QuizState;
+  return (
+    Array.isArray(picks) &&
+    Array.isArray(right) &&
+    Array.isArray(misses) &&
+    picks.length === right.length &&
+    right.length === misses.length &&
+    picks.every((p) => Array.isArray(p) && p.every(isCount)) &&
+    right.every((r) => typeof r === 'boolean') &&
+    misses.every(isCount)
+  );
+}
 
 /** Saved progress in the shape we expect, or null (e.g. corrupt, or saved by an older version). */
 export function validProgress(data: unknown): LessonProgress | null {
@@ -48,7 +84,12 @@ export function validProgress(data: unknown): LessonProgress | null {
   if (!Array.isArray(rawMisses) || !rawMisses.every((m) => Number.isInteger(m) && m >= 0)) return null;
   const misses = [...(rawMisses as number[])];
   while (misses.length < p.scores.length) misses.push(0);
-  return { stepIndex: p.stepIndex, maps: maps as ArgumentMap[], scores: p.scores, misses, completed: !!p.completed };
+  // Likewise `quiz`: absent means no quiz work.
+  const rawQuiz: unknown = p.quiz ?? [];
+  if (!Array.isArray(rawQuiz) || !rawQuiz.every((q) => q === null || validQuizState(q))) return null;
+  const quiz = [...(rawQuiz as (QuizState | null)[])];
+  while (quiz.length < p.scores.length) quiz.push(null);
+  return { stepIndex: p.stepIndex, maps: maps as ArgumentMap[], scores: p.scores, misses, quiz, completed: !!p.completed };
 }
 
 export const localProgressStore: ProgressStore = {

@@ -1,16 +1,21 @@
 import { autoLayout } from '../model/layout';
-import { isBank, type ArgumentMap, type ClaimSource, type Evaluation, type Lesson, type MapNode, type MapRelation, type RelationType } from '../model/types';
+import { isBank, type ArgumentMap, type ClaimSource, type Evaluation, type Lesson, type MapNode, type MapRelation, type QuizState, type RelationType } from '../model/types';
+import { isQuizEmpty } from '../grading/quiz';
 import { validProgress, type LessonProgress } from './progress';
 
 /**
  * A compact text encoding of LessonProgress for SCORM's cmi.suspend_data, which SCORM 1.2
  * caps at 4096 characters. It is a JSON array:
  *
- *   [version, flags, stepIndex, completed, scores, misses, lessonKey, ...maps]
+ *   [version, flags, stepIndex, completed, scores, misses, lessonKey, quiz, ...maps]
  *
  * - scores: whole percents (floored, so only a real 1 reads back as passed), -1 for "not checked yet"
- * - lessonKey: a hash of the lesson's claim ids. Claims are stored by index, so progress saved
- *   before claims were added to or removed from the lesson is discarded rather than misread
+ * - lessonKey: a hash of the lesson's claim ids and the shape of its quiz steps. Claims are stored by
+ *   index, so progress saved before claims were added to or removed from the lesson (or questions
+ *   or options were) is discarded rather than misread
+ * - quiz: one entry per step: 0 for no quiz work, else [codes] or [codes, misses] with one code per
+ *   question: 2 * (sum of 2 ** option index over the picked options) + (1 if right). misses is left out
+ *   when all zero
  * - map: [conclusionIndex, nodes, relations, positions?], or 1 for "same as the previous map"
  * - node: [source] or [source, text]; source is an index into the lesson's claims when it is
  *   one of them, else [segment, start, end]; text is stored only when it differs from the source's own text
@@ -25,7 +30,8 @@ export const SUSPEND_LIMIT = 4096;
 /** Degrade before reaching the limit, leaving room for the LMS's own overhead. */
 export const SUSPEND_TARGET = 3900;
 
-const VERSION = 1;
+/** Version 1 (before quiz steps) had no quiz entry; it decodes to null rather than being misread. */
+const VERSION = 2;
 const NO_POSITIONS = 1;
 const CURRENT_MAP_ONLY = 2;
 
@@ -44,10 +50,14 @@ const evalFrom = (code: number): Evaluation | undefined => {
   return e;
 };
 
-/** Changes whenever the lesson's list of claims does (FNV-1a over the claim ids, in order). */
+/**
+ * Changes whenever the lesson's list of claims does, or the number of questions or options in
+ * any quiz step (FNV-1a over the claim ids in order, then over the quiz shape if there is one).
+ */
 export function lessonKey(lesson: Lesson): number {
   let h = 0x811c9dc5;
-  for (const ch of Object.keys(lesson.claims).join('|')) {
+  const quizShape = lesson.steps.flatMap((s, i) => (s.task === 'quiz' ? [`#${i}:${s.questions.map((q) => q.options.length).join(',')}`] : []));
+  for (const ch of [Object.keys(lesson.claims).join('|'), ...quizShape].join('')) {
     h ^= ch.charCodeAt(0);
     h = Math.imul(h, 0x01000193);
   }
@@ -81,6 +91,31 @@ function encodeMap(lesson: Lesson, map: ArgumentMap, withPositions: boolean): Js
   return out;
 }
 
+function encodeQuiz(lesson: Lesson, state: QuizState | null | undefined, step: number): Json {
+  if (lesson.steps[step]?.task !== 'quiz' || isQuizEmpty(state)) return 0;
+  const s = state!;
+  const codes = s.picks.map((picks, q) => 2 * picks.reduce((sum, o) => sum + 2 ** o, 0) + (s.right[q] ? 1 : 0));
+  return s.misses.some((m) => m > 0) ? [codes, s.misses] : [codes];
+}
+
+function decodeQuiz(lesson: Lesson, data: Json, step: number): QuizState | null {
+  if (data === 0) return null;
+  const questions = lesson.steps[step]?.questions ?? [];
+  const [codes, misses] = data as [number[], number[] | undefined];
+  if (codes.length !== questions.length || (misses && misses.length !== questions.length)) throw new Error('quiz shape');
+  const state: QuizState = { picks: [], right: [], misses: misses ? [...misses] : questions.map(() => 0) };
+  codes.forEach((code, q) => {
+    if (!isInt(code) || code < 0) throw new Error('quiz code');
+    let mask = Math.floor(code / 2);
+    const picks: number[] = [];
+    for (let o = 0; mask > 0; o++, mask = Math.floor(mask / 2)) if (mask % 2) picks.push(o);
+    if (picks.some((o) => o >= questions[q].options.length)) throw new Error('quiz pick');
+    state.picks.push(picks);
+    state.right.push(code % 2 === 1);
+  });
+  return state;
+}
+
 function build(lesson: Lesson, p: LessonProgress, flags: number): string {
   const withPositions = !(flags & NO_POSITIONS);
   const last = p.maps[p.stepIndex];
@@ -94,7 +129,7 @@ function build(lesson: Lesson, p: LessonProgress, flags: number): string {
     previous = json;
   }
   const scores = p.scores.map((s) => (s == null ? -1 : s >= 1 ? 100 : Math.min(99, Math.floor(s * 100))));
-  return JSON.stringify([VERSION, flags, p.stepIndex, p.completed ? 1 : 0, scores, p.misses, lessonKey(lesson), ...encoded]);
+  return JSON.stringify([VERSION, flags, p.stepIndex, p.completed ? 1 : 0, scores, p.misses, lessonKey(lesson), p.scores.map((_, i) => encodeQuiz(lesson, p.quiz[i], i)), ...encoded]);
 }
 
 /** Progress as suspend_data text, degrading (positions, then earlier maps) to stay under SUSPEND_TARGET. */
@@ -140,7 +175,7 @@ export function decodeProgress(lesson: Lesson, data: string): LessonProgress | n
   try {
     const parsed = JSON.parse(data) as Json[];
     if (!Array.isArray(parsed) || parsed[0] !== VERSION) return null;
-    const [, flags, stepIndex, completed, scores, misses, key, ...rawMaps] = parsed as [number, number, number, number, number[], number[], number, ...Json[]];
+    const [, flags, stepIndex, completed, scores, misses, key, rawQuiz, ...rawMaps] = parsed as [number, number, number, number, number[], number[], number, Json[], ...Json[]];
     if (key !== lessonKey(lesson)) return null;
     const withPositions = !(flags & NO_POSITIONS);
     const maps: ArgumentMap[] = [];
@@ -155,6 +190,7 @@ export function decodeProgress(lesson: Lesson, data: string): LessonProgress | n
       completed: completed === 1,
       scores: scores.map((s) => (s < 0 ? null : s / 100)),
       misses,
+      quiz: rawQuiz.map((q, i) => decodeQuiz(lesson, q, i)),
       maps,
     });
   } catch {

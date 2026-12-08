@@ -29,6 +29,7 @@ describe('lesson files', () => {
   it.each(lessonFiles)('%s is valid and every accepted variant earns full marks', (file) => {
     const lesson = load(file);
     lesson.steps.forEach((step, i) => {
+      // Quiz steps have no map (they are tested in lesson/quiz.test.ts).
       for (const answer of step.answers) {
         for (const variant of expandVariants(answer)) {
           const model = mapFromAnswer(lesson, asAnswer(variant));
@@ -44,14 +45,18 @@ describe('lesson files', () => {
   // otherwise that student would be told a correct earlier choice is now wrong.
   it.each(lessonFiles)('%s never strands a student between steps', (file) => {
     const lesson = load(file);
-    for (let i = 0; i + 1 < lesson.steps.length; i++) {
+    for (let k = 1; k < lesson.steps.length; k++) {
       // Only structure steps can reject a carried-forward map; the other tasks grade something else.
-      if (lesson.steps[i + 1].task !== 'structure') continue;
+      if (lesson.steps[k].task !== 'structure') continue;
+      // A quiz step in between passes the map through unchanged, so compare with the last step that has a map.
+      let i = k - 1;
+      while (i >= 0 && lesson.steps[i].task === 'quiz') i--;
+      if (i < 0) continue;
       const isNew = (id: string) => {
         const c = lesson.claims[id];
-        return isBank(c.source) ? c.bankStep === i + 1 : c.source.segment === i + 1;
+        return isBank(c.source) ? c.bankStep! > i : c.source.segment > i;
       };
-      const next = expandVariants(lesson.steps[i + 1].answers[0])[0];
+      const next = expandVariants(lesson.steps[k].answers[0])[0];
       const added = next.relations.filter((r) => [...r.from, r.to].some(isNew));
       for (const answer of lesson.steps[i].answers) {
         for (const variant of expandVariants(answer)) {
@@ -59,8 +64,8 @@ describe('lesson files', () => {
             conclusion: isNew(next.conclusion) ? next.conclusion : variant.conclusion,
             relations: [...variant.relations, ...added],
           };
-          const result = gradeStep(lesson, i + 1, mapFromAnswer(lesson, asAnswer(extended)));
-          expect(result.earned, `step ${i + 1} → ${i + 2}: ${JSON.stringify(variant)}`).toBe(result.possible);
+          const result = gradeStep(lesson, k, mapFromAnswer(lesson, asAnswer(extended)));
+          expect(result.earned, `step ${i + 1} → ${k + 1}: ${JSON.stringify(variant)}`).toBe(result.possible);
         }
       }
     }
@@ -73,6 +78,7 @@ describe('feedback never reveals the answer', () => {
   it.each(lessonFiles)('%s', (file) => {
     const lesson = load(file);
     lesson.steps.forEach((step, i) => {
+      if (step.task === 'quiz') return; // no map to take a claim from
       const model = mapFromAnswer(lesson, step.answers[0]);
       for (const removed of model.nodes) {
         const claim = lesson.claims[removed.id.slice(2)];

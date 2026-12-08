@@ -504,6 +504,8 @@ function gradeAgainst(lesson: Lesson, step: Step, map: ArgumentMap, rawAnswer: A
 /** Grades a student's map for one step against every acceptable answer and returns the best result. */
 export function gradeStep(lesson: Lesson, stepIndex: number, map: ArgumentMap): GradeResult {
   const step = lesson.steps[stepIndex];
+  // Quiz steps have no map; they are graded by quiz.ts.
+  if (step.task === 'quiz') return { earned: 0, possible: 0, items: [], mapping: {} };
   if (step.task === 'conclusion') return gradeConclusion(lesson, step, map);
   if (step.task === 'evaluate') return gradeEvaluation(lesson, step, map);
   const grade = step.task === 'reword' ? (a: Answer) => gradeWording(lesson, map, a) : (a: Answer) => gradeAgainst(lesson, step, map, a);

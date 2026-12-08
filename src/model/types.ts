@@ -73,7 +73,7 @@ export interface Mistake {
   message: string;
 }
 
-export type StepTask = 'conclusion' | 'structure' | 'reword' | 'evaluate';
+export type StepTask = 'conclusion' | 'structure' | 'reword' | 'evaluate' | 'quiz';
 
 export type InferenceType = 'deductive' | 'inductive';
 export type InferenceQuality = 'valid' | 'invalid' | 'strong' | 'weak';
@@ -98,6 +98,42 @@ export interface EvaluationKey {
   hint?: string;
 }
 
+/** One answer choice of a quiz question (already in the order students see). */
+export interface QuizOption {
+  text: string;
+  correct: boolean;
+  /** Shown when this option is picked and checked. */
+  why?: string;
+}
+
+/** A question in a quiz step. Options are shuffled at compile time, so their order is fixed. */
+export interface Question {
+  prompt: string;
+  /** Text shown above the options (blank line = new paragraph). */
+  passage?: string;
+  options: QuizOption[];
+  /** `one`: radio buttons. `all`: checkboxes; right only if exactly the correct set is picked. */
+  select: 'one' | 'all';
+  /** A poll has no correct option: any pick is accepted. */
+  poll: boolean;
+  /** Shown on a wrong answer when the picked option has no `why`. */
+  hint?: string;
+  /** Shown once the question is answered correctly. */
+  explain?: string;
+  /** Questions expanded from one `classify` block share a group number (and the prompt). */
+  group?: number;
+}
+
+/** A student's work on one quiz step: everything is per question, in the step's question order. */
+export interface QuizState {
+  /** Indexes into the question's options. */
+  picks: number[][];
+  /** Which questions have been answered correctly (and are locked). */
+  right: boolean[];
+  /** Checks on which the question was wrong, counted until it is first right. Polls stay 0. */
+  misses: number[];
+}
+
 export interface Step {
   title?: string;
   task: StepTask;
@@ -112,6 +148,8 @@ export interface Step {
   /** Evaluate steps: what to ask, and the expected evaluations. */
   ask: 'type' | 'full';
   evaluations: EvaluationKey[];
+  /** Quiz steps: the questions (empty for every other task). */
+  questions: Question[];
 }
 
 export interface Lesson {

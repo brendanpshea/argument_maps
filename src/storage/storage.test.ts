@@ -4,7 +4,8 @@ import { describe, expect, it, vi } from 'vitest';
 import { withKeyEvaluations } from '../grading/grade';
 import { compileLesson } from '../lesson/compile';
 import { autoLayout, mapFromAnswer } from '../model/layout';
-import { emptyMap, type ArgumentMap, type Lesson, type StepTask } from '../model/types';
+import { emptyQuizState } from '../grading/quiz';
+import { emptyMap, type ArgumentMap, type Lesson, type QuizState, type StepTask } from '../model/types';
 import { validProgress, type LessonProgress } from './progress';
 import { createScormStore, findApi, formatSessionTime, type ScormApi } from './scorm';
 import { DECAYING_TASKS, lessonScore, MISS_FACTOR, stepCredit } from './score';
@@ -15,17 +16,33 @@ const lessons = readdirSync(lessonsDir)
   .filter((f) => /\.ya?ml$/.test(f))
   .map((f) => compileLesson(readFileSync(join(lessonsDir, f), 'utf8'), f));
 
+/** Quiz state with every question answered correctly (the first correct option, and for polls the first option). */
+function rightQuiz(questions: Lesson['steps'][number]['questions'], seed = 0): QuizState {
+  const state = emptyQuizState(questions);
+  questions.forEach((q, i) => {
+    const correct = q.options.flatMap((o, k) => (o.correct ? [k] : []));
+    state.picks[i] = q.poll ? [0] : correct;
+    state.right[i] = true;
+    state.misses[i] = q.poll ? 0 : (i + seed) % 3;
+  });
+  return state;
+}
+
 /** Progress as if the student had finished the lesson with every step's model answer. */
 function modelProgress(lesson: Lesson): LessonProgress {
-  const maps = lesson.steps.map((step) => {
+  // A quiz step carries the map through unchanged.
+  const maps: ArgumentMap[] = [];
+  lesson.steps.forEach((step, i) => {
+    if (step.task === 'quiz') return maps.push(structuredClone(maps[i - 1] ?? emptyMap()));
     const model = mapFromAnswer(lesson, step.answers[0]);
-    return step.task === 'evaluate' ? withKeyEvaluations(lesson, step, model) : model;
+    maps.push(step.task === 'evaluate' ? withKeyEvaluations(lesson, step, model) : model);
   });
   return {
     stepIndex: lesson.steps.length - 1,
     maps,
     scores: lesson.steps.map(() => 1),
     misses: lesson.steps.map((_, i) => i % 3),
+    quiz: lesson.steps.map((step, i) => (step.task === 'quiz' ? rightQuiz(step.questions, i) : null)),
     completed: true,
   };
 }
@@ -42,8 +59,8 @@ function canon(m: ArgumentMap, positions = true) {
 }
 const canonProgress = (p: LessonProgress, positions = true) => ({ ...p, maps: p.maps.map((m) => canon(m, positions)) });
 
-const lessonWith = (tasks: StepTask[]) => ({ steps: tasks.map((task) => ({ task })) }) as Pick<Lesson, 'steps'>;
-const progressOf = (scores: (number | null)[], misses: number[]) => ({ scores, misses });
+const lessonWith = (tasks: StepTask[]) => ({ steps: tasks.map((task) => ({ task, questions: [] })) });
+const progressOf = (scores: (number | null)[], misses: number[], quiz: (QuizState | null)[] = []) => ({ scores, misses, quiz });
 
 describe('lessonScore', () => {
   it('gives mapping steps full credit however many tries they took', () => {
@@ -115,12 +132,13 @@ describe('suspend_data encoding', () => {
 
   it('round-trips a fresh lesson and partial progress', () => {
     const lesson = lessons[0];
-    const fresh: LessonProgress = { stepIndex: 0, maps: [emptyMap()], scores: [null], misses: [0], completed: false };
+    const fresh: LessonProgress = { stepIndex: 0, maps: [emptyMap()], scores: [null], misses: [0], quiz: [null], completed: false };
     expect(decodeProgress(lesson, encodeProgress(lesson, fresh))).toEqual(fresh);
     const partial = modelProgress(lesson);
     partial.stepIndex = 0;
     partial.maps = partial.maps.slice(0, 1);
     partial.scores = [0.5];
+    partial.quiz = partial.quiz.slice(0, 1);
     partial.completed = false;
     const back = decodeProgress(lesson, encodeProgress(lesson, partial))!;
     expect(back.scores).toEqual([0.5]);
@@ -129,7 +147,7 @@ describe('suspend_data encoding', () => {
 
   it('never reads a partial score as a pass', () => {
     const lesson = lessons[0];
-    const p: LessonProgress = { stepIndex: 0, maps: [emptyMap()], scores: [0.996], misses: [0], completed: false };
+    const p: LessonProgress = { stepIndex: 0, maps: [emptyMap()], scores: [0.996], misses: [0], quiz: [null], completed: false };
     expect(decodeProgress(lesson, encodeProgress(lesson, p))!.scores[0]).toBeLessThan(1);
   });
 

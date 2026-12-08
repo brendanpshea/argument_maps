@@ -1,10 +1,22 @@
 import { parse as parseYaml } from 'yaml';
-import { lessonFileSchema, type AnswerFile, type RelationTypeFile } from './schema';
+import { z } from 'zod';
+import { lessonFileSchema, quizClassifySchema, quizQuestionSchema, type AnswerFile, type RelationTypeFile } from './schema';
+import { stableShuffle } from '../model/shuffle';
 import { parsePassage } from './passage';
-import { isBank, QUALITIES, type Answer, type Claim, type Lesson, type RelationType, type Step } from '../model/types';
+import { isBank, QUALITIES, type Answer, type Claim, type Lesson, type Question, type RelationType, type Step } from '../model/types';
 
 const relationType = (t: RelationTypeFile): RelationType =>
   t === 'support' ? 'support' : t === 'explanation' || t === 'explains' ? 'explanation' : 'objection';
+
+/** Single line breaks become spaces; a blank line starts a new paragraph (as in lesson passages). */
+const tidyText = (t: string) =>
+  t
+    .split(/\n\s*\n/)
+    .map((p) => p.replace(/\s*\n\s*/g, ' ').trim())
+    .filter(Boolean)
+    .join('\n\n');
+
+const issueList = (e: z.ZodError) => e.issues.map((i) => `${i.path.join('.') || '(entry)'}: ${i.message}`).join('; ');
 
 /** Parses and validates a lesson YAML file. Throws with a readable message on any problem. */
 export function compileLesson(yamlSource: string, fileName = 'lesson'): Lesson {
@@ -72,9 +84,15 @@ export function compileLesson(yamlSource: string, fileName = 'lesson'): Lesson {
       return { conclusion: a.conclusion, relations };
     };
 
+    const quiz = stepFile.task === 'quiz';
     const structure = stepFile.task === 'structure';
     if (structure && !stepFile.answer) fail(`step ${segment + 1} needs an answer`);
-    if (!structure && (stepFile.answer || stepFile.alternatives || stepFile.mistakes)) {
+    if (quiz) {
+      const unsupported = (['answer', 'alternatives', 'mistakes', 'evaluations', 'conclusionHints', 'ask'] as const).filter((k) => stepFile[k] !== undefined);
+      if (unsupported.length) fail(`step ${segment + 1} is a quiz step, which has no map to grade; remove ${unsupported.join('/')}`);
+      if (!stepFile.questions?.length) fail(`step ${segment + 1} is a quiz step but lists no questions`);
+    } else if (stepFile.questions !== undefined) fail(`step ${segment + 1}: questions only apply to quiz steps`);
+    if (!structure && !quiz && (stepFile.answer || stepFile.alternatives || stepFile.mistakes)) {
       fail(`step ${segment + 1} is a ${stepFile.task} step, which takes its answer from a structure step; remove answer/alternatives/mistakes`);
     }
     if (stepFile.conclusionHints && stepFile.task !== 'conclusion') fail(`step ${segment + 1}: conclusionHints only apply to conclusion steps`);
@@ -97,6 +115,7 @@ export function compileLesson(yamlSource: string, fileName = 'lesson'): Lesson {
     for (const id of Object.keys(stepFile.conclusionHints ?? {})) {
       if (!claims[id]) fail(`step ${segment + 1} conclusionHints has "${id}", which is not a claim in this or an earlier step`);
     }
+    const questions = quiz ? compileQuestions(stepFile.questions!, `step ${segment + 1}`, `${file.id}:${segment}`, fail) : [];
     steps.push({
       title: stepFile.title,
       task: stepFile.task,
@@ -112,12 +131,13 @@ export function compileLesson(yamlSource: string, fileName = 'lesson'): Lesson {
         message: m.message,
         relation: { type: relationType(m.relation.type), from: m.relation.from, to: m.relation.to },
       })),
+      questions,
     });
   });
 
   // Conclusion steps grade against the next structure step; reword and evaluate steps against the previous one.
   steps.forEach((step, i) => {
-    if (step.task === 'structure') return;
+    if (step.task === 'structure' || step.task === 'quiz') return;
     const source =
       step.task === 'conclusion'
         ? steps.slice(i + 1).find((s) => s.task === 'structure')
@@ -216,4 +236,60 @@ export function compileLesson(yamlSource: string, fileName = 'lesson'): Lesson {
     equivalent,
     steps,
   };
+}
+
+/**
+ * Checks a quiz step's `questions` and compiles them. A `classify` block becomes one single-choice
+ * question per item (the categories are its options, never shuffled). Other questions' options are
+ * shuffled here, once, from a seed built from the lesson, step and question, so every student and every
+ * reload sees the same order and saved picks stay valid.
+ */
+function compileQuestions(raw: unknown[], where: string, seed: string, fail: (msg: string) => never): Question[] {
+  const out: Question[] = [];
+  raw.forEach((entry, k) => {
+    const label = `${where} question ${k + 1}`;
+    if (entry && typeof entry === 'object' && 'classify' in entry) {
+      const parsed = quizClassifySchema.safeParse(entry);
+      if (!parsed.success) return fail(`${label} (classify): ${issueList(parsed.error)}`);
+      const c = parsed.data.classify;
+      if (c.categories.length < 2) fail(`${label} (classify) needs at least 2 categories`);
+      if (new Set(c.categories).size !== c.categories.length) fail(`${label} (classify) lists the same category twice`);
+      if (!c.items.length) fail(`${label} (classify) lists no items`);
+      c.items.forEach((item, j) => {
+        if (!c.categories.includes(item.answer)) {
+          fail(`${label} (classify) item ${j + 1}: answer "${item.answer}" is not one of the categories (${c.categories.join(', ')})`);
+        }
+        out.push({
+          prompt: c.prompt,
+          passage: tidyText(item.text),
+          options: c.categories.map((cat) => ({ text: cat, correct: cat === item.answer })),
+          select: 'one',
+          poll: false,
+          hint: item.hint,
+          explain: item.explain,
+          group: k,
+        });
+      });
+      return;
+    }
+    const parsed = quizQuestionSchema.safeParse(entry);
+    if (!parsed.success) return fail(`${label}: ${issueList(parsed.error)}`);
+    const q = parsed.data;
+    if (q.options.length < 2) fail(`${label} needs at least 2 options`);
+    const correct = q.options.filter((o) => o.correct).length;
+    if (q.poll && correct) fail(`${label} is a poll, so none of its options may be \`correct\``);
+    if (!q.poll && !correct) fail(`${label} has no \`correct\` option (mark one, or set \`poll: true\`)`);
+    if (!q.poll && q.select === 'one' && correct !== 1) fail(`${label} is \`select: one\` but has ${correct} correct options; use exactly one, or \`select: all\``);
+    const options = q.options.map((o) => ({ text: o.text, correct: o.correct, why: o.why }));
+    out.push({
+      prompt: q.prompt,
+      passage: q.passage === undefined ? undefined : tidyText(q.passage) || undefined,
+      options: q.shuffle ? stableShuffle(options, (o) => `${options.indexOf(o)}:${o.text}`, `${seed}:${k}`) : options,
+      select: q.select,
+      poll: q.poll,
+      hint: q.hint,
+      explain: q.explain,
+    });
+  });
+  return out;
 }
