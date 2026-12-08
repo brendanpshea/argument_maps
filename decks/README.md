@@ -24,9 +24,33 @@ into the site and listed at `slides.html`; a deck's address is
   with an ordinary Markdown image when the picture exists, and put a credit
   under it with `<p class="credit">…</p>`.
 
+- A line `Reading:` starts the **student reading** for a slide: a few
+  sentences saying what you would say aloud, for online students who read a
+  PDF of the deck instead of attending. Put it after the slide's visible
+  content and before any `Note:`; it runs to the `Note:` line or the end of
+  the slide (optional text on the `Reading:` line itself counts as its first
+  line). Ordinary Markdown works inside. The reading is **not** shown on the
+  projected slide; in the speaker notes (**S**) it appears after the teacher
+  note under "Students read:". In the handout (below), it appears under the
+  slide, and the teacher `Note:` is left out. `Reading:` and `Note:` lines
+  inside code fences are ordinary text.
+
 While presenting: arrow keys move through slides, **F** is full screen,
 **Esc** shows an overview. For a PDF (one page per slide), add
 `&print-pdf` to the address and print to PDF.
+
+## Handouts for online students
+
+`slides.html?deck=<id>&handout` is a printable page: US Letter, one slide per
+page (all fragments and diagram steps showing), with its `Reading:` text
+underneath and the deck title and slide number in the footer. A reading too
+long for the page carries on to the next page. `npm run handouts` (after
+`npm run build`) saves each deck's handout as `dist/handouts/<deck>.pdf` using
+headless Chromium via Playwright, which is not an npm dependency of this
+project: install it first (`npm install --no-save playwright@1` and
+`npx playwright install chromium`), or set `PLAYWRIGHT_CHROMIUM_PATH` to an
+existing Chromium. The deploy workflow does this and publishes the PDFs at
+`handouts/<deck>.pdf`.
 
 ## Diagrams
 

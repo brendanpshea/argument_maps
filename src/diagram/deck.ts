@@ -23,6 +23,10 @@ export interface Deck {
   questions: string[];
   /** Pictures the deck still needs (`IMAGE:` lines). */
   images: DeckImage[];
+  /** How many slides have a `Reading:` block (student-facing prose; see decks/README.md). */
+  readings: number;
+  /** How many slides the deck has. */
+  slides: number;
 }
 
 /** A picture a deck asks for but doesn't have yet. */
@@ -96,11 +100,29 @@ export function buildDeck(
   const questions: string[] = [];
   const images: DeckImage[] = [];
   let fenced = false;
+  let readings = 0;
+  let inReading = false;
+  let slideHasReading = false;
+  // A `Reading:` block runs to `Note:`, the next slide, or the end. It becomes a
+  // <div class="reading">; blank lines around its contents keep them Markdown.
+  const closeReading = () => {
+    const wasOpen = inReading;
+    inReading = false;
+    return wasOpen ? '\n</div>\n' : '';
+  };
   const markdown = withDiagrams
     .split('\n')
     .map((line) => {
       if (/^(```|~~~)/.test(line)) fenced = !fenced;
       if (fenced) return line;
+      if (line === '---') slideHasReading = false;
+      if (line === '---' || line.startsWith('Note:')) return closeReading() + line;
+      const reading = line.match(/^Reading:(.*)$/);
+      if (reading && !slideHasReading) {
+        inReading = slideHasReading = true;
+        readings++;
+        return `<div class="reading">\n\n${reading[1].trim()}`;
+      }
       // `Q: …` is a question for the class, numbered through the deck.
       const q = line.match(/^Q:[ \t]+(.+)$/);
       if (q) {
@@ -119,5 +141,6 @@ export function buildDeck(
       return line;
     })
     .join('\n');
-  return { id, title, markdown, diagrams, questions, images };
+  const slides = withDiagrams.split(/^---$/m).filter((chunk) => chunk.trim()).length;
+  return { id, title, markdown: markdown + closeReading(), diagrams, questions, images, readings, slides };
 }

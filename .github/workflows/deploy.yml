@@ -28,6 +28,14 @@ jobs:
       # Validates every lesson file and checks that each model answer earns full marks.
       - run: npm test
       - run: npm run build
+      # Student handouts as PDFs (dist/handouts/<deck>.pdf). Playwright isn't a project dependency;
+      # a failure here must never block the site deploy.
+      - name: Build handout PDFs
+        continue-on-error: true
+        run: |
+          npx --yes playwright@1 install --with-deps chromium
+          npm install --no-save playwright@1
+          npm run handouts
       - if: github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@v4
         with:

@@ -18,6 +18,11 @@ Three people are talking about phones in school.
 
 Q: Which one of these people is giving an *argument*? Write down your answer and one reason before we go on.
 
+Reading:
+Three people in this scene are all talking about phones in school, but they are not all doing the same thing. Ana says what she thinks and insults anyone who disagrees. Ben tells us what happened at his school. Cam says what should happen and gives reasons for it.
+
+Before reading on, decide for yourself which of them is giving an argument, and write down one reason. We will come back to your answer at the end of the lesson.
+
 Note: Give two full minutes of silent writing. Don't confirm an answer yet; we come back to this at the end. Most students pick Ana ("she's arguing") or Cam. That split is the point of the lecture.
 
 ---
@@ -35,6 +40,11 @@ This course is about the second one.
 
 Q: In the sketch, a man pays for an argument and gets a man who just says "No it isn't." Why does he feel cheated?
 
+Reading:
+In everyday talk, "argument" often means a quarrel: two people shouting at each other. In this course it means something else: a case, in which someone offers reasons to support a claim.
+
+That is why the man in the sketch feels cheated. He paid for an argument but got only contradiction. Saying "No it isn't" gives no reason, so it is not an argument in our sense.
+
 Note: Check the exact wording of the quotation against the sketch before using it. If time allows, play the first 90 seconds. Contradiction is not argument: saying "no" gives no reason.
 
 ---
@@ -49,6 +59,11 @@ Most of what you believe, you believe because someone gave you reasons, or faile
 - A friend says you should break up with someone.
 
 Q: Think of something you changed your mind about in the last year. What changed it: a reason, a person, or an experience?
+
+Reading:
+Most of what you believe, you believe because someone gave you reasons, or because they failed to. Doctors, videos, politicians and friends all try to change what you think or do, and some of them give good reasons while others do not.
+
+Learning to tell the difference is the point of this course. Think about the last time you changed your mind: was it a reason, a person, or an experience that did it?
 
 Note: Take three or four answers. Sort them aloud into "reasons" and "other". No judgment: people change their minds for all three. The course is about getting better at the first.
 

@@ -25,6 +25,7 @@ const decks = Object.entries(sources)
 const root = document.getElementById('root')!;
 const deckId = new URLSearchParams(location.search).get('deck');
 const deck = decks.find((d) => d.id === deckId);
+const handout = new URLSearchParams(location.search).has('handout');
 
 const escapeHtml = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
@@ -39,13 +40,15 @@ if (!deck) {
         ${decks
           .map(
             (d) =>
-              `<li><a href="?deck=${encodeURIComponent(d.id)}"><h2>${escapeHtml(d.title)}</h2><span>${d.diagrams.length} diagram${d.diagrams.length === 1 ? '' : 's'}</span></a></li>`,
+              `<li><a class="deck-link" href="?deck=${encodeURIComponent(d.id)}"><h2>${escapeHtml(d.title)}</h2><span>${d.diagrams.length} diagram${d.diagrams.length === 1 ? '' : 's'}</span></a>
+                <p class="deck-extras"><a href="handouts/${encodeURIComponent(d.id)}.pdf">Handout (PDF)</a> · <a href="?deck=${encodeURIComponent(d.id)}&amp;handout">Handout page</a><span class="visually-hidden"> for ${escapeHtml(d.title)}</span></p></li>`,
           )
           .join('')}
       </ul>
       <p><a href="./">← Practice lessons</a></p>
       <p class="hint">Press <kbd>S</kbd> during a presentation for speaker notes, <kbd>F</kbd> for full screen, and <kbd>Esc</kbd> for an overview.
-      To save as PDF, add <code>&amp;print-pdf</code> to the address and print.</p>
+      The handout is one slide per page with the students' reading under it (the PDF is built when the site is deployed).
+      To save the slides themselves as PDF, add <code>&amp;print-pdf</code> to the address and print.</p>
     </main>`;
 } else {
   document.title = deck.title;
@@ -84,8 +87,9 @@ if (!deck) {
   };
 
   // The whole deck goes through reveal.js's Markdown plugin: --- separates slides, Note: starts speaker notes.
+  // (In handout mode reveal only does the conversion, offscreen; see showHandout.)
   root.innerHTML = `
-    <div class="reveal">
+    <div class="reveal"${handout ? ' id="stage"' : ''}>
       <div class="slides">
         <section data-markdown data-separator="^---$" data-separator-notes="^Note:">
           <textarea data-template></textarea>
@@ -96,13 +100,74 @@ if (!deck) {
   // entities in the rendered diagrams (&quot;, &lt;, &amp;) back into raw characters.
   root.querySelector('textarea')!.textContent = deck.markdown;
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  void Reveal.initialize({ hash: true, slideNumber: 'c/t', plugins: [Markdown, Notes], width: 1280, height: 800, margin: 0.06,
+
+  /** Presenting: the reading isn't on the slide; it goes in the speaker notes after the teacher's note. */
+  const readingsToNotes = () => {
+    for (const reading of document.querySelectorAll('.reveal .slides .reading')) {
+      const slide = reading.closest('section')!;
+      let notes = slide.querySelector('aside.notes');
+      if (!notes) {
+        notes = document.createElement('aside');
+        notes.className = 'notes';
+        slide.append(notes);
+      }
+      const label = document.createElement('p');
+      label.className = 'students-read';
+      label.innerHTML = '<small><strong>Students read:</strong></small>';
+      notes.append(label, ...reading.childNodes);
+      reading.remove();
+    }
+  };
+
+  /**
+   * Handout: reveal has converted the Markdown (offscreen); take each slide out of it, show it
+   * complete at the top of a page with its reading underneath, and throw reveal away. Teacher notes
+   * never leave the offscreen copy.
+   */
+  const showHandout = () => {
+    document.body.classList.add('handout');
+    const pages = [...document.querySelectorAll('#stage .slides > section')].map((section, i) => {
+      const slide = section.cloneNode(true) as HTMLElement;
+      slide.removeAttribute('style');
+      slide.className = 'present';
+      slide.querySelectorAll('aside.notes').forEach((n) => n.remove());
+      // Every step and fragment showing (reveal's own `visible` class, so fade-outs finish too).
+      slide.querySelectorAll('.fragment').forEach((f) => f.classList.add('visible'));
+      const reading = slide.querySelector('.reading');
+      reading?.remove();
+      const page = document.createElement('article');
+      page.className = 'handout-page';
+      page.innerHTML = `<div class="slide-box"><div class="reveal"><div class="slides"></div></div></div>
+        <div class="reading-text"></div>
+        <footer>${escapeHtml(deck.title)} · Slide ${i + 1}</footer>`;
+      page.querySelector('.slides')!.append(slide);
+      if (reading) page.querySelector('.reading-text')!.append(...reading.childNodes);
+      else page.querySelector('.reading-text')!.remove();
+      return page;
+    });
+    Reveal.destroy();
+    document.getElementById('stage')!.remove();
+    document.documentElement.classList.remove('reveal-full-page');
+    root.replaceChildren(...pages);
+    const fitAll = () => root.querySelectorAll('.slides > section').forEach((s) => fitDiagram(s));
+    void document.fonts.ready.then(() => {
+      fitAll();
+      // The PDF script waits for this.
+      (window as unknown as { handoutReady: boolean }).handoutReady = true;
+    });
+  };
+
+  void Reveal.initialize(handout
+    ? { embedded: true, hash: false, controls: false, progress: false, keyboard: false, touch: false, transition: 'none', width: 1280, height: 800, margin: 0.06, plugins: [Markdown] }
+    : { hash: true, slideNumber: 'c/t', plugins: [Markdown, Notes], width: 1280, height: 800, margin: 0.06,
     // No sliding between slides for people who ask their system for less motion.
     transition: reduceMotion ? 'none' : 'slide',
     backgroundTransition: reduceMotion ? 'none' : 'fade',
     // PDF handouts: one page per slide, showing every step.
     pdfSeparateFragments: false,
   }).then(() => {
+    if (handout) return showHandout();
+    readingsToNotes();
     // reveal.js puts its arrows in an <aside>, a landmark nested inside the page; they're just controls.
     const controls = document.querySelector('.reveal .controls');
     controls?.setAttribute('role', 'none');
