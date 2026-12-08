@@ -19,9 +19,29 @@ export interface Deck {
   /** The deck's Markdown, with each argmap block replaced by its rendered HTML. */
   markdown: string;
   diagrams: DeckDiagram[];
+  /** The deck's `Q:` questions, in order (Q1 first). */
+  questions: string[];
+  /** Pictures the deck still needs (`IMAGE:` lines). */
+  images: DeckImage[];
+}
+
+/** A picture a deck asks for but doesn't have yet. */
+export interface DeckImage {
+  description: string;
+  /** Where to find it, or a prompt for generating it. */
+  source: string;
 }
 
 const FENCE = /^```argmap[ \t]*([^\n]*)\n([\s\S]*?)^```[ \t]*$/gm;
+
+const esc = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+
+/** The inline Markdown a question may use: **bold**, *italics* and `code`. */
+const inline = (t: string) =>
+  esc(t)
+    .replace(/`([^`]+)`/g, '<code>$1</code>')
+    .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+    .replace(/\*([^*]+)\*/g, '<em>$1</em>');
 
 /** Options after `argmap`, e.g. `lesson=zoos step=2 kind=explanation`. */
 function parseOptions(info: string): Record<string, string> {
@@ -41,7 +61,7 @@ export function buildDeck(
   pngPath?: (index: number) => string,
 ): Deck {
   const diagrams: DeckDiagram[] = [];
-  const markdown = source.replace(FENCE, (_, info: string, body: string) => {
+  const withDiagrams = source.replace(FENCE, (_, info: string, body: string) => {
     const index = diagrams.length + 1;
     const options = parseOptions(info);
     let result: { diagram?: Diagram; errors: string[] };
@@ -72,6 +92,32 @@ export function buildDeck(
     return `\n<figure class="argmap">${hidden}<figcaption class="visually-hidden">Diagram: ${description}</figcaption>${download}</figure>\n`;
   });
   // From the Markdown after the diagrams are replaced, so a `# comment` in a diagram isn't the title.
-  const title = markdown.match(/^#[ \t]+(.+)$/m)?.[1].trim() ?? id;
-  return { id, title, markdown, diagrams };
+  const title = withDiagrams.match(/^#[ \t]+(.+)$/m)?.[1].trim() ?? id;
+  const questions: string[] = [];
+  const images: DeckImage[] = [];
+  let fenced = false;
+  const markdown = withDiagrams
+    .split('\n')
+    .map((line) => {
+      if (/^(```|~~~)/.test(line)) fenced = !fenced;
+      if (fenced) return line;
+      // `Q: …` is a question for the class, numbered through the deck.
+      const q = line.match(/^Q:[ \t]+(.+)$/);
+      if (q) {
+        questions.push(q[1].trim());
+        // Written as HTML: reveal's `.element` comment would put the class on the last inline element instead.
+        return `<p class="question"><strong>Q${questions.length}.</strong> ${inline(q[1].trim())}</p>`;
+      }
+      // `IMAGE: what it shows | where to get it` holds the place of a picture that isn't in the deck yet.
+      const img = line.match(/^IMAGE:[ \t]+(.+)$/);
+      if (img) {
+        const [description, ...rest] = img[1].split('|').map((part) => part.trim());
+        const source = rest.join(' | ');
+        images.push({ description, source });
+        return `<div class="image-wanted"><strong>Image:</strong> ${esc(description)}${source ? `<small>${esc(source)}</small>` : ''}</div>`;
+      }
+      return line;
+    })
+    .join('\n');
+  return { id, title, markdown, diagrams, questions, images };
 }

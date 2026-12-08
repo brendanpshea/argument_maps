@@ -45,3 +45,18 @@ html:has(body:not(.deck-index)) { height: 100%; }
 .reveal .argmap-split figure.argmap { margin: 0; }
 .reveal .argmap-split-text { font-size: 0.85em; }
 .reveal .argmap-split-text ul { margin: 0; }
+
+/* A question for the class (`Q:` in the Markdown): a numbered call-out. */
+.reveal p.question { text-align: left; background: #eef4fb; border-left: 8px solid #1d5fa8; border-radius: 6px; padding: 0.45em 0.7em; margin: 0.5em 0; font-size: 0.9em; }
+.reveal p.question strong:first-child { color: #1d5fa8; margin-right: 0.2em; }
+/* A picture the deck still needs (`IMAGE:`): a dashed box that says what goes there. */
+.reveal .image-wanted { border: 3px dashed #8a8f98; border-radius: 10px; color: #3d434b; background: #f7f6f2; padding: 1em; margin: 0.4em auto; max-width: 70%; font-size: 0.6em; text-align: left; }
+.reveal .image-wanted small { display: block; margin-top: 0.4em; color: #5f6670; }
+/* Pictures: fit the slide, with a small credit line underneath (an italic paragraph after the image). */
+.reveal section img { max-height: 420px; max-width: 100%; border-radius: 6px; }
+.reveal section img + em, .reveal p.credit { display: block; font-size: 0.45em; color: #5f6670; }
+/* Long decks: slightly smaller body text and left-aligned lists read better from the back of a room. */
+.reveal .slides section { font-size: 0.92em; }
+.reveal .slides section ul, .reveal .slides section ol { display: block; text-align: left; }
+.reveal .slides section table { font-size: 0.8em; }
+.reveal blockquote { width: 90%; font-size: 0.9em; text-align: left; padding: 0.3em 0.8em; }

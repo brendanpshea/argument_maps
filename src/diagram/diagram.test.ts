@@ -179,6 +179,17 @@ describe('diagram edge cases', () => {
   });
 });
 
+describe('deck conventions', () => {
+  it('numbers Q: questions and lists the pictures a deck still needs', () => {
+    const deck = buildDeck('t', '# T\n\nQ: First?\n\n```text\nQ: not a question\n```\n\nIMAGE: A map <of> Athens | Wikimedia Commons\n\nQ: Is *this* <b> second?\n', () => undefined);
+    expect(deck.questions).toEqual(['First?', 'Is *this* <b> second?']);
+    expect(deck.markdown).toContain('<p class="question"><strong>Q2.</strong> Is *this* <b> second?'.replace('*this*', '<em>this</em>').replace('<b>', '&lt;b>') + '</p>');
+    expect(deck.markdown).toContain('Q: not a question');
+    expect(deck.images).toEqual([{ description: 'A map <of> Athens', source: 'Wikimedia Commons' }]);
+    expect(deck.markdown).toContain('A map &lt;of> Athens');
+  });
+});
+
 describe('decks', () => {
   const decks = readdirSync(join(root, 'decks')).filter((f) => f.endsWith('.md') && f !== 'README.md');
 

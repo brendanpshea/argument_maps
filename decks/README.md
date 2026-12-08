@@ -15,6 +15,15 @@ into the site and listed at `slides.html`; a deck's address is
   `<!-- .element: class="fragment" -->` (add `data-fragment-index="2"` to
   time it with a diagram's `@2`).
 
+- A line starting `Q: ` is a question for the class. Questions are numbered
+  through the deck (Q1, Q2, …) and shown as a call-out, so in-class and online
+  students can refer to them by number. Inside a question, `**bold**`,
+  `*italics*` and `` `code` `` work; other Markdown doesn't.
+- A line starting `IMAGE: what it shows | where to get it` holds the place of
+  a picture the deck doesn't have yet: it shows as a dashed box. Replace it
+  with an ordinary Markdown image when the picture exists, and put a credit
+  under it with `<p class="credit">…</p>`.
+
 While presenting: arrow keys move through slides, **F** is full screen,
 **Esc** shows an overview. For a PDF (one page per slide), add
 `&print-pdf` to the address and print to PDF.
