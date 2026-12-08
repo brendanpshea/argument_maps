@@ -280,7 +280,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
         <h1 tabIndex={-1} id="lesson-title">
           {lesson.title}
         </h1>
-        {lesson.steps.length > 0 && <span className="lesson-score">Score {score}%</span>}
+        {progress.scores.some((s) => s != null) && <span className="lesson-score">Score {score}%</span>}
         <button
           className="outline-toggle"
           aria-pressed={outlineMode}

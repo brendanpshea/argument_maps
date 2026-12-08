@@ -29,5 +29,7 @@ export default defineConfig({
       },
   test: {
     environment: 'node',
+    // Worktrees of this repo (under .claude/) hold their own copies of the tests.
+    exclude: ['**/node_modules/**', '**/dist/**', '**/.claude/**'],
   },
 });

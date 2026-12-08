@@ -104,6 +104,15 @@ describe('suspend_data encoding', () => {
     expect(canonProgress(back!)).toEqual(canonProgress(progress));
   });
 
+  it('discards progress saved before the lesson gained or lost a claim', () => {
+    const lesson = lessons[0];
+    const data = encodeProgress(lesson, modelProgress(lesson));
+    const [first, ...rest] = Object.entries(lesson.claims);
+    const edited = { ...lesson, claims: Object.fromEntries([...rest, ['added', first[1]]]) };
+    expect(decodeProgress(lesson, data)).not.toBeNull();
+    expect(decodeProgress(edited, data)).toBeNull();
+  });
+
   it('round-trips a fresh lesson and partial progress', () => {
     const lesson = lessons[0];
     const fresh: LessonProgress = { stepIndex: 0, maps: [emptyMap()], scores: [null], misses: [0], completed: false };

@@ -6,9 +6,11 @@ import { validProgress, type LessonProgress } from './progress';
  * A compact text encoding of LessonProgress for SCORM's cmi.suspend_data, which SCORM 1.2
  * caps at 4096 characters. It is a JSON array:
  *
- *   [version, flags, stepIndex, completed, scores, misses, ...maps]
+ *   [version, flags, stepIndex, completed, scores, misses, lessonKey, ...maps]
  *
  * - scores: whole percents (floored, so only a real 1 reads back as passed), -1 for "not checked yet"
+ * - lessonKey: a hash of the lesson's claim ids. Claims are stored by index, so progress saved
+ *   before claims were added to or removed from the lesson is discarded rather than misread
  * - map: [conclusionIndex, nodes, relations, positions?], or 1 for "same as the previous map"
  * - node: [source] or [source, text]; source is an index into the lesson's claims when it is
  *   one of them, else [segment, start, end]; text is stored only when it differs from the source's own text
@@ -41,6 +43,16 @@ const evalFrom = (code: number): Evaluation | undefined => {
   if (quality) e.quality = quality;
   return e;
 };
+
+/** Changes whenever the lesson's list of claims does (FNV-1a over the claim ids, in order). */
+export function lessonKey(lesson: Lesson): number {
+  let h = 0x811c9dc5;
+  for (const ch of Object.keys(lesson.claims).join('|')) {
+    h ^= ch.charCodeAt(0);
+    h = Math.imul(h, 0x01000193);
+  }
+  return h >>> 0;
+}
 
 const sameSource = (a: ClaimSource, b: ClaimSource) =>
   isBank(a) || isBank(b) ? isBank(a) && isBank(b) && a.bank === b.bank : a.segment === b.segment && a.start === b.start && a.end === b.end;
@@ -82,7 +94,7 @@ function build(lesson: Lesson, p: LessonProgress, flags: number): string {
     previous = json;
   }
   const scores = p.scores.map((s) => (s == null ? -1 : s >= 1 ? 100 : Math.min(99, Math.floor(s * 100))));
-  return JSON.stringify([VERSION, flags, p.stepIndex, p.completed ? 1 : 0, scores, p.misses, ...encoded]);
+  return JSON.stringify([VERSION, flags, p.stepIndex, p.completed ? 1 : 0, scores, p.misses, lessonKey(lesson), ...encoded]);
 }
 
 /** Progress as suspend_data text, degrading (positions, then earlier maps) to stay under SUSPEND_TARGET. */
@@ -128,7 +140,8 @@ export function decodeProgress(lesson: Lesson, data: string): LessonProgress | n
   try {
     const parsed = JSON.parse(data) as Json[];
     if (!Array.isArray(parsed) || parsed[0] !== VERSION) return null;
-    const [, flags, stepIndex, completed, scores, misses, ...rawMaps] = parsed as [number, number, number, number, number[], number[], ...Json[]];
+    const [, flags, stepIndex, completed, scores, misses, key, ...rawMaps] = parsed as [number, number, number, number, number[], number[], number, ...Json[]];
+    if (key !== lessonKey(lesson)) return null;
     const withPositions = !(flags & NO_POSITIONS);
     const maps: ArgumentMap[] = [];
     if (flags & CURRENT_MAP_ONLY) {
