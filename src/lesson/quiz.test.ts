@@ -10,7 +10,7 @@ import { decodeProgress, encodeProgress, lessonKey, SUSPEND_TARGET } from '../st
 import { compileLesson } from './compile';
 
 const lessonsDir = join(__dirname, '../../lessons');
-const sample = () => compileLesson(readFileSync(join(lessonsDir, 'argument-or-not.yaml'), 'utf8'), 'argument-or-not.yaml');
+const sample = () => compileLesson(readFileSync(join(lessonsDir, 'u01-arguments-and-explanations.yaml'), 'utf8'), 'u01-arguments-and-explanations.yaml');
 
 const quizLesson = (steps: string, extra = '') => `
 id: t
@@ -124,7 +124,7 @@ describe('quiz steps in a lesson', () => {
 
   it('diagrams skip quiz steps', () => {
     const lesson = sample();
-    expect(diagramFromLesson(lesson).diagram?.conclusion).toBe('c1');
+    expect(diagramFromLesson(lesson).diagram?.conclusion).toBe('a2');
     expect(diagramFromLesson(lesson, 1).error).toMatch(/quiz step/);
     expect(diagramFromLesson(compileLesson(quizLesson(quizStep(oneQ)))).error).toMatch(/no mapping step/);
   });
@@ -469,21 +469,21 @@ describe('quiz suspend_data', () => {
   });
 });
 
-describe('sample lesson', () => {
-  it('has a quiz step with a poll, a 4-item classify block and a select-all question, then a conclusion and a structure step', () => {
+describe('sample lesson (u01)', () => {
+  it('has quiz steps with a classify block and a select-all question, and a poll at the end', () => {
     const lesson = sample();
-    expect(lesson.steps.map((s) => s.task)).toEqual(['quiz', 'conclusion', 'structure']);
-    const questions = lesson.steps[0].questions;
-    expect(questions.filter((x) => x.poll)).toHaveLength(1);
-    expect(questions.filter((x) => x.group !== undefined)).toHaveLength(4);
-    expect(questions.filter((x) => x.select === 'all')).toHaveLength(1);
-    expect(lesson.steps[2].answers[0].relations).toHaveLength(2);
+    expect(lesson.steps.map((s) => s.task)).toEqual(['quiz', 'quiz', 'conclusion', 'structure', 'quiz', 'conclusion', 'structure', 'conclusion', 'structure', 'quiz']);
+    expect(lesson.steps[0].questions.filter((x) => x.group !== undefined)).toHaveLength(7);
+    expect(lesson.steps[1].questions.filter((x) => x.select === 'all')).toHaveLength(1);
+    expect(lesson.steps[9].questions.filter((x) => x.poll)).toHaveLength(1);
   });
 
-  it('is passed by picking the correct options', () => {
-    const { questions } = sample().steps[0];
-    const state = emptyQuizState(questions);
-    state.picks = questions.map((x) => (x.poll ? [0] : x.options.flatMap((o, i) => (o.correct ? [i] : []))));
-    expect(quizPassed(checkQuiz(questions, state).state)).toBe(true);
+  it('every quiz step is passed by picking the correct options', () => {
+    for (const step of sample().steps.filter((s) => s.task === 'quiz')) {
+      const { questions } = step;
+      const state = emptyQuizState(questions);
+      state.picks = questions.map((x) => (x.poll ? [0] : x.options.flatMap((o, i) => (o.correct ? [i] : []))));
+      expect(quizPassed(checkQuiz(questions, state).state)).toBe(true);
+    }
   });
 });

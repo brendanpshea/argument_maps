@@ -1,11 +1,13 @@
 import { vocab } from '../model/vocab';
 import type { GradeResult } from '../grading/grade';
-import type { ArgumentMap, Lesson } from '../model/types';
+import type { ArgumentMap, Lesson, Part } from '../model/types';
 
 const ICON = { correct: '✓', partial: '½', wrong: '✗', missing: '○', note: 'ℹ' } as const;
 
 interface Props {
   lesson: Lesson;
+  /** The part the step belongs to (its kind and rewording decide the wording of the feedback). */
+  part: Part;
   map: ArgumentMap;
   result: GradeResult;
   /** A reword step: compare every claim, and (free rewording) ask the student to confirm. */
@@ -16,7 +18,7 @@ interface Props {
   onCompared?: () => void;
 }
 
-export function Feedback({ lesson, map, result, rewordStep, conclusionStep, evaluateStep, compared, onCompared }: Props) {
+export function Feedback({ lesson, part, map, result, rewordStep, conclusionStep, evaluateStep, compared, onCompared }: Props) {
   const pct = result.possible ? Math.round((100 * result.earned) / result.possible) : 0;
   const scored = result.items.filter((i) => i.status !== 'note' && i.status !== 'correct');
   const notes = result.items.filter((i) => i.status === 'note');
@@ -27,7 +29,7 @@ export function Feedback({ lesson, map, result, rewordStep, conclusionStep, eval
   const compare = rewordStep
     ? map.nodes.flatMap((n) => (result.mapping[n.id] ? [result.mapping[n.id]] : []))
     : [...new Set([...reworded.map((n) => result.mapping[n.id]), ...modelReworded.map((c) => c.id)])];
-  const freeReword = rewordStep && lesson.rewording === 'free';
+  const freeReword = rewordStep && part.rewording === 'free';
 
   return (
     <section className="feedback" aria-labelledby="feedback-heading">
@@ -45,7 +47,7 @@ export function Feedback({ lesson, map, result, rewordStep, conclusionStep, eval
       {freeReword ? null : scored.length === 0 ? (
         <p className="all-correct">
           {conclusionStep
-            ? `Yes, that's the ${vocab(lesson.kind).conclusion}.`
+            ? `Yes, that's the ${vocab(part.kind).conclusion}.`
             : rewordStep
               ? 'All claims are clearly worded.'
               : evaluateStep
@@ -87,7 +89,7 @@ export function Feedback({ lesson, map, result, rewordStep, conclusionStep, eval
         </p>
       )}
       {/* Model wording could give away claims or structure, so it appears only once the map is right. */}
-      {lesson.rewording === 'free' && scored.length === 0 && compare.length > 0 && (
+      {part.rewording === 'free' && scored.length === 0 && compare.length > 0 && (
         <details className="wording" open={freeReword}>
           <summary>Compare your wording with the model wording</summary>
           <p className="hint">Wording isn't scored. A good restatement is clear on its own, keeps the author's meaning, and drops pronouns and filler.</p>

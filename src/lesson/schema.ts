@@ -117,33 +117,20 @@ export const quizClassifySchema = z
   })
   .strict();
 
-export const lessonFileSchema = z.object({
-  id: z.string().regex(/^[a-z0-9-]+$/, 'lesson ids must be lowercase-with-dashes'),
-  title: z.string(),
-  description: z.string().optional(),
+const partFields = {
+  /** `argument` (the default) or `explanation`: links read "explains", the conclusion is the explanandum. */
+  kind: z.enum(['argument', 'explanation']).optional(),
   /**
    * `marked`: claims are numbered in the passage and students click them.
    * `highlight`: the passage is plain text; students select the claims themselves.
    */
-  claimMode: z.enum(['marked', 'highlight']).default('marked'),
-  /** `argument` (the default) or `explanation`: links read "explains", the conclusion is the explanandum. */
-  kind: z.enum(['argument', 'explanation']).default('argument'),
+  claimMode: z.enum(['marked', 'highlight']).optional(),
   /**
    * How students may restate claims on their map:
    * `none` (passage wording only), `free` (type freely; not scored),
    * `choose` (pick from `wordingChoices`; scored).
    */
-  rewording: z.enum(['none', 'free', 'choose']).default('free'),
-  /** For `rewording: choose`: the best wording of a claim plus plausible but flawed alternatives. */
-  wordingChoices: z
-    .record(
-      z.string(),
-      z.object({
-        best: z.string(),
-        others: z.array(z.object({ text: z.string(), why: z.string().optional() })).min(1),
-      }),
-    )
-    .optional(),
+  rewording: z.enum(['none', 'free', 'choose']).optional(),
   /**
    * Claims that are not in the passage: unstated premises the argument
    * needs, and decoys it doesn't. Students add them from the claim bank.
@@ -153,8 +140,35 @@ export const lessonFileSchema = z.object({
       z.object({
         id: claimId,
         text: z.string(),
-        /** First step (1-based) in which the claim is offered. Defaults to 1. */
+        /** First step (1-based, within the part) in which the claim is offered. Defaults to 1. */
         step: z.number().int().min(1).optional(),
+      }),
+    )
+    .optional(),
+};
+
+/** One passage-and-map activity within a lesson (see `parts` below). */
+export const partSchema = z.object({
+  title: z.string().optional(),
+  ...partFields,
+  steps: z.array(stepSchema).min(1),
+});
+
+export const lessonFileSchema = z.object({
+  id: z.string().regex(/^[a-z0-9-]+$/, 'lesson ids must be lowercase-with-dashes'),
+  title: z.string(),
+  description: z.string().optional(),
+  // `kind`, `claimMode`, `rewording` and `bank` (see partFields) go either here, for a lesson with
+  // top-level `steps`, or on each part. Defaults are applied in compile.ts, so that using them
+  // beside `parts` can be reported.
+  ...partFields,
+  /** For `rewording: choose`: the best wording of a claim plus plausible but flawed alternatives. */
+  wordingChoices: z
+    .record(
+      z.string(),
+      z.object({
+        best: z.string(),
+        others: z.array(z.object({ text: z.string(), why: z.string().optional() })).min(1),
       }),
     )
     .optional(),
@@ -168,7 +182,10 @@ export const lessonFileSchema = z.object({
    * Any member of a set can stand in for any other, everywhere.
    */
   equivalent: z.array(z.array(claimId).min(2)).optional(),
-  steps: z.array(stepSchema).min(1),
+  /** The steps of a one-part lesson. Give either `steps` or `parts`. */
+  steps: z.array(stepSchema).min(1).optional(),
+  /** Several passages in one lesson, each with its own map and settings. */
+  parts: z.array(partSchema).min(1).optional(),
 });
 
 export type LessonFile = z.infer<typeof lessonFileSchema>;

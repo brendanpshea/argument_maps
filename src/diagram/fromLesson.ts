@@ -1,4 +1,4 @@
-import { isBank, type Lesson } from '../model/types';
+import { isBank, partOf, type Lesson } from '../model/types';
 import type { Diagram } from './model';
 
 /**
@@ -19,7 +19,7 @@ export function diagramFromLesson(lesson: Lesson, stepNumber?: number): { diagra
   const sameSet = (a: string[], b: string[]) => a.length === b.length && a.every((x) => b.includes(x));
   return {
     diagram: {
-      kind: lesson.kind,
+      kind: partOf(lesson, index!).kind,
       conclusion: answer.conclusion,
       claims: ids.map((id) => {
         const claim = lesson.claims[id];

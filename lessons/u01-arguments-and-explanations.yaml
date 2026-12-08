@@ -1,0 +1,296 @@
+id: u01-arguments-and-explanations
+title: "Activity 1: Arguments and explanations"
+description: >-
+  Sort passages into arguments, explanations and neither; then map two
+  arguments and an explanation. Goes with lectures 1A and 1B. About 30 minutes.
+
+parts:
+  # ------------------------------------------------------------------
+  - title: Warm-up
+    steps:
+      - task: quiz
+        title: What is each passage doing?
+        instructions: >-
+          An argument gives reasons to believe or do something. An explanation
+          says why something we already accept is so. Plenty of passages do
+          neither. Sort these seven.
+        questions:
+          - classify:
+              prompt: Argument, explanation, or neither?
+              categories: [Argument, Explanation, Neither]
+              items:
+                - text: The city council voted on Tuesday to keep the library open until nine on weekdays.
+                  answer: Neither
+                  hint: Is the speaker giving you a reason for anything, or telling you why something happened? Or only telling you that it happened?
+                  explain: A report. It says what happened and gives no reason and no cause.
+                - text: You should back up your files tonight. That laptop is six years old, and the repair shop said its drive is failing.
+                  answer: Argument
+                  hint: Ask what the speaker wants you to do, and whether the other sentences are there to convince you.
+                  explain: The speaker wants you to back up your files, and gives two reasons.
+                - text: The bus was late because a water main burst on Fifth Street.
+                  answer: Explanation
+                  hint: Is the speaker trying to convince you that the bus was late, or taking that as known?
+                  explain: Nobody needs convincing that the bus was late. The speaker is saying what caused it.
+                - text: Honestly, pineapple on pizza is a crime, and everybody with taste knows it.
+                  answer: Neither
+                  hint: Look for a premise. Is any reason given for the opinion?
+                  explain: An opinion stated with force. "Everybody knows it" is not a reason.
+                - text: That must be Priya's bike, since it has the dented yellow mudguard.
+                  answer: Argument
+                  hint: Which claim does the speaker treat as something you can see for yourself, and which as something to be worked out?
+                  explain: The speaker works out whose bike it is from a clue. The mudguard is the evidence.
+                - text: Bread rises because yeast gives off gas as it feeds on the sugar in the dough.
+                  answer: Explanation
+                  hint: Does anybody doubt that bread rises?
+                  explain: Everyone accepts that bread rises. The speaker says why.
+                - text: If the bridge closes, the drive to the hospital will take twenty minutes longer.
+                  answer: Neither
+                  hint: Does the speaker say that the bridge is closing? Does the speaker say what should be done about it?
+                  explain: An "if" sentence by itself. It doesn't say the bridge will close, and it draws no conclusion.
+
+      - task: quiz
+        title: Claims, conclusions and signal words
+        instructions: Four quick questions on the parts of an argument.
+        questions:
+          - prompt: Which of these are claims? Choose every one that is.
+            select: all
+            hint: A claim is a sentence that is true or false, whether or not anyone knows which.
+            options:
+              - text: The exam is on Friday.
+                correct: true
+              - text: Is the exam on Friday?
+                why: Can a question be true or false?
+              - text: There is life on one of Jupiter's moons.
+                correct: true
+              - text: Study for the exam!
+                why: Can an order be true or false?
+              - text: Nobody should have to pay for tap water.
+                correct: true
+            explain: >-
+              A claim says that something is so. It doesn't need to be known,
+              and it doesn't need to be a matter of fact as opposed to value.
+              Questions and orders aren't claims.
+
+          - prompt: What is the conclusion of this argument?
+            passage: Since the forecast says frost tonight, we should bring the tomato plants in. They won't survive a freeze.
+            options:
+              - text: We should bring the tomato plants in.
+                correct: true
+              - text: The forecast says frost tonight.
+                why: Is the speaker trying to convince you of that, or using it to convince you of something else?
+              - text: The tomato plants won't survive a freeze.
+                why: The conclusion can sit in the middle. What does the speaker want you to do?
+            explain: The conclusion is in the middle, with a premise on each side.
+
+          - prompt: Which word in this sentence signals that a conclusion is coming?
+            passage: I've worked here since March, so I know where everything is kept.
+            shuffle: false
+            options:
+              - text: since
+                why: Try replacing it with "because". Does the sentence still say the same thing?
+              - text: so
+                correct: true
+              - text: Neither of them
+                why: One of the two is about time. What is the other doing?
+            explain: Here "since" is about time. "So" introduces what the speaker concludes.
+
+          - prompt: Which claim does the speaker treat as already known?
+            passage: Her car is outside, so she must be home.
+            options:
+              - text: Her car is outside.
+                correct: true
+              - text: She is home.
+                why: Notice the word "must". Would you say that about something you could see for yourself?
+            explain: >-
+              The speaker can see the car and works out the rest, so this is
+              an argument. "She's home because her shift was cancelled" would
+              be an explanation: there, her being home is what is already known.
+
+  # ------------------------------------------------------------------
+  - title: A four-day school week
+    claimMode: marked
+    rewording: none
+    steps:
+      - task: conclusion
+        title: Find the main conclusion
+        instructions: >-
+          A parent is speaking at a school board meeting. Which claim is the
+          speaker trying to get the board to accept? Click it.
+        passage: |
+          {{w1|Hundreds of American school districts have moved to a four-day week.}}
+          {{w2|Our district should do the same.}}
+          {{w3|Districts that made the change have found it much easier to hire and keep teachers.}}
+          {{w4|Students miss fewer classes when medical appointments can be booked on the free day.}}
+          {{w5|And the buildings cost less to run when they are closed for an extra day.}}
+        conclusionHints:
+          w1: Is the speaker asking the board to believe that, or setting the scene?
+
+      - title: Map the argument
+        instructions: >-
+          Add the claims that belong in the argument and draw an arrow from
+          each reason to what it supports. Not every sentence in a passage has
+          to be part of the argument.
+        answer:
+          conclusion: w2
+          relations:
+            - { type: support, from: [w3], to: w2 }
+            - { type: support, from: [w4], to: w2 }
+            - { type: support, from: [w5], to: w2 }
+        mistakes:
+          - relation: { type: support, from: [w1], to: w2 }
+            message: >-
+              Does the fact that other districts have done it give a reason to
+              think it is a good idea? Or does it only tell you the topic?
+          - relation: { type: support, from: [w3, w4, w5], to: w2 }
+            message: >-
+              Cover one of these reasons with your thumb. Do the others still
+              count for something? If so, each needs its own arrow.
+          - relation: { type: support, from: [w3, w4], to: w2 }
+            message: Would either of these still be a reason if the other were deleted? If so, give each its own arrow.
+          - relation: { type: support, from: [w4, w5], to: w2 }
+            message: Would either of these still be a reason if the other were deleted? If so, give each its own arrow.
+          - relation: { type: support, from: [w3, w5], to: w2 }
+            message: Would either of these still be a reason if the other were deleted? If so, give each its own arrow.
+
+      - task: quiz
+        title: Look at your map
+        instructions: Two questions about the argument you have just mapped.
+        questions:
+          - prompt: The first sentence of the passage is not part of the argument. What is it doing?
+            options:
+              - text: It reports a fact that sets the scene.
+                correct: true
+              - text: It is the main conclusion.
+                why: Is the speaker trying to convince the board that other districts have changed?
+              - text: It explains why the district should change.
+                why: An explanation says why an accepted fact is so. Is "our district should change" an accepted fact here?
+              - text: It is an unstated premise.
+                why: It is stated, in the first sentence.
+            explain: >-
+              Passages usually contain more than the argument. Background of
+              this kind tells you what the topic is.
+          - prompt: A board member replies, "You only want this because you'd like long weekends." What has the board member done?
+            options:
+              - text: Explained why the parent holds the view, without touching the parent's reasons.
+                correct: true
+              - text: Shown that one of the three premises is false.
+                why: Which premise? Look at each one in turn.
+              - text: Given an argument that a four-day week is bad for students.
+                why: Does the reply mention students, or the four-day week, at all?
+              - text: Restated the parent's conclusion.
+                why: Compare the reply with the conclusion on your map.
+            explain: >-
+              Saying why someone believes a thing is different from showing
+              that it is false. The three reasons are still on the table.
+
+  # ------------------------------------------------------------------
+  - title: Why onions make you cry
+    kind: explanation
+    claimMode: marked
+    rewording: none
+    steps:
+      - task: conclusion
+        title: Find what is being explained
+        instructions: >-
+          This passage explains something. Which claim is the fact that
+          everyone already accepts, and that the passage sets out to explain?
+          Click it.
+        passage: |
+          {{n1|Onions have been grown for at least five thousand years.}}
+          As every cook knows, {{n2|cutting an onion makes your eyes water.}}
+          {{n3|The knife breaks open the onion's cells, and their contents mix to form a gas.}}
+          {{n4|When that gas reaches your eyes, it stings them, and they make tears to wash it away.}}
+          {{n5|Some cooks chill their onions before cutting them.}}
+        conclusionHints:
+          n1: Does the rest of the passage tell you why onions have been grown for so long?
+          n5: Does the rest of the passage tell you why cooks do this?
+
+      - title: Map the explanation
+        instructions: >-
+          Add the claims that do the explaining and connect them to the fact
+          they explain. Leave out anything that doesn't help to answer "why?".
+        answer:
+          explanandum: n2
+          relations:
+            - { type: explains, from: [n3, n4], to: n2, grouping: either }
+        mistakes:
+          - relation: { type: explains, from: [n1], to: n2 }
+            message: Does the age of onion farming tell you why your eyes water?
+          - relation: { type: explains, from: [n5], to: n2 }
+            message: Is chilling the onion a cause of the tears, or something people do about them?
+          - relation: { type: explains, from: [n2], to: n5 }
+            message: That may well be true, but what is this passage setting out to explain?
+
+  # ------------------------------------------------------------------
+  - title: On your own
+    claimMode: highlight
+    rewording: none
+    steps:
+      - task: conclusion
+        title: Find the main conclusion
+        instructions: >-
+          This time the claims are not marked. Read the letter, then select
+          the words that state its main conclusion and add them as a claim.
+        passage: |
+          {{a1|Some schools have banned AI chatbots outright.}}
+          {{a2|Schools should teach students to use chatbots well instead of banning them.}}
+          {{a3|Students will meet these tools in almost every job they go on to.}}
+          {{a4|Checking a chatbot's answers is good practice in careful thinking.}}
+          {{a5|And a ban is close to impossible to enforce once homework leaves the building.}}
+        conclusionHints:
+          a1: Is the writer arguing that schools have done this, or reacting to it?
+
+      - title: Map the argument
+        instructions: >-
+          Select each claim that belongs in the argument, add it to your map,
+          and connect each reason to what it supports.
+        answer:
+          conclusion: a2
+          relations:
+            - { type: support, from: [a3], to: a2 }
+            - { type: support, from: [a4], to: a2 }
+            - { type: support, from: [a5], to: a2 }
+        mistakes:
+          - relation: { type: support, from: [a1], to: a2 }
+            message: Does the fact that some schools have banned chatbots give a reason to teach them instead?
+          - relation: { type: support, from: [a3, a4, a5], to: a2 }
+            message: Cover one of these reasons. Do the others still count for something? If so, each needs its own arrow.
+          - relation: { type: support, from: [a3, a4], to: a2 }
+            message: Would either of these still be a reason if the other were deleted? If so, give each its own arrow.
+          - relation: { type: support, from: [a4, a5], to: a2 }
+            message: Would either of these still be a reason if the other were deleted? If so, give each its own arrow.
+          - relation: { type: support, from: [a3, a5], to: a2 }
+            message: Would either of these still be a reason if the other were deleted? If so, give each its own arrow.
+
+      - task: quiz
+        title: Last questions
+        instructions: One more question, and then tell us how it went.
+        questions:
+          - prompt: >-
+              Ana says: "Phone bans are stupid and everyone knows it." Which
+              of these, added to what she said, would turn it into an argument?
+            options:
+              - text: Students need their phones to reach their parents in an emergency.
+                correct: true
+              - text: They are really, really stupid.
+                why: Does saying it again give anyone a reason to agree?
+              - text: Only someone who has never met a teenager would want one.
+                why: Is that about phone bans, or about the people who support them?
+              - text: My school brought one in last year.
+                why: That reports what happened. Does it say whether the ban is good or bad?
+            explain: >-
+              It needn't be a good reason, or one you accept. It has to be a
+              reason: a claim offered in support of the conclusion.
+          - prompt: Which part of this activity did you find hardest? (Not graded.)
+            poll: true
+            shuffle: false
+            options:
+              - text: Telling arguments from explanations
+                why: Go back to the "doubt test" in lecture 1B and try it on the passages you missed.
+              - text: Finding the conclusion
+                why: Ask what the speaker wants you to believe or do. Position in the passage tells you nothing.
+              - text: Deciding which sentences belong on the map
+                why: A sentence belongs if it is the conclusion or a reason for it. Background stays off.
+              - text: Using the mapping tool
+                why: The practice lessons on the course site are ungraded. Try one or two to get used to the tool.
+              - text: None of it was hard

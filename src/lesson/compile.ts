@@ -3,7 +3,7 @@ import { z } from 'zod';
 import { lessonFileSchema, quizClassifySchema, quizQuestionSchema, type AnswerFile, type RelationTypeFile } from './schema';
 import { stableShuffle } from '../model/shuffle';
 import { parsePassage } from './passage';
-import { isBank, QUALITIES, type Answer, type Claim, type Lesson, type Question, type RelationType, type Step } from '../model/types';
+import { isBank, QUALITIES, type Answer, type Claim, type Lesson, type Part, type Question, type RelationType, type Step } from '../model/types';
 
 const relationType = (t: RelationTypeFile): RelationType =>
   t === 'support' ? 'support' : t === 'explanation' || t === 'explains' ? 'explanation' : 'objection';
@@ -32,16 +32,41 @@ export function compileLesson(yamlSource: string, fileName = 'lesson'): Lesson {
     throw new Error(`${fileName}: ${msg}`);
   };
 
-  let passageClaims = 0;
-  for (const b of file.bank ?? []) {
-    if ((b.step ?? 1) > file.steps.length) fail(`bank claim "${b.id}" is offered at step ${b.step}, but there are only ${file.steps.length} steps`);
+  // A lesson is one or more parts. A file with top-level `steps` is one part, with its settings at the top level.
+  if (file.parts && file.steps) fail('give either `steps` or `parts`, not both');
+  if (!file.parts && !file.steps) fail('a lesson needs `steps` (or `parts`, for several passages)');
+  if (file.parts) {
+    for (const field of ['kind', 'claimMode', 'rewording', 'bank'] as const) {
+      if (file[field] !== undefined) fail(`\`${field}\` belongs on each part when a lesson has \`parts\`; remove it from the top level`);
+    }
   }
+  const partFiles = file.parts ?? [{ title: undefined, kind: file.kind, claimMode: file.claimMode, rewording: file.rewording, bank: file.bank, steps: file.steps! }];
+  const parts: Part[] = [];
+  const flat: { stepFile: (typeof partFiles)[number]['steps'][number]; part: number }[] = [];
+  const bankAt: { id: string; text: string; at: number }[] = [];
+  partFiles.forEach((pf, part) => {
+    const start = flat.length;
+    pf.steps.forEach((stepFile) => flat.push({ stepFile, part }));
+    parts.push({ title: pf.title, kind: pf.kind ?? 'argument', claimMode: pf.claimMode ?? 'marked', rewording: pf.rewording ?? 'free', start, end: flat.length });
+    for (const b of pf.bank ?? []) {
+      if ((b.step ?? 1) > pf.steps.length) {
+        fail(`bank claim "${b.id}" is offered at step ${b.step}, but there are only ${pf.steps.length} steps${file.parts ? ` in part ${part + 1}` : ''}`);
+      }
+      bankAt.push({ id: b.id, text: b.text, at: start + (b.step ?? 1) - 1 });
+    }
+  });
+  const partOfStep = (i: number) => flat[i].part;
+  /** Which part each claim belongs to: answers, hints and mistakes may only use their own part's claims. */
+  const claimPart: Record<string, number> = {};
 
-  file.steps.forEach((stepFile, segment) => {
+  let passageClaims = 0;
+  flat.forEach(({ stepFile, part }, segment) => {
+    if (segment === parts[part].start) passageClaims = 0; // claim numbers restart in each part
     const passage = parsePassage(stepFile.passage);
     for (const c of passage.claims) {
       if (claims[c.id]) fail(`claim "${c.id}" is marked more than once`);
       if (!c.text.trim()) fail(`claim "${c.id}" is empty`);
+      claimPart[c.id] = part;
       const choices = file.wordingChoices?.[c.id];
       claims[c.id] = {
         id: c.id,
@@ -52,8 +77,9 @@ export function compileLesson(yamlSource: string, fileName = 'lesson'): Lesson {
         wordingChoices: choices && [{ text: choices.best }, ...choices.others],
       };
     }
-    for (const b of (file.bank ?? []).filter((b) => (b.step ?? 1) - 1 === segment)) {
+    for (const b of bankAt.filter((b) => b.at === segment)) {
       if (claims[b.id]) fail(`claim "${b.id}" is defined more than once`);
+      claimPart[b.id] = part;
       claims[b.id] = {
         id: b.id,
         number: 0,
@@ -66,7 +92,7 @@ export function compileLesson(yamlSource: string, fileName = 'lesson'): Lesson {
 
     const toAnswer = (a: AnswerFile, label: string): Answer => {
       const check = (id: string) => {
-        if (!claims[id]) fail(`step ${segment + 1} ${label} refers to "${id}", which is not marked in this or an earlier step`);
+        if (!claims[id] || claimPart[id] !== part) fail(`step ${segment + 1} ${label} refers to "${id}", which is not marked in this or an earlier step${file.parts ? ' of this part' : ''}`);
       };
       check(a.conclusion);
       const relations = a.relations.map((r) => ({
@@ -109,11 +135,11 @@ export function compileLesson(yamlSource: string, fileName = 'lesson'): Lesson {
     });
     for (const m of stepFile.mistakes ?? []) {
       for (const id of [...m.relation.from, m.relation.to]) {
-        if (!claims[id]) fail(`step ${segment + 1} mistakes refer to "${id}", which is not a claim in this or an earlier step`);
+        if (!claims[id] || claimPart[id] !== part) fail(`step ${segment + 1} mistakes refer to "${id}", which is not a claim in this or an earlier step${file.parts ? ' of this part' : ''}`);
       }
     }
     for (const id of Object.keys(stepFile.conclusionHints ?? {})) {
-      if (!claims[id]) fail(`step ${segment + 1} conclusionHints has "${id}", which is not a claim in this or an earlier step`);
+      if (!claims[id] || claimPart[id] !== part) fail(`step ${segment + 1} conclusionHints has "${id}", which is not a claim in this or an earlier step${file.parts ? ' of this part' : ''}`);
     }
     const questions = quiz ? compileQuestions(stepFile.questions!, `step ${segment + 1}`, `${file.id}:${segment}`, fail) : [];
     steps.push({
@@ -138,12 +164,14 @@ export function compileLesson(yamlSource: string, fileName = 'lesson'): Lesson {
   // Conclusion steps grade against the next structure step; reword and evaluate steps against the previous one.
   steps.forEach((step, i) => {
     if (step.task === 'structure' || step.task === 'quiz') return;
+    // (Within the step's own part: each part has its own map.)
+    const { start, end } = parts[partOfStep(i)];
     const source =
       step.task === 'conclusion'
-        ? steps.slice(i + 1).find((s) => s.task === 'structure')
-        : steps.slice(0, i).reverse().find((s) => s.task === 'structure');
+        ? steps.slice(i + 1, end).find((s) => s.task === 'structure')
+        : steps.slice(start, i).reverse().find((s) => s.task === 'structure');
     if (!source) {
-      fail(`step ${i + 1} is a ${step.task} step but has no structure step ${step.task === 'conclusion' ? 'after' : 'before'} it`);
+      fail(`step ${i + 1} is a ${step.task} step but has no structure step ${step.task === 'conclusion' ? 'after' : 'before'} it${file.parts ? ' in its part' : ''}`);
     }
     step.answers = source!.answers;
   });
@@ -156,11 +184,11 @@ export function compileLesson(yamlSource: string, fileName = 'lesson'): Lesson {
     }
   });
   // Explanation lessons use only "explains" links; argument lessons never do.
-  const explanation = file.kind === 'explanation';
   steps.forEach((step, i) => {
+    const explanation = parts[partOfStep(i)].kind === 'explanation';
     for (const r of [...step.answers.flatMap((a) => a.relations), ...step.mistakes.map((m) => m.relation)]) {
       if (explanation && r.type !== 'explanation') fail(`step ${i + 1}: explanation lessons use \`type: explains\` links, not ${r.type}`);
-      if (!explanation && r.type === 'explanation') fail(`step ${i + 1}: \`explains\` links need \`kind: explanation\` on the lesson`);
+      if (!explanation && r.type === 'explanation') fail(`step ${i + 1}: \`explains\` links need \`kind: explanation\` on the lesson${file.parts ? ' part' : ''}`);
     }
     if (explanation && step.task === 'evaluate') fail(`step ${i + 1}: evaluate steps (deductive/inductive) apply to arguments, not explanations`);
   });
@@ -178,9 +206,11 @@ export function compileLesson(yamlSource: string, fileName = 'lesson'): Lesson {
       }
     }
   });
-  if (file.rewording === 'none' && steps.some((s) => s.task === 'reword')) {
-    fail('a reword step needs `rewording: free` or `rewording: choose`');
-  }
+  steps.forEach((step, i) => {
+    if (step.task === 'reword' && parts[partOfStep(i)].rewording === 'none') {
+      fail(`${file.parts ? `step ${i + 1}: ` : ''}a reword step needs \`rewording: free\` or \`rewording: choose\`${file.parts ? ' on its part' : ''}`);
+    }
+  });
 
   for (const [field, ids] of [
     ['modelWording', Object.keys(file.modelWording ?? {})],
@@ -215,8 +245,11 @@ export function compileLesson(yamlSource: string, fileName = 'lesson'): Lesson {
       }
     }
   });
-  if (file.wordingChoices && file.rewording !== 'choose') {
+  if (file.wordingChoices && !parts.some((p) => p.rewording === 'choose')) {
     fail('wordingChoices are only used with `rewording: choose`');
+  }
+  for (const id of Object.keys(file.wordingChoices ?? {})) {
+    if (claims[id] && parts[claimPart[id]].rewording !== 'choose') fail(`wordingChoices has "${id}", but its part does not use \`rewording: choose\``);
   }
   // A wording choice must differ from the passage wording ("As written" earns nothing) and from the other choices.
   for (const [id, choices] of Object.entries(file.wordingChoices ?? {})) {
@@ -229,9 +262,7 @@ export function compileLesson(yamlSource: string, fileName = 'lesson'): Lesson {
     id: file.id,
     title: file.title,
     description: file.description?.trim(),
-    claimMode: file.claimMode,
-    kind: file.kind,
-    rewording: file.rewording,
+    parts,
     claims,
     equivalent,
     steps,

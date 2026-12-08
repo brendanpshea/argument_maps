@@ -1,9 +1,10 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
-import { isBank, type Claim, type Lesson, type Span } from '../model/types';
+import { isBank, type Claim, type Lesson, type Part, type Span } from '../model/types';
 
 interface Props {
   lesson: Lesson;
-  /** Show passage segments 0..stepIndex. */
+  /** The part being played: its passage segments (its first step to `stepIndex`) are shown, and no others. */
+  part: Part;
   stepIndex: number;
   /** Spans already on the student's map (highlighted in the text). */
   usedSpans: Span[];
@@ -21,7 +22,7 @@ function textOffset(root: HTMLElement, node: Node, offset: number) {
   return range.toString().length;
 }
 
-function MarkedSegment({ lesson, segment, usedSpans, readOnly, onAddClaim }: Omit<Props, 'stepIndex'> & { segment: number }) {
+function MarkedSegment({ lesson, segment, usedSpans, readOnly, onAddClaim }: Omit<Props, 'stepIndex' | 'part'> & { segment: number }) {
   const text = lesson.steps[segment].passage;
   const claims = Object.values(lesson.claims)
     .flatMap((c) => (isBank(c.source) || c.source.segment !== segment ? [] : [{ ...c, span: c.source }]))
@@ -57,7 +58,7 @@ function MarkedSegment({ lesson, segment, usedSpans, readOnly, onAddClaim }: Omi
   return <div className="passage-text">{parts}</div>;
 }
 
-function HighlightSegment({ lesson, segment, usedSpans, readOnly, addLabel, onAddClaim }: Omit<Props, 'stepIndex'> & { segment: number }) {
+function HighlightSegment({ lesson, segment, usedSpans, readOnly, addLabel, onAddClaim }: Omit<Props, 'stepIndex' | 'part'> & { segment: number }) {
   const text = lesson.steps[segment].passage;
   const ref = useRef<HTMLDivElement>(null);
   const [pending, setPending] = useState<Span | null>(null);
@@ -174,16 +175,17 @@ function HighlightSegment({ lesson, segment, usedSpans, readOnly, addLabel, onAd
 }
 
 export function Passage(props: Props) {
-  const Segment = props.lesson.claimMode === 'marked' ? MarkedSegment : HighlightSegment;
+  const Segment = props.part.claimMode === 'marked' ? MarkedSegment : HighlightSegment;
   return (
     <section className="passage" aria-labelledby="passage-heading">
       <h2 id="passage-heading" className="visually-hidden">
         Passage
       </h2>
-      {props.lesson.steps.slice(0, props.stepIndex + 1).map((step, i) => {
+      {props.lesson.steps.slice(props.part.start, props.stepIndex + 1).map((step, k) => {
+        const i = props.part.start + k;
         // Steps without new text (e.g. reword steps) add nothing to the passage.
         if (!step.passage) return null;
-        const isNew = i === props.stepIndex && props.lesson.steps.slice(0, i).some((s) => s.passage);
+        const isNew = i === props.stepIndex && props.lesson.steps.slice(props.part.start, i).some((s) => s.passage);
         return (
           <div key={i} className={`passage-segment${isNew ? ' is-new' : ''}`}>
             {isNew && <h3 className="new-tag">New in this step</h3>}

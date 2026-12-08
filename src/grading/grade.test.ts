@@ -5,7 +5,7 @@ import { compileLesson } from '../lesson/compile';
 import { parsePassage } from '../lesson/passage';
 import { mapFromAnswer } from '../model/layout';
 import { asAnswer, expandVariants } from '../lesson/variants';
-import { isBank, type ArgumentMap, type Claim, type Evaluation, type Lesson, type MapNode, type Span } from '../model/types';
+import { isBank, partOf, type ArgumentMap, type Claim, type Evaluation, type Lesson, type MapNode, type Span } from '../model/types';
 import { gradeStep, withKeyEvaluations } from './grade';
 
 const lessonsDir = join(__dirname, '../../lessons');
@@ -51,7 +51,8 @@ describe('lesson files', () => {
       // A quiz step in between passes the map through unchanged, so compare with the last step that has a map.
       let i = k - 1;
       while (i >= 0 && lesson.steps[i].task === 'quiz') i--;
-      if (i < 0) continue;
+      // Each part has its own map: nothing carries across a part boundary.
+      if (i < partOf(lesson, k).start) continue;
       const isNew = (id: string) => {
         const c = lesson.claims[id];
         return isBank(c.source) ? c.bankStep! > i : c.source.segment > i;
@@ -84,7 +85,7 @@ describe('feedback never reveals the answer', () => {
         const claim = lesson.claims[removed.id.slice(2)];
         const map = { ...model, nodes: model.nodes.filter((n) => n !== removed), conclusion: model.conclusion === removed.id ? undefined : model.conclusion };
         const messages = gradeStep(lesson, i, map).items.map((m) => m.message).join('\n');
-        if (lesson.claimMode === 'marked' && claim.number) expect(messages).not.toContain(`(${claim.number})`);
+        if (partOf(lesson, i).claimMode === 'marked' && claim.number) expect(messages).not.toContain(`(${claim.number})`);
         expect(messages).not.toContain(claim.passageText.slice(0, 30));
         expect(messages).not.toContain(claim.modelText.slice(0, 30));
       }
@@ -637,7 +638,7 @@ describe('explanation lessons', () => {
   const leaves = load('autumn-leaves.yaml');
 
   it('compiles with explains links and an explanandum', () => {
-    expect(leaves.kind).toBe('explanation');
+    expect(leaves.parts[0].kind).toBe('explanation');
     expect(leaves.steps[1].answers[0].conclusion).toBe('e');
     expect(leaves.steps[1].answers[0].relations.every((r) => r.type === 'explanation')).toBe(true);
   });

@@ -47,6 +47,10 @@ the browser, with no server.
    goes on the map, and that's where objections usually land.
 9. **Explanations** work the same way: students find the explanandum (what
    is being explained) and map what explains it with "explains" links.
+10. A lesson can be made of several **parts**: separate passages, each with
+    its own map, and its own settings (argument or explanation, numbered or
+    highlighted claims), plus quiz steps with ordinary questions. The whole
+    lesson is still one activity with one score (and one SCORM package).
 
 Students can also use an **outline view** to do everything with the keyboard
 (**Outline mode** makes it the main view, in place of the drag-and-drop map),

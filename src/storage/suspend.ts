@@ -1,5 +1,5 @@
 import { autoLayout } from '../model/layout';
-import { isBank, type ArgumentMap, type ClaimSource, type Evaluation, type Lesson, type MapNode, type MapRelation, type QuizState, type RelationType } from '../model/types';
+import { emptyMap, isBank, partOf, type ArgumentMap, type ClaimSource, type Evaluation, type Lesson, type MapNode, type MapRelation, type QuizState, type RelationType } from '../model/types';
 import { isQuizEmpty } from '../grading/quiz';
 import { validProgress, type LessonProgress } from './progress';
 
@@ -23,7 +23,8 @@ import { validProgress, type LessonProgress } from './progress';
  * - positions: flat integers, x then y for each node
  *
  * Node and relation ids are replaced by their indexes. If the result is too long the encoder
- * drops positions (the map is laid out afresh on load), and then keeps only the current step's map.
+ * drops positions (the map is laid out afresh on load), and then keeps only the current step's map
+ * (which is read back for the steps of the current part; earlier parts' maps are lost).
  */
 
 export const SUSPEND_LIMIT = 4096;
@@ -51,13 +52,15 @@ const evalFrom = (code: number): Evaluation | undefined => {
 };
 
 /**
- * Changes whenever the lesson's list of claims does, or the number of questions or options in
- * any quiz step (FNV-1a over the claim ids in order, then over the quiz shape if there is one).
+ * Changes whenever the lesson's list of claims does, the number of questions or options in any quiz
+ * step, or where its parts start (FNV-1a over the claim ids in order, then the quiz shape, then the parts).
  */
 export function lessonKey(lesson: Lesson): number {
   let h = 0x811c9dc5;
   const quizShape = lesson.steps.flatMap((s, i) => (s.task === 'quiz' ? [`#${i}:${s.questions.map((q) => q.options.length).join(',')}`] : []));
-  for (const ch of [Object.keys(lesson.claims).join('|'), ...quizShape].join('')) {
+  // Where each part starts (only for lessons with several parts, so single-part lessons keep their key).
+  const partShape = lesson.parts.length > 1 ? [`@${lesson.parts.map((p) => p.start).join(',')}`] : [];
+  for (const ch of [Object.keys(lesson.claims).join('|'), ...quizShape, ...partShape].join('')) {
     h ^= ch.charCodeAt(0);
     h = Math.imul(h, 0x01000193);
   }
@@ -181,7 +184,10 @@ export function decodeProgress(lesson: Lesson, data: string): LessonProgress | n
     const maps: ArgumentMap[] = [];
     if (flags & CURRENT_MAP_ONLY) {
       const only = decodeMap(lesson, rawMaps[0], withPositions);
-      for (let i = 0; i <= stepIndex; i++) maps.push(structuredClone(only));
+      // The one map kept is the current step's, so it stands in only for the steps of the current part
+      // (the same map, as the player carries it forward); earlier parts have their own maps, now lost.
+      const start = partOf(lesson, stepIndex).start;
+      for (let i = 0; i <= stepIndex; i++) maps.push(i >= start ? structuredClone(only) : emptyMap());
     } else {
       for (const raw of rawMaps) maps.push(raw === 1 ? structuredClone(maps[maps.length - 1]) : decodeMap(lesson, raw, withPositions));
     }

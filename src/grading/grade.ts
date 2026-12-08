@@ -1,5 +1,5 @@
 import { vocab } from '../model/vocab';
-import { isBank, type Answer, type ArgumentMap, type ClaimSource, type EvaluationKey, type Lesson, type MapRelation, type Span, type Step } from '../model/types';
+import { isBank, type Answer, type ArgumentMap, type ClaimSource, type EvaluationKey, type Lesson, type MapRelation, type Part, type Span, type Step, partOf } from '../model/types';
 
 export type ItemStatus = 'correct' | 'partial' | 'wrong' | 'missing' | 'note';
 
@@ -120,13 +120,13 @@ function requiredClaims(answer: ReturnType<typeof canonicalAnswer>) {
 }
 
 /** Helpers for finding a claim's node and naming it in feedback. */
-function namer(lesson: Lesson, map: ArgumentMap, mapping: Record<string, string>) {
+function namer(lesson: Lesson, part: Part, map: ArgumentMap, mapping: Record<string, string>) {
   const canon = (id: string) => canonical(lesson, id);
   const nodeFor = (claimId: string) => map.nodes.find((n) => mapping[n.id] && canon(mapping[n.id]) === claimId);
   const name = (claimId: string) => {
     const node = nodeFor(claimId);
     const claim = lesson.claims[node ? mapping[node.id] : claimId];
-    if (lesson.claimMode === 'marked' && !isBank(claim.source)) return `(${claim.number})`;
+    if (part.claimMode === 'marked' && !isBank(claim.source)) return `(${claim.number})`;
     return `“${truncate(node?.text ?? claim.modelText)}”`;
   };
   const nodeName = (nodeId: string) => {
@@ -137,8 +137,8 @@ function namer(lesson: Lesson, map: ArgumentMap, mapping: Record<string, string>
   return { canon, nodeFor, name, nodeName };
 }
 
-/** Wording is scored in reword steps if the lesson has any; otherwise alongside the structure. */
-export const hasRewordStep = (lesson: Lesson) => lesson.steps.some((s) => s.task === 'reword');
+/** Wording is scored in reword steps if the part has any; otherwise alongside the structure. */
+export const hasRewordStep = (lesson: Lesson, part: Part) => lesson.steps.slice(part.start, part.end).some((s) => s.task === 'reword');
 
 /** For each link in the map that this (evaluate) step asks about, its expected evaluation. */
 export function evaluationKeys(lesson: Lesson, step: Step, map: ArgumentMap): Map<string, EvaluationKey> {
@@ -167,8 +167,8 @@ export function withKeyEvaluations(lesson: Lesson, step: Step, map: ArgumentMap)
   };
 }
 
-function wordingItems(lesson: Lesson, map: ArgumentMap, mapping: Record<string, string>, claimIds: string[]): GradeItem[] {
-  const { nodeFor, name } = namer(lesson, map, mapping);
+function wordingItems(lesson: Lesson, part: Part, map: ArgumentMap, mapping: Record<string, string>, claimIds: string[]): GradeItem[] {
+  const { nodeFor, name } = namer(lesson, part, map, mapping);
   const items: GradeItem[] = [];
   for (const id of claimIds) {
     const node = nodeFor(id);
@@ -194,23 +194,23 @@ const total = (items: GradeItem[], mapping: Record<string, string>): GradeResult
 });
 
 /** A reword step: the map is fixed, so only wording counts. */
-function gradeWording(lesson: Lesson, map: ArgumentMap, raw: Answer): GradeResult {
+function gradeWording(lesson: Lesson, part: Part, map: ArgumentMap, raw: Answer): GradeResult {
   const { mapping } = matchNodes(lesson, map);
-  if (lesson.rewording === 'free') {
+  if (part.rewording === 'free') {
     // Free wording can't be scored; checking reveals the model wording to compare against.
     return total([{ status: 'correct', earned: 1, possible: 1, message: 'Compare your wording with the model wording below.' }], mapping);
   }
-  const items = wordingItems(lesson, map, mapping, requiredClaims(canonicalAnswer(lesson, raw)));
+  const items = wordingItems(lesson, part, map, mapping, requiredClaims(canonicalAnswer(lesson, raw)));
   if (!items.length) items.push({ status: 'correct', earned: 1, possible: 1, message: 'No claims to reword here.' });
   return total(items, mapping);
 }
 
 /** A conclusion step: did the student pick the main conclusion? Wrong picks get a hint based on the claim's role. */
-function gradeConclusion(lesson: Lesson, step: Step, map: ArgumentMap): GradeResult {
+function gradeConclusion(lesson: Lesson, part: Part, step: Step, map: ArgumentMap): GradeResult {
   const { mapping } = matchNodes(lesson, map);
-  const { canon, nodeName } = namer(lesson, map, mapping);
+  const { canon, nodeName } = namer(lesson, part, map, mapping);
   const one = (status: ItemStatus, earned: number, message: string) => total([{ status, earned, possible: 1, message }], mapping);
-  const V = vocab(lesson.kind);
+  const V = vocab(part.kind);
   if (!map.conclusion) return one('missing', 0, `Pick the claim you think is the ${V.conclusion}${V.conclusionGloss}.`);
   const claimId = mapping[map.conclusion];
   if (!claimId) return one('wrong', 0, `${nodeName(map.conclusion)} doesn't match a claim in the passage. Select the whole claim.`);
@@ -243,9 +243,9 @@ function gradeConclusion(lesson: Lesson, step: Step, map: ArgumentMap): GradeRes
 }
 
 /** An evaluate step: is each evaluated support link classified (and judged) correctly? */
-function gradeEvaluation(lesson: Lesson, step: Step, map: ArgumentMap): GradeResult {
+function gradeEvaluation(lesson: Lesson, part: Part, step: Step, map: ArgumentMap): GradeResult {
   const { mapping } = matchNodes(lesson, map);
-  const { nodeName } = namer(lesson, map, mapping);
+  const { nodeName } = namer(lesson, part, map, mapping);
   const items: GradeItem[] = [];
   const keys = evaluationKeys(lesson, step, map);
   for (const key of step.evaluations) {
@@ -290,11 +290,11 @@ function gradeEvaluation(lesson: Lesson, step: Step, map: ArgumentMap): GradeRes
   return total(items, mapping);
 }
 
-function gradeAgainst(lesson: Lesson, step: Step, map: ArgumentMap, rawAnswer: Answer): GradeResult {
+function gradeAgainst(lesson: Lesson, part: Part, step: Step, map: ArgumentMap, rawAnswer: Answer): GradeResult {
   const { mapping, duplicates } = matchNodes(lesson, map);
-  const { canon, nodeFor, name, nodeName } = namer(lesson, map, mapping);
+  const { canon, nodeFor, name, nodeName } = namer(lesson, part, map, mapping);
   const answer = canonicalAnswer(lesson, rawAnswer);
-  const V = vocab(lesson.kind);
+  const V = vocab(part.kind);
   const verb = (r: { type: string; from: string[] }) => {
     const s = r.from.length > 1 ? '' : 's';
     return r.type === 'support' ? `support${s}` : r.type === 'explanation' ? `explain${s}` : `object${s} to`;
@@ -331,7 +331,7 @@ function gradeAgainst(lesson: Lesson, step: Step, map: ArgumentMap, rawAnswer: A
   }
   if (missingPassage.length) {
     const message =
-      lesson.claimMode === 'marked'
+      part.claimMode === 'marked'
         ? `Your map is missing ${claims(missingPassage.length)} from the passage. ${V.findClaims}`
         : `Your map is missing ${claims(missingPassage.length)} from the passage.`;
     items.push({ status: 'missing', earned: 0, possible: POINTS.claim * missingPassage.length, message });
@@ -346,7 +346,7 @@ function gradeAgainst(lesson: Lesson, step: Step, map: ArgumentMap, rawAnswer: A
   }
 
   // Wording (only when students choose from the author's wordings, and the lesson has no reword step)
-  if (lesson.rewording === 'choose' && !hasRewordStep(lesson)) items.push(...wordingItems(lesson, map, mapping, answerClaims));
+  if (part.rewording === 'choose' && !hasRewordStep(lesson, part)) items.push(...wordingItems(lesson, part, map, mapping, answerClaims));
 
   // Relations
   const student = map.relations.map((r) => ({
@@ -506,9 +506,10 @@ export function gradeStep(lesson: Lesson, stepIndex: number, map: ArgumentMap): 
   const step = lesson.steps[stepIndex];
   // Quiz steps have no map; they are graded by quiz.ts.
   if (step.task === 'quiz') return { earned: 0, possible: 0, items: [], mapping: {} };
-  if (step.task === 'conclusion') return gradeConclusion(lesson, step, map);
-  if (step.task === 'evaluate') return gradeEvaluation(lesson, step, map);
-  const grade = step.task === 'reword' ? (a: Answer) => gradeWording(lesson, map, a) : (a: Answer) => gradeAgainst(lesson, step, map, a);
+  const part = partOf(lesson, stepIndex);
+  if (step.task === 'conclusion') return gradeConclusion(lesson, part, step, map);
+  if (step.task === 'evaluate') return gradeEvaluation(lesson, part, step, map);
+  const grade = step.task === 'reword' ? (a: Answer) => gradeWording(lesson, part, map, a) : (a: Answer) => gradeAgainst(lesson, part, step, map, a);
   const fraction = (r: GradeResult) => (r.possible ? r.earned / r.possible : 0);
   return step.answers.map(grade).reduce((best, r) => (fraction(r) > fraction(best) ? r : best));
 }

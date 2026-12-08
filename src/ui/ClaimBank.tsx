@@ -1,4 +1,4 @@
-import { isBank, type Claim, type Lesson } from '../model/types';
+import { isBank, partOf, type Claim, type Lesson } from '../model/types';
 import { stableShuffle } from '../model/shuffle';
 
 interface Props {
@@ -12,7 +12,7 @@ interface Props {
 
 /** Claims that are not in the passage: unstated premises the argument needs, plus decoys. */
 export function ClaimBank({ lesson, stepIndex, used, readOnly, onAdd }: Props) {
-  const available = Object.values(lesson.claims).filter((c) => isBank(c.source) && (c.bankStep ?? 0) <= stepIndex);
+  const available = Object.values(lesson.claims).filter((c) => isBank(c.source) && (c.bankStep ?? 0) <= stepIndex && partOf(lesson, c.bankStep ?? 0) === partOf(lesson, stepIndex));
   if (!available.length) return null;
   const claims = stableShuffle(available, (c) => c.id, lesson.id);
   return (

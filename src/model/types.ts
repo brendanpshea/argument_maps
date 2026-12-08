@@ -152,13 +152,28 @@ export interface Step {
   questions: Question[];
 }
 
+/**
+ * A run of consecutive steps with their own passage, map, kind, claim mode and rewording. Within a part
+ * the passage and map accumulate from its first step; a new part starts from nothing. A lesson with
+ * no `parts` in its file is one part.
+ */
+export interface Part {
+  title?: string;
+  kind: LessonKind;
+  claimMode: 'marked' | 'highlight';
+  rewording: RewordingMode;
+  /** Index of the part's first step in `lesson.steps`. */
+  start: number;
+  /** Index just past the part's last step (exclusive). */
+  end: number;
+}
+
 export interface Lesson {
   id: string;
   title: string;
   description?: string;
-  kind: LessonKind;
-  claimMode: 'marked' | 'highlight';
-  rewording: RewordingMode;
+  /** Always at least one; they cover every step in order. Kind, claim mode and rewording belong to parts, not the lesson. */
+  parts: Part[];
   claims: Record<string, Claim>;
   /** Claim id -> representative of its `equivalent` set (only claims in a set appear). */
   equivalent: Record<string, string>;
@@ -193,5 +208,12 @@ export interface ArgumentMap {
   /** Node id the student marked as the main conclusion. */
   conclusion?: string;
 }
+
+/** Index into `lesson.parts` of the part a step belongs to. */
+export const partIndexOf = (lesson: Pick<Lesson, 'parts'>, stepIndex: number): number =>
+  Math.max(0, lesson.parts.findIndex((p) => stepIndex >= p.start && stepIndex < p.end));
+
+/** The part a step belongs to. */
+export const partOf = (lesson: Pick<Lesson, 'parts'>, stepIndex: number): Part => lesson.parts[partIndexOf(lesson, stepIndex)];
 
 export const emptyMap = (): ArgumentMap => ({ nodes: [], relations: [] });

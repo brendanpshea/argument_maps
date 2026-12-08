@@ -310,7 +310,64 @@ a quiz step is worth the same as any other in the lesson score.
 only where the mistake is tempting; a short, plain `hint` on the question is
 usually enough. In author mode, **Show model answer** marks the correct options.
 
-See `argument-or-not.yaml` for an example.
+See `u01-arguments-and-explanations.yaml` for an example.
+
+## Parts: several passages in one lesson
+
+A lesson can hold several separate passages, each with its own map, for example
+a warm-up quiz, an argument, an explanation, and a transfer passage. The lesson
+is still one activity: one list of steps, one score, one SCORM package. Instead
+of top-level `steps`, give `parts`:
+
+```yaml
+id: my-activity
+title: My activity
+equivalent: [...]          # these stay at the top level, keyed by claim id
+wordingChoices: {...}
+modelWording: {...}
+
+parts:
+  - title: Warm-up         # optional; shown to students
+    steps:
+      - task: quiz
+        ...
+  - title: A four-day school week
+    kind: argument         # per part; defaults as for a lesson
+    claimMode: marked
+    rewording: none
+    bank: [...]            # per part; `step` counts from 1 within the part
+    steps:
+      - task: conclusion
+        ...
+      - answer: ...
+```
+
+- A lesson has either top-level `steps` (a one-part lesson, exactly as described
+  above) or `parts`. With `parts`, the top-level `kind`, `claimMode`,
+  `rewording`, `bank` and `steps` are errors: they belong on each part.
+- `kind`, `claimMode`, `rewording` and `bank` apply to the part they are in.
+  `wordingChoices` and `modelWording` stay at the top level, but a claim's
+  wording choices only work if its part uses `rewording: choose`. Claim ids are
+  unique across the whole lesson, and an answer, hint or mistake can only use
+  claims from its own part. Claim numbers start again at (1) in each part.
+- Within a part everything works as in a one-part lesson: the passage grows from
+  the part's first step, the map starts empty at the part's first step and
+  carries forward from step to step, and conclusion, reword and evaluate steps
+  find their structure step within the part (skipping quiz steps). The check that
+  every map accepted at one step is still accepted at the next runs inside each
+  part. Nothing carries across a part boundary. Explanation rules apply per
+  part: an explanation part has no evaluate steps and uses only `explains`
+  links, and an argument part never does.
+- Students see only the current part's passage. The step bar groups steps under
+  their part's title, and the side panel says "Part 2 of 4" with the part's
+  title. Going back to an earlier part shows that part's passage and map as the
+  student left them.
+- Step numbers (in the player, in error messages, and in `argmap lesson=<id>
+  step=N` diagrams in decks) count steps across the whole lesson. Without
+  `step`, a deck diagram shows the last map step of the lesson.
+- Scoring is unchanged: every step is worth the same, whichever part it is in.
+
+See `u01-arguments-and-explanations.yaml` for a lesson with four parts.
 
 ## Multi-step lessons
 

@@ -5,7 +5,7 @@ import { withKeyEvaluations } from '../grading/grade';
 import { compileLesson } from '../lesson/compile';
 import { autoLayout, mapFromAnswer } from '../model/layout';
 import { emptyQuizState } from '../grading/quiz';
-import { emptyMap, type ArgumentMap, type Lesson, type QuizState, type StepTask } from '../model/types';
+import { emptyMap, partOf, type ArgumentMap, type Lesson, type QuizState, type StepTask } from '../model/types';
 import { validProgress, type LessonProgress } from './progress';
 import { createScormStore, findApi, formatSessionTime, type ScormApi } from './scorm';
 import { DECAYING_TASKS, lessonScore, MISS_FACTOR, stepCredit } from './score';
@@ -33,7 +33,8 @@ function modelProgress(lesson: Lesson): LessonProgress {
   // A quiz step carries the map through unchanged.
   const maps: ArgumentMap[] = [];
   lesson.steps.forEach((step, i) => {
-    if (step.task === 'quiz') return maps.push(structuredClone(maps[i - 1] ?? emptyMap()));
+    // (A part starts from an empty map.)
+    if (step.task === 'quiz') return maps.push(i === partOf(lesson, i).start ? emptyMap() : structuredClone(maps[i - 1] ?? emptyMap()));
     const model = mapFromAnswer(lesson, step.answers[0]);
     maps.push(step.task === 'evaluate' ? withKeyEvaluations(lesson, step, model) : model);
   });

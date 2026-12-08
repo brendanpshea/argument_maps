@@ -317,6 +317,17 @@ button[aria-disabled='true'] { opacity: 0.55; }
 button.is-disabled { opacity: 0.55; }
 h3.new-tag { margin: 0; }
 
+/* Parts: groups in the step navigation, and where the player is */
+.steps-part { display: flex; flex-direction: column; gap: 0.2rem; padding-left: 0.5rem; border-left: 3px solid var(--border); }
+.steps-part.is-current { border-left-color: var(--accent); }
+.steps-part-title { font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); }
+.steps-part.is-current .steps-part-title { color: var(--accent); }
+.steps-part-buttons { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.part-context { margin: 0; font-size: 0.85rem; color: var(--muted); }
+.part-tag { font-weight: 600; text-transform: uppercase; letter-spacing: 0.03em; font-size: 0.75rem; color: var(--accent); }
+.part-context strong { color: var(--text); }
+@media (max-width: 600px) { .steps { width: 100%; } .steps-part { width: 100%; box-sizing: border-box; } }
+
 /* Quiz steps: the questions take the place of the map */
 .quiz-main { overflow-y: auto; padding: 1rem 16px 2rem; display: flex; flex-direction: column; gap: 1rem; background: var(--bg); }
 .quiz-main > * { width: 100%; max-width: 46rem; margin-left: auto; margin-right: auto; box-sizing: border-box; }

@@ -29,8 +29,9 @@ export function LessonList({ lessons, store, notFound }: Props) {
                 {lesson.description && <p>{lesson.description}</p>}
                 <span className="meta">
                   {lesson.steps.length} {lesson.steps.length === 1 ? 'step' : 'steps'}
-                  {lesson.kind === 'explanation' && ' · explanation'}
-                  {lesson.claimMode === 'highlight' ? ' · find the claims yourself' : ' · numbered claims'}
+                  {lesson.parts.length > 1 && ` · ${lesson.parts.length} parts`}
+                  {lesson.parts.every((p) => p.kind === 'explanation') && ' · explanation'}
+                  {lesson.parts.every((p) => p.claimMode === 'highlight') ? ' · find the claims yourself' : lesson.parts.some((p) => p.claimMode === 'highlight') ? '' : ' · numbered claims'}
                   {progress && ` · ${progress.completed ? 'completed' : `${done} of ${lesson.steps.length} checked`}`}
                 </span>
               </a>

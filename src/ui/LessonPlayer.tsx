@@ -5,7 +5,7 @@ import { canCheckQuiz, checkQuiz, isQuizEmpty, normalizeQuiz, pickOption, quizFr
 import { mapFromAnswer } from '../model/layout';
 import * as ops from '../model/ops';
 import { stableShuffle } from '../model/shuffle';
-import { emptyMap, isBank, type ArgumentMap, type ClaimSource, type Lesson, type LessonKind, type Span } from '../model/types';
+import { emptyMap, isBank, partIndexOf, type ArgumentMap, type ClaimSource, type Lesson, type LessonKind, type Span } from '../model/types';
 import { vocab } from '../model/vocab';
 import { describeChanges } from '../model/describe';
 import { freshProgress, resetKeepingCredit, type LessonProgress, type ProgressStore } from '../storage/progress';
@@ -86,6 +86,8 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
   const step = lesson.steps[stepIndex];
   const map = progress.maps[stepIndex] ?? emptyMap();
   const isLast = stepIndex === lesson.steps.length - 1;
+  const partIndex = partIndexOf(lesson, stepIndex);
+  const part = lesson.parts[partIndex];
   const task = step.task;
   const isQuiz = task === 'quiz';
   const quizState = useMemo(() => normalizeQuiz(step.questions, progress.quiz[stepIndex]), [step, progress.quiz, stepIndex]);
@@ -112,10 +114,10 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
       : (lesson.steps[source.segment]?.passage ?? '').slice(source.start, source.end).trim();
   const editFor = (m: ArgumentMap, nodeId: string): WordingEdit => {
     const node = nodeById(m, nodeId);
-    if (!node || lesson.rewording === 'none' || isBank(node.source)) return { kind: 'none' };
+    if (!node || part.rewording === 'none' || isBank(node.source)) return { kind: 'none' };
     // With a reword step, wording waits until the structure is done; evaluate steps don't change wording.
-    if (m !== modelMap && (task === 'evaluate' || (hasRewordStep(lesson) && task !== 'reword'))) return { kind: 'none' };
-    if (lesson.rewording === 'free') return { kind: 'free' };
+    if (m !== modelMap && (task === 'evaluate' || (hasRewordStep(lesson, part) && task !== 'reword'))) return { kind: 'none' };
+    if (part.rewording === 'free') return { kind: 'free' };
     const claimId = m === modelMap ? nodeId.slice(2) : mapping[nodeId];
     const choices = claimId ? lesson.claims[claimId]?.wordingChoices : undefined;
     if (!choices) return { kind: 'none' };
@@ -125,12 +127,12 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
   const numberFor = (m: ArgumentMap, id: string) => {
     const claimId = m === modelMap ? id.slice(2) : mapping[id];
     const claim = claimId ? lesson.claims[claimId] : undefined;
-    return lesson.claimMode === 'marked' && claim && !isBank(claim.source) ? `(${claim.number})` : undefined;
+    return part.claimMode === 'marked' && claim && !isBank(claim.source) ? `(${claim.number})` : undefined;
   };
   const nameIn = (m: ArgumentMap, mapped: Record<string, string>) => (id: string) => {
     const n = nodeById(m, id);
     const claim = mapped[id] ? lesson.claims[mapped[id]] : undefined;
-    const number = lesson.claimMode === 'marked' && claim && !isBank(claim.source) ? `(${claim.number}) ` : '';
+    const number = part.claimMode === 'marked' && claim && !isBank(claim.source) ? `(${claim.number}) ` : '';
     return `${number}“${n?.text ?? ''}”`;
   };
   const nameFor = nameIn(map, mapping);
@@ -151,13 +153,13 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
       const changes =
         task === 'conclusion' && next.conclusion
           ? [`Your answer: ${nameIn(next, matchNodes(lesson, next).mapping)(next.conclusion)}.`]
-          : describeChanges(map, next, { prev: nameFor, next: nameIn(next, matchNodes(lesson, next).mapping) }, vocab(lesson.kind).conclusion);
+          : describeChanges(map, next, { prev: nameFor, next: nameIn(next, matchNodes(lesson, next).mapping) }, vocab(part.kind).conclusion);
       if (changes.length) announce(changes.slice(0, 4).join(' '));
     }
     setProgress((p) => ({ ...p, maps: p.maps.map((m, i) => (i === p.stepIndex ? next : m)) }));
   };
 
-  const freeReword = task === 'reword' && lesson.rewording === 'free';
+  const freeReword = task === 'reword' && part.rewording === 'free';
   const passed = isQuiz ? quizPassed(quizState) : !!result && result.earned === result.possible && (!freeReword || compared);
   /** Steps unlock one at a time: a student moves on only after getting the current step fully right. */
   const unlocked = (index: number) => authorMode || index < progress.maps.length;
@@ -173,7 +175,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
       return;
     }
     instructions.current?.focus();
-    announce(`Step ${stepIndex + 1} of ${lesson.steps.length}: ${step.title ?? ''}`);
+    announce(`${lesson.parts.length > 1 ? `Part ${partIndex + 1} of ${lesson.parts.length}${part.title ? `, ${part.title}` : ''}. ` : ''}Step ${stepIndex + 1} of ${lesson.steps.length}: ${step.title ?? ''}`);
   }, [stepIndex]);
 
   const goTo = (index: number) => {
@@ -188,7 +190,10 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
       const quiz = [...p.quiz];
       // A newly unlocked step starts from the student's own (correct) map. (Authors can jump
       // ahead; fill any steps skipped on the way so saved progress has no gaps.)
-      for (let i = 0; i <= index; i++) if (!maps[i]) maps[i] = structuredClone(maps[i - 1] ?? maps[p.stepIndex] ?? emptyMap());
+      // The first step of a part starts from an empty map: each part has its own passage and map.
+      for (let i = 0; i <= index; i++) {
+        if (!maps[i]) maps[i] = i === lesson.parts[partIndexOf(lesson, i)].start ? emptyMap() : structuredClone(maps[i - 1] ?? maps[p.stepIndex] ?? emptyMap());
+      }
       while (scores.length <= index) scores.push(null);
       while (misses.length <= index) misses.push(0);
       while (quiz.length <= index) quiz.push(null);
@@ -232,7 +237,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
         : `${r.possible ? Math.round((r.earned / r.possible) * 100) : 0}%: ${r.earned} of ${r.possible} points. ${notes} ${notes === 1 ? 'note' : 'notes'} below.`,
     );
     // A free-rewording step counts once the student confirms the comparison.
-    if (!(task === 'reword' && lesson.rewording === 'free')) recordScore(r.possible ? r.earned / r.possible : 0);
+    if (!(task === 'reword' && part.rewording === 'free')) recordScore(r.possible ? r.earned / r.possible : 0);
   };
 
   const pickAnswer = (question: number, option: number) => {
@@ -304,6 +309,35 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
     }
   };
 
+  /** One button in the step navigation. */
+  const stepButton = (i: number) => {
+    const s = lesson.steps[i];
+    return (
+      <button
+        key={i}
+        aria-current={i === stepIndex ? 'step' : undefined}
+        disabled={!unlocked(i) && !(i === stepIndex + 1 && canAdvance)}
+        title={unlocked(i) || (i === stepIndex + 1 && canAdvance) ? undefined : 'Get the previous step right to unlock this one'}
+        onClick={() => goTo(i)}
+      >
+        {i + 1}. {s.title ?? `Step ${i + 1}`}
+        {progress.scores[i] === 1 ? (
+          <span className="step-score">
+            <span aria-hidden="true">✓</span>
+            <span className="visually-hidden"> (correct)</span>
+          </span>
+        ) : (
+          progress.scores[i] != null && (
+            <span className="step-score partial">
+              <span className="visually-hidden"> (score </span>
+              {Math.round(progress.scores[i]! * 100)}%<span className="visually-hidden">)</span>
+            </span>
+          )
+        )}
+      </button>
+    );
+  };
+
   return (
     <div className="player">
       <div className="visually-hidden" role="status" aria-live="polite">
@@ -339,46 +373,42 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
         )}
         {lesson.steps.length > 1 && (
           <nav className="steps" aria-label="Steps">
-            {lesson.steps.map((s, i) => (
-              <button
-                key={i}
-                aria-current={i === stepIndex ? 'step' : undefined}
-                disabled={!unlocked(i) && !(i === stepIndex + 1 && canAdvance)}
-                title={unlocked(i) || (i === stepIndex + 1 && canAdvance) ? undefined : 'Get the previous step right to unlock this one'}
-                onClick={() => goTo(i)}
-              >
-                {i + 1}. {s.title ?? `Step ${i + 1}`}
-                {progress.scores[i] === 1 ? (
-                  <span className="step-score">
-                    <span aria-hidden="true">✓</span>
-                    <span className="visually-hidden"> (correct)</span>
-                  </span>
-                ) : (
-                  progress.scores[i] != null && (
-                    <span className="step-score partial">
-                      <span className="visually-hidden"> (score </span>
-                      {Math.round(progress.scores[i]! * 100)}%<span className="visually-hidden">)</span>
+            {lesson.parts.length === 1
+              ? lesson.steps.map((_, i) => stepButton(i))
+              : lesson.parts.map((p, pi) => (
+                  <div key={pi} className={`steps-part${pi === partIndex ? ' is-current' : ''}`} role="group" aria-label={`Part ${pi + 1} of ${lesson.parts.length}${p.title ? `: ${p.title}` : ''}`}>
+                    <span className="steps-part-title" aria-hidden="true">
+                      {pi + 1}. {p.title ?? `Part ${pi + 1}`}
                     </span>
-                  )
-                )}
-              </button>
-            ))}
+                    <div className="steps-part-buttons">{lesson.steps.slice(p.start, p.end).map((_, k) => stepButton(p.start + k))}</div>
+                  </div>
+                ))}
           </nav>
         )}
       </header>
 
       <main className="player-body">
         <section className="side" aria-label="Lesson">
+          {lesson.parts.length > 1 && (
+            <p className="part-context">
+              <span className="part-tag">
+                Part {partIndex + 1} of {lesson.parts.length}
+              </span>
+              {part.title && <strong> {part.title}</strong>}
+              {step.title && <span className="step-name"> · {step.title}</span>}
+            </p>
+          )}
           <p className="instructions" ref={instructions} tabIndex={-1}>
             {step.instructions}
           </p>
-          {(!isQuiz || lesson.steps.slice(0, stepIndex + 1).some((s) => s.passage)) && (
+          {(!isQuiz || lesson.steps.slice(part.start, stepIndex + 1).some((s) => s.passage)) && (
             <Passage
               lesson={lesson}
+              part={part}
               stepIndex={stepIndex}
               usedSpans={map.nodes.flatMap((n) => (isBank(n.source) ? [] : [n.source]))}
               readOnly={showModel || isQuiz || task === 'reword' || task === 'evaluate'}
-              addLabel={task === 'conclusion' ? `This is the ${vocab(lesson.kind).conclusion}` : undefined}
+              addLabel={task === 'conclusion' ? `This is the ${vocab(part.kind).conclusion}` : undefined}
               onAddClaim={(span: Span, text: string) => (task === 'conclusion' ? pickConclusion(span, text) : setMap(ops.addNode(map, text, span)))}
             />
           )}
@@ -413,6 +443,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
           {result && !showModel && (
             <Feedback
               lesson={lesson}
+              part={part}
               map={map}
               result={result}
               rewordStep={task === 'reword'}
@@ -434,7 +465,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
                 <h2>Outline view</h2> (edit with the keyboard)
               </summary>
               <Outline
-                kind={lesson.kind}
+                kind={part.kind}
                 map={map}
                 onChange={setMap}
                 nameFor={nameFor}
@@ -501,7 +532,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
           {showModel && <div className="model-banner">Model answer (read-only)</div>}
           {task === 'conclusion' && !showModel ? (
             <ConclusionPick
-              kind={lesson.kind}
+              kind={part.kind}
               text={map.nodes.find((n) => n.id === map.conclusion)?.text}
               label={map.conclusion ? numberFor(map, map.conclusion) : undefined}
             />
@@ -509,7 +540,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
             <div className="outline-main">
               <h2>Your map</h2>
               <Outline
-                kind={lesson.kind}
+                kind={part.kind}
                 map={map}
                 onChange={setMap}
                 nameFor={nameFor}
@@ -522,7 +553,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
             </div>
           ) : (
           <MapEditor
-            kind={lesson.kind}
+            kind={part.kind}
             key={showModel ? `model-${stepIndex}` : `mine-${stepIndex}`}
             map={showModel ? modelMap : map}
             onChange={setMap}
