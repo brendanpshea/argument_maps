@@ -18,6 +18,9 @@ Three people are talking about phones in school.
 
 Q: Which one of these people is giving an *argument*? Write down your answer and one reason before we go on.
 
+Reading:
+Three people are talking about the same topic, phones in school, and they are not all doing the same thing. Before reading on, decide which of them is giving an argument, and write down your answer with one reason for it. Don't worry about getting it right. We come back to your answer at the end of the lecture.
+
 Note: Give two full minutes of silent writing. Don't confirm an answer yet; we come back to this at the end. Most students pick Ana ("she's arguing") or Cam. That split is the point of the lecture.
 
 ---
@@ -34,6 +37,11 @@ This course is about the second one.
 <p class="credit">Monty Python, "Argument Clinic" (1972)</p>
 
 Q: In the sketch, a man pays for an argument and gets a man who just says "No it isn't." Why does he feel cheated?
+
+Reading:
+In everyday talk, "argument" often means a quarrel: two people shouting at each other. In this course it means something else: a case, in which someone offers reasons to support a claim.
+
+That is why the man in the sketch feels cheated. He paid for an argument but got only contradiction. Saying "No it isn't" gives no reason, so it is not an argument in our sense.
 
 Note: Check the exact wording of the quotation against the sketch before using it. If time allows, play the first 90 seconds. Contradiction is not argument: saying "no" gives no reason.
 
@@ -337,7 +345,7 @@ P1 + P2 + P3 -> C
 ```
 
 Reading:
-The conclusion at the bottom is the one Socrates left unstated. The first two premises are in the passage. The third, with the dashed border, is not in the passage, yet the argument needs it: something has to connect "we don't know whether death is bad" to "we shouldn't fear it". The three premises share one arrow because none of them supports the conclusion without the others.
+The conclusion at the top is the one Socrates left unstated. The first two premises are in the passage. The third, with the dashed border, is not in the passage, yet the argument needs it: something has to connect "we don't know whether death is bad" to "we shouldn't fear it". The three premises share one arrow because none of them supports the conclusion without the others.
 
 Note: Three clicks. P1 and P2 are in the text. P3 isn't, but the argument needs it: without P3, nothing connects "we don't know" to "we shouldn't fear". The dashed border marks a premise the speaker left unstated. All three work together, so they share one arrow.
 

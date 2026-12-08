@@ -190,6 +190,30 @@ describe('deck conventions', () => {
   });
 });
 
+describe('deck readings', () => {
+  const src = [
+    '# T', '', 'Q: One?', '', 'Reading: First *line*.', '', 'More **prose**:', '', '- a', '', 'Note: teacher only', '',
+    '---', '', '## Two', '', 'Reading:', 'Runs to the end of the slide.', '', '---', '', '## Three', '', 'Note: nothing here', '',
+    '```text', 'Reading: not a marker', 'Note: nor this', '```', '', '---', '', '## Four', '',
+  ].join('\n');
+
+  it('counts slides and slides with a reading, ignoring code fences', () => {
+    const deck = buildDeck('t', src, () => undefined);
+    expect(deck.slides).toBe(4);
+    expect(deck.readings).toBe(2);
+    expect(deck.markdown).toContain('Reading: not a marker');
+    expect(deck.questions).toEqual(['One?']);
+  });
+
+  it('wraps each reading in a div that ends before Note: or the next slide', () => {
+    const md = buildDeck('t', src, () => undefined).markdown;
+    expect(md.match(/<div class="reading">/g)).toHaveLength(2);
+    expect(md.match(/<\/div>/g)).toHaveLength(2);
+    expect(md).toMatch(/<div class="reading">\n\nFirst \*line\*\.[\s\S]*- a\n+<\/div>\nNote: teacher only/);
+    expect(md).toMatch(/Runs to the end of the slide\.\n+<\/div>\n---/);
+  });
+});
+
 describe('decks', () => {
   const decks = readdirSync(join(root, 'decks')).filter((f) => f.endsWith('.md') && f !== 'README.md');
 

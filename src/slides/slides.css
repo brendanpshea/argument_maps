@@ -60,3 +60,25 @@ html:has(body:not(.deck-index)) { height: 100%; }
 .reveal .slides section ul, .reveal .slides section ol { display: block; text-align: left; }
 .reveal .slides section table { font-size: 0.8em; }
 .reveal blockquote { width: 90%; font-size: 0.9em; text-align: left; padding: 0.3em 0.8em; }
+
+/* Deck list: the handout links under each deck. */
+.deck-list .deck-extras { margin: 0.4rem 0 0 0.25rem; font-size: 0.9rem; }
+
+/* ---- Handout (?handout): US Letter, one slide per page with its reading underneath ----
+   The slide keeps its 1280x800 layout inside .reveal and is scaled to the 7.5in text width. */
+@page { size: Letter; margin: 0.5in; }
+body.handout { background: #fff; color: #1f2328; }
+body.handout, body.handout #root { height: auto; }
+html:has(body.handout) { height: auto; overflow: auto; }
+.handout .handout-page { width: 7.5in; margin: 0 auto; min-height: 10in; display: flex; flex-direction: column; break-after: page; }
+.handout .handout-page:last-child { break-after: auto; }
+.handout .slide-box { width: 7.5in; height: 450.75px; overflow: hidden; border: 1px solid #c9c7c0; box-sizing: border-box; flex: none; background: #fff; }
+.handout .slide-box > .reveal { width: 1280px; height: 800px; position: relative; overflow: hidden; transform: scale(0.5609375); transform-origin: top left; }
+.handout .reveal .slides { position: absolute; inset: 0; width: 1280px; height: 800px; transform: none; perspective: none; display: block; margin: 0; }
+.handout .reveal .slides > section { display: block; position: absolute; left: 0; right: 0; top: 50%; transform: translateY(-50%); width: 100%; box-sizing: border-box; padding: 0 3.75%; margin: 0; opacity: 1; visibility: visible; }
+.handout .reveal .fragment { transition: none; }
+.handout .reading-text { font: 11pt/1.5 Georgia, 'Times New Roman', serif; color: #1f2328; margin-top: 0.25in; }
+.handout .reading-text > :first-child { margin-top: 0; }
+.handout .reading-text p { margin: 0 0 0.7em; }
+.handout .reading-text ul, .handout .reading-text ol { margin: 0 0 0.7em; padding-left: 1.4em; }
+.handout .handout-page footer { margin-top: auto; padding-top: 0.2in; font: 8.5pt system-ui, sans-serif; color: #5f6670; }

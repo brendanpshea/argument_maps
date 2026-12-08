@@ -159,7 +159,7 @@ X1 + X2 + X3 => E
 The arrow says **explains**, not *supports*.
 
 Reading:
-Here is Semmelweis's explanation as a map. The claim at the bottom is the fact everyone already accepted. Philosophers call the thing being explained the *explanandum*, which is Latin for "what is to be explained". The claims above it say why it is so. The three of them only do the job together, so they share one arrow.
+Here is Semmelweis's explanation as a map. The claim at the top is the fact everyone already accepted. Philosophers call the thing being explained the *explanandum*, which is Latin for "what is to be explained". The claims below it say why it is so. The three of them only do the job together, so they share one arrow.
 
 Note: Three clicks. The word "explanandum" appears in the mapping tool, so introduce it here, once, without fuss. He called the something "cadaverous particles".
 
@@ -353,7 +353,7 @@ P3 -> C  @3
 ```
 
 Reading:
-Compare this map with the earlier one. There, the corpse claim was doing the explaining, and the arrows said "explains". Here, that same claim sits at the bottom as a conclusion, and three pieces of evidence support it. Most of science works this way. Someone proposes an explanation, and then has to argue that it is the right one.
+Compare this map with the earlier one. There, the corpse claim was doing the explaining, and the arrows said "explains". Here, that same claim sits at the top as a conclusion, and three pieces of evidence support it. Most of science works this way. Someone proposes an explanation, and then has to argue that it is the right one.
 
 Note: Three clicks. Ask which premise they find strongest. Most pick P1; point out that P1 alone invites the "maybe something else changed" reply, and P2 and P3 help close that door.
 
@@ -431,7 +431,7 @@ IMAGE: The dome of the Pantheon in Rome, interior view looking up at the oculus 
 Q: What is the explanandum? Which claims do the explaining, and do they work together or separately?
 
 Reading:
-The dome of the Pantheon was poured about 1,900 years ago and is still the largest dome of its kind. In 2023 a team of engineers proposed the explanation in this passage. Draw the map before you look at the next slide: put the fact to be explained at the bottom and decide whether the explaining claims need each other.
+The dome of the Pantheon was poured about 1,900 years ago and is still the largest dome of its kind. In 2023 a team of engineers proposed the explanation in this passage. Draw the map before you look at the next slide: put the fact to be explained at the top and decide whether the explaining claims need each other.
 
 Note: Three minutes, on paper or in the tool. The research is Masic and colleagues, Science Advances, 2023.
 

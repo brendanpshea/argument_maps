@@ -10,7 +10,8 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "diagrams": "tsx scripts/export-diagrams.ts",
-    "scorm": "tsx scripts/build-scorm.ts"
+    "scorm": "tsx scripts/build-scorm.ts",
+    "handouts": "tsx scripts/build-handouts.ts"
   },
   "dependencies": {
     "@dagrejs/dagre": "^3.1.1",
