@@ -74,6 +74,44 @@ argument and explanation diagrams in `argmap` code blocks (or pulled from a
 lesson's model answer). Diagrams can build up one click at a time, and every
 diagram is also exported as a PNG. See [`decks/README.md`](decks/README.md).
 
+## SCORM packages
+
+`npm run scorm` (also the last step of `npm run build`) writes one SCORM 1.2
+package per lesson to `dist/scorm/<lesson-id>-scorm12.zip`, so the GitHub Pages
+deploy publishes them next to the app. Each zip is a separate build that
+contains only its own lesson (no other lesson's answers, no slide decks, no
+lesson list, and no author mode) and an `imsmanifest.xml` at the root that
+launches `scorm.html`. Upload the zip to an LMS as a SCORM 1.2 package. Build
+just one with `npx tsx scripts/build-scorm.ts <lesson-id>`.
+
+What is reported to the LMS:
+
+- `cmi.core.lesson_status`: `incomplete` from the first launch, `passed` once
+  every step is passed; it never goes back.
+- `cmi.core.score.raw` (0 to 100, min 0, max 100): the lesson score, which never
+  goes down once reported. No mastery score is set in the manifest.
+- `cmi.suspend_data`: the student's maps and progress, in a compact encoding
+  (`src/storage/suspend.ts`) so they resume where they left off.
+- `cmi.core.session_time` and `LMSFinish` when the page is closed
+  (`cmi.core.exit` is `suspend` until the lesson is passed).
+
+The score: each step is worth the same and earns credit only once it is passed.
+Mapping steps (structure, reword) earn full credit however many tries it took.
+Pick steps (conclusion, evaluate) earn 0.8 per wrong Check, compounding: 100%,
+80%, 64%, and so on. The score is round(100 x credit / steps), and it is shown
+in the lesson header. In a package, "Reset lesson" clears the maps but keeps the
+wrong-try counts and the best score, so resetting cannot be used to retry for
+full credit. The constants are in `src/storage/score.ts`.
+
+SCORM 1.2 limits `suspend_data` to 4096 characters. A finished lesson with the
+model answer in every step is under 1,300 characters for the current lessons.
+If an encoding ever passes about 3,900, it first drops the claim positions (maps
+are laid out automatically on load), then keeps only the current step's map.
+
+Answers are graded in the student's browser, so anyone who can open the
+developer tools can read the answers or report any score. Packages are suitable
+for low-stakes practice, not for graded assessment.
+
 ## Writing lessons
 
 Lessons are YAML files in [`lessons/`](lessons/). See
@@ -85,7 +123,7 @@ Lessons are YAML files in [`lessons/`](lessons/). See
 npm install
 npm run dev        # local dev server
 npm test           # grader tests + validates every lesson file
-npm run build      # typecheck + production build into dist/
+npm run build      # typecheck + production build into dist/, plus the SCORM zips
 ```
 
 Pushing to `main` runs the tests, builds, and deploys to GitHub Pages
@@ -99,16 +137,16 @@ Pushing to `main` runs the tests, builds, and deploys to GitHub Pages
 | `src/lesson/` | Lesson file schema, passage markup parser, compiler |
 | `src/grading/` | Compares a student map to the model answer(s) |
 | `src/model/` | Map types, editing operations, auto-layout |
-| `src/storage/` | `ProgressStore` interface (localStorage now, SCORM later) |
+| `src/storage/` | `ProgressStore` interface, the localStorage and SCORM 1.2 stores, scoring, `suspend_data` encoding |
 | `src/ui/` | React components; the canvas uses React Flow |
 | `src/diagram/` | `argmap` syntax, static SVG renderer, deck builder |
 | `src/slides/` | The reveal.js slides page |
 | `scripts/export-diagrams.ts` | Renders every deck diagram to PNG at build time |
+| `scripts/build-scorm.ts` | Builds one SCORM 1.2 zip per lesson (`scorm.html` is its entry page) |
 
 ## Roadmap
 
-- **SCORM export**: a per-lesson build plus `imsmanifest.xml`, zipped. The
-  app already uses relative paths and hash routing, bundles its lessons, and
-  saves progress through the `ProgressStore` interface, so a SCORM 1.2
-  implementation can be dropped in.
+- SCORM follow-ups: SCORM 2004 or xAPI export, per-step interaction reporting
+  (`cmi.interactions`), and a way to check answers on a server for graded use.
+  (SCORM 1.2 packages are done: see above.)
 - Objections aimed at an inference rather than a claim (undercutters).

@@ -61,6 +61,7 @@ button.link-button { border: none; background: none; color: var(--accent); paddi
 .player-header h1 { font-size: 1.15rem; margin: 0; }
 .steps { display: flex; flex-wrap: wrap; gap: 0.35rem; }
 .steps button[aria-current] { border-color: var(--accent); background: #e8f0fa; font-weight: 600; }
+.lesson-score { font-size: 0.85rem; color: var(--muted); }
 .step-score { margin-left: 0.4rem; font-size: 0.75rem; color: var(--support); }
 .step-score.partial { color: var(--muted); }
 .player-body { display: flex; flex: 1; min-height: 0; }

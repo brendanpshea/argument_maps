@@ -8,6 +8,7 @@ import { emptyMap, isBank, type ArgumentMap, type ClaimSource, type Lesson, type
 import { vocab } from '../model/vocab';
 import { describeChanges } from '../model/describe';
 import type { LessonProgress, ProgressStore } from '../storage/progress';
+import { lessonScore } from '../storage/score';
 import { downloadMapJson, readMapFile } from './exportMap';
 import { Feedback } from './Feedback';
 import { ClaimBank } from './ClaimBank';
@@ -54,9 +55,9 @@ const contentKey = (m: ArgumentMap) =>
 
 const OUTLINE_MODE_KEY = 'argument-maps:outline-mode';
 
-const fresh = (): LessonProgress => ({ stepIndex: 0, maps: [emptyMap()], scores: [null], completed: false });
+const fresh = (): LessonProgress => ({ stepIndex: 0, maps: [emptyMap()], scores: [null], misses: [0], completed: false });
 const untouched = (p: LessonProgress) =>
-  p.stepIndex === 0 && !p.completed && p.maps.length === 1 && !p.maps[0].nodes.length && p.scores.every((s) => s == null);
+  p.stepIndex === 0 && !p.completed && p.maps.length === 1 && !p.maps[0].nodes.length && p.scores.every((s) => s == null) && p.misses.every((m) => m === 0);
 
 export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
   const [progress, setProgress] = useState<LessonProgress>(() => {
@@ -87,6 +88,8 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
 
   // Just opening a lesson (or resetting it) leaves nothing to remember.
   useEffect(() => (untouched(progress) ? store.clear(lesson.id) : store.save(lesson.id, progress)), [store, lesson.id, progress]);
+  const score = lessonScore(lesson, progress);
+  useEffect(() => store.report?.(score, progress.completed), [store, score, progress.completed]);
 
   const { mapping } = useMemo(() => matchNodes(lesson, map), [lesson, map]);
   const modelMap = useMemo(() => {
@@ -173,11 +176,13 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
     setProgress((p) => {
       const maps = [...p.maps];
       const scores = [...p.scores];
+      const misses = [...p.misses];
       // A newly unlocked step starts from the student's own (correct) map. (Authors can jump
       // ahead; fill any steps skipped on the way so saved progress has no gaps.)
       for (let i = 0; i <= index; i++) if (!maps[i]) maps[i] = structuredClone(maps[i - 1] ?? maps[p.stepIndex] ?? emptyMap());
       while (scores.length <= index) scores.push(null);
-      return { ...p, stepIndex: index, maps, scores };
+      while (misses.length <= index) misses.push(0);
+      return { ...p, stepIndex: index, maps, scores, misses };
     });
   };
 
@@ -198,9 +203,12 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
   const recordScore = (fraction: number) => {
     setProgress((p) => {
       const scores = [...p.scores];
+      const misses = [...p.misses];
+      // A check that is not fully right counts against the step, until the step is first passed.
+      if (fraction < 1 && scores[p.stepIndex] !== 1) misses[p.stepIndex] = (misses[p.stepIndex] ?? 0) + 1;
       scores[p.stepIndex] = Math.max(scores[p.stepIndex] ?? 0, fraction);
       const done = fraction === 1 && p.stepIndex === lesson.steps.length - 1;
-      return { ...p, scores, completed: p.completed || done };
+      return { ...p, scores, misses, completed: p.completed || done };
     });
   };
 
@@ -245,11 +253,17 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
   };
 
   const reset = () => {
-    if (!confirm('Erase all your work on this lesson?')) return;
-    store.clear(lesson.id);
+    const keeps = !!store.keepsCredit;
+    if (!confirm(keeps ? 'Erase your maps and start this lesson again? Your score so far is kept, and so are your wrong tries.' : 'Erase all your work on this lesson?')) return;
     setResult(null);
     setShowModel(false);
-    setProgress(fresh());
+    // Where the score is reported to a course, a reset must not let a student retry for full credit:
+    // the wrong-try counts stay (and the best score already reported is never lowered).
+    if (keeps) setProgress((p) => ({ ...fresh(), misses: p.misses }));
+    else {
+      store.clear(lesson.id);
+      setProgress(fresh());
+    }
   };
 
   return (
@@ -266,6 +280,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
         <h1 tabIndex={-1} id="lesson-title">
           {lesson.title}
         </h1>
+        {lesson.steps.length > 0 && <span className="lesson-score">Score {score}%</span>}
         <button
           className="outline-toggle"
           aria-pressed={outlineMode}
@@ -409,7 +424,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
                 Reset lesson
               </button>
             </div>
-            <p className="hint">Your work is saved automatically in this browser.</p>
+            <p className="hint">{store.report ? 'Your work is saved automatically to your course.' : 'Your work is saved automatically in this browser.'}</p>
           </details>
           {message && <p className="message">{message}</p>}
         </section>

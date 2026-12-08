@@ -1,0 +1,150 @@
+import { autoLayout } from '../model/layout';
+import { isBank, type ArgumentMap, type ClaimSource, type Evaluation, type Lesson, type MapNode, type MapRelation, type RelationType } from '../model/types';
+import { validProgress, type LessonProgress } from './progress';
+
+/**
+ * A compact text encoding of LessonProgress for SCORM's cmi.suspend_data, which SCORM 1.2
+ * caps at 4096 characters. It is a JSON array:
+ *
+ *   [version, flags, stepIndex, completed, scores, misses, ...maps]
+ *
+ * - scores: whole percents (floored, so only a real 1 reads back as passed), -1 for "not checked yet"
+ * - map: [conclusionIndex, nodes, relations, positions?], or 1 for "same as the previous map"
+ * - node: [source] or [source, text]; source is an index into the lesson's claims when it is
+ *   one of them, else [segment, start, end]; text is stored only when it differs from the source's own text
+ * - relation: [type, fromIndexes, toIndex, evaluationCode, x?, y?]
+ * - positions: flat integers, x then y for each node
+ *
+ * Node and relation ids are replaced by their indexes. If the result is too long the encoder
+ * drops positions (the map is laid out afresh on load), and then keeps only the current step's map.
+ */
+
+export const SUSPEND_LIMIT = 4096;
+/** Degrade before reaching the limit, leaving room for the LMS's own overhead. */
+export const SUSPEND_TARGET = 3900;
+
+const VERSION = 1;
+const NO_POSITIONS = 1;
+const CURRENT_MAP_ONLY = 2;
+
+const RELATION_TYPES: RelationType[] = ['support', 'objection', 'explanation'];
+const EVAL_TYPES = [undefined, 'deductive', 'inductive'] as const;
+const EVAL_QUALITIES = [undefined, 'valid', 'invalid', 'strong', 'weak'] as const;
+
+const evalCode = (e?: Evaluation) => (e ? EVAL_TYPES.indexOf(e.type) * 5 + EVAL_QUALITIES.indexOf(e.quality) : 0);
+const evalFrom = (code: number): Evaluation | undefined => {
+  if (!code) return undefined;
+  const e: Evaluation = {};
+  const type = EVAL_TYPES[Math.floor(code / 5)];
+  const quality = EVAL_QUALITIES[code % 5];
+  if (type) e.type = type;
+  if (quality) e.quality = quality;
+  return e;
+};
+
+const sameSource = (a: ClaimSource, b: ClaimSource) =>
+  isBank(a) || isBank(b) ? isBank(a) && isBank(b) && a.bank === b.bank : a.segment === b.segment && a.start === b.start && a.end === b.end;
+
+/** The claim as written: its passage text, or its claim-bank text. */
+const originalText = (lesson: Lesson, s: ClaimSource) =>
+  isBank(s) ? lesson.claims[s.bank]?.passageText ?? '' : (lesson.steps[s.segment]?.passage ?? '').slice(s.start, s.end).trim();
+
+type Json = unknown;
+
+function encodeMap(lesson: Lesson, map: ArgumentMap, withPositions: boolean): Json[] {
+  const claims = Object.values(lesson.claims);
+  const nodeIndex = new Map(map.nodes.map((n, i) => [n.id, i]));
+  const nodes = map.nodes.map((n) => {
+    const k = claims.findIndex((c) => sameSource(c.source, n.source));
+    const source = k >= 0 ? k : isBank(n.source) ? null : [n.source.segment, n.source.start, n.source.end];
+    return n.text === originalText(lesson, n.source) ? [source] : [source, n.text];
+  });
+  const relations = map.relations.map((r) => {
+    const item: Json[] = [RELATION_TYPES.indexOf(r.type), r.from.map((f) => nodeIndex.get(f)), nodeIndex.get(r.to), evalCode(r.evaluation)];
+    if (withPositions && r.position) item.push(Math.round(r.position.x), Math.round(r.position.y));
+    return item;
+  });
+  const out: Json[] = [map.conclusion === undefined ? -1 : nodeIndex.get(map.conclusion), nodes, relations];
+  if (withPositions) out.push(map.nodes.flatMap((n) => [Math.round(n.position.x), Math.round(n.position.y)]));
+  return out;
+}
+
+function build(lesson: Lesson, p: LessonProgress, flags: number): string {
+  const withPositions = !(flags & NO_POSITIONS);
+  const last = p.maps[p.stepIndex];
+  const maps = flags & CURRENT_MAP_ONLY ? [last] : p.maps;
+  const encoded: Json[] = [];
+  let previous = '';
+  for (const m of maps) {
+    const json = JSON.stringify(encodeMap(lesson, m, withPositions));
+    // Each step starts as a copy of the one before, so many maps repeat exactly.
+    encoded.push(json === previous ? 1 : JSON.parse(json));
+    previous = json;
+  }
+  const scores = p.scores.map((s) => (s == null ? -1 : s >= 1 ? 100 : Math.min(99, Math.floor(s * 100))));
+  return JSON.stringify([VERSION, flags, p.stepIndex, p.completed ? 1 : 0, scores, p.misses, ...encoded]);
+}
+
+/** Progress as suspend_data text, degrading (positions, then earlier maps) to stay under SUSPEND_TARGET. */
+export function encodeProgress(lesson: Lesson, progress: LessonProgress): string {
+  let data = '';
+  for (const flags of [0, NO_POSITIONS, NO_POSITIONS | CURRENT_MAP_ONLY]) {
+    data = build(lesson, progress, flags);
+    if (data.length <= SUSPEND_TARGET) break;
+  }
+  return data;
+}
+
+const isInt = (v: unknown): v is number => Number.isInteger(v);
+
+function decodeMap(lesson: Lesson, data: Json, withPositions: boolean): ArgumentMap {
+  const claims = Object.values(lesson.claims);
+  const [conclusion, rawNodes, rawRels, rawPos] = data as [number, Json[][], Json[][], number[] | undefined];
+  const nodes: MapNode[] = rawNodes.map((item, i) => {
+    const [src, text] = item as [number | number[] | null, string | undefined];
+    const source: ClaimSource = isInt(src) ? { ...claims[src].source } : { segment: (src as number[])[0], start: (src as number[])[1], end: (src as number[])[2] };
+    return {
+      id: `n${i}`,
+      text: text ?? originalText(lesson, source),
+      source,
+      position: withPositions && rawPos ? { x: rawPos[2 * i], y: rawPos[2 * i + 1] } : { x: 0, y: 0 },
+    };
+  });
+  const relations: MapRelation[] = rawRels.map((item, i) => {
+    const [type, from, to, ev, x, y] = item as [number, number[], number, number, number | undefined, number | undefined];
+    const r: MapRelation = { id: `r${i}`, type: RELATION_TYPES[type], from: from.map((f) => nodes[f].id), to: nodes[to].id };
+    const evaluation = evalFrom(ev);
+    if (evaluation) r.evaluation = evaluation;
+    if (withPositions && x !== undefined && y !== undefined) r.position = { x, y };
+    return r;
+  });
+  const map: ArgumentMap = { nodes, relations };
+  if (conclusion >= 0) map.conclusion = nodes[conclusion].id;
+  return withPositions ? map : autoLayout(map);
+}
+
+/** Reads suspend_data written by encodeProgress, or null if it is empty, corrupt, or from another lesson. */
+export function decodeProgress(lesson: Lesson, data: string): LessonProgress | null {
+  try {
+    const parsed = JSON.parse(data) as Json[];
+    if (!Array.isArray(parsed) || parsed[0] !== VERSION) return null;
+    const [, flags, stepIndex, completed, scores, misses, ...rawMaps] = parsed as [number, number, number, number, number[], number[], ...Json[]];
+    const withPositions = !(flags & NO_POSITIONS);
+    const maps: ArgumentMap[] = [];
+    if (flags & CURRENT_MAP_ONLY) {
+      const only = decodeMap(lesson, rawMaps[0], withPositions);
+      for (let i = 0; i <= stepIndex; i++) maps.push(structuredClone(only));
+    } else {
+      for (const raw of rawMaps) maps.push(raw === 1 ? structuredClone(maps[maps.length - 1]) : decodeMap(lesson, raw, withPositions));
+    }
+    return validProgress({
+      stepIndex,
+      completed: completed === 1,
+      scores: scores.map((s) => (s < 0 ? null : s / 100)),
+      misses,
+      maps,
+    });
+  } catch {
+    return null;
+  }
+}

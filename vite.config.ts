@@ -1,17 +1,32 @@
 import { defineConfig } from 'vitest/config';
 import react from '@vitejs/plugin-react';
+import { join } from 'node:path';
+import { lessonSources } from './scripts/lessonSourcesPlugin.ts';
 
 // `base: './'` keeps every asset path relative, so the same build works on
 // GitHub Pages (served under /argument_maps/) and inside a SCORM package
 // (served from whatever path the LMS chooses).
+//
+// SCORM builds (scripts/build-scorm.ts) set SCORM_LESSON to one lesson's id and
+// SCORM_OUT to the output folder: the build then bundles only that lesson and
+// only the single-lesson page scorm.html.
+const scormLesson = process.env.SCORM_LESSON;
+
 export default defineConfig({
   base: './',
-  plugins: [react()],
-  build: {
-    chunkSizeWarningLimit: 1000,
-    // Two pages: the practice app and the slide decks.
-    rollupOptions: { input: { main: 'index.html', slides: 'slides.html' } },
-  },
+  plugins: [react(), lessonSources(join(import.meta.dirname, 'lessons'), scormLesson)],
+  build: scormLesson
+    ? {
+        outDir: process.env.SCORM_OUT,
+        emptyOutDir: true,
+        chunkSizeWarningLimit: 1000,
+        rollupOptions: { input: { scorm: 'scorm.html' } },
+      }
+    : {
+        chunkSizeWarningLimit: 1000,
+        // Two pages: the practice app and the slide decks.
+        rollupOptions: { input: { main: 'index.html', slides: 'slides.html' } },
+      },
   test: {
     environment: 'node',
   },

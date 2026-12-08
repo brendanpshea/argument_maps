@@ -8,6 +8,11 @@ export interface LessonProgress {
   maps: ArgumentMap[];
   /** Best score fraction (0–1) per step, once checked. */
   scores: (number | null)[];
+  /**
+   * Per step: how many times the student pressed Check and did not get the step fully right,
+   * counted only until the step is first passed. Never shorter than `scores`.
+   */
+  misses: number[];
   completed: boolean;
 }
 
@@ -20,6 +25,10 @@ export interface ProgressStore {
   load(lessonId: string): LessonProgress | null;
   save(lessonId: string, progress: LessonProgress): void;
   clear(lessonId: string): void;
+  /** Called by the player whenever progress changes, with the lesson score (0–100). Optional (LMS stores). */
+  report?(score: number, completed: boolean): void;
+  /** True where "Reset lesson" must keep the wrong-try counts and best score (so a reset cannot farm credit). */
+  keepsCredit?: boolean;
 }
 
 const key = (lessonId: string) => `argument-maps:lesson:${lessonId}`;
@@ -34,7 +43,12 @@ export function validProgress(data: unknown): LessonProgress | null {
   const maps = p.maps.map(parseMap);
   if (maps.some((m) => !m) || p.stepIndex >= maps.length) return null;
   if (!p.scores.every((s) => s === null || (typeof s === 'number' && s >= 0 && s <= 1))) return null;
-  return { stepIndex: p.stepIndex, maps: maps as ArgumentMap[], scores: p.scores, completed: !!p.completed };
+  // Progress saved before wrong tries were counted has no `misses`: treat as zeros.
+  const rawMisses: unknown = p.misses ?? [];
+  if (!Array.isArray(rawMisses) || !rawMisses.every((m) => Number.isInteger(m) && m >= 0)) return null;
+  const misses = [...(rawMisses as number[])];
+  while (misses.length < p.scores.length) misses.push(0);
+  return { stepIndex: p.stepIndex, maps: maps as ArgumentMap[], scores: p.scores, misses, completed: !!p.completed };
 }
 
 export const localProgressStore: ProgressStore = {
