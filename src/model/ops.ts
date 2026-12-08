@@ -30,7 +30,8 @@ export function removeNode(map: ArgumentMap, nodeId: string): ArgumentMap {
     nodes: map.nodes.filter((n) => n.id !== nodeId),
     relations: map.relations
       .filter((r) => r.to !== nodeId)
-      .map((r) => ({ ...r, from: r.from.filter((f) => f !== nodeId) }))
+      // A judgement of the inference no longer applies once its premises change.
+      .map((r) => (r.from.includes(nodeId) ? { ...r, from: r.from.filter((f) => f !== nodeId), evaluation: undefined } : r))
       .filter((r) => r.from.length > 0),
     conclusion: map.conclusion === nodeId ? undefined : map.conclusion,
   });
@@ -46,7 +47,7 @@ export const toggleConclusion = (map: ArgumentMap, nodeId: string): ArgumentMap 
   conclusion: map.conclusion === nodeId ? undefined : nodeId,
 });
 
-/** Adds a single-premise relation. Ignores self-links and exact duplicates. */
+/** Adds a relation. Ignores self-links, and links whose premises and target are already linked (as either kind). */
 export function addRelation(map: ArgumentMap, type: RelationType, from: string[], to: string): ArgumentMap {
   from = [...new Set(from)];
   const exists = (id: string) => map.nodes.some((n) => n.id === id);
@@ -61,7 +62,7 @@ export function addPremise(map: ArgumentMap, relationId: string, nodeId: string)
   return dedupe({
     ...map,
     relations: map.relations.map((r) =>
-      r.id === relationId && r.to !== nodeId && !r.from.includes(nodeId) ? { ...r, from: [...r.from, nodeId] } : r,
+      r.id === relationId && r.to !== nodeId && !r.from.includes(nodeId) ? { ...r, from: [...r.from, nodeId], evaluation: undefined } : r,
     ),
   });
 }
@@ -93,7 +94,7 @@ export function splitRelation(map: ArgumentMap, relationId: string): ArgumentMap
     ...map,
     relations: map.relations.flatMap((r) =>
       r.id === relationId
-        ? [{ ...r, from: [first], position: undefined }, ...rest.map((f) => ({ id: newId('r'), type: r.type, from: [f], to: r.to }))]
+        ? [{ ...r, from: [first], position: undefined, evaluation: undefined }, ...rest.map((f) => ({ id: newId('r'), type: r.type, from: [f], to: r.to }))]
         : [r],
     ),
   });
@@ -103,7 +104,7 @@ export function removePremise(map: ArgumentMap, relationId: string, nodeId: stri
   return dedupe({
     ...map,
     relations: map.relations
-      .map((r) => (r.id === relationId ? { ...r, from: r.from.filter((f) => f !== nodeId) } : r))
+      .map((r) => (r.id === relationId && r.from.includes(nodeId) ? { ...r, from: r.from.filter((f) => f !== nodeId), evaluation: undefined } : r))
       .filter((r) => r.from.length > 0),
   });
 }

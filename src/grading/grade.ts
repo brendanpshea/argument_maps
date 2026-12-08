@@ -146,8 +146,9 @@ export function evaluationKeys(lesson: Lesson, step: Step, map: ArgumentMap): Ma
   const canon = (id: string) => canonical(lesson, id);
   const keys = new Map<string, EvaluationKey>();
   for (const r of map.relations) {
-    if (r.type !== 'support' || !mapping[r.to]) continue;
-    const from = uniq(r.from.filter((f) => mapping[f]).map((f) => canon(mapping[f])));
+    // A link with a premise that isn't a (single) claim of the lesson isn't the link the key describes.
+    if (r.type !== 'support' || !mapping[r.to] || !r.from.every((f) => mapping[f])) continue;
+    const from = uniq(r.from.map((f) => canon(mapping[f])));
     const key = step.evaluations.find((k) => canon(mapping[r.to]) === canon(k.to) && sameSet(from, uniq(k.from.map(canon))));
     if (key) keys.set(r.id, key);
   }
@@ -294,7 +295,10 @@ function gradeAgainst(lesson: Lesson, step: Step, map: ArgumentMap, rawAnswer: A
   const { canon, nodeFor, name, nodeName } = namer(lesson, map, mapping);
   const answer = canonicalAnswer(lesson, rawAnswer);
   const V = vocab(lesson.kind);
-  const verb = (r: { type: string }) => (r.type === 'support' ? 'supports' : r.type === 'explanation' ? 'explains' : 'objects to');
+  const verb = (r: { type: string; from: string[] }) => {
+    const s = r.from.length > 1 ? '' : 's';
+    return r.type === 'support' ? `support${s}` : r.type === 'explanation' ? `explain${s}` : `object${s} to`;
+  };
 
   const items: GradeItem[] = [];
 
@@ -349,6 +353,8 @@ function gradeAgainst(lesson: Lesson, step: Step, map: ArgumentMap, rawAnswer: A
     raw: r,
     from: uniq(r.from.filter((id) => mapping[id]).map((id) => canon(mapping[id]))),
     to: mapping[r.to] ? canon(mapping[r.to]) : undefined,
+    /** A premise that matches no claim, or repeats one: the link can be a near miss, but never correct. */
+    stray: r.from.some((id) => !mapping[id]),
   }));
   const accounted = new Set<MapRelation>();
   type StudentLink = (typeof student)[number];
@@ -369,11 +375,11 @@ function gradeAgainst(lesson: Lesson, step: Step, map: ArgumentMap, rawAnswer: A
 
   /** Student links that express `key` with target `t`, or null if they don't (yet). */
   const expresses = (key: (typeof answer.relations)[number], t: string) => {
-    const exact = student.find((x) => x.raw.type === key.type && x.to === t && sameSet(x.from, key.from));
+    const exact = student.find((x) => !x.stray && x.raw.type === key.type && x.to === t && sameSet(x.from, key.from));
     if (exact) return [exact];
     if (key.grouping !== 'either') return null;
     // Any grouping: the student's links to t must split the premises into disjoint groups covering them all.
-    const parts = student.filter((x) => x.raw.type === key.type && x.to === t && x.from.length && x.from.every((f) => key.from.includes(f)));
+    const parts = student.filter((x) => !x.stray && x.raw.type === key.type && x.to === t && x.from.length && x.from.every((f) => key.from.includes(f)));
     const covered = parts.flatMap((x) => x.from);
     // Disjoint groups: a premise linked twice can't stand in for one that's missing.
     return uniq(covered).length === covered.length && sameSet(covered, key.from) ? parts : null;

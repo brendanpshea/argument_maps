@@ -86,8 +86,13 @@ export function Outline({ map, onChange, nameFor, labelFor, tagFor, editFor, loc
       setError(`A claim can't ${explanation ? 'explain' : 'bear on'} itself: untick ${nameFor(targetId)} or choose another target.`);
       return;
     }
+    const next = ops.addRelation(map, type, sources, targetId);
+    if (next === map) {
+      setError(`${sources.length > 1 ? 'Those claims are' : 'That claim is'} already linked to ${nameFor(targetId)}. Change or remove that link in the list above.`);
+      return;
+    }
     setError('');
-    onChange(ops.addRelation(map, type, sources, targetId));
+    onChange(next);
     setPremises([]);
     focusLater(firstSource);
   };

@@ -32,8 +32,9 @@ export function parsePassage(markup: string): ParsedPassage {
     last = match.index + match[0].length;
   }
   text += source.slice(last);
-  if (text.includes('{{') || text.includes('}}')) {
-    throw new Error(`Malformed claim markup near: ${text.slice(text.search(/\{\{|\}\}/), 60)}`);
+  const at = text.search(/\{\{|\}\}/);
+  if (at >= 0) {
+    throw new Error(`Malformed claim markup near: ${text.slice(at, at + 60)}`);
   }
   return { text, claims };
 }

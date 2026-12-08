@@ -55,6 +55,8 @@ const contentKey = (m: ArgumentMap) =>
 const OUTLINE_MODE_KEY = 'argument-maps:outline-mode';
 
 const fresh = (): LessonProgress => ({ stepIndex: 0, maps: [emptyMap()], scores: [null], completed: false });
+const untouched = (p: LessonProgress) =>
+  p.stepIndex === 0 && !p.completed && p.maps.length === 1 && !p.maps[0].nodes.length && p.scores.every((s) => s == null);
 
 export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
   const [progress, setProgress] = useState<LessonProgress>(() => {
@@ -83,7 +85,8 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
   const isLast = stepIndex === lesson.steps.length - 1;
   const task = step.task;
 
-  useEffect(() => store.save(lesson.id, progress), [store, lesson.id, progress]);
+  // Just opening a lesson (or resetting it) leaves nothing to remember.
+  useEffect(() => (untouched(progress) ? store.clear(lesson.id) : store.save(lesson.id, progress)), [store, lesson.id, progress]);
 
   const { mapping } = useMemo(() => matchNodes(lesson, map), [lesson, map]);
   const modelMap = useMemo(() => {

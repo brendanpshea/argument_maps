@@ -694,3 +694,74 @@ describe('authored mistakes', () => {
     expect(atConclusion.items.map((i) => i.message).join(' ')).toMatch(/isn't saying anything about how many students/);
   });
 });
+
+describe('regressions', () => {
+  const lesson = load('social-media-ban.yaml');
+  const source = (id: string) => lesson.claims[id].source;
+  const at = { x: 0, y: 0 };
+  const base = (): ArgumentMap => ({
+    nodes: ['s1', 's2', 's3'].map((id) => ({ id, text: id, source: source(id), position: at })),
+    relations: [],
+    conclusion: 's1',
+  });
+
+  it('a link with a premise that matches no claim is not a correct link', () => {
+    const map = base();
+    map.nodes.push({ id: 'junk', text: 'junk', source: { segment: 0, start: 0, end: 40 }, position: at });
+    map.relations.push({ id: 'r', type: 'support', from: ['s2', 's3', 'junk'], to: 's1' });
+    const result = gradeStep(lesson, 0, map);
+    expect(result.earned).toBeLessThan(result.possible);
+    // Without the stray premise the same link is right.
+    map.relations[0].from = ['s2', 's3'];
+    const fixed = gradeStep(lesson, 0, map);
+    expect(fixed.earned).toBe(fixed.possible);
+  });
+
+  it('a link with a second copy of a claim as a premise is not a correct link', () => {
+    const map = base();
+    map.nodes.push({ id: 'copy', text: 's2 again', source: source('s2'), position: at });
+    map.relations.push({ id: 'r', type: 'support', from: ['s2', 's3', 'copy'], to: 's1' });
+    const result = gradeStep(lesson, 0, map);
+    expect(result.earned).toBeLessThan(result.possible);
+  });
+
+  it('feedback on an extra linked link uses a plural verb', () => {
+    const map = base();
+    map.relations.push({ id: 'r1', type: 'support', from: ['s2', 's3'], to: 's1' }, { id: 'r2', type: 'objection', from: ['s1', 's3'], to: 's2' });
+    expect(gradeStep(lesson, 0, map).items.map((i) => i.message).join(' ')).toMatch(/ and “s3” object to /);
+  });
+
+  it('a markup error far into a passage still shows the text around it', () => {
+    expect(() => parsePassage(`${'x'.repeat(80)} {{bad one}} tail`)).toThrow(/near: \{\{bad one\}\} tail/);
+  });
+
+  it('changing the premises of a link drops its evaluation', async () => {
+    const ops = await import('../model/ops');
+    const map = base();
+    map.nodes.push({ id: 'x', text: 'x', source: source('s4'), position: at });
+    map.relations.push({ id: 'r', type: 'support', from: ['s2', 's3'], to: 's1', evaluation: { type: 'inductive', quality: 'strong' } });
+    const judged = (m: ArgumentMap) => m.relations.some((r) => r.evaluation);
+    expect(judged(ops.removePremise(map, 'r', 's3'))).toBe(false);
+    expect(judged(ops.removeNode(map, 's3'))).toBe(false);
+    expect(judged(ops.addPremise(map, 'r', 'x'))).toBe(false);
+    expect(judged(ops.splitRelation(map, 'r'))).toBe(false);
+    // Removing an unrelated claim leaves the judgement alone.
+    expect(judged(ops.removeNode(map, 'x'))).toBe(true);
+  });
+
+  it('saved or loaded maps must be well formed', async () => {
+    const { parseMap } = await import('../model/validate');
+    const good = base();
+    good.relations.push({ id: 'r', type: 'support', from: ['s2', 's3'], to: 's1' });
+    expect(parseMap(JSON.parse(JSON.stringify(good)))).toEqual(good);
+    const broken: unknown[] = [
+      { ...good, nodes: good.nodes.map(({ position: _, ...n }) => n) },
+      { ...good, relations: [{ id: 'r', type: 'support', from: ['s2', 'gone'], to: 's1' }] },
+      { ...good, relations: [{ id: 'r', type: 'support', from: ['s1'], to: 's1' }] },
+      { ...good, relations: [{ id: 'r', type: 'because', from: ['s2'], to: 's1' }] },
+      { ...good, conclusion: 'gone' },
+      { ...good, nodes: [...good.nodes, good.nodes[0]] },
+    ];
+    for (const bad of broken) expect(parseMap(bad)).toBeNull();
+  });
+});

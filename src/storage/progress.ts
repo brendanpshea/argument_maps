@@ -1,3 +1,4 @@
+import { parseMap } from '../model/validate';
 import type { ArgumentMap } from '../model/types';
 
 /** Everything we remember about one student's work on one lesson. */
@@ -23,17 +24,17 @@ export interface ProgressStore {
 
 const key = (lessonId: string) => `argument-maps:lesson:${lessonId}`;
 
-const isMap = (m: unknown): m is ArgumentMap =>
-  !!m && typeof m === 'object' && Array.isArray((m as ArgumentMap).nodes) && Array.isArray((m as ArgumentMap).relations);
 
 /** Saved progress in the shape we expect, or null (e.g. corrupt, or saved by an older version). */
 export function validProgress(data: unknown): LessonProgress | null {
   if (!data || typeof data !== 'object') return null;
   const p = data as LessonProgress;
   if (!Number.isInteger(p.stepIndex) || p.stepIndex < 0) return null;
-  if (!Array.isArray(p.maps) || !p.maps.every(isMap)) return null;
-  if (!Array.isArray(p.scores)) return null;
-  return { ...p, completed: !!p.completed };
+  if (!Array.isArray(p.maps) || !Array.isArray(p.scores)) return null;
+  const maps = p.maps.map(parseMap);
+  if (maps.some((m) => !m) || p.stepIndex >= maps.length) return null;
+  if (!p.scores.every((s) => s === null || (typeof s === 'number' && s >= 0 && s <= 1))) return null;
+  return { stepIndex: p.stepIndex, maps: maps as ArgumentMap[], scores: p.scores, completed: !!p.completed };
 }
 
 export const localProgressStore: ProgressStore = {
