@@ -1,0 +1,588 @@
+# 1B · Arguments and Explanations
+
+Unit 1: Arguments and explanations
+
+Reading:
+Last time we learned to spot an argument: reasons offered for a conclusion. Today's lecture is about the thing most often mistaken for an argument, the explanation. The two use the same words and do different jobs.
+
+Note: 75 minutes. Opener 8 · Vienna 14 · The pattern 15 · Arguing for an explanation 12 · Your turn 14 · Counterfeits 9 · Return 3.
+
+---
+
+## First look
+
+Two people look out of the window in the morning.
+
+**Dee:** "The street is wet because it rained last night."
+
+**Eli:** "It rained last night, because the street is wet."
+
+Q: Both of them say "because". Are they doing the same thing? Write down what each one is trying to do.
+
+Reading:
+Read the two sentences slowly. They contain the same two facts, rain and a wet street, joined by the same word. Before you read on, write a sentence about what Dee is up to and a sentence about what Eli is up to. We come back to your answer at the end.
+
+Note: Two minutes of silent writing. Don't confirm anything. Many students say they are "saying the same thing backwards", which is half right and is the hook for the whole lecture.
+
+---
+
+## A loose end from last time
+
+- "You should take an umbrella, **because** it's going to rain."
+- "The glass broke **because** it fell."
+
+The first gives you a reason to **believe or do** something.
+
+The second doesn't. You can see the glass is broken.
+
+Q: If the second sentence isn't trying to convince you of anything, what is it for?
+
+Reading:
+Last lecture we said that "because" often marks a premise, and then admitted it sometimes doesn't. Nobody who says "the glass broke because it fell" is trying to persuade you that the glass broke. The pieces are on the floor. So the sentence must be doing some other job.
+
+Note: Take a few answers. You want someone to say "it tells you why" or "how it happened". Write "WHY" on the board and leave it there.
+
+---
+
+## Vienna, 1847
+
+IMAGE: Ignaz Semmelweis, portrait from 1860, or an engraving of the Vienna General Hospital | Public domain; Wikimedia Commons "Ignaz Semmelweis 1860.jpg"
+
+Ignaz Semmelweis is 28, a junior doctor in the largest maternity hospital in the world.
+
+Women are begging not to be admitted to his ward.
+
+Reading:
+Our story today is about a young Hungarian doctor, Ignaz Semmelweis, who worked at the Vienna General Hospital. The hospital offered free care to poor women giving birth, and in exchange the women were used to train doctors and midwives. It should have been the safest place in the city to have a baby.
+
+Note: Set the scene quickly. Germ theory does not exist yet. Doctors do not wash their hands between patients, and a stained coat is a sign of experience.
+
+---
+
+## Two clinics, one hospital
+
+The hospital had two maternity clinics, side by side. Women were sent to one or the other depending on the day of the week.
+
+| In 1846 | First Clinic | Second Clinic |
+|---|---|---|
+| Staffed by | doctors and medical students | midwives |
+| Mothers who died of childbed fever | about 11 in every 100 | fewer than 3 in every 100 |
+
+Q: You are Semmelweis. What is the first question you want answered?
+
+Reading:
+The two clinics took turns admitting patients, so the women in each were much the same. Yet a woman sent to the First Clinic was about four times as likely to die of "childbed fever", an infection that set in a day or two after the birth. Women in Vienna knew this. Some gave birth in the street on the way in, to avoid the First Clinic.
+
+Note: Figures are from Semmelweis's own tables as reported by Hempel, Philosophy of Natural Science, ch. 2 (11.4% and 2.7% for 1846); check before quoting. Students will say "why is the first one worse?" That is the question; get them to notice it is a why-question.
+
+---
+
+## Nobody doubted the facts
+
+Everyone agreed that more women were dying in the First Clinic. The hospital kept the records.
+
+The question was not **whether** it was happening.
+
+The question was **why**.
+
+- An answer to "Is it true?" is an **argument**.
+- An answer to "Why is it so?" is an **explanation**.
+
+Reading:
+This is the idea the whole lecture hangs on. Sometimes we don't know whether a claim is true, and we want reasons to believe it: that calls for an argument. Sometimes we already know that something is true, and we want to know why it is so: that calls for an explanation. Semmelweis did not need convincing that women were dying. He needed to know what was killing them.
+
+Note: Point at the "WHY" on the board. Stress that an explanation starts from something already accepted.
+
+---
+
+## The explanations on offer
+
+Doctors in 1847 had several:
+
+- **Bad air.** An unhealthy "atmosphere" hangs over the city.
+- **Overcrowding.** Too many women in each ward.
+- **Fear.** A priest with a bell walks through the First Clinic to reach the dying. The sight terrifies the patients.
+- **Rough handling.** Medical students examine women less gently than midwives do.
+
+Q: Pick one of these. If it were the right explanation, what else would you expect to be true?
+
+Reading:
+Notice that every one of these was a sensible suggestion for its time, and that they can't all be right. An explanation is itself a claim, and it can be true or false. The useful question to ask of each one is: if this really were the reason, what else would we expect to see?
+
+Note: This question is the heart of hypothesis testing (unit 10) in plain words. Let them work one through aloud: if it were the air, both clinics would suffer, since they share it.
+
+---
+
+## Checking them
+
+| Explanation | If it were right… | What he found |
+|---|---|---|
+| Bad air | both clinics would suffer | they share the same air |
+| Overcrowding | the fuller clinic would be worse | the Second Clinic was more crowded |
+| Fear of the priest | rerouting the priest would help | he rerouted the priest; no change |
+| Rough handling | gentler exams would help | exams were reduced; no change |
+
+Each explanation failed its check.
+
+Reading:
+Semmelweis went through the suggestions one at a time. The air could not be the answer, because both clinics breathed it. Crowding could not be the answer, because the safer clinic was the more crowded one. He even persuaded the priest to take a different route and to stop ringing the bell. The deaths went on as before.
+
+Note: Don't linger on each row. The pattern is what matters: each explanation predicts something, and the prediction can be checked.
+
+---
+
+## The clue
+
+In March 1847 his friend and colleague, Jakob Kolletschka, was cut on the finger by a student's knife during an autopsy.
+
+Within days Kolletschka was dead, with the same symptoms as the mothers.
+
+Q: What did the medical students do each morning that the midwives never did?
+
+Reading:
+A professor at the hospital was nicked by a scalpel while supervising the dissection of a corpse. He fell ill and died, and the illness looked just like childbed fever. Semmelweis asked himself what the First Clinic had in common with his friend's accident. The medical students began each day dissecting corpses, then walked to the ward and examined women in labour, with hands they had barely rinsed. Midwives did no dissections.
+
+Note: Let someone in the room say it. The moment of working it out for themselves is worth the thirty seconds of silence.
+
+---
+
+## His explanation
+
+```argmap
+E*: More mothers die of childbed fever in the First Clinic than in the Second
+X1: Medical students handle corpses before examining mothers
+X2: Something from the corpses is carried into the mothers on the students' hands   @2
+X3: Midwives do not handle corpses   @3
+X1 + X2 + X3 => E
+```
+
+The arrow says **explains**, not *supports*.
+
+Reading:
+Here is Semmelweis's explanation as a map. The claim at the bottom is the fact everyone already accepted. Philosophers call the thing being explained the *explanandum*, which is Latin for "what is to be explained". The claims above it say why it is so. The three of them only do the job together, so they share one arrow.
+
+Note: Three clicks. The word "explanandum" appears in the mapping tool, so introduce it here, once, without fuss. He called the something "cadaverous particles".
+
+---
+
+## The test
+
+In May 1847 he ordered everyone to wash their hands in a chlorine solution before entering the ward.
+
+Within a few months, deaths in the First Clinic fell to about the same level as the Second.
+
+Q: Has he now *shown* that his explanation is right? What would a doubter say?
+
+Reading:
+If something from the corpses was causing the fever, then removing it should stop the fever. Semmelweis chose a chlorine wash because it got rid of the smell of the dissecting room. The death rate in the First Clinic dropped sharply, to about 1 or 2 in every 100. Hold on to the question on the slide; we return to it after we have some vocabulary.
+
+Note: A doubter could say: maybe something else changed that spring; maybe it was a milder season. Good. That is why he needed an argument, which is where we are heading.
+
+---
+
+## Two jobs for "because"
+
+| | Argument | Explanation |
+|---|---|---|
+| Answers | Is it true? | Why is it so? |
+| Starts from | a claim someone might doubt | a fact already accepted |
+| Gives | reasons to believe it | what brought it about |
+| Aim | to convince | to help you understand |
+
+Reading:
+Use this table as your reference for the unit. An argument tries to move you from not believing something to believing it. An explanation takes something you already believe and tells you what lies behind it.
+
+Note: Keep this slide up while doing the next two.
+
+---
+
+## The doubt test
+
+Ask about the claim that comes with the "because":
+
+**Is the speaker treating this as something I might doubt, or as something I already accept?**
+
+- Might doubt it → the rest is there to convince you → **argument**.
+- Already accept it → the rest says why it's so → **explanation**.
+
+"You should see a doctor, because that cough has lasted a month."
+
+"You've been coughing because the heating dries out the air."
+
+Reading:
+Here is a test you can apply to any passage. Find the main claim, then ask how the speaker is treating it. In the first example, whether you should see a doctor is up for debate, and the month-long cough is offered as a reason: an argument. In the second, nobody doubts you've been coughing. The speaker is saying what causes it: an explanation.
+
+Note: Ask them to apply the test to each example aloud before you do.
+
+---
+
+## Same facts: the argument
+
+```argmap
+C*: It rained last night
+P: The street is wet
+P -> C
+```
+
+Eli didn't see the rain. The wet street is his **evidence**.
+
+Reading:
+Back to the window. Eli was asleep when it rained, if it did. He reasons from what he can see, the wet street, to what he can't, the rain. That is an argument: the wet street is the premise and the rain is the conclusion.
+
+Note: Ask how Eli's argument could go wrong: a street cleaner, a burst pipe. Arguments from evidence can have true premises and a false conclusion. That is unit 4.
+
+---
+
+## Same facts: the explanation
+
+```argmap
+E*: The street is wet
+X: It rained last night
+X => E
+```
+
+Dee knows it rained. The rain is the **cause**.
+
+In an argument the arrow runs from evidence to what it shows. In an explanation it runs from cause to effect.
+
+Reading:
+Dee can see the street is wet, and so can you. She is telling you why. Compare this map with the last one: the same two claims, with the arrow turned round. What was the conclusion of Eli's argument is the explaining claim in Dee's explanation.
+
+Note: This pair of slides is the answer to the opener. Don't announce that yet; let students notice.
+
+---
+
+## The same words do both jobs
+
+| | As an argument | As an explanation |
+|---|---|---|
+| because | "She's home, because her car is outside." | "She's home because her shift was cancelled." |
+| so | "The lights are off, so nobody's in." | "The power failed, so the lights went off." |
+| since | "Since he's limping, he must be hurt." | "He's limping since he twisted his ankle." |
+
+The words won't tell you. The doubt test will.
+
+Reading:
+Every word that can mark a premise or a conclusion can also mark an explanation. In the left column, the speaker is working something out from a clue. In the right column, the speaker already knows the fact and is saying what produced it. You have to ask what the sentence is being used for.
+
+Note: Have students read across each row and say which claim is "already known" in the right-hand column.
+
+---
+
+## Explanations come in kinds
+
+- **Cause:** "The bridge collapsed because a cable snapped."
+- **Purpose:** "She's saving money because she wants to study abroad."
+- **Function:** "Hearts beat to move blood around the body."
+- **Rule:** "You were fined because parking here is forbidden."
+
+All of them answer "why?" about something already accepted.
+
+Q: Give a *purpose* explanation and a *cause* explanation of the same fact: you are in this class.
+
+Reading:
+Not every explanation names a physical cause. We also explain what people do by what they want, explain parts of living things by what they are for, and explain outcomes by rules. What the kinds have in common is the starting point: a fact that isn't in dispute.
+
+Note: Purpose: "to get the credit". Cause: "the registrar put me here", "my alarm went off". The contrast gets a laugh and makes the point.
+
+---
+
+## Try these
+
+Q: "Mia failed the test because she didn't sleep the night before." Argument or explanation?
+
+Q: "Mia will fail the test, because she didn't sleep last night and she never does well when she's tired." Argument or explanation?
+
+Q: "The vaccine is safe: it was tested on forty thousand people before it was approved." Argument or explanation?
+
+Reading:
+Apply the doubt test to each. In the first, the failed test is a known fact. In the second, the test hasn't happened yet, so the speaker must be giving you reasons to expect a result. In the third, ask whether "the vaccine is safe" is being treated as settled or as something you need convincing of.
+
+Note: Explanation; argument; argument. The Mia pair is useful because it is the same person and the same lack of sleep, used once to explain and once to predict.
+
+---
+
+## Context decides
+
+"The dinosaurs died out because an asteroid struck the Earth."
+
+- Said to a ten-year-old at a museum: an **explanation**. She knows they died out.
+- Said by a geologist in 1980: the start of an **argument**. Most scientists did not accept it.
+
+Q: Can you think of another sentence that would be an explanation in one room and an argument in another?
+
+Reading:
+The same sentence can do either job, depending on who is speaking to whom. Both listeners accept that the dinosaurs died out. The difference is the asteroid. The ten-year-old takes it on trust. The scientists of 1980 did not, so the geologist had to give them reasons.
+
+Note: Good answers: "prices rose because of the tariffs", "crime fell because of the new policy". Anything where the fact is agreed and the cause is contested.
+
+---
+
+## When an explanation needs an argument
+
+IMAGE: The thin pale clay layer at the Cretaceous–Paleogene boundary in a rock face | Wikimedia Commons, search "K-Pg boundary"; check the licence on the photo chosen
+
+In 1980 Luis and Walter Alvarez found a thin layer of clay, all around the world, rich in **iridium**: rare on Earth, common in asteroids.
+
+```argmap
+C*: An asteroid struck the Earth when the dinosaurs died out
+P1: A layer of iridium-rich clay lies in rocks of that age all over the world
+P2: Iridium is rare in the Earth's crust and common in asteroids
+P1 + P2 -> C
+```
+
+Reading:
+An explanation is a claim, and claims can be doubted. When they are, the explainer has to turn round and argue. The Alvarez team argued that there really had been an impact: a layer of clay laid down at just the right time, found worldwide, full of a metal that mostly arrives from space. Ten years later the crater was identified, buried under the coast of Mexico.
+
+Note: The crater is Chicxulub, identified around 1990. Notice the map uses "supports" arrows: this is an argument that the explaining event happened.
+
+---
+
+## Back to Vienna
+
+Semmelweis had an explanation. His colleagues doubted it. So he needed an **argument** that it was the right one.
+
+```argmap
+C*: Something carried from corpses on doctors' hands causes childbed fever
+P1: Deaths fell sharply once doctors washed their hands in chlorine
+P2: The clinic where nobody handled corpses always had fewer deaths   @2
+P3: Kolletschka died of the same illness after a cut from an autopsy knife   @3
+P1 -> C
+P2 -> C  @2
+P3 -> C  @3
+```
+
+Reading:
+Compare this map with the earlier one. There, the corpse claim was doing the explaining, and the arrows said "explains". Here, that same claim sits at the bottom as a conclusion, and three pieces of evidence support it. Most of science works this way. Someone proposes an explanation, and then has to argue that it is the right one.
+
+Note: Three clicks. Ask which premise they find strongest. Most pick P1; point out that P1 alone invites the "maybe something else changed" reply, and P2 and P3 help close that door.
+
+---
+
+## How it ended
+
+He was right, and he lost.
+
+- He could not say what the "particles" were. Germs were twenty years away.
+- His explanation meant that doctors had been killing their patients.
+- He published late, and called his critics murderers.
+
+He lost his post in Vienna. He died in an asylum in 1865, aged 47.
+
+Q: Socrates last time, Semmelweis today. Why might a good argument fail to convince the people who most need to hear it?
+
+Reading:
+The hospital did not renew his contract, and hand-washing was dropped after he left. He spent his last years writing furious letters to professors across Europe. Within a generation, the work of Pasteur and Lister showed that germs cause infection, and hand-washing became the rule. Think about what made his audience so hard to convince. It was not weak evidence.
+
+Note: Be fair to the doctors: his claim had no mechanism they could recognise, and it accused them personally. Both points return in unit 7 (who to trust) and unit 10 (what makes an explanation good).
+
+---
+
+## Two questions for any explanation
+
+1. **Is the fact really a fact?** Check before you ask why.
+2. **Is this the right explanation?** What else could explain it? What would each rival lead you to expect?
+
+Semmelweis asked the second question four times before he found an answer that passed.
+
+Reading:
+Last time we ended with two questions for judging an argument. Explanations get two of their own. The first is easy to skip: people happily explain things that never happened. The second is what Semmelweis did with the bad air, the crowding and the priest. We return to both in unit 10.
+
+Note: Keep it brief; this is a signpost to unit 10.
+
+---
+
+## Your turn: a current case
+
+> Surveys in several countries show that reports of anxiety and depression among teenagers rose sharply after about 2012. One prominent explanation is that this is when most teenagers got smartphones with social media, which replaced time with friends and cut into sleep.
+
+Q: What is the fact being explained? What is the explanation? Is anyone arguing here, or only explaining?
+
+Reading:
+Here is a live debate with the same shape as the Vienna case. Separate the two parts of the passage. One part is the fact that most researchers accept. The other part is an account of why it happened, and that account is disputed.
+
+Note: Three minutes individually, then pairs. Fact: reported anxiety and depression rose after about 2012. Explanation: smartphones and social media, by way of less time with friends and less sleep. Check current research before class; this literature moves quickly.
+
+---
+
+## Rivals
+
+Other explanations that researchers have put forward:
+
+- Teenagers became more willing to **report** distress; the surveys changed, not the feelings.
+- School and exam **pressure** increased.
+- Worry about the wider world: money, climate, politics.
+
+Q: Choose one rival. If it were the right explanation and the smartphone one were wrong, what would you expect to find?
+
+Reading:
+Do what Semmelweis did. Take one explanation at a time and ask what you would expect to see if it were the real reason. If the rise were only a matter of being more willing to talk about feelings, for example, would you expect hospital admissions to rise as well? You don't need to settle the question. Practise asking it.
+
+Note: No verdict from the front. The skill is generating the check, not knowing the literature. Good students notice that several explanations could each be partly right.
+
+---
+
+## Your turn: map an explanation
+
+IMAGE: The dome of the Pantheon in Rome, interior view looking up at the oculus | Public domain photographs on Wikimedia Commons, "Pantheon dome"
+
+> Roman concrete has lasted two thousand years, while modern concrete can crumble in fifty. The Romans mixed in lumps of quicklime. When a crack forms and rainwater gets in, the lime dissolves and hardens again, sealing the crack.
+
+Q: What is the explanandum? Which claims do the explaining, and do they work together or separately?
+
+Reading:
+The dome of the Pantheon was poured about 1,900 years ago and is still the largest dome of its kind. In 2023 a team of engineers proposed the explanation in this passage. Draw the map before you look at the next slide: put the fact to be explained at the bottom and decide whether the explaining claims need each other.
+
+Note: Three minutes, on paper or in the tool. The research is Masic and colleagues, Science Advances, 2023.
+
+---
+
+## One way to map it
+
+```argmap
+E*: Roman concrete has lasted two thousand years
+X1: The Romans mixed lumps of quicklime into their concrete
+X2: When water enters a crack, the lime dissolves and hardens again, sealing the crack   @2
+X1 + X2 => E
+```
+
+Q: The passage says modern concrete "can crumble in fifty" years. Where, if anywhere, does that belong on the map?
+
+Reading:
+The two explaining claims are linked: the lime being there explains nothing unless you also know what the lime does. The remark about modern concrete is background. It sharpens the question, by showing that lasting two thousand years is unusual, but it doesn't explain anything.
+
+Note: Students often want to add the modern-concrete sentence as a third explainer. Ask: "Does it tell you why Roman concrete lasts?"
+
+---
+
+## Harder: both at once
+
+> Your sore throat is caused by a virus, so antibiotics won't help: they only kill bacteria.
+
+Q: Find the explanation hiding inside this argument. What is the conclusion of the argument?
+
+Reading:
+Real passages mix the two. Here a doctor explains your sore throat (a virus is causing it) and then uses that explanation as a premise in an argument about what to do. The conclusion is that antibiotics won't help. When you meet a mixed passage, ask what the speaker is finally trying to get you to accept.
+
+Note: Conclusion: antibiotics won't help. Premises: the sore throat is viral; antibiotics only kill bacteria. The first premise is also an explanation of the symptom. Mark the passage as an argument overall.
+
+---
+
+## Counterfeit 1: explaining what isn't so
+
+"Why do we only use ten per cent of our brains?"
+
+"Why does sugar make children hyperactive?"
+
+Neither is true. Brain scans show activity throughout the brain, and controlled studies find no effect of sugar on children's behaviour.
+
+**Before you ask why, ask whether.**
+
+Reading:
+A good explanation of a false "fact" is worthless, and it does harm: once you have a story about why something happens, you stop checking whether it happens. When someone offers you an explanation, the first move is to ask how we know the thing being explained is real.
+
+Note: In the sugar studies, parents who were told their child had been given sugar rated the child as more hyperactive, whatever the child had actually eaten. Students enjoy this. Ask what else they have heard explained that might not be so.
+
+---
+
+## Counterfeit 2: the circle
+
+In a play from 1673, a medical student is asked why opium puts people to sleep. He answers, to applause:
+
+> Because it contains a sleep-producing power.
+
+<p class="credit">Molière, <em>The Imaginary Invalid</em> (paraphrased)</p>
+
+Q: What is wrong with this as an explanation? Compare: "He can't sleep because he has insomnia."
+
+Reading:
+The student has repeated the fact in grander words. "It has a power to cause sleep" tells you nothing beyond "it causes sleep". A real explanation brings in something new, something you could check for yourself. "Insomnia" is a name for not being able to sleep, so it can't be the reason for it.
+
+Note: Molière was mocking the doctors of his day. Modern versions: "she's shy because she's an introvert"; "the economy shrank because of a recession".
+
+---
+
+## Counterfeit 3: explaining a belief away
+
+"You only believe in God because you were raised that way."
+
+"You only support that tax because you'd never have to pay it."
+
+These explain **why someone holds** a belief. They say nothing about **whether it is true**.
+
+Reading:
+This is the most tempting of the three, and you will meet it every day. Explaining how a person came to believe something is different from showing that the belief is false. People come to true beliefs for bad reasons all the time. If you want to show a claim is wrong, you have to deal with the claim and the reasons for it.
+
+Note: Philosophers call this the genetic fallacy. Don't require the name. It returns in unit 7 alongside ad hominem.
+
+---
+
+## Freud's own caution
+
+In 1927 Sigmund Freud explained religious belief as wish-fulfilment: we long for a protecting father, so we believe in one.
+
+He added that this does **not** show the belief is false. A girl may wish for a prince to come, he said, and now and then one does.
+
+Q: If explaining a belief doesn't show it is false, is the explanation any use at all in a debate? What could it do?
+
+Reading:
+Freud thought religious beliefs came from our deepest wishes. He was careful to say that a belief produced by a wish might still be true. What an explanation like his can do is raise a question: if you would believe this whether or not it were true, what other reasons do you have? The reasons still have to be examined.
+
+Note: The Future of an Illusion, ch. 6; check the passage before quoting. A good answer: it shifts the burden. It doesn't refute; it asks for independent reasons.
+
+---
+
+## A test you can use anywhere
+
+When you meet a "because":
+
+1. **Which claim is in question?** Is it treated as doubtful or as known?
+2. Doubtful → **argument.** Ask: do the reasons support it?
+3. Known → **explanation.** Ask: is it really so, and is this the right explanation?
+
+Reading:
+This sums up the lecture in three steps. The first step sorts the passage. The second and third tell you what to ask next, and the questions differ: you test an argument by its reasons, and an explanation by checking the fact and looking for rivals.
+
+Note: Pair this with last lecture's What / Why / So what.
+
+---
+
+## Return to the first look
+
+**Dee:** "The street is wet because it rained last night."
+
+**Eli:** "It rained last night, because the street is wet."
+
+Q: Look at what you wrote at the start. Who is arguing and who is explaining? Which claim does each of them treat as already known?
+
+Reading:
+Dee treats the wet street as known and tells you its cause: she is explaining. Eli treats the wet street as known too, and uses it as evidence for something he did not see: he is arguing. They have the same facts with the arrow pointing opposite ways.
+
+Note: Ask who changed their answer. "The same thing backwards" was nearly right: the same claims, with the direction reversed, and the direction is what matters.
+
+---
+
+## What to take away
+
+- An **argument** gives reasons to believe a claim. An **explanation** says why an accepted fact is so.
+- The same words mark both. Ask whether the claim is treated as doubtful or as known.
+- An explanation is itself a claim. When it is doubted, it needs an argument.
+- Before asking why, ask whether.
+- Explaining why someone believes a thing does not show the belief is false.
+
+Reading:
+If you remember one thing, remember the doubt test. The rest of the list follows from asking what a passage is trying to do.
+
+---
+
+## Before next time
+
+- **Graded activity 1:** sort passages into arguments, explanations and neither; then map one argument and one explanation.
+- **Next lecture:** how arguments are built. Premises that work alone, premises that work together, and the premises nobody says out loud.
+
+Q: One thing from today that is still unclear, or that you'd argue with.
+
+Reading:
+The activity for this unit covers both lectures. Give yourself about half an hour. You can check your answers as many times as you need to.
+
+Note: The last question is the exit ticket in class and the final annotation prompt online.
