@@ -52,9 +52,10 @@ export const stepSchema = z.object({
    * What the student does in this step:
    * `conclusion`: pick the main conclusion (answer taken from the next structure step);
    * `structure`: build the map (the default);
-   * `reword`: restate the claims on the finished map (answer taken from the previous structure step).
+   * `reword`: restate the claims on the finished map (answer taken from the previous structure step);
+   * `evaluate`: judge the links; `quiz`: answer ordinary questions (no map).
    */
-  task: z.enum(['conclusion', 'structure', 'reword', 'evaluate']).default('structure'),
+  task: z.enum(['conclusion', 'structure', 'reword', 'evaluate', 'quiz']).default('structure'),
   instructions: z.string(),
   /** Text added to the passage at this step, if any. Claims are marked `{{id|text}}`. */
   passage: z.string().default(''),
@@ -80,7 +81,41 @@ export const stepSchema = z.object({
   /** Other maps that also earn full credit; the best-scoring one is used. */
   alternatives: z.array(answerSchema).optional(),
   mistakes: z.array(mistakeSchema).optional(),
+  /** Quiz steps: the questions. Each entry is a question or a `classify` block; checked in compile.ts. */
+  questions: z.array(z.unknown()).optional(),
 });
+
+/** Texts may be written as bare numbers or words in YAML (`1990`, `Yes`); keep them as strings. */
+const text = z.union([z.string(), z.number()]).transform(String);
+
+export const quizOptionSchema = z
+  .object({ text, correct: z.boolean().default(false), why: z.string().optional() })
+  .strict();
+
+export const quizQuestionSchema = z
+  .object({
+    prompt: z.string(),
+    passage: z.string().optional(),
+    options: z.array(quizOptionSchema),
+    hint: z.string().optional(),
+    explain: z.string().optional(),
+    select: z.enum(['one', 'all']).default('one'),
+    shuffle: z.boolean().default(true),
+    poll: z.boolean().default(false),
+  })
+  .strict();
+
+export const quizClassifySchema = z
+  .object({
+    classify: z
+      .object({
+        prompt: z.string(),
+        categories: z.array(text),
+        items: z.array(z.object({ text, answer: text, hint: z.string().optional(), explain: z.string().optional() }).strict()),
+      })
+      .strict(),
+  })
+  .strict();
 
 export const lessonFileSchema = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/, 'lesson ids must be lowercase-with-dashes'),

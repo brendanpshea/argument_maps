@@ -3,17 +3,18 @@ import type { Diagram } from './model';
 
 /**
  * The model map of a lesson as a diagram. `stepNumber` (1-based) picks a step;
- * by default, the last structure or evaluate step. Evaluate steps include their
+ * by default, the last structure or evaluate step (quiz steps have no map). Evaluate steps include their
  * expected evaluations as badges.
  */
 export function diagramFromLesson(lesson: Lesson, stepNumber?: number): { diagram?: Diagram; error?: string } {
   const index =
     stepNumber !== undefined
       ? stepNumber - 1
-      : lesson.steps.map((s, i) => (s.task === 'structure' || s.task === 'evaluate' ? i : -1)).filter((i) => i >= 0).pop()!;
-  const step = lesson.steps[index];
-  if (!step) return { error: `lesson "${lesson.id}" has no step ${stepNumber}` };
+      : lesson.steps.map((s, i) => (s.task === 'structure' || s.task === 'evaluate' ? i : -1)).filter((i) => i >= 0).pop();
+  const step = index === undefined ? undefined : lesson.steps[index];
+  if (!step) return { error: stepNumber === undefined ? `lesson "${lesson.id}" has no mapping step` : `lesson "${lesson.id}" has no step ${stepNumber}` };
   const answer = step.answers[0];
+  if (!answer) return { error: `step ${stepNumber} of lesson "${lesson.id}" is a quiz step, which has no map` };
   const ids = [...new Set([answer.conclusion, ...answer.relations.flatMap((r) => [...r.from, r.to[0]])])];
   const sameSet = (a: string[], b: string[]) => a.length === b.length && a.every((x) => b.includes(x));
   return {

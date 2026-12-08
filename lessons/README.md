@@ -224,6 +224,94 @@ label (or the outline view):
 
 See `butler.yaml` for an example with one link of each kind.
 
+## Quiz steps
+
+A `quiz` step asks ordinary questions instead of building a map: "argument,
+explanation, or neither?" warm-ups, comprehension checks between mapping steps,
+or a whole activity with no map at all. A lesson made only of quiz steps is
+valid.
+
+```yaml
+steps:
+  - task: quiz
+    title: Argument or not?
+    instructions: Decide what each passage is doing.
+    # `passage:` is allowed, as on any step (it adds to the lesson passage); usually omitted.
+    questions:
+      - prompt: Which sentence is the conclusion?
+        passage: |            # optional text shown above the options (blank line = new paragraph)
+          Schools should ban phones. Students who have them out learn less.
+        options:
+          - text: Schools should ban phones.
+            correct: true
+          - text: Students who have them out learn less.
+            why: Is that what the speaker wants you to accept, or a reason for it?
+        hint: Look for the sentence the speaker wants you to believe.
+        explain: The other sentence is the reason offered for it.
+        select: one           # `one` (default) or `all`
+        shuffle: true         # default true; false keeps the authored order
+
+      - prompt: Should phones be banned in class?   # a poll: no option is `correct`
+        poll: true
+        options:
+          - { text: Yes, why: Keep your reason in mind; you'll map this argument below. }
+          - { text: No }
+
+      - classify:             # several questions that share the same options
+          prompt: Argument, explanation, or neither?
+          categories: [Argument, Explanation, Neither]
+          items:
+            - text: The road is wet because it rained overnight.
+              answer: Explanation
+              hint: Is the speaker trying to convince you the road is wet?
+              explain: Nobody doubts the road is wet; the speaker says why.
+```
+
+| Field | Meaning |
+|---|---|
+| `options` | At least 2. Each has `text`, and optionally `correct: true` and `why`. |
+| `why` | Shown when that option is picked and checked. |
+| `hint` | Shown on a wrong answer when the picked option has no `why`. Without a `why` or a `hint`, students see "Not quite. Look again." |
+| `explain` | Shown once the question is answered correctly. |
+| `select: one` | Radio buttons; exactly one option is `correct`. |
+| `select: all` | "Choose all that apply" checkboxes; at least one `correct`. Right only if exactly the correct set is picked. |
+| `poll: true` | No option is `correct`. Any pick counts as an answer, and the picked option's `why` is shown. |
+| `shuffle` | Options are shuffled, the same way for every student and every visit. `shuffle: false` keeps your order. |
+
+A `classify` block is shorthand for one single-choice question per item. Each
+item's text is shown as the passage of its question, the `categories` are the
+options (never shuffled), and `answer` must be one of them. The questions from
+one block are shown together under the block's prompt. `hint` and `explain` on
+an item work as on any question.
+
+How students use it:
+
+- The map editor, outline, and claim bank are not shown. The passage appears
+  only if the lesson's passage so far is not empty. A student's map carries
+  through a quiz step unchanged to the next mapping step.
+- **Check answers** is available once every question that is not yet right has
+  an answer. Right questions are marked and lock; wrong ones show the picked
+  option's `why`, else the `hint`, else the generic line. For `select: all`,
+  each wrongly picked option's `why` is shown, and if a correct option is
+  missing students are only told that something is missing. The feedback never
+  names the correct option, so write `why` and `hint` as questions that point
+  back at the text, as for `mistakes`.
+- The step is passed, and the next step unlocks, when every question is right.
+- A conclusion, reword, or evaluate step finds its neighbouring structure step
+  by skipping over quiz steps.
+
+Scoring: a quiz step earns credit only once passed. Then it earns the mean, over
+its non-poll questions, of 0.8 to the power of that question's wrong checks
+(1 if it has only polls). Each wrong Check on a question counts as one wrong
+check for that question, until the question is first right. Like every step,
+a quiz step is worth the same as any other in the lesson score.
+
+`npm test` checks every lesson. For the options, give the wrong ones a `why`
+only where the mistake is tempting; a short, plain `hint` on the question is
+usually enough. In author mode, **Show model answer** marks the correct options.
+
+See `argument-or-not.yaml` for an example.
+
 ## Multi-step lessons
 
 Each step adds text to the passage, and its `answer` is the **whole** map

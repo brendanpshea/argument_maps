@@ -1,13 +1,14 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { stringify as toYaml } from 'yaml';
 import { evaluationKeys, gradeStep, hasRewordStep, matchNodes, withKeyEvaluations, type GradeResult } from '../grading/grade';
+import { canCheckQuiz, checkQuiz, isQuizEmpty, normalizeQuiz, pickOption, quizFraction, quizPassed, type Verdict } from '../grading/quiz';
 import { mapFromAnswer } from '../model/layout';
 import * as ops from '../model/ops';
 import { stableShuffle } from '../model/shuffle';
 import { emptyMap, isBank, type ArgumentMap, type ClaimSource, type Lesson, type LessonKind, type Span } from '../model/types';
 import { vocab } from '../model/vocab';
 import { describeChanges } from '../model/describe';
-import type { LessonProgress, ProgressStore } from '../storage/progress';
+import { freshProgress, resetKeepingCredit, type LessonProgress, type ProgressStore } from '../storage/progress';
 import { lessonScore } from '../storage/score';
 import { downloadMapJson, readMapFile } from './exportMap';
 import { Feedback } from './Feedback';
@@ -15,6 +16,7 @@ import { ClaimBank } from './ClaimBank';
 import { MapEditor, type WordingEdit } from './MapEditor';
 import { Outline } from './Outline';
 import { Passage } from './Passage';
+import { Quiz } from './Quiz';
 
 interface Props {
   lesson: Lesson;
@@ -55,9 +57,9 @@ const contentKey = (m: ArgumentMap) =>
 
 const OUTLINE_MODE_KEY = 'argument-maps:outline-mode';
 
-const fresh = (): LessonProgress => ({ stepIndex: 0, maps: [emptyMap()], scores: [null], misses: [0], completed: false });
+const fresh = freshProgress;
 const untouched = (p: LessonProgress) =>
-  p.stepIndex === 0 && !p.completed && p.maps.length === 1 && !p.maps[0].nodes.length && p.scores.every((s) => s == null) && p.misses.every((m) => m === 0);
+  p.stepIndex === 0 && !p.completed && p.maps.length === 1 && !p.maps[0].nodes.length && p.scores.every((s) => s == null) && p.misses.every((m) => m === 0) && p.quiz.every(isQuizEmpty);
 
 export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
   const [progress, setProgress] = useState<LessonProgress>(() => {
@@ -85,6 +87,10 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
   const map = progress.maps[stepIndex] ?? emptyMap();
   const isLast = stepIndex === lesson.steps.length - 1;
   const task = step.task;
+  const isQuiz = task === 'quiz';
+  const quizState = useMemo(() => normalizeQuiz(step.questions, progress.quiz[stepIndex]), [step, progress.quiz, stepIndex]);
+  /** What the last Check said about each wrong question; cleared when the student changes that answer. */
+  const [verdicts, setVerdicts] = useState<(Verdict | null)[]>([]);
 
   // Just opening a lesson (or resetting it) leaves nothing to remember.
   useEffect(() => (untouched(progress) ? store.clear(lesson.id) : store.save(lesson.id, progress)), [store, lesson.id, progress]);
@@ -93,6 +99,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
 
   const { mapping } = useMemo(() => matchNodes(lesson, map), [lesson, map]);
   const modelMap = useMemo(() => {
+    if (step.task === 'quiz') return emptyMap();
     const model = mapFromAnswer(lesson, step.answers[0]);
     return step.task === 'evaluate' ? withKeyEvaluations(lesson, step, model) : model;
   }, [lesson, step]);
@@ -151,7 +158,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
   };
 
   const freeReword = task === 'reword' && lesson.rewording === 'free';
-  const passed = !!result && result.earned === result.possible && (!freeReword || compared);
+  const passed = isQuiz ? quizPassed(quizState) : !!result && result.earned === result.possible && (!freeReword || compared);
   /** Steps unlock one at a time: a student moves on only after getting the current step fully right. */
   const unlocked = (index: number) => authorMode || index < progress.maps.length;
   const canAdvance = !isLast && (passed || unlocked(stepIndex + 1));
@@ -173,16 +180,19 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
     setResult(null);
     setCompared(false);
     setShowModel(false);
+    setVerdicts([]);
     setProgress((p) => {
       const maps = [...p.maps];
       const scores = [...p.scores];
       const misses = [...p.misses];
+      const quiz = [...p.quiz];
       // A newly unlocked step starts from the student's own (correct) map. (Authors can jump
       // ahead; fill any steps skipped on the way so saved progress has no gaps.)
       for (let i = 0; i <= index; i++) if (!maps[i]) maps[i] = structuredClone(maps[i - 1] ?? maps[p.stepIndex] ?? emptyMap());
       while (scores.length <= index) scores.push(null);
       while (misses.length <= index) misses.push(0);
-      return { ...p, stepIndex: index, maps, scores, misses };
+      while (quiz.length <= index) quiz.push(null);
+      return { ...p, stepIndex: index, maps, scores, misses, quiz };
     });
   };
 
@@ -194,7 +204,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
 
   // After a reload, a step the student already got right stays passed (if the map still is right).
   useEffect(() => {
-    if (progress.scores[stepIndex] !== 1 || freeReword) return;
+    if (progress.scores[stepIndex] !== 1 || freeReword || isQuiz) return;
     const r = gradeStep(lesson, stepIndex, map);
     if (r.earned === r.possible) setResult(r);
     // Only on opening the lesson.
@@ -223,6 +233,33 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
     );
     // A free-rewording step counts once the student confirms the comparison.
     if (!(task === 'reword' && lesson.rewording === 'free')) recordScore(r.possible ? r.earned / r.possible : 0);
+  };
+
+  const pickAnswer = (question: number, option: number) => {
+    const q = step.questions[question];
+    if (quizState.right[question]) return;
+    const next = structuredClone(quizState);
+    next.picks[question] = pickOption(q, quizState.picks[question], option);
+    setVerdicts((v) => v.map((x, i) => (i === question ? null : x)));
+    setProgress((p) => ({ ...p, quiz: p.quiz.map((s, i) => (i === p.stepIndex ? next : s)) }));
+  };
+
+  const checkAnswers = () => {
+    const { state, verdicts: checked } = checkQuiz(step.questions, quizState);
+    const fraction = quizFraction(state);
+    setVerdicts(checked);
+    setProgress((p) => {
+      const scores = [...p.scores];
+      scores[p.stepIndex] = fraction;
+      const done = quizPassed(state) && p.stepIndex === lesson.steps.length - 1;
+      return { ...p, scores, quiz: p.quiz.map((s, i) => (i === p.stepIndex ? state : s)), completed: p.completed || done };
+    });
+    const wrong = checked.filter((v) => v && !v.right).length;
+    announce(
+      wrong === 0
+        ? `All correct. ${isLast ? 'Lesson complete.' : 'Step complete: you can go on to the next step.'}`
+        : `${state.right.filter(Boolean).length} of ${state.right.length} right. ${wrong} ${wrong === 1 ? 'answer needs' : 'answers need'} another look.`,
+    );
   };
 
   const importMap = async (file: File) => {
@@ -257,9 +294,10 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
     if (!confirm(keeps ? 'Erase your maps and start this lesson again? Your score so far is kept, and so are your wrong tries.' : 'Erase all your work on this lesson?')) return;
     setResult(null);
     setShowModel(false);
+    setVerdicts([]);
     // Where the score is reported to a course, a reset must not let a student retry for full credit:
     // the wrong-try counts stay (and the best score already reported is never lowered).
-    if (keeps) setProgress((p) => ({ ...fresh(), misses: p.misses }));
+    if (keeps) setProgress(resetKeepingCredit);
     else {
       store.clear(lesson.id);
       setProgress(fresh());
@@ -281,6 +319,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
           {lesson.title}
         </h1>
         {progress.scores.some((s) => s != null) && <span className="lesson-score">Score {score}%</span>}
+        {!isQuiz && (
         <button
           className="outline-toggle"
           aria-pressed={outlineMode}
@@ -297,6 +336,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
         >
           Outline mode
         </button>
+        )}
         {lesson.steps.length > 1 && (
           <nav className="steps" aria-label="Steps">
             {lesson.steps.map((s, i) => (
@@ -332,14 +372,16 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
           <p className="instructions" ref={instructions} tabIndex={-1}>
             {step.instructions}
           </p>
-          <Passage
-            lesson={lesson}
-            stepIndex={stepIndex}
-            usedSpans={map.nodes.flatMap((n) => (isBank(n.source) ? [] : [n.source]))}
-            readOnly={showModel || task === 'reword' || task === 'evaluate'}
-            addLabel={task === 'conclusion' ? `This is the ${vocab(lesson.kind).conclusion}` : undefined}
-            onAddClaim={(span: Span, text: string) => (task === 'conclusion' ? pickConclusion(span, text) : setMap(ops.addNode(map, text, span)))}
-          />
+          {(!isQuiz || lesson.steps.slice(0, stepIndex + 1).some((s) => s.passage)) && (
+            <Passage
+              lesson={lesson}
+              stepIndex={stepIndex}
+              usedSpans={map.nodes.flatMap((n) => (isBank(n.source) ? [] : [n.source]))}
+              readOnly={showModel || isQuiz || task === 'reword' || task === 'evaluate'}
+              addLabel={task === 'conclusion' ? `This is the ${vocab(lesson.kind).conclusion}` : undefined}
+              onAddClaim={(span: Span, text: string) => (task === 'conclusion' ? pickConclusion(span, text) : setMap(ops.addNode(map, text, span)))}
+            />
+          )}
           {task === 'structure' && (
             <ClaimBank
               lesson={lesson}
@@ -350,6 +392,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
             />
           )}
 
+          {!isQuiz && (
           <div className="actions">
             <button className="primary" onClick={check} disabled={task === 'conclusion' ? !map.conclusion : !map.nodes.length}>
               {task === 'conclusion' ? 'Check' : task === 'reword' ? 'Check wording' : task === 'evaluate' ? 'Check evaluations' : 'Check my map'}
@@ -365,6 +408,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
               </button>
             )}
           </div>
+          )}
 
           {result && !showModel && (
             <Feedback
@@ -381,10 +425,10 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
               }}
             />
           )}
-          {passed && !isLast && <p className="done">Step complete. Continue to the next step when you're ready.</p>}
-          {passed && isLast && <p className="done">Lesson complete. Nice work!</p>}
+          {!isQuiz && passed && !isLast && <p className="done">Step complete. Continue to the next step when you're ready.</p>}
+          {!isQuiz && passed && isLast && <p className="done">Lesson complete. Nice work!</p>}
 
-          {task !== 'conclusion' && !outlineMode && (
+          {task !== 'conclusion' && !isQuiz && !outlineMode && (
             <details className="outline-wrap">
               <summary>
                 <h2>Outline view</h2> (edit with the keyboard)
@@ -406,8 +450,8 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
           <details className="more">
             <summary>Save, load, and reset</summary>
             <div className="actions">
-              <button onClick={() => downloadMapJson(lesson.id, stepIndex, map)}>Download map file</button>
-              <button onClick={() => fileInput.current?.click()}>Load map file…</button>
+              {!isQuiz && <button onClick={() => downloadMapJson(lesson.id, stepIndex, map)}>Download map file</button>}
+              {!isQuiz && <button onClick={() => fileInput.current?.click()}>Load map file…</button>}
               <input
                 ref={fileInput}
                 type="file"
@@ -419,7 +463,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
                   e.target.value = '';
                 }}
               />
-              {authorMode && <button onClick={copyAnswerYaml}>Copy answer YAML</button>}
+              {authorMode && !isQuiz && <button onClick={copyAnswerYaml}>Copy answer YAML</button>}
               <button className="danger" onClick={reset}>
                 Reset lesson
               </button>
@@ -429,6 +473,30 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
           {message && <p className="message">{message}</p>}
         </section>
 
+        {isQuiz ? (
+          <section className="canvas quiz-main" aria-label="Questions">
+            {showModel && <div className="model-banner">Model answer (read-only)</div>}
+            <Quiz stepIndex={stepIndex} questions={step.questions} state={quizState} verdicts={verdicts} showModel={showModel} onPick={pickAnswer} />
+            <div className="actions">
+              <button className="primary" onClick={checkAnswers} disabled={showModel || passed || !canCheckQuiz(step.questions, quizState)}>
+                Check answers
+              </button>
+              {authorMode && (
+                <button onClick={() => setShowModel((v) => !v)} aria-pressed={showModel}>
+                  {showModel ? 'Back to my answers' : 'Show model answer (author)'}
+                </button>
+              )}
+              {!isLast && (
+                <button className={passed ? 'primary' : ''} onClick={(e) => e.detail <= 1 && goTo(stepIndex + 1)} disabled={!canAdvance} title={canAdvance ? undefined : 'Get every question right to continue'}>
+                  Next step →
+                </button>
+              )}
+            </div>
+            {!passed && !canCheckQuiz(step.questions, quizState) && <p className="hint">Answer every question to check.</p>}
+            {passed && !isLast && <p className="done">Step complete. Continue to the next step when you're ready.</p>}
+            {passed && isLast && <p className="done">Lesson complete. Nice work!</p>}
+          </section>
+        ) : (
         <section className="canvas" aria-label={outlineMode ? 'Your map (outline)' : 'Your map (drag and drop)'}>
           {showModel && <div className="model-banner">Model answer (read-only)</div>}
           {task === 'conclusion' && !showModel ? (
@@ -475,6 +543,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
           />
           )}
         </section>
+        )}
       </main>
     </div>
   );

@@ -98,8 +98,10 @@ What is reported to the LMS:
 The score: each step is worth the same and earns credit only once it is passed.
 Mapping steps (structure, reword) earn full credit however many tries it took.
 Pick steps (conclusion, evaluate) earn 0.8 per wrong Check, compounding: 100%,
-80%, 64%, and so on. The score is round(100 x credit / steps), and it is shown
-in the lesson header. In a package, "Reset lesson" clears the maps but keeps the
+80%, 64%, and so on. Quiz steps decay per question: once every question is
+right, the step earns the mean over its non-poll questions of 0.8 per wrong
+Check on that question (polls are never wrong). The score is round(100 x credit / steps), and it is shown
+in the lesson header. In a package, "Reset lesson" clears the maps and quiz answers but keeps the
 wrong-try counts and the best score, so resetting cannot be used to retry for
 full credit. The constants are in `src/storage/score.ts`.
 

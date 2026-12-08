@@ -1,0 +1,76 @@
+id: argument-or-not
+title: Argument or not?
+description: A warm-up with questions about everyday passages, then a first short map.
+claimMode: marked
+
+steps:
+  - task: quiz
+    title: Warm-up questions
+    instructions: Answer each question, then press Check answers. You can change a wrong answer and check again.
+    questions:
+      - prompt: Should shops charge for plastic bags?
+        poll: true
+        options:
+          - text: Yes
+            why: Keep your reason in mind. Later you will see how a reason and a conclusion fit together.
+          - text: No
+            why: Keep your reason in mind. Later you will see how a reason and a conclusion fit together.
+          - text: I'm not sure
+
+      - classify:
+          prompt: Argument, explanation, or neither?
+          categories: [Argument, Explanation, Neither]
+          items:
+            - text: The road is wet because it rained overnight.
+              answer: Explanation
+              hint: Is the speaker trying to convince you the road is wet, or does everyone already agree it is?
+              explain: Nobody doubts the road is wet. The speaker says why it is.
+            - text: You should take an umbrella today. The forecast says rain, and the sky is already dark.
+              answer: Argument
+              hint: Is the speaker trying to get you to do something? What reasons do they give?
+              explain: The first sentence is what the speaker wants you to accept. The other two are reasons for it.
+            - text: Bananas are a good source of potassium.
+              answer: Neither
+              hint: Is anyone being persuaded of anything, or is anything being explained?
+              explain: This just reports a fact. There is no reason given and nothing explained.
+            - text: Our café should stay open late. Most of its customers are students who study at night, and nowhere else nearby is open after nine.
+              answer: Argument
+              hint: Look for a sentence the speaker wants you to accept, and for sentences that back it up.
+              explain: The speaker wants you to agree the café should stay open late, and gives two reasons.
+
+      - prompt: Which of these are reasons the speaker gives for the conclusion?
+        select: all
+        passage: |
+          We should walk to the cinema. It is only ten minutes away, and parking there is expensive.
+        options:
+          - text: It is only ten minutes away.
+            correct: true
+          - text: Parking there is expensive.
+            correct: true
+          - text: We should walk to the cinema.
+            why: Is that a reason, or is it what the speaker wants you to accept?
+          - text: The cinema sells popcorn.
+            why: The speaker never says that.
+        hint: A reason is a sentence that is meant to back up the conclusion.
+        explain: Both reasons are offered to back up the conclusion, "We should walk to the cinema."
+
+  - task: conclusion
+    title: Find the main conclusion
+    instructions: Which claim is the writer trying to get you to accept? Select it in the passage.
+    passage: |
+      {{c1|The library should open on Sundays}}. {{c2|Many students have no quiet place to study at home}},
+      and {{c3|Sunday is the only day some of them are free to read}}.
+    conclusionHints:
+      c2: Is that what the writer wants you to accept, or a reason for it?
+      c3: Is that what the writer wants you to accept, or a reason for it?
+
+  - title: Map the argument
+    instructions: Add the claims, then show which claims are reasons for the conclusion.
+    answer:
+      conclusion: c1
+      relations:
+        - { type: support, from: [c2], to: c1 }
+        - { type: support, from: [c3], to: c1 }
+    mistakes:
+      - relation: { type: support, from: [c1], to: c2 }
+        message: Which claim is the writer trying to get you to accept? The arrow points toward it.

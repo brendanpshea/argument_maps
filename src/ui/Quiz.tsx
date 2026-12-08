@@ -1,0 +1,110 @@
+import { GENERIC_WRONG, gradeQuestion, type Verdict } from '../grading/quiz';
+import type { Question, QuizState } from '../model/types';
+
+interface Props {
+  /** Used to give each question's inputs a unique name. */
+  stepIndex: number;
+  questions: Question[];
+  state: QuizState;
+  /** What the last Check said about each wrong question (null where there is nothing to say). */
+  verdicts: (Verdict | null)[];
+  /** Author mode's model answer: marks the correct options. */
+  showModel?: boolean;
+  onPick: (question: number, option: number) => void;
+}
+
+const paragraphs = (text: string) => text.split(/\n\n/).map((p, i) => <p key={i}>{p}</p>);
+
+function QuestionView({ q, i, props, compact }: { q: Question; i: number; props: Props; compact: boolean }) {
+  const { state, verdicts, showModel, stepIndex } = props;
+  const right = state.right[i];
+  const verdict = right ? null : verdicts[i];
+  const name = `quiz-${stepIndex}-${i}`;
+  const type = q.select === 'all' ? 'checkbox' : 'radio';
+  // Right answers stay on screen after a reload: a poll still shows what its picked option said.
+  const rightMessages = right ? gradeQuestion(q, state.picks[i]).messages : [];
+
+  return (
+    <fieldset className={`quiz-question${compact ? ' compact' : ''}${right ? ' is-right' : verdict ? ' is-wrong' : ''}`} disabled={!!showModel}>
+      <legend>
+        {compact ? (
+          <>
+            <span className="visually-hidden">{q.prompt}: </span>
+            {q.passage}
+          </>
+        ) : (
+          q.prompt
+        )}
+        {q.select === 'all' && <span className="quiz-select-note"> (choose all that apply)</span>}
+      </legend>
+      {!compact && q.passage && <div className="quiz-passage">{paragraphs(q.passage)}</div>}
+      <div className="quiz-options">
+        {q.options.map((o, k) => (
+          <label key={k} className="quiz-option">
+            <input
+              type={type}
+              name={name}
+              checked={state.picks[i].includes(k)}
+              disabled={right}
+              onChange={() => props.onPick(i, k)}
+            />
+            <span>{o.text}</span>
+            {showModel && o.correct && <span className="quiz-key"> ✓ correct</span>}
+          </label>
+        ))}
+      </div>
+      <div className="quiz-feedback" aria-live="polite">
+        {right && (
+          <>
+            <p className="quiz-right">
+              <span aria-hidden="true">✓ </span>
+              {q.poll ? 'Answer recorded.' : 'Correct.'}
+            </p>
+            {rightMessages.map((m, n) => (
+              <p key={n}>{m}</p>
+            ))}
+            {q.explain && <p className="quiz-explain">{q.explain}</p>}
+          </>
+        )}
+        {verdict && !verdict.right && (
+          <>
+            <p className="quiz-wrong">
+              <span aria-hidden="true">✗ </span>
+              {verdict.messages[0] === GENERIC_WRONG ? GENERIC_WRONG : <strong>Not quite.</strong>}
+            </p>
+            {verdict.messages.filter((m) => m !== GENERIC_WRONG).map((m, n) => (
+              <p key={n}>{m}</p>
+            ))}
+          </>
+        )}
+      </div>
+    </fieldset>
+  );
+}
+
+/** The questions of a quiz step. Questions made from one `classify` block share a heading and sit close together. */
+export function Quiz(props: Props) {
+  const { questions } = props;
+  const blocks: number[][] = [];
+  questions.forEach((q, i) => {
+    const last = blocks[blocks.length - 1];
+    if (q.group !== undefined && last && questions[last[0]].group === q.group) last.push(i);
+    else blocks.push([i]);
+  });
+  return (
+    <div className="quiz">
+      {blocks.map((block) =>
+        questions[block[0]].group !== undefined ? (
+          <div key={block[0]} className="quiz-group">
+            <h3 className="quiz-group-prompt">{questions[block[0]].prompt}</h3>
+            {block.map((i) => (
+              <QuestionView key={i} q={questions[i]} i={i} props={props} compact />
+            ))}
+          </div>
+        ) : (
+          <QuestionView key={block[0]} q={questions[block[0]]} i={block[0]} props={props} compact={false} />
+        ),
+      )}
+    </div>
+  );
+}
