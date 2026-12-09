@@ -12,39 +12,62 @@ anything that looks like maths. No formal logic beyond unit 5.
 A deck stands in for a textbook chapter: online students read it in Perusall
 with the reading text under each slide. Forty slides is the ceiling.
 
+**A deck is built from its outcomes outward.** Each outcome gets a block, in
+this order, and the build reports any outcome that lacks a step
+(`npm run check:decks`; tags are described in `decks/README.md`):
+
+1. **Teach:** the idea and its definition.
+2. **Model:** at least two worked examples, done for the student. Where the
+   skill is a procedure, one of them is shown step by step.
+3. **Practice:** only then, a question the student answers alone.
+4. **Check:** one question on the "Check yourself" slide.
+
 | Section | Slides | What it does |
 |---|---|---|
-| First look | 1 | A short case and a question students answer in writing. Revisited at the end. |
-| What you will be able to do | 1 | Five outcomes, each a verb. |
-| The story, part 1 | 3–4 | A historical case. Ends with an exercise students get stuck on and a bridge slide listing the tools they need. About six minutes. |
-| The tools | 10–14 | Definitions, then each skill as numbered steps followed by a worked example. Short examples from several fields; real quotations, some recent. |
-| The story, part 2 | 3–4 | The tools applied to the thing that was hard. How it ended. |
-| Your turn | 3–4 | A current debate to map or sort, with one model answer. |
-| Counterfeits | 2–3 | The bad forms that imitate this unit's good form. |
-| A test you can use anywhere | 1 | The unit's procedure in three lines. |
-| Return to the first look | 1 | |
+| Opening argument | 1–2 | A real, interesting argument and a question about it. No background needed to follow it. |
+| Why this matters | 1 | What the lecture's skill is for, in the student's own life. |
+| What you will be able to do | 1 | Four or five outcomes, each a verb. |
+| One block per outcome | 6–8 each | Teach, model, practice, as above. |
+| Putting it together | 2–3 | One longer case that uses every outcome. |
 | What to take away | 1 | Five bullets. |
 | Review: key terms | 1–2 | Glossary table. |
 | Check yourself | 1 | One question per outcome. Answers in the reading text only. |
-| Before next time | 1 | |
+| References | generated | From `course/refs.bib`. |
 
-Rules that held up in unit 1:
+Rules:
 
-- **The story has a job.** Say why we are going there, stop it at a problem
-  the tools will solve, and come back. History that does no work gets cut.
-- **Every skill is a procedure.** Numbered steps, then the steps run on one
-  example, then students try.
+- **The lecture is about its outcomes, not its story.** A thinker or a
+  historical case is a *source of examples* threaded through the blocks:
+  two or three sentences of background, then their arguments. Unit 1 uses
+  Socrates this way.
+- **Nothing sits outside an outcome.** There are no free-standing sections
+  for "counterfeits", "a test you can use anywhere" or "before next time".
+  Bad forms appear as non-examples inside the outcome they imitate.
+- **Examples before questions.** Never ask a student to do what the deck
+  has not yet shown twice.
+- **Questions address one reader.** "Write down…", "Decide before reading
+  on." A question never assumes a partner, a group or a classroom; pairing
+  suggestions go in the teacher note only.
+- **Nothing depends on what the student hasn't seen.** A film, book or
+  sketch may be used only if the slide supplies everything needed.
+- **Procedures are shown being done.** A map is built click by click beside
+  its passage; a passage is shown with its conclusion, premises and
+  indicator words marked (`passage` blocks).
+- **Say what the tool is for.** When a technique is introduced (standard
+  form, maps), one slide says what it lets you see that prose hides.
 - **Every slide has a `Reading:` block** written to the student, and a
-  teacher `Note:`. Slides that can be skipped in class say "Reference" in the
-  note.
-- **Quotations are real and checked.** The teacher note says what each was
-  checked against. Mix of sources: philosophers, courts, scientists,
-  campaigners, athletes, novels, and current debates.
-- **Lecture A** leans on story, pattern and procedure. **Lecture B** leans on
+  teacher `Note:`. Slides that can be skipped in class say "Reference" in
+  the note.
+- **Sources are cited** with keys from `course/refs.bib`; the build makes
+  the references slide. Quotations are real and checked, and the teacher
+  note says against what. Translations of Plato and other ancient texts are
+  our own, in plain modern English, with the standard passage numbers.
+- **Visual interest:** no more than two text-only slides in a row. Maps,
+  flow charts, marked passages, tables, cartoons from the unit's sheet
+  (`decks/images/uNN-prompts.md`, heads only for the long dead), and
+  photographs from Wikimedia Commons where a real image matters.
+- **Lecture A** leans on pattern and procedure. **Lecture B** leans on
   objections, evaluation and longer mapping.
-- **Pictures:** one sheet of sixteen cartoons per unit
-  (`decks/images/uNN-prompts.md`), heads only for the long dead. Photographs
-  linked from Wikimedia Commons where a real image matters.
 
 ## What an activity contains
 
