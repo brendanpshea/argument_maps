@@ -1144,3 +1144,462 @@ entries:
     though it is itself a sweeping claim, which makes a lively classroom question.
   use: your turn
   difficulty: 1
+# ---------------- COURSE-WRITTEN (current issues) ----------------
+# Written for the course, not quotations: never put in quotation marks or attribute to anyone.
+# See "Course-written entries" in README.md. checked: written, author: course.
+- id: u02-cw-bottle-deposits
+  pattern: linked
+  field: politics
+  domain: environment
+  era: current
+  author: course
+  work: Letter to a regional newspaper
+  year: 2026
+  checked: written
+  topic: bottle-deposit-schemes
+  stance: for
+  proposition: The country should add a refundable deposit to drinks bottles and cans.
+  contested: false
+  quality: good
+  passage: >-
+    Every spring our litter-pick fills sacks with the same thing: plastic bottles and cans. People drop
+    them because, once empty, they are worth nothing to anyone. Put a small refundable deposit on each one
+    and that changes overnight. An empty can that is worth money does not stay in a hedge for long; if
+    the drinker doesn't take it back, somebody else will.
+  standard_form:
+  - 'P1: Bottles and cans are dropped because empties are worth nothing.'
+  - 'P2: A deposit would make every empty worth money.'
+  - 'P3: Things worth money get picked up, by the drinker or by someone else.'
+  - 'C (unstated): A deposit scheme would greatly reduce bottle and can litter (and so should be introduced).'
+  map: P1 + P2 + P3 -> C
+  why: Three premises that only work together (cover any one and the case collapses), with the conclusion
+    implied by "that changes overnight"; good for the cover test.
+  use: worked example
+  difficulty: 2
+- id: u02-cw-congestion-charge
+  pattern: convergent
+  field: politics
+  domain: transport
+  era: current
+  author: course
+  work: Speaker at a city consultation meeting
+  year: 2026
+  checked: written
+  topic: congestion-charging
+  stance: for
+  proposition: The city should charge drivers to enter the centre at peak times.
+  contested: true
+  quality: good
+  passage: >-
+    I'm a delivery driver, so you might expect me to be against this. I'm not. A peak-time charge would
+    clear enough traffic that I could do my round in less time, which is worth more to me than the fee.
+    It would also pay for the buses the council keeps saying it can't afford. And frankly, the air on
+    the ring road at eight in the morning is something nobody should have to breathe.
+  standard_form:
+  - 'P1: A charge would cut traffic enough to save drivers who need to be there more than it costs them.'
+  - 'P2: The money raised would pay for better buses.'
+  - 'P3: The air in the centre at rush hour is unhealthy, and less traffic would improve it.'
+  - 'C: The city should bring in a peak-time charge.'
+  map: P1 -> C; P2 -> C; P3 -> C
+  why: Three independent reasons, each of which would still count if the others were removed; the opening
+    sentence is about the speaker, not a premise.
+  use: worked example
+  difficulty: 1
+- id: u02-cw-tipping-screens
+  pattern: chain
+  field: economics
+  domain: consumer choices
+  era: current
+  author: course
+  work: Comment under a newspaper column
+  year: 2026
+  checked: written
+  topic: tipping-prompts
+  stance: against
+  proposition: Shops and cafés should prompt customers to tip on the card screen.
+  contested: false
+  quality: good
+  passage: >-
+    The tip screen at the coffee counter isn't a harmless option. It's turned round to face you while
+    the person who served you watches, so saying no feels rude. That means people tip out of
+    embarrassment rather than gratitude, and once most people tip, the shop can quietly hold down wages
+    and let customers top them up. I'd rather pay a higher price and know the staff are paid properly.
+  standard_form:
+  - 'P1: The screen is shown while the server watches, so refusing feels rude.'
+  - 'IC1: People tip out of embarrassment rather than gratitude.'
+  - 'IC2: Once most people tip, the shop can hold down wages.'
+  - 'C: Cafés should drop tip prompts and pay staff properly through prices.'
+  map: P1 -> IC1; IC1 -> IC2; IC2 -> C
+  why: A chain in which each claim is the reason for the next; students can test it by asking which link
+    is weakest (IC1 to IC2 is the leap).
+  use: practice
+  difficulty: 2
+- id: u02-cw-rent-control-supply
+  pattern: unstated premise
+  field: economics
+  domain: housing
+  era: current
+  author: course
+  work: Small landlord speaking on a local radio phone-in
+  year: 2026
+  checked: written
+  topic: rent-control
+  stance: against
+  proposition: The city should cap how much rents can rise each year.
+  contested: true
+  quality: good
+  passage: >-
+    I own two flats, that's all. If rents are capped below what my mortgage and repairs go up by, I'll
+    sell, and the people who buy will most likely live in them themselves. That's two fewer flats for
+    rent. Multiply me by every small landlord in the city and a cap makes renting harder to find, not
+    easier.
+  standard_form:
+  - 'P1: If a cap holds rent below rising costs, small landlords will sell.'
+  - 'P2: Buyers will often live in the homes rather than let them.'
+  - 'P3 (unstated): Many small landlords face costs that rise faster than the cap would allow.'
+  - 'IC: A cap reduces the number of homes for rent.'
+  - 'C: A rent cap would make it harder to find a place to rent.'
+  map: P1 + P2 + P3 -> IC; IC -> C
+  why: The argument quietly assumes that the speaker's situation is typical; making P3 explicit is where
+    a listener would push back. Pair with u07-cw-rent-caps-landlords (an argument from the other side).
+  use: practice
+  difficulty: 2
+- id: u02-cw-assisted-dying-choice
+  pattern: linked
+  field: medicine
+  domain: health and medicine
+  era: current
+  author: course
+  work: Letter to a member of parliament from a former hospice nurse
+  year: 2026
+  checked: written
+  topic: assisted-dying
+  stance: for
+  proposition: The law should allow terminally ill adults to get medical help to end their lives.
+  contested: true
+  quality: good
+  passage: >-
+    I nursed dying patients for twenty years. Most deaths can be made peaceful, but not all; some people
+    suffer at the end in ways no drug we are allowed to give will reach. A competent adult who is
+    already dying, and who asks clearly and repeatedly, is the best judge of whether those last weeks are
+    worth living. The law should let them decide, with safeguards, rather than decide for them.
+  standard_form:
+  - 'P1: Some terminally ill patients suffer at the end in ways that cannot be relieved.'
+  - 'P2: A competent, dying adult who asks clearly and repeatedly is the best judge of whether their remaining
+    life is worth living.'
+  - 'P3 (unstated): The law should let people make decisions where they are the best judge, unless others
+    are harmed.'
+  - 'C: The law should allow assisted dying for such adults, with safeguards.'
+  map: P1 + P2 + P3 -> C
+  why: A linked argument from experience and a principle; the phrase "with safeguards" quietly answers
+    an objection. Pair with u12-cw-assisted-dying-pressure, a strong argument on the other side.
+  use: practice
+  difficulty: 2
+- id: u02-cw-universal-school-meals
+  pattern: convergent
+  field: education
+  domain: education (school)
+  era: current
+  author: course
+  work: Parent speaking at a school-board meeting
+  year: 2026
+  checked: written
+  topic: free-school-meals
+  stance: for
+  proposition: Every primary-school child should get a free lunch, whatever the family income.
+  contested: true
+  quality: good
+  passage: >-
+    Right now, free lunches only go to families under an income line. But plenty of families just above
+    it are struggling too, and they get nothing. Means-testing also means forms, and some parents who
+    qualify never fill them in. And when every child eats the same lunch, nobody is the poor kid with the
+    different tray. Give every child a free lunch.
+  standard_form:
+  - 'P1: Many families just above the income line also struggle.'
+  - 'P2: Some families who qualify never claim, because of the forms.'
+  - 'P3: When every child gets the same lunch, no child is marked out as poor.'
+  - 'C: Every primary-school child should get a free lunch.'
+  map: P1 -> C; P2 -> C; P3 -> C
+  why: Three separate reasons, each about a different problem with means-testing; good for showing a convergent
+    map and for asking which reason an opponent would find hardest to answer.
+  use: worked example
+  difficulty: 1
+- id: u02-cw-sack-the-coach
+  pattern: chain
+  field: sport
+  domain: sport
+  era: current
+  author: course
+  work: Supporters' club newsletter
+  year: 2026
+  checked: written
+  topic: firing-a-coach
+  stance: for
+  proposition: The club should sack its head coach before the end of the season.
+  contested: false
+  quality: mixed
+  passage: >-
+    It's time for the coach to go. We have lost the lead in the last ten minutes in five of our last seven
+    games. That isn't bad luck; that's a team that is not fit enough to last ninety minutes, and fitness is
+    the coach's job. With nine games left, a new coach still has time to sort it out before we go down.
+  standard_form:
+  - 'P1: The team has lost late leads in five of its last seven games.'
+  - 'IC1: The players are not fit enough to last a full match.'
+  - 'P2: Fitness is the coach''s responsibility.'
+  - 'IC2: The coach is failing at his job.'
+  - 'P3: A new coach would have time to fix it in nine games.'
+  - 'C: The club should sack the coach now.'
+  map: P1 -> IC1; IC1 + P2 -> IC2; IC2 + P3 -> C
+  why: A chain with linked steps; the move from P1 to IC1 is the weakest link ("That isn't bad luck"
+    asserts rather than argues), which students can spot once the map is drawn.
+  use: practice
+  difficulty: 2
+- id: u02-cw-kettle-recall
+  pattern: linked
+  field: other
+  domain: work and business
+  era: current
+  author: course
+  work: Product-safety manager's email to the board
+  year: 2026
+  checked: written
+  topic: product-recalls
+  stance: for
+  proposition: The company should recall its new cordless kettle.
+  contested: false
+  quality: good
+  passage: >-
+    We have had three reports of the kettle's base overheating, and our own lab has now reproduced it: when
+    the kettle is put back on the base while still wet underneath, the contacts can short. Customers do
+    that every day. I don't see how we can leave this on sale. A recall will cost us; a house fire would
+    cost far more, and not only in money.
+  standard_form:
+  - 'P1: The base can short and overheat when the kettle is put back wet.'
+  - 'P2: Customers routinely put kettles back wet.'
+  - 'IC: The fault will happen in normal use.'
+  - 'P3: The harm from a fire outweighs the cost of a recall.'
+  - 'C: The kettle should be recalled.'
+  map: P1 + P2 -> IC; IC + P3 -> C
+  why: An everyday chain with linked steps and an implied conclusion ("I don't see how we can leave this
+    on sale"); no politics, real stakes.
+  use: check
+  difficulty: 1
+- id: u02-cw-deposit-dispute
+  pattern: unstated premise
+  field: law
+  domain: housing
+  era: current
+  author: course
+  work: Tenant's email to a letting agent
+  year: 2026
+  checked: written
+  topic: tenancy-deposits
+  stance: neutral
+  contested: false
+  quality: good
+  passage: >-
+    You have kept £300 of my deposit for "redecoration". The marks on the living-room wall are where my
+    sofa touched it for three years. That's ordinary wear and tear, so I'm asking for the full deposit
+    back.
+  standard_form:
+  - 'P1: The marks come from a sofa touching the wall over three years.'
+  - 'IC: The marks are ordinary wear and tear.'
+  - 'P2 (unstated): A landlord may not take money from a deposit for ordinary wear and tear.'
+  - 'C: The full deposit should be returned.'
+  map: P1 -> IC; IC + P2 -> C
+  why: The rule that does the real work is never stated because both sides know it; a clean, short missing-premise
+    case with no politics.
+  use: worked example
+  difficulty: 1
+- id: u02-cw-sugar-tax-against
+  pattern: chain
+  field: economics
+  domain: public health
+  era: current
+  author: course
+  work: Shopkeeper's letter to a local paper
+  year: 2026
+  checked: written
+  topic: sugar-taxes
+  stance: against
+  proposition: The government should extend the tax on sugary drinks to sweets and snacks.
+  contested: true
+  quality: mixed
+  passage: >-
+    Taxing sweets won't make anyone thinner. My customers who want a treat will still buy one; they'll just
+    pay more for it. That means the tax mainly takes money from families on low incomes, who spend a bigger
+    share of their budget on food. A tax that hits the poorest hardest and doesn't change behaviour is
+    just a tax.
+  standard_form:
+  - 'P1: People who want a treat will still buy it at a higher price.'
+  - 'IC1: The tax will not change what people eat.'
+  - 'P2: Low-income families spend a bigger share of their budget on food.'
+  - 'IC2: The tax falls hardest on the poorest.'
+  - 'C: Extending the tax is a bad idea.'
+  map: P1 -> IC1; P2 -> IC2; IC1 + IC2 -> C
+  why: Two short chains meet at the conclusion; P1 rests on one shopkeeper's impression, which makes it
+    a good place for an objection.
+  use: practice
+  difficulty: 2
+- id: u02-cw-primary-homework
+  pattern: unstated conclusion
+  field: education
+  domain: education (school)
+  era: current
+  author: course
+  work: Parent's message to a class teacher
+  year: 2026
+  checked: written
+  topic: primary-homework
+  stance: against
+  proposition: Seven-year-olds should get homework every night.
+  contested: false
+  quality: good
+  passage: >-
+    By the time my seven-year-old gets home it is half past five. He needs to eat, play outside for a bit,
+    have a bath and be in bed by half seven. The nightly worksheet takes forty minutes and ends in tears
+    most days. Reading together, he loves. I'll leave you to draw your own conclusion.
+  standard_form:
+  - 'P1: There is very little time between getting home and bedtime.'
+  - 'P2: The worksheet takes forty minutes and often ends in tears.'
+  - 'P3: Reading together is something he enjoys.'
+  - 'C (unstated): Nightly worksheets should be replaced by reading together.'
+  map: P1 + P2 -> IC (the worksheet does more harm than good); IC + P3 -> C
+  why: The conclusion is left for the teacher to draw, and students have to decide how strong a conclusion
+    the premises support (drop the worksheet? all homework?).
+  use: practice
+  difficulty: 2
+- id: u02-cw-civic-service-year
+  pattern: linked and convergent
+  field: politics
+  domain: family life
+  era: current
+  author: course
+  work: Student's speech in a debating competition
+  year: 2026
+  checked: written
+  topic: national-civic-service
+  stance: for
+  proposition: Every 18-year-old should do a paid year of civic service.
+  contested: true
+  quality: mixed
+  length: long
+  words: 190
+  passage: >-
+    Imagine finishing school and spending a year not in a classroom and not stacking shelves, but working
+    in a care home, on a flood-defence crew or in a library in a town you have never visited. I want to
+    argue that every 18-year-old should do exactly that, paid, for a year.
+
+    First, our care homes and councils are short of hands, and young people have hands. A year of service
+    would fill real gaps, not invented ones. Second, most of us grow up meeting only people like us. If
+    everyone serves, and teams are mixed on purpose, the girl from the farm works beside the boy from the
+    estate, and both learn the country is bigger than their street. Third, many of us leave school with
+    no idea what we want to do. A year of real work, with a wage, is a better way to find out than a
+    degree started by default and dropped after a term.
+
+    Yes, it would cost money. But we already pay for gaps in care and for courses nobody finishes. I'd
+    rather pay for a year that fills one and prevents the other.
+  standard_form:
+  - 'P1: Care homes and councils are short of workers, and service would fill real gaps.'
+  - 'P2: Mixed teams would bring together young people who would otherwise never meet.'
+  - 'P3: A year of paid work helps people decide what to do next better than a default degree.'
+  - 'P4: We already pay for unfilled care gaps and abandoned courses.'
+  - 'P5: A service year would reduce both costs.'
+  - 'IC (reply to cost objection): The cost is partly offset.'
+  - 'C: Every 18-year-old should do a paid year of civic service.'
+  map: P1 -> C; P2 -> C; P3 -> C; P4 + P5 -> IC; IC -> C
+  why: A longer passage with three convergent reasons marked by "First… Second… Third" and a linked reply
+    to an anticipated objection; good end-of-lecture mapping, and P5 is the premise most open to doubt.
+  use: activity
+  difficulty: 3
+- id: u02-cw-ebikes-trails
+  pattern: unstated premise
+  field: other
+  domain: environment
+  era: current
+  author: course
+  work: Hiker's post on a walking-club forum
+  year: 2026
+  checked: written
+  topic: e-bikes-on-trails
+  stance: against
+  proposition: Electric mountain bikes should be allowed on the forest footpaths.
+  contested: false
+  quality: mixed
+  passage: >-
+    The footpaths through the forest were cut for walkers. An e-bike can climb them at twenty miles an
+    hour without the rider even breathing hard, and these paths are one person wide with blind bends.
+    Somebody is going to get hurt. Keep them to the forestry roads.
+  standard_form:
+  - 'P1: E-bikes can go fast uphill on the footpaths.'
+  - 'P2: The paths are narrow with blind bends.'
+  - 'P3 (unstated): Fast riders and walkers meeting on narrow blind bends will cause accidents.'
+  - 'C: E-bikes should be kept to the forestry roads.'
+  map: P1 + P2 + P3 -> C
+  why: '"Somebody is going to get hurt" states the hidden premise only loosely; students must make it explicit
+    and then see that ordinary bikes could meet the same objection.'
+  use: check
+  difficulty: 2
+- id: u02-cw-meat-grazing-land
+  pattern: unstated premise
+  field: economics
+  domain: agriculture and food
+  era: current
+  author: course
+  work: Hill farmer's letter to a food magazine
+  year: 2026
+  checked: written
+  topic: meat-eating
+  stance: for
+  proposition: Eating meat from animals raised on grass is morally acceptable.
+  contested: true
+  quality: good
+  passage: >-
+    Most of the land on our hill farm is too steep, too wet and too rocky to grow a single vegetable. What
+    it grows is grass, and people can't eat grass. Sheep can. Our flock lives outdoors on that grass all
+    year and turns it into food. Tell everyone to stop eating meat and this hillside feeds nobody.
+  standard_form:
+  - 'P1: The land cannot grow crops, only grass.'
+  - 'P2: People cannot eat grass, but sheep can turn it into food.'
+  - 'P3: The sheep live outdoors on that grass.'
+  - 'P4 (unstated): Producing food from land that could not otherwise feed anyone, with animals living
+    outdoors, is acceptable.'
+  - 'C (unstated): Eating meat from grass-raised animals like these is acceptable.'
+  map: P1 + P2 + P3 + P4 -> C
+  why: A strong argument from the other side of u12-cw-meat-and-dogs, with both its value premise and its
+    conclusion left unstated; students must supply them, and notice that the argument covers grass-fed
+    hill farming, not all meat.
+  use: practice
+  difficulty: 2
+- id: u02-cw-plasma-unpaid
+  pattern: linked
+  field: medicine
+  domain: health and medicine
+  era: current
+  author: course
+  work: Blood-service volunteer's letter to a health magazine
+  year: 2026
+  checked: written
+  topic: paying-plasma-donors
+  stance: against
+  proposition: Plasma donors should be paid.
+  contested: true
+  quality: good
+  passage: >-
+    Paying for plasma sounds like a quick way to get more of it. But think about who is most tempted by the
+    money: people who badly need it, and some of them will play down an illness or a recent risk on the
+    health questionnaire so they aren't turned away. An unpaid donor has no reason to lie. When the whole
+    system depends on honest answers, paying donors makes the supply less safe.
+  standard_form:
+  - 'P1: Payment most attracts people who badly need money.'
+  - 'P2: Some of them will hide health risks so as not to be turned away.'
+  - 'P3: Unpaid donors have no reason to hide risks.'
+  - 'P4: The safety of the supply depends on honest answers.'
+  - 'C: Paying donors makes the plasma supply less safe (so donors should not be paid).'
+  map: P1 + P2 + P3 + P4 -> C
+  why: >-
+    A linked argument whose premises only work together (cover P2 and the money stops mattering); the other
+    side of u08-cw-paying-plasma-donors. The weak spot to probe is whether testing of donations removes the
+    worry.
+  use: practice
+  difficulty: 2

@@ -763,3 +763,452 @@ entries:
     a comparison across teams) separates a cause from a coincidence.'
   work: Moneyball (film)
   year: 2011
+# ---------------- COURSE-WRITTEN (current issues) ----------------
+# Written for the course, not quotations: never put in quotation marks or attribute to anyone.
+# See "Course-written entries" in README.md. checked: written, author: course.
+- id: u09-cw-ltn-corner-shop
+  pattern: post hoc
+  field: politics
+  domain: transport
+  era: current
+  author: course
+  work: Supporter's post in a neighbourhood social-media group
+  year: 2026
+  checked: written
+  topic: low-traffic-neighbourhoods
+  stance: for
+  proposition: The council should keep the low-traffic scheme that closes side streets to through traffic.
+  contested: true
+  quality: flawed
+  passage: >-
+    For everyone moaning about the road closures: since the planters went in, the corner shop is busier than
+    it's ever been. The owner told me so himself. Quieter streets bring people out walking, and walkers
+    shop locally. The scheme is working.
+  standard_form:
+  - 'P1: Since the closures began, the corner shop is busier.'
+  - 'C: The closures made the shop busier (so the scheme is working).'
+  map: P1 -> C (weak)
+  why: >-
+    Post hoc: the shop may be busier for many reasons (a new flat block, a rival closing, the season).
+    The mechanism offered is plausible, which is what makes it tempting. Pair with u06-cw-ltn-consultation,
+    a flawed argument from the other side.
+  use: worked example
+  difficulty: 1
+- id: u09-cw-breakfast-clubs
+  pattern: common cause (confounder)
+  field: education
+  domain: education (school)
+  era: current
+  author: course
+  work: Head teacher's bid for funding
+  year: 2026
+  checked: written
+  topic: breakfast-clubs
+  stance: for
+  proposition: The school should be funded to give every pupil a free breakfast.
+  contested: false
+  quality: mixed
+  passage: >-
+    In our school, pupils who eat breakfast before lessons get noticeably better marks than pupils who
+    don't. If we give every child a free breakfast, we can expect the marks of the non-eaters to rise to
+    match.
+  standard_form:
+  - 'P1: Pupils who eat breakfast get better marks than those who do not.'
+  - 'IC: Eating breakfast causes better marks.'
+  - 'C: Giving everyone breakfast will raise the marks of those who now skip it.'
+  map: P1 -> IC; IC -> C
+  why: >-
+    A plausible conclusion on weak grounds: families who manage breakfast every day may differ in many
+    ways (income, sleep, routines) that also affect marks. A good case for the unit's question "what else
+    could link A and B?"; the policy might still be right for other reasons.
+  use: worked example
+  difficulty: 2
+- id: u09-cw-sport-and-mood
+  pattern: reverse causation
+  field: education
+  domain: education (school)
+  era: current
+  author: course
+  work: School governor at a meeting about the timetable
+  year: 2026
+  checked: written
+  topic: compulsory-school-sport
+  stance: for
+  proposition: Every pupil should do an hour of team sport every day.
+  contested: false
+  quality: flawed
+  passage: >-
+    The pupils who play in school teams are clearly the happiest in the school: more friends, more
+    confident, fewer days off. Team sport does that for young people. Make an hour of it compulsory for
+    everyone and we'll see the same in all of them.
+  standard_form:
+  - 'P1: Pupils in school teams are happier and more confident.'
+  - 'IC: Team sport makes pupils happier and more confident.'
+  - 'C: Compulsory team sport would make all pupils happier.'
+  map: P1 -> IC; IC -> C
+  why: >-
+    The arrow may run the other way: confident, sociable pupils are the ones who join teams. Forcing an
+    anxious pupil into a team may not have the same effect at all.
+  use: practice
+  difficulty: 2
+- id: u09-cw-free-buses-neighbour-town
+  pattern: natural experiment
+  field: economics
+  domain: transport
+  era: current
+  author: course
+  work: Transport planner's briefing to councillors
+  year: 2026
+  checked: written
+  topic: fare-free-buses
+  stance: for
+  proposition: The town should make its buses free to ride.
+  contested: true
+  quality: good
+  figures:
+  - Illustrative only, invented for the exercise; introduce with "Suppose…".
+  passage: >-
+    Suppose two neighbouring towns of similar size had almost identical bus use for years. Then one made
+    its buses free and the other didn't, and in the next two years, bus trips in the free town rose by about
+    a third while the other town's stayed flat. Petrol prices, weather and the economy were the same for
+    both. That's about as close to a fair test as we get outside a laboratory, and it suggests making fares
+    free really does get more people on buses.
+  standard_form:
+  - 'P1: The two towns were alike and had similar bus use before the change.'
+  - 'P2: Only one made buses free; afterwards its bus use rose while the other''s did not.'
+  - 'P3: Outside factors (petrol, weather, economy) affected both towns equally.'
+  - 'C: Free fares probably caused the rise in bus use.'
+  map: P1 + P2 + P3 -> C
+  why: A natural experiment explained in plain words, with the comparison town ruling out rivals; the numbers
+    are a supposition. Students can ask what difference between the towns could still spoil it.
+  use: worked example
+  difficulty: 2
+- id: u09-cw-standing-desks-trial
+  pattern: controlled comparison (small trial)
+  field: science
+  domain: work and business
+  era: current
+  author: course
+  work: Office manager's email to staff
+  year: 2026
+  checked: written
+  topic: standing-desks
+  stance: neutral
+  contested: false
+  quality: good
+  passage: >-
+    Thanks to everyone who took part in the standing-desk trial. Remember, we drew names out of a hat for who
+    got a desk first, so the two groups were alike to start with. After three months, the standing-desk group
+    reported less back pain than the group still waiting, and nobody else in the office had changed anything.
+    So we're buying desks for everyone who wants one.
+  standard_form:
+  - 'P1: Desks were given to a randomly chosen group, so the groups were alike at the start.'
+  - 'P2: After three months the desk group reported less back pain.'
+  - 'P3: Nothing else changed between the groups.'
+  - 'C: The desks probably reduced back pain.'
+  map: P1 + P2 + P3 -> C
+  why: >-
+    A miniature randomised trial in an everyday setting; drawing names out of a hat is the key move.
+    A follow-up question: the reports were self-reported and people knew which group they were in. Could
+    expectation explain some of it?
+  use: practice
+  difficulty: 2
+- id: u09-cw-ev-chargers-petrol
+  pattern: post hoc / common cause
+  field: technology
+  domain: energy and climate
+  era: current
+  author: course
+  work: Local campaigner's speech
+  year: 2026
+  checked: written
+  topic: electric-cars
+  stance: for
+  proposition: Most drivers should switch to an electric car for their next car.
+  contested: true
+  quality: flawed
+  passage: >-
+    Since the town put in fifty new charging points, the petrol station on the bypass says its sales are
+    down. The chargers are getting people out of petrol cars. Build fifty more and we'll finish the job.
+  standard_form:
+  - 'P1: After the chargers were installed, petrol sales fell.'
+  - 'IC: The chargers caused people to switch from petrol.'
+  - 'C: More chargers would cause more switching.'
+  map: P1 -> IC; IC -> C
+  why: >-
+    Post hoc, with a common cause close at hand: if people were already switching to electric cars, that
+    would explain both why the council installed chargers and why petrol sales fell. Pair with u06-cw-ev-battery-cousin.
+  use: practice
+  difficulty: 2
+- id: u09-cw-delivery-apps-weight
+  pattern: common cause (confounder)
+  field: medicine
+  domain: public health
+  era: current
+  author: course
+  work: Health columnist's blog
+  year: 2026
+  checked: written
+  topic: food-delivery-apps
+  stance: for
+  proposition: Councils should limit takeaway-delivery services near schools.
+  contested: false
+  quality: flawed
+  passage: >-
+    Look at a map of where the takeaway-delivery apps operate and a map of childhood obesity, and they
+    overlap almost exactly. The apps are making our children fat. Councils need to rein them in.
+  standard_form:
+  - 'P1: Areas served by delivery apps tend to have higher childhood obesity.'
+  - 'IC: Delivery apps cause childhood obesity.'
+  - 'C: Councils should restrict delivery apps.'
+  map: P1 -> IC; IC -> C
+  why: The apps operate in dense urban areas, which differ from other areas in many ways (incomes, takeaway
+    shops on every corner, less outdoor space). A map overlap is a correlation between places, not people.
+  use: practice
+  difficulty: 2
+- id: u09-cw-office-air-purifiers
+  pattern: controlled comparison (rival ruled out)
+  field: science
+  domain: work and business
+  era: current
+  author: course
+  work: Facilities manager's report
+  year: 2026
+  checked: written
+  topic: indoor-air-quality
+  stance: neutral
+  contested: false
+  quality: good
+  passage: >-
+    Sick days on the third floor fell over the winter after we installed air purifiers. My first thought was
+    that it might just have been a mild flu season. So I checked the second floor, which has the same kind
+    of staff and didn't get purifiers: their sick days were the same as last winter. The season can't
+    explain the difference, so the purifiers look like they helped.
+  standard_form:
+  - 'P1: Sick days fell on the floor with purifiers.'
+  - 'P2: On a similar floor without purifiers, sick days did not fall.'
+  - 'IC: The season does not explain the fall.'
+  - 'C: The purifiers probably helped.'
+  map: P2 -> IC; P1 + IC -> C
+  why: A model of testing a rival cause with a comparison group, in the voice of someone who thinks aloud;
+    good for showing the unit's procedure being done.
+  use: worked example
+  difficulty: 1
+- id: u09-cw-uniform-behaviour
+  pattern: common cause (selection)
+  field: education
+  domain: education (school)
+  era: current
+  author: course
+  work: Letter to a local paper
+  year: 2026
+  checked: written
+  topic: school-uniforms
+  stance: for
+  proposition: Schools should require a strict uniform.
+  contested: false
+  quality: flawed
+  passage: >-
+    Every school in this area with a strict uniform has better behaviour than the schools without. It's
+    obvious why: dress smart, act smart. Our school should bring in blazers and ties.
+  standard_form:
+  - 'P1: Schools with strict uniforms have better behaviour.'
+  - 'IC: Strict uniforms cause better behaviour.'
+  - 'C: Our school should bring in a strict uniform.'
+  map: P1 -> IC; IC -> C
+  why: Schools that enforce strict uniforms may also enforce other rules, have different intakes or be
+    oversubscribed; the uniform may be a sign of a strict school rather than the cause. "It's obvious why"
+    hides the leap.
+  use: check
+  difficulty: 1
+- id: u09-cw-airport-noise-sleep
+  pattern: dose-response (good causal reasoning)
+  field: medicine
+  domain: transport
+  era: current
+  author: course
+  work: Resident's submission to a planning inquiry
+  year: 2026
+  checked: written
+  topic: airport-expansion
+  stance: against
+  proposition: The airport should be allowed to add a second runway and night flights.
+  contested: true
+  quality: good
+  passage: >-
+    Our residents' group asked people along the flight path to keep a sleep diary for a month. The closer
+    to the runway people lived, the more often they woke in the night, and on the nights the wind sent the
+    planes the other way, everyone slept better, wherever they lived. It isn't just that noisy streets are
+    poorer streets. The planes themselves are waking us, and night flights will make it worse.
+  standard_form:
+  - 'P1: Waking rose step by step with closeness to the runway.'
+  - 'P2: On nights when planes flew the other way, people slept better regardless of where they lived.'
+  - 'IC: The aircraft noise itself causes the waking (not other features of the area).'
+  - 'C: Night flights from a second runway would make sleep worse.'
+  map: P1 -> IC; P2 -> IC; IC -> C
+  why: >-
+    Two kinds of evidence against a confounder: a dose-response pattern and a within-person comparison
+    (same people, different nights). The diaries are a small, self-selected sample, which is worth noting.
+  use: practice
+  difficulty: 3
+- id: u09-cw-camera-regression
+  pattern: regression to the mean
+  field: politics
+  domain: policing
+  era: current
+  author: course
+  work: Council press release
+  year: 2026
+  checked: written
+  topic: speed-cameras
+  stance: for
+  proposition: The council should put speed cameras at more junctions.
+  contested: true
+  quality: flawed
+  passage: >-
+    Last year, the Station Road junction had more crashes than any other in the county, so we put a camera
+    there. This year crashes at the junction have fallen sharply. The camera has proved its worth, and we
+    will be installing more.
+  standard_form:
+  - 'P1: The camera was placed at the junction after a year with unusually many crashes.'
+  - 'P2: Crashes fell the next year.'
+  - 'C: The camera caused the fall.'
+  map: P1 + P2 -> C (weak)
+  why: >-
+    A junction picked for an unusually bad year is likely to have a less bad year next, camera or not
+    (regression to the mean). Students do not need the term to see the point: compare with similar junctions
+    that got no camera. Pair with u03-cw-average-speed-cameras.
+  use: worked example
+  difficulty: 3
+- id: u09-cw-herbal-sleep-remedy
+  pattern: placebo / post hoc
+  field: medicine
+  domain: health and medicine
+  era: current
+  author: course
+  work: Customer review on a pharmacy website
+  year: 2026
+  checked: written
+  topic: herbal-remedies
+  stance: for
+  proposition: The herbal sleep remedy works.
+  contested: false
+  quality: flawed
+  passage: >-
+    Five stars! I'd been sleeping terribly for weeks, so I bought these. I started them on Monday and by the
+    weekend I was sleeping like a baby. They really work.
+  standard_form:
+  - 'P1: The reviewer began taking the remedy during a bad spell.'
+  - 'P2: Within a week, sleep improved.'
+  - 'C: The remedy caused the improvement.'
+  map: P1 + P2 -> C (weak)
+  why: People buy remedies when things are at their worst, and bad spells often end anyway; expectation can
+    also help. Without a comparison, the review cannot separate the remedy from time and belief.
+  use: practice
+  difficulty: 1
+- id: u09-cw-alcohol-minimum-price
+  pattern: causal conclusion after several lines of evidence
+  field: medicine
+  domain: public health
+  era: current
+  author: course
+  work: Public-health lecturer's blog post for students
+  year: 2026
+  checked: written
+  topic: alcohol-minimum-pricing
+  stance: for
+  proposition: Governments should set a minimum price per unit of alcohol.
+  contested: true
+  quality: mixed
+  length: long
+  words: 183
+  passage: >-
+    Suppose a country brings in a minimum price per unit of alcohol, and over the next few years deaths from
+    alcohol-related disease fall. Can we say the policy caused it? Not from that alone. Deaths might have
+    been falling already. The economy might have dipped, leaving people with less to spend. A new treatment
+    might have arrived.
+
+    Here is what would make me more confident. First, a neighbouring country with similar drinking habits,
+    and no minimum price, whose deaths did not fall over the same years. Second, sales records showing that
+    the cheapest, strongest drinks, the only ones the policy made dearer, were the ones that fell, while
+    sales of wine and beer at normal prices barely changed. Third, the biggest fall among the heaviest
+    drinkers on low incomes, who are the people who buy those drinks. If all three line up, the rivals start
+    to run out of room: a recession or a new treatment would not pick out cheap cider and one group of
+    drinkers. That's the kind of case I'd want before saying the policy works, and before copying it.
+  standard_form:
+  - 'P1: A fall in deaths after the policy is compatible with several rival causes.'
+  - 'P2: A similar country without the policy shows no fall (rules out a general trend).'
+  - 'P3: Sales fell only for the products the policy made dearer.'
+  - 'P4: The fall is largest in the group who buy those products.'
+  - 'C: If P2-P4 hold, the policy probably caused the fall.'
+  map: P1 -x (simple post hoc); P2 + P3 + P4 -> C
+  why: A longer passage that sets out what evidence would separate a cause from its rivals, entirely as a
+    supposition; good for an end-of-lecture map and for the idea that a pattern predicted in advance is
+    stronger than a single before-and-after.
+  use: activity
+  difficulty: 3
+- id: u09-cw-twenty-limit-region
+  pattern: controlled comparison (rival found)
+  field: politics
+  domain: transport
+  era: current
+  author: course
+  work: Motoring-group volunteer's submission to a council review
+  year: 2026
+  checked: written
+  topic: twenty-mph-limits
+  stance: against
+  proposition: Most roads in the town should have a 20 mph speed limit.
+  contested: true
+  quality: good
+  passage: >-
+    The council says crashes fell after it cut most roads in town to 20 mph, and so the lower limit works.
+    But crashes fell across the whole county that year, including in towns that changed nothing, and the
+    fall in our town was no bigger than theirs. If the limit had made the difference, our fall should have
+    been larger. Before the limit is spread to main roads, where it slows buses and deliveries, the council
+    should show it did something.
+  standard_form:
+  - 'P1: Crashes fell after the 20 mph limit came in.'
+  - 'P2: Crashes fell by as much in nearby towns that did not change their limits.'
+  - 'IC: The fall is explained by something affecting the whole county, not the limit.'
+  - 'P3: Extending the limit to main roads has costs (slower buses and deliveries).'
+  - 'C: The limit should not be extended until its benefit is shown.'
+  map: P2 -> IC; IC -x (P1 -> limit works); IC + P3 -> C
+  why: >-
+    Good causal reasoning from the sceptical side: a comparison group shows the before-and-after cannot
+    credit the limit. Note what it does not show: that the limit did nothing (a small effect could hide in
+    the comparison).
+  use: practice
+  difficulty: 2
+- id: u09-cw-cctv-streets
+  pattern: controlled comparison (good causal reasoning)
+  field: politics
+  domain: policing
+  era: current
+  author: course
+  work: Town-centre manager's report to councillors
+  year: 2026
+  checked: written
+  topic: cctv-cameras
+  stance: for
+  proposition: The town should install CCTV cameras on more streets.
+  contested: true
+  quality: good
+  passage: >-
+    Last year we put cameras on three streets that had the most car break-ins. Break-ins on those streets
+    fell. I didn't want to claim credit too soon, since the worst streets often improve on their own. So we
+    compared them with three streets that had just as many break-ins the year before and got no cameras:
+    there, break-ins barely changed. And the streets next to the camera streets didn't get worse, so the
+    thieves don't seem to have simply moved. I recommend extending the scheme.
+  standard_form:
+  - 'P1: Break-ins fell on the three camera streets.'
+  - 'P2: On three equally bad streets without cameras, they barely changed.'
+  - 'P3: Neighbouring streets did not get worse.'
+  - 'IC: The cameras probably reduced break-ins, rather than chance or displacement.'
+  - 'C: The scheme should be extended.'
+  map: P1 + P2 -> IC; P3 -> IC; IC -> C
+  why: >-
+    Rules out two rivals by name, the "worst streets improve anyway" effect (compare u09-cw-camera-regression,
+    where it was ignored) and crime moving next door. A model of the unit's procedure from the law-and-order side.
+  use: worked example
+  difficulty: 2

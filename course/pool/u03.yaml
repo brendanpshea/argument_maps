@@ -1036,3 +1036,540 @@ entries:
     why: "Beane's reply is a bare assertion, not an argument; students must supply the reasoning behind it (P2) and check whether Howe's later reply (a personal risk) is a counter-argument at all, or the kind of reply that does not meet the point. An argument that looks strong but is not shown; use to practise asking for the missing support."
     use: exercise
     difficulty: 2
+  # ---------------- COURSE-WRITTEN (current issues) ----------------
+  # Written for the course, not quotations: never put in quotation marks or attribute to anyone.
+  # See "Course-written entries" in README.md. checked: written, author: course.
+  - id: u03-cw-ai-detector
+    pattern: objection to premise, with reply
+    field: education
+    domain: education (college)
+    era: current
+    author: course
+    work: Exchange in a university staff meeting
+    year: 2026
+    checked: written
+    topic: ai-writing-detectors
+    stance: for
+    proposition: The department should run every essay through AI-detection software.
+    contested: false
+    quality: mixed
+    passage: >-
+      HEAD OF DEPARTMENT: We should run every essay through the detection software. If students know they'll
+      be caught, they won't hand in machine-written work.
+
+      LECTURER: But it won't catch them reliably. It flags students who write in plain, simple English,
+      which includes a lot of our international students, and it misses anyone who has rewritten the
+      machine's text a little.
+
+      HEAD OF DEPARTMENT: Then we don't treat a flag as proof. A flag means a conversation with the student
+      about their draft, nothing more.
+    standard_form:
+    - 'P1: The software will catch machine-written essays.'
+    - 'P2: If students expect to be caught, they will not hand in such work.'
+    - 'C: Every essay should go through the software.'
+    - 'O (to P1): It is unreliable: it flags plain writers and misses edited text.'
+    - 'R: A flag will only start a conversation, not count as proof.'
+    map: P1 + P2 -> C; O -x P1; R -x O (partly)
+    why: The objection lands on a premise; the reply does not show P1 is true but changes the plan so that
+      a false flag costs less. Students can ask whether the reply saves the original argument or a weaker one.
+    use: worked example
+    difficulty: 2
+  - id: u03-cw-average-speed-cameras
+    pattern: full exchange
+    field: politics
+    domain: policing
+    era: current
+    author: course
+    work: Letters page of a local paper, two letters a week apart
+    year: 2026
+    checked: written
+    topic: speed-cameras
+    stance: for
+    proposition: The council should put average-speed cameras on the coast road.
+    contested: true
+    quality: good
+    passage: >-
+      FIRST LETTER: The coast road has had three serious crashes this year, all on the long straight where
+      drivers go well over the limit. Average-speed cameras stop that, because you can't just brake for one
+      camera and speed up again. Put them in.
+
+      SECOND LETTER: Let's be honest: cameras are about money, not safety. The council needs cash.
+
+      THIRD LETTER: Suppose the council does like the money. That doesn't change whether drivers slow down.
+      And with average-speed cameras the best way to avoid paying is to drive at the limit the whole way, so
+      if they work, they raise very little.
+    standard_form:
+    - 'P1: The crashes happen where drivers speed on the long straight.'
+    - 'P2: Average-speed cameras make drivers keep to the limit along the whole stretch.'
+    - 'C: The council should install them.'
+    - 'O: The real motive is money.'
+    - 'R1: The motive does not affect whether the cameras slow drivers.'
+    - 'R2: If they work, they raise little money.'
+    map: P1 + P2 -> C; O -x C; R1 -x O; R2 -x O
+    why: The objection attacks the motive rather than a premise or the step, and the reply says so; the second
+      reply turns the objection round. Pair with u09-cw-camera-regression, which questions whether the crash
+      numbers show what they seem to.
+    use: worked example
+    difficulty: 2
+  - id: u03-cw-cultivated-meat
+    pattern: objection to step, with reply
+    field: science
+    domain: agriculture and food
+    era: current
+    author: course
+    work: Exchange between two students in a seminar
+    year: 2026
+    checked: written
+    topic: lab-grown-meat
+    stance: for
+    proposition: Meat grown from animal cells should be allowed on sale.
+    contested: true
+    quality: good
+    passage: >-
+      JONAS: Meat grown from cells in a tank is still meat, but no animal has to be raised or killed for it. So
+      if it passes the same safety tests as any other food, it should be allowed in shops.
+
+      LEILA: That doesn't follow. Passing a safety test just means it won't poison you. People have a right to
+      food that is natural, and this isn't.
+
+      JONAS: Bread, cheese and beer are all made in vats by microbes, and nobody calls those unnatural. If
+      "natural" means "made without factories", half the supermarket goes. And anyone who wants to avoid
+      cultivated meat can read the label.
+    standard_form:
+    - 'P1: Cultivated meat involves no raising or killing of animals.'
+    - 'P2: It would pass the same safety tests as other food.'
+    - 'C: It should be allowed on sale.'
+    - 'O (to the step): Being safe is not enough; food should be natural.'
+    - 'R1: Many accepted foods are made in vats, so "unnatural" proves too much.'
+    - 'R2: Labelling lets people who object avoid it.'
+    map: P1 + P2 -> C; O -x (P1 + P2 -> C); R1 -x O; R2 -x O
+    why: Leila grants the premises and attacks the step, which is the distinction lecture A teaches; Jonas's
+      first reply is a parallel case, his second removes the harm the objection points to.
+    use: practice
+    difficulty: 2
+  - id: u03-cw-space-tourism
+    pattern: full exchange
+    field: science
+    domain: space
+    era: current
+    author: course
+    work: Comment thread under a science-news video
+    year: 2026
+    checked: written
+    topic: space-tourism
+    stance: against
+    proposition: Private space tourism is worth allowing to grow.
+    contested: false
+    quality: mixed
+    passage: >-
+      COMMENT: Ten minutes of weightlessness for a few millionaires, and each launch burns more fuel than most
+      of us use in a lifetime of driving. Joyrides into space are an indefensible waste.
+
+      REPLY: Every technology starts as a toy for the rich. Air travel did. The money those millionaires pay
+      is funding reusable rockets that make launching satellites cheaper for everyone.
+
+      REPLY TO REPLY: Fine, but that's an argument for reusable rockets, not for joyrides. The satellite
+      launches would fund the same rockets without the tourist flights.
+    standard_form:
+    - 'P1: Each tourist flight burns a very large amount of fuel for a few minutes'' experience.'
+    - 'P2 (unstated): A large harm for a small benefit to a few is a waste.'
+    - 'C: Space tourism is an indefensible waste.'
+    - 'O: Tourist money funds reusable rockets that benefit everyone.'
+    - 'R: Satellite launches could fund the same rockets without tourism.'
+    map: P1 + P2 -> C; O -x C; R -x O
+    why: A three-turn exchange in which the reply grants the objection's fact but denies it helps the other
+      side; good for "when is a debate settled?" (is R true?).
+    use: practice
+    difficulty: 2
+  - id: u03-cw-cash-acceptance
+    pattern: full exchange
+    field: economics
+    domain: economics and personal finance
+    era: current
+    author: course
+    work: Radio phone-in, a caller and a café owner
+    year: 2026
+    checked: written
+    topic: cash-acceptance
+    stance: for
+    proposition: Shops selling essentials should be required to accept cash.
+    contested: true
+    quality: good
+    passage: >-
+      CALLER: My mother is eighty-four. She doesn't have a smartphone and she budgets with notes in envelopes.
+      When shops go card-only, she can't buy her own groceries. Essential shops should have to take cash.
+      CAFÉ OWNER: Cash costs me money: counting it, banking it, the risk of theft. Card is cheaper and faster
+      for everyone.
+
+      CALLER: I said essential shops, not cafés. And it isn't just my mother. When the card network went down
+      last winter, every card-only shop on our street had to close. Cash still worked.
+    standard_form:
+    - 'P1: Some people, often older or on low incomes, can only pay in cash.'
+    - 'P2: Card-only shops shut them out of buying essentials.'
+    - 'C: Shops selling essentials should be required to accept cash.'
+    - 'O: Handling cash costs businesses money.'
+    - 'R1: The rule is limited to essential shops, so the cost falls on fewer businesses.'
+    - 'R2: Cash also keeps shops open when card systems fail.'
+    map: P1 + P2 -> C; O -x C; R1 -x O; R2 -> C
+    why: R1 answers the objection by narrowing the claim; R2 is not a reply at all but a new reason for C.
+      Telling those apart is the lecture B skill.
+    use: practice
+    difficulty: 2
+  - id: u03-cw-right-to-disconnect
+    pattern: objection to step, with a weak reply
+    field: economics
+    domain: work and business
+    era: current
+    author: course
+    work: Online forum for office workers
+    year: 2026
+    checked: written
+    topic: right-to-disconnect
+    stance: for
+    proposition: Employees should have a legal right to ignore work messages outside working hours.
+    contested: true
+    quality: mixed
+    passage: >-
+      POST: My boss messages at eleven at night and expects an answer. People can't rest if they're always on
+      call, and tired staff make mistakes. There should be a legal right to ignore work messages after
+      hours.
+
+      REPLY: Some jobs need it. Our firm works with clients in three time zones; if nobody answers at night,
+      we lose the contract.
+
+      POST: Well, that's a choice your firm made. Everyone else shouldn't suffer for it.
+    standard_form:
+    - 'P1: People who are always on call cannot rest.'
+    - 'P2: Tired staff make more mistakes.'
+    - 'C: Employees should have a legal right to ignore messages after hours.'
+    - 'O (to the step): Some jobs genuinely need out-of-hours replies.'
+    - 'R: That is the firm''s choice; others should not suffer.'
+    map: P1 + P2 -> C; O -x (P1 + P2 -> C); R -x O (weak)
+    why: The objection is a good one; the reply sidesteps it. A better reply would narrow the conclusion
+      (paid on-call time, opt-in contracts). Ask students to write that better reply.
+    use: activity
+    difficulty: 2
+  - id: u03-cw-jury-backlog
+    pattern: full exchange
+    field: law
+    domain: law and courts
+    era: current
+    author: course
+    work: Panel discussion at a law school
+    year: 2026
+    checked: written
+    topic: jury-trials
+    stance: for
+    proposition: Mid-level criminal cases should be heard by a judge alone, without a jury, to clear the court backlog.
+    contested: true
+    quality: good
+    passage: >-
+      KWAME: Victims are waiting years for trials. Witnesses forget, some give up, and the guilty stay free
+      meanwhile. A judge alone can hear a case in half the time a jury needs. For middle-ranking offences,
+      we should drop the jury and clear the queue.
+
+      INGRID: Juries are there because we don't want ordinary people convicted by one official alone. Speed
+      isn't worth losing that.
+
+      KWAME: I'm not proposing it for serious cases, and the defendant could still appeal to a full jury
+      trial. A system so slow that it lets witnesses vanish isn't protecting anyone either.
+    standard_form:
+    - 'P1: The backlog makes victims wait years, and evidence weakens.'
+    - 'P2: Judge-only trials are much faster.'
+    - 'C: Mid-level cases should be heard by a judge alone.'
+    - 'O: Juries protect defendants from being convicted by an official alone.'
+    - 'R1: Serious cases keep juries, and there is a right of appeal to a jury.'
+    - 'R2: Long delays also harm justice for defendants.'
+    map: P1 + P2 -> C; O -x C; R1 -x O; R2 -x O
+    why: A real trade-off where both sides have a strong point; good for asking whether the debate is settled,
+      and what fact (how many appeals?) would settle it.
+    use: worked example
+    difficulty: 3
+  - id: u03-cw-wolf-reintroduction
+    pattern: objection to premise, with reply
+    field: science
+    domain: animals
+    era: current
+    author: course
+    work: Public meeting in a rural district
+    year: 2026
+    checked: written
+    topic: rewilding-predators
+    stance: for
+    proposition: Wolves should be reintroduced to the national park.
+    contested: true
+    quality: good
+    passage: >-
+      ECOLOGIST: Deer numbers in the park are far too high, and they eat every young tree before it can grow.
+      Wolves would keep the deer moving and thin them out, so the woods could recover.
+
+      SHEEP FARMER: And my lambs? Wolves don't read park boundaries. You'll fix your trees by killing my
+      flock.
+
+      ECOLOGIST: Some losses will happen, and they should be paid for in full, quickly, without a fight over
+      paperwork. Guard dogs and night pens, paid for by the scheme, cut losses a great deal where they've
+      been tried.
+    standard_form:
+    - 'P1: Deer numbers are too high and are stopping the woods regrowing.'
+    - 'P2: Wolves would reduce and disperse the deer.'
+    - 'C: Wolves should be reintroduced.'
+    - 'O: Wolves will kill farmers'' livestock.'
+    - 'R1 (concession): Some losses will happen; they should be fully compensated.'
+    - 'R2: Guarding measures, paid for by the scheme, reduce losses.'
+    map: P1 + P2 -> C; O -x C; R1 -x O; R2 -x O
+    why: The reply begins by conceding part of the objection, then limits it; good for showing that a reply
+      need not deny the objection to answer it.
+    use: practice
+    difficulty: 2
+  - id: u03-cw-tourist-tax-weak-reply
+    pattern: objection with a weak reply
+    field: economics
+    domain: local government
+    era: current
+    author: course
+    work: Discussion on a city's community noticeboard
+    year: 2026
+    checked: written
+    topic: tourist-taxes
+    stance: for
+    proposition: The city should charge visitors a small nightly tax on hotel stays.
+    contested: true
+    quality: flawed
+    passage: >-
+      RESIDENT: Tourists use our streets, our bins and our buses, and residents pay for all of it. A small
+      charge per night in a hotel would make visitors pay their share.
+
+      HOTEL OWNER: Visitors compare prices. Add a charge and some of them will book in the next town instead,
+      and the shops and restaurants here lose that trade.
+
+      RESIDENT: Oh please. If you can afford a holiday, you can afford a couple of euros a night.
+    standard_form:
+    - 'P1: Visitors use public services that residents pay for.'
+    - 'P2: A nightly charge makes visitors pay towards them.'
+    - 'C: The city should bring in a tourist tax.'
+    - 'O: The charge will send some visitors elsewhere, hurting local trade.'
+    - 'R?: Anyone who can afford a holiday can afford the charge.'
+    map: P1 + P2 -> C; O -x C; R? does not engage O
+    why: >-
+      A reasonable argument, a reasonable objection, and a reply that misses it: the objection is about
+      visitors choosing a cheaper town, not about whether they can afford the charge.
+    use: practice
+    difficulty: 2
+  - id: u03-cw-organ-donation-opt-out
+    pattern: objection to premise, with reply
+    field: medicine
+    domain: health and medicine
+    era: current
+    author: course
+    work: Two letters to a health magazine
+    year: 2026
+    checked: written
+    topic: organ-donation-opt-out
+    stance: for
+    proposition: Adults should be treated as organ donors after death unless they have opted out.
+    contested: true
+    quality: good
+    passage: >-
+      FIRST LETTER: Most people say they would be happy to donate their organs, but far fewer ever sign up.
+      If we switch the default, so that everyone is a donor unless they say no, we close the gap between what
+      people want and what happens.
+
+      SECOND LETTER: Silence isn't consent. Plenty of people never hear about the change, and the state ends
+      up taking organs from people who never agreed.
+
+      REPLY: That's why the change has to be publicised for years first, and why families are still asked.
+      Today, most people's real wishes are lost because they never got round to a form. Under opt-out,
+      the few who object only have to say so once.
+    standard_form:
+    - 'P1: Most people are willing to donate, but few register.'
+    - 'P2: An opt-out default would match what most people want.'
+    - 'C: The default should be opt-out.'
+    - 'O: Silence is not consent; some people will never know.'
+    - 'R1: A long publicity campaign and family consultation reduce that risk.'
+    - 'R2: The present system also fails people''s wishes, in larger numbers.'
+    map: P1 + P2 -> C; O -x C; R1 -x O; R2 -x O
+    why: Both sides argue from consent, which makes it a good case for seeing that the reply turns the
+      objection's own value back on it.
+    use: worked example
+    difficulty: 2
+  - id: u03-cw-meat-free-days-straw-man
+    pattern: counterfeit objection (straw man)
+    field: education
+    domain: agriculture and food
+    era: current
+    author: course
+    work: Parents' group chat
+    year: 2026
+    checked: written
+    topic: meat-free-school-days
+    stance: against
+    proposition: The school canteen should serve vegetarian food only, two days a week.
+    contested: true
+    quality: flawed
+    passage: >-
+      PARENT 1: The canteen is planning two meat-free days a week. The children who want meat still get it
+      the other three days, it's cheaper, and the menus will be better for them.
+
+      PARENT 2: So now the school decides our kids have to be vegan? Next they'll be telling us what to eat at
+      home. Absolutely not.
+    standard_form:
+    - 'P1: Meat is still served three days a week.'
+    - 'P2: Meat-free days are cheaper and healthier.'
+    - 'C: Two meat-free days a week are a good idea.'
+    - 'O?: The school is forcing children to be vegan and will control food at home.'
+    map: P1 + P2 -> C; O? -x (a different proposal)
+    why: A counterfeit objection that attacks a plan nobody proposed (vegan, at home) instead of the real
+      one; students restate the proposal and see that the objection misses it.
+    use: practice
+    difficulty: 1
+  - id: u03-cw-stadium-subsidy
+    pattern: full exchange
+    field: economics
+    domain: local government
+    era: current
+    author: course
+    work: Opinion column and readers' responses in a city paper
+    year: 2026
+    checked: written
+    topic: stadium-subsidies
+    stance: against
+    proposition: The city should put public money into a new stadium for its football club.
+    contested: true
+    quality: good
+    length: long
+    words: 201
+    passage: >-
+      COLUMN: The club wants the city to pay a third of the cost of a new stadium, and the case for saying no
+      is simple. The club is a business. If a new ground will make it money, it can borrow against that
+      money like any other business; if it won't, the city shouldn't be backing it. The money would come from
+      the same budget that pays for libraries and potholes.
+
+      READER: You're forgetting the jobs. Building the stadium will employ hundreds, and on match days the bars
+      and restaurants round it will be full. The city gets that back in taxes.
+
+      COLUMNIST'S REPLY: Some of it, perhaps. But the people who spend money at the stadium mostly live here
+      already. If they weren't spending it on match tickets and beer, they'd be spending it at the cinema or
+      the pub down the road. The money moves across the city; it doesn't appear from nowhere. And the
+      building jobs last two years, while the loan repayments last twenty.
+
+      SECOND READER: Then why does every city do it? Surely they've all worked out it pays.
+
+      COLUMNIST: Every city does it because every club threatens to move to the city that will pay.
+    standard_form:
+    - 'P1: The club is a business that can borrow against any profit a stadium will make.'
+    - 'P2: If the stadium will not make money, the city should not back it.'
+    - 'P3: The money would come from the budget for basic services.'
+    - 'C: The city should not fund the stadium.'
+    - 'O1: Construction jobs and match-day spending will repay the city in taxes.'
+    - 'R1a: Most match-day spending is moved from elsewhere in the city, not new.'
+    - 'R1b: The jobs are short-term; the repayments are long-term.'
+    - 'O2: Other cities do it, so it must pay.'
+    - 'R2: Cities do it because clubs threaten to move, not because it pays.'
+    map: P1 + P2 + P3 -> C; O1 -x C; R1a -x O1; R1b -x O1; O2 -x C; R2 -x O2
+    why: >-
+      A longer exchange for mapping at the end of lecture B: two objections, each with its own reply,
+      and a second objection (everyone does it) that is weaker than the first.
+    use: activity
+    difficulty: 3
+  - id: u03-cw-flyer-levy-tu-quoque
+    pattern: counterfeit objection (you too)
+    field: politics
+    domain: energy and climate
+    era: current
+    author: course
+    work: Exchange on a call-in television programme
+    year: 2026
+    checked: written
+    topic: frequent-flyer-levy
+    stance: against
+    proposition: People who fly many times a year should pay a rising tax on each extra flight.
+    contested: true
+    quality: flawed
+    passage: >-
+      GUEST: Most flights are taken by a small group of very frequent flyers. A tax that starts low and rises
+      with each extra flight in a year would leave the family holiday alone and fall on the people doing most
+      of the flying.
+
+      CALLER: You flew here from the capital this morning, didn't you? So spare us the lecture.
+    standard_form:
+    - 'P1: A small group of frequent flyers takes most flights.'
+    - 'P2: A rising per-flight tax would fall mainly on them and spare occasional flyers.'
+    - 'C: A frequent-flyer levy should be introduced.'
+    - 'O?: The guest flies too.'
+    map: P1 + P2 -> C; O? does not touch P1, P2 or the step
+    why: The guest's flight is irrelevant to whether either premise is true; it might even support the levy.
+      A counterfeit objection to set beside a real one (for example, that business travel would just pass
+      the cost on).
+    use: check
+    difficulty: 1
+  - id: u03-cw-universal-meals-targeting
+    pattern: full exchange
+    field: economics
+    domain: education (school)
+    era: current
+    author: course
+    work: Exchange between two school governors
+    year: 2026
+    checked: written
+    topic: free-school-meals
+    stance: against
+    proposition: Every primary-school child should get a free lunch, whatever the family income.
+    contested: true
+    quality: good
+    passage: >-
+      FIRST GOVERNOR: Free lunches for every child sounds generous, but half of that money would go to families
+      who can easily pay for lunch. For the same budget we could give the poorest children breakfast as well,
+      or pay for more reading support. Help should go where it's needed.
+
+      SECOND GOVERNOR: But targeting means forms, and families who qualify don't always claim, so some poor
+      children miss out.
+
+      FIRST GOVERNOR: Then fix the forms. Sign families up automatically from the benefit records we already
+      have. That gets help to every child who needs it without paying for those who don't.
+    standard_form:
+    - 'P1: Universal meals spend much of the money on families who can pay.'
+    - 'P2: The same money could give more help to the poorest children.'
+    - 'C: Meals should be targeted, not universal.'
+    - 'O: Targeting misses eligible families who don''t claim.'
+    - 'R: Automatic enrolment from existing records would reach them.'
+    map: P1 + P2 -> C; O -x C; R -x O
+    why: >-
+      A good argument for the other side of u02-cw-universal-school-meals, with a reply that answers the
+      objection by changing how the plan works; students can ask whether R really removes the stigma point too.
+    use: practice
+    difficulty: 2
+  - id: u03-cw-resettlement-housing
+    pattern: full exchange
+    field: politics
+    domain: immigration
+    era: current
+    author: course
+    work: Exchange at a town meeting on a resettlement scheme
+    year: 2026
+    checked: written
+    topic: refugee-resettlement
+    stance: against
+    proposition: The town should take part in the national scheme to resettle refugee families.
+    contested: true
+    quality: good
+    passage: >-
+      RESIDENT: I have nothing against these families. But there are already over a hundred local families on
+      the waiting list for social housing, some of them for years. Every home given to the scheme is a home one
+      of them doesn't get. The town should say no until it can house its own.
+
+      COUNCILLOR: The scheme pays rent on private flats, so it doesn't use social housing.
+
+      RESIDENT: It's the same small pool of cheap flats our families are trying to rent privately while they
+      wait. You can't add six households to a town this size and say nobody else feels it.
+    standard_form:
+    - 'P1: Many local families are waiting for affordable housing.'
+    - 'P2: Housing the refugee families uses homes local families would otherwise get.'
+    - 'C: The town should not join the scheme until local need is met.'
+    - 'O: The scheme uses private rentals, not social housing.'
+    - 'R: Those private rentals are the same scarce pool waiting families compete for.'
+    map: P1 + P2 -> C; O -x P2; R -x O
+    why: >-
+      A serious argument from the other side of u12-cw-refugee-rescue, made without hostility to the families;
+      the exchange turns on a factual premise (P2), which is where a settled answer could be found.
+    use: practice
+    difficulty: 2

@@ -827,3 +827,427 @@ entries:
     why: "A good argument: a closed puzzle in which the list of options really is complete, so ruling out rivals proves the answer. It contrasts with Holmes' 'when you have eliminated the impossible' in the same file, where nobody can check that the list is complete. Hermione's comment that most wizards would be stuck shows reasoning as a different skill from magic."
     use: exercise
     difficulty: 2
+  # ---------------- COURSE-WRITTEN (current issues) ----------------
+  # Written for the course, not quotations: never put in quotation marks or attribute to anyone.
+  # See "Course-written entries" in README.md. checked: written, author: course.
+  - id: u05-cw-heat-pump-grant
+    pattern: modus ponens
+    field: economics
+    domain: energy and climate
+    era: current
+    author: course
+    work: Couple's note to themselves after a home-energy survey
+    year: 2026
+    checked: written
+    topic: home-heat-pumps
+    stance: for
+    proposition: They should replace their gas boiler with a heat pump.
+    contested: false
+    quality: good
+    passage: >-
+      We agreed: if the grant covers at least half the cost of a heat pump, we'll replace the boiler this
+      summer rather than wait for it to break. The installer has just confirmed that the grant covers
+      sixty per cent. So it's decided.
+    standard_form:
+    - 'P1: If the grant covers at least half the cost, we will replace the boiler this summer.'
+    - 'P2: The grant covers more than half the cost.'
+    - 'C: We will replace the boiler this summer.'
+    map: P1 + P2 -> C
+    why: >-
+      The plainest modus ponens: affirm the "if" part, get the "then" part. The figure is the couple's
+      own quote from an installer, not a claim about any real scheme.
+    use: worked example
+    difficulty: 1
+  - id: u05-cw-lost-luggage
+    pattern: modus tollens
+    field: technology
+    domain: transport
+    era: current
+    author: course
+    work: Traveller's message to an airline's chat service
+    year: 2026
+    checked: written
+    topic: lost-luggage
+    stance: neutral
+    contested: false
+    quality: good
+    passage: >-
+      Your app says my suitcase is "on its way". It isn't. If it had been loaded onto my flight, the app would
+      show it scanned at the gate, and every other bag on that flight shows that scan. Mine doesn't. It is
+      still in Lisbon, and I'd like you to start a search there.
+    standard_form:
+    - 'P1: If the bag had been loaded onto the flight, it would show a gate scan.'
+    - 'P2: It does not show a gate scan.'
+    - 'C: The bag was not loaded onto the flight (it is still at the departure airport).'
+    map: P1 + P2 -> C
+    why: Modus tollens with the conclusion stated before the reasons; P1 is supported by the other bags'
+      scans, which students can show as a sub-argument.
+    use: practice
+    difficulty: 1
+  - id: u05-cw-water-bills-leak
+    pattern: affirming the consequent
+    field: economics
+    domain: economics and personal finance
+    era: current
+    author: course
+    work: Neighbour's message on a community app
+    year: 2026
+    checked: written
+    topic: household-water-bills
+    stance: neutral
+    contested: false
+    quality: flawed
+    passage: >-
+      Everyone check your water bills! If there was a leak under our road, all our bills would go up. Well,
+      all our bills have gone up this quarter. There's a leak, and the water company is making us pay for it.
+    standard_form:
+    - 'P1: If there were a leak under the road, everyone''s bills would rise.'
+    - 'P2: Everyone''s bills have risen.'
+    - 'C: There is a leak under the road.'
+    map: P1 + P2 -> C (invalid form)
+    why: >-
+      Affirming the consequent: bills could rise for other reasons (a price rise for every customer,
+      a hot summer). The everyday setting makes the converse mistake easy to see once it is named.
+    use: worked example
+    difficulty: 1
+  - id: u05-cw-law-degree-antecedent
+    pattern: denying the antecedent
+    field: education
+    domain: education (college)
+    era: current
+    author: course
+    work: Student talking to a careers adviser
+    year: 2026
+    checked: written
+    topic: choosing-a-degree
+    stance: neutral
+    contested: false
+    quality: flawed
+    passage: >-
+      My parents keep saying that if I study law, I'll get a well-paid job. But I want to do history, not
+      law. So I suppose I'm choosing not to have a well-paid job. At least I'm being honest about it.
+    standard_form:
+    - 'P1: If I study law, I will get a well-paid job.'
+    - 'P2: I will not study law.'
+    - 'C: I will not get a well-paid job.'
+    map: P1 + P2 -> C (invalid form)
+    why: Denying the antecedent. Even granting P1, law may be one route among many; the conditional says
+      nothing about history graduates. A gentle, relatable case.
+    use: practice
+    difficulty: 1
+  - id: u05-cw-theory-test-sufficient
+    pattern: necessary vs sufficient confusion
+    field: law
+    domain: transport
+    era: current
+    author: course
+    work: Teenager arguing with a parent
+    year: 2026
+    checked: written
+    topic: learner-drivers
+    stance: neutral
+    contested: false
+    quality: flawed
+    passage: >-
+      You said I couldn't drive on my own until I passed the theory test. Well, I passed it this morning, so
+      I'm taking the car to Tomasz's tonight.
+    standard_form:
+    - 'P1: You cannot drive alone unless you pass the theory test (passing is necessary).'
+    - 'P2: I have passed the theory test.'
+    - 'C: I can drive alone.'
+    map: P1 + P2 -> C (invalid; treats a necessary condition as sufficient)
+    why: '"Not unless" states a necessary condition; the teenager treats it as sufficient. The practical
+      test and a licence are also needed. Short enough for a check question.'
+    use: check
+    difficulty: 1
+  - id: u05-cw-vote-at-sixteen-threshold
+    pattern: conditionals; necessary condition
+    field: politics
+    domain: politics and government
+    era: current
+    author: course
+    work: Letter to a national newspaper
+    year: 2026
+    checked: written
+    topic: voting-age
+    stance: against
+    proposition: The voting age should be lowered to 16.
+    contested: true
+    quality: good
+    passage: >-
+      We don't let sixteen-year-olds sign a loan, buy alcohol, or serve on a jury, and we're right not to,
+      because we judge that they aren't yet ready to be held to adult decisions. A vote is an adult decision
+      for the whole country. If someone isn't old enough to be held to their own debts, they aren't old
+      enough to decide who runs the country. Keep the age at eighteen.
+    standard_form:
+    - 'P1: Sixteen-year-olds are rightly not allowed to sign loans, buy alcohol or serve on juries.'
+    - 'P2: Those rules rest on the judgement that they are not ready to be held to adult decisions.'
+    - 'P3: If someone is not ready for adult decisions about themselves, they are not ready to vote.'
+    - 'C: The voting age should stay at eighteen.'
+    map: P1 + P2 -> IC (sixteen-year-olds are not ready for adult decisions); IC + P3 -> C
+    why: A conditional premise doing the main work; the "if" claim is where an objector will aim (is
+      voting more like a loan or more like paying tax?). Pair with u04-cw-vote-at-sixteen-tax.
+    use: worked example
+    difficulty: 2
+  - id: u05-cw-leisure-centre-dilemma
+    pattern: true dilemma / false dilemma (disputed)
+    field: politics
+    domain: local government
+    era: current
+    author: course
+    work: Council finance officer's report to councillors
+    year: 2026
+    checked: written
+    topic: leisure-centre-closure
+    stance: neutral
+    contested: true
+    quality: mixed
+    passage: >-
+      The council must balance its budget by law. There are two ways to close this year's gap: raise council
+      tax by the maximum allowed, or close the Westside leisure centre. If we raise the tax, every household
+      pays more in a hard year. If we close the centre, the swimming lessons and the over-sixties classes go.
+      Either way, residents lose something, and councillors need to choose which loss is smaller.
+    standard_form:
+    - 'P1: Either we raise council tax to the maximum or we close the leisure centre.'
+    - 'P2: If we raise the tax, every household pays more.'
+    - 'P3: If we close the centre, its services are lost.'
+    - 'C: Either every household pays more or the centre''s services are lost.'
+    map: P1 + P2 + P3 -> C
+    why: A constructive dilemma that is valid; whether it is a true or false dilemma depends on P1 (could
+      hours be cut, or the centre handed to a trust?). Good for asking how you would check an either-or.
+    use: worked example
+    difficulty: 2
+  - id: u05-cw-green-belt-false-dilemma
+    pattern: false dilemma
+    field: politics
+    domain: housing
+    era: current
+    author: course
+    work: Councillor's post on social media
+    year: 2026
+    checked: written
+    topic: green-belt-building
+    stance: for
+    proposition: The council should allow housing on the green belt around the town.
+    contested: true
+    quality: flawed
+    passage: >-
+      It's very simple. Either we let homes be built on the fields round the town, or a whole generation of
+      young people will never own a home here. I know which side I'm on.
+    standard_form:
+    - 'P1: Either we build on the green belt or young people will never own homes here.'
+    - 'P2 (unstated): Young people never owning homes here is unacceptable.'
+    - 'C: We should build on the green belt.'
+    map: P1 + P2 -> C
+    why: >-
+      A false dilemma for building: it leaves out brownfield sites, empty shops above high streets,
+      denser building in town, and other options. Pair with u05-cw-high-street-parking, the same move from
+      the other side of a planning argument.
+    use: practice
+    difficulty: 1
+  - id: u05-cw-high-street-parking
+    pattern: false dilemma
+    field: politics
+    domain: local government
+    era: current
+    author: course
+    work: Shop owner speaking to a local TV reporter
+    year: 2026
+    checked: written
+    topic: town-centre-parking
+    stance: against
+    proposition: The council should start charging for parking in the town centre.
+    contested: true
+    quality: flawed
+    passage: >-
+      Look, there are two choices here. Either parking stays free, or this high street dies. People will just
+      drive to the retail park where it's free, and that's the end of us.
+    standard_form:
+    - 'P1: Either parking stays free or the high street dies.'
+    - 'P2 (unstated): The high street must not die.'
+    - 'C: Parking should stay free.'
+    map: P1 + P2 -> C
+    why: A false dilemma against a charge; other outcomes are possible (a first free hour, a charge that
+      pays for buses into town). Pair with u05-cw-green-belt-false-dilemma.
+    use: practice
+    difficulty: 1
+  - id: u05-cw-energy-drinks-slope
+    pattern: slippery slope
+    field: education
+    domain: public health
+    era: current
+    author: course
+    work: Pupil's speech to a school council
+    year: 2026
+    checked: written
+    topic: energy-drinks-for-children
+    stance: against
+    proposition: The school should ban energy drinks on site.
+    contested: false
+    quality: flawed
+    passage: >-
+      If we let them ban energy drinks today, it'll be fizzy drinks next term, then crisps, then they'll be
+      searching our lunchboxes. Where does it stop? We have to draw the line here.
+    standard_form:
+    - 'P1: If energy drinks are banned, fizzy drinks will be next.'
+    - 'P2: If fizzy drinks are banned, crisps will be next.'
+    - 'P3: If crisps are banned, lunchboxes will be searched.'
+    - 'C: Energy drinks should not be banned.'
+    map: P1 + P2 + P3 -> C
+    why: A chain of conditionals with no reason given for any link; compare with u05-cw-ticket-surge-pricing,
+      where each link has a reason.
+    use: worked example
+    difficulty: 1
+  - id: u05-cw-ticket-surge-pricing
+    pattern: chain of conditionals (with reasons for each link)
+    field: economics
+    domain: arts and culture
+    era: current
+    author: course
+    work: Music fan's blog post
+    year: 2026
+    checked: written
+    topic: dynamic-ticket-pricing
+    stance: against
+    proposition: Concert promoters should be allowed to raise ticket prices with demand as tickets go on sale.
+    contested: false
+    quality: good
+    passage: >-
+      If prices rise with demand while you're in the online queue, then the price you see at the front
+      depends on how many other people are queuing, which you can't know. If you can't know the price until
+      the last second, you can't plan what you can afford. And if fans can't plan, the people who get
+      tickets are the ones who can pay whatever appears, not the ones who care most. That's why I want
+      demand pricing banned for concerts.
+    standard_form:
+    - 'P1: If prices rise with demand during the sale, the price depends on a queue you cannot see.'
+    - 'P2: If you cannot know the price until the last second, you cannot plan what you can afford.'
+    - 'P3: If fans cannot plan, tickets go to those who can pay anything, not those who care most.'
+    - 'P4 (unstated): Tickets should not go only to those who can pay anything.'
+    - 'C: Demand pricing for concerts should be banned.'
+    map: P1 + P2 + P3 -> IC (with demand pricing, tickets go to those who can pay anything); IC + P4 -> C
+    why: A chain of conditionals where each link has a stated reason; a useful contrast with an unsupported
+      slippery slope.
+    use: practice
+    difficulty: 2
+  - id: u05-cw-delivery-riders-status
+    pattern: elimination of alternatives (disjunctive syllogism)
+    field: law
+    domain: work and business
+    era: current
+    author: course
+    work: Union representative at a tribunal hearing
+    year: 2026
+    checked: written
+    topic: gig-worker-status
+    stance: for
+    proposition: Delivery-app riders should count as employees, with holiday pay.
+    contested: true
+    quality: good
+    passage: >-
+      Either our riders are self-employed or they are employees. If they were truly self-employed, they
+      would set their own prices, as a plumber does. They don't; the app sets every fare and can cut it
+      overnight. So they are not self-employed, and the company owes them what employees are owed,
+      including holiday pay.
+    standard_form:
+    - 'P1: Either the riders are self-employed or they are employees.'
+    - 'P2: If they were self-employed, they would set their own prices.'
+    - 'P3: They do not set their own prices.'
+    - 'IC: They are not self-employed (modus tollens).'
+    - 'C: They are employees, owed holiday pay (disjunctive syllogism).'
+    map: P2 + P3 -> IC; P1 + IC -> C
+    why: Two valid forms in a row; the debate turns on P1 (is there a third category?) and P2 (is price-setting
+      the test?). Pair with u08-cw-riders-like-cabbies on the other side.
+    use: activity
+    difficulty: 2
+  - id: u05-cw-school-trip-only-if
+    pattern: only if read as if
+    field: education
+    domain: education (school)
+    era: current
+    author: course
+    work: Parent's message in a class group chat
+    year: 2026
+    checked: written
+    topic: school-trip-costs
+    stance: neutral
+    contested: false
+    quality: flawed
+    passage: >-
+      Great news: the head said the trip will go ahead only if at least twenty families pay the deposit by
+      Friday, and Fatima says twenty-three have paid. So it's definitely on! Book your time off.
+    standard_form:
+    - 'P1: The trip will go ahead only if at least twenty families pay the deposit.'
+    - 'P2: Twenty-three families have paid.'
+    - 'C: The trip will definitely go ahead.'
+    map: P1 + P2 -> C (invalid; "only if" gives a necessary condition)
+    why: '"Only if" makes the deposits necessary, not enough; the trip could still be cancelled for other
+      reasons. A natural slip that most students make too.'
+    use: practice
+    difficulty: 2
+  - id: u05-cw-trophy-hunting-fees
+    pattern: chain of conditionals
+    field: economics
+    domain: animals
+    era: current
+    author: course
+    work: Conservation officer interviewed on a wildlife podcast
+    year: 2026
+    checked: written
+    topic: trophy-hunting
+    stance: for
+    proposition: Paid trophy hunting should be allowed on some wildlife reserves.
+    contested: true
+    quality: mixed
+    passage: >-
+      Nobody I work with enjoys it. But here is the logic. If the reserve loses its hunting fees, it can't pay
+      the anti-poaching patrols. If there are no patrols, poachers take far more animals than the few old
+      males the hunters are licensed to shoot. So if you ban the hunting, you end up with fewer animals, not
+      more.
+    standard_form:
+    - 'P1: If the reserve loses hunting fees, it cannot pay for patrols.'
+    - 'P2: If there are no patrols, poachers kill far more animals than licensed hunters do.'
+    - 'C: If hunting is banned, there will be fewer animals.'
+    map: P1 + P2 -> C
+    why: A valid chain (hypothetical syllogism); the dispute is over P1 (are there other ways to fund
+      patrols?). Pair with u12-cw-trophy-hunting-wrong on the other side.
+    use: practice
+    difficulty: 2
+  - id: u05-cw-cruise-ship-cap
+    pattern: false dilemma diagnosed, with a better either-or
+    field: politics
+    domain: international affairs
+    era: current
+    author: course
+    work: Speech by a resident at a harbour-town assembly
+    year: 2026
+    checked: written
+    topic: cruise-ship-limits
+    stance: for
+    proposition: The town should cap the number of cruise ships that can dock each day.
+    contested: true
+    quality: mixed
+    length: long
+    words: 164
+    passage: >-
+      We keep being told there are two choices: let the ships come, or let the town go broke. That isn't the
+      choice. Before the big ships, this town lived from fishing, from visitors who stayed in our guest
+      houses, and from the people who live here all year. Those things still exist.
+
+      The real choice is this. If we let five ships a day dock, the old town fills with eight thousand people
+      for six hours, the people who stay for a week stop coming because they can't get down the street, and
+      those of us who live here move out because every shop has turned into a souvenir shop. If we cap it at
+      one ship a day, we lose some of the cruise money, but we keep the visitors who stay and spend, and we
+      keep the town. Either we cap the ships or we stop being a town people live in. I'd rather lose a bit of
+      money than lose that.
+    standard_form:
+    - 'P1 (rejects the opponents'' either-or): "Ships or bankruptcy" leaves out the town''s other incomes.'
+    - 'P2: If five ships a day dock, longer-stay visitors and residents leave.'
+    - 'P3: If ships are capped at one a day, some cruise income is lost but the town survives.'
+    - 'P4: Either we cap the ships or the town stops being a place people live in.'
+    - 'P5 (unstated): Keeping the town as a place to live matters more than the lost cruise money.'
+    - 'C: The town should cap cruise ships at one a day.'
+    map: P1 -x (ships or bankruptcy); P2 + P3 -> P4; P4 + P5 -> C
+    why: A long passage in which the speaker rightly rejects one false dilemma and then sets up her own; students
+      ask whether her either-or (P4) is any more complete than theirs (a two-ship cap? a landing fee?).
+    use: activity
+    difficulty: 3

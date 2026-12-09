@@ -349,3 +349,446 @@ entries:
     sharpened by the fact that the claim is true in the story.'
   use: counterfeit
   difficulty: 2
+# ---------------- COURSE-WRITTEN (current issues) ----------------
+# Written for the course, not quotations: never put in quotation marks or attribute to anyone.
+# See "Course-written entries" in README.md. checked: written, author: course.
+- id: u01-cw-library-fines
+  pattern: 'argument: convergent reasons'
+  field: politics
+  domain: local government
+  era: current
+  author: course
+  work: Letter to a local paper
+  year: 2026
+  checked: written
+  topic: library-late-fines
+  stance: for
+  proposition: The public library should stop charging late fines.
+  contested: false
+  quality: good
+  passage: >-
+    The council is about to vote on library fines again, so here is my view. Scrap them. The money they
+    raise is tiny next to the cost of the staff time spent chasing it. And the people who stop coming
+    because they owe a few pounds are exactly the ones a library is for: children, and families who
+    can't spare the cash. My son stopped borrowing for a whole year over a lost book.
+  standard_form:
+  - 'P1: Fines raise less money than it costs to collect them.'
+  - 'P2: Fines drive away the children and poorer families a library most exists to serve.'
+  - 'C: The library should stop charging late fines.'
+  map: P1 -> C; P2 -> C
+  why: The conclusion ("Scrap them") comes second, after a lead-in sentence, and the son's story is colour
+    rather than a premise; students must find the two reasons and see that each works alone.
+  use: worked example
+  difficulty: 1
+- id: u01-cw-bakery-oven
+  pattern: explanation
+  field: economics
+  domain: work and business
+  era: current
+  author: course
+  work: Note taped to a shop door
+  year: 2026
+  checked: written
+  topic: small-shop-closures
+  stance: neutral
+  contested: false
+  quality: good
+  passage: >-
+    Sorry, we are closed from 12 today. Our main oven failed at six this morning and the engineer can't
+    come until tomorrow, so we only had the one small oven for bread. Everything we baked has sold. Back
+    tomorrow at 7 with the usual.
+  standard_form:
+  - 'E (explanandum): The bakery is closed from noon today.'
+  - 'X1: The main oven failed this morning and cannot be fixed until tomorrow.'
+  - 'X2: Only a small amount could be baked in the second oven.'
+  - 'X3: All of it has sold.'
+  map: X1 + X2 + X3 => E
+  why: >-
+    A clean everyday explanation: nobody doubts the shop is shut, so the note says why, not that it is;
+    "so" appears but introduces a cause, not a conclusion. The three explainers only work together.
+  use: worked example
+  difficulty: 1
+- id: u01-cw-escooter-scheme
+  pattern: 'argument: linked'
+  field: politics
+  domain: transport
+  era: current
+  author: course
+  work: Speaker at a town-council meeting
+  year: 2026
+  checked: written
+  topic: hire-e-scooters
+  stance: against
+  proposition: The town should keep its rental e-scooter scheme.
+  contested: true
+  quality: mixed
+  passage: >-
+    I use a wheelchair, and since these hire scooters arrived I have had to turn back on my own street
+    four times because one was lying across the pavement. The company says riders should park them in the
+    bays. They don't. A scheme that relies on thousands of strangers being tidy, with no one fined when
+    they aren't, will block pavements. I'm asking you not to renew the contract.
+  standard_form:
+  - 'P1: The scheme relies on riders parking in the bays, with no penalty when they do not.'
+  - 'P2: Riders often do not park in the bays.'
+  - 'P3 (unstated): A scheme that regularly blocks pavements for disabled people should not continue.'
+  - 'IC: The scheme will keep blocking pavements.'
+  - 'C: The council should not renew the e-scooter contract.'
+  map: P1 + P2 -> IC; IC + P3 -> C
+  why: The conclusion is the last sentence and is a request; the personal story is evidence for P2. Good
+    for asking whether a fix (fines, docking) would remove the reason, which previews objections in unit 3.
+  use: practice
+  difficulty: 2
+- id: u01-cw-flight-delay-email
+  pattern: explanation
+  field: other
+  domain: transport
+  era: current
+  author: course
+  work: Airline email to passengers
+  year: 2026
+  checked: written
+  topic: flight-delays
+  stance: neutral
+  contested: false
+  quality: good
+  passage: >-
+    We're sorry that your flight this evening left three hours late. The aircraft due to operate it was
+    held at its previous airport by a thunderstorm, and once it arrived it needed a routine safety check
+    before it could fly again. Because the delay was caused by weather, compensation does not apply, but
+    you can claim the cost of a meal.
+  standard_form:
+  - 'E: The flight left three hours late.'
+  - 'X1: The incoming aircraft was held up by a thunderstorm.'
+  - 'X2: On arrival it needed a safety check before flying again.'
+  - 'Argument inside: P1: The delay was caused by weather. P2 (unstated): Weather delays do not qualify
+    for compensation. C: Compensation does not apply.'
+  map: X1 => E; X2 => E; P1 + P2 -> C
+  why: An explanation followed by a short argument in the same email, with "because" doing a different
+    job in each; the passenger may well doubt the last claim, which is why it needs a reason.
+  use: practice
+  difficulty: 2
+- id: u01-cw-var-football
+  pattern: 'argument: chain'
+  field: sport
+  domain: sport
+  era: current
+  author: course
+  work: Football fan's post on a club forum
+  year: 2026
+  checked: written
+  topic: video-referees
+  stance: against
+  proposition: Video review of referees' decisions should be kept in football.
+  contested: false
+  quality: mixed
+  passage: >-
+    Get rid of video review. I don't care that it gets a few more offsides right. The whole point of
+    going to a match is the moment the ball goes in and the ground explodes, and now nobody celebrates
+    properly because we're all waiting three minutes for someone in a room to draw lines on a screen. Kill
+    the celebration and you've killed the reason people pay to be there.
+  standard_form:
+  - 'P1: Fans now wait minutes before celebrating a goal.'
+  - 'IC: Video review has killed the celebration of a goal.'
+  - 'P2: The celebration is the main reason people pay to go to matches.'
+  - 'C: Video review should be scrapped.'
+  map: P1 -> IC; IC + P2 -> C
+  why: The conclusion comes first, and the writer heads off an objection ("I don't care that…") without
+    answering it; a good passage for the doubt test and for spotting the conclusion before the reasons.
+  use: practice
+  difficulty: 2
+- id: u01-cw-food-bank-queues
+  pattern: explanation
+  field: economics
+  domain: economics and personal finance
+  era: current
+  author: course
+  work: Volunteer speaking at a community meeting
+  year: 2026
+  checked: written
+  topic: food-bank-demand
+  stance: neutral
+  contested: false
+  quality: good
+  passage: >-
+    People ask me why the queue outside on Thursdays now goes round the corner. Most of the new faces are
+    in work. Their rent has gone up, their energy bills have gone up, and their pay hasn't. When the
+    money runs out in the last week of the month, food is the one bill that can be cut.
+  standard_form:
+  - 'E: The Thursday queue at the food bank is much longer than it was.'
+  - 'X1: Many working households have seen rents and energy bills rise faster than pay.'
+  - 'X2: When money runs short, food is the bill people can cut.'
+  map: X1 + X2 => E
+  why: The speaker treats the longer queue as known to everyone and gives its cause; students tempted to
+    call it an argument "for" something political can use the doubt test to see it is an explanation.
+  use: worked example
+  difficulty: 1
+- id: u01-cw-dogs-beach-winter
+  pattern: 'argument: unstated premise'
+  field: politics
+  domain: animals
+  era: current
+  author: course
+  work: Comment on a council consultation page
+  year: 2026
+  checked: written
+  topic: dogs-on-beaches
+  stance: for
+  proposition: Dogs should be allowed off the lead on the main beach in winter.
+  contested: false
+  quality: good
+  passage: >-
+    The summer ban on dogs on the main beach makes sense, with all the families there. But from November
+    to March the beach is empty apart from dog walkers. The reason for the rule disappears in winter, so
+    the rule should too, at least until Easter.
+  standard_form:
+  - 'P1: The summer ban exists to protect families using the beach.'
+  - 'P2: From November to March almost no families use the beach.'
+  - 'P3 (unstated): A rule should not apply when the reason for it is absent.'
+  - 'C: The ban should be lifted between November and Easter.'
+  map: P1 + P2 + P3 -> C
+  why: '"So" marks the conclusion clearly, and the writer concedes something first; the general principle
+    behind the step is left unstated, which previews unit 2.'
+  use: check
+  difficulty: 1
+- id: u01-cw-return-to-office
+  pattern: explanation or argument (context decides)
+  field: economics
+  domain: work and business
+  era: current
+  author: course
+  work: Manager's email to staff
+  year: 2026
+  checked: written
+  topic: return-to-office
+  stance: for
+  proposition: Staff should be in the office three days a week.
+  contested: false
+  quality: mixed
+  passage: >-
+    From next month everyone will be in the office Tuesday to Thursday. I know this isn't popular. The
+    reason is simple: since we went fully remote, new starters have taken twice as long to get up to
+    speed, because they can't overhear how the rest of us handle tricky clients. Three shared days give
+    them that back.
+  standard_form:
+  - 'As explanation: E: The firm is bringing staff back three days a week. X: New starters learn more slowly
+    when everyone is remote.'
+  - 'As argument: P1: New starters learn much more slowly when everyone is remote. P2: They learn by overhearing
+    colleagues. P3 (unstated): Faster learning for new starters is worth the cost to everyone else. C: Staff
+    should be in three days a week.'
+  map: X => E (as an explanation of the decision); P1 + P2 + P3 -> C (as a defence of it)
+  why: The decision is already made, so the manager is explaining it; but staff who doubt it is a good
+    decision will hear an argument. Good for the 1B point that context, not wording, decides.
+  use: activity
+  difficulty: 2
+- id: u01-cw-self-checkout-louder
+  pattern: 'counterfeit: saying it louder'
+  field: other
+  domain: consumer choices
+  era: current
+  author: course
+  work: Customer comment on a supermarket's feedback page
+  year: 2026
+  checked: written
+  topic: self-checkout-tills
+  stance: against
+  proposition: Supermarkets should replace staffed tills with self-checkouts.
+  contested: false
+  quality: flawed
+  passage: >-
+    Your self-checkouts are a disaster. Honestly, they are just not fit for purpose. I have never seen
+    anything so useless in my life. Bring back real tills, because these machines simply do not work.
+  standard_form:
+  - 'C: The supermarket should bring back staffed tills.'
+  - '(Every other sentence restates that the machines are bad; nothing says what goes wrong.)'
+  map: C (no premises; "because these machines simply do not work" restates the complaint)
+  why: Looks like an argument ("because") but every sentence repeats one complaint in stronger words. Ask
+    students what one real reason (an unexpected-item error, a queue for an assistant) would add.
+  use: practice
+  difficulty: 1
+- id: u01-cw-wealth-tax-jealousy
+  pattern: 'counterfeit: explaining a belief away'
+  field: politics
+  domain: economics and personal finance
+  era: current
+  author: course
+  work: Reply in an online comment thread
+  year: 2026
+  checked: written
+  topic: wealth-tax
+  stance: against
+  proposition: The country should bring in an annual tax on very large fortunes.
+  contested: true
+  quality: flawed
+  passage: >-
+    Let's be honest about why people want a wealth tax. It's envy. They see someone with a yacht and it
+    makes them feel small, so they want the government to take it away. That's all this is.
+  standard_form:
+  - 'X: Supporters of a wealth tax are envious of the rich.'
+  - 'E: Supporters want a wealth tax.'
+  - 'Implied C: A wealth tax is a bad idea.'
+  map: X => E; (nothing -> C)
+  why: An explanation of why people hold a view offered in place of a reason against it. Even if every
+    supporter were envious, the tax could still be a good or bad idea. Pair with u07-cw-rent-caps-landlords,
+    the same move made from the other side.
+  use: worked example
+  difficulty: 2
+- id: u01-cw-river-swimming-closed
+  pattern: explanation followed by argument
+  field: science
+  domain: environment
+  era: current
+  author: course
+  work: Sign at a riverside swimming spot, with a swimmers' club reply
+  year: 2026
+  checked: written
+  topic: sewage-in-rivers
+  stance: for
+  proposition: The water company should be made to stop overflows at this stretch of river.
+  contested: true
+  quality: good
+  passage: >-
+    Swimming is closed this week. After heavy rain the treatment works upstream overflowed, and river
+    water samples taken on Monday show bacteria above the safe level. [Added below in marker pen:] This is
+    the fourth closure since May. Every one followed rain, and every one followed an overflow. So the
+    overflows are the problem, and the water company should be made to fix them before next summer.
+  standard_form:
+  - 'Explanation: E: Swimming is closed. X1: The works overflowed after rain. X2: Samples show bacteria above
+    the safe level.'
+  - 'Argument: P1: There have been four closures since May. P2: Each followed rain and an overflow. IC: The
+    overflows cause the closures. P3 (unstated): Whoever causes a public harm should be made to fix it. C:
+    The water company should be made to fix the overflows.'
+  map: X1 + X2 => E; P1 + P2 -> IC; IC + P3 -> C
+  why: The sign explains, the reply argues, and the reply uses the sign's own explanation as evidence;
+    a good one for the 1B outcome on when an explanation needs an argument.
+  use: activity
+  difficulty: 3
+- id: u01-cw-museum-free-entry
+  pattern: 'argument: convergent reasons'
+  field: politics
+  domain: arts and culture
+  era: current
+  author: course
+  work: Student essay
+  year: 2026
+  checked: written
+  topic: museum-entry-charges
+  stance: against
+  proposition: National museums should charge for entry.
+  contested: true
+  quality: good
+  passage: >-
+    Some say museums should charge to make ends meet. I disagree. A school group that would pay for forty
+    tickets simply won't come. A free museum is somewhere you can walk into for twenty minutes out of the
+    rain and come back next week, which is how a lot of people fall in love with art in the first place.
+    And the objects were mostly paid for by the public already. Charging would turn a shared collection
+    into a day out for those who can afford it.
+  standard_form:
+  - 'P1: Charges would stop school groups visiting.'
+  - 'P2: Free entry allows short, repeated visits, which is how many people come to love art.'
+  - 'P3: The collections were mostly paid for by the public.'
+  - 'C: National museums should not charge for entry.'
+  map: P1 -> C; P2 -> C; P3 -> C
+  why: The conclusion is the second sentence ("I disagree"), so students must turn it into a full statement;
+    the last sentence restates the conclusion rather than adding a reason.
+  use: practice
+  difficulty: 2
+- id: u01-cw-streetlights-midnight
+  pattern: explanation answered by argument
+  field: politics
+  domain: local government
+  era: current
+  author: course
+  work: Council notice and a resident's letter in reply
+  year: 2026
+  checked: written
+  topic: streetlight-switch-off
+  stance: against
+  proposition: The council should switch off residential streetlights from midnight to 5 a.m.
+  contested: true
+  quality: mixed
+  length: long
+  words: 155
+  passage: >-
+    [Council notice:] From 1 October, lights on residential streets will be switched off between midnight
+    and 5 a.m. Energy prices have risen sharply, and these hours account for a large share of the
+    lighting bill while very few people are out. Main roads and junctions will stay lit.
+
+    [Resident's letter:] I understand why the council is doing this; I just think it's wrong. "Very few
+    people are out" means very few of the council's staff are out. Nurses, cleaners and bakers walk home
+    at those hours, and a lot of them are women walking alone. If even one of them is attacked on a dark
+    street, the savings will look very small. There are cheaper options, such as dimming the lights by
+    half, which other towns have tried. Dim them, by all means, and keep the main routes home from the hospital and the bus station fully lit. But please don't switch them off.
+  standard_form:
+  - 'Explanation (council): E: Lights will go off from midnight to 5. X1: Energy prices have risen. X2: Those
+    hours are a large share of the bill. X3: Few people are out then.'
+  - 'Argument (resident): P1: Night workers, many of them women alone, walk home at those hours. P2: Darkness
+    puts them at greater risk. P3: Dimming the lights would save money with less risk. C: The council should
+    dim the lights rather than switch them off.'
+  map: X1 + X2 + X3 => E; P1 + P2 -> IC (switching off is too risky); IC + P3 -> C
+  why: A longer end-of-lecture case. The council explains a decision; the resident accepts the explanation
+    ("I understand why") but argues against the decision, and attacks X3 on the way.
+  use: activity
+  difficulty: 3
+- id: u01-cw-congestion-charge-trades
+  pattern: 'argument: convergent reasons'
+  field: politics
+  domain: transport
+  era: current
+  author: course
+  work: Plumber's letter to a city councillor
+  year: 2026
+  checked: written
+  topic: congestion-charging
+  stance: against
+  proposition: The city should charge drivers to enter the centre at peak times.
+  contested: true
+  quality: good
+  passage: >-
+    I'm writing about the peak-time charge, which I think would be a mistake. I can't carry a boiler and a
+    bag of tools on the bus, so I will pay it every working day, and so will every electrician and carer
+    who has to drive. The people with office jobs, who could take the train, mostly already do. And when
+    tradespeople pay more to get to a job, the customer pays more for the job. The charge would fall on the
+    people with no choice.
+  standard_form:
+  - 'P1: Tradespeople and carers have to drive and cannot avoid the charge.'
+  - 'P2: Most people who could switch to public transport already have.'
+  - 'P3: Tradespeople''s extra costs are passed on to customers.'
+  - 'C: The peak-time charge should not be introduced.'
+  map: P1 -> C; P2 -> C; P3 -> C
+  why: >-
+    A conclusion near the start ("which I think would be a mistake") and three reasons that each count alone;
+    the last sentence restates the conclusion with a twist. A strong case against the policy argued for in
+    u02-cw-congestion-charge.
+  use: practice
+  difficulty: 2
+- id: u01-cw-inheritance-tax-twice
+  pattern: 'argument: convergent reasons'
+  field: economics
+  domain: family life
+  era: current
+  author: course
+  work: Letter to a personal-finance magazine
+  year: 2026
+  checked: written
+  topic: inheritance-tax
+  stance: against
+  proposition: Inheritance tax should be raised.
+  contested: true
+  quality: good
+  passage: >-
+    My father ran a hardware shop for forty years and paid income tax on every penny he made. What he saved,
+    he saved from money that had already been taxed. Taxing it again when he dies, at the very moment the
+    family is grieving, is a second bite at the same apple. It also punishes exactly what we should want
+    people to do, which is work, save and leave something for their children. Raising it is the wrong way to go.
+  standard_form:
+  - 'P1: Savings left at death were built from income that was already taxed.'
+  - 'IC1: Inheritance tax taxes the same money twice.'
+  - 'P2: It penalises working, saving and providing for children, which should be encouraged.'
+  - 'C: Inheritance tax should not be raised.'
+  map: P1 -> IC1; IC1 -> C; P2 -> C
+  why: >-
+    The conclusion comes last, after a short chain and a separate reason; the father's story supplies P1 rather
+    than decorating it. P1 is where an opponent would aim (much inherited wealth is untaxed growth in house
+    and share prices).
+  use: practice
+  difficulty: 2

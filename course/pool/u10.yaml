@@ -844,3 +844,457 @@ entries:
     why: "A courtroom version of testing a rival by what it predicts: the prosecution's explanation (the Skylark left the marks) predicts a pattern the photograph does not show. A good argument within the story: it removes one rival but, as in the film, only a better-fitting one (the other car) finishes the job."
     use: lecture example
     difficulty: 2
+  # ---------------- COURSE-WRITTEN (current issues) ----------------
+  # Written for the course, not quotations: never put in quotation marks or attribute to anyone.
+  # See "Course-written entries" in README.md. checked: written, author: course.
+  - id: u10-cw-cinema-empty
+    pattern: rival explanations
+    field: economics
+    domain: arts and culture
+    era: current
+    author: course
+    work: Cinema owner's post on a local business forum
+    year: 2026
+    checked: written
+    topic: cinema-attendance
+    stance: neutral
+    contested: false
+    quality: good
+    passage: >-
+      Midweek audiences at our cinema have halved, and everyone has a theory. My manager says it's streaming:
+      why come out when the film is at home in six weeks? My accountant says it's our ticket prices. My
+      daughter, Amara, says it's the new parking charges in town. If it were streaming, the big blockbusters, which
+      people want to see on a big screen, should be holding up, but they've dropped as much as anything. If it
+      were parking, the weekend crowd would be down too, and it isn't, even though the charges apply all week.
+      I'm starting to think it's the prices, and I'm going to test that with a cheap Tuesday.
+    standard_form:
+    - 'E: Midweek audiences have halved.'
+    - 'Rival 1 (streaming) predicts blockbusters hold up; they did not.'
+    - 'Rival 2 (parking) predicts weekend audiences fall too; they did not.'
+    - 'Rival 3 (prices) is not yet ruled out; a cheap Tuesday will test it.'
+    - 'C: Prices are the best remaining explanation, pending the test.'
+    map: Rival 1 => E; Rival 2 => E; Rival 3 => E; (blockbusters fell) -x Rival 1; (weekends steady) -x Rival 2
+    why: >-
+      A clean everyday version of the unit's procedure: for each rival, what would you expect? The owner
+      ends with a test rather than a verdict.
+    use: worked example
+    difficulty: 2
+  - id: u10-cw-bus-roadworks
+    pattern: testing a hypothesis by what it predicts
+    field: other
+    domain: transport
+    era: current
+    author: course
+    work: Commuter's message to the bus company
+    year: 2026
+    checked: written
+    topic: bus-punctuality
+    stance: neutral
+    contested: false
+    quality: good
+    passage: >-
+      You keep blaming the roadworks on the high street for the number 9 being late. But the roadworks stop
+      at the weekend and the bus is just as late on Saturdays. And the number 12 goes through the same
+      roadworks and is on time. Something else is going on, and I'd guess it's the new timetable, which cut
+      five minutes from the route.
+    standard_form:
+    - 'Hypothesis: The roadworks make the 9 late.'
+    - 'Prediction 1: It would be on time when there are no roadworks. Observed: late on Saturdays too.'
+    - 'Prediction 2: Other buses through the roadworks would also be late. Observed: the 12 is on time.'
+    - 'C: The roadworks are not the explanation; the shortened timetable is a better candidate.'
+    map: (late on Saturdays) -x H; (12 on time) -x H; Timetable => E
+    why: Two failed predictions knock out the official explanation; the commuter then offers a rival that
+      would explain both facts, which is the whole unit in miniature.
+    use: practice
+    difficulty: 1
+  - id: u10-cw-detox-tea
+    pattern: ad hoc rescue
+    field: medicine
+    domain: health and medicine
+    era: current
+    author: course
+    work: Reply from a wellness brand to an unhappy customer
+    year: 2026
+    checked: written
+    topic: detox-products
+    stance: for
+    proposition: The detox tea improves health.
+    contested: false
+    quality: flawed
+    passage: >-
+      We're sorry to hear you felt worse in your first week! That's actually a sign the tea is working: as the
+      toxins leave your body, many people feel tired, get headaches or break out in spots. Keep going and you'll
+      feel the benefits. If you still don't, you may have more toxins than most and need our two-month plan.
+    standard_form:
+    - 'Hypothesis: The tea removes toxins and makes you feel better.'
+    - 'Observation: The customer felt worse.'
+    - 'Rescue 1: Feeling worse shows toxins leaving.'
+    - 'Rescue 2: No improvement shows extra toxins needing a longer plan.'
+    map: (felt worse) -x H; Rescue 1 -x (felt worse -x H); Rescue 2 -x (no improvement -x H)
+    why: Every possible result is turned into support, so the claim can never fail a test; a textbook ad hoc
+      rescue, in a voice students will recognise.
+    use: worked example
+    difficulty: 1
+  - id: u10-cw-exam-board-bias
+    pattern: unfalsifiable explanation
+    field: education
+    domain: education (school)
+    era: current
+    author: course
+    work: Parent's post in a school parents' forum
+    year: 2026
+    checked: written
+    topic: exam-grading
+    stance: neutral
+    contested: false
+    quality: flawed
+    passage: >-
+      The exam board marks our school down on purpose because we're a state school in a poor area. When our
+      results are bad, that proves it. When they're good, that's because our kids are so brilliant they beat
+      the bias. And of course the board will deny it; they would.
+    standard_form:
+    - 'Hypothesis: The exam board marks the school down deliberately.'
+    - 'Bad results count as evidence for it; good results are explained away; denials are expected.'
+    map: H => (bad results); H + (brilliance) => (good results); H => (denial)
+    why: No possible result could count against the hypothesis, which is the sign of an unfalsifiable
+      explanation. Ask students what evidence would test it (anonymised re-marking).
+    use: practice
+    difficulty: 2
+  - id: u10-cw-burst-pipe
+    pattern: inference to the best explanation
+    field: law
+    domain: housing
+    era: current
+    author: course
+    work: Landlord's email to a tenant
+    year: 2026
+    checked: written
+    topic: rental-repairs
+    stance: neutral
+    contested: false
+    quality: mixed
+    passage: >-
+      The plumber says the pipe in the loft split because the water in it froze. That happened in the week you
+      were away at Christmas, when we had the hard frost. The neighbours, whose heating was on, had no problem.
+      The obvious explanation is that the heating was switched off while you were away, so I'll be taking the
+      repair from your deposit.
+    standard_form:
+    - 'E: The loft pipe froze and split while the tenant was away during a hard frost.'
+    - 'P1: Neighbours with heating on had no burst pipes.'
+    - 'H1: The tenant switched the heating off.'
+    - 'C: H1 is the best explanation (so the tenant should pay).'
+    map: H1 => E; P1 -> H1
+    why: >-
+      A plausible inference to the best explanation that skips rivals: the boiler may have failed, the loft
+      may be poorly insulated, or the heating may have been on low. Students list what each rival would predict
+      (a boiler fault log? the thermostat setting?).
+    use: practice
+    difficulty: 2
+  - id: u10-cw-burglaries-fall
+    pattern: rival explanation ignored
+    field: politics
+    domain: policing
+    era: current
+    author: course
+    work: Exchange at a neighbourhood police meeting
+    year: 2026
+    checked: written
+    topic: neighbourhood-policing
+    stance: neutral
+    contested: true
+    quality: good
+    passage: >-
+      INSPECTOR: Burglaries in this ward fell by a quarter last year, the year we put two officers back on foot
+      patrol. That's what visible policing does.
+
+      RESIDENT: I'd like to believe it. But didn't burglaries fall across the whole city last year, including
+      the wards that didn't get extra patrols? If they did, the patrols might have done nothing. If ours fell
+      much more than the others, then I'll believe you.
+    standard_form:
+    - 'E: Burglaries in the ward fell by a quarter.'
+    - 'H1: Foot patrols caused the fall.'
+    - 'H2: A city-wide fall explains it.'
+    - 'Test: If H1, the ward should have fallen more than wards without patrols; if H2, about the same.'
+    map: H1 => E; H2 => E; (comparison with other wards) tests H1 against H2
+    why: The resident does not reject the inspector's explanation but names the rival and the observation that
+      would decide between them, which is exactly the lecture B skill.
+    use: worked example
+    difficulty: 2
+  - id: u10-cw-team-turnaround
+    pattern: rival explanations
+    field: sport
+    domain: sport
+    era: current
+    author: course
+    work: Sports journalist's column
+    year: 2026
+    checked: written
+    topic: sports-data-analysts
+    stance: neutral
+    contested: false
+    quality: good
+    passage: >-
+      The club credits its new data-analysis team for climbing from fourteenth to fourth. Maybe. But the club
+      also had the easiest run of fixtures in the league since Christmas, and its two best players came back
+      from long injuries in January. If the data team is the reason, the improvement should last into next
+      season's harder fixtures. If it was the fixtures and the returning players, it will fade. Ask me again in
+      May.
+    standard_form:
+    - 'E: The club rose from fourteenth to fourth.'
+    - 'H1: The new analysts. H2: Easy fixtures. H3: Players returning from injury.'
+    - 'Prediction: H1 says the improvement lasts through hard fixtures; H2 says it fades.'
+    - 'C: Wait for the harder fixtures before crediting the analysts.'
+    map: H1 => E; H2 => E; H3 => E
+    why: Three rivals, one prediction that separates them, and a sensible refusal to decide early. H3 is
+      compatible with both outcomes, which students can notice.
+    use: practice
+    difficulty: 2
+  - id: u10-cw-always-tired
+    pattern: rival explanations tested by prediction
+    field: medicine
+    domain: health and medicine
+    era: current
+    author: course
+    work: Doctor explaining a plan to a patient
+    year: 2026
+    checked: written
+    topic: diagnosing-tiredness
+    stance: neutral
+    contested: false
+    quality: good
+    passage: >-
+      You've been exhausted for two months. That could be several things. Low iron would fit, since you've said
+      your periods are heavy; if so, the blood test will show it and you'll pick up within weeks of taking
+      tablets. An underactive thyroid would fit too, and the same blood test checks for that. Or it could be
+      the night shifts; if so, you should feel better on your two weeks of holiday. Let's do the blood test now
+      and see how you feel after the holiday before we go further.
+    standard_form:
+    - 'E: The patient has been exhausted for two months.'
+    - 'H1: Low iron. Predicts a low iron result and quick improvement with tablets.'
+    - 'H2: Underactive thyroid. Predicts an abnormal thyroid result.'
+    - 'H3: Night shifts. Predicts improvement on holiday.'
+    - 'C: Test the predictions before deciding.'
+    map: H1 => E; H2 => E; H3 => E
+    why: Diagnostic reasoning laid out as rivals with predictions; the rivals are not exclusive (two could
+      be true at once), which is worth raising.
+    use: worked example
+    difficulty: 2
+  - id: u10-cw-too-good-result
+    pattern: rival explanations of a surprising result
+    field: science
+    domain: science and research
+    era: current
+    author: course
+    work: Research student's email to a supervisor
+    year: 2026
+    checked: written
+    topic: surprising-lab-results
+    stance: neutral
+    contested: false
+    quality: good
+    passage: >-
+      Good news, maybe. The test cells with the new coating are lasting far longer than the plain ones, much
+      more than we predicted. Before we get excited, I can think of three other explanations. The coated cells
+      were all on the bottom shelf of the test rig, which runs cooler, and cooler cells last longer anyway.
+      The coated batch came from a newer delivery of raw material. Or I've made a labelling slip. If the
+      coating is really doing it, coated cells should still win when we swap the shelves round and use the
+      same delivery for both. I'll set that up this week.
+    standard_form:
+    - 'E: The coated cells are lasting much longer than the plain ones.'
+    - 'H1: The coating works. H2: The coated cells ran cooler. H3: A different batch of material. H4: A labelling
+      error.'
+    - 'Test: Swap shelf positions and use one batch for both groups; only H1 predicts the coated cells still win.'
+    - 'C: Run the test before claiming the coating works.'
+    map: H1 => E; H2 => E; H3 => E; H4 => E
+    why: >-
+      Research practice as everyday rival-testing: a welcome result is treated with the most suspicion, and the
+      test is designed so that only the favoured explanation predicts the outcome. Links with units 9
+      (confounders) and 4 (a single result is not a guarantee).
+    use: practice
+    difficulty: 3
+  - id: u10-cw-fifteen-minute-plot
+    pattern: unfalsifiable explanation
+    field: politics
+    domain: local government
+    era: current
+    author: course
+    work: Post in an online group opposed to a city plan
+    year: 2026
+    checked: written
+    topic: fifteen-minute-cities
+    stance: against
+    proposition: The city should plan neighbourhoods so that shops, schools and services are within a short walk.
+    contested: true
+    quality: flawed
+    passage: >-
+      They say "15-minute neighbourhoods" are just about putting shops near homes. That's the cover story.
+      The real plan is to fence us into zones and fine us for leaving. The fact that nobody in the council
+      will admit it shows how well organised they are. When the fences come, remember who told you.
+    standard_form:
+    - 'Hypothesis: The plan is a secret scheme to confine residents.'
+    - 'Evidence offered: Officials deny it.'
+    - 'Denial is treated as evidence of the plot.'
+    map: H => (denials); (no fences yet) treated as "not yet"
+    why: Silence and denial both count as support, and the absence of fences is only "not yet"; the explanation
+      cannot fail. Real objections to such plans exist (see u12-cw-fifteen-minute-consent), which is why this
+      one is worth separating from them.
+    use: practice
+    difficulty: 2
+  - id: u10-cw-club-treasury
+    pattern: process of elimination
+    field: other
+    domain: family life
+    era: current
+    author: course
+    work: Secretary's report to a youth football club committee
+    year: 2026
+    checked: written
+    topic: volunteer-club-finances
+    stance: neutral
+    contested: false
+    quality: good
+    passage: >-
+      The cash box is short by about £200 compared with the takings sheet. Before anyone points fingers: I've
+      checked whether money went to the bank twice; it didn't. Two people counted the tea-bar cash, so a single
+      counting slip is unlikely. But the minibus fuel was paid in cash on the 14th, and the receipt was never
+      entered. It was for £198. I think we've found it.
+    standard_form:
+    - 'E: The cash box is about £200 short.'
+    - 'H1 (double banking) ruled out by bank records.'
+    - 'H2 (counting error) made unlikely by double counting.'
+    - 'H3 (an unrecorded payment) fits: a £198 fuel payment with an unentered receipt.'
+    - 'C: The unrecorded fuel payment explains the shortfall.'
+    map: (bank records) -x H1; (double count) -x H2; H3 => E
+    why: A satisfying everyday elimination that ends with a rival that predicts the exact amount; the opening
+      line heads off the tempting explanation (theft) that people would jump to.
+    use: check
+    difficulty: 1
+  - id: u10-cw-essay-too-good
+    pattern: rival explanations
+    field: education
+    domain: education (school)
+    era: current
+    author: course
+    work: Teacher's note to a colleague
+    year: 2026
+    checked: written
+    topic: ai-writing-detectors
+    stance: neutral
+    contested: false
+    quality: good
+    passage: >-
+      Rahul's essay is far better than anything he's handed in before, and my first thought was a chatbot. But
+      he's had a tutor since January, and he's been staying after school for the writing club. If he used a
+      chatbot, he won't be able to talk me through his argument or show me drafts. If it's real improvement,
+      he will, and his in-class writing next week should be better too. I'll ask before I accuse.
+    standard_form:
+    - 'E: The essay is much better than his previous work.'
+    - 'H1: A chatbot wrote it. H2: Tutoring and writing club improved his writing.'
+    - 'H1 predicts he cannot explain it and has no drafts; H2 predicts he can, and his class work improves.'
+    - 'C: Test the predictions before deciding.'
+    map: H1 => E; H2 => E
+    why: Rival explanations with fair, cheap tests; a teacher modelling restraint. Links with u03-cw-ai-detector,
+      where the detector's flag is a different kind of evidence.
+    use: practice
+    difficulty: 1
+  - id: u10-cw-whales-wind-farms
+    pattern: rival explanations tested by prediction
+    field: science
+    domain: environment
+    era: current
+    author: course
+    work: Marine biologist answering questions at a public talk
+    year: 2026
+    checked: written
+    topic: offshore-wind
+    stance: neutral
+    contested: true
+    quality: good
+    length: long
+    words: 166
+    passage: >-
+      I've been asked whether the new offshore wind farms are killing the whales that have washed up on our
+      coast this year. It's a fair question, and it deserves a proper answer rather than a yes or no.
+
+      Start with what we'd expect if the survey ships and construction noise were to blame. The strandings
+      should be concentrated near the sites and should have started when the work did. We'd expect the
+      post-mortems to show ear or hearing damage. What we've actually found is that most of the dead whales
+      were young ones of one species, many with injuries from ship strikes, and they've washed up along a
+      whole stretch of coast, including far from the turbines. That pattern fits a different explanation:
+      that species has been following its prey closer to shore, right into busy shipping lanes.
+
+      I can't rule out that noise plays some part, and we're still collecting evidence. But the best
+      explanation of what we've seen so far is ships, not turbines.
+    standard_form:
+    - 'E: More whales than usual have washed up this year.'
+    - 'H1 (wind-farm work) predicts clustering near sites, timing with the work, and hearing damage.'
+    - 'H2 (ship strikes, as prey moved inshore) predicts ship-strike injuries and strandings along the shipping
+      lanes.'
+    - 'P1: Observed: ship-strike injuries, wide spread along the coast, mostly one species.'
+    - 'C: H2 is the better explanation so far, with H1 not wholly ruled out.'
+    map: H1 => E; H2 => E; P1 -x H1; P1 -> H2
+    why: A longer passage for mapping that sets out predictions before observations and ends with a hedged
+      verdict; a politically charged topic handled by the method rather than by taking a side on wind power.
+    use: activity
+    difficulty: 3
+  - id: u10-cw-greedy-supermarkets
+    pattern: rival explanation ignored
+    field: economics
+    domain: economics and personal finance
+    era: current
+    author: course
+    work: Speaker at a cost-of-living rally
+    year: 2026
+    checked: written
+    topic: food-price-rises
+    stance: for
+    proposition: The government should cap the prices of basic foods.
+    contested: true
+    quality: flawed
+    passage: >-
+      Why has a basket of basics gone up so much in two years? Greed, pure and simple. The supermarkets saw
+      their chance and took it. That's why we need price caps now.
+    standard_form:
+    - 'E: Food prices have risen sharply.'
+    - 'H: Supermarket greed explains it.'
+    - 'C: Prices should be capped.'
+    map: H => E; H -> C
+    why: >-
+      One explanation offered with no look at the rivals (energy, transport, wages, harvests, exchange rates).
+      The test students should ask for: if greed were the cause, supermarket profit margins should have grown;
+      if costs were, margins should be flat. Either answer could come back, which is the point.
+    use: practice
+    difficulty: 2
+  - id: u10-cw-court-backlog-cause
+    pattern: rival explanations
+    field: law
+    domain: law and courts
+    era: current
+    author: course
+    work: Defence barrister's letter to a legal newspaper
+    year: 2026
+    checked: written
+    topic: jury-trials
+    stance: against
+    proposition: Mid-level criminal cases should be heard by a judge alone, without a jury, to clear the court backlog.
+    contested: true
+    quality: good
+    passage: >-
+      The government says juries cause the court backlog, so it wants to scrap them for mid-level cases. But
+      look at what we see in court every week: trials that are ready, with a jury waiting, put off because no
+      judge is free, or because the courtroom is closed for repairs, or because the defendant has no lawyer
+      yet. If juries were the cause, delays would cluster where juries are slow. They cluster where judges,
+      rooms and lawyers are missing. Fix those first.
+    standard_form:
+    - 'E: There is a long backlog of criminal trials.'
+    - 'H1: Jury trials take too long. H2: Too few judges, courtrooms and defence lawyers.'
+    - 'P1: H1 predicts delays where juries are slow; H2 predicts delays where staff and rooms are missing.'
+    - 'P2: Delays are observed where judges, rooms and lawyers are missing.'
+    - 'C: H2 is the better explanation, so scrapping juries is the wrong fix.'
+    map: H1 => E; H2 => E; P1 + P2 -> (H2 better than H1); (H2 better than H1) -> C
+    why: >-
+      Uses rival explanations to attack a policy: if the problem has a different cause, the proposed cure
+      misses it. The other side of u03-cw-jury-backlog; P2 rests on the barrister's experience, which students
+      can ask to see checked against court records.
+    use: practice
+    difficulty: 2

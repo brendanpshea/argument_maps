@@ -709,3 +709,496 @@ entries:
   why: "A good argument, short enough for a first lecture: a fact (Harry has the ability) is separated from a value judgement (what makes someone good). Students can ask whether choices are really free of upbringing, and notice that the value premise P3 is unstated."
   use: lecture example
   difficulty: 1
+# ---------------- COURSE-WRITTEN (current issues) ----------------
+# Written for the course, not quotations: never put in quotation marks or attribute to anyone.
+# See "Course-written entries" in README.md. checked: written, author: course.
+- id: u12-cw-assisted-dying-pressure
+  pattern: principle + fact -> verdict
+  field: philosophy
+  domain: health and medicine
+  era: current
+  author: course
+  work: Disability-rights campaigner's letter to a member of parliament
+  year: 2026
+  checked: written
+  topic: assisted-dying
+  stance: against
+  proposition: The law should allow terminally ill adults to get medical help to end their lives.
+  contested: true
+  quality: good
+  passage: >-
+    I don't doubt the compassion behind the bill. But a law has to be judged by what it does to everyone it
+    touches, not only to the people it is written for. Many seriously ill people already feel they are a
+    burden on their families and on a stretched health service. Once ending your life is a legal, approved
+    option, every one of them has to decide, and keep deciding, not to take it. No safeguard can test for
+    a person quietly choosing death so as not to cost their children money. A law that puts that pressure on
+    the most vulnerable is a law we should not pass.
+  standard_form:
+  - 'P1 (principle): A law should be judged by its effects on everyone it touches, not only its intended
+    beneficiaries.'
+  - 'P2 (fact): Many seriously ill people already feel they are a burden.'
+  - 'P3 (fact): A legal option turns that feeling into pressure to choose death, which safeguards cannot detect.'
+  - 'P4 (principle): A law that puts such pressure on vulnerable people should not be passed.'
+  - 'C: The assisted-dying law should not be passed.'
+  map: P1 + P2 + P3 + P4 -> C
+  why: A strong argument that separates its value premises from its factual ones; the dispute is largely
+    over P3, which is a factual question. Pair with u02-cw-assisted-dying-choice.
+  use: worked example
+  difficulty: 2
+- id: u12-cw-fluoride-consent
+  pattern: principle + fact -> verdict
+  field: philosophy
+  domain: public health
+  era: current
+  author: course
+  work: Resident speaking at a water-board consultation
+  year: 2026
+  checked: written
+  topic: water-fluoridation
+  stance: against
+  proposition: The town should keep adding fluoride to its drinking water.
+  contested: true
+  quality: good
+  passage: >-
+    I'm not going to tell you fluoride is poison. Let's say it does exactly what the dentists say. My
+    objection is different. When a doctor gives me a treatment, she has to ask me first. Adding fluoride to
+    the water is giving a treatment to everyone, at a dose nobody controls, and there's no way to say no
+    short of buying bottled water. If consent matters for one patient, it matters for a whole town. Offer it
+    in toothpaste, in schools, free at the dentist. Don't put it in the tap.
+  standard_form:
+  - 'P1 (principle): Medical treatment requires the consent of the person treated.'
+  - 'P2 (fact): Fluoridation treats everyone without asking, and opting out is hard.'
+  - 'P3: Fluoride''s benefits can be offered in ways people can choose.'
+  - 'C: The town should stop fluoridating the water and offer fluoride by choice instead.'
+  map: P1 + P2 -> IC (fluoridation wrongs those who do not consent); IC + P3 -> C
+  why: Grants the opponent's facts and argues from a principle, so the debate moves to whether water
+    fluoridation is really "a treatment" like a doctor's. Pair with u07-cw-fluoride-consensus.
+  use: worked example
+  difficulty: 2
+- id: u12-cw-everyone-pirates
+  pattern: is-ought slip
+  field: law
+  domain: arts and culture
+  era: current
+  author: course
+  work: Comment on a film forum
+  year: 2026
+  checked: written
+  topic: film-piracy
+  stance: for
+  proposition: Downloading films without paying is acceptable.
+  contested: false
+  quality: flawed
+  passage: >-
+    Literally everyone I know streams films from dodgy sites. It's completely normal now. So there's nothing
+    wrong with it, and the studios need to get over it.
+  standard_form:
+  - 'P1 (fact): Many people download films without paying.'
+  - 'C (value): There is nothing wrong with it.'
+  map: >-
+    P1 -> C (gap: no value premise)
+  why: From what people do to what is right, with nothing in between; students supply the missing premise
+    ("whatever most people do is right") and test it on a case where it plainly fails.
+  use: practice
+  difficulty: 1
+- id: u12-cw-refund-mistake
+  pattern: consistency argument ("you already accept it")
+  field: philosophy
+  domain: consumer choices
+  era: current
+  author: course
+  work: Conversation between flatmates
+  year: 2026
+  checked: written
+  topic: keeping-overpayments
+  stance: against
+  proposition: It is fine to keep a refund the shop paid twice by mistake.
+  contested: false
+  quality: good
+  passage: >-
+    You'd hand back a wallet you found on the bus, wouldn't you, even if nobody would ever know? So why keep
+    the second refund? It's the same: money that isn't yours, that came to you by someone else's mistake.
+    That it's a big company and not a person doesn't change whose money it is.
+  standard_form:
+  - 'P1: You accept that you should return a found wallet even if nobody would know.'
+  - 'P2: The double refund is relevantly the same: money not yours that came by someone else''s mistake.'
+  - 'P3: Being owed to a company rather than a person makes no relevant difference.'
+  - 'C: You should return the second refund.'
+  map: P1 + P2 + P3 -> C
+  why: A consistency argument that also heads off the obvious difference (P3), which is where the flatmate
+    would push back.
+  use: practice
+  difficulty: 1
+- id: u12-cw-surprise-party
+  pattern: counterexample to a principle
+  field: philosophy
+  domain: family life
+  era: current
+  author: course
+  work: Student's contribution to an ethics seminar
+  year: 2026
+  checked: written
+  topic: white-lies
+  stance: neutral
+  contested: false
+  quality: good
+  passage: >-
+    You say lying is always wrong. Last month we threw my grandmother a surprise eightieth. For three weeks
+    my whole family told her we'd be "too busy" to see her on her birthday. She cried with happiness when
+    she walked in. If your rule says we did something wrong, I think the rule needs changing, not us.
+  standard_form:
+  - 'Principle attacked: Lying is always wrong.'
+  - 'P1: The family lied to keep a surprise party secret.'
+  - 'P2: Doing so was not wrong.'
+  - 'C: The principle, as stated, is false.'
+  map: P1 + P2 -> C; C -x Principle
+  why: A counterexample to a moral principle in its simplest form; the speaker's last sentence states the
+    method. Students can then try to repair the principle so the counterexample no longer applies.
+  use: worked example
+  difficulty: 1
+- id: u12-cw-trophy-hunting-wrong
+  pattern: principle + fact -> verdict
+  field: philosophy
+  domain: animals
+  era: current
+  author: course
+  work: Student essay
+  year: 2026
+  checked: written
+  topic: trophy-hunting
+  stance: against
+  proposition: Paid trophy hunting should be allowed on some wildlife reserves.
+  contested: true
+  quality: good
+  passage: >-
+    Supporters say trophy fees pay for conservation. Suppose that's true. It still doesn't follow that
+    killing an animal for a photograph and a head on the wall is acceptable. We don't fund children's
+    hospitals by letting people do something cruel for fun and charging them for it; we find another way.
+    The money could come from tourism, from grants, or from rich countries that want these animals to
+    survive. If killing for sport is wrong, a good use of the fee doesn't make it right.
+  standard_form:
+  - 'P1 (principle): Killing an animal for sport is wrong.'
+  - 'P2 (principle): A good use of the money does not make a wrong act right.'
+  - 'P3 (fact): Conservation could be funded in other ways.'
+  - 'C: Trophy hunting should not be allowed.'
+  map: P1 + P2 -> C; P3 -> C
+  why: Grants the opponent's fact and denies the value step; P3 answers the practical worry separately.
+    Pair with u05-cw-trophy-hunting-fees.
+  use: practice
+  difficulty: 2
+- id: u12-cw-fifteen-minute-consent
+  pattern: appeal to principle vs appeal to benefit
+  field: politics
+  domain: local government
+  era: current
+  author: course
+  work: Resident's letter to a city planning committee
+  year: 2026
+  checked: written
+  topic: fifteen-minute-cities
+  stance: against
+  proposition: The city should plan neighbourhoods so that shops, schools and services are within a short walk.
+  contested: true
+  quality: good
+  passage: >-
+    I have no objection to a bakery at the end of my road; who would? My objection is to how the plan is
+    being done. Roads in our area have been closed and parking removed to "encourage" walking, without a
+    vote and with a consultation that ignored the people who answered it. A good aim does not give the
+    council the right to rearrange how people live without asking them. Put the plan to residents properly,
+    ward by ward, and abide by the answer.
+  standard_form:
+  - 'P1 (fact): Road closures and parking removal were done without a vote, and the consultation was ignored.'
+  - 'P2 (principle): A good aim does not justify major changes to people''s lives without their consent.'
+  - 'C: The plan should be put to residents ward by ward and their answer respected.'
+  map: P1 + P2 -> C
+  why: A reasonable objection to the same policy that u10-cw-fifteen-minute-plot opposes with a conspiracy
+    theory; it concedes the aim and objects on a stated principle.
+  use: practice
+  difficulty: 2
+- id: u12-cw-refugee-rescue
+  pattern: principle + fact -> verdict
+  field: philosophy
+  domain: immigration
+  era: current
+  author: course
+  work: Speaker at a town meeting on a resettlement scheme
+  year: 2026
+  checked: written
+  topic: refugee-resettlement
+  stance: for
+  proposition: The town should take part in the national scheme to resettle refugee families.
+  contested: true
+  quality: good
+  passage: >-
+    If a family knocked on your door at night, running from people who would kill them, you would let them in
+    until they were safe. Most of us agree that when we can save someone from serious harm at modest cost to
+    ourselves, we should. The scheme asks this town to house six families, with the costs paid by the
+    national government. That's a modest cost. I can't see how we say no.
+  standard_form:
+  - 'P1 (principle): When we can save people from serious harm at modest cost, we should.'
+  - 'P2 (fact): The families are fleeing serious harm.'
+  - 'P3 (fact): Housing six families, with costs covered, is a modest cost to the town.'
+  - 'C: The town should take part in the scheme.'
+  map: P1 + P2 + P3 -> C
+  why: A principle drawn from a vivid case (the knock on the door), then applied; Singer's pond in a local
+    form. Opponents would target P3 (the real costs to housing waiting lists), a factual premise.
+  use: practice
+  difficulty: 2
+- id: u12-cw-meat-and-dogs
+  pattern: consistency argument across cases
+  field: philosophy
+  domain: animals
+  era: current
+  author: course
+  work: Student's post on a class discussion board
+  year: 2026
+  checked: written
+  topic: meat-eating
+  stance: against
+  proposition: Eating meat from intensively farmed animals is morally acceptable.
+  contested: true
+  quality: mixed
+  passage: >-
+    Most of us would be horrified to see a dog kept in a crate so small it couldn't turn round. We'd call it
+    cruelty, because a dog can suffer. Pigs are at least as clever as dogs and suffer just as much, and that's
+    how many farmed pigs live. If it's cruelty for the dog, it's cruelty for the pig, and buying the bacon
+    pays for it.
+  standard_form:
+  - 'P1: Keeping a dog in a tiny crate is cruel, because dogs can suffer.'
+  - 'P2: Pigs can suffer at least as much, and many farmed pigs are kept that way.'
+  - 'P3: Like cases should be judged alike.'
+  - 'IC: Keeping pigs that way is cruel.'
+  - 'P4: Buying the product pays for the practice.'
+  - 'C: Buying intensively farmed pork supports cruelty.'
+  map: P1 + P2 + P3 -> IC; IC + P4 -> C
+  why: A consistency argument with a careful scope (intensively farmed, not all meat); students can test
+    whether there is a relevant difference between pigs and dogs. Pair with u02-cw-meat-grazing-land on the
+    other side.
+  use: worked example
+  difficulty: 2
+- id: u12-cw-pharmacist-conscience
+  pattern: principle + fact -> verdict (with a limit)
+  field: medicine
+  domain: religion and ethics
+  era: current
+  author: course
+  work: Pharmacist's letter to a professional journal
+  year: 2026
+  checked: written
+  topic: conscientious-objection
+  stance: for
+  proposition: Pharmacists should be allowed to decline to supply medicines they believe it wrong to supply, if they refer the customer elsewhere.
+  contested: true
+  quality: good
+  passage: >-
+    We don't make soldiers fight if their conscience forbids it, or make doctors perform operations they
+    believe are wrong. A pharmacist's conscience deserves the same respect. But respect has a limit: my
+    belief shouldn't stop you getting a legal medicine. So the rule should be this: I may decline, but I must
+    tell you where to get it today, and if there is nowhere else, I must supply it.
+  standard_form:
+  - 'P1 (principle): Professionals should not be forced to act against their conscience, where possible.'
+  - 'P2 (principle): One person''s conscience should not block another''s access to a legal medicine.'
+  - 'P3 (fact): With a same-day referral, the customer can still get the medicine.'
+  - 'C: Pharmacists may decline if they refer the customer, and must supply if there is no alternative.'
+  map: P1 + P2 + P3 -> C
+  why: Two principles in tension, resolved by a rule that honours both; good for showing that a moral
+    argument can weigh principles rather than pick one.
+  use: practice
+  difficulty: 3
+- id: u12-cw-wealth-tax-fair-share
+  pattern: principle + fact -> verdict
+  field: philosophy
+  domain: economics and personal finance
+  era: current
+  author: course
+  work: Economics student's essay
+  year: 2026
+  checked: written
+  topic: wealth-tax
+  stance: for
+  proposition: The country should bring in an annual tax on very large fortunes.
+  contested: true
+  quality: good
+  passage: >-
+    A nurse pays tax on every pound she earns. Someone whose fortune grows by millions a year from shares and
+    property can pay a far smaller share, because gains are taxed lightly and often only when sold. I start
+    from a simple principle: people with a similar ability to pay should pay a similar share. By that
+    principle the system is unfair, and a small annual tax on fortunes above a very high threshold would make
+    it less so.
+  standard_form:
+  - 'P1 (principle): People with similar ability to pay should pay a similar share in tax.'
+  - 'P2 (fact): Very wealthy people whose fortunes grow from assets often pay a smaller share than earners.'
+  - 'IC: The present system breaks the principle.'
+  - 'C: A small annual tax on very large fortunes should be introduced.'
+  map: P1 + P2 -> IC; IC -> C
+  why: A clear principle-plus-fact argument; the move from IC to C skips practical objections (people move
+    abroad, fortunes are hard to value), which is where opponents would aim. Contrast with
+    u01-cw-wealth-tax-jealousy, a counterfeit from the other side.
+  use: practice
+  difficulty: 2
+- id: u12-cw-religious-dress-work
+  pattern: principle + fact -> verdict
+  field: law
+  domain: religion and ethics
+  era: current
+  author: course
+  work: Employee's letter to her company's HR department
+  year: 2026
+  checked: written
+  topic: religious-dress-at-work
+  stance: for
+  proposition: Employees should be allowed to wear religious dress or symbols at work.
+  contested: true
+  quality: good
+  passage: >-
+    I've been told my headscarf doesn't fit the "neutral" uniform policy for front-desk staff. I'd ask you
+    to think about what a uniform policy is for: that customers can see who works here and that we look
+    tidy and professional. My scarf is in the company colour and does neither of those things any harm.
+    A rule should not stop people doing something that harms nobody and matters deeply to them. I'd like
+    the policy changed.
+  standard_form:
+  - 'P1 (fact): The uniform policy exists so staff are identifiable and look professional.'
+  - 'P2 (fact): Her headscarf, in the company colour, does not undermine either aim.'
+  - 'P3 (principle): A rule should not forbid harmless conduct that matters deeply to a person.'
+  - 'C: The policy should allow the headscarf.'
+  map: P1 + P2 -> IC (the scarf does not conflict with the policy's purpose); IC + P3 -> C
+  why: Argues from the purpose of a rule, a useful moral move; the company could reply that "neutrality"
+    is itself one of the aims, which targets P1.
+  use: practice
+  difficulty: 2
+- id: u12-cw-naming-suspects
+  pattern: principle + fact -> verdict
+  field: politics
+  domain: media and journalism
+  era: current
+  author: course
+  work: Editor's note explaining a newspaper policy
+  year: 2026
+  checked: written
+  topic: naming-suspects
+  stance: against
+  proposition: Newspapers should name people who are arrested but not yet charged.
+  contested: false
+  quality: good
+  passage: >-
+    Readers have asked why we no longer name people who have been arrested but not charged. The answer is
+    that most of them are never charged, and an arrest is not a finding of anything. But a name in a
+    newspaper stays online for ever, and the people who search it find "arrested", not "released without
+    charge". We should not do lasting harm to people who have done nothing proven, when waiting a few weeks
+    costs our readers very little.
+  standard_form:
+  - 'P1 (fact): Many arrested people are never charged.'
+  - 'P2 (fact): Naming them does lasting harm, because the arrest stays online and the outcome does not.'
+  - 'P3 (fact): Waiting until charge costs readers little.'
+  - 'P4 (principle): We should not do lasting harm to people over things not proven, when avoiding it costs little.'
+  - 'C: The paper should not name people until they are charged.'
+  map: P1 + P2 + P3 + P4 -> C
+  why: An explanation of a policy that is also an argument for it, with its principle stated outright; a
+    media-ethics case with no party politics.
+  use: check
+  difficulty: 2
+- id: u12-cw-divest-fossil-fuels
+  pattern: 'capstone: principle + facts + objection and reply'
+  field: philosophy
+  domain: energy and climate
+  era: current
+  author: course
+  work: Student's speech to a university governing body
+  year: 2026
+  checked: written
+  topic: fossil-fuel-divestment
+  stance: for
+  proposition: The university should sell its shares in fossil-fuel companies.
+  contested: true
+  quality: mixed
+  length: long
+  words: 234
+  passage: >-
+    The university says it exists to serve the public good through teaching and research. Its own scientists
+    teach that burning fossil fuels is warming the planet, and that most known reserves must stay in the
+    ground if warming is to be kept within safe limits. Yet the university's investment fund owns shares in
+    companies whose business plans depend on digging those reserves up.
+
+    I want to argue that it should sell them. Not because selling will bankrupt any oil company; it won't. If
+    we sell, someone else buys. The point is different. An institution should not profit from activities its
+    own research says are causing serious harm. We would not keep shares in a company we knew was
+    poisoning a river, even if selling them did not clean the river.
+
+    The finance committee says the fund's duty is to earn the best return for students' scholarships. I
+    accept that the fund has a duty to earn a good return. But it already refuses to invest in tobacco and
+    arms, which shows it accepts that some returns are not worth having. And funds that have dropped fossil
+    fuels have not, as a rule, done badly; the claim that we must choose between scholarships and our
+    principles has not been shown.
+
+    So: the principle applies, the facts are our own scientists' facts, and the objection, on our own past
+    practice, does not hold. We should sell.
+  standard_form:
+  - 'P1 (fact): The university''s scientists say burning most fossil-fuel reserves would cause serious harm.'
+  - 'P2 (fact): The fund owns shares in companies that plan to burn them.'
+  - 'P3 (principle): An institution should not profit from activities its own research shows cause serious
+    harm, even if selling does not stop the harm.'
+  - 'P4 (analogy): We would sell shares in a river-polluting company.'
+  - 'C: The university should sell its fossil-fuel shares.'
+  - 'O: The fund''s duty is to maximise returns for scholarships.'
+  - 'R1: The fund already excludes tobacco and arms, so it accepts limits on returns.'
+  - 'R2: It has not been shown that dropping fossil fuels lowers returns.'
+  map: P1 + P2 + P3 -> C; P4 -> P3; O -x C; R1 -x O; R2 -x O
+  why: >-
+    A capstone for unit 12 using the whole toolkit: facts and principles separated, an analogy, an
+    objection with two replies, and a candid concession (selling won't stop the harm). R2 is the weakest
+    link, since "as a rule" hides a factual question. Pair with u12-cw-lithium-mine-jobs.
+  use: activity
+  difficulty: 3
+- id: u12-cw-lithium-mine-jobs
+  pattern: 'capstone: weighing consequences and rights'
+  field: philosophy
+  domain: environment
+  era: current
+  author: course
+  work: Local councillor's speech to a regional assembly
+  year: 2026
+  checked: written
+  topic: mining-for-battery-metals
+  stance: for
+  proposition: The region should approve a new open-pit mine for battery metals.
+  contested: true
+  quality: mixed
+  length: long
+  words: 226
+  passage: >-
+    Nobody wants a mine on their doorstep, and I don't pretend this one will be pretty. But I'm asking you to
+    approve it, and here is why.
+
+    First, the facts. Electric cars, wind farms and home batteries all need these metals. If we don't dig
+    them here, under our rules on water, dust and restoration, they'll be dug somewhere with weaker rules and
+    worse working conditions, and shipped across the world. So refusing doesn't keep the metals in the
+    ground; it moves the harm to people we will never see.
+
+    Second, this valley has lost its last two big employers in ten years. The mine would bring several
+    hundred jobs for at least twenty years, and the company has agreed to fund the restoration of the site
+    when it closes.
+
+    The objection I take most seriously is from the families nearest the site, who did not choose this
+    and will live with the noise and the lorries. They are right that their lives will be worse. So
+    approval should come with conditions: no night working, the lorry route moved off the village roads, and
+    compensation for the homes closest to the pit.
+
+    My principle is simple. When a project does real good for many people, and the harm to a few can be
+    reduced and paid for, we should go ahead and make sure it is.
+  standard_form:
+  - 'P1 (fact): The metals are needed for clean-energy technology.'
+  - 'P2 (fact): If not mined here, they will be mined under weaker rules elsewhere.'
+  - 'IC1: Refusing moves the harm rather than preventing it.'
+  - 'P3 (fact): The mine brings long-term jobs to a valley that badly needs them, with restoration funded.'
+  - 'O: Nearby families will be harmed without their choice.'
+  - 'R (concession and condition): The harm is real; it should be reduced and compensated.'
+  - 'P4 (principle): A project that does real good for many should go ahead if the harm to a few is reduced
+    and paid for.'
+  - 'C: Approve the mine, with conditions.'
+  map: P1 + P2 -> IC1; IC1 + P3 + P4 -> C; O -x C; R -x O
+  why: >-
+    A capstone from the pro-development side to set against u12-cw-divest-fossil-fuels: it states its
+    principle openly, concedes the strongest objection, and turns the concession into conditions. Students
+    can ask whether P2 is true and whether P4 would justify too much.
+  use: activity
+  difficulty: 3

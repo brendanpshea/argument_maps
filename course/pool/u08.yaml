@@ -733,3 +733,458 @@ entries:
     why: "A counterfeit, on purpose: each step treats one shared feature (burns, floats) as proof of being the same kind of thing, and the chain slides from 'shares a property' to 'is the same'. Students can name the feature and ask whether it is relevant to being a witch. Satire on how much weight a single likeness can bear."
     use: counterfeit
     difficulty: 1
+  # ---------------- COURSE-WRITTEN (current issues) ----------------
+  # Written for the course, not quotations: never put in quotation marks or attribute to anyone.
+  # See "Course-written entries" in README.md. checked: written, author: course.
+  - id: u08-cw-riders-like-cabbies
+    pattern: argument from analogy
+    field: law
+    domain: work and business
+    era: current
+    author: course
+    work: Delivery-app company's statement to the press
+    year: 2026
+    checked: written
+    topic: gig-worker-status
+    stance: against
+    proposition: Delivery-app riders should count as employees, with holiday pay.
+    contested: true
+    quality: mixed
+    passage: >-
+      Our riders are like taxi drivers who own their own cabs. They use their own bikes, they log on when they
+      like, they can work for our rivals in the same afternoon, and nobody gives them a shift pattern. Nobody
+      says a self-employed cabbie is an employee of every passenger. Our riders aren't our employees either.
+    standard_form:
+    - 'P1: Self-employed cab drivers own their vehicles, choose their hours and can work for anyone.'
+    - 'P2: Riders also own their bikes, choose their hours and can work for rivals.'
+    - 'P3: Self-employed cab drivers are rightly not treated as employees.'
+    - 'C: Riders should not be treated as employees.'
+    map: P1 + P2 + P3 -> C
+    why: Several real likenesses; the relevant difference is who sets the fare (a cab driver on the meter vs
+      an app that sets and changes prices). Listing likenesses and differences is the unit's procedure. Pair
+      with u05-cw-delivery-riders-status.
+    use: worked example
+    difficulty: 2
+  - id: u08-cw-ai-art-camera
+    pattern: argument from analogy, with disanalogy objection
+    field: other
+    domain: arts and culture
+    era: current
+    author: course
+    work: Two entrants arguing in an art-competition forum
+    year: 2026
+    checked: written
+    topic: ai-generated-art
+    stance: for
+    proposition: Images made with AI image generators should be allowed in art competitions.
+    contested: false
+    quality: mixed
+    passage: >-
+      ZAINAB: People said photography wasn't art because the machine did the drawing. Now nobody doubts a great
+      photographer is an artist; the art is in choosing what to point the camera at. Prompting an image
+      generator is the same: the art is in the choosing. AI images belong in the competition.
+
+      SEAN: The photographer was there. She chose the moment, the light, the angle, out in the world. The
+      generator draws on millions of other people's pictures, and a two-line prompt gives you something
+      nobody chose in detail. That's a big difference.
+    standard_form:
+    - 'P1: Photography was once dismissed because a machine did the drawing.'
+    - 'P2: Photography is now rightly accepted as art, because the art lies in choosing.'
+    - 'P3: Prompting a generator also involves choosing.'
+    - 'C: AI images should be accepted in art competitions.'
+    - 'O (disanalogy): A photographer chooses many details in the world; a short prompt leaves most details
+      unchosen, and the images draw on others'' work.'
+    map: P1 + P2 + P3 -> C; O -x (P1 + P2 + P3 -> C)
+    why: A historical analogy answered by a relevant difference; students can ask whether the difference
+      still holds for an artist who spends days refining one image.
+    use: practice
+    difficulty: 2
+  - id: u08-cw-betting-ads-tobacco
+    pattern: argument from analogy
+    field: politics
+    domain: sport
+    era: current
+    author: course
+    work: Letter to a sports magazine
+    year: 2026
+    checked: written
+    topic: gambling-advertising
+    stance: for
+    proposition: Betting companies should be banned from sponsoring football shirts.
+    contested: true
+    quality: good
+    passage: >-
+      Motor racing used to be covered in cigarette brands. We took them off the cars because children watched
+      the races and we didn't want them growing up thinking smoking went with glamour and winning. Every
+      Saturday my nephew watches players run about with a betting company across their chests. Same
+      audience, same trick, same kind of harm in the people who get hooked. The shirts should go the way of
+      the cars.
+    standard_form:
+    - 'P1: Tobacco sponsorship in motor racing was banned because it linked a harmful habit with glamour for
+      young viewers.'
+    - 'P2: Betting sponsorship on football shirts links a habit that harms some people with sporting success,
+      in front of young viewers.'
+    - 'C: Betting sponsorship on shirts should be banned too.'
+    map: P1 + P2 -> C
+    why: A clear analogy whose likenesses are stated ("same audience, same trick, same kind of harm"); the
+      obvious difference to test is how harmful betting is compared with smoking.
+    use: worked example
+    difficulty: 1
+  - id: u08-cw-uniform-hair-precedent
+    pattern: precedent
+    field: education
+    domain: education (school)
+    era: current
+    author: course
+    work: Parent's appeal to a school's governors
+    year: 2026
+    checked: written
+    topic: school-uniforms
+    stance: against
+    proposition: The school may send pupils home for wearing their hair in braids or locs.
+    contested: false
+    quality: good
+    passage: >-
+      Two years ago the governors agreed that a pupil could wear a turban, because it is part of who he is
+      and does nothing to stop him learning. My daughter's braids are the same: they are how girls in our
+      family have worn their hair for generations, and they don't stop her learning either. If the reason
+      was good enough then, it is good enough now.
+    standard_form:
+    - 'P1: The governors allowed a turban because it is part of the pupil''s identity and does not hinder
+      learning.'
+    - 'P2: Braids are part of the daughter''s family identity and do not hinder learning.'
+    - 'P3 (unstated): Like cases should be decided alike.'
+    - 'C: The daughter should be allowed to wear braids.'
+    map: P1 + P2 + P3 -> C
+    why: >-
+      Reasoning from precedent: the earlier decision is used for the reason it gave, and the parent shows
+      the same reason applies. Students test it by looking for a relevant difference (religious vs cultural?).
+    use: practice
+    difficulty: 2
+  - id: u08-cw-drone-rules-parallel
+    pattern: refutation by parallel case
+    field: technology
+    domain: technology and AI
+    era: current
+    author: course
+    work: Comment thread on a local news site
+    year: 2026
+    checked: written
+    topic: drone-rules
+    stance: for
+    proposition: Owners of small hobby drones should have to register them and pass a short safety test.
+    contested: false
+    quality: good
+    passage: >-
+      COMMENT: Cars weren't regulated when they were invented either. People worked out the rules as problems
+      came up. Leave hobby drones alone until we see what actually goes wrong.
+
+      REPLY: By that reasoning we should never have brought in driving tests, seat belts or drink-driving
+      laws, since none of them existed at first either. The fact that rules came late for cars isn't a reason
+      to think late was best. Plenty of people were hurt in the gap, and we already know what a drone near a
+      runway can do.
+    standard_form:
+    - 'Original: P1: Cars were not regulated at first. C: Drones should not be regulated until problems appear.'
+    - 'Parallel: By the same reasoning, driving tests and drink-driving laws should never have come in.'
+    - 'P2: That conclusion is plainly wrong.'
+    - 'C2: So the original reasoning is faulty: that rules came late does not show late was best.'
+    map: P1 -> C; (parallel argument with absurd conclusion) -x (P1 -> C)
+    why: >-
+      A clean refutation by parallel case: the reply copies the form and shows it leads somewhere nobody
+      accepts. The same "cars weren't regulated either" move turns up about many new technologies, so students
+      can reuse the reply.
+    use: worked example
+    difficulty: 2
+  - id: u08-cw-credit-score-report
+    pattern: analogy as illustration only
+    field: economics
+    domain: economics and personal finance
+    era: current
+    author: course
+    work: Bank's leaflet for first-time borrowers
+    year: 2026
+    checked: written
+    topic: credit-scores
+    stance: neutral
+    contested: false
+    quality: good
+    passage: >-
+      Think of your credit score as a school report on how you handle borrowing. Lenders read it before they
+      decide whether to trust you with a loan. Paying bills on time is like handing homework in on time; it
+      builds up a good report slowly, and a missed payment stays on the record for a while.
+    standard_form:
+    - '(No argument: the analogy explains what a credit score is.)'
+    - 'E: How a credit score works.'
+    - 'X: It is like a school report on borrowing.'
+    map: X => E (illustration, not argument)
+    why: An analogy used to explain, not to prove anything; useful for teaching students to ask "is this
+      analogy an argument or an illustration?" before evaluating it.
+    use: check
+    difficulty: 1
+  - id: u08-cw-junk-food-ads-cars
+    pattern: refutation by parallel case (does it fit?)
+    field: politics
+    domain: public health
+    era: current
+    author: course
+    work: Food-industry spokesperson on a news programme
+    year: 2026
+    checked: written
+    topic: junk-food-advertising
+    stance: against
+    proposition: Adverts for junk food should be banned before 9 p.m. on television.
+    contested: true
+    quality: mixed
+    passage: >-
+      If you ban adverts for crisps because some children eat too many, you'd have to ban car adverts because
+      some drivers crash. Nobody thinks that's sensible. People are responsible for how they use a product.
+    standard_form:
+    - 'Parallel: Banning car adverts because some drivers crash would be absurd.'
+    - 'P1: Banning junk-food adverts because some children overeat is the same kind of reasoning.'
+    - 'C: The junk-food advert ban is unjustified.'
+    map: (parallel case) + P1 -> C
+    why: >-
+      A refutation by parallel case that fails if there is a relevant difference: the target viewers of
+      the junk-food rule are children, who cannot legally drive. Students list likenesses and differences.
+    use: practice
+    difficulty: 2
+  - id: u08-cw-octopus-dogs
+    pattern: argument from analogy
+    field: science
+    domain: animals
+    era: current
+    author: course
+    work: Student's speech to an animal-welfare society
+    year: 2026
+    checked: written
+    topic: octopus-farming
+    stance: against
+    proposition: Octopus farming should be allowed.
+    contested: true
+    quality: good
+    passage: >-
+      Octopuses can open jars, learn mazes and recognise individual people. They get bored, and in tanks
+      they try to escape. We would never allow dogs to be crammed into bare tanks by the thousand for food,
+      because they can suffer and get bored and frightened. Octopuses can too. So we shouldn't farm them.
+    standard_form:
+    - 'P1: Octopuses are intelligent, can suffer and get bored, and try to escape confinement.'
+    - 'P2: We rightly refuse to farm dogs in bare crowded tanks because they can suffer in these ways.'
+    - 'C: Octopuses should not be farmed.'
+    map: P1 + P2 -> C
+    why: The likenesses chosen are the ones that matter to the conclusion (capacity to suffer), not surface
+      ones; a good model of a relevant analogy. A student can raise the disanalogy (we farm pigs, which are
+      also clever) and ask which way it cuts.
+    use: practice
+    difficulty: 2
+  - id: u08-cw-empty-homes-parking
+    pattern: argument from analogy
+    field: economics
+    domain: housing
+    era: current
+    author: course
+    work: Councillor's article in a local magazine
+    year: 2026
+    checked: written
+    topic: empty-homes-tax
+    stance: for
+    proposition: Owners who leave homes empty for over a year should pay extra council tax.
+    contested: true
+    quality: mixed
+    passage: >-
+      If you leave your car in a busy street for a week, you pay for the space, because others need it. A
+      house left empty for years in a town where families are sleeping in hostels is taking up space that
+      others need. Charge it accordingly.
+    standard_form:
+    - 'P1: Drivers pay for street space because it is scarce and others need it.'
+    - 'P2: An empty home in a town short of housing also occupies scarce space others need.'
+    - 'C: Owners of long-empty homes should pay extra tax.'
+    map: P1 + P2 -> C
+    why: A short analogy with one relevant likeness (scarce space others need); the disanalogy to test is
+      ownership (a parking space is public, a house is private).
+    use: practice
+    difficulty: 2
+  - id: u08-cw-asteroid-gold-rush
+    pattern: argument from analogy
+    field: science
+    domain: space
+    era: current
+    author: course
+    work: Panel discussion at a science festival
+    year: 2026
+    checked: written
+    topic: space-mining
+    stance: against
+    proposition: Private companies should be allowed to claim and mine asteroids.
+    contested: false
+    quality: mixed
+    passage: >-
+      We've seen this film before. In every gold rush the first ones in grabbed what they could, the rules
+      came later, and the land was left wrecked. Space mining will be a gold rush with rockets. Agree the
+      rules on who owns what before anyone starts digging, not after.
+    standard_form:
+    - 'P1: In past gold rushes, early arrivals grabbed resources before rules existed, leaving damage.'
+    - 'P2: Space mining has the same structure: valuable resources, no agreed rules, a race to arrive first.'
+    - 'C: Rules on ownership must be agreed before mining starts.'
+    map: P1 + P2 -> C
+    why: The likeness is structural (a race for unclaimed resources); differences worth testing include that
+      nobody lives on an asteroid, so one kind of harm in the gold rushes is absent.
+    use: check
+    difficulty: 2
+  - id: u08-cw-paying-plasma-donors
+    pattern: argument from analogy
+    field: medicine
+    domain: health and medicine
+    era: current
+    author: course
+    work: Medical student's blog
+    year: 2026
+    checked: written
+    topic: paying-plasma-donors
+    stance: for
+    proposition: Plasma donors should be paid.
+    contested: true
+    quality: good
+    passage: >-
+      We pay people to do risky, unpleasant things all the time: to clean sewers, to test new drugs, to work
+      on oil rigs. We don't call that exploitation as long as the risk is explained and the pay is fair.
+      Giving plasma is less risky than any of those. If paying donors means enough plasma for the medicines
+      patients need, I can't see what makes it different.
+    standard_form:
+    - 'P1: Paying people fairly for informed, risky work is acceptable.'
+    - 'P2: Giving plasma is less risky than such work and can be done with informed consent.'
+    - 'P3: Paying donors would supply more plasma for medicines.'
+    - 'C: Plasma donors should be paid.'
+    map: P1 + P2 -> IC (paying for plasma is acceptable); IC + P3 -> C
+    why: The writer invites the disanalogy search directly ("I can't see what makes it different"); students
+      can supply one (selling part of the body?) and test whether it is relevant.
+    use: practice
+    difficulty: 2
+  - id: u08-cw-library-ebooks
+    pattern: argument from analogy, with disanalogy objection
+    field: law
+    domain: arts and culture
+    era: current
+    author: course
+    work: Exchange at a library conference
+    year: 2026
+    checked: written
+    topic: library-ebook-lending
+    stance: for
+    proposition: Libraries should be able to lend e-books they have bought on the same terms as printed books.
+    contested: false
+    quality: mixed
+    passage: >-
+      LIBRARIAN: When we buy a printed book, we can lend it for as long as it lasts, one reader at a time. When
+      we buy an e-book, the publisher makes us buy it again after a set number of loans. A book we bought is a
+      book we bought. E-books should be lent on the same terms.
+
+      PUBLISHER: A printed book wears out, gets lost, and can only be in one place. A file never wears out and
+      could be copied endlessly if the rules were loose. That's why the terms differ.
+    standard_form:
+    - 'P1: Libraries may lend a bought printed book indefinitely, one reader at a time.'
+    - 'P2: An e-book bought by a library is like a printed book bought by a library.'
+    - 'C: Bought e-books should be lendable on the same terms.'
+    - 'O (disanalogy): Printed books wear out and cannot be copied; files do not wear out.'
+    map: P1 + P2 -> C; O -x P2
+    why: Both sides have a point; the publisher's difference is relevant to how long a licence lasts, but less
+      so to "one reader at a time", which the library already accepts.
+    use: practice
+    difficulty: 2
+  - id: u08-cw-esports-like-chess
+    pattern: argument from analogy
+    field: education
+    domain: internet and gaming
+    era: current
+    author: course
+    work: Pupil's proposal to a school's head of sport
+    year: 2026
+    checked: written
+    topic: esports-in-schools
+    stance: for
+    proposition: The school should recognise an esports team as an official school sport.
+    contested: false
+    quality: mixed
+    passage: >-
+      The school already counts the chess club as a sport for the purposes of team colours and trips. Chess
+      is played sitting down, against an opponent, and it rewards practice, strategy and keeping calm under
+      pressure. So is a team esports match, and an esports team has to work together, which chess players
+      don't. If chess counts, esports should count.
+    standard_form:
+    - 'P1: The school counts chess as a sport.'
+    - 'P2: Chess and team esports are both seated contests that reward practice, strategy and calm.'
+    - 'P3: Esports also requires teamwork.'
+    - 'C: Esports should count as a school sport.'
+    map: P1 + P2 -> C; P3 -> C
+    why: A neat analogy with a bonus likeness; the relevant differences to test are screen time and the fact
+      that some games are made by companies who profit from players.
+    use: practice
+    difficulty: 1
+  - id: u08-cw-country-like-club
+    pattern: argument from analogy, with disanalogy objection
+    field: politics
+    domain: immigration
+    era: current
+    author: course
+    work: University debating society, opening speech and first reply
+    year: 2026
+    checked: written
+    topic: immigration-levels
+    stance: neutral
+    contested: true
+    quality: mixed
+    length: long
+    words: 176
+    passage: >-
+      OPENING SPEAKER: A club decides who can join. It does that not because it hates outsiders, but because
+      the members built the club, pay for it and have to live with whoever joins. A country is the same. Its
+      citizens built its schools and hospitals and pay for them, and they will live with the results of who
+      comes. So a country, like a club, has the right to decide how many newcomers it takes and on what
+      terms, and voters have every right to ask for fewer.
+
+      FIRST REPLY: A club is something you choose to join, and you can leave it without losing anything you
+      need. Nobody chose which country they were born in, and leaving a country can mean losing your family,
+      your language and your safety. A club also doesn't depend on newcomers to run. Many countries do: who
+      do you think staffs the care homes? So the right to decide may be real, but the club picture hides what
+      is at stake for the people outside, and for the country itself.
+    standard_form:
+    - 'P1: A club may decide who joins because its members built it, pay for it and live with the results.'
+    - 'P2: Citizens likewise built and pay for their country and live with the results of immigration.'
+    - 'C: A country may decide how many newcomers to admit, and voters may ask for fewer.'
+    - 'O1 (disanalogy): Club membership is chosen and cheaply left; nationality is not chosen, and leaving
+      can be very costly.'
+    - 'O2 (disanalogy): Countries often depend on newcomers in a way clubs do not.'
+    map: P1 + P2 -> C; O1 -x P2; O2 -x P2
+    why: A longer two-speaker passage for mapping; note that the reply grants part of C ("the right to decide
+      may be real") and attacks what the analogy hides. Neither side wins outright, which makes it good for
+      discussion.
+    use: activity
+    difficulty: 3
+  - id: u08-cw-private-schools-jets
+    pattern: argument from analogy (weak)
+    field: economics
+    domain: education (school)
+    era: current
+    author: course
+    work: Comment on a political podcast's forum
+    year: 2026
+    checked: written
+    topic: private-school-fees-tax
+    stance: for
+    proposition: Private-school fees should carry the same sales tax as other services.
+    contested: true
+    quality: flawed
+    passage: >-
+      Private school fees are a luxury, like private jets or yachts. Nobody needs one; rich people buy them to
+      show they're rich. We tax luxuries. So tax the fees like any other luxury.
+    standard_form:
+    - 'P1: Private jets and yachts are luxuries that are taxed.'
+    - 'P2: Private-school fees are like private jets: an unneeded purchase that displays wealth.'
+    - 'C: Private-school fees should be taxed like luxuries.'
+    map: P1 + P2 -> C
+    why: >-
+      The conclusion may be defensible on other grounds, but this analogy carries it badly: education is a
+      service the state provides because everyone needs it, which jets are not, and many families who pay fees
+      are not rich. Students list the relevant differences; a fair argument for the tax would need a different
+      premise (for example, about fairness between taxpayers).
+    use: practice
+    difficulty: 2

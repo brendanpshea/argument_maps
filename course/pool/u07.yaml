@@ -720,3 +720,468 @@ entries:
     why: "A clean counterfeit authority: fame, sales and his own account are not evidence he can do the thing. The only evidence for his expertise came from himself, an interested source; track record that can be checked independently (the plumber test in this pool) would have exposed him."
     use: lecture example
     difficulty: 1
+  # ---------------- COURSE-WRITTEN (current issues) ----------------
+  # Written for the course, not quotations: never put in quotation marks or attribute to anyone.
+  # See "Course-written entries" in README.md. checked: written, author: course.
+  - id: u07-cw-bridge-engineer
+    pattern: good appeal to authority
+    field: science
+    domain: local government
+    era: current
+    author: course
+    work: Council leader answering residents at a public meeting
+    year: 2026
+    checked: written
+    topic: bridge-closures
+    stance: for
+    proposition: The old road bridge should be closed to traffic until it is repaired.
+    contested: false
+    quality: good
+    passage: >-
+      I know the closure is a nightmare for the school run. I'm not an engineer and neither are most of us
+      here. But the council's structural engineer, who inspects bridges for a living and has nothing to
+      gain from a closure, has examined the cracks in the supports twice and says it is not safe for heavy
+      traffic. An outside firm we brought in for a second opinion agreed. On that advice, the bridge stays
+      shut.
+    standard_form:
+    - 'P1: A qualified structural engineer, with no stake in the outcome, judges the bridge unsafe.'
+    - 'P2: An independent firm agreed.'
+    - 'P3 (unstated): When qualified, disinterested experts agree on a question in their field, we should
+      act on their judgement.'
+    - 'C: The bridge should stay closed.'
+    map: P1 + P3 -> C; P2 + P3 -> C
+    why: >-
+      Passes the unit's five questions: right field, no interest, examined the thing itself, second opinion
+      agrees, and the claim is a judgement experts can make. A model to set beside the counterfeits.
+    use: worked example
+    difficulty: 1
+  - id: u07-cw-footballer-crypto-ad
+    pattern: authority outside field
+    field: economics
+    domain: economics and personal finance
+    era: current
+    author: course
+    work: Teenager explaining a purchase to a friend
+    year: 2026
+    checked: written
+    topic: cryptocurrency-investing
+    stance: for
+    proposition: Buying the coin advertised by a famous footballer is a good investment.
+    contested: false
+    quality: flawed
+    passage: >-
+      I bought some of that new coin. You've seen the advert, the one with the striker who scored in the
+      final? He wouldn't put his name to it if it was a scam. He's earned millions; he obviously knows how
+      to handle money.
+    standard_form:
+    - 'P1: A famous footballer appears in the advert for the coin.'
+    - 'P2: He would not endorse a scam.'
+    - 'P3: He is rich, so he knows about money.'
+    - 'C: The coin is a good investment.'
+    map: P1 + P2 + P3 -> C
+    why: Expertise at football is not expertise in finance, he was paid to appear (an interested source), and
+      earning money is not the same as judging investments. Several of the five questions fail at once.
+    use: worked example
+    difficulty: 1
+  - id: u07-cw-vape-industry-study
+    pattern: interested source
+    field: medicine
+    domain: public health
+    era: current
+    author: course
+    work: Parent's comment at a school information evening
+    year: 2026
+    checked: written
+    topic: vaping-rules
+    stance: for
+    proposition: Flavoured vapes should be banned.
+    contested: true
+    quality: good
+    passage: >-
+      The leaflet the shop gave my son says a study found that sweet flavours don't attract teenagers. I
+      looked at the small print: the study was paid for by a company that sells flavoured vapes. That
+      doesn't prove it's wrong. But it means I want to see what independent researchers found before I
+      believe it, and in the meantime I'll trust my own eyes: the bright packets in that shop are not aimed
+      at forty-year-olds.
+    standard_form:
+    - 'P1: The study was funded by a company that profits from flavoured vapes.'
+    - 'IC: The study should not be accepted without independent confirmation.'
+    - 'P2: The packaging appears designed to appeal to young people.'
+    - 'C (implied): Flavours probably do attract teenagers, so flavoured vapes should be banned.'
+    map: P1 -> IC; IC -x (study's claim); P2 -> C
+    why: >-
+      A careful use of a conflict of interest: the parent says outright that funding does not prove the
+      study wrong, only that it needs checking (contrast u07-cw-rent-caps-landlords). P2 is a weaker, separate reason.
+    use: practice
+    difficulty: 2
+  - id: u07-cw-fluoride-consensus
+    pattern: consensus
+    field: medicine
+    domain: public health
+    era: current
+    author: course
+    work: Letter to a local paper from a retired dentist
+    year: 2026
+    checked: written
+    topic: water-fluoridation
+    stance: for
+    proposition: The town should keep adding fluoride to its drinking water.
+    contested: true
+    quality: good
+    passage: >-
+      I have read the posts saying fluoride is poison. Of course it is, in large enough amounts; so is salt.
+      The question is what it does at the level added to our water. On that, the dentists and public-health
+      researchers I worked with for forty years, in many countries and with no money riding on it, agree: at
+      that level it cuts tooth decay, especially in children whose families can't afford the dentist. I'd
+      trust that agreement over a video.
+    standard_form:
+    - 'P1: Fluoride is harmful in large amounts, but the question is its effect at the level added.'
+    - 'P2: Experts in the field, in many countries and without a financial interest, broadly agree it reduces
+      decay at that level.'
+    - 'P3 (unstated): A broad, independent consensus of experts is good evidence.'
+    - 'C: The town should keep fluoridating.'
+    map: P1 -> (the right question); P2 + P3 -> C
+    why: An argument from consensus that also clears away a confusion about dose. The writer is herself an
+      expert but rests the case on the wider agreement, not her own say-so. Pair with u12-cw-fluoride-consent,
+      which argues the other side on a different ground.
+    use: worked example
+    difficulty: 2
+  - id: u07-cw-rent-caps-landlords
+    pattern: circumstantial ad hominem
+    field: economics
+    domain: housing
+    era: current
+    author: course
+    work: Tenants' campaigner on a television debate
+    year: 2026
+    checked: written
+    topic: rent-control
+    stance: for
+    proposition: The city should cap how much rents can rise each year.
+    contested: true
+    quality: flawed
+    passage: >-
+      The landlords' association says rent caps will reduce the number of homes to let. Well, they would say
+      that, wouldn't they? They're landlords. Of course they don't want their profits capped. We can ignore
+      them and get on with it.
+    standard_form:
+    - 'P1: The landlords'' association argues that caps reduce supply.'
+    - 'P2: Landlords have a financial interest in opposing caps.'
+    - 'C: Their argument can be ignored.'
+    map: P1 + P2 -> C (fallacious)
+    why: >-
+      An interest is a reason to check a claim, not to dismiss an argument: the association gave a reason
+      (owners will sell), which stands or falls on its own. Pair with u01-cw-wealth-tax-jealousy, the same
+      move from the other side, and with u02-cw-rent-control-supply, which states the landlords' reason.
+    use: worked example
+    difficulty: 2
+  - id: u07-cw-net-zero-hypocrisy
+    pattern: tu quoque (you too)
+    field: politics
+    domain: energy and climate
+    era: current
+    author: course
+    work: Reader's comment on a newspaper website
+    year: 2026
+    checked: written
+    topic: net-zero-targets
+    stance: against
+    proposition: The country should keep its target to cut carbon emissions to net zero.
+    contested: true
+    quality: flawed
+    passage: >-
+      The minister wants us all to give up gas boilers and petrol cars to hit net zero, and she flew to three
+      summits last month. When the people preaching it don't live it, why should anyone else? Scrap the
+      target.
+    standard_form:
+    - 'P1: The minister who promotes the target flies often.'
+    - 'C: The target should be scrapped.'
+    map: P1 -> C (fallacious)
+    why: Whether the minister lives up to the target has no bearing on whether the target is right; the
+      hypocrisy, if real, is a fair complaint about her, not a reason about the policy.
+    use: practice
+    difficulty: 1
+  - id: u07-cw-seed-oils-video
+    pattern: unnamed authority
+    field: medicine
+    domain: health and medicine
+    era: current
+    author: course
+    work: Message forwarded in a family group chat
+    year: 2026
+    checked: written
+    topic: seed-oils
+    stance: against
+    proposition: Cooking with vegetable seed oils is safe.
+    contested: false
+    quality: flawed
+    passage: >-
+      Please watch this!! A doctor explains that seed oils like sunflower and rapeseed are basically poison
+      and cause inflammation. He says big food companies don't want you to know. Throw yours out and use
+      butter. He's a real doctor, it says so in his profile.
+    standard_form:
+    - 'P1: A man described as a doctor in a video says seed oils are harmful.'
+    - 'P2: He says companies are hiding this.'
+    - 'C: Seed oils are harmful; use butter instead.'
+    map: P1 + P2 -> C
+    why: An unnamed "doctor" whose field is unknown, a claim nobody can check from the video, and a built-in
+      excuse for why other experts disagree. Good for running the five questions on something students see daily.
+    use: practice
+    difficulty: 1
+  - id: u07-cw-parcel-witness
+    pattern: testimony weighed
+    field: law
+    domain: consumer choices
+    era: current
+    author: course
+    work: Customer's complaint to a delivery company
+    year: 2026
+    checked: written
+    topic: parcel-deliveries
+    stance: neutral
+    contested: false
+    quality: good
+    passage: >-
+      Your driver says the parcel was "placed carefully" on my step. My neighbour, Grace, was washing her car
+      across the road and saw him throw it over the gate from the van. She has nothing to gain either way;
+      she barely knows me. And my doorbell camera shows the box landing on its corner. The lamp inside is in
+      pieces. I'd like a refund.
+    standard_form:
+    - 'P1: The driver says the parcel was placed carefully.'
+    - 'P2: An uninvolved neighbour who saw it says it was thrown.'
+    - 'P3: The camera footage shows it landing on its corner.'
+    - 'C: The parcel was thrown, and the damage is the company''s responsibility.'
+    map: P2 -> C; P3 -> C; P1 -x C
+    why: >-
+      Weighing testimony: the driver has an interest, the neighbour does not, and an independent record
+      confirms her. Students can rank the three sources and say why.
+    use: practice
+    difficulty: 1
+  - id: u07-cw-robotaxi-safety-report
+    pattern: interested source (with checkable data)
+    field: technology
+    domain: technology and AI
+    era: current
+    author: course
+    work: Exchange between two city councillors
+    year: 2026
+    checked: written
+    topic: driverless-taxis
+    stance: for
+    proposition: The city should allow driverless taxis on its streets.
+    contested: true
+    quality: mixed
+    passage: >-
+      FIRST COUNCILLOR: The company's safety report says their driverless cars have fewer crashes per mile
+      than human drivers in the cities where they run. That's good enough for me; let them in.
+
+      SECOND COUNCILLOR: It's their report about their product. I'm not saying it's false. I'm saying we
+      should ask for the raw crash records and have our own transport engineers compare like with like:
+      city streets with city streets, night with night.
+    standard_form:
+    - 'P1: The company''s report says its cars crash less often per mile than human drivers.'
+    - 'C: The city should allow the cars.'
+    - 'O: The source has an interest; its comparison may not be like for like.'
+    - 'Proposal: Get the raw data checked independently before deciding.'
+    map: P1 -> C; O -x P1
+    why: >-
+      Shows the right response to an interested source with real data: not dismissal but independent
+      checking. The second councillor avoids the ad hominem that u07-cw-rent-caps-landlords commits.
+    use: worked example
+    difficulty: 2
+  - id: u07-cw-fasting-experts-disagree
+    pattern: experts disagree
+    field: medicine
+    domain: health and medicine
+    era: current
+    author: course
+    work: Student's reflective journal for a health course
+    year: 2026
+    checked: written
+    topic: intermittent-fasting
+    stance: neutral
+    contested: false
+    quality: good
+    passage: >-
+      I was going to start fasting until noon every day because a nutrition scientist on a podcast said it's
+      the best way to lose weight. Then I found two other nutrition researchers who said it works no better
+      than eating less in any other way. All three are real experts in the right field. When the experts
+      themselves disagree, my listening to just one of them isn't really trusting experts. It's picking the
+      expert I like. So for now I'll treat it as unsettled.
+    standard_form:
+    - 'P1: Qualified experts in nutrition disagree about whether fasting beats other ways of eating less.'
+    - 'P2: Following the expert you prefer when experts disagree is not a genuine appeal to authority.'
+    - 'C: The question should be treated as unsettled.'
+    map: P1 + P2 -> C
+    why: >-
+      A good argument about the limits of authority: expert testimony carries weight when experts agree;
+      when they split, it tells you the question is open.
+    use: practice
+    difficulty: 2
+  - id: u07-cw-bus-adviser-shares
+    pattern: legitimate challenge (conflict of interest)
+    field: politics
+    domain: transport
+    era: current
+    author: course
+    work: Opposition councillor's statement
+    year: 2026
+    checked: written
+    topic: bus-franchising
+    stance: for
+    proposition: The region should take control of bus routes and fares instead of leaving them to private operators.
+    contested: true
+    quality: good
+    passage: >-
+      The mayor's transport adviser has recommended leaving bus routes to the private operators. We've now
+      learned that he holds shares in the largest of them, which he did not declare. I'm not saying his
+      report is wrong. I am saying that a report written by someone with an undeclared stake can't be the
+      basis for a decision this big. Let an independent panel look again.
+    standard_form:
+    - 'P1: The adviser recommends leaving routes to private operators.'
+    - 'P2: He holds undeclared shares in the largest operator.'
+    - 'C: His report should not be the basis of the decision; an independent review is needed.'
+    map: P1 + P2 -> C
+    why: >-
+      A relevant conflict of interest used correctly: the conclusion is about how much to rely on his
+      judgement, not that his recommendation is false. Students compare it with the counterfeit in
+      u07-cw-rent-caps-landlords.
+    use: practice
+    difficulty: 2
+  - id: u07-cw-pension-age-teenager
+    pattern: ad hominem (abusive)
+    field: politics
+    domain: economics and personal finance
+    era: current
+    author: course
+    work: Exchange on a radio panel
+    year: 2026
+    checked: written
+    topic: pension-age
+    stance: against
+    proposition: The state pension age should rise as people live longer.
+    contested: true
+    quality: flawed
+    passage: >-
+      STUDENT PANELLIST: People are drawing a pension for many more years than when the system was set up, and
+      there are fewer workers paying in for each pensioner. If the age doesn't rise, my generation pays more
+      and more for longer.
+
+      OTHER PANELLIST: With respect, you're nineteen. You've never done a day of hard physical work in your
+      life. Come back when you have.
+    standard_form:
+    - 'P1: People now draw pensions for many more years.'
+    - 'P2: There are fewer workers paying in for each pensioner.'
+    - 'C: The pension age should rise.'
+    - 'O?: The speaker is young and has not done physical work.'
+    map: P1 + P2 -> C; O? does not touch P1, P2 or the step
+    why: The reply attacks the speaker's age instead of the reasons. There is a real objection nearby (people
+      in physical jobs may not be able to work longer), which students can state properly.
+    use: practice
+    difficulty: 1
+  - id: u07-cw-symptom-checker-app
+    pattern: testing an authority (several sources)
+    field: medicine
+    domain: technology and AI
+    era: current
+    author: course
+    work: Student essay on trusting health information
+    year: 2026
+    checked: written
+    topic: ai-health-advice
+    stance: neutral
+    contested: false
+    quality: good
+    length: long
+    words: 205
+    passage: >-
+      Last month my brother Kenji had chest pains after football. Between us we consulted three sources in
+      an hour, and they disagreed.
+
+      The first was a chatbot on his phone. It was quick and kind, and said it was probably a pulled muscle.
+      But it couldn't see him or listen to his chest, it doesn't say where its answer comes from, and when
+      I asked the same question in different words it gave a different answer.
+
+      The second was a forum where people described "exactly the same pain". They were sincere, but they were
+      strangers, describing their own bodies, and the people who were fine were the ones still posting.
+
+      The third was the out-of-hours nurse on the phone line. She asked questions none of the others asked:
+      did the pain spread to his arm, was he short of breath, does heart trouble run in the family. Then she
+      told him to go to A&E to be safe.
+
+      In the end it was a pulled muscle. But that doesn't mean the chatbot was the better source. The nurse
+      was trained in exactly this, had a duty to him, and checked for the dangerous possibilities first. Being
+      right once isn't the same as being reliable.
+    standard_form:
+    - 'P1: The chatbot could not examine him, gave no sources, and was inconsistent.'
+    - 'P2: The forum posters were sincere strangers describing their own cases, and a self-selected group.'
+    - 'P3: The nurse was trained in this, had a duty of care, and asked the questions that rule out danger.'
+    - 'P4: Being right once does not make a source reliable.'
+    - 'C: The nurse was the most reliable source, even though the chatbot''s guess turned out right.'
+    map: P1 + P2 + P3 -> C; P4 -x (the chatbot was right, so it was best)
+    why: A longer passage that runs a version of the unit's five questions on three sources, and ends with
+      an important point about judging reliability by track record and method rather than one outcome.
+    use: activity
+    difficulty: 2
+  - id: u07-cw-nuclear-engineers
+    pattern: good appeal to authority (with a check on interest)
+    field: science
+    domain: energy and climate
+    era: current
+    author: course
+    work: Letter to a regional newspaper
+    year: 2026
+    checked: written
+    topic: nuclear-power
+    stance: for
+    proposition: The region should allow a new nuclear power station.
+    contested: true
+    quality: good
+    passage: >-
+      I'm not an engineer, so on whether a new reactor would be safe I go to the people who are. The safety
+      regulator's inspectors, who have the power to shut a plant down and nothing to gain from approving one,
+      have examined the design for years and passed it. Engineers outside the industry who have reviewed it
+      say the same. Opponents are entitled to argue about cost. But on safety, the people best placed to know
+      have looked, and their answer is yes.
+    standard_form:
+    - 'P1: The regulator''s inspectors, with power to refuse and no gain from approving, passed the design.'
+    - 'P2: Independent engineers who reviewed it agree.'
+    - 'P3 (unstated): Agreement among qualified, disinterested experts is good evidence on a technical question.'
+    - 'C: The new station would be safe (so safety is no reason to refuse it).'
+    map: P1 + P3 -> C; P2 + P3 -> C
+    why: >-
+      A careful appeal to authority that separates the question experts can settle (safety) from the one
+      they cannot (whether it is worth the cost), and checks for interest. A partner for u07-cw-bridge-engineer.
+    use: practice
+    difficulty: 2
+  - id: u07-cw-accountant-red-tape
+    pattern: testimony from those with direct knowledge
+    field: economics
+    domain: work and business
+    era: current
+    author: course
+    work: Small-business owner speaking to a parliamentary committee
+    year: 2026
+    checked: written
+    topic: business-red-tape
+    stance: against
+    proposition: Small firms should have to file quarterly reports on their supply chains.
+    contested: true
+    quality: good
+    passage: >-
+      The officials who wrote this rule say it will take a small firm "about an hour a quarter". With respect,
+      none of them has ever filled it in. My accountant has done the pilot version for eleven small clients,
+      including us. She has no stake in the rule either way; she's paid by the hour, so if anything it helps
+      her. She says it takes most of them a full day each quarter. I'd trust the person who has actually done
+      it.
+    standard_form:
+    - 'P1: The officials'' estimate is not based on doing the task.'
+    - 'P2: The accountant has done the task for eleven firms and finds it takes about a day.'
+    - 'P3: She has no interest in exaggerating the burden (if anything, the opposite).'
+    - 'C: The rule''s burden is far larger than claimed, so it should not go ahead as written.'
+    map: P1 -x (officials' estimate); P2 + P3 -> C
+    why: >-
+      A good appeal to testimony: the witness has direct experience, and her interest runs against her claim,
+      which makes it more credible. Eleven clients is a small sample, which students may note.
+    use: practice
+    difficulty: 2

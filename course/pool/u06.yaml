@@ -751,3 +751,436 @@ entries:
     why: "A broad generalization from a very large body of experience that is partly right (people do misreport) but is stated as an absolute, and House sees only difficult cases, which is a selected sample. Whether it is a good argument depends on whether 'everybody lies' means 'always' or 'often enough to check'."
     use: exercise
     difficulty: 2
+  # ---------------- COURSE-WRITTEN (current issues) ----------------
+  # Written for the course, not quotations: never put in quotation marks or attribute to anyone.
+  # See "Course-written entries" in README.md. checked: written, author: course.
+  - id: u06-cw-canteen-random-sample
+    pattern: good generalization
+    field: education
+    domain: education (college)
+    era: current
+    author: course
+    work: Student-union officer's report to the union council
+    year: 2026
+    checked: written
+    topic: campus-food-prices
+    stance: for
+    proposition: The college should subsidise a cheap hot meal in the canteen.
+    contested: false
+    quality: good
+    figures:
+    - Illustrative only, invented for the exercise; on a slide, introduce with "Suppose…".
+    passage: >-
+      We didn't want to rely on the people who shout loudest, so we drew 400 names at random from the full
+      student list and kept chasing until 350 had answered. Just over half of them said they had skipped a
+      meal in the last week to save money, and that was true of commuters and students in halls alike. We
+      think that's a fair picture of the whole student body, and it's why we're asking for a cheap hot meal.
+    standard_form:
+    - 'P1: 350 of 400 randomly chosen students answered.'
+    - 'P2: Just over half of them had skipped a meal in the last week to save money, across different groups.'
+    - 'P3 (unstated): A random sample with a high response rate is likely to represent the whole student body.'
+    - 'IC: About half of all students have recently skipped a meal to save money.'
+    - 'C: The college should subsidise a cheap hot meal.'
+    map: P1 + P2 + P3 -> IC; IC -> C
+    why: >-
+      A model generalization: random selection, a high response rate, and a check across subgroups. Students
+      can apply the unit's three questions and find little to object to.
+    use: worked example
+    difficulty: 1
+  - id: u06-cw-ltn-consultation
+    pattern: self-selected sample
+    field: politics
+    domain: transport
+    era: current
+    author: course
+    work: Residents' association newsletter
+    year: 2026
+    checked: written
+    topic: low-traffic-neighbourhoods
+    stance: against
+    proposition: The council should keep the low-traffic scheme that closes side streets to through traffic.
+    contested: true
+    quality: flawed
+    passage: >-
+      The council's own online consultation proves it: the great majority of people who responded want the
+      road closures removed. The council can't ignore its own residents. Rip the planters out.
+    standard_form:
+    - 'P1: Most people who answered the online consultation want the closures removed.'
+    - 'P2 (unstated): The people who answered are representative of residents.'
+    - 'C: Most residents want the closures removed, so they should go.'
+    map: P1 + P2 -> C
+    why: An open online consultation is answered by those who feel strongly, often those most annoyed; P2
+      is the weak premise. Pair with u09-cw-ltn-corner-shop, a flawed argument from the other side.
+    use: worked example
+    difficulty: 1
+  - id: u06-cw-ev-battery-cousin
+    pattern: anecdote
+    field: technology
+    domain: energy and climate
+    era: current
+    author: course
+    work: Comment under a car-review video
+    year: 2026
+    checked: written
+    topic: electric-cars
+    stance: against
+    proposition: Most drivers should switch to an electric car for their next car.
+    contested: true
+    quality: flawed
+    passage: >-
+      Don't believe the hype. My cousin bought an electric car and the battery was dead within two years. Cost
+      more to replace than the car was worth. These things just aren't built to last.
+    standard_form:
+    - 'P1: My cousin''s electric car battery failed within two years.'
+    - 'C: Electric cars in general are not built to last.'
+    map: P1 -> C (weak)
+    why: One vivid case generalised to all electric cars; the unit's questions (how many? how chosen? how
+      varied?) show it at once. Pair with u09-cw-ev-chargers-petrol on the other side.
+    use: practice
+    difficulty: 1
+  - id: u06-cw-meal-kits-three
+    pattern: small sample
+    field: other
+    domain: consumer choices
+    era: current
+    author: course
+    work: Food blogger's post
+    year: 2026
+    checked: written
+    topic: meal-kit-subscriptions
+    stance: against
+    proposition: Meal-kit boxes are worth the money.
+    contested: false
+    quality: flawed
+    passage: >-
+      I tried three different meal-kit companies this month, one week each, and every single box had
+      something missing or bruised. Conclusion: meal kits are a waste of money, full stop.
+    standard_form:
+    - 'P1: Three boxes from three companies each had a missing or damaged item.'
+    - 'C: Meal kits in general are a waste of money.'
+    map: P1 -> C (weak)
+    why: Three boxes is a tiny sample, and the conclusion ("waste of money") goes beyond what was measured
+      (missing items). A low-stakes, non-political hasty generalization.
+    use: check
+    difficulty: 1
+  - id: u06-cw-farmers-market-survey
+    pattern: biased sample
+    field: economics
+    domain: agriculture and food
+    era: current
+    author: course
+    work: Press release from a market organiser
+    year: 2026
+    checked: written
+    topic: local-food-buying
+    stance: for
+    proposition: Most shoppers in the region would pay more for locally grown food.
+    contested: false
+    quality: flawed
+    passage: >-
+      We asked shoppers at our Saturday market whether they'd pay more for food grown within thirty miles.
+      Almost everyone said yes. The message to supermarkets in the region is clear: shoppers want local food
+      and will pay for it.
+    standard_form:
+    - 'P1: Almost all shoppers asked at the farmers'' market would pay more for local food.'
+    - 'P2 (unstated): Market shoppers are typical of the region''s shoppers.'
+    - 'C: Most shoppers in the region would pay more for local food.'
+    map: P1 + P2 -> C
+    why: The people at a farmers' market are those who already choose local food; the sample was selected
+      by the very thing being measured. Compare with the 1936 poll in the unit's story.
+    use: worked example
+    difficulty: 1
+  - id: u06-cw-factory-batch-test
+    pattern: good generalization (limits)
+    field: other
+    domain: work and business
+    era: current
+    author: course
+    work: Quality manager's email to a production team
+    year: 2026
+    checked: written
+    topic: factory-quality-checks
+    stance: neutral
+    contested: false
+    quality: good
+    figures:
+    - Illustrative only, invented for the exercise.
+    passage: >-
+      We pulled fifty phone chargers at random from across yesterday's run, from every machine and every
+      shift, and all fifty passed the heat test. I'm happy to ship the batch. What I'm not happy to say is that
+      the design is safe in hot countries; we tested at room temperature, so that question is still open.
+    standard_form:
+    - 'P1: Fifty chargers chosen at random from every machine and shift passed the heat test.'
+    - 'IC: The batch as a whole is very likely to pass.'
+    - 'C1: The batch can be shipped.'
+    - 'Limit: The test does not show the chargers are safe at high room temperatures.'
+    map: P1 -> IC; IC -> C1
+    why: >-
+      A good generalization that states its own limit: the sample represents yesterday's batch at room
+      temperature, not every condition of use. Good for the idea that a sample answers only the question it was chosen for.
+    use: practice
+    difficulty: 2
+  - id: u06-cw-young-workers-lazy
+    pattern: hasty generalization
+    field: economics
+    domain: work and business
+    era: current
+    author: course
+    work: Business owner's post on a professional networking site
+    year: 2026
+    checked: written
+    topic: generational-attitudes-to-work
+    stance: neutral
+    contested: false
+    quality: flawed
+    passage: >-
+      We took on two graduates this year. One left after a month because we "didn't support her wellbeing",
+      and the other asks to leave at five on the dot. This generation simply doesn't want to work. Hire
+      older.
+    standard_form:
+    - 'P1: Two young hires showed little commitment.'
+    - 'IC: Young workers in general do not want to work.'
+    - 'C: Employers should hire older workers.'
+    map: P1 -> IC; IC -> C
+    why: Two cases, picked by one employer, stand in for a whole generation; also invites the question of
+      whether leaving at five is evidence of not wanting to work at all.
+    use: practice
+    difficulty: 1
+  - id: u06-cw-dropout-billionaires
+    pattern: survivorship
+    field: education
+    domain: education (college)
+    era: current
+    author: course
+    work: Video by an online motivational speaker
+    year: 2026
+    checked: written
+    topic: value-of-a-degree
+    stance: against
+    proposition: Most school-leavers who can go to university should go.
+    contested: false
+    quality: flawed
+    passage: >-
+      Think about the founders of the biggest tech companies. A lot of them dropped out of university. They
+      didn't need a degree, and neither do you. University is a four-year delay on your success.
+    standard_form:
+    - 'P1: Many of the most successful founders dropped out of university.'
+    - 'C: Dropping out (or not going) will not hold you back.'
+    map: P1 -> C (weak)
+    why: >-
+      Survivorship: we hear about the dropouts who became famous, not the far larger number who did not.
+      The sample was chosen by its outcome.
+    use: worked example
+    difficulty: 2
+  - id: u06-cw-trial-volunteers
+    pattern: biased sample (good argument about it)
+    field: medicine
+    domain: science and research
+    era: current
+    author: course
+    work: Pharmacist's letter to a medical newsletter
+    year: 2026
+    checked: written
+    topic: clinical-trial-volunteers
+    stance: for
+    proposition: Drug trials should be required to include enough older patients.
+    contested: false
+    quality: good
+    passage: >-
+      Every week I hand out drugs that were tested mostly on adults under sixty-five, often with no other
+      illnesses, to customers in their eighties who take six other medicines. A trial tells you how a drug
+      works in the people who were in it. If the people in it don't look like the people who'll take it, we
+      are guessing. Trials should have to recruit the patients who will actually use the drug.
+    standard_form:
+    - 'P1: Many trials mostly enrol younger adults without other illnesses.'
+    - 'P2: Many of the patients who take these drugs are elderly and on several medicines.'
+    - 'P3: A trial''s results apply reliably only to people like those in it.'
+    - 'C: Trials should be required to include the kinds of patient who will use the drug.'
+    map: P1 + P2 + P3 -> C
+    why: >-
+      A good argument about sampling: it explains why an unrepresentative sample limits a conclusion.
+      The first premise is the pharmacist's experience, not a statistic.
+    use: worked example
+    difficulty: 2
+  - id: u06-cw-library-hours-poll
+    pattern: good generalization (margin of error)
+    field: education
+    domain: education (college)
+    era: current
+    author: course
+    work: Exchange between two library staff
+    year: 2026
+    checked: written
+    topic: library-opening-hours
+    stance: neutral
+    contested: false
+    quality: good
+    figures:
+    - Illustrative only, invented for the exercise; introduce with "Suppose…".
+    passage: >-
+      CHIARA: Suppose we email a random sample of 500 students and 300 reply. If 60 per cent of those say they'd
+      use the library after midnight, can we say 60 per cent of all students would?
+
+      DMITRI: Not exactly 60. With 300 replies we'd say somewhere around 55 to 65. But careful: the ones who
+      reply to library emails may be the ones who use the library most. I'd chase the non-replies before I
+      trusted it.
+    standard_form:
+    - 'P1: A random sample of 500 got 300 replies.'
+    - 'P2: 60 per cent of those who replied would use the library after midnight.'
+    - 'C (cautious): Somewhere around 55 to 65 per cent of all students would, if those who replied are like those who did not.'
+    map: P1 + P2 -> C
+    why: Shows both a margin of error and non-response bias in plain words, without a formula; the numbers
+      are a supposition from the start.
+    use: practice
+    difficulty: 2
+  - id: u06-cw-everyone-leaving-city
+    pattern: anecdote / biased sample
+    field: economics
+    domain: housing
+    era: current
+    author: course
+    work: Podcast host's opening remarks
+    year: 2026
+    checked: written
+    topic: moving-out-of-cities
+    stance: neutral
+    contested: false
+    quality: flawed
+    passage: >-
+      Nobody wants to live in the city any more. Honestly, everyone I know has moved out to the coast or the
+      countryside since they started working from home. The big cities are emptying out.
+    standard_form:
+    - 'P1: Everyone the speaker knows has moved out since working from home.'
+    - 'C: People in general are leaving big cities.'
+    map: P1 -> C (weak)
+    why: '"Everyone I know" is a sample chosen by friendship, which tends to share jobs, ages and incomes;
+      people who cannot work from home are missing from it.'
+    use: practice
+    difficulty: 1
+  - id: u06-cw-immigration-phone-in
+    pattern: self-selected sample
+    field: politics
+    domain: immigration
+    era: current
+    author: course
+    work: Radio presenter summing up a phone-in
+    year: 2026
+    checked: written
+    topic: immigration-levels
+    stance: for
+    proposition: The country should reduce the number of immigrants it admits.
+    contested: true
+    quality: flawed
+    passage: >-
+      We asked you this morning whether immigration is too high, and the phones haven't stopped. Nearly every
+      caller said yes, it's too high. That's what the country thinks, and politicians should listen.
+    standard_form:
+    - 'P1: Nearly every caller said immigration is too high.'
+    - 'P2 (unstated): Callers are representative of the country.'
+    - 'C: The country thinks immigration is too high, so it should be reduced.'
+    map: P1 + P2 -> C
+    why: A phone-in hears from those who choose to call and those the producers put on air; it tells you
+      nothing about the country either way. The same flaw would sink a phone-in that found the opposite.
+    use: practice
+    difficulty: 1
+  - id: u06-cw-loot-box-forum-poll
+    pattern: biased sample (diagnosed)
+    field: technology
+    domain: internet and gaming
+    era: current
+    author: course
+    work: Parent's letter to a games magazine
+    year: 2026
+    checked: written
+    topic: loot-boxes
+    stance: for
+    proposition: Paid loot boxes in games played by children should be regulated as gambling.
+    contested: true
+    quality: good
+    length: long
+    words: 161
+    passage: >-
+      The company behind my son's favourite game says players love its loot boxes, the paid packs that
+      give you a random item. Its evidence is a poll on its own forum, where most voters said the boxes
+      made the game more exciting.
+
+      Think about who answers that poll. You have to be signed up to the forum, so you're already a keen
+      player. You chose to vote, so you care. And the players who spent too much and quit the game aren't on
+      the forum any more to vote. The people most likely to have been harmed are exactly the ones the poll
+      can't hear. My son is eleven and he isn't on the forum either.
+
+      I don't know what all players think. Neither does the company. Until someone asks a fair cross-section,
+      including children and people who quit, the poll proves nothing, and I'd rather the law treated paying
+      for a random prize as what it looks like: a bet.
+    standard_form:
+    - 'P1: The company''s only evidence is a poll on its own forum.'
+    - 'P2: Forum voters are keen players who chose to vote.'
+    - 'P3: Players who were harmed and quit, and young children, are not on the forum.'
+    - 'IC: The poll does not show what players in general think.'
+    - 'P4: Paying for a random prize is like a bet.'
+    - 'C: Paid loot boxes should be regulated as gambling.'
+    map: P1 + P2 + P3 -> IC; P4 -> C; IC -x (company's claim that players love loot boxes)
+    why: A longer passage that diagnoses a self-selected and survivor-biased sample in plain words; IC knocks
+      out the company's argument, but the case for C rests on P4, which students should notice is a separate
+      reason.
+    use: activity
+    difficulty: 3
+  - id: u06-cw-climate-march-sample
+    pattern: biased sample
+    field: politics
+    domain: energy and climate
+    era: current
+    author: course
+    work: Student journalist's piece in a campus paper
+    year: 2026
+    checked: written
+    topic: net-zero-targets
+    stance: for
+    proposition: The country should keep its target to cut carbon emissions to net zero.
+    contested: true
+    quality: flawed
+    passage: >-
+      I spent Saturday at the climate march asking people what they thought of the government's plan to delay
+      the net-zero deadline. I spoke to over sixty people and not one supported the delay. The public is
+      clearly against it, and the government should listen.
+    standard_form:
+    - 'P1: None of the sixty-odd marchers asked supported the delay.'
+    - 'P2 (unstated): Marchers are typical of the public.'
+    - 'C: The public is against the delay.'
+    map: P1 + P2 -> C
+    why: >-
+      The sample was gathered at an event that only people who care most about the issue attend; sixty is a
+      fair number, but number cannot fix who was asked. The same mistake as u06-cw-immigration-phone-in, from
+      the other side of politics.
+    use: practice
+    difficulty: 1
+  - id: u06-cw-cycle-lane-count
+    pattern: biased sample (diagnosed)
+    field: politics
+    domain: transport
+    era: current
+    author: course
+    work: Shopkeeper's submission to a council consultation
+    year: 2026
+    checked: written
+    topic: cycle-lanes
+    stance: against
+    proposition: The council should make the trial cycle lane on the high road permanent.
+    contested: true
+    quality: good
+    passage: >-
+      The council says the trial cycle lane is a success because its count found hundreds of cyclists using
+      it. The count was done for one week, in June, during the school holidays, in a heatwave. That tells you
+      how many people cycle in the best week of the year, not in November when it's dark at five and raining.
+      Before taking away forty parking spaces for good, count again in winter, on school days.
+    standard_form:
+    - 'P1: The council''s count covered one hot holiday week in June.'
+    - 'P2: Cycling is much more common in such weeks than in winter or term time.'
+    - 'IC: The count does not represent typical use of the lane.'
+    - 'C: The lane should not be made permanent until it is counted in other seasons.'
+    map: P1 + P2 -> IC; IC -> C
+    why: >-
+      A good argument about a sample chosen at the wrong time; it attacks the evidence for the lane rather than
+      the lane itself, and its conclusion is suitably modest. The council's count is a sample of weeks, not of people.
+    use: practice
+    difficulty: 2

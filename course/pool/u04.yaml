@@ -665,3 +665,436 @@ entries:
     why: "A rare popular case of a real deduction: if the clues are true the answer cannot be otherwise, so students can try imagining the premises true and the conclusion false and find it impossible. Hermione's remark that it is a test of logic, not magic, makes the contrast with likelihood explicit."
     use: exercise
     difficulty: 2
+  # ---------------- COURSE-WRITTEN (current issues) ----------------
+  # Written for the course, not quotations: never put in quotation marks or attribute to anyone.
+  # See "Course-written entries" in README.md. checked: written, author: course.
+  - id: u04-cw-parking-permit
+    pattern: deductive valid
+    field: law
+    domain: local government
+    era: current
+    author: course
+    work: Appeal against a parking ticket
+    year: 2026
+    checked: written
+    topic: parking-enforcement
+    stance: neutral
+    contested: false
+    quality: good
+    passage: >-
+      The sign on Mill Street says permits are needed "Mon–Fri, 8 a.m.–6 p.m." My ticket was issued at 7:40
+      a.m. on a Saturday. Whatever else is true, I did not need a permit at that time, and the ticket should
+      be cancelled.
+    standard_form:
+    - 'P1: On Mill Street a permit is needed only Monday to Friday, 8 a.m. to 6 p.m.'
+    - 'P2: The ticket was issued at 7:40 a.m. on a Saturday.'
+    - 'IC: No permit was needed at that time.'
+    - 'P3 (unstated): A ticket for not having a permit when none was needed should be cancelled.'
+    - 'C: The ticket should be cancelled.'
+    map: P1 + P2 -> IC; IC + P3 -> C
+    why: >-
+      A clean everyday deduction: if the sign and the time are as stated, the conclusion cannot be false.
+      Imagining the premises true and the conclusion false is impossible, which is the lecture's test.
+    use: worked example
+    difficulty: 1
+  - id: u04-cw-passport-six-months
+    pattern: deductive valid
+    field: law
+    domain: international affairs
+    era: current
+    author: course
+    work: Travel forum answer
+    year: 2026
+    checked: written
+    topic: travel-documents
+    stance: neutral
+    contested: false
+    quality: good
+    passage: >-
+      You can't go on that trip with your current passport, I'm afraid. The country you're visiting
+      requires a passport valid for at least six months after you arrive. You land on 3 June, and your
+      passport runs out on 20 October. That's under five months.
+    standard_form:
+    - 'P1: The country requires at least six months'' validity after arrival.'
+    - 'P2: Arrival is 3 June; the passport expires 20 October, less than six months later.'
+    - 'C: The traveller cannot enter with this passport.'
+    map: P1 + P2 -> C
+    why: Conclusion first, then two premises that guarantee it; students can check that no story makes the
+      premises true and the conclusion false (the only way out is a false premise).
+    use: practice
+    difficulty: 1
+  - id: u04-cw-charismatic-founder
+    pattern: deductive invalid (counterexample)
+    field: economics
+    domain: work and business
+    era: current
+    author: course
+    work: Pitch to investors by a start-up
+    year: 2026
+    checked: written
+    topic: startup-investing
+    stance: for
+    proposition: Investors should back this start-up.
+    contested: false
+    quality: flawed
+    passage: >-
+      Look at any company that has made it big: behind it you will find a founder with vision and the charisma
+      to make people believe. Our founder, Hiroshi, has exactly that. Anyone who has seen him on stage knows
+      it. So this company is going to make it big.
+    standard_form:
+    - 'P1: Every company that made it big had a visionary, charismatic founder.'
+    - 'P2: Our founder is visionary and charismatic.'
+    - 'C: Our company will make it big.'
+    map: P1 + P2 -> C (invalid)
+    why: The premises are about what successful companies have, not what guarantees success; a counterexample
+      is easy to imagine (a charismatic founder whose company folded), so the form is invalid.
+    use: worked example
+    difficulty: 2
+  - id: u04-cw-ferry-wind
+    pattern: inductive strong
+    field: other
+    domain: transport
+    era: current
+    author: course
+    work: Island resident's message to a visiting friend
+    year: 2026
+    checked: written
+    topic: ferry-cancellations
+    stance: neutral
+    contested: false
+    quality: good
+    passage: >-
+      Don't count on the Friday boat. The forecast says gales from the west, and in the six winters I've lived
+      here I can't remember a westerly gale when the morning ferry actually sailed. Come Thursday if you can.
+    standard_form:
+    - 'P1: Gales from the west are forecast for Friday.'
+    - 'P2: In six winters, the morning ferry has almost never sailed in a westerly gale.'
+    - 'C: The Friday ferry will probably be cancelled.'
+    map: P1 + P2 -> C
+    why: >-
+      A strong inductive argument: the premises make the conclusion likely, not certain (the forecast
+      could be wrong; the ferry could sail). Students imagine how the premises could be true and C false.
+    use: worked example
+    difficulty: 1
+  - id: u04-cw-hosepipe-ban
+    pattern: inductive strong or weak
+    field: science
+    domain: environment
+    era: current
+    author: course
+    work: Neighbourhood gardening group message
+    year: 2026
+    checked: written
+    topic: hosepipe-bans
+    stance: neutral
+    contested: false
+    quality: mixed
+    passage: >-
+      If you're planning new beds, go for plants that cope with drought. The last three Augusts were dry and
+      every one of them ended with a hosepipe ban. The long-range forecast says this August will be dry too.
+    standard_form:
+    - 'P1: The last three dry Augusts each ended in a hosepipe ban.'
+    - 'P2: This August is forecast to be dry.'
+    - 'IC: There will probably be a hosepipe ban this August.'
+    - 'C: Choose drought-tolerant plants.'
+    map: P1 + P2 -> IC; IC -> C
+    why: Three cases and a long-range forecast; how strong is the inductive step? Good for discussing degrees
+      of strength, and for noticing that the practical conclusion needs only a fair chance, not certainty.
+    use: practice
+    difficulty: 2
+  - id: u04-cw-crypto-always-recovers
+    pattern: inductive weak
+    field: economics
+    domain: economics and personal finance
+    era: current
+    author: course
+    work: Message in a group chat between friends
+    year: 2026
+    checked: written
+    topic: cryptocurrency-investing
+    stance: for
+    proposition: Now is a good time to put savings into a cryptocurrency.
+    contested: false
+    quality: flawed
+    passage: >-
+      Everyone's panicking because it dropped again, which is exactly why I'm buying. It has crashed loads of
+      times before and every single time it came back higher. History says it'll recover. Put your savings in
+      now while it's cheap.
+    standard_form:
+    - 'P1: The coin has crashed several times before.'
+    - 'P2: Each time it recovered to a higher price.'
+    - 'IC: It will recover this time.'
+    - 'C: Put your savings in now.'
+    map: P1 + P2 -> IC; IC -> C
+    why: >-
+      Russell's chicken in modern form: a short record of recoveries makes the next recovery only somewhat
+      likely, and nothing in the record explains why it would continue. The leap to "your savings" raises
+      the stakes.
+    use: practice
+    difficulty: 2
+  - id: u04-cw-vote-at-sixteen-tax
+    pattern: deductive valid (contested premise)
+    field: politics
+    domain: politics and government
+    era: current
+    author: course
+    work: Youth-council speaker
+    year: 2026
+    checked: written
+    topic: voting-age
+    stance: for
+    proposition: The voting age should be lowered to 16.
+    contested: true
+    quality: good
+    passage: >-
+      Here's my argument, and I think it's airtight. Anyone who can be made to pay income tax should have a say
+      in how it's spent. At sixteen you can work and be taxed on your wages; plenty of us are. So
+      sixteen-year-olds should have the vote.
+    standard_form:
+    - 'P1: Anyone who can be made to pay income tax should be able to vote.'
+    - 'P2: Sixteen-year-olds can be made to pay income tax.'
+    - 'C: Sixteen-year-olds should be able to vote.'
+    map: P1 + P2 -> C
+    why: >-
+      Valid: if both premises are true, the conclusion must be. The speaker's "airtight" is right about the
+      step; whether the argument succeeds depends on P1 (a twelve-year-old with an income is a possible counterexample
+      to P1, not to validity). Pair with u05-cw-vote-at-sixteen-threshold on the other side.
+    use: worked example
+    difficulty: 2
+  - id: u04-cw-vapes-not-cigarettes
+    pattern: deductive invalid (counterexample)
+    field: medicine
+    domain: public health
+    era: current
+    author: course
+    work: Comment on a news story
+    year: 2026
+    checked: written
+    topic: vaping-rules
+    stance: against
+    proposition: Flavoured vapes should be banned.
+    contested: true
+    quality: flawed
+    passage: >-
+      The ban on flavoured vapes makes no sense. The government bans and taxes cigarettes because burning
+      tobacco harms your health. Vapes don't burn tobacco. So they don't harm your health and there's nothing
+      to ban.
+    standard_form:
+    - 'P1: Burning tobacco harms health.'
+    - 'P2: Vapes do not burn tobacco.'
+    - 'IC: Vapes do not harm health.'
+    - 'C: There is no reason to ban flavoured vapes.'
+    map: P1 + P2 -> IC; IC -> C
+    why: The step to IC is invalid (something can harm health in other ways); a counterexample in the same
+      form is easy ("Burning tobacco harms health; alcohol isn't burnt tobacco; so alcohol is harmless").
+    use: practice
+    difficulty: 2
+  - id: u04-cw-used-car-mechanic
+    pattern: inductive strong
+    field: other
+    domain: consumer choices
+    era: current
+    author: course
+    work: Father's text to his daughter
+    year: 2026
+    checked: written
+    topic: buying-used-cars
+    stance: for
+    proposition: She should buy the second-hand car she has found.
+    contested: false
+    quality: good
+    passage: >-
+      I've read the inspection report. The mechanic checked the brakes, the engine, the gearbox and the
+      underneath for rust, and found nothing but worn wiper blades. It has a full service history and one
+      previous owner. Nothing's certain with a used car, but I'd buy it.
+    standard_form:
+    - 'P1: An independent inspection found no faults in the main parts.'
+    - 'P2: The car has a full service history and one previous owner.'
+    - 'C: The car is probably reliable, so she should buy it.'
+    map: P1 + P2 -> C
+    why: The speaker says himself that the premises do not guarantee the conclusion ("Nothing's certain");
+      a good inductive argument with its strength marked in the words.
+    use: check
+    difficulty: 1
+  - id: u04-cw-degree-counterexample
+    pattern: counterexample to a general claim
+    field: education
+    domain: work and business
+    era: current
+    author: course
+    work: Exchange at a careers evening
+    year: 2026
+    checked: written
+    topic: degree-requirements
+    stance: against
+    proposition: Software employers should require a university degree.
+    contested: false
+    quality: good
+    passage: >-
+      A parent said nobody gets hired as a software developer without a degree, so her son had to do one. A
+      developer on the panel, Lucía, answered: "I left school at seventeen, taught myself, and I've been hired
+      by three companies. So it isn't true that nobody does." She added that a degree might still help.
+    standard_form:
+    - 'Claim attacked: Nobody gets hired as a software developer without a degree.'
+    - 'P1: Lucía has no degree.'
+    - 'P2: Lucía has been hired as a developer three times.'
+    - 'C: The claim is false.'
+    map: P1 + P2 -> C; C -x Claim
+    why: A single counterexample is enough to refute a claim about "nobody", and Lucía is careful not to
+      overclaim (a degree might still help); good for showing what a counterexample does and does not show.
+    use: worked example
+    difficulty: 1
+  - id: u04-cw-tuition-residency
+    pattern: deductive valid
+    field: law
+    domain: education (college)
+    era: current
+    author: course
+    work: University admissions office reply to a student
+    year: 2026
+    checked: written
+    topic: university-fees-residency
+    stance: neutral
+    contested: false
+    quality: good
+    passage: >-
+      Thank you for your query. To pay the home fee rate, a student must have lived in the country for the
+      three full years before the course begins. Your records show you moved here in January 2024, and the
+      course begins in September 2026. You therefore do not meet the residency rule and will be charged the
+      international rate.
+    standard_form:
+    - 'P1: Home fees require three full years of residence before the course starts.'
+    - 'P2: The student moved here in January 2024; the course starts in September 2026.'
+    - 'IC: The student will have lived here for less than three years.'
+    - 'C: The student must pay the international rate.'
+    map: P1 + P2 -> IC; IC -> C
+    why: '"Therefore" marks a deduction; the only way to escape the conclusion is to dispute a premise (an
+      exception to the rule, a wrong date). Good for students to try writing the counter-story and fail.'
+    use: practice
+    difficulty: 1
+  - id: u04-cw-hygiene-rating
+    pattern: inductive strong or weak
+    field: other
+    domain: consumer choices
+    era: current
+    author: course
+    work: Restaurant review on a local food blog
+    year: 2026
+    checked: written
+    topic: food-hygiene-ratings
+    stance: neutral
+    contested: false
+    quality: mixed
+    passage: >-
+      The new noodle bar on the high street has the top hygiene rating in its window, and the kitchen is open
+      for all to see: spotless, staff in hairnets, raw meat kept well apart. You're safe eating here. The
+      only risk is ordering too much.
+    standard_form:
+    - 'P1: The bar has the top hygiene rating.'
+    - 'P2: The open kitchen looks clean and well run.'
+    - 'C: It is safe to eat there.'
+    map: P1 -> C; P2 -> C
+    why: Good evidence, but "You're safe" sounds like a guarantee; students can reword the conclusion so the
+      inductive strength fits (an inspection happens on one day; a clean kitchen can still have a bad batch).
+    use: practice
+    difficulty: 1
+  - id: u04-cw-deepfake-evidence
+    pattern: deductive vs inductive
+    field: law
+    domain: technology and AI
+    era: current
+    author: course
+    work: Student essay in a law-and-technology course
+    year: 2026
+    checked: written
+    topic: deepfake-evidence
+    stance: for
+    proposition: Courts should not convict on video evidence alone unless other evidence backs it up.
+    contested: false
+    quality: good
+    length: long
+    words: 153
+    passage: >-
+      Until recently a clear video of someone committing a crime came close to settling a case. That is no
+      longer true, and courts should change their rules to match. Software can now produce convincing video
+      of a real person doing something they never did. Experts can sometimes detect the fakes, but the
+      tools for making them improve every year, and so far the forgers have usually stayed a step ahead.
+      So we cannot be sure any given video is genuine just by looking at it. Now, a court may convict only
+      when guilt is proved beyond reasonable doubt. If a video might be fake and nothing else supports it,
+      then there is a reasonable doubt. It follows that a court should not convict on a video alone. That
+      does not mean video is worthless; a video that fits the phone records, the witnesses and the
+      defendant's own account is as strong as ever.
+    standard_form:
+    - 'P1: Software can produce convincing fake videos of real people.'
+    - 'P2: Detection has so far lagged behind the tools for faking.'
+    - 'IC1 (inductive step): We cannot be sure a given video is genuine by examining it alone.'
+    - 'P3: A court may convict only when guilt is proved beyond reasonable doubt.'
+    - 'P4: If a video might be fake and nothing else supports it, there is reasonable doubt.'
+    - 'C (deductive step): A court should not convict on an unsupported video alone.'
+    map: P1 + P2 -> IC1; IC1 + P3 + P4 -> C
+    why: A longer passage with one inductive step (from the record of fakes and detection, to "cannot be
+      sure") and one deductive step ("It follows that"); students label each step and see that the deduction
+      is only as good as the induction feeding it.
+    use: activity
+    difficulty: 3
+  - id: u04-cw-opt-out-not-consent
+    pattern: deductive valid (contested premise)
+    field: philosophy
+    domain: health and medicine
+    era: current
+    author: course
+    work: Medical-ethics student's seminar paper
+    year: 2026
+    checked: written
+    topic: organ-donation-opt-out
+    stance: against
+    proposition: Adults should be treated as organ donors after death unless they have opted out.
+    contested: true
+    quality: good
+    passage: >-
+      Supporters call the opt-out system "presumed consent". But consent is something a person does: you can
+      only consent by actually agreeing. Someone who has never heard of the scheme has not agreed to anything.
+      And taking organs from a person who has not consented is wrong, however much good it does. It follows that
+      the opt-out system, applied to people who never knew about it, permits a wrong.
+    standard_form:
+    - 'P1: Consent requires actually agreeing.'
+    - 'P2: People who never heard of the scheme have not agreed.'
+    - 'IC: Those people have not consented.'
+    - 'P3: Taking organs without consent is wrong.'
+    - 'C: Opt-out, applied to people who never knew of it, permits a wrong.'
+    map: P1 + P2 -> IC; IC + P3 -> C
+    why: >-
+      Valid, with "It follows that" marking the deduction; anyone who rejects C must reject a premise. P3 is
+      where supporters push back (is it wrong if the family agrees?). Pair with u03-cw-organ-donation-opt-out.
+    use: practice
+    difficulty: 2
+  - id: u04-cw-compulsory-voting-right
+    pattern: deductive valid (contested premise)
+    field: politics
+    domain: politics and government
+    era: current
+    author: course
+    work: Student's contribution to a politics seminar
+    year: 2026
+    checked: written
+    topic: compulsory-voting
+    stance: against
+    proposition: Voting in national elections should be compulsory, with a small fine for not voting.
+    contested: true
+    quality: good
+    passage: >-
+      Voting is a right. And a right, unlike a duty, includes the freedom not to use it; that's what makes it a
+      right and not an order. So a law that fines people for not voting turns a right into a duty, and that
+      is exactly what it shouldn't do.
+    standard_form:
+    - 'P1: Voting is a right.'
+    - 'P2: A right includes the freedom not to exercise it.'
+    - 'IC: People are free not to vote.'
+    - 'P3 (unstated): The law should not penalise people for using a freedom they have a right to.'
+    - 'C: Voting should not be made compulsory.'
+    map: P1 + P2 -> IC; IC + P3 -> C
+    why: >-
+      A valid, short argument whose force rests on P2; supporters reply that voting may be both a right and a
+      civic duty, like jury service. Good for showing that a valid argument can still be disputed at its premises.
+    use: check
+    difficulty: 2

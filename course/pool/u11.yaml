@@ -768,3 +768,468 @@ entries:
     why: "A satire that is a counterfeit on two levels: P1 trusts a title without reading it, and P2 supposes a draw of numbers by chance can be beaten with tips. The honest answer is the frequency one: one ticket in millions wins, whatever you read. Easy and funny; the lottery part is a side joke in an episode about the dog."
     use: counterfeit
     difficulty: 1
+  # ---------------- COURSE-WRITTEN (current issues) ----------------
+  # Written for the course, not quotations: never put in quotation marks or attribute to anyone.
+  # See "Course-written entries" in README.md. checked: written, author: course.
+  - id: u11-cw-face-recognition-base-rate
+    pattern: base-rate neglect (diagnosed)
+    field: technology
+    domain: privacy
+    era: current
+    author: course
+    work: Civil-liberties volunteer's talk to a sixth-form class
+    year: 2026
+    checked: written
+    topic: facial-recognition-policing
+    stance: against
+    proposition: Police should scan crowds with live facial-recognition cameras.
+    contested: true
+    quality: good
+    figures:
+    - Illustrative only, invented for the exercise; the passage says "suppose".
+    passage: >-
+      Suppose the camera is very good: it flags a wanted person correctly 99 times in 100, and wrongly flags an
+      innocent person only once in every 1,000 faces. Now point it at a crowd of 50,000 football fans with, say,
+      five wanted people among them. It will probably catch all five. It will also flag about fifty innocent
+      fans. So when the alarm goes off, it's ten times more likely to be pointing at an innocent person than a
+      wanted one. That's who gets stopped.
+    standard_form:
+    - 'P1: Among 50,000 faces, about 5 are wanted; the camera flags nearly all of them.'
+    - 'P2: It also wrongly flags about 1 in 1,000 of the other 49,995, about 50 people.'
+    - 'IC: Of roughly 55 alarms, about 50 are innocent people.'
+    - 'C (implied): Live scanning of crowds will mostly stop innocent people.'
+    map: P1 + P2 -> IC; IC -> C
+    why: The unit's "draw it as people" method applied to a policy question; the numbers are a supposition and
+      the arithmetic is shown in words. Supporters can reply that a check takes seconds, which is a real
+      objection about costs, not about the numbers.
+    use: worked example
+    difficulty: 2
+  - id: u11-cw-accumulator-due
+    pattern: gambler's fallacy
+    field: sport
+    domain: sport
+    era: current
+    author: course
+    work: Message between friends about a betting app
+    year: 2026
+    checked: written
+    topic: sports-betting
+    stance: neutral
+    contested: false
+    quality: flawed
+    passage: >-
+      I've lost my weekend accumulator eight weeks in a row. The law of averages says I'm due a win, so this
+      week I'm putting in double.
+    standard_form:
+    - 'P1: The bet has lost eight weeks running.'
+    - 'P2 (unstated): Past losses make a win more likely now.'
+    - 'C: Bet double this week.'
+    map: P1 + P2 -> C
+    why: Each week's matches are independent of last week's bets, so P2 is false; doubling the stake after
+      losses is a classic route into debt. Very short, for a check question.
+    use: check
+    difficulty: 1
+  - id: u11-cw-extended-warranty
+    pattern: expected-value argument
+    field: economics
+    domain: consumer choices
+    era: current
+    author: course
+    work: Older sister's advice in a text
+    year: 2026
+    checked: written
+    topic: extended-warranties
+    stance: against
+    proposition: She should buy the extended warranty for her new washing machine.
+    contested: false
+    quality: good
+    figures:
+    - Illustrative only; the sister says "say".
+    passage: >-
+      Don't buy the warranty. Think about it from the shop's side: they only sell it because, on average, they
+      pay out less than they take in. Say it's £90 and a repair costs £150; for it to be worth it to you, the
+      machine would need more than a 3 in 5 chance of breaking in those years, and if that were true, the shop
+      wouldn't sell it at that price. Put the £90 aside instead. If it breaks, you can afford the repair.
+    standard_form:
+    - 'P1: The seller profits from warranties on average, so the expected payout is below the price.'
+    - 'P2: You can afford a repair if one is needed.'
+    - 'C: Buying the warranty is a bad deal; save the money instead.'
+    map: P1 + P2 -> C
+    why: >-
+      An expected-value argument with a clever premise (the seller's own pricing tells you the odds) and a
+      condition that matters (P2: insure what you could not afford to lose). Compare with flood insurance.
+    use: practice
+    difficulty: 2
+  - id: u11-cw-doubles-the-risk
+    pattern: relative vs absolute risk
+    field: medicine
+    domain: health and medicine
+    era: current
+    author: course
+    work: Pharmacist answering a worried customer
+    year: 2026
+    checked: written
+    topic: medicine-risk-headlines
+    stance: neutral
+    contested: false
+    quality: good
+    figures:
+    - Illustrative only; the pharmacist says "suppose".
+    passage: >-
+      I've seen the headline: "Common medicine doubles risk of rare side effect." Doubles sounds terrifying. But
+      suppose the side effect normally happens to 1 person in 10,000. Doubling it means 2 in 10,000. Picture a
+      football stadium: instead of one person in a section of 10,000 seats, it's two. Meanwhile the medicine
+      is treating your blood pressure, which is a much bigger risk. Stopping it would be the dangerous choice.
+    standard_form:
+    - 'P1: "Doubles" can mean a change from a tiny risk to a slightly less tiny one (say 1 to 2 in 10,000).'
+    - 'P2: The condition being treated carries a far larger risk.'
+    - 'C: The customer should keep taking the medicine.'
+    map: P1 + P2 -> C
+    why: Turns a relative risk into frequencies and weighs it against the risk of not acting; all figures are
+      stated as suppositions.
+    use: worked example
+    difficulty: 1
+  - id: u11-cw-flood-insurance
+    pattern: decision under uncertainty (stakes outweigh odds)
+    field: economics
+    domain: housing
+    era: current
+    author: course
+    work: Couple talking through a house purchase
+    year: 2026
+    checked: written
+    topic: flood-insurance
+    stance: for
+    proposition: They should pay for flood cover on the house by the river.
+    contested: false
+    quality: good
+    passage: >-
+      HUSBAND: The chance of a big flood in any one year is small. We'll probably never claim. It's money down
+      the drain.
+
+      WIFE: Probably never, yes. But if it happens, we lose the ground floor and everything in it, and we
+      couldn't pay for that without selling. I'm happy to waste a few hundred a year to make sure one bad
+      winter can't ruin us.
+    standard_form:
+    - 'P1 (husband): A flood is unlikely, so a claim is unlikely.'
+    - 'P2 (wife): A flood, if it came, would cost more than they could bear.'
+    - 'P3 (wife): The premium is affordable.'
+    - 'C: They should buy flood cover.'
+    map: >-
+      P2 + P3 -> C; P1 -x C (answered: odds alone do not settle it)
+    why: >-
+      A good contrast with u11-cw-extended-warranty: the same kind of product, but here the loss would be
+      ruinous, so the decision turns on stakes rather than odds.
+    use: practice
+    difficulty: 1
+  - id: u11-cw-home-gene-test
+    pattern: base rate / conditional chance
+    field: medicine
+    domain: health and medicine
+    era: current
+    author: course
+    work: Genetic counsellor writing to a worried client
+    year: 2026
+    checked: written
+    topic: home-genetic-tests
+    stance: neutral
+    contested: false
+    quality: good
+    figures:
+    - Illustrative only; the counsellor says "imagine".
+    passage: >-
+      I understand the home test result frightened you. But these kits look for a rare variant, and when
+      something is rare, most positive results are false alarms. Imagine 10,000 people take the test and 10
+      really have the variant. A kit that wrongly flags even 1 in 500 people would also flag about 20 who
+      don't. So of every 30 positives, about 20 are wrong. That's why we always repeat the test in a proper
+      lab before anyone decides anything.
+    standard_form:
+    - 'P1: Among 10,000 testers, about 10 have the variant (rare).'
+    - 'P2: A 1 in 500 false-alarm rate flags about 20 of the rest.'
+    - 'IC: About two-thirds of positive results are false.'
+    - 'C: A positive home result should be confirmed by a lab test before acting.'
+    map: P1 + P2 -> IC; IC -> C
+    why: The unit's core skill (thinking in frequencies) in a setting students may meet soon; reassuring and
+      accurate in form, with the numbers flagged as imagined.
+    use: worked example
+    difficulty: 2
+  - id: u11-cw-earthquake-retrofit
+    pattern: expected-value argument (low chance, high stakes)
+    field: economics
+    domain: local government
+    era: current
+    author: course
+    work: Engineer's statement to a city council in an earthquake zone
+    year: 2026
+    checked: written
+    topic: earthquake-retrofitting
+    stance: for
+    proposition: The city should pay to strengthen its old school buildings against earthquakes.
+    contested: false
+    quality: good
+    passage: >-
+      I can't tell you when the next big earthquake will come. It may not be in any of our lifetimes. But I
+      can tell you that when it comes, the unreinforced schools on our list are the buildings most likely to
+      collapse, and they are full of children for a third of every weekday. Strengthening them costs about
+      what we spend on road resurfacing in two years. A small yearly chance times a catastrophe is not a small
+      number.
+    standard_form:
+    - 'P1: A major earthquake in any given year is unlikely, but will come eventually.'
+    - 'P2: The old schools are the most likely buildings to collapse, and are often full of children.'
+    - 'P3: Strengthening costs a manageable amount.'
+    - 'C: The city should strengthen the schools.'
+    map: P1 + P2 + P3 -> C
+    why: The last sentence states the expected-value idea in plain words; useful for showing that low
+      probability does not mean low importance. No figures needed.
+    use: practice
+    difficulty: 2
+  - id: u11-cw-prize-draw-house
+    pattern: expected-value argument (neglect of odds)
+    field: economics
+    domain: consumer choices
+    era: current
+    author: course
+    work: Comment under an online prize-draw advert
+    year: 2026
+    checked: written
+    topic: online-prize-draws
+    stance: for
+    proposition: Buying tickets in an online "win a house" prize draw is a sensible use of money.
+    contested: false
+    quality: flawed
+    passage: >-
+      Twenty quid for a chance at a house worth half a million? That's the best deal going. Even if the odds
+      aren't great, the prize is so big it has to be worth it. I've bought ten.
+    standard_form:
+    - 'P1: A ticket costs £20 and the prize is worth £500,000.'
+    - 'P2 (unstated): A big enough prize makes any ticket worth buying.'
+    - 'C: Buying tickets is a good deal.'
+    map: P1 + P2 -> C
+    why: The buyer weighs the prize but not the number of tickets sold; if the organiser sells far more than
+      25,000 tickets, the expected value is below the price. Pair with u11-cw-extended-warranty (the seller
+      always expects to profit).
+    use: practice
+    difficulty: 1
+  - id: u11-cw-startup-five-things
+    pattern: conjunction (all must go right)
+    field: economics
+    domain: work and business
+    era: current
+    author: course
+    work: Investor's reply to a founder
+    year: 2026
+    checked: written
+    topic: startup-investing
+    stance: against
+    proposition: She should invest in the start-up on the founder's plan.
+    contested: false
+    quality: good
+    figures:
+    - Illustrative only; the investor says "let's say".
+    passage: >-
+      Your plan needs five things to go right: the app ships on time, the big retailer signs, the costs come in
+      on budget, no rival copies it first, and the rules don't change. Each one looks likely on its own; let's
+      say four chances in five. But all five together? That's about one in three. I like the idea. I don't
+      like a one-in-three plan with no fallback, so come back with a version that survives one thing going
+      wrong.
+    standard_form:
+    - 'P1: The plan requires five things to all go right.'
+    - 'P2: Each is likely on its own (say 4 in 5).'
+    - 'IC: All five together is much less likely (about 1 in 3).'
+    - 'C: Don''t invest unless the plan can survive a failure.'
+    map: P1 + P2 -> IC; IC -> C
+    why: The conjunction point made without formulas; the arithmetic (0.8 to the fifth, about a third) can
+      be shown with a tree of 100 cases on a slide. Assumes the five are independent, which is worth asking.
+    use: practice
+    difficulty: 3
+  - id: u11-cw-tight-connection
+    pattern: decision under uncertainty
+    field: other
+    domain: transport
+    era: current
+    author: course
+    work: Traveller thinking aloud on a booking site's forum
+    year: 2026
+    checked: written
+    topic: flight-connections
+    stance: against
+    proposition: He should book the cheaper ticket with a 45-minute connection.
+    contested: false
+    quality: good
+    passage: >-
+      The cheap ticket saves me £80, but it only gives me 45 minutes to change planes. Most days that's
+      probably fine. But I'm going to my brother's wedding, and the next flight is the following morning,
+      which means missing it. If this were a weekend away I'd take the gamble. For this trip, a missed
+      connection costs far more than £80, so I'm paying for the longer stopover.
+    standard_form:
+    - 'P1: The cheap ticket probably works out, but carries a real chance of a missed connection.'
+    - 'P2: For this trip, missing the connection means missing the wedding.'
+    - 'P3: The saving is only £80.'
+    - 'C: Book the longer stopover for this trip.'
+    map: P1 + P2 + P3 -> C
+    why: The same odds lead to different choices for different stakes, which the speaker says outright ("If
+      this were a weekend away…"). A clean, everyday decision under uncertainty.
+    use: practice
+    difficulty: 1
+  - id: u11-cw-card-fraud-alert
+    pattern: base rate / conditional chance
+    field: economics
+    domain: economics and personal finance
+    era: current
+    author: course
+    work: Bank customer's post on a consumer forum
+    year: 2026
+    checked: written
+    topic: bank-fraud-alerts
+    stance: neutral
+    contested: false
+    quality: flawed
+    figures:
+    - The 98% is the customer's hearsay inside the passage, not a claim about any bank.
+    passage: >-
+      My bank blocked my card at the airport for "suspicious activity". Their fraud system is supposedly 98%
+      accurate, so there was a 98% chance it was real fraud and they were right to block it. Except it wasn't
+      fraud. It was me buying a coffee.
+    standard_form:
+    - 'P1: The fraud system is described as 98% accurate.'
+    - 'C (the customer''s first thought): An alert means a 98% chance of fraud.'
+    map: >-
+      P1 -> C (invalid: confuses the chance of an alert given fraud with the chance of fraud given an alert)
+    why: The customer's first reasoning confuses "accurate" with "most alerts are right"; real fraud is rare
+      among all card uses, so most alerts are false. The figure is the customer's own hearsay, not a claim
+      about any bank.
+    use: practice
+    difficulty: 2
+  - id: u11-cw-planetary-defence
+    pattern: expected-value argument (low chance, catastrophic stakes)
+    field: science
+    domain: space
+    era: current
+    author: course
+    work: Student's opinion piece in a university paper
+    year: 2026
+    checked: written
+    topic: asteroid-defence
+    stance: for
+    proposition: Governments should fund missions to find and deflect dangerous asteroids.
+    contested: false
+    quality: mixed
+    passage: >-
+      People laugh at asteroid defence as something from a film. But big impacts do happen; there are craters
+      to prove it. The chance in any one lifetime is small, and the cost of tracking and testing deflection is
+      tiny next to a single big impact on a city. We insure houses against much likelier but much smaller
+      disasters. It would be strange not to insure the planet.
+    standard_form:
+    - 'P1: Large impacts happen, though rarely.'
+    - 'P2: The cost of tracking and deflection is small compared with the damage of one impact.'
+    - 'P3: We insure against likelier but smaller disasters.'
+    - 'C: Governments should fund asteroid defence.'
+    map: P1 + P2 -> C; P3 -> C
+    why: A reasonable expected-value case with an analogy to insurance; students can ask the hard question
+      (how small can a chance get before we stop paying?), which links back to Pascal's wager.
+    use: practice
+    difficulty: 2
+  - id: u11-cw-ai-rules-costs
+    pattern: decision under uncertainty (certain cost vs uncertain benefit)
+    field: economics
+    domain: technology and AI
+    era: current
+    author: course
+    work: Software-company founder's letter to a business newspaper
+    year: 2026
+    checked: written
+    topic: ai-regulation
+    stance: against
+    proposition: Governments should pass safety rules for the most powerful AI systems now.
+    contested: true
+    quality: mixed
+    passage: >-
+      The proposed AI rules have a cost we can be sure of: every small firm like mine must pay for audits and
+      lawyers before it ships anything, and the big companies, who can afford that, will face less competition.
+      The benefit is a guess about harms nobody can yet describe. When the cost is certain and the benefit is
+      speculative, the sensible choice is to wait, watch closely, and write rules for the specific harms we
+      actually see.
+    standard_form:
+    - 'P1: The rules impose a certain cost, especially on small firms, and may entrench big ones.'
+    - 'P2: The benefit is uncertain and speculative.'
+    - 'P3 (unstated): A certain cost should not be paid for a speculative benefit.'
+    - 'C: Wait and regulate specific harms as they appear.'
+    map: P1 + P2 + P3 -> C
+    why: >-
+      A serious argument against early rules, the other side of the open letter in u03-fli-dair. P3 is the weak point: it ignores
+      how bad the uncertain harm could be, which is the lesson of the asteroid and earthquake cases.
+    use: practice
+    difficulty: 3
+  - id: u11-cw-full-body-scan
+    pattern: base rate and decision under uncertainty
+    field: medicine
+    domain: health and medicine
+    era: current
+    author: course
+    work: Family doctor's reply to a patient's question
+    year: 2026
+    checked: written
+    topic: private-health-scans
+    stance: against
+    proposition: A healthy person with no symptoms should pay for a private full-body scan.
+    contested: false
+    quality: good
+    length: long
+    words: 175
+    passage: >-
+      You asked whether the full-body scan your gym is advertising is worth it. You have no symptoms, and I
+      understand the appeal: find anything early.
+
+      Here's the problem. Almost everybody's insides have small oddities in them: a harmless cyst, a shadow on
+      a lung from an old infection, a lump that will never grow. A scan of a healthy person will very often
+      find something. A few of those findings will be early cancers that matter. Most will be nothing. But
+      the scan can't tell which is which, so most of the people with a "something" go on to more scans, then
+      perhaps a biopsy, which carries its own small risks, plus weeks of worry.
+
+      Think of a hundred healthy people having the scan. A lot of them get a finding. Of those, only a few
+      have anything that needed treating. The rest have had stress and further tests for nothing.
+
+      If you had symptoms, or a strong family history, it would be a different conversation. For you, I'd
+      spend the money on the gym.
+    standard_form:
+    - 'P1: Healthy people very often have harmless findings on a scan.'
+    - 'P2: Among people with a finding, only a few have something that needed treating.'
+    - 'P3: Each finding leads to more tests, some risk, and worry.'
+    - 'P4: The patient has no symptoms or strong family history.'
+    - 'C: A full-body scan is not worth it for this patient.'
+    map: P1 + P2 -> IC (most findings in healthy people are false alarms); IC + P3 + P4 -> C
+    why: A longer passage that teaches base rates without numbers, by "think of a hundred people", and makes
+      the conclusion depend on the patient's situation (P4).
+    use: activity
+    difficulty: 2
+  - id: u11-cw-cycle-helmet-law
+    pattern: decision under uncertainty (weighing two risks)
+    field: medicine
+    domain: transport
+    era: current
+    author: course
+    work: Cycling-club secretary's letter to a transport minister
+    year: 2026
+    checked: written
+    topic: cycle-helmet-laws
+    stance: against
+    proposition: Wearing a helmet should be compulsory for adult cyclists.
+    contested: true
+    quality: good
+    passage: >-
+      I always wear a helmet, and I'd encourage anyone to. But I'm against making it the law. On any single
+      ordinary ride, the chance of a head injury is tiny, so a helmet changes very little per trip. A law,
+      though, puts some people off cycling altogether, and every rider who goes back to the car loses the much
+      bigger health benefit of regular exercise. Weigh a small gain per ride against a big loss for each
+      person who stops, and the law could leave us less healthy overall.
+    standard_form:
+    - 'P1: The risk of head injury on an ordinary ride is very small, so a helmet saves little per trip.'
+    - 'P2: A helmet law would put some people off cycling.'
+    - 'P3: Each person who stops loses a large health benefit from exercise.'
+    - 'C: A helmet law could do more harm than good, so it should not be passed.'
+    map: P1 + P2 + P3 -> C
+    why: >-
+      Weighs a small, certain gain against a larger possible loss, and separates personal advice ("wear one")
+      from a law; the key premise to test is P2 (how many people would stop?).
+    use: practice
+    difficulty: 2
