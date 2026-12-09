@@ -15,14 +15,8 @@
 .reveal svg .fragment { transition: opacity 0.3s ease; }
 
 /* Deck list */
-body.deck-index { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; background: #f7f6f2; color: #1f2328; margin: 0; }
-.deck-list { max-width: 760px; margin: 0 auto; padding: 2rem 16px; line-height: 1.5; }
-.deck-list ul { list-style: none; padding: 0; display: grid; gap: 1rem; }
-.deck-list li a { display: block; padding: 1rem 1.25rem; background: #fff; border: 1px solid #d5d3cc; border-radius: 10px; color: inherit; text-decoration: none; }
-.deck-list li a:hover { border-color: #1d5fa8; }
-.deck-list h2 { margin: 0 0 0.25rem; font-size: 1.15rem; color: #1d5fa8; }
-.deck-list span, .deck-list .hint { color: #5f6670; font-size: 0.9rem; }
-.deck-list a { color: #1d5fa8; }
+/* (The list itself is styled by src/ui/course-site.css, loaded by the deck-index branch of main.ts.) */
+body.deck-index { background: #fbf6ec; margin: 0; }
 
 /* reveal.js fills its container; give the container the whole window. */
 html, body { margin: 0; }
@@ -67,7 +61,6 @@ html:has(body:not(.deck-index)) { height: 100%; }
 .reveal blockquote { width: 90%; font-size: 0.9em; text-align: left; padding: 0.3em 0.8em; }
 
 /* Deck list: the handout links under each deck. */
-.deck-list .deck-extras { margin: 0.4rem 0 0 0.25rem; font-size: 0.9rem; }
 
 /* ---- Handout (?handout): US Letter, one slide per page with its reading underneath ----
    The slide keeps its 1280x800 layout inside .reveal and is scaled to the 7.5in text width. */

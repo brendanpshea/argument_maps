@@ -1,0 +1,108 @@
+# The course site's single source of truth (see README.md, "The course site").
+#
+# Each unit lists its two lectures and its activity. A lecture's `deck` is the
+# file name in decks/ without .md; an activity is a lesson id from lessons/.
+# Leave `deck` or `activity` out until it is built: the unit shows as "coming".
+# The build stops if a deck or lesson named here does not exist.
+
+site: Argument Maps
+title: Logic and Critical Thinking
+description: >-
+  A course in reasoning built around mapping arguments: finding the argument in
+  what people say or write, drawing its structure as a map, and judging whether
+  the reasons support the conclusion. Each of the twelve units has two lectures
+  and an activity you do in the browser. It assumes no background in logic or
+  mathematics.
+
+units:
+  - number: 1
+    title: Arguments and explanations
+    summary: How to tell an argument from an explanation, put it in standard form, and draw its first map.
+    lectures:
+      - title: "What is an argument?"
+        deck: 01a-what-is-an-argument
+      - title: "Arguments and explanations"
+        deck: 01b-arguments-and-explanations
+    activity: u01-arguments-and-explanations
+
+  - number: 2
+    title: Structure
+    summary: Reasons that work alone, together or in chains, and the unstated premises an argument depends on.
+    lectures:
+      - title: "Reasons that work alone, together, and in chains"
+      - title: "Unstated premises"
+
+  - number: 3
+    title: Objections and replies
+    summary: Where an objection lands, how to answer it, and when a debate can count as settled.
+    lectures:
+      - title: "Objecting to a premise or to the step"
+      - title: "Replies, and when a debate is settled"
+
+  - number: 4
+    title: Guarantee and likelihood
+    summary: The difference between conclusions that must follow and ones that only probably follow.
+    lectures:
+      - title: "Deductive and inductive"
+      - title: "Validity by counterexample"
+
+  - number: 5
+    title: If, only if, either-or
+    summary: Conditionals, necessary and sufficient conditions, and the dilemmas real and false that they build.
+    lectures:
+      - title: "Conditionals; necessary and sufficient"
+      - title: "Dilemmas and false dilemmas"
+
+  - number: 6
+    title: Generalizing
+    summary: When a sample tells you about a whole population, and when a poll or an anecdote does not.
+    lectures:
+      - title: "From sample to population"
+      - title: "Polls, anecdotes and hasty generalization"
+
+  - number: 7
+    title: Whom to trust
+    summary: Weighing experts, witnesses and consensus, and telling a fair challenge from an attack on the person.
+    lectures:
+      - title: "Authority and testimony"
+      - title: "Consensus; attacking the person"
+
+  - number: 8
+    title: Analogy
+    summary: How an argument from likeness works and how to test whether the cases are alike in the ways that matter.
+    lectures:
+      - title: "How arguments from analogy work"
+      - title: "Testing an analogy"
+
+  - number: 9
+    title: Cause
+    summary: Why correlation is not yet cause, and how confounders and experiments sort one from the other.
+    lectures:
+      - title: "Correlation and cause"
+      - title: "Confounders and experiments"
+
+  - number: 10
+    title: The best explanation
+    summary: Comparing rival explanations and testing a hypothesis by what it leads you to expect.
+    lectures:
+      - title: "Rival explanations"
+      - title: "Testing a hypothesis"
+
+  - number: 11
+    title: Chance and choice
+    summary: Thinking about risk in frequencies and making decisions when the outcome is uncertain.
+    lectures:
+      - title: "Thinking in frequencies"
+      - title: "Decisions under uncertainty"
+
+  - number: 12
+    title: Moral arguments
+    summary: How facts, values and principles combine in moral arguments, ending with one long argument mapped start to finish.
+    lectures:
+      - title: "Facts, values and principles"
+      - title: "Capstone: one long argument, start to finish"
+
+# Demonstrations of the mapping tool, not part of the course sequence.
+samples:
+  lessons: [butler, zoos, survey, drug-testing, social-media-ban, autumn-leaves]
+  decks: [arguments-and-explanations]

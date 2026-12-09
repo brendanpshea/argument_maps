@@ -71,6 +71,22 @@ and pick up where they left off (work is saved in the browser).
 - Checked with axe-core (WCAG 2.2 AA) on the lesson list, every step type,
   outline mode, highlight mode, and the slides.
 
+## The course site
+
+The home page (`index.html`) is the course: its title, description and twelve
+units, each with two lectures (slides, handout page, handout PDF) and an
+activity. `#/samples` lists the older sample lessons and decks, and
+`slides.html` with no deck lists the decks the same way. All three are built
+from one file, [`course/course.yaml`](course/course.yaml), checked at build
+time (`scripts/courseManifestPlugin.ts`, schema in `src/course/schema.ts`): the
+build stops if it names a deck or lesson that does not exist.
+
+To add a unit, write its decks and activity, then in `course/course.yaml` add
+`deck: <file name without .md>` to each of the unit's lectures and
+`activity: <lesson id>` to the unit. A unit shows as "coming" until it has its
+activity and both decks. Lesson routes (`#/lesson/<id>`, `?author`) and deck
+addresses are unchanged.
+
 ## Slide decks for teaching
 
 `slides.html` presents reveal.js slide decks written in Markdown, with
