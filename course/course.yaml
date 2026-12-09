@@ -31,6 +31,7 @@ units:
     lectures:
       - title: "Reasons that work alone, together, and in chains"
       - title: "Unstated premises"
+        deck: 02b-unstated-premises
     activity: u02-structure
 
   - number: 3
