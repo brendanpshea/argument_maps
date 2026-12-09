@@ -60,7 +60,7 @@ By the end of this lecture you can:
 
 1. **Tell** an argument from things that are not arguments.
 2. **Find** the conclusion and the premises of an argument.
-3. **Rewrite** an argument in standard form.
+3. **Restate** an argument fairly, in standard form.
 4. **Draw** a simple argument map.
 5. **Ask** the two questions that judge any argument.
 
@@ -508,6 +508,60 @@ Note: This shape (either A or B; if A then C; if B then C; so C) is called a dil
 
 ---
 
+## Restating fairly: the principle of charity
+
+<!-- outcome: 3 teach -->
+
+> **Principle of charity:** when you restate or fill in someone's argument, choose the reading that makes it as strong and sensible as the text allows, in words the author would accept.
+
+Knock down a weak version and you have learned nothing about whether the conclusion is true.
+
+Reading:
+Writing someone's argument in standard form means putting it in your own words, and that is the first place you can change it without noticing. You can drop a "probably", turn "some" into "all", or swap a neutral word for a loaded one. The result is easier to attack, and it is no longer their argument.
+
+"Charity" here does not mean being nice. It is a rule for finding out. If you refute a weak version of an argument, the real one is untouched, and you still don't know whether its conclusion is true. So restate the strongest version the text allows. Charity is not the same as fixing a bad argument for its author; lecture 2B says where the line is.
+
+The philosopher Daniel Dennett passes on a rule he credits to the game theorist Anatol Rapoport: before you criticise someone's view, first restate it so clearly and fairly that they would wish they had put it that way themselves [@dennett-2013].
+
+Note: Students hear "charity" as "kindness"; head that off. The Dennett rule is paraphrased, not quoted: the book was not checked here, so do not put it in quotation marks. Charity returns in every unit: 1B uses it to sort arguments from explanations, 2A to choose a map, 2B to choose unstated premises.
+
+---
+
+## Worked example: two restatements
+
+<!-- outcome: 3 model -->
+
+```passage
+[p: Chatbots sometimes invent sources that do not exist.] {So} [c: you should not cite anything a chatbot gives you without checking it.]
+```
+
+<div class="standard-pair">
+
+```standard
+Chatbots make up their sources.
+So, you should never use a chatbot.
+```
+
+```standard
+Chatbots sometimes invent sources that do not exist.
+So, you should check any source a chatbot gives you before you cite it.
+```
+
+</div>
+
+The left version drops "sometimes" and turns "check first" into "never use": easy to knock down, and not the author's argument.
+
+Reading:
+Here is the chatbot argument from earlier, restated twice. The version on the left is careless. It drops the qualifier "sometimes", so the premise now says chatbots always make things up, which is false. And it turns the conclusion from "check before you cite" into "never use a chatbot", which the author never said. Anyone can refute that version, and refuting it shows nothing about the real argument.
+
+The version on the right is charitable. It keeps "sometimes", and it states the conclusion in words the author would accept. If you want to disagree, this is the version you have to answer.
+
+Read each back to the author in your head and ask: would they say, "Yes, that's my argument"? That is step 7 with charity added.
+
+Note: Click once for the marks. Ask which version a critic would rather attack, and why that is a reason to use the other. The passage is the course-written one from the indicator-word slide.
+
+---
+
 ## Try it: standard form
 
 <!-- outcome: 3 practice -->
@@ -613,30 +667,9 @@ The same steps on the voting argument give a different picture. Cover "you must 
 
 Premises like these are joined before the arrow, so that a single arrow runs from the pair to the conclusion. One shared arrow means one reason, made of two parts. If either part is false, the whole reason fails. Unit 2 is about this difference; for now you only need to be able to draw it.
 
-Note: Three clicks. In the activity, students join premises by dragging one onto another.
+To check any map, read each arrow aloud as "…, so …". "Elizabeth voted in the last election and you must be 18 to vote, so Elizabeth is at least 18" works. Read it with only one of the premises and it does not, which is how you know they belong on one arrow. If an arrow sounds wrong read aloud, the arrow is wrong.
 
----
-
-## Reading a map
-
-<!-- outcome: 4 teach -->
-
-| On the map | What it means |
-|---|---|
-| Box at the top | The conclusion |
-| Other boxes | Premises, one claim each |
-| Arrow | "is a reason for" |
-| Two arrows into one box | Two separate reasons. Lose one and the other still stands. |
-| Premises joined into one arrow | One reason in several parts. Lose a part and the reason fails. |
-
-**Check your map** by reading each arrow aloud as "…, so …". If it sounds wrong, the arrow is wrong.
-
-Reading:
-This table is your reference for reading and drawing maps in this unit. The last two rows are what a map adds to standard form.
-
-To check a map, read each arrow aloud. For the flu shot: "The flu shot cuts your risk of getting sick, so you should get the flu shot." That works, and so does the other arrow read the same way. For the voting argument: "Elizabeth voted in the last election and you must be 18 to vote, so Elizabeth is at least 18." That works. Try reading it with only one of the premises and it does not, which is how you know they belong on one arrow.
-
-Note: Reference.
+Note: Three clicks. In the activity, students join premises by dragging one onto another. Say the read-aloud check aloud with one premise covered.
 
 ---
 
@@ -851,7 +884,7 @@ Note: Ten minutes, or set as the reading. Our translation compresses a long pass
 
 - **Argument:** premises offered as reasons for a conclusion. No reason, no argument.
 - **Find the conclusion first:** what am I being asked to believe or do?
-- **Standard form:** numbered premises, a line, the conclusion.
+- **Standard form:** premises, a line, the conclusion, restated by the **principle of charity**: the strongest fair reading.
 - **A map** shows whether premises work separately or together.
 - **Two questions:** are the premises true, and do they support the conclusion?
 
@@ -876,6 +909,7 @@ Note: One minute.
 | **Premise** | A reason given for the conclusion. |
 | **Indicator word** | A word that often marks a premise (*because*, *since*, *for*) or a conclusion (*so*, *therefore*). |
 | **Standard form** | An argument written as numbered premises, a line, and the conclusion. |
+| **Principle of charity** | When you restate or fill in an argument, choose the reading that makes it as strong and sensible as the text allows, in words the author would accept. |
 | **Argument map** | A diagram of an argument: a box for each claim, an arrow from each reason to what it supports. |
 | **Cover test** | Cover the other premises. A premise that is still a reason gets its own arrow; premises that need each other share one. |
 | **The two questions** | Are the premises true? If they were, would they support the conclusion? |
@@ -899,11 +933,13 @@ Q: Find the conclusion: "Since the library is the only free place to study after
 
 Q: Put the argument in the previous question into standard form.
 
-Q: In a map of that argument, do the two premises get separate arrows or share one? Use the cover test.
+Q: "Most teens who use their phones after midnight sleep badly, so phones should probably stay out of bedrooms at night." Which restatement is most charitable? (a) Phones ruin sleep, so teens shouldn't have phones. (b) Most teens who use phones after midnight sleep badly, so it is probably best to keep phones out of bedrooms at night. (c) Some teens sleep badly, so parents should take their phones away.
+
+Q: In a map of the library argument, do the two premises get separate arrows or share one? Use the cover test.
 
 Q: "All birds can fly. Penguins are birds. So penguins can fly." Which of the two questions does this argument fail?
 
 Reading:
-Answers. (1) Not an argument: it is a single "if" claim, with no reason offered for it. (2) The college should keep the library open late; "since" marks the premises. (3) 1. The library is the only free place to study after 6 pm. 2. Half the college's students have nowhere quiet to study at home. So, the college should keep the library open late. (4) Separate arrows is the better answer: each is some reason to open late with the other covered, though they are stronger together. If you argued that they need each other, say why; the cover test sometimes takes judgement. (5) The first. If both premises were true the conclusion would follow, but the first premise is false.
+Answers. (1) Not an argument: it is a single "if" claim, with no reason offered for it. (2) The college should keep the library open late; "since" marks the premises. (3) 1. The library is the only free place to study after 6 pm. 2. Half the college's students have nowhere quiet to study at home. So, the college should keep the library open late. (4) (b). Version (a) drops "most", "after midnight" and "probably", and turns "out of bedrooms at night" into "no phones". Version (c) weakens the premise and puts in a conclusion the speaker never drew. Only (b) is one the speaker would accept as their own. (5) Separate arrows is the better answer: each is some reason to open late with the other covered, though they are stronger together. If you argued that they need each other, say why; the cover test sometimes takes judgement. (6) The first. If both premises were true the conclusion would follow, but the first premise is false.
 
-Note: Five minutes at the end of class, or leave for the reading. One question per outcome, in order.
+Note: Five minutes at the end of class, or leave for the reading. One question per outcome, in order, with two for outcome 3 (standard form, then charity).

@@ -78,6 +78,15 @@ Rules:
 - **Slides are not busy.** A slide is its table, map, passage or quotation plus at most one
   sentence under it; everything else goes in the Reading. The deck check warns when the
   commentary under a visual passes about 26 words, a text-only slide passes 70, or any slide passes 120.
+- **Charity runs through every unit.** The principle of charity (restate or fill in an argument
+  at its strongest and most sensible, as far as the text allows, in words the author would accept)
+  is named in 1A and applied in 1B (argument or explanation), 2A (structure) and 2B (unstated
+  premises). Every later unit applies it to its own kind of argument at least once (in unit 3, for
+  example, objecting to the best version of an argument). Each activity has at least one "which
+  reading is most charitable?" question.
+- **No map without its passage.** In decks and activities, a map or standard form is always shown
+  with, or straight after, the passage it comes from, and anything in it that the passage does not
+  state is marked unstated.
 - **Visual interest:** no more than two text-only slides in a row. Maps,
   flow charts, marked passages, tables, cartoons from the unit's sheet
   (`decks/images/uNN-prompts.md`, heads only for the long dead), and

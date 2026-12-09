@@ -236,6 +236,30 @@ Note: The geologist is Walter Alvarez, with his father Luis; their argument is o
 
 ---
 
+## Worked example: when the context is missing
+
+<!-- outcome: 1 model -->
+
+From a school newsletter:
+
+> Attendance at the Friday after-school clubs has halved since September, because the late bus no longer runs.
+
+| Read as | The writer would be… | Makes sense? |
+|---|---|---|
+| an argument | using a bus timetable to prove a fall the registers already show | No |
+| an explanation | saying why attendance fell | **Yes** |
+
+**Charity:** take the reading that makes best sense of what the author is doing.
+
+Reading:
+Sometimes the doubt test has nothing to go on. You don't know who wrote this, or what the readers already knew. Read as an argument, it has the writer trying to convince you of a fact the club registers already record, using the bus timetable as evidence. That is a strange thing to do. Read as an explanation, it says why the clubs emptied, which is just what a newsletter would want to say.
+
+When a passage could be read either way, use the principle of charity from the last lecture, where it guided how you restate an argument: take the reading that makes the best sense of what the author is doing. Here that is the explanation. If you read it as an argument and then complain that a timetable is poor evidence about attendance, you have criticised something the writer never tried to do.
+
+Note: Written for the course. Ask what the newsletter would have to say for the argument reading to make sense (for example, if a parent had claimed attendance was steady).
+
+---
+
 ## Try it: argument or explanation?
 
 <!-- outcome: 1 practice -->
@@ -399,7 +423,7 @@ An explanation map is drawn with the same boxes and arrows as an argument map. T
 
 The cover test works the same way. Cover the other explaining claims and ask whether this one still accounts for the fact. If it does, it gets its own arrow. If it only explains together with a partner, the two share an arrow.
 
-Note: Put this beside the "Reading a map" table from 1A if you can.
+Note: Put this beside the 1A maps of the flu shot and Elizabeth's vote if you can.
 
 ---
 
@@ -824,10 +848,10 @@ Note: Ten minutes, or set as the reading. The passage is written for the course;
 <!-- outcome: none -->
 
 - An **argument** says a claim is true. An **explanation** says why an accepted fact is so.
-- **Doubt test:** is the main claim treated as doubtful or as known?
+- **Doubt test:** is the main claim treated as doubtful or as known? If unclear, read with **charity**.
 - **Explanandum:** the fact. **Explanans:** what explains it.
 - **Two questions:** is the fact real, and is this the right explanation?
-- Explaining why someone believes a thing does not show the belief is false.
+- Explaining a belief does not show it is false.
 
 Reading:
 If you remember one thing, remember the doubt test. The rest of the list follows from asking what a passage is trying to do.

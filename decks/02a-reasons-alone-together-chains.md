@@ -402,6 +402,55 @@ Note: If a student drew one shared arrow for Mill, ask them to cover P2 and read
 
 ---
 
+## Worked example: when the text could go either way
+
+<!-- outcome: 2 model -->
+
+<!-- .slide: class="compact" -->
+
+```passage
+[c: Silas should not run his horse in Tuesday's race.] [p1: Its leg is still swollen], and [p2: the ground will be hard after a dry week].
+```
+
+<div style="display: flex; gap: 1em; align-items: flex-start;">
+<div style="flex: 1; min-width: 0;">
+
+**Weaker reading:** one shared arrow
+
+```argmap
+C*: Silas should not run his horse on Tuesday
+P1: Its leg is still swollen
+P2: The ground will be hard
+P1 + P2 -> C
+```
+
+</div>
+<div style="flex: 1; min-width: 0;">
+
+**Stronger reading:** two arrows
+
+```argmap
+C*: Silas should not run his horse on Tuesday
+P1: Its leg is still swollen
+P2: The ground will be hard
+P1 -> C
+P2 -> C
+```
+
+</div>
+</div>
+
+If rain softens the ground, the left map loses everything and the right keeps the swollen leg, so charity takes the right.
+
+Reading:
+The word "and" doesn't tell you how these reasons fit. You could read Silas's adviser as meaning that hard ground is a danger only to a horse with a bad leg. Then the two premises share one arrow, as on the left. But now suppose it rains on Monday and the ground is soft. The shared arrow fails, and the argument no longer gives any reason not to race a horse with a swollen leg. No one who knows horses would mean that.
+
+The text also allows the reading on the right: a swollen leg is a reason to rest a horse on any ground, and hard ground is some risk to any horse. On that reading, rain removes one arrow and leaves the other. This is where the principle of charity from unit 1 comes in. When the text does not settle the structure, choose the reading that makes the argument as strong as the text allows. Here that is two arrows.
+
+Note: Written for the course; Silas Brown is the Mapleton trainer in "Silver Blaze". The cover test on P2 is a judgement call, which is the point: charity breaks the tie.
+
+---
+
 ## Reasons that have reasons
 
 <!-- outcome: 3 teach -->
@@ -884,10 +933,10 @@ Note: If students drew A and B on one shared arrow, ask: with the dog covered, i
 
 <!-- outcome: none -->
 
-- **Cover test:** still a reason alone? Its own arrow. If not, a shared arrow.
+- **Cover test:** a reason alone gets its own arrow; otherwise, a shared arrow.
 - A failed **separate** reason leaves the others standing. A failed **shared** premise takes the whole arrow.
-- An **intermediate conclusion** is argued for, then used as a premise. That makes a **chain**.
-- A chain is only as strong as its weakest link.
+- An **intermediate conclusion** is argued for, then used as a premise: a **chain**, as strong as its weakest link.
+- Shape unclear? **Charity:** map the stronger reading.
 - Map long arguments **from the top down**, level by level.
 
 Reading:
@@ -912,6 +961,7 @@ Note: One minute.
 | **Intermediate conclusion** | A claim supported by some premises that is itself a premise for another claim. |
 | **Basic premise** | A premise offered with no reason given for it. |
 | **Chain of reasoning** | An argument in steps, each step's conclusion a premise of the next. |
+| **Principle of charity** | When you restate or fill in an argument, choose the reading that makes it as strong and sensible as the text allows, in words the author would accept. |
 
 Reading:
 This is your glossary for the lecture. If you can explain each term and draw a small map that shows it, you have what you need for the unit activity.
