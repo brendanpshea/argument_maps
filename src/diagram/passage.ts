@@ -5,7 +5,8 @@ import { inline } from './text';
  * indicator words marked, optionally switched on one click at a time (see decks/README.md).
  *
  *   [c: …]  conclusion      [p: …] [p1: …]  premise      {…}  indicator word      [x: …]  not part of the argument
- *   add @n after the mark name (`[c@2: …]`) or after the closing brace (`{because}@2`) to switch the mark on at click n.
+ *   add @n after the mark name (`[c@2: …]`) or after the closing brace (`{because}@2`) to switch the mark on at click n;
+ *   without @n the mark switches on at the first click, so the passage is always read plain first.
  */
 
 export type MarkKind = 'conclusion' | 'premise' | 'indicator' | 'aside';
@@ -134,12 +135,14 @@ export function parsePassage(body: string): Passage {
   return { paragraphs, errors };
 }
 
-const fragmentAttrs = (step: number) => (step > 1 ? ` fragment custom mark-on" data-fragment-index="${step}` : '');
+/** Every mark is a fragment, so a passage is first read as plain text; unnumbered marks switch on at the first click. */
+const fragmentAttrs = (step: number) => ` fragment custom mark-on" data-fragment-index="${Math.max(1, step)}`;
 
 /**
  * The passage as one line of HTML (so Markdown passes it through untouched). With `marks: false` it
- * is the same text and typography with no marks. Marks with `@n` are reveal.js fragments that
- * change style rather than appear: the text is always visible.
+ * is the same text and typography with no marks. Marks are reveal.js fragments that change style
+ * rather than appear: the passage is shown plain first, and the marks switch on at click n (click 1
+ * without `@n`).
  */
 export function renderPassage(passage: Passage, { marks = true }: { marks?: boolean } = {}): string {
   const paragraphs = passage.paragraphs.map((parts) => {

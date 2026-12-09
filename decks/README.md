@@ -225,11 +225,28 @@ warning "no outcome tags".
 - more than 2 slides in a row without a visual (an argmap, flow chart, passage, image, `IMAGE:` placeholder, table or block quote on the slide itself, not in its `Reading:`); `outcome: none` slides are skipped, neither counted nor breaking the run;
 - more than 40 slides (the generated References slides are not counted).
 
+## Standard form
+
+Write every argument in standard form as a `standard` block, so they all look
+the same: numbered premises, a rule, then the numbered conclusion beginning "So,".
+One premise per line; the last line is the conclusion.
+
+````markdown
+```standard
+We watch cable about once a month.
+Cable costs more than all our streaming services put together.
+So, we should stop paying for cable.
+```
+````
+
+To set two side by side, wrap them in `<div class="standard-pair">` … `</div>`
+with a blank line after the opening tag and before the closing one.
+
 ## Marked-up passages
 
 A `passage` block shows a passage with its conclusion, premises and indicator
-words marked, so students learn to find them. Marks can switch on one click at a
-time.
+words marked, so students learn to find them. The passage is always shown as
+plain text first; the marks switch on at the first click, or one click at a time.
 
 ````markdown
 ```passage
@@ -246,7 +263,7 @@ A second paragraph, with **bold** and *italics* if you need them.
 | `{…}` | an indicator word: a small rounded outline box |
 | `[x: …]` | not part of the argument: faded, tag ASIDE |
 | anything else | plain text. A `[` that is not followed by a mark name and a colon is plain text too. |
-| `[c@2: …]`, `{because}@2` | the mark switches on at click 2 (the same numbers as `@2` in diagrams, so a passage and a map can be revealed together). The **text is always visible**; only the colour, underline and tag change. Without `@n` the mark is on from the start. |
+| `[c@2: …]`, `{because}@2` | the mark switches on at click 2 (the same numbers as `@2` in diagrams, so a passage and a map can be revealed together). The **text is always visible**; only the colour, underline and tag change. Without `@n` the mark switches on at the first click, so students always read the passage plain before they see its structure. |
 
 The colours are the diagram palette (amber conclusion, green support), so the
 passage and the map beside it agree. Nothing depends on colour alone: the tag,

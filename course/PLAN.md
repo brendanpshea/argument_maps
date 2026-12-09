@@ -62,6 +62,13 @@ Rules:
   the references slide. Quotations are real and checked, and the teacher
   note says against what. Translations of Plato and other ancient texts are
   our own, in plain modern English, with the standard passage numbers.
+- **One look for each thing.** Standard form is always a `standard` block; a passage to be
+  analysed is always a `passage` block, read as plain text first with its structure on a click.
+  Don't hand-format either. A worked example shows the passage and the result, not a commentary
+  on the slide: the commentary goes in the Reading.
+- **Names in made-up examples** come from that lecture's own sources and examples (1A: Austen,
+  Plato, Conan Doyle; 1B: Dickens), never from a stock list of generic names, and each lecture
+  uses an even mix of men's and women's names.
 - **Visual interest:** no more than two text-only slides in a row. Maps,
   flow charts, marked passages, tables, cartoons from the unit's sheet
   (`decks/images/uNN-prompts.md`, heads only for the long dead), and

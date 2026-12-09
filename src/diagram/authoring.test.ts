@@ -214,13 +214,12 @@ describe('passages', () => {
     expect(paragraphs[1].map((p) => ('kind' in p ? p.label : 'text'))).toEqual(['text', 'premise', 'text']);
   });
 
-  it('renders one line of HTML with real tag text, inline Markdown and the marks on from the start', () => {
+  it('renders one line of HTML with real tag text, inline Markdown and the marks switching on at the first click', () => {
     const md = build(passageDeck('[c: **Bold** claim], {because} [p1: reason].')).markdown;
     const html = md.split('\n').find((l) => l.includes('class="passage'))!;
-    expect(html).toContain('<span class="mark mark-c"><span class="mark-tag">conclusion<span class="visually-hidden">: </span> </span><strong>Bold</strong> claim</span>');
+    expect(html).toContain('<span class="mark mark-c fragment custom mark-on" data-fragment-index="1"><span class="mark-tag">conclusion<span class="visually-hidden">: </span> </span><strong>Bold</strong> claim</span>');
     expect(html).toContain('<span class="mark-tag">P1<span class="visually-hidden">: </span> </span>reason');
-    expect(html).toContain('<span class="mark mark-i"><span class="mark-tag visually-hidden">indicator: </span>because</span>');
-    expect(html).not.toContain('fragment');
+    expect(html).toContain('<span class="mark mark-i fragment custom mark-on" data-fragment-index="1"><span class="mark-tag visually-hidden">indicator: </span>because</span>');
   });
 
   it('turns @n into fragments that restyle rather than reveal, sharing an index across marks', () => {
@@ -228,7 +227,7 @@ describe('passages', () => {
     expect(html).toContain('class="mark mark-c fragment custom mark-on" data-fragment-index="2"');
     expect(html).toContain('class="mark mark-i fragment custom mark-on" data-fragment-index="2"');
     expect(html).toContain('class="mark mark-p fragment custom mark-on" data-fragment-index="3"');
-    expect(html).toContain('<span class="mark mark-p"><span class="mark-tag">P2');
+    expect(html).toContain('<span class="mark mark-p fragment custom mark-on" data-fragment-index="1"><span class="mark-tag">P2');
   });
 
   it('shows the same text with no marks for marks=off', () => {

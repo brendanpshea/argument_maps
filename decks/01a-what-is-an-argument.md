@@ -419,16 +419,15 @@ Note: The Collins passage is checked against the Project Gutenberg text; the two
 
 <!-- outcome: 3 teach -->
 
-**Standard form** is an argument written as a numbered list: the premises, a line, then the conclusion.
+**Standard form** is an argument written as a numbered list: the premises, a line, then the conclusion, beginning "So,".
 
 > You should get the flu shot. It cuts your risk of getting sick, and it protects people around you who can't be vaccinated.
 
-1. The flu shot cuts your risk of getting sick.
-2. The flu shot protects people around you who can't be vaccinated.
-
-<hr>
-
-3. So, you should get the flu shot.
+```standard
+The flu shot cuts your risk of getting sick.
+The flu shot protects people around you who can't be vaccinated.
+So, you should get the flu shot.
+```
 
 **Why bother?** It strips away everything that is not the argument, and it makes you commit to what each premise says.
 
@@ -468,19 +467,14 @@ Note: Reference in class: go straight to the worked examples and point back at t
 
 > Honestly, why are we still paying for cable? We watch it maybe once a month, and it costs more than all our streaming put together. My brother cancelled his years ago.
 
-1. We watch cable about once a month.
-2. Cable costs more than all our streaming services put together.
-
-<hr>
-
-3. So, we should stop paying for cable.
-
-- **Steps 1 and 4:** the conclusion was hiding in a question.
-- **Step 3:** "it" became "cable", twice.
-- **Step 6:** "Honestly" and the brother were left out.
+```standard
+We watch cable about once a month.
+Cable costs more than all our streaming services put together.
+So, we should stop paying for cable.
+```
 
 Reading:
-Watch each step at work. The conclusion was hiding in a question ("why are we still paying for cable?"), so steps 1 and 4 turn it into a statement and put it last. Step 3 replaces "it" with "cable" in both premises. Step 6 leaves out "Honestly" and the brother: his cancelling is an aside, because the speaker does not offer it as a reason.
+The conclusion was hiding in a question ("why are we still paying for cable?"), so steps 1 and 4 turn it into a statement and put it last. Step 3 replaces "it" with "cable" in both premises. Step 6 leaves out "Honestly" and the brother: his cancelling is an aside, because the speaker does not offer it as a reason.
 
 Could the brother be a reason? Possibly: "other people manage without it". That is a judgement about what the speaker intends, and standard form makes you decide. Read it back: we watch cable about once a month, and it costs more than all our streaming, so we should stop paying for it.
 
@@ -502,13 +496,12 @@ Socrates is accused of corrupting the young. He replies:
 
 <p class="credit">[@plato-apology, 25c–26a, our translation, shortened]</p>
 
-1. Either Socrates does not corrupt the young, or he corrupts them without meaning to.
-2. If Socrates does not corrupt the young, he should not be punished.
-3. If Socrates corrupts the young without meaning to, he should be taught, not punished.
-
-<hr>
-
-4. So, Socrates should not be punished.
+```standard
+Either Socrates does not corrupt the young, or he corrupts them without meaning to.
+If Socrates does not corrupt the young, he should not be punished.
+If Socrates corrupts the young without meaning to, he should be taught, not punished.
+So, Socrates should not be punished.
+```
 
 Reading:
 A second example, with an indicator word and "if… then" sentences. "So" marks the conclusion. ("Either" and "if" are not indicator words: they are part of what the premises say.) Each of the three sentences before it is one premise, and each stays whole: an "either… or" sentence is one claim, and so is an "if… then" sentence (step 5).
@@ -532,10 +525,11 @@ Write your version before reading on.
 
 One good answer:
 
-1. Students need their phones to reach their parents in an emergency.
-2. Some students rely on their phones to manage medical conditions such as diabetes.
-
+```standard
+Students need their phones to reach their parents in an emergency.
+Some students rely on their phones to manage medical conditions such as diabetes.
 So, schools should not ban phones for the whole school day.
+```
 
 Step 4 turned the question into premise 1. Step 3 made the conclusion stand alone: "goes too far" became a full statement of what should not be done. Step 6 left out "And honestly" and, arguably, the last sentence. If you kept the last sentence as a third premise ("students at one school had phones and turned out fine"), that is defensible, and now that it is written out you can see how little it shows.
 
@@ -547,24 +541,28 @@ Note: Reference if short of time. Accept two or three premises; ask what the thi
 
 <!-- outcome: 4 teach -->
 
-Standard form **lists** the premises. It does not show how they **work**.
+<div class="standard-pair">
 
-1. The flu shot cuts your risk of getting sick.
-2. The flu shot protects people around you.
-
+```standard
+The flu shot cuts your risk of getting sick.
+The flu shot protects people around you.
 So, you should get the flu shot.
+```
 
-1. Maya voted in the last election.
-2. You must be 18 to vote.
+```standard
+Elizabeth voted in the last election.
+You must be 18 to vote.
+So, Elizabeth is at least 18.
+```
 
-So, Maya is at least 18.
+</div>
 
-Cross out premise 2 in each. The first argument still stands on one leg. The second collapses.
+Cross out premise 2 in each. The first argument still stands. The second collapses.
 
 **An argument map shows that difference.**
 
 Reading:
-Standard form has a blind spot. These two arguments look the same on the page: two premises and a conclusion. They are built differently. In the flu-shot argument each premise is a reason by itself, so losing one weakens the argument and does not destroy it. In the voting argument neither premise is a reason without the other: that Maya voted tells you nothing about her age unless you also know the voting age.
+Standard form has a blind spot. These two arguments look the same on the page: two premises and a conclusion. They are built differently. In the flu-shot argument each premise is a reason by itself, so losing one weakens the argument and does not destroy it. In the voting argument neither premise is a reason without the other: that Elizabeth voted tells you nothing about her age unless you also know the voting age.
 
 That difference matters when you come to judge an argument, because it tells you what happens if a premise turns out to be false. An argument map shows it at a glance. Later in the course, maps also show exactly where an objection lands and where a premise has been left unstated.
 
@@ -603,8 +601,8 @@ Note: Three clicks. Draw it on the board in the same order.
 <!-- outcome: 4 model -->
 
 ```argmap
-C*: Maya is at least 18
-P1: Maya voted in the last election   @2
+C*: Elizabeth is at least 18
+P1: Elizabeth voted in the last election   @2
 P2: You must be 18 to vote   @3
 P1 + P2 -> C  @4
 ```
@@ -612,10 +610,10 @@ P1 + P2 -> C  @4
 <p><strong>1.</strong> Conclusion at the top.</p>
 <p class="fragment" data-fragment-index="2"><strong>2.</strong> First reason in its own box.</p>
 <p class="fragment" data-fragment-index="3"><strong>3.</strong> Second reason in its own box.</p>
-<p class="fragment" data-fragment-index="4"><strong>4.</strong> <strong>Cover test:</strong> cover P2. Is "Maya voted" still a reason to think she is 18? No. The two only work as a team, so they <strong>share one arrow</strong>.</p>
+<p class="fragment" data-fragment-index="4"><strong>4.</strong> <strong>Cover test:</strong> cover P2. Is "Elizabeth voted" still a reason to think she is 18? No. The two only work as a team, so they <strong>share one arrow</strong>.</p>
 
 Reading:
-The same steps on the voting argument give a different picture. Cover "you must be 18 to vote" and ask whether "Maya voted" is still a reason to think she is at least 18. It is not: without the rule, her voting tells you nothing about her age. Cover the other premise and the same thing happens. Neither is a reason without the other.
+The same steps on the voting argument give a different picture. Cover "you must be 18 to vote" and ask whether "Elizabeth voted" is still a reason to think she is at least 18. It is not: without the rule, her voting tells you nothing about her age. Cover the other premise and the same thing happens. Neither is a reason without the other.
 
 Premises like these are joined before the arrow, so that a single arrow runs from the pair to the conclusion. One shared arrow means one reason, made of two parts. If either part is false, the whole reason fails. Unit 2 is about this difference; for now you only need to be able to draw it.
 
@@ -640,7 +638,7 @@ Note: Three clicks. In the activity, students join premises by dragging one onto
 Reading:
 This table is your reference for reading and drawing maps in this unit. The last two rows are what a map adds to standard form.
 
-To check a map, read each arrow aloud. For the flu shot: "The flu shot cuts your risk of getting sick, so you should get the flu shot." That works, and so does the other arrow read the same way. For the voting argument: "Maya voted in the last election and you must be 18 to vote, so Maya is at least 18." That works. Try reading it with only one of the premises and it does not, which is how you know they belong on one arrow.
+To check a map, read each arrow aloud. For the flu shot: "The flu shot cuts your risk of getting sick, so you should get the flu shot." That works, and so does the other arrow read the same way. For the voting argument: "Elizabeth voted in the last election and you must be 18 to vote, so Elizabeth is at least 18." That works. Try reading it with only one of the premises and it does not, which is how you know they belong on one arrow.
 
 Note: Reference.
 
@@ -841,12 +839,13 @@ This one uses every skill from the lecture. Work through all four tasks before r
 
 Conclusion: Socrates must not escape ("so" marks it). Standard form:
 
-1. One must never do wrong.
-2. Breaking a fair agreement is doing wrong.
-3. By living his whole life in Athens when he was free to leave, Socrates agreed to obey its laws.
-4. If Socrates escapes, he breaks that agreement.
-
+```standard
+One must never do wrong.
+Breaking a fair agreement is doing wrong.
+By living his whole life in Athens when he was free to leave, Socrates agreed to obey its laws.
+If Socrates escapes, he breaks that agreement.
 So, Socrates must not escape.
+```
 
 Map: cover any one premise and the others no longer reach the conclusion, so all four share a single arrow. Judging: if all four were true, the conclusion would follow, so the questions to ask are about truth. Most readers challenge premise 3 (does staying in the place you were born count as agreeing to anything?) or add a condition to premise 2 (is the agreement still fair when the city has condemned you unjustly?). He stayed, and drank the poison the law prescribed.
 

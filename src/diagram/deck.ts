@@ -86,6 +86,24 @@ export interface DeckImage {
 
 const FENCE = /^```(argmap|flow)(?![\w-])[ \t]*([^\n]*)\n([\s\S]*?)^```[ \t]*$/gm;
 
+const STANDARD_FENCE = /^```standard(?![\w-])[ \t]*\n([\s\S]*?)^```[ \t]*$/gm;
+
+/**
+ * A ```standard block: one premise per line, the conclusion on the last line. Every argument in
+ * standard form is drawn the same way: numbered premises, a rule, then the numbered conclusion
+ * beginning "So,". Leading numbers and a leading "So," in the source are optional.
+ */
+export function renderStandardForm(body: string): string {
+  const lines = body
+    .split('\n')
+    .map((l) => l.trim().replace(/^\d+[.)]\s+/, ''))
+    .filter(Boolean);
+  if (lines.length < 2) return '<div class="argmap-error"><strong>A standard block needs at least one premise and a conclusion.</strong></div>';
+  const conclusion = lines.pop()!.replace(/^(so|therefore),?\s+/i, '');
+  const premises = lines.map((l) => `<li>${inline(l)}</li>`).join('');
+  return `<div class="standard-form" role="group" aria-label="Argument in standard form"><ol>${premises}</ol><ol class="standard-conclusion" start="${lines.length + 1}"><li>So, ${inline(conclusion)}</li></ol></div>`;
+}
+
 const PASSAGE_FENCE = /^```passage(?![\w-])[ \t]*([^\n]*)\n([\s\S]*?)^```[ \t]*$/gm;
 
 /** Options after `argmap`, e.g. `lesson=zoos step=2 kind=explanation`. */
@@ -145,7 +163,7 @@ function firstOrderedList(lines: string[]): string[] {
 }
 
 const TABLE_ROW = /^\s*\|.*\|\s*$|^\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)+\|?\s*$/;
-const VISUAL_LINE = /<figure class="argmap|<div class="passage|<img[\s>]|!\[[^\]]*\]\(|^IMAGE:[ \t]|^\s*>/;
+const VISUAL_LINE = /<figure class="argmap|<div class="passage|<div class="standard-form|<img[\s>]|!\[[^\]]*\]\(|^IMAGE:[ \t]|^\s*>/;
 
 /**
  * Renders every ```argmap, ```flow and ```passage block in a deck, and the deck's citations.
@@ -180,8 +198,9 @@ export function buildDeck(
     }
     return `\n${renderPassage(passage, { marks: options.marks !== 'off' })}\n`;
   });
+  const withStandard = withPassages.replace(STANDARD_FENCE, (_, body: string) => `\n${renderStandardForm(body)}\n`);
   const diagrams: DeckDiagram[] = [];
-  const withDiagrams = withPassages.replace(FENCE, (_, type: 'argmap' | 'flow', info: string, body: string) => {
+  const withDiagrams = withStandard.replace(FENCE, (_, type: 'argmap' | 'flow', info: string, body: string) => {
     const index = diagrams.length + 1;
     const options = parseOptions(info);
     let result: { diagram?: Diagram; chart?: FlowChart; errors: string[] };

@@ -81,6 +81,14 @@ html:has(body.handout) { height: auto; overflow: auto; }
 .handout .reading-text ul, .handout .reading-text ol { margin: 0 0 0.7em; padding-left: 1.4em; }
 .handout .handout-page footer { margin-top: auto; padding-top: 0.2in; font: 8.5pt system-ui, sans-serif; color: #5f6670; }
 
+/* ---- Standard form (```standard): the one layout for every argument in standard form ---- */
+.reveal .standard-form { text-align: left; width: fit-content; max-width: 90%; box-sizing: border-box; margin: 0.6em auto; padding: 0.4em 1.2em 0.4em 0.6em; font-size: 0.9em; color: #1f2328; background: #fbf9f4; border-left: 8px solid #b7791f; border-radius: 6px; }
+.reveal .standard-form ol { display: block; margin: 0 0 0 1.4em; }
+.reveal .standard-form li { margin: 0.15em 0; }
+.reveal .standard-form .standard-conclusion { border-top: 3px solid #3d434b; margin-top: 0.35em; padding-top: 0.3em; font-weight: 700; }
+.reveal .standard-pair { display: flex; gap: 1em; justify-content: center; align-items: stretch; }
+.reveal .standard-pair .standard-form { margin: 0.6em 0; max-width: 48%; }
+
 /* ---- Marked-up passages (```passage; see decks/README.md) ----
    A block-quote-like panel. Each mark has a tag (real text, so screen readers read it), an underline
    and a colour from the diagram palette (src/diagram/svg.ts): amber conclusion, green premises.
