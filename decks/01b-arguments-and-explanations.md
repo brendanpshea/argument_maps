@@ -5,7 +5,7 @@ Unit 1: Arguments and explanations
 Reading:
 Last time we learned to spot an argument: reasons offered for a conclusion. Today's lecture is about the thing most often mistaken for an argument, the explanation. The two use the same words and do different jobs.
 
-Note: 75 minutes. Opener 8 · Vienna 14 · The pattern 15 · Arguing for an explanation 12 · Your turn 14 · Counterfeits 9 · Return 3.
+Note: This deck doubles as the textbook chapter, so it is longer than you will show: slides marked "Reference" in their notes can be skipped in class and left for the reading. 75 minutes. Opener 8 · Vienna 14 · The pattern 15 · Arguing for an explanation 12 · Your turn 14 · Counterfeits 9 · Return 3.
 
 ---
 
@@ -23,6 +23,23 @@ Reading:
 Read the two sentences slowly. They contain the same two facts, rain and a wet street, joined by the same word. Before you read on, write a sentence about what Dee is up to and a sentence about what Eli is up to. We come back to your answer at the end.
 
 Note: Two minutes of silent writing. Don't confirm anything. Many students say they are "saying the same thing backwards", which is half right and is the hook for the whole lecture.
+
+---
+
+## What you will be able to do
+
+By the end of this lecture you can:
+
+1. **Tell** an argument from an explanation, using the doubt test.
+2. **Name** the fact being explained (the explanandum) and the claims that explain it.
+3. **Draw** a map of a simple explanation.
+4. **Ask** the two questions that test any explanation: is the fact real, and is there a rival?
+5. **Spot** three counterfeits: explaining what isn't so, the circular explanation, and explaining a belief away.
+
+Reading:
+These five outcomes are what the lecture is for. The unit activity tests the first three, and the "Check yourself" slide near the end has a question for each.
+
+Note: Thirty seconds. Read them out and move on.
 
 ---
 
@@ -279,6 +296,27 @@ Note: Have students read across each row and say which claim is "already known" 
 
 ---
 
+## Sorting a passage: the steps
+
+<!-- .slide: class="compact" -->
+
+1. **Find the pair.** Which two claims are joined by "because", "so" or "since"?
+2. **Pick out the main claim:** the one the passage is about.
+3. **Doubt test.** Does the speaker treat the main claim as something you might doubt, or as something already known?
+4. **Doubtful → argument.** The other claim is a premise. Draw a *supports* arrow.
+5. **Known → explanation.** The other claim says why. Draw an *explains* arrow.
+6. **Neither claim supports or explains the other?** Then it is neither: a report, a description, an opinion.
+
+**Example:** "The match was called off because the pitch was flooded."
+Main claim: the match was called off. Known. So: explanation.
+
+Reading:
+Here is the doubt test set out as a procedure. Work through the example. Step 1: the two claims are "the match was called off" and "the pitch was flooded". Step 2: the passage is about the match being called off. Step 3: the speaker is not trying to convince you it was called off; that is taken as known. Step 5: so the flooding explains it. Now change the sentence to "The match will be called off, because the pitch is flooded." The main claim is about the future, nobody knows it yet, and the same flooding has become a premise.
+
+Note: Run the changed version aloud. The Mia pair two slides on does the same thing.
+
+---
+
 ## Explanations come in kinds
 
 - **Cause:** "The bridge collapsed because a cable snapped."
@@ -297,6 +335,22 @@ Note: Purpose: "to get the credit". Cause: "the registrar put me here", "my alar
 
 ---
 
+## In every subject
+
+| | An argument | An explanation |
+|---|---|---|
+| **Medicine** | "The X-ray shows a shadow on the lung, so we should do a scan." | "You're short of breath because your iron is low." |
+| **Law** | "He was in the room: his fingerprints are on the glass." | "She was acquitted because the search was illegal." |
+| **Economics** | "Rents will rise, since two thousand students are arriving and nothing has been built." | "Bread prices rose because the harvest failed." |
+| **Sport** | "They'll struggle on Saturday; their keeper is injured." | "They lost because their keeper was sent off." |
+
+Reading:
+Every field you will ever study does both jobs. Read across each row and apply the doubt test. In the left column, something is being worked out or recommended: a scan, a presence in the room, a rise in rents, a hard Saturday. In the right column, something that already happened is being accounted for.
+
+Note: Reference. Ask students to add a row from their own major or job.
+
+---
+
 ## Try these
 
 Q: "Mia failed the test because she didn't sleep the night before." Argument or explanation?
@@ -309,6 +363,31 @@ Reading:
 Apply the doubt test to each. In the first, the failed test is a known fact. In the second, the test hasn't happened yet, so the speaker must be giving you reasons to expect a result. In the third, ask whether "the vaccine is safe" is being treated as settled or as something you need convincing of.
 
 Note: Explanation; argument; argument. The Mia pair is useful because it is the same person and the same lack of sleep, used once to explain and once to predict.
+
+---
+
+## Real ones
+
+<!-- .slide: class="compact" -->
+
+> The growth of the power of Athens, and the alarm which this inspired in Lacedaemon, made war inevitable.
+
+<p class="credit">Thucydides, <em>History of the Peloponnesian War</em> 1.23, translated by Richard Crawley (1874)</p>
+
+> We choose to go to the Moon in this decade and do the other things, not because they are easy, but because they are hard.
+
+<p class="credit">John F. Kennedy, Rice University, 12 September 1962</p>
+
+> He has just come from the tropics, for his face is dark.
+
+<p class="credit">Sherlock Holmes, in Arthur Conan Doyle, <em>A Study in Scarlet</em> (1887)</p>
+
+Q: Argument or explanation? For each explanation, say what kind: cause, purpose, function or rule.
+
+Reading:
+Three real sentences. Thucydides, an Athenian general writing about a war he fought in, takes the war as a known fact and says what caused it: a cause explanation. (Lacedaemon is Sparta.) Kennedy takes the decision to go to the Moon as known and gives the reason behind the choice: a purpose explanation. Holmes is doing something different. He does not know where the stranger has been; he works it out from the man's dark face. That is an argument. Turn it round and you get an explanation: "His face is dark because he has just come from the tropics."
+
+Note: Explanation (cause); explanation (purpose); argument. The Holmes reversal is the wet-street opener again. Check the quotations before class. The war Thucydides explains began in 431 BCE; Socrates fought in it.
 
 ---
 
@@ -433,6 +512,22 @@ Reading:
 Do what Semmelweis did. Take one explanation at a time and ask what you would expect to see if it were the real reason. If the rise were only a matter of being more willing to talk about feelings, for example, would you expect hospital admissions to rise as well? You don't need to settle the question. Practise asking it.
 
 Note: No verdict from the front. The skill is generating the check, not knowing the literature. Good students notice that several explanations could each be partly right.
+
+---
+
+## Mapping an explanation: the steps
+
+1. **Find the fact being explained** (the explanandum). Put it in a box at the top.
+2. **Put each claim that says why in its own box** underneath.
+3. **Draw an arrow from each explaining claim to what it explains.** The arrow reads "explains".
+4. **Cover test.** Does this claim explain the fact with the others covered? Give it its own arrow. Does it only explain together with a partner? Join them into one arrow.
+5. **Leave off** background, advice, and anything that doesn't answer "why?".
+6. **Read it back:** "[the fact] because [the explainers]." Does it answer the why-question?
+
+Reading:
+These are the map steps from last lecture with two changes: the top box holds a fact everyone accepts, where an argument map has a conclusion, and the arrows say "explains" where an argument map says "supports". The cover test works the same way. Try the steps on the next slide before you look at the answer.
+
+Note: Put this beside the steps from 1A if you can. Students should see it is the same procedure.
 
 ---
 
@@ -590,6 +685,46 @@ Note: Ask who changed their answer. "The same thing backwards" was nearly right:
 
 Reading:
 If you remember one thing, remember the doubt test. The rest of the list follows from asking what a passage is trying to do.
+
+---
+
+## Review: key terms
+
+| Term | Meaning |
+|---|---|
+| **Explanation** | An account of why an accepted fact is so. |
+| **Explanandum** | The fact being explained. |
+| **Doubt test** | Is the main claim treated as doubtful (argument) or as known (explanation)? |
+| **Evidence** | A fact offered as a reason to believe something you can't observe directly. |
+| **Rival explanation** | A different account of the same fact. |
+| **Circular explanation** | One that repeats the fact in other words. |
+| **Explaining a belief away** | Saying why someone holds a belief, as if that showed the belief is false. Also called the genetic fallacy. |
+
+Reading:
+This is your glossary for the lecture. The first three terms are the ones the unit activity uses. The last four come back later in the course, when we test explanations properly.
+
+Note: Reference.
+
+---
+
+## Check yourself
+
+<!-- .slide: class="compact" -->
+
+Q: Argument or explanation? "The lake froze early this year because November was unusually cold."
+
+Q: Argument or explanation? "November must have been unusually cold, because the lake froze early."
+
+Q: Name the explanandum: "Bees dance when they return to the hive. The dance tells the other bees where the flowers are."
+
+Q: "Why do men never ask for directions?" What should you ask first?
+
+Q: "You only think the exam was unfair because you failed it." What has the speaker shown about the exam?
+
+Reading:
+Answers: (1) Explanation: the early freeze is known and the cold accounts for it. (2) Argument: the same two facts, with the freeze now used as evidence for the cold. (3) "Bees dance when they return to the hive." The second sentence gives the dance's function. (4) Whether it is true. Before you ask why, ask whether. (5) Nothing. The speaker has offered an account of why you believe it, and the exam may still have been unfair.
+
+Note: Five minutes at the end of class, or leave for the reading. The first two are the opener in new clothes.
 
 ---
 

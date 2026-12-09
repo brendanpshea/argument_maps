@@ -39,6 +39,8 @@ into the site and listed at `slides.html`; a deck's address is
   on a line by itself under the slide's heading. `decks/images/` holds the
   prompt sheets and the generated sheets they were cut from
   (`python3 scripts/slice-sheet.py` does the cutting).
+- A slide with a lot of text can be set in smaller type: put
+  `<!-- .slide: class="compact" -->` on a line by itself under its heading.
 
 While presenting: arrow keys move through slides, **F** is full screen,
 **Esc** shows an overview. For a PDF (one page per slide), add

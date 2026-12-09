@@ -2,7 +2,7 @@
 
 Unit 1: Arguments and explanations
 
-Note: 75 minutes. Opener 8 · The trial 8 · The tools 17 · Back to the trial 12 · Why he lost 6 · Your turn 14 · Counterfeits 7 · Return 3. Questions marked Q are for discussion in class and for annotation online.
+Note: 75 minutes. Opener 8 · The trial 8 · The tools 17 · Back to the trial 12 · Why he lost 6 · Your turn 14 · Counterfeits 7 · Return 3. This deck doubles as the textbook chapter, so it is longer than you will show: the slides marked "Reference" in their notes can be skipped in class and left for the reading. Questions marked Q are for discussion in class and for annotation online.
 
 ---
 
@@ -24,6 +24,23 @@ Reading:
 Three people are talking about the same topic, phones in school, and they are not all doing the same thing. Before reading on, decide which of them is giving an argument, and write down your answer with one reason for it. Don't worry about getting it right. We come back to your answer at the end of the lecture.
 
 Note: Give two full minutes of silent writing. Don't confirm an answer yet; we come back to this at the end. Most students pick Ana ("she's arguing") or Cam. That split is the point of the lecture.
+
+---
+
+## What you will be able to do
+
+By the end of this lecture you can:
+
+1. **Tell** an argument from a report, a description, a bare opinion and an "if".
+2. **Find** the conclusion and the premises of a short argument, even when the conclusion is left unstated.
+3. **Write** a short argument in standard form.
+4. **Draw** a simple argument map.
+5. **Explain** why a persuasive speech and a good argument are different things.
+
+Reading:
+These five outcomes are what the lecture is for, and the activity at the end of the unit tests the first four. Come back to this list when you finish: the "Check yourself" slide near the end has one question for each.
+
+Note: Thirty seconds. Read them out and move on; they mean little until the end, when the review slide returns to them.
 
 ---
 
@@ -123,14 +140,14 @@ Note: The method matters more than the biography. He asks for a definition, then
 
 The jury can have him killed. He tells them he is not afraid, and says why:
 
-> To fear death is to think you know something you don't. Nobody knows whether death might turn out to be the best thing that can happen to a person. Yet people fear it as if they were sure it is the worst.
+> For the fear of death is indeed the pretence of wisdom, and not real wisdom, being a pretence of knowing the unknown; and no one knows whether death, which men in their fear apprehend to be the greatest evil, may not be the greatest good.
 
-<p class="credit">Plato, <em>Apology</em> 29a (paraphrased)</p>
+<p class="credit">Plato, <em>Apology</em> 29a, translated by Benjamin Jowett (1871)</p>
 
 Q: Write down exactly what he wants the jury to believe, and exactly what reasons he gives. Then compare with a neighbour. Did you write the same thing?
 
 Reading:
-The jury had the power to put Socrates to death, and he knew it. Here is part of what he said to them, in a loose modern paraphrase of Plato's report. Try the exercise on the slide properly, in writing. Most people find it harder than it looks: you can feel that there is reasoning here, yet it is hard to point to the sentence that states his point, and two readers rarely write down the same reasons. That difficulty is what the next part of the lecture is for.
+The jury had the power to put Socrates to death, and he knew it. Here is part of what he said to them, as reported by his student Plato, in a well-known Victorian translation. "Pretence of wisdom" means claiming to know what you don't; "apprehend" here means "take to be". Try the exercise on the slide properly, in writing. Most people find it harder than it looks: you can feel that there is reasoning here, yet it is hard to point to the sentence that states his point, and two readers rarely write down the same reasons. That difficulty is what the next part of the lecture is for.
 
 Note: Three minutes. Let pairs discover that they disagree, about the conclusion and about how many reasons there are. Do not resolve it. Being stuck here is the motivation for everything up to "Back to the trial".
 
@@ -248,29 +265,107 @@ Q: "Chatbots sometimes make up sources. So you shouldn't trust one for your rese
 Q: "The Lakers will lose tonight. Their two best players are injured." Conclusion? Premises?
 
 Reading:
-Try all three before reading on. In each, find the one claim the speaker wants you to accept, then list the reasons. The first has no signal word at all, and you can still find its conclusion by asking what the speaker wants from you.
+Try all three before reading on. In each, find the one claim the speaker wants you to accept, then list the reasons. Answers: (1) Conclusion: you should get the flu shot. Two premises: it cuts your risk, and it protects others. There is no signal word, and you can still find the conclusion by asking what the speaker wants from you. (2) Conclusion: you shouldn't trust a chatbot for your paper without checking. Premise: chatbots sometimes make up sources. (3) Conclusion: the Lakers will lose tonight. Premise: their two best players are injured.
 
 Note: One minute each, answer in pairs, then call on a pair. The first has two premises and no indicator word. Point that out: you found it anyway, by asking what the speaker wants you to believe.
 
 ---
 
-## Writing it out
+## Real arguments: a detective and a scientist
 
-**Standard form** lists the premises, draws a line, and puts the conclusion last.
+<!-- .slide: class="compact" -->
 
-1. The flu shot cuts your risk of getting sick.
-2. The flu shot protects people around you who can't be vaccinated.
+> He has just come from the tropics, for his face is dark, and that is not the natural tint of his skin, for his wrists are fair.
+
+<p class="credit">Sherlock Holmes, in Arthur Conan Doyle, <em>A Study in Scarlet</em> (1887)</p>
+
+> As many more individuals of each species are born than can possibly survive; and as, consequently, there is a frequently recurring struggle for existence, it follows that any being, if it vary however slightly in any manner profitable to itself … will have a better chance of surviving.
+
+<p class="credit">Charles Darwin, <em>On the Origin of Species</em> (1859), Introduction</p>
+
+Q: In each passage, circle the signal words. What is the conclusion?
+
+Reading:
+Signal words are everywhere in real writing once you look. Holmes uses "for" twice, each time to introduce a reason. His conclusion comes first: the man has just come from the tropics. Darwin uses "as" twice for premises and "it follows that" for his conclusion: a creature with a helpful difference will have a better chance of surviving. Notice that Darwin's sentence is long and old-fashioned, and the signal words still let you find its skeleton.
+
+Note: Holmes: conclusion first, then "for… for…". The second "for" supports the first reason, which makes a chain; chains are unit 2, so just notice it. Darwin: "as… as, consequently… it follows that". Check both quotations against the texts before class.
+
+---
+
+## Real arguments: ethics and politics
+
+<!-- .slide: class="compact" -->
+
+> If I am walking past a shallow pond and see a child drowning in it, I ought to wade in and pull the child out. This will mean getting my clothes muddy, but this is insignificant, while the death of the child would presumably be a very bad thing.
+
+<p class="credit">Peter Singer, "Famine, Affluence, and Morality" (1972)</p>
+
+> If the opinion is right, they are deprived of the opportunity of exchanging error for truth; if wrong, they lose, what is almost as great a benefit, the clearer perception and livelier impression of truth produced by its collision with error.
+
+<p class="credit">John Stuart Mill, <em>On Liberty</em> (1859), on why silencing an opinion harms everyone</p>
+
+Q: Neither passage has a "so" or a "therefore". What is each author's conclusion?
+
+Reading:
+These two have no signal words, so use the question: what am I being asked to believe or do? Singer's conclusion is his first sentence: he ought to wade in and save the child. His reasons are that muddy clothes hardly matter and a child's death matters a great deal. Mill's conclusion is not in the quoted sentence at all; it came just before it: silencing an opinion robs everyone. He gives one reason for the case where the silenced opinion is true and another for the case where it is false.
+
+Note: Reference. In class, do one of the two. Singer's pond comes back in unit 8 (analogy) and unit 12; Mill's two-case structure is a dilemma, unit 5.
+
+---
+
+## Standard form: the steps
+
+**Standard form** is an argument written as a numbered list: premises, a line, then the conclusion.
+
+1. **Find the conclusion.** Write it last, under a line, beginning "So,".
+2. **List each reason** above the line, one per numbered line.
+3. **Make every line a full sentence that stands alone.** Replace "it", "they", "this" with what they refer to.
+4. **Turn questions and commands into statements.**
+5. **Leave out** background, repetition and asides.
+6. **Read it back:** "1, and 2, so 3." Does it say what the speaker meant?
+
+Reading:
+Standard form is the first of our two ways of setting an argument out. Follow the steps in order. Step 3 matters more than it looks: once a line is separated from its neighbours, a word like "it" no longer points at anything. Step 6 is your check. If the read-back sounds like a different argument from the one in the passage, go back to step 1.
+
+Note: Two habits to build from day one: one claim per line, and no pronouns that depend on another line. The next slide runs the steps on an example.
+
+---
+
+## Standard form: a worked example
+
+> Honestly, why are we still paying for cable? We watch it maybe once a month, and it costs more than all our streaming put together. My brother cancelled his years ago.
+
+1. We watch cable about once a month.
+2. Cable costs more than all our streaming services put together.
 
 <hr>
 
-3. So, you should get the flu shot.
+3. So, we should stop paying for cable.
 
-Each line is one complete claim. "It" becomes "the flu shot".
+Q: Which step dealt with the first sentence? What happened to the brother?
 
 Reading:
-Standard form is a tidy way to write an argument down: premises numbered, a line, then the conclusion. Each line should be a complete sentence that makes sense by itself, which is why "it" has been replaced by "the flu shot". Writing arguments this way feels fussy at first, and it catches a lot of confusion.
+Watch each step at work. The conclusion was hiding in a question ("why are we still paying for cable?"), so steps 1 and 4 turn it into a statement and put it last. Step 3 replaces "it" with "cable" in both premises. Step 5 leaves out "Honestly" and the brother: his cancelling is an aside, since the speaker doesn't offer it as a reason. Read back: we watch cable about once a month, and it costs more than all our streaming, so we should stop paying for it.
 
-Note: Two habits to build from day one: one claim per line, and no pronouns that depend on another line. A reader should be able to understand any line by itself.
+Note: Ask whether the brother could be a reason. Someone will say yes ("other people manage without it"). Fair: that is a judgment call about what the speaker intends, and noticing the judgment call is the point.
+
+---
+
+## Drawing a map: the steps
+
+An **argument map** shows the same argument as boxes and arrows.
+
+1. **Conclusion in a box at the top.**
+2. **Each reason in its own box underneath.** One claim per box.
+3. **Draw an arrow from each reason to the claim it supports.** Arrows point at what is being supported.
+4. **Cover test.** Cover the other reasons. Is this one still a reason? Give it its own arrow. Does it only work with a partner? Join the two into one arrow.
+5. **Leave off** anything that is neither the conclusion nor a reason.
+6. **Read each arrow aloud** as "…, so …". If it sounds wrong, the arrow is wrong.
+
+Reading:
+A map starts from the same two jobs as standard form: find the conclusion, list the reasons. What it adds is step 4. Standard form lists the premises without showing how they connect. A map shows whether each premise is a reason by itself or only as part of a team. Use the cover test every time; it settles most questions about where the arrows go.
+
+Note: The next slide maps the flu-shot argument with these steps. Students draw arrows backwards (from conclusion to reason) surprisingly often; step 6 catches it.
 
 ---
 
@@ -284,10 +379,10 @@ P1 -> C
 P2 -> C  @2
 ```
 
-A map shows what standard form hides: **which reasons support which claims.**
+Cover test: each premise is still a reason with the other one covered. So: **two arrows.**
 
 Reading:
-A map shows the same argument as a picture. Each box is a claim and each arrow says "supports". The two premises here have separate arrows because each is a reason by itself: if you took one away, the other would still count for something. Maps come into their own when arguments get longer.
+Here are the steps applied to the flu-shot argument. The conclusion is in the top box. Each premise has its own box, and each arrow says "supports". The two premises here have separate arrows because each is a reason by itself: if you took one away, the other would still count for something. Maps come into their own when arguments get longer.
 
 Note: Click to add the second premise. Each has its own arrow because each is a reason by itself: delete one and the other still counts for something. Next week: premises that only work together.
 
@@ -312,12 +407,14 @@ Note: The conditional is the subtle one: it asserts neither part. It becomes an 
 
 ## Back to the trial
 
+**In plain words:**
+
 > To fear death is to think you know something you don't. Nobody knows whether death might turn out to be the best thing that can happen to a person. Yet people fear it as if they were sure it is the worst.
 
 Q: Now use the tools. What is he trying to get the jury to believe? Is that a sentence in the passage?
 
 Reading:
-Here is the passage you got stuck on. Start with the first tool: ask what he wants the jury to believe. Then try to point to the sentence that says it. You will find you can't. Socrates never states his conclusion; he leaves the jury to draw it. That is one reason the exercise was hard, and it is common in real arguments.
+Here is the passage you got stuck on, put into plain modern English. Putting a passage into your own words is a fair first step with any old or difficult text, as long as you change the wording and leave the reasoning alone. Start with the first tool: ask what he wants the jury to believe. Then try to point to the sentence that says it. You will find you can't. Socrates never states his conclusion; he leaves the jury to draw it. That is one reason the exercise was hard, and it is common in real arguments.
 
 Note: This time they have the question to ask. The conclusion is implied: "We should not fear death" or "Fearing death is a mistake". Name the earlier difficulty: you disagreed because the conclusion was never stated.
 
@@ -489,16 +586,20 @@ Note: They are giving separate reasons for the opposite conclusion; none of the 
 
 ---
 
-## Your turn: a medical decision
+## Your turn: a second argument about death
 
-> You should get a second opinion before the surgery. Surgeons disagree about whether this operation helps people with your condition, and the recovery takes months. A second appointment costs you one afternoon.
+A century after Socrates, another Greek philosopher argued for the same conclusion in a different way:
 
-Q: Map this one. Is the last sentence a reason for the conclusion, or doing some other job?
+> Death, therefore, the most awful of evils, is nothing to us, seeing that, when we are, death is not come, and, when death is come, we are not.
+
+<p class="credit">Epicurus, <em>Letter to Menoeceus</em>, translated by R. D. Hicks (1925)</p>
+
+Q: Put this in standard form. Then map it. Do the two reasons work alone or as a pair?
 
 Reading:
-One more, from medicine. Find the conclusion and map the reasons. The last sentence is the interesting one. It may be a third reason, or it may be there to answer a worry before anyone raises it. Decide which and be ready to defend your choice.
+Use both sets of steps. The signal words help: "therefore" marks the conclusion and "seeing that" marks the reasons. In plain words, the conclusion is that death is nothing to us. The reasons are that while we exist, death is not here, and once death is here, we no longer exist. Apply the cover test. Either reason alone leaves a gap, so they work as a pair and share one arrow. Then compare with Socrates: the same conclusion reached from different premises.
 
-Note: The last sentence heads off an objection ("it's too much trouble") before anyone raises it. Mapped simply, it's a third reason. Either answer is fine today; what matters is that they argue about it.
+Note: Five minutes, individually then in pairs. Standard form: (1) While we exist, death is not present. (2) When death is present, we do not exist. So, (3) death is nothing to us. Linked premises. Ask which of the two arguments, Socrates' or Epicurus', they find stronger, and why.
 
 ---
 
@@ -610,6 +711,62 @@ Note: A preview of next week's linked premises. P2 alone says nothing about phon
 
 Reading:
 These five points are what you need from today. If one of them is unclear, find the slide where it came up and add a question there.
+
+---
+
+## Review: key terms
+
+| Term | Meaning |
+|---|---|
+| **Claim** | A sentence that is true or false. |
+| **Argument** | One or more premises offered in support of a conclusion. |
+| **Conclusion** | The claim the speaker wants you to accept. |
+| **Premise** | A reason given for the conclusion. |
+| **Signal word** | A word that often marks a premise (*because*, *since*, *for*) or a conclusion (*so*, *therefore*). Also called an indicator word. |
+| **Unstated** | Left for the listener to supply. Conclusions and premises can both be unstated. |
+
+Reading:
+This slide and the next are your glossary for the lecture. If you can explain each term to someone else and give an example of your own, you have what you need.
+
+Note: Reference. Skip in class or use as a one-minute recap.
+
+---
+
+## Review: more key terms
+
+| Term | Meaning |
+|---|---|
+| **Standard form** | An argument written as numbered premises, a line, and the conclusion. |
+| **Argument map** | A diagram of an argument: a box for each claim, an arrow from each reason to what it supports. |
+| **Cover test** | Cover the other premises. A premise that is still a reason gets its own arrow; premises that need each other share one. |
+| **Persuasion** | Getting someone to agree, by whatever works. |
+| **Counterfeit** | Something that sounds like an argument and gives no reason: repetition, volume, insult, a loaded question. |
+
+Reading:
+Notice which of these are tools (standard form, map, cover test) and which are distinctions (argument against persuasion, argument against counterfeit). The tools are what the unit activity asks you to use.
+
+Note: Reference.
+
+---
+
+## Check yourself
+
+<!-- .slide: class="compact" -->
+
+Q: Argument or not? "The museum is closed on Mondays. It has been since 2019."
+
+Q: Find the conclusion: "Since nobody has ever seen the back of this cupboard, I say we clear it out. Half of what's in there has expired."
+
+Q: Put it in standard form: "Why wouldn't you wear a helmet? It takes two seconds, and it could save your life."
+
+Q: How many arrows? "Adopt, don't shop. Shelters are full, and adopting costs less."
+
+Q: A politician's speech gets a standing ovation. What does that tell you about the quality of the arguments in it?
+
+Reading:
+One question for each outcome. Answers: (1) Not an argument: two reports, and neither is offered as a reason for the other. (2) "We should clear out the cupboard." It sits in the middle. (3) Premises: putting on a helmet takes two seconds; a helmet could save your life. Conclusion: you should wear a helmet. The question became a statement and "it" became "a helmet". (4) Two arrows: each reason passes the cover test. (5) Nothing. Applause measures persuasion.
+
+Note: Five minutes at the end of class, or leave entirely for the reading. The answers are in the students' reading text, so in class ask for the reasoning.
 
 ---
 
