@@ -621,12 +621,20 @@ Note: Philosophers call this the genetic fallacy; don't require the name. It ret
 
 When you meet a "because":
 
-1. **Which claim is in question?** Is it treated as doubtful or as known?
-2. Doubtful → **argument.** Ask: do the reasons support it?
-3. Known → **explanation.** Ask: is it really so, and is this the right explanation?
+```flow dir=right
+q: Is the main claim treated as doubtful or as known?   [question]
+arg: Argument                                           [key] @2
+exp: Explanation                                        [key] @3
+qa: Do the reasons support it?                          @2
+qe: Is it really so? Is there a rival explanation?      @3
+q -> arg : doubtful
+q -> exp : known
+arg -> qa : ask
+exp -> qe : ask
+```
 
 Reading:
-This sums up the lecture in three steps. The first step sorts the passage. The second and third tell you what to ask next, and the questions differ: you test an argument by its reasons, and an explanation by checking the fact and looking for rivals.
+This chart sums up the lecture. The first box sorts the passage: is its main claim treated as doubtful or as known? A doubtful claim means an argument, and a known one means an explanation. The boxes on the right tell you what to ask next, and the questions differ: you test an argument by its reasons, and an explanation by checking the fact and looking for rivals.
 
 Note: Pair this with last lecture's What / Why / So what.
 
