@@ -81,6 +81,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
   const [compared, setCompared] = useState(false);
   const fileInput = useRef<HTMLInputElement>(null);
   /** Outline mode: the map is built in a list instead of on the canvas (remembered in this browser). */
+  const [stepsOpen, setStepsOpen] = useState(false);
   const [outlineMode, setOutlineMode] = useState(() => {
     try {
       return !!localStorage.getItem(OUTLINE_MODE_KEY);
@@ -358,6 +359,10 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
     }
   };
 
+  // A long lesson's step list would fill a third of the screen: it shows one line (where you are,
+  // Back and Next) and keeps the full list behind "All steps".
+  const longLesson = lesson.steps.length > 8;
+
   /** One button in the step navigation. */
   const stepButton = (i: number) => {
     const s = lesson.steps[i];
@@ -420,7 +425,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
           Outline mode
         </button>
         )}
-        {lesson.steps.length > 1 && (
+        {lesson.steps.length > 1 && !longLesson && (
           <nav className="steps" aria-label="Steps">
             {lesson.parts.length === 1
               ? lesson.steps.map((_, i) => stepButton(i))
@@ -433,6 +438,51 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
                   </div>
                 ))}
           </nav>
+        )}
+        {longLesson && (
+          <div className="steps-compact">
+            <button className="steps-arrow" disabled={stepIndex === 0} onClick={() => goTo(stepIndex - 1)}>
+              <span aria-hidden="true">â€¹</span> Back
+            </button>
+            <p className="steps-where">
+              <strong>
+                Step {stepIndex + 1} of {lesson.steps.length}
+              </strong>
+              {step.title && <span className="steps-where-title"> Â· {step.title}</span>}
+            </p>
+            <button
+              className="steps-arrow"
+              disabled={stepIndex === lesson.steps.length - 1 || !(unlocked(stepIndex + 1) || canAdvance)}
+              title={stepIndex < lesson.steps.length - 1 && !(unlocked(stepIndex + 1) || canAdvance) ? 'Get this step right to unlock the next one' : undefined}
+              onClick={() => goTo(stepIndex + 1)}
+            >
+              Next <span aria-hidden="true">â€º</span>
+            </button>
+            <button className="steps-toggle" aria-expanded={stepsOpen} aria-controls="all-steps" onClick={() => setStepsOpen(!stepsOpen)}>
+              All steps <span aria-hidden="true">{stepsOpen ? 'â–´' : 'â–¾'}</span>
+            </button>
+            <div className="steps-track" aria-hidden="true">
+              {lesson.steps.map((_, i) => (
+                <span key={i} className={i === stepIndex ? 'is-current' : progress.scores[i] != null ? 'is-done' : ''} />
+              ))}
+            </div>
+            {stepsOpen && (
+              <div id="all-steps" className="steps-panel" onClick={(e) => (e.target as HTMLElement).closest('button') && setStepsOpen(false)}>
+                <nav className="steps" aria-label="Steps">
+            {lesson.parts.length === 1
+              ? lesson.steps.map((_, i) => stepButton(i))
+              : lesson.parts.map((p, pi) => (
+                  <div key={pi} className={`steps-part${pi === partIndex ? ' is-current' : ''}`} role="group" aria-label={`Part ${pi + 1} of ${lesson.parts.length}${p.title ? `: ${p.title}` : ''}`}>
+                    <span className="steps-part-title" aria-hidden="true">
+                      {pi + 1}. {p.title ?? `Part ${pi + 1}`}
+                    </span>
+                    <div className="steps-part-buttons">{lesson.steps.slice(p.start, p.end).map((_, k) => stepButton(p.start + k))}</div>
+                  </div>
+                ))}
+          </nav>
+              </div>
+            )}
+          </div>
         )}
       </header>
 
