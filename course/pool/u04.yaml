@@ -1,0 +1,491 @@
+# Unit 4 pool: guarantee and likelihood. Quotation marks inside quotations are normalised to single quotes.
+# `checked` is the LOWEST level among the quotes in the entry. 21 entries (brief asks 25; see report).
+unit: 4
+entries:
+
+  # ---------------- PHILOSOPHY ----------------
+  - id: u04-russell-chicken
+    pattern: inductive weak
+    field: philosophy
+    era: past
+    author: Bertrand Russell
+    work: The Problems of Philosophy, ch. 6 "On Induction"
+    year: 1912
+    where: "Project Gutenberg ebook 5827; also Cahn, Exploring Philosophy, in the Russell reading on induction"
+    quote: "The man who has fed the chicken every day throughout its life at last wrings its neck instead, showing that more refined views as to the uniformity of nature would have been useful to the chicken."
+    paraphrase: false
+    checked: page
+    checked_against: "pg5827.txt (https://www.gutenberg.org/cache/epub/5827/pg5827.txt), paragraph beginning 'And this kind of association'; also cahn.txt lines 4031-4034 (page-break hyphen removed)"
+    context: "Russell, a British philosopher, is asking why we expect the future to resemble the past. He points out that animals expect food from the person who usually feeds them, and that this expectation can be fatally wrong."
+    standard_form:
+      - "P1 (implied): The farmer has fed the chicken every day of its life so far."
+      - "C (the chicken's, implied): The farmer will feed the chicken tomorrow."
+    reconstructed: false
+    map: "P1 -> C"
+    why: "A clean, vivid case of an inductive argument whose premises can be true and whose conclusion can still fail; the chicken's argument was reasonable on its evidence, and students must decide whether it was strong, weak, or strong-but-wrong."
+    use: story
+    difficulty: 1
+
+  - id: u04-hume-sun
+    pattern: deductive vs inductive
+    field: philosophy
+    era: past
+    author: David Hume
+    work: An Enquiry Concerning Human Understanding, section 4, part 1
+    year: 1748
+    where: "Project Gutenberg ebook 9662, paragraph 21"
+    quote: "That the sun will not rise to-morrow is no less intelligible a proposition, and implies no more contradiction than the affirmation, that it will rise."
+    paraphrase: false
+    checked: page
+    checked_against: "pg9662.txt (https://www.gutenberg.org/cache/epub/9662/pg9662.txt), section IV part I, paragraph 21 beginning 'Matters of fact, which are the second objects'"
+    context: "Hume, a Scottish philosopher, separates claims that cannot be denied without contradiction (like 'a triangle has three sides') from claims about the world. He says the second kind can always be denied without contradiction, so no argument from past experience can guarantee them."
+    standard_form:
+      - "P1: To deny a matter of fact (such as that the sun will rise) does not involve a contradiction."
+      - "P2 (unstated): If an argument's premises are true, its conclusion cannot be false only when denying the conclusion while accepting the premises would be a contradiction."
+      - "C: No argument from past experience can guarantee a claim about what will happen."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "States the dividing line of the unit in one sentence: a guarantee means denying the conclusion contradicts the premises; the test is whether the denial is conceivable."
+    use: lecture example
+    difficulty: 3
+
+  - id: u04-hume-challenge
+    pattern: inductive weak
+    field: philosophy
+    era: past
+    author: David Hume
+    work: An Enquiry Concerning Human Understanding, section 4, part 2
+    year: 1748
+    where: "Project Gutenberg ebook 9662"
+    quote: "I have found that such an object has always been attended with such an effect, and I foresee, that other objects, which are, in appearance, similar, will be attended with similar effects. … if you insist that the inference is made by a chain of reasoning, I desire you to produce that reasoning."
+    paraphrase: false
+    checked: page
+    checked_against: "pg9662.txt, section IV part II, paragraph beginning 'It is certain that the mind advances' (lines 986-994); the cut joins two sentences about three lines apart"
+    context: "Hume asks what justifies inferring that the next piece of bread will nourish, because the last ones did. He says we do make the inference, but challenges anyone to show the reasoning that makes it safe."
+    standard_form:
+      - "P1: Objects of a kind have always had a certain effect in my past experience."
+      - "P2 (unstated): Future objects of the same appearance will behave like past ones."
+      - "C: The next such object will have the same effect."
+    reconstructed: false
+    map: "P1 + P2 -> C"
+    why: "Shows that every everyday inductive argument rests on an unstated 'the future will resemble the past' premise, which is itself only supported inductively; good for discussing whether strong induction is 'good enough'."
+    use: lecture example
+    difficulty: 3
+
+  - id: u04-popper-swans
+    pattern: deductive valid (counterexample) vs inductive
+    field: philosophy
+    era: past
+    author: Karl Popper
+    work: The Logic of Scientific Discovery, ch. 1, section 1 (1934; English 1959)
+    year: 1934
+    where: "Wikiquote 'Karl Popper', section 'The Logic of Scientific Discovery' (page 4); the 1953 lecture 'The Problem of Induction' is on the same page"
+    quote: "…no matter how many instances of white swans we may have observed, this does not justify the conclusion that all swans are white."
+    paraphrase: false
+    checked: page
+    checked_against: "Wikiquote Karl_Popper (action=raw, downloaded), line 75; Wikiquote gives 'Ch. 1, Section 1: The Problem of Induction, p. 4'. Popper's companion remark on one black swan is in the 1953 lecture quoted on the same page."
+    context: "Popper, a philosopher of science, argues that scientists never prove a general law by piling up confirming cases. But one counterexample, a single black swan, does disprove 'all swans are white', and that step is a guarantee."
+    standard_form:
+      - "P1: Any number of observed white swans is compatible with the existence of a black swan not yet observed."
+      - "C: No number of white swans guarantees that all swans are white."
+      - "P2 (second argument): This swan is black."
+      - "C2: Not all swans are white."
+    reconstructed: true
+    map: "P1 -> C"
+    why: "The asymmetry is the heart of lecture B: reasoning from many cases to 'all' is not valid, but reasoning from one counterexample to 'not all' is, and a counterexample is exactly what the validity test looks for."
+    use: lecture example
+    difficulty: 2
+
+  - id: u04-mill-syllogism
+    pattern: unclear which is intended
+    field: philosophy
+    era: past
+    author: John Stuart Mill
+    work: A System of Logic, book 2, ch. 3, section 2
+    year: 1843
+    where: "Project Gutenberg ebook 27942"
+    quote: "It must be granted that in every syllogism, considered as an argument to prove the conclusion, there is a petitio principii. When we say, All men are mortal, Socrates is a man, therefore Socrates is mortal…"
+    paraphrase: false
+    checked: page
+    checked_against: "mill.txt (https://www.gutenberg.org/cache/epub/27942/pg27942.txt), section 2, lines 6641-6649; line breaks joined, the example is set out in lines in the original, italics dropped"
+    context: "Mill is discussing the stock example of a deductive argument: all men are mortal, Socrates is a man, so Socrates is mortal. He says the argument assumes what it claims to prove, because we can only know 'all men are mortal' if we already know Socrates is mortal."
+    standard_form:
+      - "P1: All men are mortal."
+      - "P2: Socrates is a man."
+      - "C: Socrates is mortal."
+    reconstructed: false
+    map: "P1 + P2 -> C"
+    why: "The textbook valid deductive argument, plus a famous 'but is it useful?' challenge: a guaranteed conclusion may only repeat what the premises already contain, which links to why we still need inductive arguments; Mill's own answer is on the page after the quotation."
+    use: lecture example
+    difficulty: 2
+
+  - id: u04-mill-pliny
+    pattern: inductive strong vs weak
+    field: philosophy
+    era: past
+    author: John Stuart Mill
+    work: A System of Logic, book 3, ch. 21
+    year: 1843
+    where: "Project Gutenberg ebook 27942"
+    quote: "Mankind were wrong, it seems, in concluding that all swans were white: are we also wrong, when we conclude that all men's heads grow above their shoulders, and never below, in spite of the conflicting testimony of the naturalist Pliny?"
+    paraphrase: false
+    checked: page
+    checked_against: "mill.txt, lines 11080-11084; typographic apostrophe normalised"
+    context: "Mill asks why 'all swans are white' turned out false when Europeans met black swans, while 'no men have their heads below their shoulders' is still safe. His answer is that colour varies a lot in birds and body plan hardly varies at all, so some inductions are much stronger than others."
+    standard_form:
+      - "P1: All swans observed over thousands of years were white."
+      - "C1: All swans are white."
+      - "P2: All men observed have their heads above their shoulders."
+      - "C2: All men have their heads above their shoulders."
+    reconstructed: true
+    map: "P1 -> C1; P2 -> C2"
+    why: "Puts two same-shaped inductive arguments side by side so students can see that strength depends on how much the property varies, not on how many cases were seen; the black swan story told as an argument."
+    use: lecture example
+    difficulty: 2
+
+  - id: u04-holmesjr-logic
+    pattern: unclear which is intended
+    field: law
+    era: past
+    author: Oliver Wendell Holmes Jr.
+    work: The Common Law, lecture 1
+    year: 1881
+    where: "Project Gutenberg ebook 2449, near the start of lecture 1"
+    quote: "The life of the law has not been logic: it has been experience."
+    paraphrase: false
+    checked: page
+    checked_against: "holmes_cl.txt (https://www.gutenberg.org/cache/epub/2449/pg2449.txt), lines 74-76; the following sentences name 'the syllogism'"
+    context: "Holmes, later a US Supreme Court justice, says judges do not simply deduce rulings from earlier rules; moral views and public policy also shape them. His target is the idea that law is a deductive system."
+    standard_form:
+      - "P1: Judges' rulings have been shaped by the felt necessities of the time, moral and political theories, and policy intuitions."
+      - "P2 (unstated): Rulings that were fully deduced from earlier rules would not need those other influences."
+      - "C: The life of the law has not been logic (deduction) but experience."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "Lets students ask whether legal reasoning is meant to guarantee its conclusion or only support it, and whether the word 'logic' here means 'deduction'; a good contested case."
+    use: exercise
+    difficulty: 3
+
+  # ---------------- OTHER FIELDS ----------------
+  - id: u04-fermat-euler
+    pattern: inductive weak
+    field: science
+    era: past
+    author: Pierre de Fermat (conjecture); Leonhard Euler (counterexample)
+    work: Fermat's conjecture that numbers of the form 2^(2^n)+1 are all prime (c. 1640); Euler's factorisation of the fifth (1732)
+    year: 1732
+    where: "Wikipedia 'Fermat number'; Britannica 'Fermat prime'; Scientific American blog 'Extrapolation Gone Wrong: the Case of the Fermat Primes'"
+    quote: null
+    paraphrase: true
+    checked: summary
+    checked_against: "Web search results reported: Fermat checked the first five cases (n = 0 to 4), all prime, and conjectured all were; Euler showed in 1732 that 641 divides the n = 5 case, 4,294,967,297 = 641 x 6,700,417. No page opened."
+    context: "Fermat noticed that the first five numbers in a certain list (3, 5, 17, 257, 65537) are prime and guessed all would be. A century later Euler found that the next one is divisible by 641."
+    standard_form:
+      - "P1: The first five numbers of the form 2^(2^n)+1 are prime."
+      - "C: All numbers of that form are prime."
+    reconstructed: true
+    map: "P1 -> C"
+    why: "A strong-looking pattern from five cases defeated by one counterexample; shows that in mathematics, unlike most fields, a single case can settle the matter, and that 'five out of five' can still be weak."
+    use: lecture example
+    difficulty: 2
+
+  - id: u04-fisher-plateau
+    pattern: inductive weak
+    field: economics
+    era: past
+    author: Irving Fisher
+    work: Remarks reported in the New York Times, 16 October 1929
+    year: 1929
+    where: "Wikiquote 'Irving Fisher' (cites the New York Times article of 16 Oct 1929, headline 'Fisher Sees Stocks Permanently High')"
+    quote: "what looks like a permanently high plateau"
+    paraphrase: false
+    checked: page
+    checked_against: "Wikiquote Irving_Fisher (action=raw, downloaded), line 11; the Times article itself was not opened. The crash began 24 October 1929 per Wikiquote."
+    context: "Fisher, a leading Yale economist, said days before the 1929 stock market crash that share prices had reached a new level they would stay at. The market fell sharply a week later."
+    standard_form:
+      - "P1 (stated in the article, reconstructed): Stock prices have risen and held a high level, and earnings and business conditions support them."
+      - "C: Stock prices have reached what looks like a permanently high plateau."
+    reconstructed: true
+    map: "P1 -> C"
+    why: "The conclusion claims 'permanently', which no number of past observations can support; students judge whether this is a strong inductive argument made weak by its overreach (a counterfeit of cautious forecasting)."
+    use: counterfeit
+    difficulty: 1
+
+  - id: u04-taleb-turkey
+    pattern: inductive weak
+    field: economics
+    era: recent
+    author: Nassim Nicholas Taleb
+    work: The Black Swan (2007), ch. 4 (the turkey story)
+    year: 2007
+    where: "Wikiquote 'Nassim Nicholas Taleb' (pp. 40-41 of the book)"
+    quote: "Its confidence increased as the number of friendly feedings grew, and it felt increasingly safe even though the slaughter was more and more imminent."
+    paraphrase: false
+    checked: page
+    checked_against: "Wikiquote Nassim_Nicholas_Taleb (action=raw, downloaded), line 209; Wikiquote notes that Taleb credits the story to Russell's chicken. Book itself not opened."
+    context: "Taleb, a writer on risk and probability, retells Russell's chicken story with a turkey fed well every day until the day before Thanksgiving. He argues the turkey's confidence grew exactly as the danger grew."
+    standard_form:
+      - "P1: Each day so far the turkey has been fed and cared for."
+      - "C (the turkey's, implied): It will be fed and cared for tomorrow, and the more days pass, the safer it is."
+    reconstructed: true
+    map: "P1 -> C"
+    why: "Pairs with Russell's chicken (a modern retelling, so the pool carries both); useful for asking whether 'more evidence' always means 'stronger argument' when the evidence comes from inside a situation the arguer does not understand."
+    use: lecture example
+    difficulty: 1
+
+  - id: u04-bostock
+    pattern: deductive valid
+    field: law
+    era: current
+    author: Neil Gorsuch (opinion of the Court); Samuel Alito (dissent)
+    work: Bostock v. Clayton County, 590 U.S. ___ (2020), No. 17-1618
+    year: 2020
+    where: "https://www.supremecourt.gov/opinions/19pdf/17-1618_hfci.pdf, majority opinion part II; Alito dissent quotes and rejects the sentence"
+    quote: "it is impossible to discriminate against a person for being homosexual or transgender without discriminating against that individual based on sex."
+    paraphrase: false
+    checked: page
+    checked_against: "17-1618_hfci.pdf downloaded and converted with pdftotext; majority sentence at bostock.txt line 470; Alito's dissent quotes it at line 1844 and replies 'it is entirely possible for an employer to do just that'."
+    context: "The US Supreme Court had to decide whether a law banning firing 'because of sex' covers firing someone for being gay or transgender. The majority argues the step from one to the other is forced; the dissent says the premises do not force the conclusion."
+    standard_form:
+      - "P1 (law): An employer may not fire an employee because of the employee's sex."
+      - "P2 (majority): Firing a man for being attracted to men, when a woman attracted to men would not be fired, treats the man differently because of his sex."
+      - "C: Firing someone for being gay or transgender is firing them because of sex."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "The majority presents the step as a guarantee ('impossible to … without'), and the dissent denies that guarantee, so students can apply the counterexample test: can the premises be true and the conclusion false? A genuinely contested case; the topic is live, so the instructor should decide whether the substance or only the form is discussed."
+    use: your turn
+    difficulty: 3
+
+  - id: u04-ioannidis
+    pattern: inductive weak
+    field: medicine
+    era: recent
+    author: John P. A. Ioannidis
+    work: "Why Most Published Research Findings Are False, PLoS Medicine 2(8): e124"
+    year: 2005
+    where: "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0020124 (abstract); also PMC1182327"
+    quote: "for most study designs and settings, it is more likely for a research claim to be false than true."
+    paraphrase: false
+    checked: summary
+    checked_against: "Web search result summarising the abstract's 'Summary' (including the words 'increasing concern that most current published research findings are false'); the article itself could not be opened from the course environment."
+    context: "Ioannidis, a Stanford medical researcher, argues that a single published study showing a 'significant' result is often wrong, because of small samples, bias, and many teams testing the same question. This is relevant to headlines saying 'a study shows'."
+    standard_form:
+      - "P1: A new study found a statistically significant effect."
+      - "P2 (unstated): Studies with small samples, flexible methods, and many competing tests often report false positives."
+      - "C: The finding is more likely to be false than true, unless it has been replicated."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "Frames 'every study shows' in terms of strength: one study gives weak inductive support, many independent studies give stronger support; verify the sentence on the PLOS page before use."
+    use: your turn
+    difficulty: 3
+
+  - id: u04-cochrane-masks
+    pattern: unclear which is intended
+    field: medicine
+    era: current
+    author: "Jefferson et al. (Cochrane review); Karla Soares-Weiser (Cochrane editor-in-chief, statement)"
+    work: "Physical interventions to interrupt or reduce the spread of respiratory viruses, Cochrane Database of Systematic Reviews (2023); Cochrane statement, March 2023"
+    year: 2023
+    where: "https://www.cochrane.org/CD006207; https://www.cochrane.org/news/statement-physical-interventions-interrupt-or-reduce-spread-respiratory-viruses-review"
+    quote: "The pooled results of randomised controlled trials did not show a clear reduction in respiratory viral infection with the use of medical/surgical masks."
+    paraphrase: false
+    checked: summary
+    checked_against: "Web search result quoted this sentence as the review's finding and reported the editor's reply that the review 'is not able to address the question of whether mask-wearing itself reduces people's risk'. No page opened."
+    context: "A review of trials on masks and similar measures was widely quoted as showing 'masks don't work'. The editor of the publishing organisation replied that the review found the evidence inconclusive, not that masks do nothing."
+    standard_form:
+      - "P1: The pooled randomised trials did not show a clear reduction in infection with masks."
+      - "P2 (unstated): The trials had low adherence and high risk of bias."
+      - "C (as widely reported): Masks do not work. / C (editor): The question cannot be settled from these trials."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "Absence of a clear effect is not the same as evidence of no effect; the reported conclusion is a stronger claim than the premises support. Mixed popular attention to this review means the instructor should check the exact wording on the Cochrane pages."
+    use: your turn
+    difficulty: 2
+
+  - id: u04-iarc-meat
+    pattern: unclear which is intended
+    field: medicine
+    era: current
+    author: International Agency for Research on Cancer (WHO)
+    work: Press release no. 240, "IARC Monographs evaluate consumption of red meat and processed meat" (26 Oct 2015)
+    year: 2015
+    where: "https://www.iarc.who.int/wp-content/uploads/2018/07/pr240_E.pdf; IARC Q&A on Monographs Vol. 114"
+    quote: null
+    paraphrase: true
+    checked: summary
+    checked_against: "Web search reported: processed meat placed in Group 1 'carcinogenic to humans' on 'sufficient evidence' for colorectal cancer; red meat in Group 2A 'probably carcinogenic'; the IARC Q&A says each 50 g portion of processed meat eaten daily raises colorectal cancer risk by about 18%; Harvard Nutrition Source stresses the classification gives strength of evidence, not size of risk. No page opened."
+    context: "A WHO agency said processed meat belongs in the same cancer-evidence category as tobacco smoking. Headlines suggested the two are equally dangerous; the agency said the category describes how sure scientists are, not how big the risk is."
+    standard_form:
+      - "P1: Many studies find a link between eating processed meat and colorectal cancer, and there is a plausible mechanism."
+      - "C: Processed meat causes colorectal cancer."
+    reconstructed: true
+    map: "P1 -> C"
+    why: "Distinguishes 'how strongly the evidence supports the conclusion' from 'how much the conclusion matters', which students often merge; it also invites 'every study shows' discussion without giving a rule."
+    use: your turn
+    difficulty: 2
+
+  - id: u04-surgeon-general
+    pattern: inductive strong or weak
+    field: education
+    era: current
+    author: Vivek H. Murthy (US Surgeon General's Office)
+    work: "Social Media and Youth Mental Health: The U.S. Surgeon General's Advisory (23 May 2023)"
+    year: 2023
+    where: "https://www.hhs.gov/surgeongeneral/reports-and-publications/youth-mental-health/social-media/index.html"
+    quote: "We have gaps in our full understanding of the mental health impacts posed by social media but at this point cannot conclude it is sufficiently safe for children and adolescents."
+    paraphrase: false
+    checked: summary
+    checked_against: "Web search result quoting the HHS advisory page; sources vary slightly in wording ('we do not yet have enough evidence to determine…'); no page opened."
+    context: "The US government's top doctor issued an advisory about social media and teenagers. He argues that because the evidence is incomplete, safety cannot be assumed and caution is justified."
+    standard_form:
+      - "P1: Evidence shows some harms and some benefits, and large gaps remain."
+      - "P2 (unstated): When a product's safety for children is unproven, the burden is on showing it is safe."
+      - "C: We cannot conclude that social media is sufficiently safe for children and adolescents."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "Shows an argument about what evidence cannot establish; students ask whether it is an inductive claim at all or a claim about burden of proof. Only one entry on this topic is in the file so a class on phone bans is not duplicated."
+    use: your turn
+    difficulty: 2
+
+  - id: u04-mmr-denmark
+    pattern: inductive strong
+    field: medicine
+    era: current
+    author: Anders Hviid, Jorgen V. Hansen, Morten Frisch, Mads Melbye
+    work: "Measles, Mumps, Rubella Vaccination and Autism: A Nationwide Cohort Study, Annals of Internal Medicine 170(8): 513-520"
+    year: 2019
+    where: "https://pubmed.ncbi.nlm.nih.gov/30831578/"
+    quote: "study strongly supports that MMR vaccination does not increase the risk for autism."
+    paraphrase: false
+    checked: summary
+    checked_against: "Web search result reporting the abstract's conclusion wording, 657,461 children, and an adjusted hazard ratio of 0.93 (95% CI 0.85 to 1.02); page itself not opened."
+    context: "Researchers followed over 650,000 Danish children for years and compared autism rates in vaccinated and unvaccinated children. They found no difference."
+    standard_form:
+      - "P1: In a registry of 657,461 children, those who received the MMR vaccine were not diagnosed with autism more often than those who did not."
+      - "P2 (unstated): The registry data are accurate and the groups are comparable."
+      - "C: The MMR vaccine does not increase the risk of autism."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "A modern 'every study shows' case that is strong inductive support, not a guarantee, so students learn to say 'strong' without saying 'proved'."
+    use: lecture example
+    difficulty: 2
+
+  # ---------------- FICTION AND POPULAR ----------------
+  - id: u04-holmes-afghanistan
+    pattern: unclear which is intended
+    field: fiction
+    era: past
+    author: Arthur Conan Doyle
+    work: A Study in Scarlet, ch. 2
+    year: 1887
+    where: "Project Gutenberg ebook 244; discussed in Cahn, Exploring Philosophy, in the section on inference to the best explanation"
+    quote: "Here is a gentleman of a medical type, but with the air of a military man. Clearly an army doctor, then. He has just come from the tropics… Where in the tropics could an English army doctor have seen much hardship and got his arm wounded? Clearly in Afghanistan."
+    paraphrase: false
+    checked: page
+    checked_against: "pg244.txt (https://www.gutenberg.org/cache/epub/244/pg244.txt), lines 697-709; the cut is two sentences about his tan and wrists. Cahn's comment that the argument 'is obviously invalid' but supports its conclusion strongly is at cahn.txt lines 2584-2588."
+    context: "Sherlock Holmes, a fictional detective, has just met Dr. Watson. He tells Watson he knew without being told that Watson had come from Afghanistan, and explains how, step by step, from Watson's appearance."
+    standard_form:
+      - "P1: Watson has a medical air and a military bearing."
+      - "P2: Watson's skin is tanned but his wrists are fair, and his left arm is stiff, as if wounded."
+      - "P3 (unstated): An army doctor with a tan and a war wound is most likely to have come from a recent war in a hot country."
+      - "P4 (unstated): The war in Afghanistan was then the one such a person would most likely have served in."
+      - "C: Watson has just come from Afghanistan."
+    reconstructed: true
+    map: "P1 + P2 + P3 + P4 -> C"
+    why: "Holmes calls his reasoning 'deduction' (Doyle's word for it), but the premises do not guarantee the conclusion (he could have been tanned elsewhere); students decide whether it is strong inductive reasoning, and whether the label matters. The classic contested case."
+    use: story
+    difficulty: 2
+
+  - id: u04-holmes-bohemia
+    pattern: inductive strong
+    field: fiction
+    era: past
+    author: Arthur Conan Doyle
+    work: "A Scandal in Bohemia (in The Adventures of Sherlock Holmes)"
+    year: 1891
+    where: "Project Gutenberg ebook 1661; Salmon, Introduction to Logic and Critical Thinking, ch. 3"
+    quote: "if a gentleman walks into my rooms smelling of iodoform, with a black mark of nitrate of silver upon his right forefinger, and a bulge in the side of his top hat to show where he has secreted his stethoscope, I must be dull indeed if I do not pronounce him to be an active member of the medical profession."
+    paraphrase: false
+    checked: page
+    checked_against: "pg1661.txt (https://www.gutenberg.org/cache/epub/1661/pg1661.txt), 'A Scandal in Bohemia', Holmes's reply to Watson; also salmon.txt lines 4603-4605 (Holmes speech, mid-passage; italics not in either text)"
+    context: "Holmes tells his friend Watson that he can see Watson has gone back to practising medicine. Holmes lists three clues: a chemical smell, a stain on a finger, and a bulge in a hat."
+    standard_form:
+      - "P1: Watson smells of iodoform, has a black mark of nitrate of silver on his finger, and has a stethoscope in his hat."
+      - "P2 (unstated): People with these signs are almost always active doctors."
+      - "C: Watson is practising medicine again."
+    reconstructed: false
+    map: "P1 + P2 -> C"
+    why: "Salmon uses this passage to say that Holmes's 'deductions' are really strong inductive arguments, and that the unstated premise needed to make them valid ('every pair of boots scored by cuts…') is less plausible than the conclusion; a good bridge to the counterexample test."
+    use: lecture example
+    difficulty: 2
+
+  - id: u04-holmes-eliminate
+    pattern: deductive valid or invalid (unclear)
+    field: fiction
+    era: past
+    author: Arthur Conan Doyle
+    work: The Sign of the Four, ch. 6
+    year: 1890
+    where: "Project Gutenberg ebook 2097; the line is also quoted in Cahn, Exploring Philosophy, in the free will chapter (cahn.txt line 8483)"
+    quote: "when you have eliminated the impossible whatever remains, however improbable, must be the truth?"
+    paraphrase: false
+    checked: page
+    checked_against: "pg2097.txt (https://www.gutenberg.org/cache/epub/2097/pg2097.txt), lines 1516-1517; Holmes's reply to Watson; a page of the original continues the speech."
+    context: "Holmes and Watson are in a locked room where a murder has happened. Holmes says that since the culprit could not have come through any of the entrances, he must have come another way."
+    standard_form:
+      - "P1: The culprit entered by the door, the window, the chimney, or some other way."
+      - "P2: He did not come through the door, window, or chimney."
+      - "P3 (unstated): There is no other way."
+      - "C: He came another way."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "A valid argument by elimination, but only if the list of possibilities is complete; the validity test shows the hidden premise 'we have listed every possibility' where the real weakness is."
+    use: lecture example
+    difficulty: 2
+
+  - id: u04-vizzini-wits
+    pattern: deductive valid (counterfeit)
+    field: popular
+    era: past
+    author: William Goldman (screenplay); the speaker is Vizzini
+    work: The Princess Bride (film)
+    year: 1987
+    where: "Wikiquote 'The Princess Bride (film)', section 'Battle of wits'"
+    quote: "a clever man would put the poison into his own goblet, because he would know that only a great fool would reach for what he was given. I am not a great fool, so I can clearly not choose the wine in front of you."
+    paraphrase: false
+    checked: page
+    checked_against: "Wikiquote The_Princess_Bride_(film) (action=raw, downloaded), lines 172-175 (Vizzini's speech); screenwriter name from the page header; Wikiquote gives no page source for the line itself"
+    context: "A masked man puts poison in one of two wine glasses and challenges Vizzini, a self-proclaimed genius, to guess which is poisoned. Vizzini reasons aloud, each time sounding like he is deducing the answer."
+    standard_form:
+      - "P1: A clever man would put the poison in his own goblet."
+      - "P2: I am not a great fool."
+      - "C: I can clearly not choose the wine in front of me / in front of you."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "The reasoning sounds like a chain of valid deductions but depends on guesses about what the opponent thinks he thinks; students see that 'therefore I clearly' is no guarantee. No spoiler beyond the 1987 scene; the film's twist is not described."
+    use: counterfeit
+    difficulty: 2
+
+  - id: u04-12-angry-men
+    pattern: inductive weak
+    field: popular
+    era: past
+    author: Reginald Rose (screenplay); the speaker is Juror 8
+    work: 12 Angry Men (film)
+    year: 1957
+    where: "Wikiquote '12 Angry Men (1957 film)'"
+    quote: "the old man had heard the fight between the boy and his father a few hours earlier. Then, while lying in bed, he heard a body hit the floor … heard someone racing down the stairs and assumed it was the boy."
+    paraphrase: false
+    checked: page
+    checked_against: "Wikiquote 12_Angry_Men_(1957_film) (action=raw, downloaded), line 90 ('#8'); a few words are cut at the ellipsis. Screenwriter from the Wikiquote page header."
+    context: "Twelve jurors are deciding whether a teenager killed his father. One juror, who thinks the boy is innocent, argues that a key witness assumed the person he heard on the stairs was the boy."
+    standard_form:
+      - "P1: The witness had earlier heard the boy and his father fighting."
+      - "P2: He heard a body fall and then someone running down the stairs."
+      - "P3 (unstated): People often assume the person they hear matches what they expect."
+      - "C: The witness's identification of the boy on the stairs is not reliable."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "A courtroom argument against a weak inductive inference ('I heard running, so it was the boy'); the juror aims for 'probable', not 'certain', which is the right standard in the setting and shows 'beyond reasonable doubt' differs from a guarantee."
+    use: activity
+    difficulty: 2

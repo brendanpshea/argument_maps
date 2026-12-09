@@ -1,0 +1,567 @@
+# Unit 12 pool: moral arguments. Quotation marks inside quotations are normalised in the checker only; text shown as in source.
+# `checked` is the LOWEST level among the quotes in the entry.
+unit: 12
+entries:
+- id: u12-singer-pond
+  pattern: principle + fact -> verdict (case first)
+  field: philosophy
+  era: past
+  author: Peter Singer
+  work: Famine, Affluence, and Morality, Philosophy & Public Affairs 1(3)
+  year: 1972
+  where: Cahn, Exploring Philosophy, Part 9 (reading by Singer); widely anthologised and online
+  quote: if it is in our power to prevent something very bad from happening, without thereby sacrificing anything morally significant, we ought, morally, to do it. … if I am walking past a shallow pond and see a child drowning in it, I ought to wade in and pull the child out.
+  paraphrase: false
+  checked: text
+  checked_against: cahn.txt lines 18990-18992 (principle) and 18998-19000 (pond), rejoined across the page header (quotation rejoined across a page header / cut marked with …)
+  context: Singer, a philosopher, wrote this about a famine in Bengal. He starts from a principle almost everyone accepts and an easy case (a child in a pond), then argues the same principle covers giving money to people far away.
+  standard_form:
+  - "P1: If it is in our power to prevent something very bad from happening, without sacrificing anything morally significant, we ought, morally, to do it."
+  - "P2 (unstated here, argued later): Giving money to famine relief can prevent something very bad without sacrificing anything morally significant."
+  - "C: We ought, morally, to give to famine relief."
+  reconstructed: false
+  map: P1 + P2 -> C
+  why: "The cleanest 'value principle + factual premise -> verdict' in the course: the moral premise is stated outright, so students can aim at the right target (is P1 too strong? is P2 true?). The pond case shows testing a principle on an easy case before applying it to a hard one."
+  use: lecture example
+  difficulty: 2
+- id: u12-timmerman-reply
+  pattern: rejecting a value premise (the demandingness reply)
+  field: philosophy
+  era: current
+  author: Travis Timmerman
+  work: Sometimes There Is Nothing Wrong with Letting a Child Drown, Analysis 75 (as reprinted in Cahn, "A Reply to Singer")
+  year: 2015
+  where: Cahn, Exploring Philosophy, Part 9, "A Reply to Singer"; Analysis 75(2)
+  quote: Those who believe that Singer’s conclusion is too demanding will need to reject premiss two. … Of course, merely rejecting Singer’s conclusion because it seems absurd does not constitute a refutation of Singer’s argument.
+  paraphrase: false
+  checked: text
+  checked_against: cahn.txt lines [19289] (quotation rejoined across a page header / cut marked with …)
+  context: Timmerman, a philosopher, sets out Singer's argument for giving to aid agencies as four numbered steps. He says anyone who finds the conclusion too demanding must say which premise they reject, not just call the conclusion absurd.
+  standard_form:
+  - "P1: Suffering and death from lack of food, shelter and medical care are bad."
+  - "P2: If it is in your power to prevent something bad from happening, without sacrificing anything nearly as important, it is wrong not to do so."
+  - "P3: By donating to aid agencies, you can prevent such suffering and death without sacrificing anything nearly as important."
+  - "C: If you do not donate to aid agencies, you are doing something wrong."
+  - "O (Timmerman's rule for critics): To resist C you must reject a premise; saying 'C is too demanding' is not a refutation."
+  reconstructed: false
+  map: P1 + P2 + P3 -> C
+  why: "Pairs with Singer: the opposing side of the charity question, and a lesson in where an objection must land (on a premise, not on the conclusion's unpleasantness)."
+  use: exercise
+  difficulty: 2
+- id: u12-hume-isought
+  pattern: is-ought gap
+  field: philosophy
+  era: past
+  author: David Hume
+  work: A Treatise of Human Nature, Book III, Part I, section 1
+  year: 1739
+  where: Project Gutenberg ebook 4705 (search for "copulations of propositions")
+  quote: instead of the usual copulations of propositions, is, and is not, I meet with no proposition that is not connected with an ought, or an ought not. This change is imperceptible; but is, however, of the last consequence.
+  paraphrase: false
+  checked: page
+  checked_against: "https://www.gutenberg.org/cache/epub/4705/pg4705.txt; downloaded file lines []"
+  context: Hume, a Scottish philosopher, noticed that writers on morality start by stating facts (about God or human affairs) and then, without warning, begin saying what people ought to do. He says this jump needs a reason.
+  standard_form:
+  - "P1: Moral writers begin with premises about what is the case."
+  - "P2: They then end with conclusions about what ought to be done, with no premise that says why."
+  - "C: Such a step needs a reason, because an 'ought' is a new kind of claim that does not follow from 'is' claims alone."
+  reconstructed: true
+  map: P1 + P2 -> C
+  why: "The source text of the is/ought gap: the best reason to ask 'what value premise is hiding here?' Scholars still argue about what Hume meant, so present it as a challenge, not a theorem."
+  use: lecture example
+  difficulty: 3
+- id: u12-kant-universal
+  pattern: testing a rule by generalising it
+  field: philosophy
+  era: past
+  author: Immanuel Kant
+  work: Groundwork of the Metaphysics of Morals (Cahn translation)
+  year: 1785
+  where: Cahn, Exploring Philosophy, Part 11 (Kant); also Gutenberg translations
+  quote: Act only on that maxim by which you can at the same time will that it should become a universal law.
+  paraphrase: false
+  checked: text
+  checked_against: cahn.txt lines [] (quotation rejoined across a page header / cut marked with …)
+  context: Kant, a German philosopher, says the test of a moral rule is whether you could want everyone to follow it. If you could not, the rule is not one you may act on.
+  standard_form:
+  - "P1: A rule of action is permissible only if you could will that everyone follow it."
+  - "P2 (example, stated by Kant later): A rule of making false promises when convenient could not be willed as a universal rule."
+  - "C: Making false promises when convenient is not permissible."
+  reconstructed: true
+  map: P1 + P2 -> C
+  why: A procedure for turning a personal choice into a principle and testing it ('what if everyone did that?'), which is the skill of testing a principle against other cases. Note the 'categorical imperative' is a stated rule with the factual step supplied by the user.
+  use: lecture example
+  difficulty: 3
+- id: u12-kant-means
+  pattern: principle applied to a case (false promise)
+  field: philosophy
+  era: past
+  author: Immanuel Kant
+  work: Groundwork of the Metaphysics of Morals (Cahn translation)
+  year: 1785
+  where: Cahn, Exploring Philosophy, Part 11 (Kant)
+  quote: the man who has in mind making a false promise to others will see at once that he is intending to make use of another person merely as a means to an end which that person does not share.
+  paraphrase: false
+  checked: text
+  checked_against: cahn.txt lines [16194] (quotation rejoined across a page header / cut marked with …)
+  context: Kant asks why lying to get a loan is wrong. His answer is that the lender is being used for the borrower's purpose and could not agree to it if they knew.
+  standard_form:
+  - "P1 (unstated): It is wrong to use a person merely as a means to an end they cannot share."
+  - "P2: A false promise uses another person merely as a means to an end they do not share."
+  - "C: Making a false promise is wrong."
+  reconstructed: false
+  map: P1 + P2 -> C
+  why: "Shows the unstated value premise being surfaced: Kant's example only works if P1 is granted, and students can supply it themselves."
+  use: exercise
+  difficulty: 2
+- id: u12-mill-principle
+  pattern: consequences as the test
+  field: philosophy
+  era: past
+  author: John Stuart Mill
+  work: Utilitarianism, chapter 2
+  year: 1863
+  where: Cahn, Exploring Philosophy, Part 11 (Mill); Gutenberg ebook 11224
+  quote: the “greatest happiness principle” holds that actions are right in proportion as they tend to promote happiness; wrong as they tend to produce the reverse of happiness.
+  paraphrase: false
+  checked: text
+  checked_against: cahn.txt lines [] (quotation rejoined across a page header / cut marked with …)
+  context: Mill, an English philosopher, defends the view that right actions are those that produce the most happiness, and wrong ones the reverse.
+  standard_form:
+  - "P1: Actions are right in proportion as they tend to promote happiness, wrong as they tend to produce the opposite."
+  - "P2 (any application): This action would produce more happiness than the alternatives."
+  - "C: This action is right."
+  reconstructed: false
+  map: P1 + P2 -> C
+  why: A second 'principle + fact -> verdict' with a very different principle from Singer's or Kant's, so students can compare how each is tested against cases (trolley, organ donor).
+  use: lecture example
+  difficulty: 2
+- id: u12-mill-proof
+  pattern: is-ought slip (desired -> desirable)
+  field: philosophy
+  era: past
+  author: John Stuart Mill
+  work: Utilitarianism, chapter 4
+  year: 1863
+  where: Cahn, Exploring Philosophy, Part 11 (Mill)
+  quote: The only proof capable of being given that an object is visible is that people actually see it. … the sole evidence it is possible to produce that anything is desirable is that people do actually desire it.
+  paraphrase: false
+  checked: text
+  checked_against: cahn.txt lines [16438] (quotation rejoined across a page header / cut marked with …)
+  context: Mill tries to prove that happiness is what we ought to aim at. He compares 'visible' (can be seen) with 'desirable' (ought to be desired).
+  standard_form:
+  - "P1: The only proof that something is visible is that people see it."
+  - "P2: By parity, the only proof that something is desirable is that people desire it."
+  - "P3: Each person desires his or her own happiness."
+  - "C: Happiness is desirable (worth aiming at)."
+  reconstructed: true
+  map: P1 -> P2; P2 + P3 -> C
+  why: "Counterfeit or contested: 'visible' means 'can be seen' but 'desirable' means 'worth desiring', so the step may smuggle 'ought' in from 'is'. Critics have said so for 150 years; defenders reply it was only meant as a loose point. Good for the is-ought lecture."
+  use: counterfeit
+  difficulty: 3
+- id: u12-bentham-suffer
+  pattern: what matters morally (a rival criterion)
+  field: philosophy
+  era: past
+  author: Jeremy Bentham
+  work: An Introduction to the Principles of Morals and Legislation, ch. 17 (footnote)
+  year: 1789
+  where: Econlib and UCL Bentham Project editions; not confirmed on Gutenberg
+  quote: The question is not, Can they reason? nor, Can they talk? but, Can they suffer?
+  paraphrase: false
+  checked: summary
+  checked_against: Wording as reported by web search results (Wikipedia 'An Introduction to the Principles of Morals and Legislation'; Econlib edition). Page not opened; punctuation varies by edition. A UCL page notes it is a partial quotation of a longer passage.
+  context: Bentham, an English reformer, was arguing that animals deserve moral concern. His test is whether a creature can suffer, not whether it can think or speak.
+  standard_form:
+  - "P1 (stated): The morally relevant question about a creature is whether it can suffer, not whether it can reason or talk."
+  - "P2 (unstated): Many animals can suffer."
+  - "C (unstated): Animals deserve moral consideration."
+  reconstructed: true
+  map: P1 + P2 -> C
+  why: "A one-line value premise that decides the whole argument: change the criterion (reason, speech, suffering) and the verdict changes. Pairs with Regan for the animals topic."
+  use: lecture example
+  difficulty: 1
+- id: u12-regan-marginal
+  pattern: counterexample to a principle
+  field: philosophy
+  era: past
+  author: Tom Regan
+  work: The Case for Animal Rights (as excerpted in Cahn)
+  year: 1983
+  where: Cahn, Exploring Philosophy, Part 12 ("The Case for Animal Rights")
+  quote: Shall we say that only humans have the requisite intelligence, or autonomy, or reason? But there are many, many humans who fail to meet these standards and yet are reasonably viewed as having value above and beyond their usefulness to others.
+  paraphrase: false
+  checked: text
+  checked_against: cahn.txt lines [19630] (quotation rejoined across a page header / cut marked with …)
+  context: Regan, a philosopher, argues that animals have value in themselves. Here he answers people who say only humans matter because only humans can reason.
+  standard_form:
+  - "P1: Only beings with intelligence, autonomy or reason have value in themselves (opponent's principle)."
+  - "P2: Some humans (infants, people with severe disabilities) lack intelligence, autonomy or reason, yet we rightly think they have such value."
+  - "C: P1 is false; having reason is not what gives a being value in itself."
+  reconstructed: false
+  map: P2 -x P1
+  why: A clean counterexample to a principle, with the principle itself stated by the opponent. Students can ask whether the counterexample really fits (does P2 describe the same kind of case?). Contested topic with a respected opposing view.
+  use: lecture example
+  difficulty: 2
+- id: u12-thomson-violinist
+  pattern: counterexample to a principle (right to life)
+  field: philosophy
+  era: past
+  author: Judith Jarvis Thomson
+  work: A Defense of Abortion, Philosophy & Public Affairs 1(1)
+  year: 1971
+  where: Cahn, Exploring Philosophy, Part 12 (Thomson)
+  quote: “All persons have a right to life, and violinists are persons. Granted you have a right to decide what happens in and to your body, but a person’s right to life outweighs your right to decide what happens in and to your body. So you cannot ever be unplugged from him.” I imagine you would regard this as outrageous
+  paraphrase: false
+  checked: text
+  checked_against: cahn.txt lines [16656] (quotation rejoined across a page header / cut marked with …)
+  context: Thomson asks you to imagine waking up connected to a famous violinist who needs your kidneys to live. A hospital director says that since the violinist has a right to life you cannot unplug. She uses the case to test the claim that a right to life always outweighs control over your own body.
+  standard_form:
+  - "P1 (the principle tested): A person's right to life outweighs your right to decide what happens in and to your body."
+  - "P2 (the case): In the violinist case P1 would require you to stay plugged in, perhaps for life."
+  - "P3: That verdict is outrageous."
+  - "C: P1 is not true as stated."
+  reconstructed: true
+  map: P1 + P2 + P3 -> C
+  why: A model of testing a principle by a vivid case. It is about abortion, so the instructor may wish to teach the method with the case and leave the application aside; whether the case is analogous is itself disputed.
+  use: lecture example
+  difficulty: 2
+- id: u12-thomson-trolley
+  pattern: testing a principle against paired cases
+  field: philosophy
+  era: past
+  author: Judith Jarvis Thomson
+  work: The Trolley Problem, Yale Law Journal 94 (as reprinted in Cahn)
+  year: 1985
+  where: Cahn, Exploring Philosophy, Part 13, "The Trolley Problem"
+  quote: Is it morally permissible for you to turn the trolley? Everybody to whom I have put this hypothetical case says, Yes, it is. … Everybody to whom I have put this case says it would not be. But why?
+  paraphrase: false
+  checked: text
+  checked_against: cahn.txt lines [26342, 26343] (quotation rejoined across a page header / cut marked with …)
+  context: Thomson describes two cases. In the first you can steer a runaway trolley onto a side track, killing one worker instead of five. In the second you can push a large man off a bridge to stop it, again one death for five lives.
+  standard_form:
+  - "P1: In both cases one will die if the agent acts, and five who would otherwise die will live."
+  - "P2: People judge it permissible to turn the trolley, but not permissible to push the man."
+  - "C: The rule 'always do what saves the most lives' cannot be the whole of morality; some further difference between the cases matters."
+  reconstructed: true
+  map: P1 + P2 -> C
+  why: The standard way to test a consequences principle (Mill's) by cases. Note that Thomson only reports what people say; whether judgments of cases should override a principle is exactly the question.
+  use: lecture example
+  difficulty: 2
+- id: u12-thoreau-prison
+  pattern: appeal to conscience / rights
+  field: philosophy
+  era: past
+  author: Henry David Thoreau
+  work: Resistance to Civil Government (On the Duty of Civil Disobedience)
+  year: 1849
+  where: Project Gutenberg ebook 71
+  quote: "Unjust laws exist: shall we be content to obey them, or shall we endeavor to amend them, and obey them until we have succeeded, or shall we transgress them at once? … Under a government which imprisons any unjustly, the true place for a just man is also a prison."
+  paraphrase: false
+  checked: page
+  checked_against: "https://www.gutenberg.org/cache/epub/71/pg71.txt; downloaded file lines [330, 422]"
+  context: Thoreau, an American writer, went to jail rather than pay a tax that supported slavery and the Mexican War. He explains why a person may not have to wait for the majority to change an unjust law.
+  standard_form:
+  - "P1: Unjust laws exist."
+  - "P2 (unstated): A just person should not take part in injustice."
+  - "P3: A government that imprisons anyone unjustly acts unjustly."
+  - "C: A just person should refuse to obey, accepting prison, rather than wait for the majority."
+  reconstructed: true
+  map: P1 + P2 + P3 -> C
+  why: "Lays the groundwork for King: the moral premise ('unjust laws need not be obeyed') is doing all the work, and students can compare Thoreau's reasons with King's."
+  use: lecture example
+  difficulty: 2
+- id: u12-king-just-unjust
+  pattern: "capstone: principle + definition + fact -> verdict"
+  field: history
+  era: past
+  author: Martin Luther King Jr.
+  work: Letter from Birmingham Jail
+  year: 1963
+  where: Cahn, Exploring Philosophy, Part 14 ("Letter from a Birmingham Jail")
+  quote: I would agree with Saint Augustine that “An unjust law is no law at all.” … A just law is a man-made code that squares with the moral law or the law of God. An unjust law is a code that is out of harmony with the moral law.
+  paraphrase: false
+  checked: text
+  checked_against: cahn.txt lines [21183, 21185] (quotation rejoined across a page header / cut marked with …)
+  context: In 1963 King, a Baptist minister and leader of the civil rights movement, was jailed in Birmingham, Alabama for leading a protest. He wrote a letter answering eight white clergymen who had called the protests unwise and untimely.
+  standard_form:
+  - "P1: A law that is out of harmony with the moral law is unjust, and an unjust law is no law at all (no duty to obey)."
+  - "P2: Any law that degrades human personality is out of harmony with the moral law, and segregation statutes degrade human personality."
+  - "P3 (implicit): One may urge people to disobey a law that is no law at all."
+  - "C: One may urge people to disobey segregation laws."
+  reconstructed: true
+  map: P1 + P2 + P3 -> C
+  why: "The capstone text: a long argument where principle, definition and fact are visible in turn. The quotation here covers only P1; P2's reasons are a few lines later. Letter is still under copyright: quote and cite only, and check against the authorised edition."
+  use: story
+  difficulty: 3
+- id: u12-king-moderate
+  pattern: anticipating and answering a counterfeit objection
+  field: history
+  era: past
+  author: Martin Luther King Jr.
+  work: Letter from Birmingham Jail
+  year: 1963
+  where: Cahn, Exploring Philosophy, Part 14 ("Letter from a Birmingham Jail")
+  quote: the Negro’s great stumbling block in the stride toward freedom is not the White Citizen’s Counciler or the Ku Klux Klanner, but the white moderate who is more devoted to “order” than to justice; who prefers a negative peace which is the absence of tension to a positive peace which is the presence of justice
+  paraphrase: false
+  checked: text
+  checked_against: cahn.txt lines [] (quotation rejoined across a page header / cut marked with …)
+  context: King answers the clergymen who said they agreed with his goal but not his methods. He argues that putting calm ahead of justice is itself a moral choice, and a wrong one. (The text uses the 1963 term 'Negro'.)
+  standard_form:
+  - "P1 (the moderate's view): Protests should wait; keeping order and avoiding tension comes first."
+  - "P2 (unstated, King's charge): Putting 'order' first means putting it above justice."
+  - "P3 (King's value premise): Justice matters more than the absence of tension."
+  - "C: The moderate's call to wait is a failure, not a neutral middle position."
+  reconstructed: true
+  map: P2 + P3 -> C; C -x P1
+  why: "A clear case of an unstated value premise being exposed: the moderate's 'reasonable' stance rests on ranking order over justice. A counterfeit 'neutral' position."
+  use: counterfeit
+  difficulty: 2
+- id: u12-douglass-man
+  pattern: consistency argument ("you already accept it")
+  field: history
+  era: past
+  author: Frederick Douglass
+  work: What, to the Slave, Is the Fourth of July? (speech, Rochester NY)
+  year: 1852
+  where: Many editions; Wikisource and teachingamericanhistory.org have full text; this wording reported from My Bondage and My Freedom (1855)
+  quote: Must I undertake to prove that the slave is a man? That point is conceded already.
+  paraphrase: false
+  checked: summary
+  checked_against: Wording as reported by a web search result that attributed it to the 1852 address as reprinted in My Bondage and My Freedom (1855). Page not opened (Wikisource returned 429 and the title is a transcription project page).
+  context: Douglass, who escaped slavery, was invited to speak on 5 July 1852. He tells his white audience they already treat enslaved people as moral agents (laws punish them for crimes), so denying their humanity is inconsistent.
+  standard_form:
+  - "P1: Slave states make laws that punish enslaved people for wrongdoing, as they would anyone with responsibility for their acts."
+  - "P2: Laws like that treat people as persons, not as animals."
+  - "C: The humanity of the enslaved person is conceded already, so it needs no proof from me."
+  reconstructed: true
+  map: P1 + P2 -> C
+  why: A textbook 'you accept X, so you must accept Y' argument. The quoted wording is a summary of a longer passage; the premises are reconstructed from the speech's well-known later lines and need checking against the full text.
+  use: lecture example
+  difficulty: 2
+- id: u12-truth-christ
+  pattern: counterexample / consistency
+  field: history
+  era: past
+  author: Sojourner Truth
+  work: '''Ain''t I a Woman?'' speech, Akron Ohio, as reported by Frances Gage'
+  year: 1851
+  where: Wikiquote, Sojourner Truth, section on the 1851 speech (Gage version, published 1863)
+  quote: That little man in black there, he says women can't have as much rights as men, 'cause Jesus Christ wasn't a woman! … Where did your Christ come from? From God and a woman! Man had nothing to do with Him.
+  paraphrase: false
+  checked: page
+  checked_against: "https://en.wikiquote.org/wiki/Sojourner_Truth (via Wikiquote, the Gage version of the 1851 speech); downloaded file lines [25, 25]"
+  context: Truth, who had been born into slavery, spoke at a women's rights convention in Ohio. A man in the audience (a minister) had argued women should not have equal rights. This wording comes from a version published twelve years later; an 1851 report differs.
+  standard_form:
+  - "P1 (the minister's): Women cannot have as much right as men, because Christ was not a woman."
+  - "P2: Christ came from God and a woman, with no man's part."
+  - "C: The minister's premise, that being male is needed to have rights, fails by his own example."
+  reconstructed: true
+  map: P2 -x P1
+  why: An appeal to a shared religious authority turned against its user. The text is a reported version whose wording is disputed, which is itself a teachable point about source quality.
+  use: exercise
+  difficulty: 2
+- id: u12-swift-modest
+  pattern: satire as counterfeit moral argument
+  field: politics
+  era: past
+  author: Jonathan Swift
+  work: A Modest Proposal
+  year: 1729
+  where: Project Gutenberg ebook 1080
+  quote: a young healthy child well nursed, is, at a year old, a most delicious nourishing and wholesome food, whether stewed, roasted, baked, or boiled
+  paraphrase: false
+  checked: page
+  checked_against: "https://www.gutenberg.org/cache/epub/1080/pg1080.txt; downloaded file lines [121]"
+  context: Swift, an Irish satirist, writes in the voice of a calm planner who proposes that poor Irish families sell their babies as food to the rich. He does not mean it; he is mocking policy-makers who treated the poor as goods.
+  standard_form:
+  - "P1 (the narrator's): The poor are overburdened by children and the rich lack food."
+  - "P2 (the narrator's, unstated): People may be treated as resources if the numbers work."
+  - "C (the narrator's): Sell the babies as food."
+  reconstructed: true
+  map: P1 + P2 -> C
+  why: Looks like a cool economic argument but it is a counterfeit built to expose the unstated value premise (P2) it requires. Students can say what premise would have to be true for it to work and why it is absurd.
+  use: counterfeit
+  difficulty: 2
+- id: u12-wollstonecraft
+  pattern: consistency argument ("you accept X, so you must accept Y")
+  field: politics
+  era: past
+  author: Mary Wollstonecraft
+  work: A Vindication of the Rights of Woman, dedication to M. Talleyrand-Périgord
+  year: 1792
+  where: Project Gutenberg ebook 3420
+  quote: If the abstract rights of man will bear discussion and explanation, those of woman, by a parity of reasoning, will not shrink from the same test
+  paraphrase: false
+  checked: page
+  checked_against: "https://www.gutenberg.org/cache/epub/3420/pg3420.txt; downloaded file lines []"
+  context: Wollstonecraft wrote to a French statesman who had argued for the rights of man in the Revolution but not for women. She says the same reasoning that supports his case supports hers.
+  standard_form:
+  - "P1: The abstract rights of man bear discussion and explanation (you hold this)."
+  - "P2 (unstated): Women are like men in the relevant respect: they share reason."
+  - "C: The rights of woman will bear the same test; you must grant them or give up your principle."
+  reconstructed: false
+  map: P1 + P2 -> C
+  why: "The cleanest 'consistency argument': it uses the opponent's own principle. The unstated premise (P2) is where the opponent can push back, and students can find it."
+  use: lecture example
+  difficulty: 1
+- id: u12-lincoln-hodges
+  pattern: moral judgment vs duty (is/ought in office)
+  field: politics
+  era: past
+  author: Abraham Lincoln
+  work: Letter to Albert G. Hodges
+  year: 1864
+  where: Wikiquote, Abraham Lincoln, "If Slavery Is Not Wrong, Nothing Is Wrong" (1864)
+  quote: I am naturally anti-slavery. If slavery is not wrong, nothing is wrong. I can not remember when I did not so think, and feel. And yet I have never understood that the Presidency conferred upon me an unrestricted right to act officially upon this judgment and feeling.
+  paraphrase: false
+  checked: page
+  checked_against: "https://en.wikiquote.org/wiki/Abraham_Lincoln (via Wikiquote, which cites the 4 April 1864 letter to Hodges); downloaded file lines [1127]"
+  context: Lincoln, the US president during the Civil War, wrote to a Kentucky newspaper editor explaining his policy on slavery. He distinguishes his private moral judgment from what his office and oath allowed him to do.
+  standard_form:
+  - "P1: Slavery is wrong."
+  - "P2: As President I swore to preserve the Constitution, which limited what I could officially do about slavery."
+  - "P3 (unstated): An oath binds me even where it conflicts with my private moral view."
+  - "C: My moral judgment on slavery does not alone justify official action against it."
+  reconstructed: true
+  map: P2 + P3 -> C
+  why: Shows a value claim (P1) that does not automatically yield an 'ought'; a second value premise (about oaths) has to be added. Good for the idea that moral arguments can fail to move from a judgment to a duty.
+  use: lecture example
+  difficulty: 2
+- id: u12-hugo-bread
+  pattern: appeal to circumstances (does need excuse theft?)
+  field: fiction
+  era: past
+  author: Victor Hugo
+  work: Les Misérables, Book 2, ch. 6-7 (trans. Isabel Hapgood)
+  year: 1862
+  where: Project Gutenberg ebook 135 (Volume I, Fantine; Jean Valjean)
+  quote: He recognized the fact that he was not an innocent man unjustly punished. He admitted that he had committed an extreme and blameworthy act; that that loaf of bread would probably not have been refused to him had he asked for it
+  paraphrase: false
+  checked: page
+  checked_against: "https://www.gutenberg.org/cache/epub/135/pg135.txt; downloaded file lines [5340]"
+  context: In Hugo's novel, Jean Valjean has just left prison after nineteen years for breaking a window to steal a loaf of bread for his sister's starving children. This passage shows him putting himself on trial in his own mind, admitting fault before blaming society.
+  standard_form:
+  - "P1: Valjean stole bread, which was a wrongful act (he concedes this)."
+  - "P2: He might have got the bread by asking or by waiting."
+  - "P3 (what follows in the text): Nineteen years in prison is out of proportion to the offence."
+  - "C (what follows in the text): The punishment, not only the theft, was unjust."
+  reconstructed: true
+  map: P1 + P2 -> concession; P3 -> C
+  why: "A story where both facts and values are in play: a fair argument grants the other side's best points before arguing proportionality. Popular and needs no prior knowledge, since the bread-theft premise is simple."
+  use: lecture example
+  difficulty: 2
+- id: u12-goodplace-organ
+  pattern: counterexample to a principle (utilitarianism)
+  field: popular
+  era: current
+  author: Michael Schur (creator); Ted Danson as the character Michael
+  work: The Good Place, season 2, "The Trolley Problem"
+  year: 2017
+  where: Wikiquote, The Good Place, Chapter 19 – The Trolley Problem [2.6]
+  quote: These five people all need organ transplants, or they will die. Eleanor's perfectly healthy. Chidi, do you want to slice her open and use her organs to save the five sick people?
+  paraphrase: false
+  checked: page
+  checked_against: "https://en.wikiquote.org/wiki/The_Good_Place (via Wikiquote; Chapter 19, The Trolley Problem [2.6]); downloaded file lines [759]"
+  context: In a TV comedy set in the afterlife, Chidi (an ethics professor) is teaching a demon-turned-student named Michael the trolley problem. Michael, hearing that saving five lives is better than saving one, proposes a different case with a character Chidi likes.
+  standard_form:
+  - "P1 (the principle being tested): It is right to do whatever saves the most lives."
+  - "P2: Killing one healthy person to give her organs to five sick people would save the most lives."
+  - "P3: Killing the healthy person would be wrong (the case is meant to show this)."
+  - "C: P1 is not an adequate principle."
+  reconstructed: true
+  map: P1 + P2 + P3 -> C
+  why: A funny, familiar instance of a counterexample to a principle. The test only works if the audience shares P3, so students can ask whether anyone does not.
+  use: lecture example
+  difficulty: 1
+- id: u12-spiderman-power
+  pattern: principle + fact -> verdict (ability is not permission)
+  field: popular
+  era: recent
+  author: David Koepp (screenplay); Cliff Robertson as Uncle Ben
+  work: Spider-Man (film)
+  year: 2002
+  where: "Wikiquote, Spider-Man (2002 film); also the 1962 comic Amazing Fantasy #15 caption"
+  quote: This guy, Flash Thompson, he probably deserved what happened. But just because you can beat him up, doesn't give you the right to. Remember, with great power comes great responsibility.
+  paraphrase: false
+  checked: page
+  checked_against: "https://en.wikiquote.org/wiki/Spider-Man_(2002_film) (via Wikiquote; italics for emphasis dropped); downloaded file lines [58]"
+  context: Peter Parker, a teenager, has just fought a school bully after getting sudden new strength from a spider bite. His uncle Ben warns him that being able to hurt someone does not mean he has a right to.
+  standard_form:
+  - "P1 (stated): Being able to beat someone up does not give you the right to."
+  - "P2 (unstated): Those with greater power have greater responsibility to use it well."
+  - "P3: Peter now has more power than before."
+  - "C (unstated): Peter must not use his strength to beat up Flash, even if Flash deserved it."
+  reconstructed: true
+  map: P1 + P2 + P3 -> C
+  why: The unstated value principle ('with great power comes great responsibility') is a clean line students recognise. Note that the unstated bridge 'power carries responsibility' is itself a value claim open to question.
+  use: lecture example
+  difficulty: 1
+- id: u12-kavanaugh-ncaa
+  pattern: consistency argument across cases
+  field: law
+  era: current
+  author: Justice Brett Kavanaugh
+  work: NCAA v. Alston, concurring opinion, 594 U.S. ___ (2021)
+  year: 2021
+  where: supremecourt.gov/opinions/20pdf/20-512_gfbh.pdf, Kavanaugh concurring, p. 3
+  quote: The NCAA’s business model would be flatly illegal in almost any other industry in America. All of the restaurants in a region cannot come together to cut cooks’ wages on the theory that “customers prefer” to eat food from low-paid cooks.
+  paraphrase: false
+  checked: page
+  checked_against: "https://www.supremecourt.gov/opinions/20pdf/20-512_gfbh.pdf (pdftotext; line-end hyphen rejoined); downloaded file lines [1664]"
+  context: The Supreme Court ruled that the NCAA could not restrict some education-related benefits for college athletes. In a separate opinion, Justice Kavanaugh went further and compared the NCAA's rules about unpaid athletes with practices that would be illegal elsewhere.
+  standard_form:
+  - "P1: Agreeing to cap workers' pay is illegal in restaurants, law firms, hospitals and news organisations."
+  - "P2: The NCAA's rules cap athletes' pay, and the reasons it gives (tradition, 'amateurism') are like the reasons rejected in those cases."
+  - "P3 (unstated): Like cases should be treated alike."
+  - "C: The NCAA's model deserves the same scrutiny and may be illegal."
+  reconstructed: true
+  map: P1 + P2 + P3 -> C
+  why: "A consistency argument by a court. It addresses a live campus issue (paying college athletes) without needing a partisan premise: the value premise is 'treat like cases alike', and students can ask whether college sports differ in a relevant way (education, amateur status)."
+  use: activity
+  difficulty: 2
+- id: u12-amodei-jobs
+  pattern: forecast with an unstated value premise
+  field: technology
+  era: current
+  author: Dario Amodei
+  work: "Interview with Axios, \"Behind the Curtain: A white-collar bloodbath\""
+  year: 2025
+  where: axios.com, 28 May 2025; wording reported in secondary outlets
+  quote: Cancer is cured, the economy grows at 10% a year, the budget is balanced — and 20% of people don't have jobs
+  paraphrase: false
+  checked: summary
+  checked_against: Reported by a web search summary of secondary outlets as Amodei's description of a possible scenario; Axios page not opened.
+  context: Amodei, who runs an AI company, warned in an interview that AI could remove many entry-level office jobs. He described a future in which medicine and the economy improve while many people lose their jobs. Economists disagree on whether it will happen.
+  standard_form:
+  - "P1: AI may soon do much of the entry-level white-collar work now done by people (a prediction)."
+  - "P2 (unstated): Mass unemployment is bad even if the economy grows and diseases are cured."
+  - "C (unstated): Governments and firms should act now to prepare."
+  reconstructed: true
+  map: P1 + P2 -> C
+  why: Students will find the factual forecast (P1) is debated, but the value premise (P2) and the 'should' conclusion are never stated. Shows how a prediction becomes a policy claim only with a value premise.
+  use: exercise
+  difficulty: 2
+- id: u12-chicago-speech
+  pattern: appeal to principle vs appeal to harm
+  field: education
+  era: current
+  author: University of Chicago Committee on Freedom of Expression (chair Geoffrey Stone)
+  work: Report of the Committee on Freedom of Expression (the "Chicago Statement")
+  year: 2015
+  where: provost.uchicago.edu/reports/report-committee-freedom-expression
+  quote: null
+  paraphrase: true
+  checked: summary
+  checked_against: Search results describe the report (July 2014 committee; statement dated 6 January 2015); the source was not opened and the key sentence could not be confirmed by search. Fetch the full report before use.
+  context: "The University of Chicago set out a principle for campus speech: the university should not shield members from ideas they find offensive, and counter-speech is the response to speech one dislikes. Many colleges have adopted similar statements; others argue that some speech harms students' ability to take part in campus life."
+  standard_form:
+  - "P1: A university exists to examine ideas, including offensive and disagreeable ones."
+  - "P2 (unstated value premise): Open debate is worth the discomfort it can cause."
+  - "P3: Shielding people from ideas stops this examination."
+  - "C: The university should not restrict speech because it is offensive, and should respond with more speech."
+  reconstructed: true
+  map: P1 + P2 + P3 -> C
+  why: A live campus issue with real arguments on both sides, and explicit principles at stake. Needs a second candidate for the other side (speech that harms access to education) before use; wording must be confirmed first.
+  use: activity
+  difficulty: 2

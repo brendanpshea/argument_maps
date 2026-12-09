@@ -11,6 +11,7 @@ entries:
   quote: I begin with the assumption that suffering and death from lack of food, shelter, and medical
     care are bad. … if it is in our power to prevent something bad from happening, without thereby sacrificing
     anything of comparable moral importance, we ought, morally, to do it.
+  paraphrase: false
   checked: text
   checked_against: cahn.txt lines 18978 and 18984-18985 (two spans joined by the ellipsis)
   context: Singer is arguing about the 1971 Bengal famine, and what people in rich countries owe to strangers.
@@ -21,6 +22,7 @@ entries:
   - 'P3 (unstated in this passage; he argues it later in the essay): We can prevent some of that suffering
     without sacrificing anything of comparable moral importance.'
   - 'C (unstated in this passage): We ought, morally, to help prevent some of that suffering.'
+  reconstructed: false
   map: P1 + P2 + P3 -> C
   why: A clean three-premise linked argument whose conclusion is left for the reader to draw; delete any
     one premise and nothing follows, and the real fight is over P3.
@@ -37,6 +39,7 @@ entries:
     many free translations online
   quote: For all good and evil consists in sensation, but death is deprivation of sensation. And therefore
     a right understanding that death is nothing to us
+  paraphrase: false
   checked: text
   checked_against: cahn.txt lines 27361-27362
   context: Epicurus argues that fear of death is a mistake, in a letter meant to teach a calm way of living.
@@ -45,6 +48,7 @@ entries:
   - 'P2: Death is the deprivation of sensation.'
   - 'IC: Death is neither good nor evil for the person who dies; it is nothing to us.'
   - 'C (unstated here): It is a mistake to fear death.'
+  reconstructed: false
   map: P1 + P2 -> IC -> C
   why: Two stated premises give a conclusion that then works as a premise for a further, unstated conclusion;
     students will want to push back on P1.
@@ -61,6 +65,7 @@ entries:
     Gutenberg and other free editions
   quote: A man finding a watch or any other machine in a desert island would conclude that there had once
     been men in that island.
+  paraphrase: false
   checked: text
   checked_against: cahn.txt lines 5312-5313
   context: Hume is giving an everyday example of reasoning from a present fact to an absent one.
@@ -68,6 +73,7 @@ entries:
   - 'P1: There is a watch (or other machine) on this desert island.'
   - 'P2 (unstated; Hume supplies a version a few lines later): Machines are made by people.'
   - 'C: There were once people on this island.'
+  reconstructed: false
   map: P1 + P2 -> C
   why: 'The easiest possible missing premise, and a natural partner for Holmes: the evidence only points
     to the conclusion once the general claim is added.'
@@ -83,6 +89,7 @@ entries:
   where: Cahn (ed.), Exploring Philosophy, 6th ed. (Oxford University Press), Part 13 (Life and Death)
   quote: death is nothing dreadful, or else Socrates would have thought it so. No, the only dreadful thing
     about it is men's judgement that it is dreadful.
+  paraphrase: false
   checked: text
   checked_against: cahn.txt lines 27693-27694 (spelling "judgement" as in Cahn)
   context: Epictetus claims that what upsets us is our judgements of events, not the events themselves;
@@ -92,6 +99,7 @@ entries:
   - 'P2 (unstated): Socrates did not think death dreadful.'
   - 'P3 (unstated): Socrates was a reliable judge of whether death is dreadful.'
   - 'C: Death is not dreadful in itself.'
+  reconstructed: false
   map: P1 + P2 + P3 -> C
   why: The conclusion rests on P3, an appeal to a famous person; it also connects back to the trial of
     Socrates in unit 1.
@@ -100,7 +108,7 @@ entries:
 - id: u02-cahn-hard-determinism
   pattern: chain
   field: philosophy
-  era: past
+  era: current
   author: Steven M. Cahn
   work: '"Freedom or Determinism?" (introduction to the free-will readings), summarising hard determinism,
     in Exploring Philosophy'
@@ -109,6 +117,7 @@ entries:
   quote: Because you obviously have no control over events that occurred before your birth, and because
     these earlier events determined the later ones, it follows that you have no control over your present
     actions. In short, you do not have free will.
+  paraphrase: false
   checked: text
   checked_against: cahn.txt lines 8326-8328
   context: Cahn sets out the hard determinist's case, which he goes on to discuss; he is not endorsing
@@ -119,6 +128,7 @@ entries:
   - 'IC: You have no control over your present actions.'
   - 'P3 (unstated): If you have no control over your actions, you do not have free will.'
   - 'C: You do not have free will.'
+  reconstructed: false
   map: P1 + P2 -> IC; IC + P3 -> C
   why: A short chain in which students must notice that "it follows that" marks a stopping point on the
     way, not the end, and that the last step needs its own premise.
@@ -135,6 +145,7 @@ entries:
     online
   quote: Since no man has a natural authority over his fellow man, and since force is not the source of
     right, convention remains as the basis of all legitimate authority among men.
+  paraphrase: false
   checked: text
   checked_against: salmon.txt line 2648-2649
   context: Rousseau is asking what could make it legitimate for anyone to rule over anyone else.
@@ -144,6 +155,7 @@ entries:
   - 'P3 (unstated): Legitimate authority must rest on nature, force or convention; there is no fourth
     possibility.'
   - 'C: Convention is the basis of all legitimate authority among men.'
+  reconstructed: false
   map: P1 + P2 + P3 -> C
   why: Two stated premises look like enough, but the argument only works if the list of possible sources
     is complete; that unstated list is where an objector would push.
@@ -161,6 +173,7 @@ entries:
   quote: First, if any opinion is compelled to silence, that opinion may, for aught we can certainly know,
     be true. To deny this is to assume our own infallibility. Secondly, though the silenced opinion be
     an error, it may, and very commonly does, contain a portion of truth
+  paraphrase: false
   checked: text
   checked_against: cahn.txt lines 22525-22527 (two of the four grounds; Mill calls them "four distinct
     grounds" at line 22522)
@@ -172,6 +185,7 @@ entries:
   - 'P3 (in the passage, not quoted): Even a true opinion, if never contested, will be held as a prejudice.'
   - 'P4 (in the passage, not quoted): The meaning of an uncontested doctrine is in danger of being lost.'
   - 'C (stated just before the passage): Freedom of opinion and of its expression is necessary.'
+  reconstructed: true
   map: P1 -> C; P2 -> C; P3 -> C; P4 -> C
   why: Mill numbers his reasons himself and each stands without the others, which makes this the cleanest
     convergent example; students can test it by deleting one ground and seeing the case still stand.
@@ -188,6 +202,7 @@ entries:
   quote: Since reason alone can never produce any action or give rise to volition [desire], I infer that
     the same faculty [reason] is incapable of preventing volition or of disputing the preference with
     any passion or emotion.
+  paraphrase: false
   checked: text
   checked_against: salmon.txt lines 2139-2140 (brackets are Salmon's)
   context: Hume is arguing that feelings, not reason, drive what we do.
@@ -195,6 +210,7 @@ entries:
   - 'P1: Reason alone can never produce any action or give rise to desire.'
   - 'P2 (unstated): Whatever cannot produce an activity cannot prevent it either.'
   - 'C: Reason alone cannot prevent desire or dispute any passion.'
+  reconstructed: false
   map: P1 + P2 -> C
   why: The missing premise is the whole argument and it looks false (a wall can stop a ball it could never
     start), so students can both find it and attack it.
@@ -208,19 +224,23 @@ entries:
   work: '"Silver Blaze", in The Memoirs of Sherlock Holmes'
   year: 1892
   where: 'Project Gutenberg (ebook #834) or Standard Ebooks'
-  quote: To the curious incident of the dog in the night-time. … The dog did nothing in the night-time.
-    … That was the curious incident
-  checked: reported
-  checked_against: Search results summarising the exchange from Standard Ebooks, Project Gutenberg and
-    Wikipedia pages; full page text was not retrievable, so speaker tags and punctuation between the cuts
-    are not confirmed. Check against Gutenberg before use.
-  context: Inspector Gregory asks Holmes whether there is any point he wants to draw to his attention
-    in the case of a stolen racehorse.
+  quote: “Is there any point to which you would wish to draw my attention?” “To the curious incident of
+    the dog in the night-time.” “The dog did nothing in the night-time.” “That was the curious incident,”
+    remarked Sherlock Holmes.
+  paraphrase: false
+  checked: page
+  checked_against: Project Gutenberg ebook 834 (https://www.gutenberg.org/cache/epub/834/pg834.txt), "Silver
+    Blaze", lines 951-958 of the downloaded file; curly quotation marks as in the source. Earlier wording
+    from search summaries was shortened; this replaces it.
+  context: Holmes, a detective, is visiting a stable where a racehorse has vanished and its trainer was
+    killed. Inspector Gregory of the local police asks whether there is anything Holmes wants to point
+    out, and Holmes names the dog that did nothing.
   standard_form:
   - 'P1: The dog did nothing in the night-time (it did not bark).'
   - 'P2 (unstated): A dog would have barked if a stranger had come into the stable.'
   - 'C (unstated at this point; Holmes draws it out later in the story): Whoever took the horse was not
     a stranger to the dog.'
+  reconstructed: false
   map: P1 + P2 -> C
   why: The evidence is something that did not happen, so students must say out loud what the missing premise
     is before the clue means anything.
@@ -234,12 +254,14 @@ entries:
   work: '"Silver Blaze", in The Memoirs of Sherlock Holmes'
   year: 1892
   where: 'Project Gutenberg (ebook #834) or Standard Ebooks'
-  quote: he had not barked enough to arouse the two lads in the loft. Obviously the midnight visitor was
-    someone whom the dog knew well.
-  checked: reported
-  checked_against: Search results quoting the sentence (Wikipedia-derived page; Standard Ebooks and Wikisource
-    texts described as using "arouse"). Some editions print "some one" for "someone". The words before
-    "he had not barked" are not quoted because I could not confirm them.
+  quote: a dog was kept in the stables, and yet, though some one had been in and had fetched out a horse,
+    he had not barked enough to arouse the two lads in the loft. Obviously the midnight visitor was some
+    one whom the dog knew well.
+  paraphrase: false
+  checked: page
+  checked_against: Project Gutenberg ebook 834 (https://www.gutenberg.org/cache/epub/834/pg834.txt), "Silver
+    Blaze", lines 1128-1132 of the downloaded file (the source prints "some one" as two words; the quotation
+    begins mid-sentence after "The Simpson incident had shown me that").
   context: Holmes explains to Watson how the dog's silence told him who had come to the stable.
   standard_form:
   - 'P1: A dog was kept in the stables.'
@@ -247,6 +269,7 @@ entries:
   - 'P3: The dog did not bark enough to wake the two stable lads in the loft.'
   - 'P4 (unstated): A dog barks at strangers loudly enough to wake the lads.'
   - 'C: The midnight visitor was someone the dog knew well.'
+  reconstructed: false
   map: P1 + P2 + P3 + P4 -> C
   why: Holmes states the evidence and the conclusion and leaves out the one general claim about dogs that
     joins them, which is what students will name when asked what he assumes.
@@ -265,6 +288,7 @@ entries:
     upon his right forefinger, and a bulge in the side of his top hat to show where he has secreted his
     stethoscope, I must be dull indeed if I do not pronounce him to be an active member of the medical
     profession.
+  paraphrase: false
   checked: text
   checked_against: salmon.txt lines 4604-4606
   context: Holmes explains to Watson how he knew, without being told, that Watson had gone back to medical
@@ -274,6 +298,7 @@ entries:
   - 'P2: He has a black mark of nitrate of silver on his right forefinger.'
   - 'P3: His top hat bulges where a stethoscope could be hidden.'
   - 'C: He is an active member of the medical profession.'
+  reconstructed: false
   map: P1 -> C; P2 -> C; P3 -> C
   why: Three separate clues each point to the same conclusion, so losing one weakens but does not destroy
     the case; the shoe clue earlier in the same speech (mud scored off the sole, so wet weather) is a
@@ -288,13 +313,16 @@ entries:
   work: Testimony to the Rogers Commission on the Challenger accident, hearing of 11 February 1986
   year: 1986
   where: Feynman, What Do You Care What Other People Think? (1988); Rogers Commission Report, vol. 4
-  quote: for a few seconds at least and more seconds than that, there is no resilience in this particular
-    material when it is at a temperature of 32 degrees
-  checked: reported
-  checked_against: Motherboard/Vice, "The Challenger Disaster's Minority Report" (via search result).
-    One search summary suggested that outlet may be paraphrasing and gave a variant ("For more than a
-    few seconds, there's no resilience... at 32 degrees"). Treat as unconfirmed against the official hearing
-    transcript; check before it goes on a slide.
+  quote: I put it in ice water, and I discovered that when you put some pressure on it for a while and
+    then undo it it doesn't stretch back. … for a few seconds at least, and more seconds than that, there
+    is no resilience in this particular material when it is at a temperature of 32 degrees.
+  paraphrase: false
+  checked: page
+  checked_against: Wikiquote, Richard Feynman (https://en.wikiquote.org/wiki/Richard_Feynman), section
+    on the Rogers Commission, which cites Rogers Commission Report vol. 4, p. 680 (hearing of 11 February
+    1986) and Gleick, Genius, p. 423. The cut omits "It stays the same dimension. In other words,"; the
+    opening "I took this stuff I got out of your [O-ring] seal and" is also left out. The NASA transcript
+    itself was not opened.
   context: Feynman dropped a piece of the rocket-booster rubber seal, squeezed in a clamp, into ice water
     to show a committee what cold does to it.
   standard_form:
@@ -302,6 +330,7 @@ entries:
   - 'P2 (unstated here): The morning of the launch was at or near freezing.'
   - 'P3 (unstated here): The joint seal depends on the rubber springing back quickly.'
   - 'C (unstated here): Cold is a likely cause of the seal failure.'
+  reconstructed: true
   map: P1 + P2 + P3 -> C
   why: A demonstration that proves nothing until two unstated facts (the launch temperature, what the
     seal must do) are added; students see how a simple experiment becomes an argument.
@@ -310,7 +339,7 @@ entries:
 - id: u02-jobs-calligraphy
   pattern: chain
   field: technology
-  era: past
+  era: recent
   author: Steve Jobs
   work: Commencement address, Stanford University, 12 June 2005 (as quoted in Salmon)
   year: 2005
@@ -319,6 +348,7 @@ entries:
   quote: It was the first computer with beautiful typography. If I had never dropped in on that single
     course in college, the Mac would have never had multiple typefaces or proportionally spaced fonts.
     And since Windows just copied the Mac, it's likely that no personal computer would have them.
+  paraphrase: false
   checked: text
   checked_against: salmon.txt lines 1985-1995 (a page break falls after "fonts. And"; the sentence is
     rejoined)
@@ -330,6 +360,7 @@ entries:
   - 'IC: Without that course, the Mac would not have had multiple typefaces or proportionally spaced fonts.'
   - 'P3: Windows copied the Mac.'
   - 'C: Without that course, it is likely that no personal computer would have had them.'
+  reconstructed: true
   map: P1 + P2 -> IC; IC + P3 -> C
   why: Each sentence leans on the one before it, so it is a chain you can read off the page; it is also
     a counterfactual, which invites students to ask whether the first link is the only cause.
@@ -347,6 +378,7 @@ entries:
     It is also illegal to teach what Christ taught on the subject of non-resistance. Therefore, whoever
     wishes to avoid being a criminal must profess to agree with Christ's teachings but must avoid saying
     what that teaching was.
+  paraphrase: false
   checked: text
   checked_against: salmon.txt line 1665-1667
   context: Russell is mocking the law by following its two rules to their joint result.
@@ -355,6 +387,7 @@ entries:
   - 'P2: It is also illegal to teach what Christ taught on the subject of non-resistance.'
   - 'C: Whoever wishes to avoid being a criminal must profess to agree with Christ''s teachings but must
     avoid saying what they were.'
+  reconstructed: false
   map: P1 + P2 -> C
   why: Neither premise alone gives the conclusion; the point only appears when they are combined, so it
     is a funny and clear linked example.
@@ -368,12 +401,14 @@ entries:
   work: Concurring opinion, Whitney v. California, 274 U.S. 357
   year: 1927
   where: Constitution Center case library; Library of Congress; many law sites
-  quote: If there be time to expose through discussion the falsehood and fallacies … the remedy to be
-    applied is more speech, not enforced silence. Only an emergency can justify repression.
-  checked: reported
-  checked_against: Search results from Constitution Center, MTSU First Amendment Encyclopedia, Columbia
-    Global Freedom of Expression, Freedom Forum. The words between the cut are "to avert the evil by the
-    processes of education," as I remember them; they are left out of the quotation for that reason.
+  quote: If there be time to expose through discussion the falsehood and fallacies, to avert the evil
+    by the processes of education, the remedy to be applied is more speech, not enforced silence. Only
+    an emergency can justify repression.
+  paraphrase: false
+  checked: page
+  checked_against: Wikisource, Whitney v. California/Concurrence Brandeis (https://en.wikisource.org/wiki/Whitney_v._California/Concurrence_Brandeis),
+    the paragraph beginning "Those who won our independence by revolution"; read in the raw wikitext,
+    no cut.
   context: Brandeis explains when a state may punish speech it thinks dangerous.
   standard_form:
   - 'P1: If there is time to answer falsehood through discussion, the remedy is more speech, not enforced
@@ -381,6 +416,7 @@ entries:
   - 'P2: Only an emergency can justify repression.'
   - 'P3 (unstated): An emergency is a situation in which there is no time to answer by discussion.'
   - 'C (unstated): Speech may be suppressed only when there is no time to answer it with more speech.'
+  reconstructed: false
   map: P1 + P2 + P3 -> C
   why: The conclusion is the famous principle but is never written as a sentence in the quoted lines;
     students must assemble it from a conditional and a rule.
@@ -396,7 +432,8 @@ entries:
   where: Fordham Modern History Sourcebook; Wikisource
   quote: 'The only question left to be settled now is: Are women persons? … Being persons, then, women
     are citizens'
-  checked: reported
+  paraphrase: false
+  checked: summary
   checked_against: Fordham Modern History Sourcebook and Wikisource (per search results); punctuation
     varies between versions ("settled, now, is"). The cut sentence is left out because I could not see
     it.
@@ -405,6 +442,7 @@ entries:
   - 'P1 (unstated here): All persons born or naturalised in the United States are citizens.'
   - 'P2: Women are persons (she doubts any opponent will deny it).'
   - 'C: Women are citizens.'
+  reconstructed: false
   map: P1 + P2 -> C
   why: Her whole case is reduced to one open question, which students can identify as the second premise;
     the first is assumed.
@@ -413,21 +451,23 @@ entries:
 - id: u02-kaepernick-anthem
   pattern: linked
   field: sport
-  era: past
+  era: current
   author: Colin Kaepernick
   work: Interview with Steve Wyche, NFL Media, 27 August 2016
   year: 2016
   where: NFL.com; reproduced by NBC Sports, The Score and others
   quote: I am not going to stand up to show pride in a flag for a country that oppresses black people
     and people of color.
-  checked: reported
-  checked_against: Search results attributing this exact sentence to the Wyche interview in NBC Sports,
-    The Score, Yahoo and CBS Detroit; wording reported as consistent across outlets.
+  paraphrase: false
+  checked: page
+  checked_against: Wikiquote, Colin Kaepernick (https://en.wikiquote.org/wiki/Colin_Kaepernick), first
+    quotation, which cites Steve Wyche, NFL Media, 27 August 2016. The NFL.com page itself was not opened.
   context: A San Francisco 49ers quarterback explains why he sat during the national anthem before a game.
   standard_form:
   - 'P1: The United States is a country that oppresses black people and people of color.'
   - 'P2 (unstated): One should not show pride in a flag for a country that oppresses people.'
   - 'C: I am not going to stand to show pride in the flag.'
+  reconstructed: false
   map: P1 + P2 -> C
   why: The reason is folded inside the conclusion sentence, so students have to pull it out; the contested
     part is both P1 and the unstated P2.
@@ -443,9 +483,11 @@ entries:
   where: Folger Digital Texts (folgerdigitaltexts.org); RSC Shakespeare Learning Zone
   quote: Hath not a Jew eyes? … If you prick us, do we not bleed? If you tickle us, do we not laugh? If
     you poison us, do we not die? And if you wrong us, shall we not revenge?
-  checked: reported
-  checked_against: Folger Digital Texts and RSC (per search results); capitalisation after the question
-    marks follows modern editions and may differ in others.
+  paraphrase: false
+  checked: page
+  checked_against: Project Gutenberg ebook 1515 (https://www.gutenberg.org/cache/epub/1515/pg1515.txt),
+    The Merchant of Venice, Act 3 scene 1, lines 1993-1999 of the downloaded file (the cut covers the
+    list of hands, organs, senses, passions).
   context: Shylock answers a man who asks why he wants a pound of flesh from the Christian who has abused
     him.
   standard_form:
@@ -453,6 +495,7 @@ entries:
     do.'
   - 'P2 (unstated): People who are wronged take revenge.'
   - 'C (unstated): Jews, like Christians, will take revenge when wronged.'
+  reconstructed: true
   map: P1 + P2 -> C
   why: The whole speech is questions, so students must turn each question into a claim and notice that
     the conclusion is the thing the last question asks for.
@@ -461,7 +504,7 @@ entries:
 - id: u02-nyt-gitmo
   pattern: unstated conclusion
   field: other
-  era: past
+  era: recent
   author: The New York Times Editorial Page
   work: '"The Women of Gitmo" (as quoted in Salmon)'
   year: 2005
@@ -471,6 +514,7 @@ entries:
     runs her fingers through his hair suggestively or watches him disrobe? If devout Muslims become terrorists
     because they believe Western civilization is depraved, does it make sense to try to unnerve them by
     having Western women behave like trollops?
+  paraphrase: false
   checked: text
   checked_against: salmon.txt lines 1439-1444 (the cut is "who has withstood months of physical and psychological
     abuse")
@@ -482,6 +526,7 @@ entries:
   - 'P2: If devout Muslims become terrorists because they think Western civilization is depraved, it makes
     no sense to unnerve them by having Western women behave as the editorial describes.'
   - 'C (unstated): The tactic is pointless and should stop.'
+  reconstructed: true
   map: P1 -> C; P2 -> C
   why: Two rhetorical questions carry all the reasons and the conclusion appears nowhere; a good first
     exercise in turning questions into statements. Contains sensitive subject matter.
@@ -490,7 +535,7 @@ entries:
 - id: u02-aap-start-times
   pattern: linked
   field: medicine
-  era: past
+  era: recent
   author: American Academy of Pediatrics (Judith Owens et al.)
   work: '"School Start Times for Adolescents", policy statement, Pediatrics 134(3):642-649'
   year: 2014
@@ -498,7 +543,8 @@ entries:
   quote: … implicates earlier school start times (ie, before 8:30 AM) as a key modifiable contributor
     to insufficient sleep … delaying school start times is an effective countermeasure to chronic sleep
     loss
-  checked: reported
+  paraphrase: false
+  checked: summary
   checked_against: Two spans, both appearing in search results quoting the abstract (PubMed Central and
     associated reports). Psychiatric News was said to quote a variant ("8:30 a.m. or earlier") so the
     ie-clause should be checked against the policy statement itself.
@@ -509,6 +555,7 @@ entries:
   - 'P3: Delaying start times is an effective countermeasure to chronic sleep loss.'
   - 'C (the policy''s recommendation, stated elsewhere): Middle and high schools should start at 8:30
     AM or later.'
+  reconstructed: false
   map: P1 + P2 + P3 -> C
   why: 'The word "modifiable" carries a lot: it is what turns a cause of the problem into a reason to
     act; good for the school-start-time case.'
@@ -525,7 +572,8 @@ entries:
   quote: The mental health crisis among young people is an emergency — and social media has emerged as
     an important contributor. … Evidence from tobacco studies show that warning labels can increase awareness
     and change behavior.
-  checked: reported
+  paraphrase: false
+  checked: summary
   checked_against: ABC News (abc7ny.com), via search results; AJC, Fortune and Axios also covered the
     op-ed. I did not see the op-ed itself, so the dash and the grammar ("show") are as the news report
     prints them. Check against the Times before use.
@@ -538,6 +586,7 @@ entries:
   - 'P4: Evidence from tobacco studies shows that warning labels can increase awareness and change behavior.'
   - 'P5 (unstated): Warning labels would work on social media as they do on tobacco.'
   - 'C: Congress should require a surgeon general''s warning label on social media.'
+  reconstructed: false
   map: P1 + P2 + P3 -> IC; IC + P4 + P5 -> C
   why: Two stacked linked steps with an obvious analogy hiding in the second; critics said the evidence
     for P2 is weak, which makes it a good case for asking which premise to doubt.
@@ -553,16 +602,17 @@ entries:
   where: Supreme Court of the United States; Constitution Center case library; NPR
   quote: Roe was egregiously wrong from the start. Its reasoning was exceptionally weak, and the decision
     has had damaging consequences.
-  checked: reported
-  checked_against: Search results (Marquette Law reproduction of the opinion, Constitution Center, NPR,
-    SCOTUSblog; NPR and SCOTUSblog quote a variant from the syllabus, so confirm against the opinion's
-    own text).
+  paraphrase: false
+  checked: page
+  checked_against: Supreme Court of the United States, slip opinion (https://www.supremecourt.gov/opinions/21pdf/19-1392_6j37.pdf),
+    opinion of the Court (Alito), part VI; text extracted with pdftotext; the three sentences are consecutive.
   context: The majority overrules Roe v. Wade, the 1973 decision that recognised a constitutional right
     to abortion.
   standard_form:
   - 'P1: The reasoning of Roe was exceptionally weak.'
   - 'P2: The decision has had damaging consequences.'
   - 'C: Roe was egregiously wrong from the start (and should be overruled).'
+  reconstructed: false
   map: P1 -> C; P2 -> C
   why: Two independent reasons for the same verdict; but they are different kinds (about the decision's
     reasoning and about its effects), and students can ask whether P2 shows it was wrong "from the start".
@@ -581,7 +631,8 @@ entries:
     failure of the federal minimum wage to keep up with the economic reality facing hard-working Americans
     every day. … This bipartisan legislation would ensure that workers across America benefit from higher
     wages.
-  checked: reported
+  paraphrase: false
+  checked: summary
   checked_against: Search summary of CBS News naming these three sentences; the first sentence also appears
     in the joint press release. I did not see the CBS article text, so whether the third sentence follows
     immediately is not confirmed (hence the cut).
@@ -594,6 +645,7 @@ entries:
   - 'P4 (unstated): Raising the minimum wage to $15 and indexing it fixes that failure without costing
     workers more than they gain.'
   - 'C: This bill would ensure that workers benefit from higher wages.'
+  reconstructed: false
   map: P1 + P2 + P3 + P4 -> C
   why: P4 is where the whole economics debate lives (job losses vs. higher pay), and it is never stated,
     so students can see why the missing premise is the interesting part.
@@ -608,7 +660,8 @@ entries:
   year: 2024
   where: pm.gov.au transcripts; reported by NPR (npr.org/2024/11/07/nx-s1-5182775/australia-social-media-ban-children)
   quote: Social media is doing harm to our kids and I'm calling time on it
-  checked: reported
+  paraphrase: false
+  checked: summary
   checked_against: NPR, 7 Nov 2024, via search results; another search summary gave the same sentence
     with a comma before "and". Check the PM's transcript for punctuation.
   context: The Australian government announces a plan to bar under-16s from social media accounts.
@@ -617,6 +670,7 @@ entries:
   - 'P2 (unstated): A government should act to stop harm to children when it can.'
   - 'P3 (unstated): A minimum age of 16 will substantially reduce that harm.'
   - 'C: Australia should set a minimum age of 16 for social media.'
+  reconstructed: false
   map: P1 + P2 + P3 -> C
   why: The stated reason is short and widely accepted; both of the unstated ones (should the government
     act, and will an age limit work) are where critics objected.
@@ -632,7 +686,8 @@ entries:
   year: 2025
   where: WUSF, 4 March 2025 (wusf.org); Florida Politics; News Service of Florida
   quote: null
-  checked: reported
+  paraphrase: true
+  checked: summary
   checked_against: 'Paraphrase of a news report (WUSF as summarised in search results), not a quotation:
     Sen. Bradley cited school boards'' concerns about busing costs, effects on after-school activities,
     and childcare costs for parents. Reported sources also describe her as calling the 2023 law "very
@@ -645,6 +700,7 @@ entries:
   - 'P3: Later start times would raise childcare costs for parents.'
   - 'P4 (reported as a general point): Start times are a matter for local districts, not the state.'
   - 'C: Florida should repeal the mandate and leave start times to districts.'
+  reconstructed: true
   map: P1 -> C; P2 -> C; P3 -> C; P4 -> C
   why: Several different reasons, none about sleep, aimed at a law that was about sleep; a good counterpart
     to the AAP statement and a way to ask which side's premises are actually answering the other's.
@@ -660,9 +716,10 @@ entries:
   year: 2023
   where: Supreme Court of the United States (opinion); FindLaw; Education Next
   quote: Eliminating racial discrimination means eliminating all of it.
-  checked: reported
-  checked_against: Pacific Legal Foundation and Education Next (via search results) attributing this sentence
-    to the majority opinion. No page reference seen; I did not retrieve the opinion.
+  paraphrase: false
+  checked: page
+  checked_against: Supreme Court of the United States, slip opinion (https://www.supremecourt.gov/opinions/22pdf/20-1199_hgdj.pdf),
+    opinion of the Court, page 15 of the slip opinion; text extracted with pdftotext.
   context: The Court holds that race-conscious admissions at Harvard and the University of North Carolina
     violate the Equal Protection Clause.
   standard_form:
@@ -670,6 +727,7 @@ entries:
   - 'P2: Eliminating racial discrimination means eliminating all of it.'
   - 'P3 (unstated): Considering an applicant''s race, even to promote diversity, is racial discrimination.'
   - 'C: The race-conscious admissions programs are unconstitutional.'
+  reconstructed: false
   map: P1 + P2 + P3 -> C
   why: One short sentence contains P2 and hides P3; the dissent's disagreement was largely about P3 and
     about what P2 means. Politically charged; handle even-handedly.
@@ -685,15 +743,17 @@ entries:
   where: 'Project Gutenberg (ebook #13); Poetry Foundation'
   quote: 'I have said it twice: That alone should encourage the crew. Just the place for a Snark! I have
     said it thrice: What I tell you three times is true.'
-  checked: reported
-  checked_against: Project Gutenberg, Poetry Foundation and University of Toronto RPO texts appear in
-    search results confirming the lines; verse line breaks are collapsed into running text here.
+  paraphrase: false
+  checked: page
+  checked_against: Project Gutenberg ebook 13 (https://www.gutenberg.org/cache/epub/13/pg13.txt), The
+    Hunting of the Snark, Fit the First, lines 156-159 of the downloaded file; verse line breaks collapsed.
   context: The Bellman lands his crew on an island and tells them it is the right place to hunt the Snark.
   standard_form:
   - 'P1: I have said "Just the place for a Snark!" twice.'
   - 'P2: I have said it three times.'
   - 'P3: What I tell you three times is true.'
   - 'C: It is just the place for a Snark.'
+  reconstructed: false
   map: P1 -> C; P2 -> C
   why: It looks like several reasons, but saying a claim again is one non-reason repeated; students can
     count how many different facts are offered (none).
@@ -702,7 +762,7 @@ entries:
 - id: u02-nuclear-student
   pattern: counterfeit
   field: technology
-  era: past
+  era: recent
   author: A student in a recorded discussion (as quoted in Salmon)
   work: Study of how students reason in conversation, reported in Salmon, Introduction to Logic and Critical
     Thinking
@@ -711,6 +771,7 @@ entries:
   quote: Well, I'm for it because, first of all, we're eventually going to use up all our fossil fuels.
     And, if we don't do that soon, we're going to have really bad problems with acid rain, which we already
     have.
+  paraphrase: false
   checked: text
   checked_against: salmon.txt lines 2052-2055 (Salmon's text uses curly apostrophes; the study itself
     is not cited by name in the passage). Year is the textbook's edition year, not the date of the discussion.
@@ -721,6 +782,7 @@ entries:
   - 'P2: Fossil fuels cause bad problems such as acid rain.'
   - 'P3 (unstated): The only alternatives are nuclear power and fossil fuels.'
   - 'C: Nuclear power should be adopted.'
+  reconstructed: false
   map: P1 + P3 -> C; P2 + P3 -> C
   why: Two reasons that look convergent are really about the other option, and they only reach the conclusion
     through the false-choice premise; the partner caught exactly that.
@@ -735,7 +797,8 @@ entries:
   year: 1975
   where: The film; scene transcripts and subtitles online (e.g. amara.org subtitle files; Filmsite synopsis)
   quote: null
-  checked: reported
+  paraphrase: true
+  checked: summary
   checked_against: 'Paraphrase only, no words quoted. Reported in search results (Filmsite synopsis, TV
     Tropes, Ranker) as: witches burn; wood burns; wood floats, so does a duck; so weigh her against a
     duck. I did not see the script text, so check the exact lines before any slide quotes them.'
@@ -747,6 +810,7 @@ entries:
   - 'P3: Wood floats, and so do ducks.'
   - 'IC2: If she weighs the same as a duck, she is made of wood.'
   - 'C: She is a witch.'
+  reconstructed: true
   map: P1 + P2 -> IC1; IC1 + P3 -> IC2; IC2 -> C
   why: Every step looks like it follows from the last, but there is a gap at each link (burning does not
     show you are wood; floating does not show equal weight; wood does not make a witch); students should
@@ -765,6 +829,7 @@ entries:
   quote: The only proof capable of being given that an object is visible is that people actually see it.
     … In like manner, I apprehend, the sole evidence it is possible to produce that anything is desirable
     is that people do actually desire it.
+  paraphrase: false
   checked: text
   checked_against: cahn.txt lines 16438-16442 (the cut omits one sentence about "audible")
   context: Mill is trying to show that happiness is the only thing good in itself, though he says nobody
@@ -775,8 +840,141 @@ entries:
   - 'P3 (unstated): "Desirable" works like "visible" and "audible": it means able to be desired, not worth
     desiring.'
   - 'C: The only evidence that anything is desirable is that people do actually desire it.'
+  reconstructed: true
   map: P1 + P2 + P3 -> C
   why: The comparison is persuasive until you see that all the weight is on the unstated premise about
     what the word means; philosophers have argued about it ever since.
   use: activity
   difficulty: 3
+- id: u02-babel-fish
+  pattern: chain
+  field: popular
+  era: past
+  author: Douglas Adams
+  work: The Hitchhiker's Guide to the Galaxy (novel; the passage is the Guide's own entry on the Babel
+    fish)
+  year: 1979
+  where: Wikiquote, The Hitchhiker's Guide to the Galaxy; the novel
+  quote: '''I refuse to prove that I exist,'' says God, ''for proof denies faith, and without faith I
+    am nothing.'' … ''It could not have evolved by chance. It proves you exist, and so therefore, by your
+    own arguments, you don''t. QED.'''
+  paraphrase: false
+  checked: page
+  checked_against: Wikiquote, The Hitchhiker's Guide to the Galaxy (https://en.wikiquote.org/wiki/The_Hitchhiker%27s_Guide_to_the_Galaxy),
+    passage on the Babel fish; the cut is the single line "'But,' says Man, 'the Babel fish is a dead
+    giveaway, isn't it?" (the page's link markup around "faith" is removed). The novel itself was not
+    opened.
+  context: In a comic science-fiction novel, a travel-guide book describes the Babel fish, a creature
+    that lets you understand any language. It says some thinkers took the fish as proof that God does
+    not exist, and sets out their argument as a conversation between God and Man.
+  standard_form:
+  - 'P1: God says he will not prove that he exists, because proof would destroy faith, and without faith
+    he is nothing.'
+  - 'P2 (unstated): The Babel fish is too useful and improbable to have come about by chance, so it is
+    proof that God exists.'
+  - 'IC: If God has given proof, then by his own rule he does not exist.'
+  - 'C: God does not exist.'
+  reconstructed: false
+  map: P1 + P2 -> IC -> C
+  why: A joke built as a chain that is easy to follow and obviously wrong somewhere; students must find
+    the unstated premise and say which step is the trick (a rule about what God would do is turned against
+    him). The novel's own comment is that theologians called it nonsense.
+  use: lecture example
+  difficulty: 1
+- id: u02-12-angry-men-woman
+  pattern: linked
+  field: popular
+  era: past
+  author: Reginald Rose (screenplay)
+  work: 12 Angry Men (film, directed by Sidney Lumet); the speaker is Juror 8
+  year: 1957
+  where: Wikiquote, 12 Angry Men (1957 film), section "Dialogue"
+  quote: You don't believe the boy's story, how can you believe the woman's? She's "one of them" too,
+    isn't she?
+  paraphrase: false
+  checked: page
+  checked_against: 'Wikiquote, 12 Angry Men (1957 film) (https://en.wikiquote.org/wiki/12_Angry_Men_(1957_film)),
+    "Dialogue" section, the exchange between #8 and #10; the film itself was not watched.'
+  context: Twelve jurors must decide unanimously whether a teenager killed his father; eleven want to
+    convict at the start. Juror 8, who has doubts, says this to Juror 10, who has just said the boy is
+    a liar because of the kind of people the boy comes from.
+  standard_form:
+  - 'P1: Juror 10 refuses to believe the boy''s story because the boy is one of ''them'' (a group Juror
+    10 distrusts).'
+  - 'P2: The woman witness is also one of ''them''.'
+  - 'P3 (unstated): If a person''s group is a good reason not to believe them, it is a good reason not
+    to believe anyone in that group.'
+  - 'C: Juror 10 has no reason to believe the woman''s testimony either.'
+  reconstructed: false
+  map: P1 + P2 + P3 -> C
+  why: Shows an argument whose force comes from linking a stated premise to an unstated rule of consistency,
+    with a character turning someone's own reasoning against them; useful for talking about prejudice
+    without a partisan premise.
+  use: lecture example
+  difficulty: 2
+- id: u02-princess-bride-iocane
+  pattern: chain
+  field: popular
+  era: past
+  author: William Goldman (screenplay)
+  work: The Princess Bride (film, directed by Rob Reiner); the speaker is Vizzini
+  year: 1987
+  where: Wikiquote, The Princess Bride (film), section "Battle of wits"
+  quote: a clever man would put the poison into his own goblet, because he would know that only a great
+    fool would reach for what he was given. I am not a great fool, so I can clearly not choose the wine
+    in front of you.
+  paraphrase: false
+  checked: page
+  checked_against: Wikiquote, The Princess Bride (film) (https://en.wikiquote.org/wiki/The_Princess_Bride_(film)),
+    "Battle of wits" scene; the passage is consecutive within Vizzini's speech; the film itself was not
+    watched.
+  context: A man in black has poured poison into one of two cups of wine and challenged a villain named
+    Vizzini to work out which cup is safe; they will each drink one. Vizzini tries to reason it out aloud,
+    and keeps changing his mind.
+  standard_form:
+  - 'P1: A clever man would put the poison in his own cup, because only a great fool would take the cup
+    he was handed.'
+  - 'P2: I am not a great fool.'
+  - 'P3 (unstated): My opponent knows that I am not a great fool, and plans around it.'
+  - 'IC: My opponent expects me to avoid the cup in front of him.'
+  - 'C: I should not choose the wine in front of him.'
+  reconstructed: false
+  map: P1 + P2 + P3 -> IC -> C
+  why: A chain in which each step depends on guessing what the other person guesses; because Vizzini can
+    flip the same steps the other way, students can see how an unstated premise (what the opponent knows)
+    does all the work.
+  use: activity
+  difficulty: 2
+- id: u02-feynman-appendix-f
+  pattern: unstated premise
+  field: science
+  era: past
+  author: Richard P. Feynman
+  work: Appendix F, "Personal Observations on the Reliability of the Shuttle", Rogers Commission Report
+  year: 1986
+  where: Rogers Commission Report vol. 2, appendix F (history.nasa.gov/rogersrep/v2appf.htm); quoted at
+    Wikiquote, Richard Feynman
+  quote: The fact that this danger did not lead to a catastrophe before is no guarantee that it will not
+    the next time, unless it is completely understood. When playing Russian roulette the fact that the
+    first shot got off safely is little comfort for the next.
+  paraphrase: false
+  checked: page
+  checked_against: Wikiquote, Richard Feynman (https://en.wikiquote.org/wiki/Richard_Feynman), section
+    on the Rogers Commission Report, Appendix F; the two sentences are consecutive. The NASA page itself
+    was not opened.
+  context: After the Challenger shuttle exploded in 1986, the physicist Richard Feynman wrote a personal
+    appendix to the official report. Here he explains why NASA was wrong to treat earlier flights that
+    had survived rubber-seal damage as evidence of safety.
+  standard_form:
+  - 'P1: Earlier flights were damaged by erosion and blow-by but did not end in a catastrophe.'
+  - 'P2 (unstated): If a danger is not completely understood, surviving it before says nothing reliable
+    about surviving it next time.'
+  - 'P3: The causes of the erosion and blow-by were not completely understood.'
+  - 'C: The earlier flights are no guarantee that the next flight will be safe.'
+  reconstructed: false
+  map: P1 + P2 + P3 -> C
+  why: The Russian-roulette image is a ready analogy that makes P2 vivid; students can see that the argument
+    rests on whether the danger is 'understood', and Feynman's last line of the appendix (nature cannot
+    be fooled) is a good closer.
+  use: lecture example
+  difficulty: 2

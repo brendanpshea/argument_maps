@@ -1,0 +1,598 @@
+# Unit 7 pool: whom to trust. Quotation marks inside quotations are normalised to single quotes.
+# `checked` is the LOWEST level among the quotes in the entry.
+# Film lines are taken from Wikiquote pages (counted as `page`); Wikiquote transcribes film dialogue without a published script, so check against the film before a slide quotes it.
+unit: 7
+entries:
+
+  # ---------------- PHILOSOPHY ----------------
+  - id: "u07-hume-miracle-maxim"
+    pattern: testimony weighed
+    field: philosophy
+    era: past
+    author: "David Hume"
+    work: "An Enquiry Concerning Human Understanding, section 10 (Of Miracles), part 1"
+    year: 1748
+    where: "Project Gutenberg ebook 9662, section 10, paragraph 91; Cahn prints other Hume but check before citing Cahn for this section"
+    quote: "no testimony is sufficient to establish a miracle, unless the testimony be of such a kind, that its falsehood would be more miraculous, than the fact, which it endeavours to establish"
+    paraphrase: false
+    checked: page
+    checked_against: "hume.txt (Gutenberg 9662), lines 3597-3600, paragraph beginning '91. The plain consequence is'"
+    context: "Hume asks when we should believe a report of something that goes against everything else we know. His rule: when someone says they saw a dead man restored to life, compare two possibilities, that he is lying or mistaken, or that the event really happened, and believe whichever would be the bigger surprise to be wrong about."
+    standard_form:
+      - "P1: Testimony is a kind of evidence, and its force depends on how often witnesses turn out to be right."
+      - "P2: Our experience of how nature works is, for a miracle, uniformly against it."
+      - "P3 (unstated): We should believe whichever is less likely to be false, the testimony or the event."
+      - "C: We should not believe a miracle report unless it would be more surprising for the witness to be wrong than for the event to have happened."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "The cleanest statement of 'weigh the report against how likely the thing is'; the maxim works the same for a rumour about a celebrity or a miracle. The reasoning is also disputed (does it beg the question against miracles?), which is useful for Lecture A."
+    use: story
+    difficulty: 3
+
+  - id: "u07-hume-witness-interest"
+    pattern: interested source
+    field: philosophy
+    era: past
+    author: "David Hume"
+    work: "An Enquiry Concerning Human Understanding, section 10, part 1"
+    year: 1748
+    where: "Project Gutenberg ebook 9662, section 10, paragraph 89"
+    quote: "We entertain a suspicion concerning any matter of fact, when the witnesses contradict each other; when they are but few, or of a doubtful character; when they have an interest in what they affirm; when they deliver their testimony with hesitation, or … with too violent asseverations."
+    paraphrase: false
+    checked: page
+    checked_against: "hume.txt (Gutenberg 9662), lines 3478-3483, paragraph '89. This contrariety of evidence'; cut marked with an ellipsis ('on the contrary,')"
+    context: "In the same essay on miracles Hume lists what should make us doubt a witness. It is an eighteenth-century checklist for weighing testimony, and it reads like a modern source-evaluation sheet."
+    standard_form:
+      - "P1: Witnesses who contradict each other, who are few, of doubtful character, have an interest in the claim, or protest too much give less reliable testimony."
+      - "P2: This witness has one or more of those marks."
+      - "C: We should give this witness's testimony less weight."
+    reconstructed: false
+    map: "P1 + P2 -> C"
+    why: "A legitimate challenge to a source (interest, character, number, agreement), the opposite of an ad hominem; students can turn the list into the unit's five questions."
+    use: lecture example
+    difficulty: 1
+
+  - id: "u07-plato-crito-expert"
+    pattern: good appeal to authority
+    field: philosophy
+    era: past
+    author: "Plato"
+    work: "Crito (Jowett translation)"
+    year: -360
+    where: "Project Gutenberg ebook 1657; Socrates' speech about the trainer; also in Cahn's Plato selections (check)"
+    quote: "ought we to follow the opinion of the many and to fear them; or the opinion of the one man who has understanding? ought we not to fear and reverence him more than all the rest of the world"
+    paraphrase: false
+    checked: page
+    checked_against: "crito.txt (Gutenberg 1657), lines 389-392; the trainer example is lines 355-380"
+    context: "In prison, Socrates is urged by his friend Crito to escape because 'the many' will think badly of Crito if he does not. Socrates answers with an analogy: an athlete listens to his one trainer who understands, not to everyone's opinions, so on right and wrong we should follow the one who understands."
+    standard_form:
+      - "P1: In training a body, we should follow the one person who understands, not the opinion of the many."
+      - "P2 (unstated): Questions of justice are like questions of training in that some people understand them better than others."
+      - "C: On what is just, we should follow the one who understands, not the opinion of the many."
+    reconstructed: false
+    map: "P1 + P2 -> C"
+    why: "Expertise beats numbers when the many do not understand; but the step from trainers to justice (P2) is exactly where students can push back, and who the 'one who understands' is is left open."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u07-locke-verecundiam"
+    pattern: appeal to authority (named)
+    field: philosophy
+    era: past
+    author: "John Locke"
+    work: "An Essay Concerning Human Understanding, book 4, chapter 17, section 19"
+    year: 1689
+    where: "Project Gutenberg ebook 10616 (volume 2), search 'verecundiam'"
+    quote: "Whoever backs his tenets with such authorities, thinks he ought thereby to carry the cause, and is ready to style it impudence in any one who shall stand out against them. This I think may be called ARGUMENTUM AD VERECUNDIAM."
+    paraphrase: false
+    checked: page
+    checked_against: "locke2.txt (Gutenberg 10616), lines 11307-11309"
+    context: "Locke names the move of winning an argument by citing famous or learned people and treating any disagreement as rude. The Latin phrase means roughly 'argument from modesty or awe.'"
+    standard_form:
+      - "P1: Famous learned people have said p."
+      - "P2 (unstated): It is impudent to disagree with them."
+      - "C: p."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "Locke's point is that the argument works by social pressure, not by evidence: a one-line origin of the term 'appeal to authority' and a prompt to ask 'authority on what?'"
+    use: lecture example
+    difficulty: 1
+
+  - id: "u07-schopenhauer-stratagem-30"
+    pattern: appeal to authority (as a trick)
+    field: philosophy
+    era: past
+    author: "Arthur Schopenhauer"
+    work: "The Art of Controversy, stratagem 30"
+    year: 1831
+    where: "Project Gutenberg ebook 10731 (The Essays of Arthur Schopenhauer; the Art of Controversy), stratagem XXX"
+    quote: "an appeal to authority rather than reason, and in using such an authority as may suit the degree of knowledge possessed by your opponent. … The more limited his capacity and knowledge, the greater is the number of the authorities who weigh with him."
+    paraphrase: false
+    checked: page
+    checked_against: "schop.txt (Gutenberg 10731), lines 1149-1151 and 1155-1156, joined across a cut"
+    context: "Schopenhauer wrote a tongue-in-cheek manual of tricks for winning arguments whether or not you are right. This one says: pick authorities your opponent respects, and the less the opponent knows, the easier it works."
+    standard_form:
+      - "P1: Winning an argument is a matter of getting the other person to accept your claim."
+      - "P2: People with limited knowledge defer to authorities they respect."
+      - "C: Cite authorities your opponent respects, whether or not they are experts on the point."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "A counterfeit seen from the inside: the trick explicitly picks authorities for how they land with the listener, not for how much they know. Shows why the question has to be 'is this person in a position to know?'"
+    use: counterfeit
+    difficulty: 2
+
+  - id: "u07-galileo-thousand"
+    pattern: authority vs evidence
+    field: philosophy
+    era: past
+    author: "Galileo Galilei"
+    work: "Third letter on sunspots, to Mark Wesler (1612), tr. Stillman Drake, Discoveries and Opinions of Galileo, pp. 134-135 (via Wikiquote)"
+    year: 1612
+    where: "https://en.wikiquote.org/wiki/Galileo_Galilei (the entry gives this source)"
+    quote: "in the sciences the authority of thousands of opinions is not worth as much as one tiny spark of reason in an individual man."
+    paraphrase: false
+    checked: page
+    checked_against: "wq_Galileo_Galilei.txt (Wikiquote Galileo Galilei, raw), line 186; Wikiquote cites Drake's translation"
+    context: "Galileo, the Italian astronomer who argued that the Earth moves around the Sun, wrote that in science the number of people who agree does not settle things; a single good argument does."
+    standard_form:
+      - "P1: In the sciences, the truth is settled by reasons and observations."
+      - "P2: A large number of opinions adds no reasons or observations."
+      - "C: In science, the authority of many opinions counts for less than one good reason."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "The standard line against consensus is itself instructive and messy: it is true that consensus is not proof, but it is also what cranks say; students can ask what makes a consensus informative (independent experts, evidence reviewed) and when one good argument really does overturn it."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u07-cahn-plumber"
+    pattern: testing an authority
+    field: philosophy
+    era: recent
+    author: "Cahn (editor's essay), Exploring Philosophy"
+    work: "Part on ethics, the appeal to a moral authority"
+    year: null
+    where: "Cahn, Exploring Philosophy, discussion 'The Appeal to a Moral Authority'"
+    quote: "A plumber proves his 'authority as a plumber' not merely by what he says but by the quality of his work, which can be verified independently of what he says in any particular case."
+    paraphrase: false
+    checked: text
+    checked_against: "cahn.txt lines 14135-14137 (curly quotes normalised to single)"
+    context: "A textbook passage asks how we could ever know that someone is an authority. Its answer: you check their track record independently, as with a plumber whose pipes either leak or do not."
+    standard_form:
+      - "P1: A plumber's authority is established by the quality of his work, which can be checked independently of what he says."
+      - "P2: Once we know on independent grounds that his judgement is reliable, we have reason to rely on it in future."
+      - "C: A claim to authority is justified only where independent checks of the person's record exist."
+    reconstructed: false
+    map: "P1 + P2 -> C"
+    why: "Gives students the practical test for a good appeal to authority: track record that can be checked independently. The passage is about moral authority, so use the plumber example, not the ethics context, unless Unit 12 needs it."
+    use: lecture example
+    difficulty: 1
+
+  # ---------------- SCIENCE, MEDICINE, LAW, HISTORY ----------------
+  - id: "u07-pauling-taleb"
+    pattern: authority outside field
+    field: medicine
+    era: recent
+    author: "Nassim Nicholas Taleb"
+    work: "Fooled by Randomness, ch. 9 (via Wikiquote)"
+    year: 2001
+    where: "https://en.wikiquote.org/wiki/Linus_Pauling, under 'Quotes about Pauling'"
+    quote: "Many medical studies, unable to replicate Pauling's claims, fell on dear ears as it was difficult to undo the testimonial by a 'Nobel Prize winner,' even if he was not qualified to discuss matters related to medicine."
+    paraphrase: false
+    checked: page
+    checked_against: "wq_Linus_Pauling.txt (Wikiquote 'Linus Pauling', raw), line 117 ('dear ears' is Wikiquote's text, probably a typo for 'deaf ears'; Taleb's book not opened)"
+    context: "Linus Pauling won the Nobel Prize in Chemistry (1954) and the Peace Prize (1962). In the 1970s he began saying that large daily doses of vitamin C prevent colds and help treat cancer, and many people believed him on the strength of his fame; trials did not back the claims."
+    standard_form:
+      - "P1: Linus Pauling is a Nobel-winning chemist."
+      - "P2 (unstated): Chemical expertise makes his claims about vitamin C and disease reliable."
+      - "C: Large doses of vitamin C prevent colds and treat cancer."
+      - "O: Pauling's expertise is in chemistry, not in medicine or clinical trials; the medical studies did not replicate his claims."
+    reconstructed: true
+    map: "P1 + P2 -> C; O -x P2"
+    why: "A famous, genuine expert speaking outside his field: shows that authority is about the topic, not the person. The Nobel Prizes are not in dispute; the studies matter more than Taleb's remark, which is commentary."
+    use: story
+    difficulty: 1
+
+  - id: "u07-pauling-own-advice"
+    pattern: attitude to authority
+    field: medicine
+    era: recent
+    author: "Linus Pauling"
+    work: "Quoted in Mead and Hager, Linus Pauling: Scientist and Peacemaker (2001), via Wikiquote"
+    year: 2001
+    where: "https://en.wikiquote.org/wiki/Linus_Pauling (the entry names Mead and Hager)"
+    quote: "When an old and distinguished person speaks to you, listen to him carefully and with respect — but do not believe him. Never put your trust into anything but your own intellect."
+    paraphrase: false
+    checked: page
+    checked_against: "wq_Linus_Pauling.txt line 52; Wikiquote attributes to Mead & Hager 2001; original source not opened"
+    context: "Pauling is reported to have given this advice to young people. It is ironic because his own fame was later used to sell his vitamin C claims, and because 'never trust anything but your own intellect' is itself questionable advice for a non-chemist."
+    standard_form:
+      - "P1: Older, distinguished people can be wrong."
+      - "P2: Progress comes from younger people finding what elders got wrong."
+      - "C: Be sceptical of authority and think for yourself."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "Instructively messy: the advice is half right (do not defer on fame alone) and half wrong (nobody can check everything themselves; unit 7 is about when relying on others is reasonable). Pairs well with the Taleb entry."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u07-alvarez-nas"
+    pattern: authority and consensus overreach
+    field: science
+    era: past
+    author: "Luis W. Alvarez, quoted in the New York Times, 19 January 1988 (M. W. Browne)"
+    work: "Reprinted in Salmon, Introduction to Logic and Critical Thinking, ch. 4"
+    year: 1988
+    where: "Salmon, ch. 4, section on arguments from authority; original New York Times article of 19 January 1988"
+    quote: "There isn't any debate. There's not a single member of the National Academy of Sciences who shares Jastrow's point of view."
+    paraphrase: false
+    checked: text
+    checked_against: "salmon.txt lines 6155-6156 (curly apostrophes normalised)"
+    context: "Luis Alvarez, a Nobel-winning physicist, and his son Walter, a geologist, argued that a huge comet or asteroid wiped out the dinosaurs. When the astronomer Robert Jastrow criticised the idea, Alvarez replied that no member of the National Academy of Sciences agreed with him."
+    standard_form:
+      - "P1: No member of the National Academy of Sciences agrees with Jastrow."
+      - "P2 (unstated): The Academy's members are authorities on what killed the dinosaurs."
+      - "C: There isn't any debate; Jastrow is wrong."
+    reconstructed: false
+    map: "P1 + P2 -> C"
+    why: "Salmon's own verdict is that Academy members are distinguished in many fields but are not a legitimate authority on paleontology; the example also shows an expert in one field (nuclear physics) disputing experts in another. Note that the impact theory was later widely accepted, so the argument's conclusion survived even though this argument for it was poor."
+    use: counterfeit
+    difficulty: 2
+
+  - id: "u07-alvarez-jastrow"
+    pattern: circumstantial ad hominem
+    field: science
+    era: past
+    author: "Luis W. Alvarez, quoted in the New York Times, 19 January 1988 (M. W. Browne)"
+    work: "Reprinted in Salmon, Introduction to Logic and Critical Thinking, ch. 4"
+    year: 1988
+    where: "Salmon, ch. 4, section on arguments against the person"
+    quote: "Jastrow, of course, has gotten into the defense of Star Wars, which for me personally indicates he's not a very good scientist."
+    paraphrase: false
+    checked: text
+    checked_against: "salmon.txt lines 6161-6162 (curly apostrophe normalised)"
+    context: "In the same dispute, Alvarez rejected Jastrow's view of the dinosaurs by pointing to Jastrow's support for 'Star Wars', a 1980s U.S. missile-defence programme. The argument is about the man's politics, not the fossils."
+    standard_form:
+      - "P1: Jastrow supports the Star Wars missile-defence programme."
+      - "P2 (unstated): Anyone who supports Star Wars is not a good scientist."
+      - "C: Jastrow's view on the extinction of the dinosaurs is wrong."
+    reconstructed: false
+    map: "P1 + P2 -> C"
+    why: "A clean counterfeit: it attacks the person for something unrelated to the claim. Salmon labels it circumstantial ad hominem and notes Jastrow replied with a tu quoque."
+    use: counterfeit
+    difficulty: 1
+
+  - id: "u07-camel-doctors"
+    pattern: interested source
+    field: medicine
+    era: past
+    author: "R. J. Reynolds Tobacco Company"
+    work: "'More Doctors Smoke Camels' advertising campaign"
+    year: 1946
+    where: "Stanford Research into the Impact of Tobacco Advertising (tobacco.stanford.edu), examples of 1946-1950 ads; Snopes 'doctors smoke camels'"
+    quote: "More doctors smoke Camels than any other cigarette"
+    paraphrase: false
+    checked: summary
+    checked_against: "Web search results describing the slogan and the survey of 113,597 doctors; pages not opened (tobacco.stanford.edu; Harvard dash analysis reports many doctors were surveyed just after receiving free Camels). Wording of the slogan matches several results."
+    context: "In the 1940s a cigarette maker ran ads saying that doctors preferred its brand. Doctors were chosen as the authority because people trusted them about health, and the company paid for the ads."
+    standard_form:
+      - "P1: More doctors smoke Camels than any other brand."
+      - "P2 (unstated): Doctors know which cigarettes are good for you."
+      - "C: Camels are the best choice, perhaps even healthy."
+      - "O: The source of the claim is the seller; the doctors surveyed reportedly had just been given free cigarettes; smoking one brand more than another says nothing about health."
+    reconstructed: true
+    map: "P1 + P2 -> C; O -x P2"
+    why: "Combines an interested source (the seller) with a genuine authority speaking beyond what the evidence supports: 'what doctors smoke' is not 'what doctors know about smoking'. Verify the survey claims before a slide states them."
+    use: lecture example
+    difficulty: 1
+
+  - id: "u07-wakefield-retraction"
+    pattern: conflict of interest; legitimate challenge
+    field: medicine
+    era: recent
+    author: "The editors of The Lancet"
+    work: "Retraction of Wakefield et al. (1998), The Lancet, 2 February 2010"
+    year: 2010
+    where: "The Lancet 375(9713):445, DOI 10.1016/S0140-6736(10)60175-4; quoted in news reports"
+    quote: "the claims in the original paper that children were 'consecutively referred' and that investigations were 'approved' by the local ethics committee have been proven to be false. Therefore we fully retract this paper from the published record."
+    paraphrase: false
+    checked: summary
+    checked_against: "Web search results quoting the retraction notice (ABC News, Nature Medicine, PMC listing); notice not opened because pmc.ncbi.nlm.nih.gov is blocked from this environment. 'Therefore we fully retract...' matched in several results."
+    context: "In 1998 a medical journal published a small study by Andrew Wakefield suggesting a link between a childhood vaccine and autism. In 2010, after a UK medical regulator found misconduct, the journal withdrew the paper and said some claims about how the children were selected and approved were false."
+    standard_form:
+      - "P1: The study's claims about how the children were chosen and ethically approved were false."
+      - "P2 (unstated): A study with false claims about its own method cannot be relied on."
+      - "C: The paper should be treated as not part of the reliable record."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "A legitimate challenge to a source: the reasons for distrust are specific, documented and about the work, not about the author's character. Keep the vaccine debate itself off the slide; the point is how a source loses credibility."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u07-wegener-chamberlin"
+    pattern: expert consensus that was wrong
+    field: science
+    era: past
+    author: "Rollin Chamberlin (attributed)"
+    work: "Remark at a 1926 symposium on Alfred Wegener's continental drift, or 1928 (sources differ)"
+    year: 1928
+    where: "Oxford 'The Rejection of Continental Drift' (Oreskes), Smithsonian Magazine 'When continental drift was considered pseudoscience'; University of Calgary case study"
+    quote: "forget everything which has been learned in the last 70 years"
+    paraphrase: false
+    checked: summary
+    checked_against: "Web search results (Oxford University Press chapter; Smithsonian; University of Calgary PDF) agree on the gist but differ on speaker (R. Chamberlin or Thomas Chamberlin or an unnamed geologist he quoted), date (1926/1928) and exact words; no page opened. Use the paraphrase on a slide until the original is checked."
+    context: "In the 1910s-20s Alfred Wegener, a German meteorologist, said the continents had moved. Most geologists, especially in America, rejected the idea because he had no mechanism and it overturned what they had learned; the continents were later shown to move (plate tectonics, 1960s)."
+    standard_form:
+      - "P1: Wegener's idea contradicts decades of accepted geology."
+      - "P2 (unstated): Established geology is more likely right than a newcomer from another field."
+      - "C: Wegener's idea of drifting continents should be rejected."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "A consensus of real experts can still be wrong, and the lesson is not 'ignore experts': the rejection rested on a missing mechanism, which was later found. Good for the 'consensus is strong but not infallible' step."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u07-olsen-home-computer"
+    pattern: authority quoted out of context
+    field: technology
+    era: past
+    author: "Ken Olsen (founder of Digital Equipment Corporation)"
+    work: "Talk to the World Future Society, Boston (via Wikiquote)"
+    year: 1977
+    where: "https://en.wikiquote.org/wiki/Ken_Olsen"
+    quote: "There is no reason for any individual to have a computer in his home."
+    paraphrase: false
+    checked: page
+    checked_against: "wq_Ken_Olsen.txt (Wikiquote 'Ken Olsen', raw), line 6; Wikiquote adds that Olsen later said he meant home-control 'smart homes', citing Snopes"
+    context: "This line is often used to show how badly experts can predict the future. Olsen, head of a major computer company in 1977, later said he had been talking about a computer that ran your whole house, not a personal computer."
+    standard_form:
+      - "P1: A leading computer executive said there is no reason for anyone to have a computer at home."
+      - "P2 (unstated): He was talking about personal computers."
+      - "C: Experts are often wrong, so do not trust them."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "A source-check lesson: before using a quotation to dismiss an expert, check what was actually meant. The quotation is real but the usual reading of it is disputed."
+    use: counterfeit
+    difficulty: 2
+
+  - id: "u07-oregon-petition"
+    pattern: authority outside field (mass)
+    field: science
+    era: recent
+    author: "Global Warming Petition Project (Oregon Institute of Science and Medicine)"
+    work: "Petition against climate agreements circulated from 1998"
+    year: 1998
+    where: "Snopes '30,000 scientists reject climate change'; Wikipedia 'Oregon Petition'; EBSCO Research Starters 'OISM'"
+    quote: null
+    paraphrase: true
+    checked: summary
+    checked_against: "Web search results (Snopes, Wikipedia, EBSCO, Skeptical Science). Reported figures: about 31,000 signers claimed, including about 9,000 with PhDs; signing required only a degree in some science; reportedly under 2 percent atmospheric scientists; list reportedly not verified. Figures come from the petition's sponsors and its critics; no page opened."
+    context: "A petition said to carry over 31,000 'American scientists' was sent around to argue that scientists reject the view that humans cause global warming. Critics point out that signing required only a science degree of any kind, so very few signers work in climate science."
+    standard_form:
+      - "P1: Over 31,000 people with science degrees signed a statement opposing climate agreements."
+      - "P2 (unstated): Their signatures show that experts disagree with the climate consensus."
+      - "C: There is no scientific consensus on human-caused warming."
+      - "O: Only a small share of the signers have expertise in atmospheric or climate science, and signatures were reportedly not checked."
+    reconstructed: true
+    map: "P1 + P2 -> C; O -x P2"
+    why: "A counterfeit of expert consensus: large numbers, but not experts on this topic. A good cousin to the Galileo entry: a count of signatures is not a count of relevant experts."
+    use: counterfeit
+    difficulty: 2
+
+  # ---------------- LAW AND FILM/TELEVISION ----------------
+  - id: "u07-12am-old-man"
+    pattern: legitimate challenge to testimony
+    field: popular
+    era: past
+    author: "Reginald Rose (screenwriter), 12 Angry Men"
+    work: "12 Angry Men (1957 film, dir. Sidney Lumet), Juror 8 questioning a key witness's story"
+    year: 1957
+    where: "Wikiquote '12 Angry Men (1957 film)'; film"
+    quote: "I'd like to find out if an old man who drags his foot when he walks, because he had a stroke last year, could get from his bedroom to the front door in 15 seconds."
+    paraphrase: false
+    checked: page
+    checked_against: "wq_12_Angry_Men_.txt (Wikiquote '12 Angry Men (1957 film)', raw), Dialogue section; speaker is Juror #8"
+    context: "Twelve jurors must decide unanimously whether a teenager killed his father; eleven want to convict at once. Juror 8 asks whether the old man who testified that he saw the boy run away could really have reached his door in the time he claimed."
+    standard_form:
+      - "P1: The old man says he got from his bed to his front door in 15 seconds and saw the boy run out."
+      - "P2: He has a stroke-damaged leg and drags his foot."
+      - "P3 (unstated): If he could not move that fast, his claim to have seen the boy is unreliable."
+      - "C: We should doubt the old man's testimony."
+    reconstructed: false
+    map: "P1 + P2 + P3 -> C"
+    why: "A challenge to a witness on the specific, checkable point of whether he was in a position to know; no attack on his character. Contrast with the juror who dismisses a witness for who he is."
+    use: lecture example
+    difficulty: 1
+
+  - id: "u07-12am-born-liars"
+    pattern: ad hominem (group-based)
+    field: popular
+    era: past
+    author: "Reginald Rose (screenwriter), 12 Angry Men"
+    work: "12 Angry Men (1957 film), Juror 10, with Juror 8's reply"
+    year: 1957
+    where: "Wikiquote '12 Angry Men (1957 film)'; film"
+    quote: "You're not gonna tell me that we're supposed to believe this kid, knowing what he is. Listen, I've lived among them all my life. You can't believe a word they say. You know that. I mean, they're born liars."
+    objection_quote: "You don't believe the boy's story, how can you believe the woman's? She's 'one of them' too, isn't she?"
+    reply_quote: "...You're a pretty smart fella, aren't you?"
+    paraphrase: false
+    checked: page
+    checked_against: "wq_12_Angry_Men_.txt, Dialogue section (Juror 10's speech; Juror 8's question; Juror 10's reply). Juror 9 also answers: 'Only an ignorant man can believe that'."
+    context: "In the jury room, a juror argues the defendant must be lying because of the kind of person he is; the film presents him as a bigot. Juror 8 points out that the juror believes a witness of the same background when she supports the prosecution."
+    standard_form:
+      - "P1: The defendant belongs to a group (the juror's prejudice)."
+      - "P2: People in that group are born liars (unsupported)."
+      - "C: The defendant's story cannot be believed."
+      - "O (Juror 8): By the same reasoning, the prosecution's witness, who belongs to the same group, cannot be believed either."
+    reconstructed: false
+    map: "P1 + P2 -> C; O -x P2"
+    why: "A clear counterfeit of source evaluation, a group-based ad hominem; Juror 8's reply exposes it as inconsistent and the speaker's reply shows no actual answer. The group is never named in the quoted text, which keeps it usable in a general classroom."
+    use: counterfeit
+    difficulty: 1
+
+  - id: "u07-vinny-grits"
+    pattern: cross-examination (legitimate challenge)
+    field: popular
+    era: recent
+    author: "Dale Launer (screenwriter), My Cousin Vinny"
+    work: "My Cousin Vinny (1992 film), Vinny cross-examining the prosecution's witness Mr. Tipton"
+    year: 1992
+    where: "Wikiquote 'My Cousin Vinny'; film"
+    quote: "How could it take you five minutes to cook your grits, when it takes the entire grit-eating world twenty minutes?"
+    paraphrase: false
+    checked: page
+    checked_against: "wq_My_Cousin_Vinny.txt (Wikiquote 'My Cousin Vinny', raw), line 150"
+    context: "Two New York students are on trial for a murder in a small Alabama town. A witness has said he saw the defendants near the store about five minutes before hearing a shot, because he was making his breakfast; their inexperienced lawyer, Vinny, asks him about it."
+    standard_form:
+      - "P1: The witness says he saw the defendants 'five minutes' before the shot, based on cooking his breakfast (grits)."
+      - "P2: Grits take about twenty minutes to cook (the witness admitted he uses real, not instant, grits)."
+      - "C: The witness's timing, and so his account of what he saw, is not reliable."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "A textbook legitimate challenge to a witness's reliability on a point that can be checked; the witness finally says he may have been mistaken. Note the scene also contains a sarcastic aside that the judge sustains an objection to, which is the kind of thing that is not an argument."
+    use: lecture example
+    difficulty: 1
+
+  - id: "u07-vinny-expert-test"
+    pattern: testing a claimed expert
+    field: popular
+    era: recent
+    author: "Dale Launer (screenwriter), My Cousin Vinny"
+    work: "My Cousin Vinny (1992 film), the prosecutor challenges Lisa Vito's claim to be a car expert"
+    year: 1992
+    where: "Wikiquote 'My Cousin Vinny'; film"
+    quote: "'Cause Chevy didn't make a 327 in '55, the 327 didn't come out till '62. And it wasn't offered in the Bel Air with a four-barrel carb till '64. However, in 1964, the correct ignition timing would be four degrees before top-dead-center."
+    paraphrase: false
+    checked: page
+    checked_against: "wq_My_Cousin_Vinny.txt (Wikiquote 'My Cousin Vinny', raw), line 292"
+    context: "The defence calls Mona Lisa Vito as an expert on cars. The prosecutor asks a hard question about a 1955 Chevrolet to show she is no expert; her answer shows the question was a trick and that she does know the subject, so the judge accepts her."
+    standard_form:
+      - "P1: An expert on cars can answer detailed questions about engines correctly."
+      - "P2: The witness spots the false assumption in the question and gives the correct answer for the right year."
+      - "C: She is qualified to give expert testimony about cars."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "Shows what testing an authority looks like: ask a question only a genuine expert could answer. Her earlier, unrelated job as a hairdresser did not decide the matter, her answer did."
+    use: lecture example
+    difficulty: 1
+
+  - id: "u07-atpm-nondenial"
+    pattern: interested source
+    field: popular
+    era: past
+    author: "William Goldman (screenwriter), All the President's Men"
+    work: "All the President's Men (1976 film), reporter Bob Woodward and editor Howard Simons discuss a White House statement"
+    year: 1976
+    where: "Wikiquote 'All the President's Men (film)'; film"
+    quote: "They volunteered he was innocent when nobody asked if he was guilty."
+    objection_quote: "Isn't that what you'd expect them to say?"
+    reply_quote: "Absolutely."
+    paraphrase: false
+    checked: page
+    checked_against: "wq_All_the_President%27s_Men_%28film%29.txt (Wikiquote), lines 76-80; speaker of the quote is Woodward, objection Simons"
+    context: "Two newspaper reporters are investigating a 1972 break-in at an opposing party's headquarters. A White House spokesman volunteered that no one at the White House was involved, though Woodward had only asked what a certain man's job there had been."
+    standard_form:
+      - "P1: The White House spokesman said no one at the White House knew of the break-in."
+      - "P2: He volunteered this when nobody had asked."
+      - "P3 (unstated): People with something to hide are more likely to offer denials nobody asked for."
+      - "C: The denial is weak evidence, and the claim that the White House was uninvolved should not be accepted on his word."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "An interested source: the denial is exactly what the person would say whether or not it were true, so it adds little. Careful: the same logic can be abused ('of course they deny it'), which is worth raising with students."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u07-trident-dentists"
+    pattern: unnamed authority
+    field: other
+    era: past
+    author: "Warner-Lambert (Trident sugarless gum)"
+    work: "'Four out of five dentists surveyed recommend sugarless gum for their patients who chew gum' (advertising slogan, 1970s onward)"
+    year: 1976
+    where: "Wikipedia 'Trident (gum)'; nowiknow.com 'Who was the fifth dentist'; WARC case study"
+    quote: "Four out of five dentists surveyed recommend sugarless gum for their patients who chew gum"
+    paraphrase: false
+    checked: summary
+    checked_against: "Web search results describing the slogan and the 1976 survey by a market research firm for the maker; exact slogan wording not confirmed on any opened page. Reported: the survey asked about sugarless gum in general, not Trident, with three answer choices."
+    context: "Gum ads for decades told viewers that 'four out of five dentists' recommended the product. The dentists are never named, the survey was reportedly paid for by the gum maker, and it asked about sugarless gum in general, not the brand."
+    standard_form:
+      - "P1: Four out of five dentists surveyed recommend sugarless gum for patients who chew gum."
+      - "P2 (unstated): Dentists are authorities on what is good for teeth."
+      - "C: This brand of sugarless gum is good for your teeth."
+      - "O: The dentists are anonymous, the survey was sponsored by the seller, and the question was about gum in general (and gum-chewers only)."
+    reconstructed: true
+    map: "P1 + P2 -> C; O -x P1"
+    why: "Unnamed authorities and an interested sponsor: you cannot check who the experts are, what they were asked, or who paid. The claim is also narrower than it sounds. Use 'surveyed' and 'who chew gum' as the hooks."
+    use: counterfeit
+    difficulty: 1
+
+  # ---------------- CURRENT ----------------
+  - id: "u07-nasa-consensus"
+    pattern: consensus
+    field: science
+    era: current
+    author: "NASA (Science / Climate)"
+    work: "Scientific consensus: Earth's climate is warming (NASA climate-change page)"
+    year: 2023
+    where: "https://science.nasa.gov/climate-change/scientific-consensus/ (also the older climate.nasa.gov/scientific-consensus)"
+    quote: "the vast majority of actively publishing climate scientists – 97 percent – agree that humans are causing global warming and climate change"
+    paraphrase: false
+    checked: summary
+    checked_against: "Web search result quoting the current science.nasa.gov page; the older climate.nasa.gov wording was 'Multiple studies published in peer-reviewed scientific journals show that 97 percent or more of actively publishing climate scientists agree'. The pages themselves are not reachable from this environment (000), so the exact wording needs checking before use."
+    context: "NASA, a U.S. government science agency, states how many working climate researchers agree that people are driving the warming of the planet. The number comes from studies that counted what such scientists say in their published papers."
+    standard_form:
+      - "P1: About 97 percent of climate scientists actively publishing in the field agree that humans are causing global warming."
+      - "P2 (unstated): Agreement among the people with the relevant expertise, reached independently from the evidence, is good evidence."
+      - "C: Humans are causing global warming."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "A good appeal to consensus: the group is defined by relevant expertise and by publishing in the field, not by headcount. Students should ask who was counted, whether they came to it independently, and whether any agency has reason to shade the claim."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u07-ai-risk-statement"
+    pattern: expert statement
+    field: technology
+    era: current
+    author: "Center for AI Safety (signed by many AI researchers and company heads)"
+    work: "Statement on AI Risk (one sentence)"
+    year: 2023
+    where: "https://safe.ai/work/statement-on-ai-risk (30 May 2023); signatories include Geoffrey Hinton, Sam Altman, Dario Amodei"
+    quote: "Mitigating the risk of extinction from AI should be a global priority alongside other societal-scale risks such as pandemics and nuclear war."
+    paraphrase: false
+    checked: summary
+    checked_against: "Web search returned the quoted sentence as the title phrase of CAIS's page and in news coverage (PBS, Irish Times, NPR); safe.ai itself is blocked from this environment. Sentence also from memory of the statement, so confirm on safe.ai before slides."
+    context: "In May 2023 hundreds of AI researchers and executives, including leaders of firms that build AI, signed a one-sentence statement. Some critics said it was marketing or an attempt to shape regulation; other AI experts disagree about the risk."
+    standard_form:
+      - "P1: Many leading AI researchers and company heads signed a statement that AI could cause human extinction."
+      - "P2 (unstated): People who build and study AI are well placed to judge its risks."
+      - "C: The risk of AI extinction deserves to be a global priority."
+      - "O: Some signers run companies that profit from AI (an interested source); other AI experts disagree, so there is no consensus on the risk."
+    reconstructed: true
+    map: "P1 + P2 -> C; O -x P2"
+    why: "A live case where expertise is relevant but experts are divided and some sources have interests; a good test of the five-questions procedure. Two sides exist: add a quotation from a sceptical expert."
+    use: activity
+    difficulty: 3
+
+  - id: "u07-ftc-influencers"
+    pattern: interested source (paid endorsement)
+    field: other
+    era: current
+    author: "U.S. Federal Trade Commission staff"
+    work: "Disclosures 101 for Social Media Influencers (guide)"
+    year: 2019
+    where: "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers"
+    quote: null
+    paraphrase: true
+    checked: summary
+    checked_against: "Web search results: the FTC guide says that if an endorser has a 'material connection' (money, free product, or a relationship) to the brand, the endorsement must make that clear; an exact sentence was not found in the results, so no quotation is given. Page not opened."
+    context: "People who post about products online, such as on Instagram or YouTube, are sometimes paid or sent free products. The FTC says they must tell their audience about such a connection, because it affects how much to trust the recommendation."
+    standard_form:
+      - "P1: An influencer says a product is great."
+      - "P2: The influencer has been paid or given the product by the maker."
+      - "P3 (unstated): People with a financial interest are more likely to say good things whether or not they are true."
+      - "C: The recommendation is weaker evidence than it looks, unless the claim can be checked another way."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "Shows the difference between asking 'who benefits?' (a fair question about a source) and ad hominem (rejecting the claim). The claim may still be true; interest lowers how much weight the testimony carries."
+    use: activity
+    difficulty: 1

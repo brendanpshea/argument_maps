@@ -1,0 +1,612 @@
+# Unit 11 pool: chance and choice. Quotation marks inside quotations normalised to single quotes.
+# `checked` is the LOWEST level among the quotes in the entry. Figures marked (arithmetic) were worked out here, not quoted.
+unit: 11
+entries:
+
+  # ---------------- PHILOSOPHY / EARLY THOUGHT ----------------
+  - id: "u11-pascal-wager"
+    pattern: wager argument
+    field: philosophy
+    era: past
+    author: "Blaise Pascal"
+    work: "Pensees, section 233 (Trotter translation)"
+    year: 1670
+    where: "Project Gutenberg ebook 18269, section III 'Of the necessity of the wager'; Cahn, Exploring Philosophy, 'The Wager'"
+    quote: "Let us weigh the gain and the loss in wagering that God is. Let us estimate these two chances. If you gain, you gain all; if you lose, you lose nothing. Wager, then, without hesitation that He is."
+    paraphrase: false
+    checked: page
+    checked_against: "https://www.gutenberg.org/cache/epub/18269/pg18269.txt, lines 3775-3779 (paragraph beginning 'Yes; you must wager. It is not optional.'); Cahn gives a different translation of the same passage at cahn.txt line 13208"
+    context: >
+      Pascal, a French mathematician who helped found probability theory, imagines a sceptic who says reason cannot settle whether God exists. He argues that you must still bet one way or the other, and that the bet should be decided by what you stand to gain or lose rather than by proof.
+    standard_form:
+      - "P1: Reason cannot settle whether God exists, so it is like a coin toss."
+      - "P2 (unstated): You must bet on one side, since refusing to choose is itself a way of living."
+      - "P3: If you bet that God exists and are right, you gain everything (an endless happy life); if you are wrong, you lose nothing (or very little)."
+      - "P4 (unstated): If one side can win everything and lose nothing, while the other can at best win little, you should take the first side whatever the odds."
+      - "C: You should bet that God exists."
+    reconstructed: true
+    map: "P1 + P2 + P3 + P4 -> C"
+    why: "The original expected-value argument in the history of the subject: weigh how likely by how much is at stake. Unstated P4 (that an infinite prize beats any odds) is where the argument gets contested."
+    figures:
+      - "Pascal's own scale-down: with even odds, risking 1 life to win 3 is a good bet (Gutenberg ebook 18269)."
+    use: story
+    difficulty: 2
+
+  - id: "u11-blackburn-many-gods"
+    pattern: wager argument (objection)
+    field: philosophy
+    era: recent
+    author: "Simon Blackburn"
+    work: "Think (Oxford University Press), reprinted in Cahn, Exploring Philosophy, 'Pascal's Wager'"
+    year: 1999
+    where: "Cahn, Exploring Philosophy, Part 7, 'Pascal's Wager' (Blackburn), p. 270-72"
+    quote: "if we really know nothing, then we do not know whether the scenario just described is any less likely than the Christian one he presented. In fact, for my money, a God that punishes belief is just as likely, and a lot more reasonable, than one that punishes disbelief."
+    paraphrase: false
+    checked: text
+    checked_against: "cahn.txt lines 11570-11573 (Blackburn); the cut between the two sentences is a few words, no text omitted"
+    context: >
+      Blackburn, a British philosopher, answers Pascal. He says that if we truly know nothing about the unseen world, we cannot assume that the God who rewards belief is the one that exists; he imagines a God who rewards people who follow the evidence and refuse to believe.
+    standard_form:
+      - "P1: Pascal's wager assumes we know what rewards and penalties a God would attach to belief."
+      - "P2: But the wager starts from the claim that we know nothing about the unseen realm."
+      - "P3: If we know nothing, a God who punishes belief is as likely as one who punishes disbelief."
+      - "C: The two bets cancel out and the wager gives no reason to believe."
+    reconstructed: true
+    map: "P1 + P2 -> P3; P3 -> C"
+    why: "A clean example of attacking the probabilities rather than the payoffs: an expected-value argument is only as good as the odds and prizes put into it. Pairs with Pascal."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u11-laplace-lottery"
+    pattern: gambler's fallacy
+    field: science
+    era: past
+    author: "Pierre-Simon Laplace"
+    work: "A Philosophical Essay on Probabilities (Truscott and Emory translation)"
+    year: 1814
+    where: "Project Gutenberg ebook 58881, chapter on illusions in the estimation of probabilities"
+    quote: "When a number in the lottery of France has not been drawn for a long time the crowd is eager to cover it with stakes. They judge since the number has not been drawn for a long time that it ought at the next drawing to be drawn in preference to others."
+    paraphrase: false
+    checked: page
+    checked_against: "https://www.gutenberg.org/cache/epub/58881/pg58881.txt, lines 4194-4198 (paragraph beginning 'When a number in the lottery of France')"
+    context: >
+      Laplace, the French mathematician, describes what ordinary bettors did in the French state lottery, where five numbers out of 90 were drawn each time. He says they bet on numbers that had not come up for a long while, believing they were due.
+    standard_form:
+      - "P1: This number has not been drawn for a long time."
+      - "P2 (unstated): A number that has been absent for a long time is more likely to appear at the next drawing."
+      - "C: This number is more likely than others to be drawn next."
+    map: "P1 + P2 -> C"
+    why: "The gambler's fallacy two centuries before the term existed. Draw it as 90 numbers: each drawing starts fresh, so each of the 90 has the same chance whatever came before. Note Laplace's own follow-on explanation about coins of unknown bias is subtler than a school class needs."
+    figures:
+      - "5 numbers of 90 drawn each time, so a given number has chance 5 in 90, or 1 in 18; fair pay-out would be 18 times the stake (Laplace, same book, Gutenberg 58881, lines 849-852)."
+    use: lecture example
+    difficulty: 1
+
+  - id: "u11-dostoevsky-order"
+    pattern: gambler's fallacy
+    field: fiction
+    era: past
+    author: "Fyodor Dostoevsky (the narrator, Alexei)"
+    work: "The Gambler (English translation by C. J. Hogarth)"
+    year: 1867
+    where: "Project Gutenberg ebook 2197, chapter 3"
+    quote: "in the flow of fortuitous chances there is, if not a system, at all events a sort of order. … For instance, after a dozen middle figures there would always occur a dozen or so outer ones."
+    paraphrase: false
+    checked: page
+    checked_against: "https://www.gutenberg.org/cache/epub/2197/pg2197.txt, lines 909-914 (the cut is a few words)"
+    context: >
+      In Dostoevsky's novel a young tutor named Alexei watches roulette in a German spa town. He notes that players with notebooks of figures lose just as the casual players do, then claims to have spotted a pattern in the wheel.
+    standard_form:
+      - "P1: I have watched many spins and seen runs of middle numbers followed by runs of outer numbers."
+      - "P2 (unstated): A pattern seen in past spins will carry on in later spins."
+      - "C: There is an order in the wheel that a player can use."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "Fiction that shows the pull of the 'there must be a pattern' feeling. The narrator himself says the note-takers lose just like everyone else, which gives students the check on the claim. Sets up the Monte Carlo story."
+    use: lecture example
+    difficulty: 2
+
+  # ---------------- ECONOMICS ----------------
+  - id: "u11-smith-lottery"
+    pattern: expected-value argument
+    field: economics
+    era: past
+    author: "Adam Smith"
+    work: "An Inquiry into the Nature and Causes of the Wealth of Nations, Book I, chapter 10"
+    year: 1776
+    where: "Project Gutenberg ebook 3300, Book I, chapter 10, part 1"
+    quote: "The world neither ever saw, nor ever will see, a perfectly fair lottery, or one in which the whole gain compensated the whole loss; because the undertaker could make nothing by it. … Adventure upon all the tickets in the lottery, and you lose for certain"
+    paraphrase: false
+    checked: page
+    checked_against: "https://www.gutenberg.org/cache/epub/3300/pg3300.txt, lines 3892-3895 and 3910-3911 (the gap is about 100 words)"
+    context: >
+      Smith, the Scottish economist, is explaining why people over-value their chance of winning. He points out that whoever runs a lottery must pay out less in prizes than they take in from tickets.
+    standard_form:
+      - "P1: The organiser of a lottery has to make a profit."
+      - "P2: So the total of all prizes is less than the total paid for all tickets."
+      - "P3: Anyone who bought every ticket would therefore lose money."
+      - "C: A typical ticket is worth less than its price."
+    reconstructed: true
+    map: "P1 -> P2; P2 -> P3; P3 -> C"
+    why: "Expected value in plain words, 240 years before the slogan 'you can't win if you don't play'. Easy to turn into a whole-number story: sell 1,000 tickets at 1 dollar and pay out 600 dollars."
+    use: lecture example
+    difficulty: 1
+
+  - id: "u11-smith-insurance"
+    pattern: expected-value argument
+    field: economics
+    era: past
+    author: "Adam Smith"
+    work: "An Inquiry into the Nature and Causes of the Wealth of Nations, Book I, chapter 10"
+    year: 1776
+    where: "Project Gutenberg ebook 3300, Book I, chapter 10, part 1"
+    quote: "the chance of loss is frequently undervalued … Taking the whole kingdom at an average, nineteen houses in twenty, or rather, perhaps, ninety-nine in a hundred, are not insured from fire."
+    paraphrase: false
+    checked: page
+    checked_against: "https://www.gutenberg.org/cache/epub/3300/pg3300.txt, lines 3918 and 3930-3932 (cut of about 20 words)"
+    context: >
+      In the same passage, Smith argues that the price of fire and ship insurance is only just enough to cover the claims the insurer pays, plus running costs. Yet most people, he says, think the risk is so small that they do not buy it.
+    standard_form:
+      - "P1: Insurance prices are set to cover average losses plus a small profit, so they are not a rip-off."
+      - "P2: Most houses do not burn, so most people feel safe without insurance."
+      - "C: People tend to under-value the chance of loss and so under-insure."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "Shows both halves of Lecture B at once: insurance is a bet whose price reflects frequencies, and people judge it by how likely the loss feels rather than how big. Contested: Smith's claim about under-insurance is a generalisation about human nature."
+    use: exercise
+    difficulty: 2
+
+  # ---------------- FICTION / POPULAR ----------------
+  - id: "u11-han-solo-odds"
+    pattern: counterfeit (odds without stakes)
+    field: fiction
+    era: past
+    author: "Lawrence Kasdan and Leigh Brackett (screenplay); characters C-3PO and Han Solo"
+    work: "Star Wars: The Empire Strikes Back (film)"
+    year: 1980
+    where: "Wikiquote, 'The Empire Strikes Back', scene with the asteroid field"
+    quote: "Sir, the possibilities of successfully navigating through an asteroid field are approximately 3,720 to 1! … Never tell me the odds!"
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikiquote.org/w/index.php?title=The_Empire_Strikes_Back&action=raw (via Wikiquote); two lines, the cut is a speech by Han not shown"
+    context: >
+      In the film, a pilot named Han Solo flies his ship into a field of tumbling rocks to escape enemy warships chasing him. His robot, C-3PO, reports that the chance of getting through is about 1 in 3,720, and Han tells him not to say.
+    standard_form:
+      - "P1: The odds of surviving the asteroid field are 1 in 3,720."
+      - "P2 (Han's attitude): The odds are not worth hearing."
+      - "C (implied): Go in anyway."
+    reconstructed: true
+    map: "P1 -> C (broken: odds ignored; stakes and alternatives not weighed)"
+    why: "Counterfeit in both directions: the robot gives odds with no stakes or alternatives, and Han waves odds away altogether. A decision needs how likely, how much at stake, and compared with what (here, being caught by the warships). Funny and familiar."
+    use: counterfeit
+    difficulty: 1
+
+  # ---------------- TEXT-LEVEL (SALMON) ----------------
+  - id: "u11-salmon-fire-insurance"
+    pattern: expected-value argument
+    field: economics
+    era: recent
+    author: "Merrilee Salmon"
+    work: "Introduction to Logic and Critical Thinking, 6th ed., chapter 6, section on decisions under risk"
+    year: 2013
+    where: "Salmon, ch. 6 (fire insurance example), about p. 242"
+    quote: "an objectively fair price for the bet would be only $200 … Yet the insurance company wants to charge three times that price, so you have to ask yourself what it is worth to you to have the insurance."
+    paraphrase: false
+    checked: text
+    checked_against: "salmon.txt lines 11618-11621 (cut omits the arithmetic in brackets)"
+    context: >
+      Salmon takes a house worth $200,000 with a 0.001 (1 in 1,000) chance of burning down each year. The insurer asks $600 a year, three times the average loss of $200.
+    standard_form:
+      - "P1: On average, 1 house in 1,000 burns down each year, a loss of $200,000."
+      - "P2: So the average loss per house per year is $200 (200,000 divided by 1,000)."
+      - "P3: The insurer charges $600, three times the average loss."
+      - "P4 (unstated): Losing the house would ruin you, so avoiding that loss is worth more to you than $200."
+      - "C: A homeowner who would be ruined by the loss may reasonably pay the $600; a millionaire may reasonably decline."
+    reconstructed: false
+    map: "P1 -> P2; P2 + P3 + P4 -> C"
+    why: "Shows that expected value alone does not decide: the same price is sensible for one person and not for another because the stakes differ. Draw as 1,000 houses: one burns (200,000 paid out), 1,000 premiums bring in 600,000."
+    figures:
+      - "1 house in 1,000 burns per year; house worth $200,000; premium $600 (Salmon, ch. 6)."
+      - "1,000 policies x $600 = $600,000 taken; one claim of $200,000 paid (arithmetic)."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u11-salmon-ticket"
+    pattern: expected-value argument
+    field: philosophy
+    era: recent
+    author: "Merrilee Salmon"
+    work: "Introduction to Logic and Critical Thinking, 6th ed., chapter 1"
+    year: 2013
+    where: "Salmon, ch. 1, section on critical thinking about decisions"
+    quote: "Would you, for example, invest $5 in a lottery ticket if the winning ticket pays $5,000, but your chance of winning is only one in a million?"
+    paraphrase: false
+    checked: text
+    checked_against: "salmon.txt lines 1155-1156"
+    context: >
+      Salmon poses a lottery ticket as a first example of weighing the chances against the cost. The question is left open for the student to work out.
+    standard_form:
+      - "P1: One ticket costs $5 and wins $5,000 with chance 1 in 1,000,000."
+      - "P2: If 1,000,000 people each buy a ticket, they pay $5,000,000 in total and one wins $5,000."
+      - "C: The average ticket buyer loses almost all of the $5."
+    reconstructed: false
+    map: "P1 -> P2; P2 -> C"
+    why: "An ideal frequency example: a million people, one winner. Students can see the ticket costs 1,000 times what it is worth on average. P2 and C are our own working of the figures, not Salmon's."
+    figures:
+      - "$5 ticket, $5,000 prize, 1 chance in 1,000,000 (Salmon, ch. 1)."
+      - "1,000,000 x $5 = $5,000,000 taken in; $5,000 paid out (arithmetic)."
+    use: activity
+    difficulty: 1
+
+  - id: "u11-salmon-coin-streak"
+    pattern: gambler's fallacy
+    field: science
+    era: recent
+    author: "Merrilee Salmon"
+    work: "Introduction to Logic and Critical Thinking, 6th ed., chapter 6, 'The Law of Averages and the Gambler's Fallacy'"
+    year: 2013
+    where: "Salmon, ch. 6, p. 245-46"
+    quote: "What happens on earlier tosses has no effect on the next toss, because the events are independent."
+    paraphrase: false
+    checked: text
+    checked_against: "salmon.txt lines 11649-11650"
+    context: >
+      Salmon asks what to expect after a coin has landed tails eight times running. The 'law of averages' tempts people to say heads is due, but she explains that the coin has no memory.
+    standard_form:
+      - "P1: The coin landed tails eight times in a row."
+      - "P2 (the fallacious step): The coin must even things out, so heads is due."
+      - "O (Salmon): The tosses are independent, so the chance of heads on the next toss is still 1 in 2."
+    reconstructed: true
+    map: "P1 + P2 -> C (heads is more likely next); O -x P2"
+    why: "The standard textbook statement. Frequency version: of 512 people who each toss 9 times, about 1 gets 9 tails; of the people who got 8 tails, half get tails again. Salmon also notes (instructively) that a long streak is evidence the coin may be unfair."
+    figures:
+      - "Nine tails in nine tosses has chance 1 in 512 (Salmon, ch. 6, p. 246)."
+    use: lecture example
+    difficulty: 1
+
+  - id: "u11-salmon-slump"
+    pattern: gambler's fallacy (contested)
+    field: sport
+    era: recent
+    author: "Merrilee Salmon"
+    work: "Introduction to Logic and Critical Thinking, 6th ed., chapter 6"
+    year: 2013
+    where: "Salmon, ch. 6, p. 246"
+    quote: "Unlike the coin tosses, hits are not independent events. … We commit the gambler's fallacy if we think the batter has somehow used up his allotted number of failures"
+    paraphrase: false
+    checked: text
+    checked_against: "salmon.txt lines 11670 and 11674 (cut of about 40 words)"
+    context: >
+      A baseball player who has hit about 1 time in 3 for four seasons is in a slump of ten at-bats without a hit. Salmon says it would be a mistake to expect a rush of hits to bring his average back, but also says hits are not independent like coin tosses.
+    standard_form:
+      - "P1: The player gets a hit about 1 time in 3 over seasons."
+      - "P2: He has now had 10 at-bats without a hit."
+      - "P3 (fallacious): So he is due for more hits to bring his average back."
+      - "O (Salmon): He has not 'used up' his failures; but unlike a coin, his hits may depend on confidence or injury, so a slump could carry on."
+    reconstructed: true
+    map: "P1 + P2 -> P3; O -x P3"
+    why: "Students can see two opposite mistakes (due for a hit; hot or cold forever). The tension with the hot-hand research (next entry) is a good class discussion."
+    use: exercise
+    difficulty: 2
+
+  - id: "u11-salmon-criminals"
+    pattern: expected-value argument (neglect of stakes)
+    field: law
+    era: recent
+    author: "Merrilee Salmon"
+    work: "Introduction to Logic and Critical Thinking, 6th ed., chapter 1"
+    year: 2013
+    where: "Salmon, ch. 1, section on critical thinking about decisions"
+    quote: "they believed correctly that the probability of being apprehended for their crime was small but failed to balance that low probability against the severe cost of being caught."
+    paraphrase: false
+    checked: text
+    checked_against: "salmon.txt lines 1161-1162"
+    context: >
+      Salmon says many people now in prison thought they were unlikely to be caught, and were right about the odds, but still made a bad choice. She treats this as a failure to weigh how likely against how bad.
+    standard_form:
+      - "P1: The chance of being caught was small."
+      - "P2 (unstated): A small chance of a small loss may be worth risking."
+      - "P3: The cost of being caught is severe."
+      - "C: A small chance of a very large loss can still be a bad bet."
+    reconstructed: true
+    map: "P1 + P3 -> C (P2 is the point being rejected)"
+    why: "A one-sentence argument that likely is not the same as safe. Good partner to Han Solo: odds alone do not decide, stakes matter. Keep the crime generic in class."
+    use: lecture example
+    difficulty: 1
+
+  # ---------------- LAW / MEDICINE / SCIENCE ----------------
+  - id: "u11-sally-clark"
+    pattern: prosecutor's fallacy (with false independence)
+    field: law
+    era: recent
+    author: "Roy Meadow (expert witness); Royal Statistical Society; Court of Appeal"
+    work: "R v Clark (trial 1999, appeal [2003] EWCA Crim 1020); Royal Statistical Society press statement, 23 October 2001"
+    year: 1999
+    where: "Wikipedia, 'Sally Clark'; BMJ news article by Trevor Jackson (PMC1120949); Royal Statistical Society archive"
+    quote: "no statistical basis"
+    paraphrase: false
+    checked: summary
+    checked_against: "Web search results quoting the RSS statement ('no statistical basis' for the '1 in 73 million' figure, via Wikipedia 'Sally Clark'); the statement itself and the judgment could not be opened (sites blocked from this environment). Also reported: the appeal judges said the figure was 'tantamount to saying that without consideration of the rest of the evidence one could be just about sure that this was a case of murder'."
+    context: >
+      Sally Clark, an English solicitor, was convicted in 1999 of murdering her two baby sons, who died suddenly a year or more apart. A paediatrician told the jury that the chance of two such cot deaths in a family like hers was 1 in 73 million. Statisticians said that number was wrongly calculated and wrongly used, and she was freed on a second appeal in 2003.
+    standard_form:
+      - "P1: One cot death in a family like hers has chance about 1 in 8,543."
+      - "P2 (unstated, false): A second cot death is independent of the first, so the chances can be multiplied: 8,543 x 8,543 is about 73 million."
+      - "P3: So two cot deaths would happen by chance in only 1 family in 73 million."
+      - "C (the fallacy): So it is overwhelmingly likely that she is guilty."
+    reconstructed: false
+    map: "P1 + P2 -> P3; P3 -> C"
+    why: "Three errors in one story: assumed independence, the 'transposed' step from a rarity of the evidence to the probability of innocence, and the failure to compare with the other rare explanation (double murder is also very rare). Frequency version: of 73 million families, about 1 would have two cot deaths, and about as few (perhaps fewer) would have two murders."
+    figures:
+      - "1 in 8,543: chance of one cot death in the family type, as used at trial (reported by BMJ/Wikipedia; not opened)."
+      - "8,543 x 8,543 = 72,982,849, about 73 million (arithmetic)."
+    use: story
+    difficulty: 3
+
+  - id: "u11-collins-sorcerer"
+    pattern: prosecutor's fallacy
+    field: law
+    era: past
+    author: "California Supreme Court (opinion in People v. Collins)"
+    work: "People v. Collins, 68 Cal.2d 319"
+    year: 1968
+    where: "Stanford SCOCAL case page and Justia (not opened); Wikipedia 'People v. Collins'"
+    quote: "Mathematics, a veritable sorcerer in our computerized society, while assisting the trier of fact in the search of truth, must not cast a spell over him."
+    paraphrase: false
+    checked: summary
+    checked_against: "Web search result for People v. Collins quoting this sentence (Wikipedia 'People v. Collins' and case summaries); the opinion text was not opened."
+    context: >
+      A Los Angeles couple were convicted of robbery after a prosecutor multiplied guesses about how common each of six features were (a yellow car, a beard, and so on) to say that only 1 couple in 12,000,000 would fit the description. The state's highest court overturned the conviction, partly because the guesses had no proof and the features were not shown to be independent.
+    standard_form:
+      - "P1: The robbers had six features (e.g. yellow car, bearded man, woman with a ponytail)."
+      - "P2: The prosecutor estimated how common each feature is and multiplied these."
+      - "P3: The result is that about 1 couple in 12,000,000 has all six."
+      - "C (the fallacy): So the defendants, who have all six, are almost certainly the robbers."
+    reconstructed: true
+    map: "P1 + P2 -> P3; P3 -> C"
+    why: "A cleaner 'transposed conditional' than Clark: even if 1 in 12 million is right, a large city holds several such couples, so the figure alone does not show these two did it. Also shows made-up input numbers."
+    figures:
+      - "1 in 12,000,000, the prosecutor's multiplied figure (summary-level; not opened)."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u11-gigerenzer-mammogram"
+    pattern: base-rate neglect
+    field: medicine
+    era: current
+    author: "Gerd Gigerenzer and colleagues"
+    work: "Helping doctors and patients make sense of health statistics, Psychological Science in the Public Interest 8(2); also Gigerenzer and Hoffrage, 'Overcoming difficulties in Bayesian reasoning' (1999)"
+    year: 2007
+    where: "Web (Max Planck repository PDF, GG Overcoming 1999; the 2007 article); not opened"
+    quote: null
+    paraphrase: true
+    checked: summary
+    checked_against: "Web search results confirm the setup (1,000 women, 10 with breast cancer, 990 without, 9 of the 10 test positive) and that natural-frequency wording is the method; the exact false-positive count (about 89) is our arithmetic from the standard 9% false-positive rate, not confirmed in the results. Another Gigerenzer version in the same results has 7 of 77 positives with cancer."
+    context: >
+      Gigerenzer, a German psychologist, asks doctors to explain what a positive breast-screening result means. When the numbers are given as percentages, most doctors guess wrongly; when given as counts out of 1,000 women, most get it right.
+    standard_form:
+      - "P1: Of 1,000 women, about 10 have breast cancer and about 990 do not."
+      - "P2: Of the 10 with cancer, about 9 test positive."
+      - "P3: Of the 990 without cancer, about 89 also test positive (arithmetic from a 9% false-positive rate)."
+      - "P4: So about 98 women test positive, and only 9 of them have cancer."
+      - "C: A woman with a positive result has about 1 chance in 11 of having cancer, not 9 in 10."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> P4; P4 -> C"
+    why: "The core of the unit: base rates become obvious when you draw it as 1,000 women. Students who read 'the test is 90% accurate' as 'a positive means 90% chance of cancer' make the base-rate error."
+    figures:
+      - "1,000 women; 10 with cancer; 9 of 10 detected (Gigerenzer 1999, per search results)."
+      - "89 false positives of 990: arithmetic at a 9% rate (not confirmed in source)."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u11-schneier-base-rate"
+    pattern: base-rate neglect
+    field: technology
+    era: recent
+    author: "Bruce Schneier"
+    work: "'Why Data Mining Won't Stop Terror' (Wired) and blog post 'Data Mining for Terrorists' (2006)"
+    year: 2006
+    where: "schneier.com, essays/archives and blog (not opened; sites blocked)"
+    quote: null
+    paraphrase: true
+    checked: summary
+    checked_against: "Web search results: Schneier assumes 1 in 100 false positives (99% accuracy) and 1 in 1,000 false negatives, and argues that even at 99.9999% accuracy such a system still chases about 2,750 false alarms per day; he names this the 'base rate fallacy'. Exact wording not opened."
+    context: >
+      Schneier, a security expert, argues that a computer system hunting for terrorists among millions of ordinary travellers would flag almost only innocent people, because real terrorists are so rare. He compares it with credit-card fraud, which is common enough for the same method to work.
+    standard_form:
+      - "P1: Real plots are extremely rare among the millions of people screened."
+      - "P2: Any test, even a very accurate one, wrongly flags some innocent people."
+      - "P3: When the rare thing is much rarer than the test's error rate, nearly all flags are false."
+      - "C: A flag from such a system should not be taken as a sign of a plot."
+    reconstructed: true
+    map: "P1 + P2 -> P3; P3 -> C"
+    why: "The same arithmetic as the mammogram, applied to a policy question. Make it whole numbers: 10,000,000 travellers, 10 plotters, 1% false alarms = about 100,000 innocent flags for each 10 real ones."
+    figures:
+      - "1 in 100 false-positive rate; 1 in 1,000 false-negative rate; about 2,750 false alarms a day even at 99.9999% accuracy (Schneier, per search results)."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u11-pill-scare"
+    pattern: relative vs absolute risk
+    field: medicine
+    era: recent
+    author: "Gerd Gigerenzer (describing the 1995 UK warning)"
+    work: "Bulletin of the World Health Organization, 2009; and Psychological Science in the Public Interest (2007)"
+    year: 1995
+    where: "Web: scielosp.org Bulletin of WHO 87(8) p. 567; Psychological Science in the Public Interest (not opened)"
+    quote: "the third-generation oral contraceptive pill increased the risk of a thrombosis twofold"
+    paraphrase: false
+    checked: summary
+    checked_against: "Wording as reported by a web search summarising Gigerenzer's piece in the Bulletin of the World Health Organization; page not opened. Search results also say the finding was later disputed (Farmer 2000 vs Kemmeren 2001: 1.7 times)."
+    context: >
+      In October 1995 British health authorities warned that a newer birth-control pill doubled the risk of blood clots. Many women stopped taking it, and Gigerenzer cites an estimate of 13,000 extra abortions in England and Wales the following year.
+    standard_form:
+      - "P1: The new pill doubles the risk of a clot (a 100% increase)."
+      - "P2 (hidden): The risk was 1 in 7,000 on the old pill and 2 in 7,000 on the new one."
+      - "P3 (unstated): A doubled risk of something very rare is still very rare."
+      - "C (counterfeit): Women should stop taking it."
+    reconstructed: true
+    map: "P1 -> C (broken: P2 shows the extra risk is 1 in 7,000)"
+    why: "Counterfeit by omission: 'doubles' is true, but 1 extra woman in 7,000 is the number that matters; and pregnancy also carries clot risk. Draw as 14,000 women: 2 clots on the old pill, 4 on the new."
+    figures:
+      - "1 in 7,000 on the previous pill; 2 in 7,000 on the third-generation pill; relative increase 100%, absolute increase 1 in 7,000 (Gigerenzer, per search results)."
+      - "About 13,000 additional abortions in the following year (Gigerenzer's cited estimate; not verified)."
+    use: counterfeit
+    difficulty: 2
+
+  # ---------------- PROBLEMS AND STORIES ----------------
+  - id: "u11-monte-carlo-1913"
+    pattern: gambler's fallacy
+    field: popular
+    era: past
+    author: "Reported by many; named 'the Monte Carlo fallacy'"
+    work: "Monte Carlo Casino roulette, 18 August 1913"
+    year: 1913
+    where: "Wikipedia 'Monte Carlo Casino' and 'Gambler's fallacy'; popular retellings (e.g. IFLScience); not opened"
+    quote: null
+    paraphrase: true
+    checked: summary
+    checked_against: "Web search results: black came up 26 times in a row at the Monte Carlo Casino on 18 August 1913; players reportedly lost heavily betting on red; the retold odds vary (1 in 66.6 million, 1 in 67 million, and a doubtful 1 in 145,000); the amount lost comes only from popular retellings, not a primary record."
+    context: >
+      The story goes that as black came up again and again on the roulette wheel, gamblers piled onto red, sure it was due, and lost millions of francs. Details come from retellings written long afterwards, so tell it as a reported story.
+    standard_form:
+      - "P1: Black has come up many times in a row."
+      - "P2 (unstated): So red is now more likely."
+      - "C: Bet on red."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "The gambler's fallacy named after a place. Students should be told the loss figures are legend: a good chance to practise asking 'who says so?'."
+    figures:
+      - "26 blacks in a row, 18 August 1913 (as reported)."
+      - "The wheel has no memory: each spin has the same chance of black, 18 in 37 on a European wheel (our statement of the standard layout)."
+    use: story
+    difficulty: 1
+
+  - id: "u11-monty-hall"
+    pattern: base rate / conditional chance (counterintuitive)
+    field: popular
+    era: recent
+    author: "Marilyn vos Savant (answering reader Craig Whitaker)"
+    work: "'Ask Marilyn', Parade magazine, 9 September 1990"
+    year: 1990
+    where: "Reprinted at marilynvossavant.com; Wikipedia 'Monty Hall problem'; not opened"
+    quote: "Is it to your advantage to switch your choice?"
+    paraphrase: false
+    checked: summary
+    checked_against: "Web search results quoting the question's last line; the full column not opened. Reported: her answer was to switch; about 10,000 readers, nearly 1,000 with PhDs, wrote to say she was wrong."
+    context: >
+      A reader asked about a TV game show: three doors hide a car and two goats. You pick one, the host (who knows where the car is) opens a different door showing a goat, and offers you a switch. Vos Savant said you should switch, and thousands of readers insisted she was wrong.
+    standard_form:
+      - "P1: Your first pick is right with chance 1 in 3."
+      - "P2: The host always opens a goat door among the two you did not pick."
+      - "P3: So the 2 chances in 3 that the car was behind the other doors are now all on the one remaining door."
+      - "C: Switching wins 2 times out of 3; staying wins 1 time out of 3."
+    reconstructed: true
+    map: "P1 + P2 -> P3; P3 -> C"
+    why: "Classic where intuition fights frequencies. Draw it as 300 contestants: 100 pick the car (staying wins), 200 pick a goat (switching wins). P2 matters: if the host opens a door at random the answer changes."
+    figures:
+      - "3 doors; 300 contestants: stayers win 100, switchers win 200 (arithmetic)."
+    use: activity
+    difficulty: 3
+
+  - id: "u11-linda"
+    pattern: conjunction error
+    field: science
+    era: past
+    author: "Amos Tversky and Daniel Kahneman"
+    work: "Extensional versus intuitive reasoning: the conjunction fallacy in probability judgment, Psychological Review 90(4)"
+    year: 1983
+    where: "PDF at pages.ucsd.edu/~mckenzie/TverskyKahneman1983PsychRev.pdf (not opened); Wikipedia 'Conjunction fallacy'"
+    quote: "Linda is 31 years old, single, outspoken, and very bright. She majored in philosophy."
+    paraphrase: false
+    checked: summary
+    checked_against: "Wording of the opening of the vignette as reported in web search results (a Psychology Today post and Wikipedia); the paper itself was not opened. Reported result: 85% of 142 respondents ranked 'bank teller and feminist' above 'bank teller'."
+    context: >
+      Psychologists described a woman called Linda (also active in anti-nuclear and social-justice causes) and asked which is more probable: that she is a bank teller, or that she is a bank teller active in the feminist movement. Most people said the second.
+    standard_form:
+      - "P1: Linda is described in a way that fits a feminist."
+      - "P2 (fallacious): 'Bank teller and feminist' fits her better, so it is more probable."
+      - "O: Every bank teller who is a feminist is also a bank teller, so the second group cannot be larger."
+    reconstructed: true
+    map: "P1 -> P2; O -x P2"
+    why: "Cleanest case of the conjunction error. Frequency version: of 100 women like Linda, say 5 are bank tellers; feminists among those 5 are at most 5. Contested: critics say people read 'bank teller' as 'bank teller who is not a feminist', and the error falls when the wording is changed."
+    figures:
+      - "85% of 142 respondents chose the conjunction (reported via MathWorld in search results)."
+    use: exercise
+    difficulty: 2
+
+  - id: "u11-hot-hand"
+    pattern: gambler's fallacy / pattern-seeking (contested)
+    field: sport
+    era: past
+    author: "Thomas Gilovich, Robert Vallone and Amos Tversky; Joshua Miller and Adam Sanjurjo"
+    work: "The hot hand in basketball: on the misperception of random sequences, Cognitive Psychology 17 (1985); Miller and Sanjurjo, Econometrica (2018)"
+    year: 1985
+    where: "Gilovich PDF at home.cs.colorado.edu; Wikipedia 'Hot hand'; not opened"
+    quote: null
+    paraphrase: true
+    checked: summary
+    checked_against: "Web search results: the 1985 study of Philadelphia 76ers shooting found no evidence for a positive link between successive shots and concluded the hot hand is a misperception; the 2018 reanalysis argues the original method had a small-sample bias and finds significant streak shooting. Sources differ on details."
+    context: >
+      Fans and players are sure that a player who has hit several shots in a row is more likely to hit the next. In 1985 psychologists said the records showed no such effect; in 2018 two economists said the original method was biased and some effect exists.
+    standard_form:
+      - "P1: Players who have made several shots in a row are seen by fans as 'hot'."
+      - "P2 (1985 claim): Records show a player's chance after a hit is about the same as after a miss."
+      - "C (1985): The belief in the hot hand is an illusion."
+      - "O (2018): The method used to compare 'after a hit' with 'after a miss' was biased against finding a streak."
+    reconstructed: true
+    map: "P1 + P2 -> C; O -x P2"
+    why: "A rare real case where the 'fallacy' label itself was challenged. Good for teaching that calling something a fallacy has to be earned with data. Pair with Salmon's slump."
+    use: story
+    difficulty: 3
+
+  - id: "u11-powerball"
+    pattern: expected-value argument (lottery advertising)
+    field: economics
+    era: current
+    author: "Powerball game rules; critic Les Bernal (Stop Predatory Gambling); Jonathan Cohen"
+    work: "Reporting on the record Powerball jackpot, November 2022 (e.g. OPB, Fortune, CBS)"
+    year: 2022
+    where: "OPB 'Predatory gambling has helped the lottery reach sky-high jackpot, critics say' (2022-11-02); Fortune 2023-10-04; not opened"
+    quote: null
+    paraphrase: true
+    checked: summary
+    checked_against: "Web search results: Powerball's jackpot odds are 1 in 292.2 million regardless of jackpot size; Bernal called the lottery 'mathematically stacked against you' and said it targets low-income communities; Cohen replied that everyone faces the same terrible odds. Wording not opened."
+    context: >
+      When a US jackpot grows past a billion dollars, ticket sales jump, even though the chance of winning stays the same. A critic says lotteries are marketed to poorer people; a defender says the odds are the same for everyone.
+    standard_form:
+      - "P1: The chance of winning the jackpot is 1 in 292.2 million, however large the prize."
+      - "P2: Ticket sales rise with the size of the prize."
+      - "C: People are buying on the size of the prize and ignoring the odds."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "Two-sided contemporary example. Frequency version: if 292 million people each buy one ticket, one wins; the rest (all but 1) lose their stake. Debate: is a ticket a rip-off or a cheap bit of fun?"
+    figures:
+      - "1 in 292.2 million jackpot odds (Powerball; per search results)."
+    use: activity
+    difficulty: 2
+
+  - id: "u11-st-petersburg"
+    pattern: expected-value argument (limits)
+    field: philosophy
+    era: recent
+    author: "Merrilee Salmon (describing Daniel Bernoulli's St Petersburg game)"
+    work: "Introduction to Logic and Critical Thinking, 6th ed., chapter 6"
+    year: 2013
+    where: "Salmon, ch. 6, section on the Petersburg paradox"
+    quote: "The expected value of that game is $1,000; however, only the most reckless gambler would pay $1,000 to play such a game."
+    paraphrase: false
+    checked: text
+    checked_against: "salmon.txt lines 11580-11582"
+    context: >
+      In the game, a coin is tossed until the first tail; the prize doubles with each head before it. With an upper limit of 1,001 tosses the game's average payout is $1,000, yet almost nobody would pay that to play.
+    standard_form:
+      - "P1: A fair price for a game is its average payout over many plays."
+      - "P2: The average payout of this game is $1,000."
+      - "P3: Almost nobody would pay $1,000 to play it."
+      - "C: Average payout alone does not tell us what a game is worth to a person."
+    reconstructed: true
+    map: "P1 + P2 -> (fair price $1,000); P3 -x P1"
+    why: "Shows where the plain rule 'weigh how likely by how much' bends: huge prizes with tiny chances. Hard for this audience unless given a simple version (win 1,000,000 with chance 1 in 1,000,000)."
+    use: exercise
+    difficulty: 3

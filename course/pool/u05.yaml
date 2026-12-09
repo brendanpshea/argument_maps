@@ -1,0 +1,597 @@
+# Unit 5 pool: if, only if, either-or. Quotation marks inside quotations are normalised to single quotes.
+# `checked` is the LOWEST level among the quotes in the entry. Wikiquote pages were fetched as raw wikitext on 2026-12-09.
+unit: 5
+entries:
+
+  # ---------------- PHILOSOPHY ----------------
+  - id: "u05-plato-euthyphro"
+    pattern: true dilemma
+    field: philosophy
+    era: past
+    author: "Plato (trans. Benjamin Jowett)"
+    work: "Euthyphro"
+    year: -399
+    where: "Project Gutenberg ebook 1642; also Cahn, Exploring Philosophy (Euthyphro, trans. Gallop)"
+    quote: "whether the pious or holy is beloved by the gods because it is holy, or holy because it is beloved of the gods. … the holy has been acknowledged by us to be loved of God because it is holy, not to be holy because it is loved."
+    paraphrase: false
+    checked: page
+    checked_against: "https://www.gutenberg.org/cache/epub/1642/pg1642.txt, downloaded; first span in Socrates' question about 'the pious or holy' (c. line 722), second in his reply 'I mean to say that the holy has been acknowledged…' (c. line 797)"
+    context: >
+      Socrates meets Euthyphro outside a court in Athens. Euthyphro is prosecuting his own father for a death and says he is acting piously, so Socrates asks him what piety is. Euthyphro answers that it is what the gods love, and Socrates replies with this question.
+    standard_form:
+      - "P1: Either the holy is loved by the gods because it is holy, or it is holy because the gods love it."
+      - "P2: If it is holy because the gods love it, then holiness is just whatever the gods happen to love (and there is nothing about it to explain their love)."
+      - "P3 (unstated): If it is loved because it is holy, then holiness is something independent of the gods' love, so 'what the gods love' is not the definition of holy."
+      - "C: Either way, 'holy' cannot simply be defined as 'what the gods love'."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "The standard example of a true dilemma: two options that really do exhaust the choices, each with a costly consequence. The class can test whether any third option exists, and whether P2 and P3 are the right consequences."
+    use: story
+    difficulty: 2
+
+  - id: "u05-cahn-divine-command"
+    pattern: true dilemma / chain of conditionals
+    field: philosophy
+    era: recent
+    author: "Steven M. Cahn"
+    work: "Exploring Philosophy (introduction to the Euthyphro dilemma, Part on ethics)"
+    year: 2015
+    where: "Cahn, Exploring Philosophy, ethics section on God and morality"
+    quote: "If actions are right because of God's command, then anything God commands would be right. Had God commanded adultery, stealing, and murder, then adultery, stealing, and murder would be right—surely an unsettling and to many an unacceptable conclusion."
+    paraphrase: false
+    checked: text
+    checked_against: "cahn.txt lines 12033-12035 (rejoined across line breaks)"
+    context: >
+      Cahn explains the first horn of Socrates' dilemma for a modern reader who believes in God. If goodness is just whatever God commands, he asks what follows.
+    standard_form:
+      - "P1: If actions are right because God commands them, then anything God commanded would be right."
+      - "P2: If God had commanded murder, then murder would be right."
+      - "P3 (unstated): Murder could not be right, whoever commanded it."
+      - "C: Actions are not right merely because God commands them."
+    reconstructed: false
+    map: "P1 + P2 + P3 -> C"
+    why: "A short worked chain of conditionals ending in modus tollens: the consequence is absurd, so the 'if' part must go. A good bridge from the Euthyphro story to the named patterns."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u05-hume-epicurus"
+    pattern: trilemma / true dilemma
+    field: philosophy
+    era: past
+    author: "David Hume (Philo speaking)"
+    work: "Dialogues Concerning Natural Religion, Part 10"
+    year: 1779
+    where: "Project Gutenberg ebook 4583"
+    quote: "Is he willing to prevent evil, but not able? then is he impotent. Is he able, but not willing? then is he malevolent. Is he both able and willing? whence then is evil?"
+    paraphrase: false
+    checked: page
+    checked_against: "https://www.gutenberg.org/cache/epub/4583/pg4583.txt, downloaded; paragraph beginning 'EPICURUS's old questions are yet unanswered' (c. line 2448)"
+    context: >
+      In Hume's dialogue three characters argue about God. Philo, the sceptic, asks why a God who is all-powerful and all-good allows evil, and says this is a very old question, associated with the Greek thinker Epicurus.
+    standard_form:
+      - "P1: Either God is unable to prevent evil, or is unwilling, or is both able and willing."
+      - "P2: If God is unable, God is not all-powerful."
+      - "P3: If God is unwilling, God is not all-good."
+      - "P4: If God is both able and willing, there would be no evil."
+      - "P5: There is evil."
+      - "C: God is not both all-powerful and all-good."
+    reconstructed: true
+    map: "P1 + P2 + P3 + P4 + P5 -> C"
+    why: "Each option is followed by its consequence (a constructive dilemma). Students can ask whether the options really exhaust the cases and whether P4 is true, which is where the argument is contested."
+    use: lecture example
+    difficulty: 3
+
+  - id: "u05-meno-paradox"
+    pattern: true dilemma / false dilemma (disputed)
+    field: philosophy
+    era: past
+    author: "Plato (trans. Benjamin Jowett)"
+    work: "Meno"
+    year: -380
+    where: "Project Gutenberg ebook 1643"
+    quote: "You argue that a man cannot enquire either about that which he knows, or about that which he does not know; for if he knows, he has no need to enquire; and if not, he cannot; for he does not know the very subject about which he is to enquire"
+    paraphrase: false
+    checked: page
+    checked_against: "https://www.gutenberg.org/cache/epub/1643/pg1643.txt, downloaded; Socrates restating Meno's challenge (c. line 1520-1525)"
+    context: >
+      Meno asks Socrates how he can look for the nature of virtue when he does not know what it is. Socrates restates Meno's challenge as a dilemma and says he thinks the argument is not sound.
+    standard_form:
+      - "P1: Either you know what you are looking for, or you do not."
+      - "P2: If you know it, you have no need to enquire."
+      - "P3: If you do not know it, you cannot enquire, since you would not recognise it if you found it."
+      - "C: You cannot enquire into anything."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "A dilemma whose form is valid but whose conclusion seems absurd, so students must hunt for the weak point. Is 'know or not know' a false either-or (what about knowing partly)?"
+    use: exercise
+    difficulty: 3
+
+  - id: "u05-james-forced-option"
+    pattern: true dilemma vs avoidable choice
+    field: philosophy
+    era: past
+    author: "William James"
+    work: "The Will to Believe"
+    year: 1896
+    where: "Cahn, Exploring Philosophy, the James selection on belief; also widely online"
+    quote: "if I say, 'Either love me or hate me,' 'Either call my theory true or call it false,' your option is avoidable. You may remain indifferent to me, neither loving nor hating"
+    paraphrase: false
+    checked: text
+    checked_against: "cahn.txt lines 13510-13512 (rejoined across line breaks)"
+    context: >
+      The American philosopher William James is asking when a choice between two beliefs is a real choice. He says some 'either-or' choices can be dodged, and others cannot.
+    standard_form:
+      - "P1: 'Either love me or hate me' lists two options."
+      - "P2: A third option exists: neither loving nor hating, staying indifferent."
+      - "C: The choice is avoidable, so it is not a genuine either-or."
+    reconstructed: false
+    map: "P1 + P2 -> C"
+    why: "James gives the test for a false dilemma in plain words: can you stay out of the choice? A good short source for 'is there a third option?'; he contrasts it with a 'forced' option that has no way out."
+    use: lecture example
+    difficulty: 1
+
+  - id: "u05-cahn-necessary-sufficient"
+    pattern: necessary vs sufficient confusion
+    field: philosophy
+    era: recent
+    author: "Steven M. Cahn"
+    work: "Exploring Philosophy (note on necessary and sufficient conditions)"
+    year: 2015
+    where: "Cahn, Exploring Philosophy, 'Necessary and Sufficient Conditions' (pp. 58-59)"
+    quote: "even if you need to be eighteen to vote, you also need to be a citizen of the United States. Thus being eighteen is necessary but not sufficient for voting."
+    paraphrase: false
+    checked: text
+    checked_against: "cahn.txt lines 2918-2920 (rejoined)"
+    context: >
+      Cahn is explaining two terms: A is necessary for B if B cannot happen without A, and sufficient if A guarantees B. His examples are voting age and electoral votes.
+    standard_form:
+      - "P1: If someone is entitled to vote, then they are at least eighteen."
+      - "P2: Being at least eighteen does not guarantee being entitled to vote."
+      - "C: Being eighteen is necessary but not sufficient."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "The cleanest textbook statement of the necessary/sufficient distinction, with a second example (300 electoral votes) that is sufficient but not necessary; the same passage warns that confusing them is a common mistake."
+    use: lecture example
+    difficulty: 1
+
+  - id: "u05-paul-resurrection"
+    pattern: modus tollens (implied)
+    field: philosophy
+    era: past
+    author: "St. Paul (quoted in Salmon)"
+    work: "1 Corinthians 15:14, as quoted in Salmon, Introduction to Logic and Critical Thinking"
+    year: 55
+    where: "Salmon, Introduction to Logic and Critical Thinking, ch. 8 (conditional forms); Bible, 1 Corinthians 15"
+    quote: "If Christ has not risen, vain then is our preaching, vain too is your faith"
+    paraphrase: false
+    checked: text
+    checked_against: "salmon.txt lines 14451-14452 (rejoined; Salmon quotes Paul within a discussion of suppressed premisses)"
+    context: >
+      In a letter to early Christians, Paul argues that Christ was raised from the dead. He says that if Christ was not raised, then the whole message is empty. Salmon uses it to show that a conditional can hide a whole argument.
+    standard_form:
+      - "P1: If Christ has not risen, then our preaching and your faith are in vain."
+      - "P2 (unstated): Our preaching and your faith are not in vain."
+      - "C (unstated): Christ has risen."
+    reconstructed: false
+    map: "P1 + P2 -> C"
+    why: "Modus tollens with both the second premise and the conclusion left unstated, and the second premise (the faith is not in vain) is exactly what a sceptic would deny."
+    use: exercise
+    difficulty: 2
+
+  # ---------------- OTHER FIELDS ----------------
+  - id: "u05-hempel-modus-tollens"
+    pattern: modus tollens
+    field: science
+    era: past
+    author: "Carl G. Hempel"
+    work: "Philosophy of Natural Science (on Semmelweis and testing hypotheses), as reprinted in Cahn"
+    year: 1966
+    where: "Cahn, Exploring Philosophy, section on scientific inquiry (Hempel)"
+    quote: "If H is true, then so is I. But (as the evidence shows) I is not true. H is not true. Any argument of this form, called modus tollens in logic, is deductively valid"
+    paraphrase: false
+    checked: text
+    checked_against: "cahn.txt lines 3126-3131 (display lines rejoined; the sentence 'Any argument of this form…' follows the displayed argument)"
+    context: >
+      Hempel studies how the Hungarian doctor Ignaz Semmelweis tested ideas about why women were dying of childbed fever in the 1840s. He shows that testing an idea means working out what must follow if it is true, then checking.
+    standard_form:
+      - "P1: If H (the hypothesis) is true, then I (a test result) is true."
+      - "P2: I is not true."
+      - "C: H is not true."
+    reconstructed: false
+    map: "P1 + P2 -> C"
+    why: "Modus tollens named and shown valid in a real scientific setting; contrasts with the next entry, where a true test result does not prove the hypothesis."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u05-hempel-affirming-consequent"
+    pattern: affirming the consequent
+    field: science
+    era: past
+    author: "Carl G. Hempel"
+    work: "Philosophy of Natural Science (on Semmelweis), as reprinted in Cahn"
+    year: 1966
+    where: "Cahn, Exploring Philosophy, section on scientific inquiry (Hempel)"
+    quote: "the favorable outcome of a test, that is, the fact that a test implication inferred from a hypothesis is found to be true, does not prove the hypothesis to be true."
+    paraphrase: false
+    checked: text
+    checked_against: "cahn.txt lines 3153-3155 (rejoined across line breaks)"
+    context: >
+      Semmelweis predicted that washing hands in antiseptic would cut deaths from childbed fever, and it did. Hempel notes that this success still did not prove Semmelweis's whole theory, and it later turned out to be incomplete.
+    standard_form:
+      - "P1: If the hypothesis (infection by cadaveric matter) is true, then antiseptic washing will reduce deaths."
+      - "P2: Antiseptic washing reduced deaths."
+      - "C: The hypothesis is true."
+    reconstructed: false
+    map: "P1 + P2 -> C"
+    why: "A clear case of affirming the consequent from real science: the premises were true and the conclusion was still only partly right, since other sources of the disease existed. Good for showing 'invalid' does not mean 'useless'."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u05-marbury"
+    pattern: true dilemma
+    field: law
+    era: past
+    author: "Chief Justice John Marshall"
+    work: "Marbury v. Madison, opinion of the Court"
+    year: 1803
+    where: "https://en.wikisource.org/wiki/Marbury_v._Madison/Opinion_of_the_Court"
+    quote: "Between these alternatives there is no middle ground. The Constitution is either a superior, paramount law, unchangeable by ordinary means, or it is on a level with ordinary legislative acts, and, like other acts, is alterable when the legislature shall please to alter it."
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikisource.org/w/index.php?title=Marbury_v._Madison/Opinion_of_the_Court&action=raw, downloaded; paragraph beginning 'Between these alternatives' (line 330)"
+    context: >
+      William Marbury sued the U.S. government after being denied a government job. The Supreme Court had to decide whether it could strike down a law that conflicted with the Constitution, and Marshall argued it must.
+    standard_form:
+      - "P1: Either the Constitution is superior law that ordinary acts cannot change, or it is on a level with ordinary laws and the legislature can alter it at will."
+      - "P2: If the former, a law contrary to the Constitution is not law."
+      - "P3: If the latter, written constitutions are absurd attempts to limit an unlimited power."
+      - "P4 (unstated): Written constitutions are not absurd."
+      - "C: A law contrary to the Constitution is not law."
+    reconstructed: false
+    map: "P1 + P2 + P3 + P4 -> C"
+    why: "A famous legal dilemma where the speaker asserts there is 'no middle ground'; the class can test that claim, and see how the argument in fact uses denying one horn (P4) to get its conclusion."
+    use: lecture example
+    difficulty: 3
+
+  - id: "u05-cahn-determinism-dilemma"
+    pattern: true dilemma
+    field: philosophy
+    era: recent
+    author: "Steven M. Cahn"
+    work: "Exploring Philosophy (free will and determinism)"
+    year: 2015
+    where: "Cahn, Exploring Philosophy, free will section"
+    quote: "If we are caused to do whatever we do, libertarians assert we are not morally responsible for our actions. Yet if our actions are uncaused and inexplicable, libertarians again must deny our moral responsibility."
+    paraphrase: false
+    checked: text
+    checked_against: "cahn.txt lines 8543-8546 (rejoined)"
+    context: >
+      Cahn describes an argument made against free will. Determinists say that either our actions are caused, so we are not free, or uncaused, so they are random, and then we are not responsible either.
+    standard_form:
+      - "P1: Either our actions are caused or they are uncaused."
+      - "P2: If caused, we are not morally responsible."
+      - "P3: If uncaused (and so inexplicable), we are not morally responsible."
+      - "C: We are never morally responsible."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "A dilemma where students can see the standard reply: attack the claim that uncaused must mean inexplicable (the 'horn' P3), as Cahn's next paragraphs do with the telephone example."
+    use: exercise
+    difficulty: 3
+
+  - id: "u05-salmon-suitors"
+    pattern: false dilemma
+    field: philosophy
+    era: recent
+    author: "Merrilee Salmon"
+    work: "Introduction to Logic and Critical Thinking, ch. 8 (dilemmas)"
+    year: 2013
+    where: "Salmon, Introduction to Logic and Critical Thinking, 6th ed., ch. 8, section on false dilemmas"
+    quote: "If I marry A, then I'll be poor. If I marry B, then I'll be bored. I must marry A or B. Therefore, I'll be poor or bored."
+    paraphrase: false
+    checked: text
+    checked_against: "salmon.txt lines 14928-14931; Salmon's comment (valid form, but 'She can choose not to marry either suitor') at lines 14931-14933"
+    context: >
+      Salmon invents a young woman with two marriage proposals, one from a charming but poor suitor and one from a dull but rich one. She argues in a valid dilemma form, and Salmon points out the flaw in the premise that she must pick one.
+    standard_form:
+      - "P1: If I marry A, I'll be poor."
+      - "P2: If I marry B, I'll be bored."
+      - "P3: I must marry A or B."
+      - "C: I'll be poor or bored."
+    reconstructed: false
+    map: "P1 + P2 + P3 -> C"
+    why: "A valid form with a false either-or premise, and the text itself lists the escape routes (marry neither, wait, or change the suitors). The example is made up by Salmon, so use it as a textbook case, not a real quotation."
+    use: lecture example
+    difficulty: 1
+
+  - id: "u05-machiavelli-loved-feared"
+    pattern: false dilemma (refused)
+    field: politics
+    era: past
+    author: "Niccolo Machiavelli"
+    work: "The Prince (ch. 17), as quoted in Salmon's exercises"
+    year: 1532
+    where: "Salmon, Introduction to Logic and Critical Thinking, exercise on false dilemmas (ch. 8)"
+    quote: "A controversy has arisen about this: whether it is better … to be loved than feared or vice versa. My view is that it is desirable to be both loved and feared, but it is difficult to achieve both and, if one of them has to be lacking it is much safer to be feared than loved."
+    paraphrase: false
+    checked: text
+    checked_against: "salmon.txt lines 15121-15124 (Salmon prints '[for a ruler of a state]' after 'better', replaced here by a marked cut)"
+    context: >
+      Machiavelli, an Italian adviser to rulers, discusses whether a prince should aim to be loved or feared. Salmon asks the student to explain how he rejects the either-or.
+    standard_form:
+      - "P1: Many say a ruler must be either loved or feared."
+      - "P2: A ruler can be both loved and feared."
+      - "C: The 'either loved or feared' choice is a false dilemma (though if one must go, fear is safer)."
+    reconstructed: true
+    map: "P2 -x P1"
+    why: "Shows how to answer a false dilemma: deny that the two options are exclusive. Machiavelli then adds a second, narrower either-or ('if one has to be lacking') that is itself arguable, which students can examine."
+    use: exercise
+    difficulty: 2
+
+  - id: "u05-johnson-servant-slope"
+    pattern: slippery slope / chain of conditionals
+    field: philosophy
+    era: past
+    author: "Samuel Johnson (reported by James Boswell)"
+    work: "Life of Johnson, as quoted in Salmon"
+    year: 1791
+    where: "Salmon, Introduction to Logic and Critical Thinking, ch. 4 (analogy and the slippery slope), exercise 11; Boswell, Life of Johnson"
+    quote: "A servant's strict regard for the truth … would be weakened by such a practice. A philosopher may know that it is merely a form of denial … but few servants are such nice distinguishers. If I accustom a servant to tell a lie for me, have I not reason to apprehend that he will tell many lies for himself?"
+    paraphrase: false
+    checked: text
+    checked_against: "salmon.txt lines 6834-6838 (Salmon's '(said he)' and bracketed gloss replaced here by marked cuts)"
+    context: >
+      Samuel Johnson, the great 18th-century English writer, explains to his biographer why he will not have his servant tell visitors he is out when he is at home. He worries that small lies for his sake will grow into larger ones.
+    standard_form:
+      - "P1: If I accustom my servant to tell a small lie for me, his regard for truth is weakened."
+      - "P2: A servant is not able to separate lies for my convenience from lies for his own."
+      - "P3: If his regard for truth is weakened and he cannot distinguish, he will tell many lies for himself."
+      - "C: I should not accustom my servant to tell even small lies for me."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "A real slippery slope that is open to debate: the chain is plausible if each step really follows, and the class can ask where it is weakest (P2 and P3)."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u05-eisenhower-domino"
+    pattern: slippery slope / chain of conditionals
+    field: politics
+    era: past
+    author: "Dwight D. Eisenhower"
+    work: "Press conference, 7 April 1954 (the 'domino theory'), via Wikiquote"
+    year: 1954
+    where: "https://en.wikiquote.org/wiki/Dwight_D._Eisenhower (Wikiquote cites the press conference of 7 April 1954; transcript link coursesa.matrix.msu.edu/~hst306/documents/domino.html)"
+    quote: "You have a row of dominoes set up. You knock over the first one, and what will happen to the last one is the certainty that it will go over very quickly."
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikiquote.org/w/index.php?title=Dwight_D._Eisenhower&action=raw, downloaded; entry 'You have broader considerations that might follow what you would call the falling domino principle', line 131"
+    context: >
+      A reporter asked the American president why Indochina (today Vietnam, Laos and Cambodia) mattered to the United States. Eisenhower answered that if one country fell to communism, its neighbours would follow, one after another.
+    standard_form:
+      - "P1: If Indochina falls to communism, its neighbours will fall too."
+      - "P2: If those neighbours fall, more will follow."
+      - "P3 (unstated): We should prevent the whole chain from beginning."
+      - "C (unstated): We should resist communism in Indochina."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "A famous chain of conditionals: each link looks believable but the whole chain is less probable than any one link. Historians still disagree about whether the dominoes were real."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u05-cochran-glove"
+    pattern: modus tollens (as a slogan)
+    field: law
+    era: recent
+    author: "Johnnie Cochran"
+    work: "Closing argument, trial of O. J. Simpson (via Wikiquote)"
+    year: 1995
+    where: "https://en.wikiquote.org/wiki/Johnnie_Cochran (listed as 'uttered during the O.J. Simpson trial', no further source)"
+    quote: "If it doesn't fit, you must acquit."
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikiquote.org/w/index.php?title=Johnnie_Cochran&action=raw, downloaded; 1990s section, line 8"
+    context: >
+      A defence lawyer told the jury in a murder trial about a bloody glove that was found, and that the accused had tried on in court and appeared unable to put on. The rhyme became famous as a summing-up of the defence.
+    standard_form:
+      - "P1: If the glove fits the accused, then he is probably the person who wore it at the scene."
+      - "P2 (unstated): The glove did not fit."
+      - "C: The jury should not conclude he wore it, so should acquit."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "Rhyming slogans make conditionals memorable and also hide the unstated premises: that a glove that fit would be strong proof, and that the glove really did not fit. Use it to practise supplying the missing premise."
+    use: exercise
+    difficulty: 2
+
+  # ---------------- RECENT / CURRENT ----------------
+  - id: "u05-schmidt-nothing-to-hide"
+    pattern: unsupported conditional / false dilemma
+    field: technology
+    era: recent
+    author: "Eric Schmidt"
+    work: "CNBC interview, 3 December 2009 (via Wikiquote)"
+    year: 2009
+    where: "https://en.wikiquote.org/wiki/Eric_Schmidt, citing CNBC interview 3 Dec 2009, quoted in Huffington Post 18 Mar 2010"
+    quote: "If you have something that you don't want anyone to know, maybe you shouldn't be doing it in the first place."
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikiquote.org/w/index.php?title=Eric_Schmidt&action=raw, downloaded; line 10"
+    context: >
+      Eric Schmidt was then the chief executive of Google. Asked about privacy in an interview, he gave this answer. It is one version of the common claim that people who have 'nothing to hide' should not mind being watched.
+    standard_form:
+      - "P1: If you are doing nothing wrong, then you have nothing you need to keep secret."
+      - "P2 (unstated): If you want to keep something secret, you are probably doing something wrong."
+      - "C (unstated): Wanting privacy is a sign of wrongdoing, so privacy needs no protection."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "A conditional whose converse is assumed without argument (privacy is wanted only for bad reasons). The step from 'wrongdoers want secrecy' to 'those who want secrecy are wrongdoers' is a look-alike fallacy, and the needed premise is false (medical records, passwords)."
+    use: counterfeit
+    difficulty: 2
+
+  - id: "u05-snowden-nothing-to-say"
+    pattern: reply by parallel
+    field: technology
+    era: current
+    author: "Edward Snowden"
+    work: "Reddit 'Ask Me Anything', 21 May 2015 (via Wikiquote)"
+    year: 2015
+    where: "https://en.wikiquote.org/wiki/Edward_Snowden, 2015 section, citing Reddit r/IAmA, 21 May 2015"
+    quote: "Arguing that you don't care about the right to privacy because you have nothing to hide is no different than saying you don't care about free speech because you have nothing to say."
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikiquote.org/w/index.php?title=Edward_Snowden&action=raw, downloaded; line 80 (a very similar version, Guardian interview 22 May 2015, line 83)"
+    context: >
+      Snowden is the former U.S. government contractor who leaked secret surveillance documents in 2013. Here he answers the claim that someone with nothing to hide has nothing to fear from being watched.
+    standard_form:
+      - "P1: Nobody concludes that free speech is worthless to them just because they have nothing to say."
+      - "P2: Privacy and free speech are alike in that each protects something you may not need now."
+      - "C: Having nothing to hide does not show that privacy is worthless."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "A parallel (analogy) reply to the 'nothing to hide' conditional: it shows the argument proves too much. It pairs with the Schmidt entry so students can see a claim and an answer to it."
+    use: lecture example
+    difficulty: 1
+
+  - id: "u05-bush-with-us"
+    pattern: false dilemma
+    field: politics
+    era: recent
+    author: "George W. Bush"
+    work: "Address to a Joint Session of Congress, 20 September 2001 (via Wikiquote)"
+    year: 2001
+    where: "https://en.wikiquote.org/wiki/George_W._Bush, citing the Washington Post transcript of the address; also the White House archive transcript"
+    quote: "Either you are with us or you are with the terrorists."
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikiquote.org/w/index.php?title=George_W._Bush&action=raw, downloaded; line 345. Wikiquote's version has no comma after 'us'; the White House transcript is believed to have one, not opened. A later press-conference variant (6 Nov 2001) is on line 364: 'You are either with us or you are against us in the fight against terror.'"
+    context: >
+      Nine days after the attacks of 11 September 2001, the American president addressed Congress and the nation. He was speaking to all other governments, telling them which side they must take in the response to the attacks.
+    standard_form:
+      - "P1: Either a nation actively helps the U.S. against terrorism, or it is on the side of the terrorists."
+      - "P2 (unstated): No nation can be neutral, critical of U.S. methods, or supportive of the goal but not the means."
+      - "C (unstated): A nation not cooperating with the U.S. is on the terrorists' side."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "The standard example of 'with us or against us'. Is this a false dilemma, or a demand for a choice between two positions in practice? Students can list third options (neutral states, states that agree on the aim but disagree about methods)."
+    use: counterfeit
+    difficulty: 1
+
+  - id: "u05-thatcher-tina"
+    pattern: false dilemma
+    field: economics
+    era: past
+    author: "Margaret Thatcher"
+    work: "Press conference for American correspondents, London, 25 June 1980 (via Wikiquote)"
+    year: 1980
+    where: "https://en.wikiquote.org/wiki/Margaret_Thatcher, citing the press conference of 25 June 1980"
+    quote: "There really is no alternative."
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikiquote.org/w/index.php?title=Margaret_Thatcher&action=raw, downloaded; line 311"
+    context: >
+      The British prime minister was defending her government's economic policy, which cut government spending to fight rising prices. The phrase became a nickname ('TINA') for her approach.
+    standard_form:
+      - "P1: Our policy is one option among those available."
+      - "P2: The other options are either impossible or worse."
+      - "C: We should follow our policy."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "A false dilemma packed into a slogan: the argument for 'only one option' is left out. The claim is that every other option fails, and that claim is exactly what an opponent will challenge."
+    use: counterfeit
+    difficulty: 1
+
+  - id: "u05-obama-iran-war"
+    pattern: false dilemma (contested)
+    field: politics
+    era: current
+    author: "Barack Obama"
+    work: "Speech on the Iran nuclear agreement, American University, 5 August 2015"
+    year: 2015
+    where: "American Presidency Project (presidency.ucsb.edu) transcript; reported in CSMonitor and CFR"
+    quote: "the choice we face is ultimately between diplomacy or some form of war"
+    paraphrase: false
+    checked: summary
+    checked_against: "Web search results quoting the White House tweet and press reports of the speech; the transcript was not opened. Wording of the verb varies between outlets ('between diplomacy and some form of war' elsewhere). Critics' side: Council on Foreign Relations article 'Obama's False Dichotomy on the Iran Nuclear Deal'."
+    context: >
+      The American president was defending a deal in which Iran agreed to limits on its nuclear programme in return for the end of some sanctions. Some in Congress opposed the deal; he said rejecting it would leave only war.
+    standard_form:
+      - "P1: Either the U.S. accepts this deal, or it ends up at war with Iran."
+      - "P2 (unstated): There is no better deal or other pressure available."
+      - "C: Congress should accept the deal."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "A live contested either-or from one side of a debate; critics said there was a third path (a tougher deal). The class can weigh whether 'some form of war' is the only alternative. Pair with the critics' view so both sides are shown."
+    use: activity
+    difficulty: 2
+
+  # ---------------- POPULAR / FICTION ----------------
+  - id: "u05-alice-tea-party"
+    pattern: converse confusion (affirming the consequent)
+    field: fiction
+    era: past
+    author: "Lewis Carroll"
+    work: "Alice's Adventures in Wonderland, ch. 7 (via Wikiquote)"
+    year: 1865
+    where: "Project Gutenberg ebook 11; also https://en.wikiquote.org/wiki/Alice%27s_Adventures_in_Wonderland, Chapter VII"
+    quote: "'I do,' Alice hastily replied; 'at least … I mean what I say—that's the same thing, you know.' 'Not the same thing a bit!' said the Hatter. 'You might just as well say that \"I see what I eat\" is the same thing as \"I eat what I see\"!'"
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikiquote.org/w/index.php?title=Alice's_Adventures_in_Wonderland&action=raw, downloaded; Chapter VII, line 91 (rejoined; 'at least — at least' shortened to 'at least')"
+    context: >
+      Alice is at a tea party with a Hatter and a March Hare who are playing a word game. They tell her that 'I say what I mean' and 'I mean what I say' are different claims.
+    standard_form:
+      - "P1: If I say something, I mean it."
+      - "P2 (unstated): 'If I mean something, I say it' follows from P1."
+      - "C (Alice): 'I mean what I say' and 'I say what I mean' are the same thing."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "The simplest 'converse' mistake, on a children's book scene with no jargon: 'if A then B' does not give 'if B then A'. The Hatter's parallel examples (I see what I eat; I eat what I see) are the counterexample method."
+    use: lecture example
+    difficulty: 1
+
+  - id: "u05-holmes-eliminate"
+    pattern: elimination of alternatives (disjunctive syllogism)
+    field: fiction
+    era: past
+    author: "Arthur Conan Doyle"
+    work: "The Sign of the Four, ch. 6 (via Wikiquote)"
+    year: 1890
+    where: "Project Gutenberg ebook 2097; https://en.wikiquote.org/wiki/Sherlock_Holmes (Wikiquote gives chap. 6, p. 111 for this wording)"
+    quote: "How often have I said to you that when you have eliminated the impossible, whatever remains, however improbable, must be the truth?"
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikiquote.org/w/index.php?title=Sherlock_Holmes&action=raw, downloaded; line 101 (a variant wording appears at lines 220, 451, 542 for other stories)"
+    context: >
+      Sherlock Holmes, a fictional detective, says this to his friend Dr. Watson as he works out how a crime was committed. Both men have just ruled out the usual explanations.
+    standard_form:
+      - "P1: One of the possible explanations is the true one (the list is complete)."
+      - "P2: Every explanation except this one is impossible."
+      - "C: This one, however improbable, is the truth."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "A valid 'one of these must be true' argument that is only as good as the claim that the list is complete. If Holmes has missed a possibility, it is a false dilemma in disguise, and 'impossible' is often just 'I can't think how'."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u05-vizzini-battle"
+    pattern: false dilemma / failed either-or
+    field: popular
+    era: past
+    author: "William Goldman (screenplay)"
+    work: "The Princess Bride (1987), the battle of wits (via Wikiquote)"
+    year: 1987
+    where: "https://en.wikiquote.org/wiki/The_Princess_Bride_(film), section 'Battle of wits'"
+    quote: "Now, a clever man would put the poison into his own goblet, because he would know that only a great fool would reach for what he was given. I am not a great fool, so I can clearly not choose the wine in front of you."
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikiquote.org/w/index.php?title=The_Princess_Bride_(film)&action=raw, downloaded; Vizzini's speech, line 172"
+    context: >
+      A masked man challenges a scheming kidnapper, Vizzini, to a game: two cups of wine, one poisoned, and Vizzini must pick which is safe. Vizzini talks himself through the choice aloud, giving reasons for and against each cup, then picks one.
+    standard_form:
+      - "P1: Either the poison is in my cup or in his cup."
+      - "P2: A clever man would put it in his own cup."
+      - "P3: I am not a great fool, so I will not take that cup."
+      - "C: The poison is in the other cup, so I should choose the cup in front of him."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "Vizzini assumes the either-or is exhaustive (only one cup is poisoned), then reasons about each option. Without giving away the ending of a film older than ten years: the choice he thinks he has is not the one he really has."
+    use: counterfeit
+    difficulty: 2

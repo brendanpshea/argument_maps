@@ -1,0 +1,586 @@
+# Unit 8 pool: analogy. Quotation marks inside quotations are normalised to single quotes.
+# `checked` is the LOWEST level among the quotes in the entry.
+# Ordering: philosophy, other fields, then recent/current and popular. Pattern names used:
+# argument from analogy | disanalogy objection | precedent | analogy as illustration only | refutation by parallel case
+unit: 8
+entries:
+
+  # ---------------- PHILOSOPHY ----------------
+  - id: "u08-paley-watch"
+    pattern: argument from analogy
+    field: philosophy
+    era: past
+    author: "William Paley"
+    work: "Natural Theology, ch. 1 (State of the Argument)"
+    year: 1802
+    where: "Cahn, Exploring Philosophy, Part 7 (God), Paley reading; also archive.org and CCEL editions"
+    quote: "suppose I had found a watch upon the ground … when we come to inspect the watch, we perceive … that its several parts are framed and put together for a purpose … the inference we think is inevitable, that the watch must have had a maker"
+    paraphrase: false
+    checked: text
+    checked_against: "cahn.txt lines 13290-13296 and 13323-13326 (two cuts, marked; a page header interrupts nothing quoted)"
+    context: "Paley, an English clergyman, imagines walking across a heath and finding a watch, and asks how it got there. He then says the living world shows the same fitting-together of parts for a purpose, so it too must have a designer. The watch is the familiar case; the universe is the one he wants to settle."
+    standard_form:
+      - "P1: A watch has many parts fitted together to do a job (telling the time)."
+      - "P2: Anything with parts fitted together for a purpose, like a watch, has an intelligent maker."
+      - "P3: The living world (an eye, for example) also has parts fitted together for a purpose."
+      - "P4 (unstated): The eye and the world are enough like the watch in the respects that matter for having a maker."
+      - "C: The living world and its parts have an intelligent maker."
+    reconstructed: true
+    map: "P1 + P2 -> C1; P3 + P4 + C1 -> C"
+    why: "The standard textbook argument from analogy: source case (the watch), target case (the world), shared feature (fitted parts), inferred feature (a maker). Its strength turns on P4, which is where Hume attacks (next entry)."
+    use: story
+    difficulty: 2
+
+  - id: "u08-hume-philo-disanalogy"
+    pattern: disanalogy objection
+    field: philosophy
+    era: past
+    author: "David Hume"
+    work: "Dialogues Concerning Natural Religion, Part 2 (Philo to Cleanthes)"
+    year: 1779
+    where: "Cahn, Exploring Philosophy, Part 7 (God); Project Gutenberg also has the Dialogues"
+    quote: "wherever you depart, in the least, from the similarity of the cases, you diminish proportionably the evidence, and may at last bring it to a very weak analogy, which is confessedly liable to error and uncertainty."
+    objection_quote: "surely you will not affirm that the universe bears such a resemblance to a house that we can with the same certainty infer a similar cause, or that the analogy is here entire and perfect."
+    reply_quote: "the whole adjustment of means to ends in a house and in the universe so slight a resemblance?"
+    paraphrase: false
+    checked: text
+    checked_against: "cahn.txt lines 12423-12425 (quote), 12434-12436 (objection), 12444-12445 (Cleanthes' reply; a page header falls after 'means to ends in', and the reply is rejoined across it)"
+    context: "Hume writes a conversation between Cleanthes, who defends a Paley-style argument that the world has a designer because it resembles a machine, and Philo, who tests it. Philo says an analogy is only as strong as the likeness between the two cases, and that the universe is very unlike a house."
+    standard_form:
+      - "P1: An argument from analogy is only as strong as the similarity between the cases."
+      - "P2: We can be nearly certain a house had a builder because houses are exactly the sort of thing we have seen built."
+      - "P3: The universe is very unlike a house (we have never seen a universe made)."
+      - "C: The inference from 'a house has a builder' to 'the universe has a builder' is a guess, not a near-certainty."
+    reconstructed: false
+    map: "P1 + P2 + P3 -> C"
+    why: "The clearest short statement that the strength of an analogy scales with the relevant likeness, so a disanalogy lowers it by degrees; Cleanthes' reply (the likeness is not slight) shows the dispute is about how relevant the differences are."
+    use: story
+    difficulty: 2
+
+  - id: "u08-thomson-violinist"
+    pattern: argument from analogy
+    field: philosophy
+    era: past
+    author: "Judith Jarvis Thomson"
+    work: "A Defense of Abortion, Philosophy & Public Affairs 1(1)"
+    year: 1971
+    where: "Cahn, Exploring Philosophy, Part 9 (the violinist is on the opening pages of the reading)"
+    quote: "You wake up in the morning and find yourself back to back in bed with an unconscious violinist. … To unplug you would be to kill him. … I imagine you would regard this as outrageous, which suggests that something really is wrong with that plausible-sounding argument"
+    paraphrase: false
+    checked: text
+    checked_against: "cahn.txt lines 16635, 16642-16643, 16656-16658 (three cuts, marked; a page header interrupts the passage)"
+    context: "Thomson takes for granted, for the sake of argument, that an unborn child is a person with a right to life. She then asks the reader to imagine being kidnapped and joined to a famous violinist who will die if unplugged within nine months, and to say whether one must stay. The story is built to match a pregnancy resulting from rape in the respects she thinks matter."
+    standard_form:
+      - "P1: In the violinist case you are connected to a person whose life depends on your body, and you did not agree to it."
+      - "P2: Most people judge you are not morally required to stay connected."
+      - "P3 (unstated): A pregnancy that the woman did not choose is relevantly like the violinist case (a person's life depends on her body and she did not agree)."
+      - "C: A woman is not morally required to carry an unchosen pregnancy to term, even if the fetus is a person."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "A hypothetical used as the source case: the lecture can ask which features (consent, duration, the connection being from a stranger) are being treated as relevant, and what a critic's disanalogy would look like (the violinist is a stranger; a child is the woman's own)."
+    use: story
+    difficulty: 2
+
+  - id: "u08-thomson-selfdefense"
+    pattern: refutation by parallel case
+    field: philosophy
+    era: past
+    author: "Judith Jarvis Thomson"
+    work: "A Defense of Abortion, Philosophy & Public Affairs 1(1)"
+    year: 1971
+    where: "Cahn, Exploring Philosophy, Part 9"
+    quote: "If anything in the world is true, it is that you do not commit murder, you do not do what is impermissible, if you reach around to your back and unplug yourself from that violinist to save your life."
+    paraphrase: false
+    checked: text
+    checked_against: "cahn.txt lines 16720-16722 (one sentence; a line break in the text)"
+    context: "Some argue that, because directly killing an innocent person is always murder, even a pregnancy that threatens the mother's life cannot be ended. Thomson answers with the same violinist, now with the hospital director saying you must stay though it will kill you."
+    standard_form:
+      - "P1: If directly killing an innocent person were always murder and impermissible, then unplugging yourself from the violinist to save your own life would be impermissible."
+      - "P2: Unplugging yourself from the violinist to save your own life is not impermissible."
+      - "C: It is not true that directly killing an innocent person is always impermissible (so the rule cannot rule out abortion to save the mother's life)."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "A refutation by parallel case: a general rule is tested on a case where people's judgment is clear. Students should ask whether the new case really matches the one under dispute."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u08-singer-pond"
+    pattern: argument from analogy
+    field: philosophy
+    era: past
+    author: "Peter Singer"
+    work: "Famine, Affluence, and Morality, Philosophy & Public Affairs 1(3)"
+    year: 1972
+    where: "Cahn, Exploring Philosophy, Part 9 (Singer reading); widely anthologised and online"
+    quote: "if I am walking past a shallow pond and see a child drowning in it, I ought to wade in and pull the child out. This will mean getting my clothes muddy, but this is insignificant, while the death of the child would presumably be a very bad thing."
+    paraphrase: false
+    checked: text
+    checked_against: "cahn.txt lines 18993-18999 ('if I am walking' ends line 18993; a page header and a running title fall before 'past a shallow pond', and the quotation rejoins across them)"
+    context: "Singer asks us to agree that we must save a drowning child even at the cost of muddy clothes, and then argues that giving money to save children dying of famine abroad is the same kind of situation. The distance between the child and us, he says, makes no moral difference."
+    standard_form:
+      - "P1: If I can save a child's life at the cost of something trivial to me, I ought to do so (pond case)."
+      - "P2: Giving money to a famine relief charity can save a child's life at the cost of something trivial to me."
+      - "P3 (unstated): Distance, and the number of other people who could help, are not morally relevant differences between the pond and the famine."
+      - "C: I ought to give to famine relief."
+    reconstructed: false
+    map: "P1 + P2 + P3 -> C"
+    why: "A modern analogy with the source case chosen so that almost everyone agrees, which pushes the whole argument onto the question of which differences (distance, other helpers) matter."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u08-aristotle-function"
+    pattern: argument from analogy
+    field: philosophy
+    era: past
+    author: "Aristotle"
+    work: "Nicomachean Ethics, Book 1 (the function argument), trans. W. D. Ross"
+    year: -340
+    where: "Cahn, Exploring Philosophy, Part 8 (Aristotle reading); many online editions"
+    quote: "just as for a flute-player, a sculptor, or any artist, and, in general, for all things that have a function or activity, the good and the 'well' is thought to reside in the function, so would it seem to be for man, if he has a function."
+    paraphrase: false
+    checked: text
+    checked_against: "cahn.txt lines 15832-15834"
+    context: "Aristotle asks what the best human life is. He notes that for a flute-player, a sculptor or a carpenter, doing the job well is what it is to be good at it, and suggests the same holds for a human being, if humans have a characteristic job."
+    standard_form:
+      - "P1: For flute-players, sculptors and carpenters, being good consists in doing their characteristic function well."
+      - "P2: The parts of a body (eye, hand, foot) also have functions, and are good when they do them well."
+      - "P3 (unstated): A human being, as a whole, is relevantly like these (he has a characteristic function)."
+      - "C: The human good consists in doing well what is characteristically human."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "A very old analogy where the key step (P3) is exactly what a critic can doubt: unlike a flute-player, a human being has no assigned job."
+    use: exercise
+    difficulty: 3
+
+  - id: "u08-gaunilo-island"
+    pattern: refutation by parallel case
+    field: philosophy
+    era: past
+    author: "Gaunilo of Marmoutiers"
+    work: "On Behalf of the Fool (reply to Anselm's Proslogion), with Anselm's reply"
+    year: 1078
+    where: "Cahn, Exploring Philosophy, ch. 'The Ontological Argument' (Gaunilo and Anselm); same exchange as in the unit 3 pool"
+    quote: "If, I say, someone wishes thus to persuade me that this island really exists beyond all doubt, I should either think that he was joking or I should find it hard to decide which of us I ought to judge the bigger fool"
+    objection_quote: "If, I say, someone wishes thus to persuade me that this island really exists beyond all doubt, I should either think that he was joking or I should find it hard to decide which of us I ought to judge the bigger fool"
+    reply_quote: "if anyone should discover for me something existing either in reality or in the mind alone—except 'that-than-which-a-greater-cannot-be-thought'—to which the logic of my argument would apply, then I shall find that Lost Island and give it, never more to be lost, to that person."
+    paraphrase: false
+    checked: text
+    checked_against: "cahn.txt lines 12217-12220 (Gaunilo) and 12236-12239 (Reply); also used in u03 (this entry stresses the parallel case)"
+    context: "Anselm argues from a definition that God must exist. Gaunilo, a fellow monk, runs the same reasoning for a perfect imaginary island and says if it proves the island exists the reasoning must be faulty."
+    standard_form:
+      - "P1: Anselm's reasoning, if valid, would also prove that a perfect island exists."
+      - "P2: No perfect island has been shown to exist; the claim is absurd."
+      - "C: Anselm's reasoning is not valid, whatever its conclusion."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "The standard example of refuting an argument by building a parallel one with a plainly absurd conclusion; Anselm's reply is a disanalogy claim (the island is not 'that than which nothing greater can be thought'), so a lecture can show the test is whether the two cases share the feature that matters."
+    use: lecture example
+    difficulty: 3
+
+  - id: "u08-parfit-twins"
+    pattern: analogy as illustration only
+    field: philosophy
+    era: recent
+    author: "Derek Parfit"
+    work: "The Unimportance of Identity (in Henry Harris, ed., Identity)"
+    year: 1995
+    where: "Cahn, Exploring Philosophy, Part on personal identity (Parfit reading, just after the transplant case)"
+    quote: "Imagine a community of persons who are like us, but with two exceptions. First, because of facts about their reproductive system, each couple has only two children, who are always twins."
+    paraphrase: false
+    checked: text
+    checked_against: "cahn.txt lines 10110-10112"
+    context: "Parfit argues that what matters in survival is not strict identity over time. He tells a story about a people whose children always come as twins and think twins matter, to help us see why a condition (having a twin) can be what we care about when something else (having siblings) is what actually matters."
+    standard_form:
+      - "P1: In the twin community, people care about having a twin, but what actually matters is having a sibling."
+      - "P2 (unstated): Our concern for identity over time is like that community's concern for twins: it may be a proxy for something else."
+      - "C: What matters in survival may be something other than strict identity."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "A useful contrast: the analogy mostly helps the reader see Parfit's point; the argument itself is in the transplant case, so students can ask whether the story proves anything or only illustrates."
+    use: exercise
+    difficulty: 3
+
+  # ---------------- OTHER FIELDS ----------------
+  - id: "u08-riley-wallet"
+    pattern: disanalogy objection
+    field: law
+    era: recent
+    author: "Chief Justice John Roberts (opinion of the Court)"
+    work: "Riley v. California, 573 U.S. 373"
+    year: 2014
+    where: "Slip opinion, Part III.A (Wikisource: Riley v. California, pages 16-17)"
+    quote: "That is like saying a ride on horseback is materially indistinguishable from a flight to the moon. Both are ways of getting from point A to point B, but little else justifies lumping them together."
+    objection_quote: "That is like saying a ride on horseback is materially indistinguishable from a flight to the moon."
+    reply_quote: "a search of all data stored on a cell phone is 'materially indistinguishable' from searches of these sorts of physical items."
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikisource.org/w/index.php?title=Page:Riley_v._California_Opinion.djvu/17&action=raw (the sentences before 'Modern cell phones, as a category…'); the Government's claim (reply_quote) is on the page before: Page:Riley_v._California_Opinion.djvu/16"
+    context: "Police arrested a man and looked through his phone without a warrant. The Government said this was the same as emptying his pockets (a wallet or cigarette pack), which police have long been allowed to do. The Supreme Court, unanimously, said a phone is not like those things."
+    standard_form:
+      - "P1: Police may search a wallet or cigarette pack found on an arrested person without a warrant (precedent)."
+      - "P2 (Government): A phone is just another physical item in a pocket, 'materially indistinguishable' from a wallet."
+      - "P3 (Court): A phone holds far more, and far more private, material than a wallet (photos, messages, years of records)."
+      - "C (Court): The wallet precedent does not decide the phone case; police need a warrant."
+    reconstructed: true
+    map: "P1 + P2 -> C1; P3 -x P2"
+    why: "A clean example of testing a precedent by relevant difference: the Government argues from the wallet, the Court answers with a vivid disanalogy (size and kind of what is stored) and a memorable parallel (horseback and the moon)."
+    use: story
+    difficulty: 2
+
+  - id: "u08-carpenter-gps"
+    pattern: precedent
+    field: law
+    era: current
+    author: "Chief Justice John Roberts (opinion of the Court)"
+    work: "Carpenter v. United States, 585 U.S. ___"
+    year: 2018
+    where: "Slip opinion, Part III (supremecourt.gov/opinions/17pdf/16-402_h315.pdf, near the end of Part III-A start)"
+    quote: "Much like GPS tracking of a vehicle, cell phone location information is detailed, encyclopedic, and effortlessly compiled."
+    objection_quote: "it is not clear whether its logic extends to the qualitatively different category of cell-site records."
+    paraphrase: false
+    checked: page
+    checked_against: "https://www.supremecourt.gov/opinions/17pdf/16-402_h315.pdf: 'Much like GPS tracking…' in Part III; the second sentence is from the next paragraph. Downloaded and searched as carpenter.txt."
+    context: "Police got months of a man's phone-location records from his phone company without a warrant. Two earlier rulings pointed in different directions: one barred long-term GPS tracking of a car, another let police get a person's bank and phone-number records from a company. The Court had to decide which earlier case the new situation was more like."
+    standard_form:
+      - "P1: Long-term GPS tracking of a car was held to be a search needing a warrant (Jones)."
+      - "P2: Phone-location records are, like GPS tracking, detailed, encyclopedic and effortlessly compiled."
+      - "P3: The older rule that records held by a company are not private covered only limited records like dialed numbers and bank slips (Smith, Miller)."
+      - "P4: Phone-location records are of a qualitatively different kind from those records."
+      - "C: Getting phone-location records is a search that requires a warrant."
+    reconstructed: true
+    map: "P1 + P2 -> C; P3 + P4 -> C"
+    why: "Both directions of precedent in one opinion: it argues the new case is like Jones and unlike Smith and Miller, so students can list the features each side counts as relevant."
+    use: story
+    difficulty: 3
+
+  - id: "u08-macpherson-scaffold"
+    pattern: precedent
+    field: law
+    era: past
+    author: "Benjamin Cardozo"
+    work: "MacPherson v. Buick Motor Co., 217 N.Y. 382 (N.Y. Court of Appeals)"
+    year: 1916
+    where: "Wikisource: MacPherson v. Buick Motor Co./Opinion of the Court (final part of the opinion)"
+    quote: "It was as much a thing of danger as a defective engine for a railroad. … The maker of this car supplied it for the use of purchasers from the dealer just as plainly as the contractor in Devlin v. Smith supplied the scaffold for use by the servants of the owner."
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikisource.org/w/index.php?title=MacPherson_v._Buick_Motor_Co./Opinion_of_the_Court&action=raw, paragraph beginning 'From this survey of the decisions…' (a page marker '[NY391]' falls inside the cited paragraph, before the first sentence)"
+    context: "A car's wheel collapsed and injured the man who bought it from a dealer. Until then, a maker was liable only to the person it sold to. Cardozo, a judge, argued that an earlier case about a defective scaffold (the maker owed a duty to the workers who used it) already covers a defective car."
+    standard_form:
+      - "P1: In earlier cases (poisons, a scaffold, a coffee urn) a maker was held liable to those who used its dangerous product, though not the buyer."
+      - "P2: A car is as much a thing of danger, if defective, as a scaffold or a railroad engine."
+      - "P3: The maker knew that people other than the buyer would use the car."
+      - "C: Buick owed MacPherson a duty to make the car carefully."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "Law as analogy in plain view: the judge names the earlier case, lists what it shares with this one (danger, a user other than the buyer), and states the rule the likeness supports."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u08-darwin-analogy"
+    pattern: argument from analogy
+    field: science
+    era: past
+    author: "Charles Darwin"
+    work: "On the Origin of Species, closing chapter (Recapitulation and Conclusion)"
+    year: 1859
+    where: "Project Gutenberg ebook 1228 (lines about 14430-14438 in the plain text), the last pages of chapter 14"
+    quote: "Analogy would lead me one step further, namely, to the belief that all animals and plants have descended from some one prototype. But analogy may be a deceitful guide."
+    paraphrase: false
+    checked: page
+    checked_against: "https://www.gutenberg.org/cache/epub/1228/pg1228.txt (downloaded; paragraph beginning 'Analogy would lead me one step further…')"
+    context: "Darwin has argued that the animals of a given class are descended from a few ancestors. Here he goes one step further, toward all life having a common ancestor, using the facts that living things share chemistry, cell structure and growth. He says so with an explicit warning that analogy can mislead."
+    standard_form:
+      - "P1: All living things share many features (chemical composition, germinal vesicles, cellular structure, laws of growth)."
+      - "P2: Animals in a given class (and plants in a given class) are inferred to have common descent."
+      - "P3 (unstated): Features shared this widely are relevant to common descent."
+      - "C: All living things probably descended from one primordial form."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "A scientist hedges an argument from analogy honestly ('may be a deceitful guide'), a good model for how strong or weak analogies are stated."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u08-salmon-rats"
+    pattern: argument from analogy
+    field: medicine
+    era: current
+    author: "Merrilee Salmon"
+    work: "Introduction to Logic and Critical Thinking, ch. 4, Section III (Arguments from Analogy)"
+    year: 2013
+    where: "Salmon, Introduction to Logic and Critical Thinking, ch. 4"
+    quote: "analogical reasoning from the observed effects of the birth-control hormone on rats (which are physiologically similar to humans) has been used to conclude that birth-control pills may affect human brain development."
+    paraphrase: false
+    checked: text
+    checked_against: "salmon.txt lines 6503-6506"
+    context: "Medical researchers cannot give a possibly harmful drug to people first, so they test it on animals and reason from the result. The textbook uses the case to show the form of such arguments."
+    standard_form:
+      - "P1: Rats and humans are physiologically similar in the respects that matter."
+      - "P2: The hormone in birth-control pills changes brain development in rats."
+      - "C: The hormone may change brain development in humans."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "The simplest form of the pattern, with a conclusion hedged with 'may', and an easy place to ask what relevant differences between rats and people a critic could name (lifespan, dose, brain size)."
+    use: lecture example
+    difficulty: 1
+
+  - id: "u08-mill-family-state"
+    pattern: disanalogy objection
+    field: politics
+    era: past
+    author: "Merrilee Salmon, reporting John Stuart Mill"
+    work: "Introduction to Logic and Critical Thinking, ch. 4, Section III.3 (Fallacies Associated with Analogical Arguments), on Mill's A System of Logic (1843)"
+    year: 1843
+    where: "Salmon, ch. 4; Mill, A System of Logic (not opened)"
+    quote: "the relevant qualities for a successful paternalistic governance of a family—affection of the parents for the children and parental superiority in wisdom and experience—are conspicuously absent in most paternalistic forms of state government."
+    paraphrase: false
+    checked: text
+    checked_against: "salmon.txt lines 6643-6647 (Salmon's wording; the sentence reports Mill's point)"
+    context: "Some thinkers argued that a king should rule like a father because a family and a state resemble one another. Mill replied that what makes a father's rule work is something most governments lack."
+    standard_form:
+      - "P1 (the argument criticised): A family is well governed by a paternalistic parent; a state resembles a family; so a state is best governed paternalistically."
+      - "P2: A parent's rule works because of affection for the children and superior wisdom and experience."
+      - "P3: These qualities are absent in most paternalistic governments."
+      - "C: The family is not a good model for the state; the analogy fails."
+    reconstructed: true
+    map: "P2 + P3 -> C; C -x P1"
+    why: "A textbook-clean disanalogy objection: name the feature that makes the source case work and show the target case lacks it."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u08-thibodeau-beast-virus"
+    pattern: analogy as illustration only
+    field: science
+    era: recent
+    author: "Thibodeau and Boroditsky (reported in Salmon)"
+    work: "Experiment reported in Salmon, Introduction to Logic and Critical Thinking, ch. 4, Section III"
+    year: 2011
+    where: "Salmon, ch. 4 (reporting P. Thibodeau and L. Boroditsky, Stanford)"
+    quote: "Responses to how to deal with crime varied from strong law enforcement and punishment from the group that read the wild beast analogy to a much greater emphasis on social reforms from the group that read the report with the virus metaphor."
+    paraphrase: false
+    checked: text
+    checked_against: "salmon.txt lines 6523-6525 (rejoined across a line break)"
+    context: "Two groups read the same crime report, one calling crime 'a wild beast preying on the city' and the other 'a virus affecting the city'. The groups proposed quite different cures. The metaphors were not offered as arguments, yet they steered the conclusions."
+    standard_form:
+      - "P1: Crime was described as a beast to one group and a virus to the other."
+      - "P2: The beast group favoured punishment; the virus group favoured social reform."
+      - "C: A comparison offered as description can change what readers conclude, without any argument being given."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "Shows the line between an analogy that is only a way of describing and one doing argumentative work; a good exercise in spotting an analogy that persuades without being examined."
+    use: exercise
+    difficulty: 2
+
+  - id: "u08-roberts-umpire"
+    pattern: analogy as illustration only
+    field: law
+    era: recent
+    author: "John Roberts"
+    work: "Opening statement at his confirmation hearing for Chief Justice, Senate Judiciary Committee"
+    year: 2005
+    where: "uscourts.gov and NPR transcript (as listed by web search, not opened); the Senate Judiciary Committee transcript has the full text"
+    quote: "Judges are like umpires. Umpires don't make the rules; they apply them."
+    paraphrase: false
+    checked: summary
+    checked_against: "Web search results quoting the uscourts.gov excerpt and the NPR transcript for 'Judges are like umpires' and 'Umpires don't make the rules; they apply them'. The longer line 'it's my job to call balls and strikes, and not to pitch or bat' is reported with small variants across sources and is not used here."
+    context: "A nominee to the highest court, speaking to senators, describes the job of a judge as being like that of a baseball umpire. Commentators at the time noted that a judge has more discretion than an umpire, who has a short rulebook."
+    standard_form:
+      - "P1: An umpire applies rules made by others and does not make them."
+      - "P2: A judge is relevantly like an umpire."
+      - "C: A judge should apply the law and not make it."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "Instructively messy: it is half illustration and half argument, and critics reply with a disanalogy (rules for judges are far less clear than the rules of baseball), so students can see where the likeness is being asked to do the work."
+    use: counterfeit
+    difficulty: 2
+
+  - id: "u08-cubby-compuserve"
+    pattern: precedent
+    field: law
+    era: recent
+    author: "Judge Peter Leisure"
+    work: "Cubby, Inc. v. CompuServe Inc., 776 F. Supp. 135 (S.D.N.Y.)"
+    year: 1991
+    where: "As quoted in Mike Godwin's EFF essay and Wikipedia (not opened); full text in the Federal Supplement"
+    quote: "no more editorial control over such a publication than does a public library, book store, or newsstand"
+    paraphrase: false
+    checked: summary
+    checked_against: "Web search results quoting this phrase from Godwin's EFF essay and the Wikipedia article on the case (both spell 'book store' as two words)."
+    context: "An early online service (CompuServe) was sued for libel over something a user posted. The judge compared it to a library or newsstand, which are not liable for what they carry, rather than a newspaper, which is. The choice of comparison decided the case."
+    standard_form:
+      - "P1: A library, book store or newsstand is not liable for a defamatory statement in a publication it carries, because it does not review what it sells."
+      - "P2: CompuServe did not review what its users posted, just as a newsstand does not."
+      - "C: CompuServe, like a newsstand, is not liable for the posts."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "A hinge case for 'which analogy?': the same service could be compared to a newspaper (which edits and is liable) instead, and the decision follows whichever comparison is accepted."
+    use: lecture example
+    difficulty: 2
+
+  # ---------------- CURRENT AND POPULAR ----------------
+  - id: "u08-murthy-tobacco"
+    pattern: argument from analogy
+    field: politics
+    era: current
+    author: "Vivek Murthy (US Surgeon General)"
+    work: "Opinion essay, New York Times, 'Surgeon General: Why I'm Calling for a Warning Label on Social Media Platforms'"
+    year: 2024
+    where: "The New York Times, 17 June 2024 (not opened); quoted by APHA and others"
+    quote: "Evidence from tobacco studies show that warning labels can increase awareness and change behavior"
+    objection_quote: null
+    reply_quote: null
+    paraphrase: false
+    checked: summary
+    checked_against: "Web search results quoting this sentence (as given by the American Public Health Association newswire; Gulf News gives a slightly different wording, so check the original before it goes on a slide)."
+    context: "The US Surgeon General, the government's top public-health officer, asked Congress to require warning labels on social media, as is done for cigarettes and alcohol. He said social media has 'not been proved safe' for young people and that tobacco's labels showed such warnings can change behaviour."
+    standard_form:
+      - "P1: Tobacco warning labels increased awareness and changed behaviour."
+      - "P2 (unstated): Social media is relevantly like tobacco for the purpose of whether a label would work (a product with possible health harms, used by many people, whose risks users do not fully see)."
+      - "C: Warning labels on social media would also increase awareness and change behaviour."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "A current argument from analogy whose key step is the unstated P2: the tobacco-to-social-media comparison is about whether a label would work, not whether social media is as harmful as cigarettes."
+    use: story
+    difficulty: 2
+
+  - id: "u08-tobacco-critics"
+    pattern: disanalogy objection
+    field: politics
+    era: current
+    author: "Critics of the warning-label proposal (ITIF commentary; Rosa Li, UNC psychologist, in Slate)"
+    work: "Replies to the Surgeon General's June 2024 call for social media warning labels"
+    year: 2024
+    where: "ITIF, 'The Surgeon General's Misleading Claims…' (25 June 2024); Slate piece by Rosa Li, as described on unc.edu (neither opened)"
+    quote: null
+    paraphrase: true
+    checked: summary
+    checked_against: "Web search summaries of the ITIF commentary (argues there is no scientific consensus that social media causes youth mental-health problems) and of the UNC description of Li's Slate piece (argues moderate use may be harmless or even good, unlike cigarettes). Wording not confirmed."
+    context: "After the Surgeon General compared social media to tobacco, critics said the two are unlike: cigarettes harm nearly everyone who uses them, while social media's effects are disputed and may depend on how it is used."
+    standard_form:
+      - "P1: Tobacco warning labels were justified by strong, settled evidence that tobacco harms users, in proportion to use."
+      - "P2: For social media the evidence of harm is disputed, and moderate use may be harmless or helpful."
+      - "C: The tobacco analogy does not support social media warning labels."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "The matching disanalogy objection to the previous entry: it attacks the feature the analogy depends on (settled evidence of harm), and gives a side-by-side with Murthy for the classroom. Note it is reported, not quoted."
+    use: story
+    difficulty: 2
+
+  - id: "u08-alsup-chhabria"
+    pattern: disanalogy objection
+    field: law
+    era: current
+    author: "Judge William Alsup; Judge Vince Chhabria"
+    work: "Bartz v. Anthropic (N.D. Cal., June 2025) and Kadrey v. Meta (N.D. Cal., June 2025)"
+    year: 2025
+    where: "Reported in Fortune and Reason (Alsup) and quoted by the Copyright Alliance (Chhabria), as listed by web search; neither opinion opened"
+    quote: null
+    paraphrase: true
+    objection_quote: "using books to teach children to write is not remotely like using books to create a product that can generate countless competing works"
+    reply_quote: null
+    checked: summary
+    checked_against: "Web search results: Fortune and Reason say Alsup compared authors' complaint about AI training to complaining that teaching schoolchildren to write would produce competing works; the Copyright Alliance quotes Chhabria rejecting the analogy. The Chhabria sentence may be an abridgement; confirm against the opinion before use."
+    context: "Two federal judges in the same court, within days of each other, ruled on whether using copyrighted books to train an AI model was fair use. One compared training an AI to teaching children to write from books; the other said the comparison fails."
+    standard_form:
+      - "P1 (Alsup): Teaching schoolchildren to write from books, which produces competing writers, is not something the copyright law bars."
+      - "P2 (Alsup, unstated): Training an AI on books is relevantly like that."
+      - "C (Alsup): Authors cannot complain that AI training produces competing works."
+      - "O (Chhabria, objection to P2): Teaching children is not remotely like building a product that can generate countless competing works."
+    reconstructed: true
+    map: "P1 + P2 -> C; O -x P2"
+    why: "A very recent, directly opposed pair of rulings using the same source case; the disagreement is entirely about whether the difference (scale and speed of copying) is relevant. Both sides and the topic are contested, so choose neutrally."
+    use: activity
+    difficulty: 3
+
+  - id: "u08-thatcher-household"
+    pattern: argument from analogy
+    field: economics
+    era: past
+    author: "Margaret Thatcher (as reported); economists' replies"
+    work: "The 'household budget' analogy for national finance (Thatcher government, 1980s; later economists' open letter)"
+    year: 1985
+    where: "Wikipedia 'Government-household analogy'; UCL news release on Barnes and Hicks, British Journal of Political Science (2021); not opened"
+    quote: null
+    paraphrase: true
+    checked: summary
+    checked_against: "Web search summaries: one source says Thatcher cited the family budget to defend limits on public spending; economists have called the analogy misleading because governments differ from households (they can create money and borrow in their own currency); UCL study found the analogy was linked to dislike of government borrowing but did not change support for austerity. No Thatcher wording confirmed."
+    context: "Politicians often say a government, like a family, must not spend more than it earns. Many economists reply that a government and a family differ in how they pay for things and how long they last."
+    standard_form:
+      - "P1: A household that spends more than it earns gets into trouble."
+      - "P2: A government is relevantly like a household."
+      - "C: A government that spends more than it earns gets into trouble."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "A counterfeit-looking analogy: it feels natural, and the lecture can ask which differences (a government issues money, lives indefinitely, and its spending is also other people's income) matter. The reported finding that the analogy changes little is also worth showing. The causal claim in the economists' case is itself disputed."
+    use: counterfeit
+    difficulty: 2
+
+  - id: "u08-picard-slavery"
+    pattern: argument from analogy
+    field: fiction
+    era: past
+    author: "Star Trek: The Next Generation (screenwriters)"
+    work: "'The Measure of a Man', season 2, episode 9 (via Wikiquote); Guinan and Captain Picard"
+    year: 1989
+    where: "Wikiquote, Star Trek: The Next Generation, 'The Measure of a Man [2.9]'"
+    quote: "an army of Datas, all disposable ... Whole generations of disposable people. ... You're talking about slavery."
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikiquote.org/w/index.php?title=Star_Trek:_The_Next_Generation&action=raw, section 'The Measure of a Man [2.9]' (Guinan then Picard; the first '...' and the one after 'people' joins two lines; Picard's line is 'You're talking about slavery.')"
+    context: "In a space-navy hearing, a scientist wants to take the android officer Data apart to study him, and argues Data is only property. Before the hearing is over, the ship's bartender Guinan tells Captain Picard that if Data can be treated as property, there will be many disposable people like him, and Picard sees that she means slavery."
+    standard_form:
+      - "P1: A society that can own, use and discard whole classes of people, with no say, is practising slavery."
+      - "P2: If Data is ruled to be property, many Datas could be built and used the same way."
+      - "P3 (unstated): Data is enough like a person (can think, choose, feel) that this counts as owning a person."
+      - "C: Ruling that Data is property would be to accept a form of slavery."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "A well-known case of analogy in a fiction courtroom, and a good place to ask the key question the case turns on: is Data relevantly like a human being (P3), or is that exactly the point in dispute?"
+    use: activity
+    difficulty: 2
+
+  - id: "u08-gump-chocolates"
+    pattern: analogy as illustration only
+    field: popular
+    era: recent
+    author: "Eric Roth (screenwriter), Forrest Gump"
+    work: "Forrest Gump (film), Mrs. Gump to Forrest (via Wikiquote)"
+    year: 1994
+    where: "Wikiquote, Forrest Gump"
+    quote: "Life is a box of chocolates, Forrest. You never know what you're gonna get."
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikiquote.org/w/index.php?title=Forrest_Gump&action=raw (dialogue with Mrs. Gump; the same remark appears as 'life was like a box of chocolates' in the quotation list)"
+    context: "A mother, close to death, tells her son life is a box of chocolates. She is not arguing that life has any further feature in common with candy; the image is meant to be memorable."
+    standard_form:
+      - "P1: In a box of chocolates, you cannot tell in advance which one you will get."
+      - "P2 (unstated): Life is like a box of chocolates in this respect."
+      - "C: In life, you cannot tell in advance what you will get."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "A counterfeit: the 'argument' only restates its own conclusion in an image, and gives no reason to think the likeness holds. Students can try to extend it ('so you should take any chocolate you like?') and see it break."
+    use: counterfeit
+    difficulty: 1
+
+  - id: "u08-adams-puddle"
+    pattern: refutation by parallel case
+    field: popular
+    era: recent
+    author: "Douglas Adams"
+    work: "Speech at Digital Biota 2, Cambridge (the sentient puddle)"
+    year: 1998
+    where: "Wikiquote, Douglas Adams (via 'Imagine a puddle waking up one morning')"
+    quote: "Imagine a puddle waking up one morning and thinking, 'This is an interesting world I find myself in — an interesting hole I find myself in — fits me rather neatly, doesn't it? In fact it fits me staggeringly well, may have been made to have me in it!'"
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikiquote.org/w/index.php?title=Douglas_Adams&action=raw, the 'puddle' entry (sourced there to the Digital Biota 2 speech; the middle is rejoined and the bold type dropped)"
+    context: "Adams, a science-fiction writer and atheist, answers the claim that the universe must have been made for us because it suits us so well. He asks us to imagine a puddle thinking the same about the hole it fills. (This is a second entry in the same area as Paley; kept because it shows refutation by parallel case.)"
+    standard_form:
+      - "P1: The puddle fits its hole so well that, by the puddle's reasoning, the hole was made for it."
+      - "P2: The puddle is wrong: it fits because it takes the shape of the hole."
+      - "C: Fit between a thing and its surroundings does not show the surroundings were made for it; the 'fine-tuning' argument fails."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "A vivid refutation by parallel case that depends on a disputed relevant similarity (does life adapt to its world, as a puddle does, or is the world's fit for life a separate fact?); worth presenting as contested."
+    use: lecture example
+    difficulty: 2

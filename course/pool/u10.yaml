@@ -1,0 +1,598 @@
+# Unit 10 pool: the best explanation (rival explanations; testing by prediction; ad hoc rescue; unfalsifiable).
+# Quotation marks inside quotations are normalised to single quotes. `checked` is the LOWEST level among the quotes in the entry.
+# Wikiquote pages were fetched into the scratchpad (dl/u10/wq_*.txt); Gutenberg texts likewise (dl/u10/pg*.txt).
+unit: 10
+entries:
+
+  # ---------------- FICTION / POPULAR ----------------
+  - id: "u10-holmes-watson"
+    pattern: inference to the best explanation
+    field: fiction
+    era: past
+    author: "Arthur Conan Doyle"
+    work: "A Study in Scarlet (Holmes speaking), as reprinted in Cahn, Exploring Philosophy"
+    year: 1887
+    where: "Cahn, Exploring Philosophy, Part 2 (section 'Inference to the best explanation'); Project Gutenberg ebook 244"
+    quote: "Here is a gentleman of a medical type, but with the air of a military man. Clearly an army doctor, then. He has just come from the tropics, for his face is dark, and that is not the natural tint of his skin, for his wrists are fair."
+    paraphrase: false
+    checked: text
+    checked_against: "cahn.txt lines 2576-2579 (Holmes's reasoning as quoted by Cahn); the same page's commentary (lines 2589-2592) says Holmes infers a conclusion 'on the grounds that the claim made by the conclusion would explain all the facts presented'."
+    context: "Detective Sherlock Holmes has just met Dr. Watson for the first time and, without being told anything, announces that Watson has come from Afghanistan. He explains how, step by step, he got there from what he could see. Cahn points out that Doyle calls this deduction but it is really a guess that best explains the clues."
+    standard_form:
+      - "P1: The man has a medical look and a military bearing."
+      - "P2: His face is dark but his wrists are fair, so the tan is recent."
+      - "P3: He holds his left arm stiffly, as if it was injured."
+      - "P4 (unstated): The best explanation of all of these facts together is that he is an army doctor who was wounded in a hot, hard campaign; Afghanistan was where British army doctors were fighting then."
+      - "C: He has just come from Afghanistan."
+    reconstructed: true
+    map: "P1 + P2 + P3 + P4 -> C"
+    why: "A clean first example of inference to the best explanation: the conclusion explains every clue, yet does not follow necessarily (Cahn: a tan from Florida and a wound from a knife fight in Peru remain possible). Students can list the rivals Holmes never names."
+    use: lecture example
+    difficulty: 1
+
+  - id: "u10-holmes-eliminate"
+    pattern: process of elimination
+    field: fiction
+    era: past
+    author: "Arthur Conan Doyle"
+    work: "The Sign of the Four, ch. 6 (Holmes speaking)"
+    year: 1890
+    where: "Project Gutenberg ebook 2097 (the same maxim is quoted in Cahn, Exploring Philosophy, in the free-will chapter)"
+    quote: "How often have I said to you that when you have eliminated the impossible whatever remains, however improbable, must be the truth?"
+    paraphrase: false
+    checked: page
+    checked_against: "https://www.gutenberg.org/cache/epub/2097/pg2097.txt, Chapter VI, paragraph beginning 'You will not apply my precept'; downloaded and grepped (line 1516). Wikiquote's Sherlock Holmes page lists this wording plus looser variants ('excluded', 'all which is impossible') from other stories; this is the Sign of the Four wording."
+    context: "Holmes and Watson are examining a locked room in which a man has been killed. Holmes has ruled out the door, window and chimney and concludes the killer must have come some other way, however unlikely. The maxim is much quoted, and also criticised: it only works if you have listed every possibility, and what you call 'impossible' may just be what you have not thought of."
+    standard_form:
+      - "P1: The killer entered the room by the door, the window, the chimney, or some other way."
+      - "P2: He did not come through the door, the window or the chimney, and could not have been hidden in the room."
+      - "P3 (unstated): Those were the only ways he could have come, except the one left."
+      - "C: He came by the remaining way, however improbable it looks."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "Shows rivals being eliminated, and its weak point: the conclusion is only as good as the list of rivals (premise P3), which is exactly the unstated premise. Ask students what Holmes would need to know to be sure he had listed everything."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u10-silver-blaze"
+    pattern: rival explanation tested by what did not happen
+    field: fiction
+    era: past
+    author: "Arthur Conan Doyle"
+    work: "Silver Blaze, in The Memoirs of Sherlock Holmes"
+    year: 1892
+    where: "Project Gutenberg ebook 834"
+    quote: "'Is there any point to which you would wish to draw my attention?' 'To the curious incident of the dog in the night-time.' 'The dog did nothing in the night-time.' 'That was the curious incident,' remarked Sherlock Holmes."
+    paraphrase: false
+    checked: page
+    checked_against: "https://www.gutenberg.org/cache/epub/834/pg834.txt, in 'Silver Blaze', just before the paragraph beginning 'Four days later' (line 954-958); curly quotes normalised to single quotes."
+    context: "A racehorse has vanished from its stable and its trainer has been found dead. A police inspector asks Holmes whether anything in the case stands out, and Holmes points to a guard dog that did not bark during the night."
+    standard_form:
+      - "P1: A dog that guards the stable stayed quiet on the night the horse was taken."
+      - "P2 (unstated): A dog barks at strangers."
+      - "C (as Holmes goes on to argue): The person who took the horse was not a stranger to the dog."
+    reconstructed: false
+    map: "P1 + P2 -> C"
+    why: "A fact that fits one rival (the thief was known to the dog) far better than the other (a stranger broke in): the question is what each rival would lead us to expect. Good for the rival-explanations map."
+    use: lecture example
+    difficulty: 1
+
+  - id: "u10-12-angry-men-old-man"
+    pattern: rival explanation of a witness claim
+    field: popular
+    era: past
+    author: "Reginald Rose (screenplay), film directed by Sidney Lumet"
+    work: "12 Angry Men (film)"
+    year: 1957
+    where: "Wikiquote page '12 Angry Men (1957 film)', juror #8 speech about the old man downstairs"
+    quote: "Then, while lying in bed, he heard a body hit the floor in the boy's apartment, and he heard the woman scream from across the street. He got up, he tried to get to the door, heard someone racing down the stairs and assumed it was the boy."
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikiquote.org/w/index.php?title=12_Angry_Men_%281957_film%29&action=raw (via Wikiquote; fetched; juror #8 speech about 'I think this is what happened'); the asterisks around 'assumed' (emphasis) are dropped."
+    context: "Twelve jurors are deciding whether a teenager killed his father. An elderly neighbour swore he saw the boy running down the stairs just after the murder. Juror 8, the only one so far voting 'not guilty', offers a different story that fits the same facts: the old man did not see the boy at all."
+    standard_form:
+      - "P1: The old man says he saw the boy leave, which fits the boy being the killer."
+      - "P2: The old man had heard the fight earlier and then heard noises from across the street, so he was already expecting the boy."
+      - "P3: A man who had to hurry to the door could hear someone on the stairs and assume who it was."
+      - "C: The old man's testimony does not clearly show the boy was the killer; his 'assumed' story fits the facts at least as well."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "Juror 8 does not prove the old man wrong; he offers a rival that explains the same testimony. Instructively messy: the rival is only a possibility, and the film's later steps (a test of how long the old man would take to reach the door) are what make it stronger."
+    use: lecture example
+    difficulty: 2
+
+  # ---------------- SCIENCE AND MEDICINE ----------------
+  - id: "u10-semmelweis-priest"
+    pattern: rival eliminated by a test
+    field: medicine
+    era: past
+    author: "Carl G. Hempel (describing Ignaz Semmelweis)"
+    work: "Philosophy of Natural Science (1967), reprinted in Cahn, Exploring Philosophy"
+    year: 1967
+    where: "Cahn, Exploring Philosophy, Part 2, 'Scientific Inquiry'"
+    quote: "Semmelweis decided to test this conjecture. He persuaded the priest to come by a roundabout route and without ringing of the bell, in order to reach the sick chamber silently and unobserved. But the mortality in the First Division did not decrease."
+    paraphrase: false
+    checked: text
+    checked_against: "cahn.txt lines 3041-3044 (page breaks and publisher notices fall elsewhere in the passage)"
+    context: "In 1840s Vienna, far more women died of childbed fever in one maternity ward than in the neighbouring one. Semmelweis, a young doctor, went through the proposed explanations one by one. One said that the sight of a priest ringing a bell on his way to a dying patient frightened the women and made them ill."
+    standard_form:
+      - "P1: If the priest's frightening visit caused the fever deaths, then stopping the bell and the visible route should lower the deaths."
+      - "P2: The priest came by the quiet route, and the deaths in the First Division did not decrease."
+      - "C: The fear explanation is not supported (it did not predict what happened)."
+    reconstructed: false
+    map: "P1 + P2 -> C"
+    why: "A rival explanation put to a test it could have passed. Semmelweis is used in unit 1; here the point is the set of rivals he rejected, each with a different expectation, before the handwashing explanation (hands from the autopsy room) survived its test."
+    use: story
+    difficulty: 1
+
+  - id: "u10-hans-blinders"
+    pattern: rival eliminated by a test
+    field: science
+    era: past
+    author: "Oskar Pfungst"
+    work: "Clever Hans (The Horse of Mr. von Osten)"
+    year: 1907
+    where: "Project Gutenberg ebook 33936 (English translation, 1911)"
+    quote: "the horse was at a loss the moment he was prevented from seeing the questioner; whereas his responses were nearly always correct when the experimenter was in sight, certain proof that the horse's failures are to be attributed to the elimination of visual stimuli"
+    paraphrase: false
+    checked: page
+    checked_against: "https://www.gutenberg.org/cache/epub/33936/pg33936.txt, section on the blinder tests, shortly after 'A total of 102 tests were made in which large blinders were used' (line 1366-1372); downloaded and grepped. The words 'In other words,' before the quoted text are omitted."
+    context: "In Berlin around 1904 a horse, Clever Hans, seemed to do arithmetic by tapping his hoof. A psychologist, Pfungst, tested two rivals: Hans really understands numbers, or Hans reacts to tiny signals from the person asking. Putting blinders on the horse so that he could not see the questioner is one of his tests."
+    standard_form:
+      - "P1: If Hans really did arithmetic, he would give right answers whether or not he could see the questioner."
+      - "P2: If Hans was reading signals from the questioner, he would fail when he could not see him."
+      - "P3: With the blinders and no view of the questioner, Hans got 6% right; with the questioner in sight, 89% right."
+      - "C: Hans was using visual signals from the questioner, not doing arithmetic."
+    reconstructed: true
+    map: "P1 -> E1; P2 -> E2; P3 -x P1; P3 -> P2; P2 => C"
+    why: "The standard case of choosing between rivals by asking what each would lead you to expect and then arranging a situation where they disagree. The percentages are Pfungst's own."
+    use: story
+    difficulty: 1
+
+  - id: "u10-hans-unknown"
+    pattern: rival eliminated by a test
+    field: science
+    era: past
+    author: "Oskar Pfungst"
+    work: "Clever Hans (The Horse of Mr. von Osten)"
+    year: 1907
+    where: "Project Gutenberg ebook 33936"
+    quote: "Whenever the questioner knew the solution, nearly all of the horse's answers were correct; but when the answers were unknown to the questioner, the horse's responses were, with only a few exceptions, quite unsuccessful."
+    paraphrase: false
+    checked: page
+    checked_against: "https://www.gutenberg.org/cache/epub/33936/pg33936.txt, lines 1154-1157, in the table of tests with the answer known and unknown to the questioner; downloaded and grepped."
+    context: "A second test of Hans: the person asking the horse a sum is given a number he does not know, so he could not give an unconscious signal about it. Pfungst wants to know if the horse can work out sums by himself."
+    standard_form:
+      - "P1: If Hans can do arithmetic, he should answer correctly whether or not the questioner knows the answer."
+      - "P2: Hans answered nearly always correctly when the questioner knew the answer and almost always wrongly when he did not."
+      - "C: Hans cannot do arithmetic himself; he depends on the questioner's knowledge."
+    reconstructed: false
+    map: "P1 + P2 -> C"
+    why: "A second, independent test from the same case, useful for showing that one successful prediction (the blinders) is stronger when another test points the same way. Use only one of the two Hans entries on a slide."
+    use: lecture example
+    difficulty: 1
+
+  - id: "u10-neptune"
+    pattern: successful prediction
+    field: science
+    era: past
+    author: "Merrilee H. Salmon (course text)"
+    work: "Introduction to Logic and Critical Thinking, Method of Residues (Neptune from the orbit of Uranus; Le Verrier 1846)"
+    year: 1846
+    where: "Salmon, Introduction to Logic and Critical Thinking, ch. 'A Closer Look at Inductive Arguments', Method of Residues"
+    quote: "when a young astronomer, H. Leverrier, verified the calculations, he suggested that a different cause—the gravitational pull of a still more distant eighth planet—would account for the irregular orbit."
+    paraphrase: false
+    checked: text
+    checked_against: "salmon.txt lines 8709-8712; the discovery sentence is lines 8712-8714 ('which resulted in the discovery of Neptune in 1846')"
+    context: "After Uranus was discovered in 1781, its orbit did not match what Newton's laws predicted from the known planets. Rivals: the calculations were wrong, Newton's laws fail far out, or an unseen planet pulls on it. Le Verrier worked out where such a planet must be; astronomers looked there and found Neptune."
+    standard_form:
+      - "P1: Uranus's orbit differs from what the known planets would produce."
+      - "P2 (unstated): The calculations of that difference are right (checked by Le Verrier) and Newton's law of gravity holds."
+      - "P3: An unseen eighth planet at a computed place would produce exactly this difference."
+      - "P4: A search at that place found Neptune."
+      - "C: The unseen-planet explanation is well supported."
+    reconstructed: true
+    map: "P1 + P2 -> RESIDUE; P3 => RESIDUE; P3 -> P4; P4 -> C"
+    why: "The explanation did not just fit past facts; it predicted a new observation that could have failed (the sky might have been empty). Pair with Vulcan, where the same style of explanation failed."
+    use: story
+    difficulty: 2
+
+  - id: "u10-vulcan"
+    pattern: failed prediction (then the rival wins)
+    field: science
+    era: past
+    author: "Urbain Le Verrier"
+    work: "Announcement of an intra-Mercurial planet, 1859-60 (Académie des Sciences, Paris)"
+    year: 1859
+    where: "NOVA, 'The Ninth Planet That Wasn't' (pbs.org/wgbh/nova/article/hunt-for-vulcan); Wikipedia 'Vulcan (hypothetical planet)'"
+    quote: null
+    paraphrase: true
+    checked: summary
+    checked_against: "Web search results only (NOVA article, Wikipedia, JSTOR Daily, National Geographic) describing: Mercury's orbit turns faster than Newton's laws predict; Le Verrier proposed a planet (or asteroids) inside Mercury's orbit; a country doctor, Lescarbault, reported seeing a transit in 1859; later searches found nothing; Einstein's 1915 general relativity accounted for the extra turning. Pages not opened; no quotation confirmed."
+    context: "The same method that found Neptune was tried on a small mismatch in Mercury's orbit. Le Verrier proposed an unseen planet closer to the sun and an amateur astronomer claimed to have seen it, but nobody could find it again, and it turned out the mismatch needed a new theory of gravity instead."
+    standard_form:
+      - "P1: Mercury's orbit turns around the sun slightly faster than Newton's laws say it should."
+      - "P2 (unstated): Neptune was explained by an unseen planet, so the same kind of explanation should work here."
+      - "P3: An unseen planet inside Mercury's orbit would produce this turning."
+      - "P4: Careful searches over decades found no such planet."
+      - "C: The unseen-planet explanation was not supported; the extra turning needed a different explanation."
+    reconstructed: true
+    map: "P1 + P2 -> C1; P3 -> C1; P4 -x C1"
+    why: "A prediction (a planet should be seen) that failed, so the hypothesis was dropped, whereas the rival (Einstein's new theory of gravity) later predicted the turning exactly. Also a warning that 'it worked last time' (P2) is not evidence. Check wording against NOVA before use."
+    use: story
+    difficulty: 2
+
+  - id: "u10-eddington-1919"
+    pattern: successful prediction between rivals
+    field: science
+    era: past
+    author: "F. W. Dyson, A. S. Eddington and C. Davidson"
+    work: "A Determination of the Deflection of Light by the Sun's Gravitational Field, Philosophical Transactions of the Royal Society A 220"
+    year: 1920
+    where: "Royal Society paper; PDFs on Zenodo (zenodo.org/records/1432106) and Berkeley (not reachable from the course environment)"
+    quote: null
+    paraphrase: true
+    checked: summary
+    checked_against: "Web search results only: the 1920 paper reports the 29 May 1919 eclipse expeditions to Sobral and Principe; a Newtonian-style calculation gives about 0.87 arcseconds of deflection at the sun's edge, Einstein's general relativity about 1.75; the measured values were closer to Einstein's. The paper PDFs could not be opened (host blocked), so no quotation is given."
+    context: "Two theories of gravity predicted different amounts of bending of starlight passing near the sun, and a solar eclipse is the only time the stars near the sun can be photographed. Teams led by Eddington in 1919 measured the bending; the results favoured Einstein. A later debate asks whether the analysis was biased towards Einstein."
+    standard_form:
+      - "P1: If Newton's theory of gravity is the right one, starlight passing the sun is bent by about 0.87 arcseconds."
+      - "P2: If Einstein's theory is right, it is bent by about 1.75 arcseconds."
+      - "P3: Measurements during the 1919 eclipse found bending close to 1.75."
+      - "C: The measurements support Einstein's theory over the Newtonian one."
+    reconstructed: true
+    map: "P1 -> E1; P2 -> E2; P3 -x E1; P3 -> E2; E2 -> C"
+    why: "A risky prediction that two rivals made different claims about, then a test that could have gone either way. Messy: the data were not perfectly clean, and later historians disagree about how much the selection of plates helped Einstein; flag this in class."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u10-darwin-explained"
+    pattern: inference to the best explanation
+    field: science
+    era: past
+    author: "Charles Darwin"
+    work: "On the Origin of Species, ch. 6 (Difficulties on Theory)"
+    year: 1859
+    where: "Project Gutenberg ebook 1228"
+    quote: "if he find on finishing this treatise that large bodies of facts, otherwise inexplicable, can be explained by the theory of descent, ought not to hesitate to go further"
+    paraphrase: false
+    checked: page
+    checked_against: "https://www.gutenberg.org/cache/epub/1228/pg1228.txt, end of the passage on the eye, lines 5814-5817 (downloaded and grepped; the quotation is continuous, starting at 'if he find' in the sentence beginning 'He who will go thus far')."
+    context: "Darwin has just argued that even a complex organ like the eye could have been built step by step by natural selection. He asks readers who accept that much to judge the whole theory by how many otherwise unexplained facts it makes sense of."
+    standard_form:
+      - "P1: Many facts (about fossils, how species are spread out, similar bone structures) are unexplained by the view that each species was separately created."
+      - "P2: The theory of descent with modification explains these facts."
+      - "C: The theory of descent is probably correct, and the reader should accept even its hard cases."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "States the idea of 'best explanation' in the explainer's own words: a theory is judged by how much it makes sense of. The rival (separate creation) is not argued with in this sentence, so students can ask what it would have led us to expect."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u10-darwin-break-down"
+    pattern: falsifiable prediction
+    field: science
+    era: past
+    author: "Charles Darwin"
+    work: "On the Origin of Species, ch. 6 (Organs of extreme perfection)"
+    year: 1859
+    where: "Project Gutenberg ebook 1228"
+    quote: "If it could be demonstrated that any complex organ existed, which could not possibly have been formed by numerous, successive, slight modifications, my theory would absolutely break down."
+    paraphrase: false
+    checked: page
+    checked_against: "https://www.gutenberg.org/cache/epub/1228/pg1228.txt, lines 5851-5853; downloaded and grepped."
+    context: "Darwin imagines what would count against his theory. He then says that he cannot find any such case, and that is part of why he believes it."
+    standard_form:
+      - "P1: If any complex organ could not have formed by many small steps, then the theory of natural selection is false."
+      - "P2: Darwin finds no such organ (he says: 'I can find out no such case')."
+      - "C: The theory has not been refuted, and survives this test."
+    reconstructed: false
+    map: "P1 + P2 -> C"
+    why: "A hypothesis that says in advance what would refute it (the opposite of an unfalsifiable explanation). A good contrast to the Gosse and Adler entries. The conclusion is only 'not refuted', which is weaker than 'proved'."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u10-marshall-pylori"
+    pattern: rival eliminated by a test
+    field: medicine
+    era: recent
+    author: "Barry Marshall and Robin Warren"
+    work: "Marshall's self-experiment with Helicobacter pylori (1984), reported in the Medical Journal of Australia 1985"
+    year: 1984
+    where: "Lasker Foundation, 'Gut Feeling'; Scientific American guest blog 'When Scientists Experiment on Themselves: H. pylori and Ulcers'; Nobel Prize educational page 'Self-experimentation'"
+    quote: null
+    paraphrase: true
+    checked: summary
+    checked_against: "Web search results only (Lasker Foundation, Scientific American, Nobel Prize site, MJA); the Lasker summary has Marshall calling the result 'objective evidence that nobody could argue with', not confirmed by opening the page. Accounts differ on who prepared the broth."
+    context: "Until the 1980s, doctors believed that stomach ulcers came from stress and too much stomach acid. Two Australian doctors suggested a bacterium instead, and Marshall, the younger one, drank a culture of it to show that it could make a healthy stomach ill."
+    standard_form:
+      - "P1: If stress and acid cause ulcers, a bacterium should not by itself make a healthy stomach ill."
+      - "P2: If the bacterium (H. pylori) is the cause, a healthy person who swallows it should fall ill."
+      - "P3: Marshall, who had no stomach trouble before, swallowed it and developed gastritis (not a full ulcer)."
+      - "C: The bacterium can cause stomach disease, so the stress-and-acid account is not the full story."
+    reconstructed: true
+    map: "P1 -> E1; P2 -> E2; P3 -x E1; P3 -> E2; E2 -> C"
+    why: "A famous but messy test: one man, no control, gastritis rather than an ulcer. The stronger case came later from trials of antibiotics; an instructive example of a rival winning by a prediction that is only partly decisive."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u10-opera-neutrinos"
+    pattern: surprising result, rival explanations
+    field: science
+    era: recent
+    author: "OPERA collaboration, Gran Sasso (reported in news coverage of 2011-2012)"
+    work: "Neutrinos that seemed to travel faster than light, and the loose cable (Feb 2012)"
+    year: 2012
+    where: "Scientific American 'Faster-than-light neutrinos explained?'; NBC / LiveScience / Space.com, 'Loose cable explains faulty faster-than-light neutrino result'; CSMonitor 23 Feb 2012"
+    quote: null
+    paraphrase: true
+    checked: summary
+    checked_against: "Web search results only (Scientific American, NBC News, LiveScience, Space.com, CSMonitor). They report: a fibre-optic cable linking a GPS receiver to a computer was loose; tightening it changed a timing delay by about 60 nanoseconds, the size of the apparent early arrival; the final re-measurement in May 2012 is from background memory and not confirmed in this search."
+    context: "In 2011 a physics experiment reported neutrinos arriving at a detector about 60 billionths of a second earlier than light would. Rival explanations: Einstein's rule that nothing goes faster than light is wrong, or there is a measurement error. The team itself said it expected an error, and months later found a loose cable."
+    standard_form:
+      - "P1: The measurement says neutrinos arrived slightly earlier than light could have."
+      - "P2 (unstated): Many experiments over a century agree that nothing goes faster than light."
+      - "P3: A loose cable could shift the timing by about the same amount."
+      - "C: An instrument error is a better explanation than new physics, until a repeat measurement shows otherwise."
+    reconstructed: true
+    map: "P1 + P2 -> RIVAL(new physics less likely); P3 -> RIVAL(error); RIVAL(error) -> C"
+    why: "An unexpected observation is explained by a mundane error rather than a revolution: the rival that coheres with everything else we know wins. Related to Sagan's remark that extraordinary claims need extraordinary evidence."
+    use: lecture example
+    difficulty: 2
+
+  # ---------------- PHILOSOPHY ----------------
+  - id: "u10-peirce-abduction"
+    pattern: inference to the best explanation
+    field: philosophy
+    era: past
+    author: "Charles Sanders Peirce"
+    work: "Collected Papers 5.189 (Harvard lectures on pragmatism, 1903)"
+    year: 1903
+    where: "Stanford Encyclopedia of Philosophy, 'Abduction', supplement on Peirce"
+    quote: "The surprising fact, C, is observed; But if A were true, C would be a matter of course, Hence, there is reason to suspect that A is true."
+    paraphrase: false
+    checked: summary
+    checked_against: "Web search results only: Stanford Encyclopedia (plato.stanford.edu/entries/abduction/peirce.html) and other sources give this schema; the search reported the first two lines and the schema's source (CP 5.189); the page itself could not be opened. The SEP also notes that Peirce does not speak of 'best' explanation."
+    context: "Peirce, an American philosopher and scientist, gave a pattern for how a new idea gets a first hearing: a surprising fact appears, and a possible cause is the thing that would make it unsurprising. He called this 'abduction'; critics say that many causes can make a fact unsurprising."
+    standard_form:
+      - "P1: The surprising fact C is observed."
+      - "P2: If A were true, C would be a matter of course."
+      - "C: There is reason to suspect that A is true."
+    reconstructed: false
+    map: "P1 + P2 -> C"
+    why: "The simplest statement of 'what would the rival lead you to expect?'. Notice what is missing: any comparison with other candidates for A, which is the step students supply."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u10-cahn-libertarian"
+    pattern: process of elimination
+    field: philosophy
+    era: past
+    author: "Steven M. Cahn (discussing a free-will argument by Clarence Darrow)"
+    work: "Exploring Philosophy, discussion of the free-will argument (Darrow), quoting Holmes"
+    year: null
+    where: "Cahn, Exploring Philosophy, Part 2 (Reasoning), section on arguments from elimination (Holmes quoted on the same page)"
+    quote: "Libertarians refuse to accept this conclusion, but find it impossible to reject premise 1 of Darrow's argument. Therefore their only recourse is to reject premise 2."
+    paraphrase: false
+    checked: text
+    checked_against: "cahn.txt lines 8481-8483 (the quotation of Holmes follows on lines 8483-8484)"
+    context: "The determinist argues that nobody acts freely because every event has a cause. A libertarian, who thinks people sometimes act freely, tries to find which step to reject. Cahn applies Holmes's maxim: remove the impossible, and accept what is left."
+    standard_form:
+      - "P1: The determinist argument rests on two premises, 1 and 2, that together imply nobody acts freely."
+      - "P2: The libertarian cannot reject premise 1."
+      - "C: The libertarian must reject premise 2 (that every event has a cause)."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "The same elimination reasoning as Holmes, used on arguments instead of crimes; students can test whether premise 1 really cannot be rejected, which is where the elimination could fail."
+    use: exercise
+    difficulty: 3
+
+  - id: "u10-russell-five-minutes"
+    pattern: unfalsifiable explanation
+    field: philosophy
+    era: past
+    author: "Bertrand Russell"
+    work: "The Analysis of Mind, lecture IX (Memory)"
+    year: 1921
+    where: "Project Gutenberg ebook 2529"
+    quote: "There is no logical impossibility in the hypothesis that the world sprang into being five minutes ago, exactly as it then was, with a population that 'remembered' a wholly unreal past."
+    paraphrase: false
+    checked: page
+    checked_against: "https://www.gutenberg.org/cache/epub/2529/pg2529.txt, lines 4399-4403 (straight quotation marks in the source changed to single quotes); downloaded and grepped."
+    context: "Russell, a British philosopher, is discussing what memory can prove. He grants that no fact could logically disprove the idea that the world was created five minutes ago with false memories built in. He does not believe it; he uses it to show the limits of what memory can prove."
+    standard_form:
+      - "P1: Everything we remember, and every record we have, would look exactly the same if the world began five minutes ago."
+      - "P2: A hypothesis that predicts the same things as its rival cannot be tested against that rival."
+      - "C: The five-minute hypothesis cannot be refuted by any observation, so evidence cannot favour the ordinary view over it; a reason to prefer the ordinary view must come from elsewhere (for example, simplicity)."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "A rival that fits all evidence by construction. Students must work out why we still reject it (it explains nothing extra, and adds a created-in-place history); good for the lesson that fitting the facts is not enough."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u10-flew-gardener"
+    pattern: ad hoc rescue (death by a thousand qualifications)
+    field: philosophy
+    era: past
+    author: "Antony Flew (adapting a parable of John Wisdom)"
+    work: "Theology and Falsification (Flew's contribution to a symposium in University, 1950)"
+    year: 1950
+    where: "Wikipedia 'Parable of the Invisible Gardener'; Cambridge 'Think' article by Stephen Law on Flew; CUNY philosophy-of-religion course text"
+    quote: "Just how does what you call an invisible, intangible, eternally elusive gardener differ from an imaginary gardener or even from no gardener at all?"
+    paraphrase: false
+    checked: summary
+    checked_against: "Web search results only (CUNY course text, Cambridge 'Think' article by Stephen Law, Wikipedia) which agree on the wording; the pages could not be opened (host blocked)."
+    context: "Two explorers find a clearing with flowers and weeds. One says a gardener tends it; the other disagrees. Every test (a watch, a fence, bloodhounds) finds nothing, but the first explorer adds a qualification each time (the gardener is invisible, intangible, silent), until the second asks what is left."
+    standard_form:
+      - "P1: Each test that should show a gardener finds nothing."
+      - "P2: After every failed test, the believer changes the claim so the test could never have found him."
+      - "P3: A claim changed so nothing could ever count against it no longer says anything different from 'there is no gardener'."
+      - "C: The gardener hypothesis has been qualified until it asserts nothing."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "The classic picture of ad hoc patches piling up. Flew applies it to belief in God, which is contested; use it for the pattern, and note that Flew's critics (Hare, Mitchell) answered in the same symposium."
+    use: counterfeit
+    difficulty: 2
+
+  - id: "u10-popper-adler"
+    pattern: unfalsifiable explanation
+    field: philosophy
+    era: past
+    author: "Karl Popper"
+    work: "Conjectures and Refutations, ch. 1 ('Science: Conjectures and Refutations')"
+    year: 1963
+    where: "Wikiquote page 'Karl Popper' (Conjectures and Refutations section)"
+    quote: "I could not think of any human behaviour which could not be interpreted in terms of either theory. It was precisely this fact — that they always fitted, that they were always confirmed — which in the eyes of their admirers constituted the strongest argument in favour of these theories."
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikiquote.org/w/index.php?title=Karl_Popper&action=raw (via Wikiquote; fetched; entry following the 'Adler' paragraph, lines 228-230 of the downloaded page; the page attributes it to 'Conjectures and Refutations')"
+    context: "Popper, a philosopher of science, describes how in 1919 he looked at the psychological theories of Freud and Adler and compared them with Einstein's theory, which could have been refuted by the eclipse results. His point: a theory that explains every possible case, including opposite ones, has no way of failing."
+    standard_form:
+      - "P1: Freudian and Adlerian theory can interpret any human behaviour, even opposite behaviours (pushing a child into water, or saving the child)."
+      - "P2: A theory that can account for every possible observation forbids nothing."
+      - "C: Their constant confirmation is a weakness, not a strength; they cannot be tested."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "The key idea behind testing by prediction: a good explanation must risk being wrong. Contested (many psychologists think Popper's judgement of Freud is unfair); say so in class. Counterfeit-adjacent: the apparent strength is the flaw."
+    use: counterfeit
+    difficulty: 2
+
+  - id: "u10-gosse-omphalos"
+    pattern: unfalsifiable explanation
+    field: other
+    era: past
+    author: "Philip Henry Gosse"
+    work: "Omphalos: An Attempt to Untie the Geological Knot"
+    year: 1857
+    where: "Project Gutenberg ebook 39910"
+    quote: "there is no imaginable difference to sense between the prochronic and the diachronic development."
+    paraphrase: false
+    checked: page
+    checked_against: "https://www.gutenberg.org/cache/epub/39910/pg39910.txt, lines 2749-2750 (sentence begins 'Now, again I repeat,'); downloaded and grepped."
+    context: "Gosse, an English naturalist and a devout Christian, wanted to square the evidence of old fossils with the belief that the world was created recently. He argued that God created the world with a built-in appearance of a past: trees with rings, fossils in the rocks (as Adam may have had a navel). 'Prochronic' means features that look as if they grew over time but were made at the moment of creation."
+    standard_form:
+      - "P1: Every sign of a long past (fossils, tree rings) is the same as it would be if the world had been created recently with those signs built in."
+      - "P2: A hypothesis that gives the same predictions as its rival can never be tested against it."
+      - "C: No observation can decide between a recent creation 'with history' and a true long history; therefore the rival cannot be refuted by evidence (but also adds nothing)."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "A rescue so complete that nothing could count against it. Gosse's book was criticised by scientists and by other believers alike. A mirror of Russell's five-minute world, nearly a century earlier."
+    use: counterfeit
+    difficulty: 2
+
+  # ---------------- OTHER FIELDS / CURRENT ----------------
+  - id: "u10-salmon-galileo"
+    pattern: ad hoc rescue (or not?)
+    field: science
+    era: past
+    author: "Merrilee H. Salmon (course text)"
+    work: "Introduction to Logic and Critical Thinking, ch. 'Testing hypotheses' (on ad hoc reasoning and auxiliary hypotheses)"
+    year: 2013
+    where: "Salmon, Introduction to Logic and Critical Thinking, ch. 4 'A Closer Look at Inductive Arguments'"
+    quote: "Galileo thought his opponents were being arbitrary because they refused to look through the telescope. … His opponents did not think they were being arbitrary because they knew that curved lenses distorted images"
+    paraphrase: false
+    checked: text
+    checked_against: "salmon.txt lines 12921-12924 (the cut skips the parenthetical '(See Galileo's own argument…)'); the definition of ad hoc reasoning is lines 12917-12920."
+    context: "When a prediction fails, a scientist can either drop the hypothesis or blame an extra assumption (the instrument, the sample). Salmon says blaming an extra assumption only to save a favourite idea is ad hoc, but the line is not always clear. Galileo's opponents refused to trust his telescope."
+    standard_form:
+      - "P1: If H and the auxiliary assumptions A1...An are true, then prediction P follows."
+      - "P2: P is false."
+      - "C: Either H is false or one of the auxiliary assumptions is false."
+      - "O (the Galileo case): his opponents rejected the telescope's reliability; he called this arbitrary; they said lenses distort."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "Shows why blaming something else is sometimes fine and sometimes ad hoc: the difference is whether the auxiliary assumption has independent support. Unresolved in the text, which is good for discussion."
+    use: lecture example
+    difficulty: 3
+
+  - id: "u10-gish-creation"
+    pattern: tu quoque instead of the best explanation
+    field: other
+    era: past
+    author: "Duane Gish (quoted in Salmon's exercises)"
+    work: "Evolution? The Fossils Say No!"
+    year: 1979
+    where: "Salmon, Introduction to Logic and Critical Thinking, exercise passage in ch. 4"
+    quote: "The general theory of evolution also fails to meet all three of these criteria, however."
+    paraphrase: false
+    checked: text
+    checked_against: "salmon.txt line 6433; the previous paragraph (lines 6425-6432) states the three criteria (observed, testable, falsifiable) that Gish says evolutionists use to exclude creation."
+    context: "Gish, a creationist writer, says that scientists reject creation as an explanation of origins because it was not observed, cannot be tested and cannot be falsified. He answers that evolution fails the same three tests, so it should not be preferred. Most scientists reject the claim that evolution is untestable."
+    standard_form:
+      - "P1: Scientists exclude creation because it fails three criteria (observation, testability, falsifiability)."
+      - "P2: Evolution also fails those criteria."
+      - "C (implied): Evolution should be excluded too, or creation admitted."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "A counterfeit of rival comparison: even if P2 were true, it would only show both explanations fail the test, not that creation is the better one. Contested topic: ask students to evaluate the logic, not the conclusion."
+    use: counterfeit
+    difficulty: 2
+
+  - id: "u10-sagan-extraordinary"
+    pattern: simpler or better-supported explanation preferred
+    field: science
+    era: past
+    author: "Carl Sagan"
+    work: "Broca's Brain, ch. 5, 'Night Walkers and Mystery Mongers'"
+    year: 1979
+    where: "Wikiquote page 'Carl Sagan', section Broca's Brain, page 73"
+    quote: "I believe that the extraordinary should certainly be pursued. But extraordinary claims require extraordinary evidence."
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikiquote.org/w/index.php?title=Carl_Sagan&action=raw (via Wikiquote; fetched; line 264, source given as Broca's Brain, ch. 5, p. 73)."
+    context: "Sagan, an astronomer and television presenter, wrote about UFO reports and other mysteries. Here he says that a startling claim, such as visits from other worlds, needs much stronger evidence than an everyday claim, because the everyday explanations are many and well supported."
+    standard_form:
+      - "P1 (unstated): Everyday explanations (error, hoax, misperception) are known to be common."
+      - "P2: A claim that goes beyond everything we know is, other things being equal, less likely than those explanations."
+      - "C: Such a claim needs stronger evidence than ordinary claims."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "Gives students a way to rank rivals before the evidence arrives. Critics note that 'extraordinary' is not defined; the pairing with the Navy videos entry shows how the standard is applied."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u10-navy-videos"
+    pattern: rival explanations
+    field: technology
+    era: current
+    author: "Mick West (video analyst and sceptic), with comments by Navy pilots and others"
+    work: "Analysis of the US Navy 'Tic Tac' (FLIR1), 'Gimbal' and 'Go Fast' infrared videos (released 2017-2020)"
+    year: 2021
+    where: "The Debrief (thedebrief.org), 'This well-known UFO debunker is skeptical of the DoD's recent investigations'; Metabunk forum threads on the Navy videos"
+    quote: null
+    paraphrase: true
+    checked: summary
+    checked_against: "Web search results only (The Debrief, Metabunk, San Diego Union-Tribune, Cybernews): West says the 'Go Fast' video's apparent speed is parallax from the jet's own motion, the 'Tic Tac' shape comes from glare on the camera lens, and the 2004 Nimitz object may have been a weather balloon whose range was overestimated; others (e.g. retired admiral Tim Gallaudet, pilot reports) dispute parts of this. No page opened; wording not confirmed."
+    context: "Between 2017 and 2020 the US Navy confirmed as real a set of infrared videos showing unidentified objects. Rival explanations: a secret aircraft, foreign technology, something extraordinary, or ordinary things (balloons, glare, motion of the camera) that look odd on video. The sceptic West offers ordinary explanations; some witnesses disagree."
+    standard_form:
+      - "P1: The videos show an object that appears to move very fast and has an odd shape."
+      - "P2: The apparent speed can be produced by the camera's own motion (parallax) and the odd shape by glare."
+      - "C: Ordinary explanations account for what is on the video, so the extraordinary explanation is not needed unless other evidence supports it."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "A current, two-sided case: each rival predicts different things about the full data (radar, range, other witnesses). Use for the rival-explanations map; check that the sceptic's claims are described as claims, not facts."
+    use: activity
+    difficulty: 2
+
+  - id: "u10-keeley-conspiracy"
+    pattern: unfalsifiable explanation
+    field: philosophy
+    era: recent
+    author: "Brian L. Keeley"
+    work: "Of Conspiracy Theories, The Journal of Philosophy 96(3), pp. 109-126"
+    year: 1999
+    where: "Journal of Philosophy 96 (March 1999); PDF copies on university course sites (not reachable from the course environment)"
+    quote: "It is not ad hoc to suppose that false and misleading data will be thrown your way when one supposes that there is somebody out there actively throwing that data at you."
+    paraphrase: false
+    checked: summary
+    checked_against: "Web search results only: a search reported this sentence as Keeley's argument about why a conspiracy theory's unfalsifiability is 'not as ad hoc as it might initially seem'. The PDF could not be opened; the wording is as the search gave it and may be a close paraphrase."
+    context: "A philosopher asks what is wrong with conspiracy theories, since real conspiracies exist. He notes that when the evidence goes against a conspiracy theory, believers can say the conspirators planted the evidence, which looks like an ad hoc rescue. His reply is that, if there really were a conspiracy, planted evidence is just what we would expect."
+    standard_form:
+      - "P1: A conspiracy theory explains evidence against it as planted by the conspirators."
+      - "P2: If the conspiracy were real, planting misleading evidence is what conspirators would do."
+      - "C: Explaining contrary evidence this way is not automatically ad hoc, but the theory is hard to test, and that is a reason for extra care."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "A disputed case of 'rescue': the same move is a fallacy in the invisible gardener and a reasonable move for a real cover-up. Students must decide when it is which, a difficult but fair question."
+    use: lecture example
+    difficulty: 3
