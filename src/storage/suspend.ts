@@ -7,7 +7,7 @@ import { validProgress, type LessonProgress } from './progress';
  * A compact text encoding of LessonProgress for SCORM's cmi.suspend_data, which SCORM 1.2
  * caps at 4096 characters. It is a JSON array:
  *
- *   [version, flags, stepIndex, completed, scores, misses, lessonKey, quiz, ...maps]
+ *   [version, flags, stepIndex, completed, scores, misses, lessonKey, quiz, revealed, ...maps]
  *
  * - scores: whole percents (floored, so only a real 1 reads back as passed), -1 for "not checked yet"
  * - lessonKey: a hash of the lesson's claim ids and the shape of its quiz steps. Claims are stored by
@@ -16,6 +16,8 @@ import { validProgress, type LessonProgress } from './progress';
  * - quiz: one entry per step: 0 for no quiz work, else [codes] or [codes, misses] with one code per
  *   question: 2 * (sum of 2 ** option index over the picked options) + (1 if right). misses is left out
  *   when all zero
+ * - revealed: a bitmask, bit i set when step i was passed by showing the map (0 for none). Version 2
+ *   data (before this) has no such entry and decodes with nothing revealed
  * - map: [conclusionIndex, nodes, relations, positions?], or 1 for "same as the previous map"
  * - node: [source] or [source, text]; source is an index into the lesson's claims when it is
  *   one of them, else [segment, start, end]; text is stored only when it differs from the source's own text
@@ -31,8 +33,11 @@ export const SUSPEND_LIMIT = 4096;
 /** Degrade before reaching the limit, leaving room for the LMS's own overhead. */
 export const SUSPEND_TARGET = 3900;
 
-/** Version 1 (before quiz steps) had no quiz entry; it decodes to null rather than being misread. */
-const VERSION = 2;
+/**
+ * Version 1 (before quiz steps) had no quiz entry; it decodes to null rather than being misread.
+ * Version 2 (before revealed steps) is read as having nothing revealed.
+ */
+const VERSION = 3;
 const NO_POSITIONS = 1;
 const CURRENT_MAP_ONLY = 2;
 
@@ -132,7 +137,9 @@ function build(lesson: Lesson, p: LessonProgress, flags: number): string {
     previous = json;
   }
   const scores = p.scores.map((s) => (s == null ? -1 : s >= 1 ? 100 : Math.min(99, Math.floor(s * 100))));
-  return JSON.stringify([VERSION, flags, p.stepIndex, p.completed ? 1 : 0, scores, p.misses, lessonKey(lesson), p.scores.map((_, i) => encodeQuiz(lesson, p.quiz[i], i)), ...encoded]);
+  // A number, not a list: suspend_data is small. (2 ** i is exact far beyond any lesson's step count.)
+  const revealed = (p.revealed ?? []).reduce((mask, r, i) => (r ? mask + 2 ** i : mask), 0);
+  return JSON.stringify([VERSION, flags, p.stepIndex, p.completed ? 1 : 0, scores, p.misses, lessonKey(lesson), p.scores.map((_, i) => encodeQuiz(lesson, p.quiz[i], i)), revealed, ...encoded]);
 }
 
 /** Progress as suspend_data text, degrading (positions, then earlier maps) to stay under SUSPEND_TARGET. */
@@ -177,8 +184,11 @@ function decodeMap(lesson: Lesson, data: Json, withPositions: boolean): Argument
 export function decodeProgress(lesson: Lesson, data: string): LessonProgress | null {
   try {
     const parsed = JSON.parse(data) as Json[];
-    if (!Array.isArray(parsed) || parsed[0] !== VERSION) return null;
-    const [, flags, stepIndex, completed, scores, misses, key, rawQuiz, ...rawMaps] = parsed as [number, number, number, number, number[], number[], number, Json[], ...Json[]];
+    if (!Array.isArray(parsed) || (parsed[0] !== VERSION && parsed[0] !== 2)) return null;
+    // Version 2 has no `revealed` entry: put a 0 (nothing revealed) in its place.
+    const fields = parsed[0] === 2 ? [...parsed.slice(0, 8), 0, ...parsed.slice(8)] : parsed;
+    const [, flags, stepIndex, completed, scores, misses, key, rawQuiz, rawRevealed, ...rawMaps] = fields as [number, number, number, number, number[], number[], number, Json[], number, ...Json[]];
+    if (!isInt(rawRevealed) || rawRevealed < 0) return null;
     if (key !== lessonKey(lesson)) return null;
     const withPositions = !(flags & NO_POSITIONS);
     const maps: ArgumentMap[] = [];
@@ -197,6 +207,7 @@ export function decodeProgress(lesson: Lesson, data: string): LessonProgress | n
       scores: scores.map((s) => (s < 0 ? null : s / 100)),
       misses,
       quiz: rawQuiz.map((q, i) => decodeQuiz(lesson, q, i)),
+      revealed: scores.map((_, i) => Math.floor(rawRevealed / 2 ** i) % 2 === 1),
       maps,
     });
   } catch {

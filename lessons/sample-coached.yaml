@@ -1,0 +1,116 @@
+id: sample-coached
+title: "Sample: a guided first map"
+description: >-
+  A demonstration of the guided (coached) mapping step, tap-to-add passages and
+  matching questions. Match some key words, build a first map one step at a
+  time, then map an explanation on your own. About 10 minutes.
+
+parts:
+  # ------------------------------------------------------------------
+  - title: Key words
+    steps:
+      - task: quiz
+        title: Match the words
+        instructions: Two warm-up questions on the words used for the parts of an argument.
+        questions:
+          - match:
+              prompt: Match each term to its meaning.
+              pairs:
+                - term: Premise
+                  meaning: A claim offered as a reason for another claim.
+                - term: Conclusion
+                  meaning: The claim the reasons are offered for.
+                - term: Explanandum
+                  meaning: The fact that an explanation explains.
+                  hint: Is it the thing doing the explaining, or the thing being explained?
+              extra:
+                - A word such as "because" or "so".
+              hint: Think about what each one does in a passage.
+              explain: Signal words such as "because" and "so" help you find premises and conclusions, but they are not claims themselves.
+
+          - prompt: Which of the following are true about premises?
+            select: all
+            options:
+              - text: A premise is a claim, so it is either true or false.
+                correct: true
+              - text: A premise is offered as a reason for believing something else.
+                correct: true
+              - text: A premise always comes before the conclusion in the passage.
+                why: Look back at "You should take an umbrella, because rain is forecast." Where is the premise?
+              - text: A premise must be something everyone already agrees with.
+                why: Can a speaker give a reason that you doubt?
+            hint: Think about what a premise does, not where it sits.
+
+  # ------------------------------------------------------------------
+  - title: Your first map
+    claimMode: tap
+    rewording: none
+    steps:
+      - title: Build your first map
+        instructions: >-
+          Follow the guided steps in the box. Each one ticks itself off when
+          you have done it.
+        passage: |
+          Look at the sky this morning. {{c2|The forecast says heavy rain by noon}},
+          so {{c1|you should take an umbrella}}. {{c3|Besides, your coat is not waterproof.}}
+          My neighbour says the same thing every single day.
+        coach:
+          - say: >-
+              Every map starts with the conclusion: the claim the speaker wants
+              you to accept. Here it is **you should take an umbrella**. Put it
+              on the map.
+            until: { claim: c1 }
+          - say: Mark it as the main conclusion.
+            until: { conclusion: c1 }
+          - say: Now add the first reason, **the forecast says heavy rain by noon**.
+            until: { claim: c2 }
+          - say: >-
+              Connect them with a support arrow. The arrow means "is a reason
+              for": the forecast is a reason for taking an umbrella.
+            until: { relation: { type: support, from: [c2], to: c1 } }
+          - say: >-
+              There is a second reason, separate from the forecast. Find it,
+              put it on the map and give it its own support arrow to the
+              conclusion.
+            until: { relation: { type: support, from: [c3], to: c1 } }
+            how: >-
+              Add it from the passage, then connect it the same way as the
+              first reason.
+          - say: >-
+              Not every sentence is part of the argument, so you can leave the
+              others off. Now check your map.
+            until: checked
+        answer:
+          conclusion: c1
+          relations:
+            - { type: support, from: [c2], to: c1 }
+            - { type: support, from: [c3], to: c1 }
+
+  # ------------------------------------------------------------------
+  - title: On your own
+    kind: explanation
+    claimMode: tap
+    rewording: none
+    steps:
+      - task: conclusion
+        title: Find what is being explained
+        instructions: >-
+          This passage explains something. Tap the sentence that says what is
+          being explained, then press Check.
+        passage: |
+          Why is the kitchen floor wet? {{e|The kitchen floor is wet}} because
+          {{x1|the dishwasher leaked overnight}}. {{x2|Its door seal had cracked.}}
+          We bought that dishwasher in a sale six years ago.
+
+      - title: Map the explanation
+        instructions: >-
+          Tap the sentences that belong in the explanation, then draw an arrow
+          from each one to what it explains.
+        answer:
+          explanandum: e
+          relations:
+            - { type: explains, from: [x1], to: e }
+            - { type: explains, from: [x2], to: x1 }
+        mistakes:
+          - relation: { type: explains, from: [x2], to: e }
+            message: Does the cracked seal explain the wet floor directly, or does it explain something else that does?

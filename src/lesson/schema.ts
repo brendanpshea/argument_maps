@@ -12,6 +12,33 @@ export const relationTypeSchema = z.enum(['support', 'objection', 'rebuttal', 'e
 
 const qualitySchema = z.enum(['valid', 'invalid', 'strong', 'weak']);
 
+/**
+ * When a coach instruction counts as done. `checked`: the step has been checked and is fully right.
+ * Otherwise one condition, or a list that must all hold. Checked against the lesson in compile.ts.
+ */
+const coachConditionSchema = z.union([
+  z.literal('checked'),
+  z.object({ claim: claimId }).strict(),
+  z.object({ conclusion: claimId }).strict(),
+  z.object({ explanandum: claimId }).strict(),
+  z
+    .object({
+      relation: z.object({ type: relationTypeSchema, from: z.array(claimId).min(1), to: claimId }).strict(),
+    })
+    .strict(),
+]);
+
+/** One instruction of a coached mapping step: shown alone, until its condition holds. */
+export const coachStepSchema = z
+  .object({
+    /** What to do, in words that are true whatever controls the student uses (`**bold**` allowed). */
+    say: z.string(),
+    until: z.union([coachConditionSchema, z.array(coachConditionSchema).min(1)]),
+    /** Replaces the automatic "How:" line (which names the controls for the student's view), or `false` to hide it. */
+    how: z.union([z.string(), z.literal(false)]).optional(),
+  })
+  .strict();
+
 export const answerRelationSchema = z.object({
   type: relationTypeSchema,
   /** Several premises = a linked argument; separate relations = convergent. */
@@ -96,8 +123,12 @@ export const stepSchema = z.object({
   /** Other maps that also earn full credit; the best-scoring one is used. */
   alternatives: z.array(answerSchema).optional(),
   mistakes: z.array(mistakeSchema).optional(),
-  /** Quiz steps: the questions. Each entry is a question or a `classify` block; checked in compile.ts. */
+  /** Quiz steps: the questions. Each entry is a question, a `classify` block or a `match` block; checked in compile.ts. */
   questions: z.array(z.unknown()).optional(),
+  /** Mapping steps, generous grading: the stronger hint offered after several wrong checks (else an automatic one). */
+  strongHint: z.string().optional(),
+  /** Conclusion and structure steps: a script of small instructions shown one at a time (a guided tutorial). */
+  coach: z.array(coachStepSchema).min(1).optional(),
 });
 
 /** Texts may be written as bare numbers or words in YAML (`1990`, `Yes`); keep them as strings. */
@@ -134,6 +165,24 @@ export const quizClassifySchema = z
   })
   .strict();
 
+/** Vocabulary matching: each term gets one meaning from a shuffled list (the pairs' meanings plus any `extra`). */
+export const quizMatchSchema = z
+  .object({
+    match: z
+      .object({
+        prompt: z.string(),
+        pairs: z.array(z.object({ term: text, meaning: text, hint: z.string().optional(), explain: z.string().optional() }).strict()),
+        /** Meanings that belong to no term (distractors). */
+        extra: z.array(text).optional(),
+        /** Shown for a wrong pair that has no `hint` of its own. */
+        hint: z.string().optional(),
+        /** Shown under the block once every pair is right. */
+        explain: z.string().optional(),
+      })
+      .strict(),
+  })
+  .strict();
+
 const partFields = {
   /** A picture shown for the whole part (a step's own picture replaces it). */
   image: imageSchema.optional(),
@@ -142,8 +191,9 @@ const partFields = {
   /**
    * `marked`: claims are numbered in the passage and students click them.
    * `highlight`: the passage is plain text; students select the claims themselves.
+   * `tap`: the passage is plain text split into tappable sentences and clauses; a tap adds one to the map.
    */
-  claimMode: z.enum(['marked', 'highlight']).optional(),
+  claimMode: z.enum(['marked', 'highlight', 'tap']).optional(),
   /**
    * How students may restate claims on their map:
    * `none` (passage wording only), `free` (type freely; not scored),
@@ -177,6 +227,12 @@ export const lessonFileSchema = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/, 'lesson ids must be lowercase-with-dashes'),
   title: z.string(),
   description: z.string().optional(),
+  /**
+   * `generous` (the default): mapping steps earn full credit once right however many checks, quiz
+   * questions lose little for wrong checks, and a stuck student can get a stronger hint and, at last,
+   * the map (for half credit). `strict`: wrong checks cost more and there is no escape.
+   */
+  grading: z.enum(['generous', 'strict']).optional(),
   // `kind`, `claimMode`, `rewording` and `bank` (see partFields) go either here, for a lesson with
   // top-level `steps`, or on each part. Defaults are applied in compile.ts, so that using them
   // beside `parts` can be reported.

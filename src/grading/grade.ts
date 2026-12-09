@@ -213,6 +213,8 @@ function gradeConclusion(lesson: Lesson, part: Part, step: Step, map: ArgumentMa
   const V = vocab(part.kind);
   if (!map.conclusion) return one('missing', 0, `Pick the claim you think is the ${V.conclusion}${V.conclusionGloss}.`);
   const claimId = mapping[map.conclusion];
+  // In tap mode a sentence that is not a claim is background: the same hint as a background claim.
+  if (!claimId && part.claimMode === 'tap') return one('wrong', 0, V.pickedBackground(nodeName(map.conclusion)));
   if (!claimId) return one('wrong', 0, `${nodeName(map.conclusion)} doesn't match a claim in the passage. Select the whole claim.`);
   const picked = canon(claimId);
   if (step.answers.some((a) => canon(a.conclusion) === picked)) return one('correct', 1, `Yes: ${nodeName(map.conclusion)} is the ${V.conclusion}.`);
@@ -491,6 +493,9 @@ function gradeAgainst(lesson: Lesson, part: Part, step: Step, map: ArgumentMap, 
     const claimId = mapping[node.id];
     if (duplicates.includes(node.id)) {
       items.push({ status: 'note', earned: 0, possible: 0, message: `${nodeName(node.id)} repeats a claim already in your map.` });
+    } else if (!claimId && part.claimMode === 'tap') {
+      // A sentence that is not a claim: treated like a background claim (a note, no points).
+      items.push({ status: 'note', earned: 0, possible: 0, message: V.notPart(nodeName(node.id)) });
     } else if (!claimId) {
       items.push({ status: 'note', earned: 0, possible: 0, message: `${nodeName(node.id)} doesn't match a claim in the passage. Is it background or commentary rather than part of the argument?` });
     } else if (!argumentClaims.includes(canon(claimId)) && !explained.has(canon(claimId))) {

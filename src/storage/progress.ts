@@ -19,6 +19,11 @@ export interface LessonProgress {
    * shorter than `scores`. Progress saved before quiz steps existed has none.
    */
   quiz: (QuizState | null)[];
+  /**
+   * Per step: passed by "Show me the map and move on" (generous grading), which earns ESCAPE.revealCredit.
+   * Absent when no step was revealed (and in progress saved before this existed).
+   */
+  revealed?: boolean[];
   completed: boolean;
 }
 
@@ -47,6 +52,8 @@ export const freshProgress = (): LessonProgress => ({ stepIndex: 0, maps: [empty
 export const resetKeepingCredit = (p: LessonProgress): LessonProgress => ({
   ...freshProgress(),
   misses: p.misses,
+  // A step passed by showing the map stays at half credit, however it is passed again.
+  revealed: p.revealed,
   quiz: p.quiz.map((s) => s && { picks: s.picks.map(() => []), right: s.right.map(() => false), misses: [...s.misses] }),
 });
 
@@ -89,7 +96,13 @@ export function validProgress(data: unknown): LessonProgress | null {
   if (!Array.isArray(rawQuiz) || !rawQuiz.every((q) => q === null || validQuizState(q))) return null;
   const quiz = [...(rawQuiz as (QuizState | null)[])];
   while (quiz.length < p.scores.length) quiz.push(null);
-  return { stepIndex: p.stepIndex, maps: maps as ArgumentMap[], scores: p.scores, misses, quiz, completed: !!p.completed };
+  // Likewise `revealed`: absent means no step was revealed.
+  const rawRevealed: unknown = p.revealed ?? [];
+  if (!Array.isArray(rawRevealed) || !rawRevealed.every((r) => typeof r === 'boolean')) return null;
+  const revealed = [...(rawRevealed as boolean[])];
+  while (revealed.length < p.scores.length) revealed.push(false);
+  // Left out when no step was revealed (the usual case), so such progress looks as it always did.
+  return { stepIndex: p.stepIndex, maps: maps as ArgumentMap[], scores: p.scores, misses, quiz, ...(revealed.some(Boolean) ? { revealed } : {}), completed: !!p.completed };
 }
 
 export const localProgressStore: ProgressStore = {

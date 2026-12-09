@@ -77,6 +77,9 @@ describe('lesson files', () => {
 describe('feedback never reveals the answer', () => {
   // For every step of every lesson, remove each answer claim in turn from the
   // model map and check that no feedback message mentions the removed claim.
+  // (Stronger hints are checked the same way in storage/grading.test.ts. The one deliberate
+  // exception is generous grading's "Show me the map and move on", which a stuck student must
+  // ask for and confirm, and which costs half the step's credit.)
   it.each(lessonFiles)('%s', (file) => {
     const lesson = load(file);
     lesson.steps.forEach((step, i) => {

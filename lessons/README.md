@@ -10,7 +10,7 @@ build time; `npm test` checks every lesson and fails if something is wrong
 id: my-lesson            # lowercase-with-dashes; used in the URL (#/lesson/my-lesson)
 title: My lesson
 description: One or two sentences for the lesson list.
-claimMode: marked        # or: highlight
+claimMode: marked        # or: highlight, tap
 
 steps:
   - instructions: Map the argument.
@@ -39,6 +39,38 @@ note, not a penalty.
 - `highlight`: the passage looks like plain text. Students select the claims
   themselves. A highlight counts as a claim when most of it falls inside the
   marked text and it covers at least a third of it, so mark claims tightly.
+- `tap`: the passage looks like plain prose, split into tappable sentences
+  and clauses. Students tap (or click, or press Enter on) a sentence to put it
+  on the map. See below.
+
+### `tap`: tap a sentence
+
+Every marked claim `{{id|text}}` is one tappable piece, and the unmarked text
+between claims is split into sentences, each also a tappable piece. All pieces
+look alike (a faint dotted underline; a ✓ and a yellow background once on the
+map), so nothing shows which ones are claims in the argument. Tapping an
+unmarked sentence puts it on the map like any claim; on **Check** it gets the
+same no-points note as a background claim ("… isn't part of the argument. Does
+it give a reason for anything, or is it background?"), and in a conclusion
+step the "is it just setting the scene?" hint. No penalty either way.
+
+- Unmarked text shorter than three words ("because", ", so", "Yes.") stays
+  plain text, so connectives between claims aren't targets. To make a short
+  sentence tappable, mark it as a claim (it need not be in any answer).
+- A claim is exactly what you mark, so mark whole sentences or clauses, and
+  leave connectives ("because", "so") outside the markup.
+- Claims are not numbered in tap mode, so in hints, mistakes and coach text
+  name a claim by its words (**the forecast says rain**), not "(2)".
+- On touch screens each sentence's tap area is at least 44px high, and the
+  lines are spaced to match.
+- Works in conclusion, structure and explanation parts, on the canvas and in
+  outline mode.
+
+**Which mode?** Use `tap` on phones and in early units, where the skill is
+deciding *which* sentences are reasons. Use `highlight` when deciding where a
+claim starts and stops is itself the skill (trimming "I think that…",
+splitting a sentence into two claims). Use `marked` when you want to talk
+about claims by number.
 
 ## Answers
 
@@ -172,6 +204,98 @@ When a lesson has a reword step, the structure steps keep the passage wording
 correct map. A step's `passage` is optional: a step that adds no new text
 just shows the passage so far.
 
+## Coached steps: a guided first map
+
+A `conclusion` or `structure` step can carry a `coach:` script: small
+instructions shown one at a time in a box under the instructions (on a phone,
+fixed at the bottom of the screen, so it stays in view while the student works
+on the map). Each instruction ticks itself off when the student has done it.
+
+```yaml
+- title: Build your first map
+  instructions: Follow the steps in the box. Each one ticks itself off when you have done it.
+  passage: |
+    {{c2|The forecast says rain}}, so {{c1|take an umbrella}}.
+  coach:
+    - say: "Every map starts with the conclusion: **take an umbrella**. Put it on the map."
+      until: { claim: c1 }                       # the claim is on the map
+    - say: Mark it as the main conclusion.
+      until: { conclusion: c1 }                  # also `explanandum: c1`
+    - say: Now add the reason, **the forecast says rain**.
+      until: { claim: c2 }
+    - say: Connect them. The arrow means "is a reason for".
+      until: { relation: { type: support, from: [c2], to: c1 } }   # also objection / rebuttal / explains
+    - say: That is a complete map. Check it.
+      until: checked                             # the step has been checked and is fully right
+  answer:
+    conclusion: c1
+    relations:
+      - { type: support, from: [c2], to: c1 }
+```
+
+| Field | Meaning |
+|---|---|
+| `say` | The instruction. `**bold**` works. Write *what* to do, not which control to use (see below). |
+| `until` | `{ claim: id }`, `{ conclusion: id }` (or `explanandum:`), `{ relation: { type, from: [...], to } }`, or `checked`. A list means all of them: `until: [{ claim: c2 }, { claim: c3 }]`. |
+| `how` | Optional. Replaces the automatic **How:** line, or `how: false` hides it. |
+
+What students see: "Step 2 of 5", a row of numbered circles that turn into ✓,
+the current instruction, and under it a **How:** line naming the real controls.
+When an instruction is done, "✓ Step 2 done!" shows for a moment and the next
+one appears. The coach always shows the *first* instruction not yet met: one
+that is already true when its turn comes is skipped, and if the student undoes
+something (removes a claim, unstars it, deletes a link) the coach goes back to
+it. The claim or box the instruction is about is outlined with a pulsing dashed
+border (in marked and tap mode, and on the map; not in highlight mode, where
+finding the claim is the exercise). Screen readers hear each new instruction
+(a polite live region). Students can **Hide** the box.
+
+**The How: line.** The same map can be built on the canvas (mouse or touch) or
+in outline mode, so the player writes the **How:** line itself, for the view
+the student is in. That lets `say` stay neutral. The automatic lines are:
+
+| Condition | Canvas | Outline mode |
+|---|---|---|
+| claim (passage) | Tap or click it in the passage. *(highlight mode: Select its words in the passage, then press “Add claim”.)* | same |
+| claim (claim bank) | Press “Add” beside it in the Claim bank. | same |
+| conclusion | Press the ★ on the box of (1). | Choose “Main conclusion” under (1) in the outline. |
+| relation | Set “New links” (above the map) to Support. Then drag from a dot on the edge of the box of (2) to the box of (1). *(Linked premises: then drag from the other premise onto the arrow's label, or tap the label and choose “Link with another premise…”.)* | In the outline, under “Add a link”, tick (2), choose “supports”, choose (1) as the target, then press “Add link”. |
+| checked | Press “Check my map”, then read what it says. *(Conclusion steps: Press “Check”.)* | same |
+
+If a claim the instruction needs is not on the map yet, the line says to add it
+first. In a conclusion step, `claim`/`conclusion` say how to pick the claim in
+the passage (highlight mode: press “This is the main conclusion”). Claims are
+named "(1)" in marked mode and by their words in tap and highlight mode. If you
+write your own `how`, use these control names exactly: **Check my map**,
+**Check**, the **★** on a claim's box, **New links: Support / Objection**, a
+dot on the edge of a box, the arrow's label, **Link with another premise…**,
+**Outline mode**, **Add a link**, **Add link**, **Main conclusion**
+(explanation parts: **Explanandum**), **Claim bank**, **Add**, **Add claim**.
+Prefer neutral `say` wording ("Mark it as the main conclusion", "Connect
+them") and let the How: line give the clicks and taps.
+
+Rules (`npm test` and the lesson compiler check them):
+
+- Only on `conclusion` and `structure` steps. `checked` only as the last
+  instruction. A conclusion step's map holds only the chosen claim, so it can
+  use `claim`/`conclusion` (of the right answer) and `checked`, not `relation`.
+- Every condition must be met by **every** map the step accepts: a `claim`
+  must be one every correct map has; a `conclusion` must be the answer's; a
+  `relation` must be a required link of the answer with exactly those
+  premises, a single target and a fixed grouping (not `grouping: either` with
+  several premises, not `optional`, not a `to: [a, b]` choice). This holds for
+  `alternatives` too. Otherwise a student with a correct map could be stuck on
+  an instruction they can't meet. Unknown claim ids are errors too.
+- Coached steps are graded like any other step once checked, and the coach
+  never blocks anything: **Check** and the map work as usual.
+
+Authoring advice: one action per instruction; four to seven instructions; say
+what the action *means* ("the arrow means 'is a reason for'"); put the
+conclusion first; end with `checked`. Later instructions can hand over
+("There is a second reason. Find it and give it its own arrow.") with a
+shorter `how`. Use a coached step once or twice early in a course, then drop
+the coach. See `sample-coached.yaml`.
+
 ## Evaluating the reasoning
 
 An `evaluate` step comes after a structure step. The map is locked, and for
@@ -278,11 +402,57 @@ steps:
 | `poll: true` | No option is `correct`. Any pick counts as an answer, and the picked option's `why` is shown. |
 | `shuffle` | Options are shuffled, the same way for every student and every visit. `shuffle: false` keeps your order. |
 
+**"Which of the following are true about X?"** is a `select: all` question:
+list true and false statements and mark the true ones `correct: true`.
+Students see "Choose all that apply." under the prompt and a checkbox for each
+statement (44px-high rows on touch screens). Give each tempting false
+statement a `why`.
+
 A `classify` block is shorthand for one single-choice question per item. Each
 item's text is shown as the passage of its question, the `categories` are the
 options (never shuffled), and `answer` must be one of them. The questions from
 one block are shown together under the block's prompt. `hint` and `explain` on
 an item work as on any question.
+
+### Matching questions
+
+A `match` block matches terms to meanings, for vocabulary:
+
+```yaml
+      - match:
+          prompt: Match each term to its meaning.
+          pairs:
+            - { term: Premise, meaning: A claim offered as a reason for another claim. }
+            - { term: Conclusion, meaning: The claim the reasons are offered for. }
+            - term: Explanandum
+              meaning: The fact that an explanation explains.
+              hint: Is it doing the explaining, or being explained?   # optional, per pair
+              explain: ...                                             # optional, per pair, shown once right
+          extra:                       # optional distractor meanings
+            - A word such as "because" or "so".
+          hint: Go back to the key-terms slide.   # optional; for a wrong pair without its own hint
+          explain: ...                 # optional; shown under the block once every pair is right
+```
+
+What students see: the prompt, "Choose a meaning for each term. Each meaning
+can be used only once" (plus "and some are not used at all" when there are
+`extra` meanings), the meanings listed in full with letters A, B, C…, and under
+them each term with a dropdown (a native select, which works with touch,
+keyboard and screen readers) listing the same lettered meanings. The list shows
+"✓ used for Premise" beside each meaning in use, and the dropdowns say "(used
+for Premise)". Choosing a meaning that another term has moves it to this term.
+**Check answers** marks each pair right (✓, locked; its meaning can't be taken
+by another term) or wrong (✗ with the pair's `hint`, else the block's `hint`,
+else "Not quite. Look again."). The right meaning of a wrong pair is never
+shown, so don't put it in a hint.
+
+- The meanings (pairs' meanings plus `extra`) are shuffled once, the same way
+  for every student and visit, and every term offers them in that order.
+- 2 to 8 pairs, at most 12 meanings including extras; terms and meanings must
+  be distinct.
+- Scoring: each pair counts as one question of the step (the usual per-question
+  rule for wrong checks on that pair, until it is right). A block of four
+  pairs weighs as much as four ordinary questions.
 
 How students use it:
 
@@ -301,10 +471,11 @@ How students use it:
   by skipping over quiz steps.
 
 Scoring: a quiz step earns credit only once passed. Then it earns the mean, over
-its non-poll questions, of 0.8 to the power of that question's wrong checks
-(1 if it has only polls). Each wrong Check on a question counts as one wrong
-check for that question, until the question is first right. Like every step,
-a quiz step is worth the same as any other in the lesson score.
+its non-poll questions, of each question's credit (1 if it has only polls). Each
+wrong Check on a question counts as one wrong check for that question, until
+the question is first right; what a wrong check costs depends on the lesson's
+`grading` (see [Grading](#grading)). Like every step, a quiz step is worth the
+same as any other in the lesson score.
 
 `npm test` checks every lesson. For the options, give the wrong ones a `why`
 only where the mistake is tempting; a short, plain `hint` on the question is
@@ -415,6 +586,76 @@ parts:
   picture the lessons use, and a SCORM package contains just its own lesson's
   pictures, so pictures work inside an LMS.
 
+## Grading
+
+```yaml
+grading: generous     # the default; or: strict
+```
+
+`grading` is set once per lesson, at the top level (also in a lesson with
+`parts`). Every step is worth the same, and a step earns credit only once it
+is passed (fully right); an unfinished lesson reports the credit of the steps
+passed so far. What a passed step earns:
+
+| Step | `generous` (default) | `strict` |
+|---|---|---|
+| structure (map), coached or not | 1 | 1 |
+| conclusion / explanandum pick | 1 | 0.8 ^ wrong checks |
+| evaluate | 1 | 0.8 ^ wrong checks |
+| reword | 1 | 1 |
+| quiz step | mean of its questions' credit | mean of its questions' credit |
+| quiz question (each `classify` item and each `match` pair is one) | first wrong check free, then −0.1 each, never below 0.6 | 0.8 ^ wrong checks |
+| poll | not graded | not graded |
+| a step passed by **Show me the map** | 0.5 | (not offered) |
+
+Wrong checks are counted per step (per question in a quiz) until it is first
+right.
+
+**The escape from a stuck step** (`generous` only). On a conclusion,
+structure, reword (`rewording: choose`) or evaluate step:
+
+- After **3** wrong checks the student is offered **Show a stronger hint**. It
+  shows the step's `strongHint` if you wrote one, otherwise an automatic one:
+  for a map, how many claims and links (of each kind) a correct map has, whether
+  the conclusion was right on the last check and how many links were, plus
+  your `mistakes` message if the student drew that link; for a conclusion step,
+  how to tell the main conclusion (or explanandum) from the rest; for reword
+  and evaluate steps, what makes a good wording or judgement, and how many were
+  right.
+
+  ```yaml
+  - title: Map the argument
+    strongHint: There are two separate reasons here, and one of them has a reason of its own.
+    answer: ...
+  ```
+
+  Write a `strongHint` like a hint, never naming a claim the student has to
+  find (`npm test` checks the automatic ones that way).
+- After **6** wrong checks the student is also offered **Show me the map and
+  move on (worth half credit for this step)**. After a confirmation, the model
+  map (what author mode's **Show model answer** shows) replaces their map, the
+  step is passed at 0.5 credit, and they continue as usual; the next step starts
+  from that map. The step says "The map for this step was shown, so it counts
+  for half credit." This is saved (also in a SCORM package's suspend data), and
+  "Reset lesson" in a course keeps it.
+- Quiz questions need no escape: every question has its right answer among the
+  options, so trying the others always ends. (`npm test` checks every quiz step
+  can be passed.)
+
+The numbers (3, 6, 0.5, and the quiz 0.1 and 0.6) are in `src/storage/score.ts`
+(`ESCAPE`, `GENEROUS_QUIZ`).
+
+With `generous`, a student who finishes every step without showing a map can't
+score below the share of mapping steps plus 0.6 × the share of quiz steps:
+84% for Activity 1 (6 mapping, 4 quiz steps) and 80% for Activity 2 (5 and 5).
+Showing every map as well, the floor is 54% and 55%.
+
+Students see these rules in **How this is graded**, under the step's controls
+(open on the first screen of a new lesson).
+
+Use `strict` for a lesson where guessing should cost (a test rather than
+practice). It scores exactly as lessons did before `grading` existed.
+
 ## Multi-step lessons
 
 Each step adds text to the passage, and its `answer` is the **whole** map
@@ -430,9 +671,13 @@ if step N+1 would mark it wrong.
 
 ## Students never see the answer
 
-There is no "show answer" button. Feedback names only claims the student
-already has on their map, and points at where to look again rather than
-saying what the right link is. The test suite checks this for every lesson.
+Feedback names only claims the student already has on their map, and points
+at where to look again rather than saying what the right link is. The stronger
+hint (generous grading) says how many claims and links a correct map has, but
+names no claim either. The test suite checks both for every lesson. The one
+exception is generous grading's **Show me the map and move on**, which a
+student can ask for only after 6 wrong checks on a step, must confirm, and
+which halves that step's credit (see [Grading](#grading)).
 
 The answer keys are still bundled into the page, so a determined student
 could dig them out of the browser's developer tools. That's fine for

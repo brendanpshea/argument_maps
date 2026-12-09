@@ -58,6 +58,8 @@ type ClaimData = {
   status?: ClaimStatus;
   /** How screen readers name the claim, e.g. "(3) “Large animals suffer…”". */
   name: string;
+  /** The coach is pointing at this claim. */
+  coachTarget?: boolean;
 };
 type JunctionData = {
   type: RelationType;
@@ -106,7 +108,7 @@ function ClaimNode({ id, data, selected }: NodeProps<ClaimNodeT>) {
 
   return (
     <div
-      className={`claim-node${data.isConclusion ? ' is-conclusion' : ''}${data.tag === 'unstated' ? ' is-unstated' : ''}${data.status ? ` is-${data.status}` : ''}${selected ? ' is-selected' : ''}`}
+      className={`claim-node${data.isConclusion ? ' is-conclusion' : ''}${data.tag === 'unstated' ? ' is-unstated' : ''}${data.status ? ` is-${data.status}` : ''}${selected ? ' is-selected' : ''}${data.coachTarget ? ' is-coach-target' : ''}`}
     >
       <SideHandles />
       {data.status && (
@@ -433,6 +435,8 @@ export interface MapEditorProps {
   /** Evaluate steps: what to ask about this link, or null if it isn't evaluated. */
   evaluateFor?: (relationId: string) => 'type' | 'full' | null;
   exportName?: string;
+  /** Node ids the coach is pointing at (outlined). */
+  pointAt?: string[];
 }
 
 function buildNodes(map: ArgumentMap, props: MapEditorProps, prev: Node[]): Node[] {
@@ -468,6 +472,7 @@ function buildNodes(map: ArgumentMap, props: MapEditorProps, prev: Node[]): Node
           locked,
           status: statuses.get(n.id),
           name: nameOf(n.id),
+          coachTarget: !!props.pointAt?.includes(n.id),
         },
         ariaLabel: [
           map.conclusion === n.id ? vocab(props.kind ?? 'argument').Conclusion : props.tagFor?.(n.id) && `${props.tagFor(n.id)} claim`,
@@ -632,7 +637,7 @@ function freeSpotInView(
   nodeId: string,
   view: { x: number; y: number; end: { x: number; y: number } },
   avoid: Box[] = [],
-): { x: number; y: number } | null {
+): { x: number; y: number; crowded?: boolean } | null {
   const node = map.nodes.find((n) => n.id === nodeId);
   if (!node) return null;
   const margin = 16;
@@ -653,8 +658,10 @@ function freeSpotInView(
       if (free({ x, y })) return { x, y };
     }
   }
-  // Crowded: put it in the middle of the view so at least it can be seen and dragged.
-  return { x: (view.x + view.end.x - w) / 2, y: (view.y + view.end.y - h) / 2 };
+  // Crowded (often on a phone): put it below everything else, clear of the other boxes; the caller
+  // then zooms out to show the whole map. (Placing it on top of another box hid that box's dots.)
+  const claimBoxes = boxes.length ? boxes : [{ x: view.x, y: view.y, w: 0, h: 0 }];
+  return { x: Math.min(...claimBoxes.map((b) => b.x)), y: Math.max(...claimBoxes.map((b) => b.y + b.h)) + margin, crowded: true };
 }
 
 /** Applies the deletion of one edge: a premise line removes that premise; the arrow removes the whole link. */
@@ -682,7 +689,7 @@ function Editor(props: MapEditorProps) {
   useEffect(() => {
     setNodes((prev) => buildNodes(map, props, prev));
     setEdges((prev) => buildEdges(map, prev, !!fixed, props.kind ?? 'argument'));
-  }, [map, readOnly, locked]);
+  }, [map, readOnly, locked, props.pointAt?.join()]);
 
   // A claim just added from the passage or the claim bank gets a default spot that may be
   // off screen (after panning or zooming, or on a small screen). Move it to a free spot in view.
@@ -709,7 +716,10 @@ function Editor(props: MapEditorProps) {
       avoid.push({ x: a.x, y: a.y, w: b.x - a.x, h: b.y - a.y });
     }
     const spot = freeSpotInView(map, added[0].id, view, avoid);
-    if (spot) commit(ops.setPositions(map, { [added[0].id]: spot }));
+    if (spot) {
+      commit(ops.setPositions(map, { [added[0].id]: { x: spot.x, y: spot.y } }));
+      if (spot.crowded) setTimeout(() => flow.fitView({ padding: 0.15, maxZoom: 1, duration: matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 300 }), 50);
+    }
   }, [map]);
 
   const actions: Actions = {

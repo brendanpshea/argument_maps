@@ -14,7 +14,8 @@ export function lessonMeta(lesson: Lesson, progress: LessonProgress | null | und
   if (lesson.parts.length > 1) parts.push(`${lesson.parts.length} parts`);
   if (lesson.parts.every((p) => p.kind === 'explanation')) parts.push('explanation');
   if (lesson.parts.every((p) => p.claimMode === 'highlight')) parts.push('find the claims yourself');
-  else if (!lesson.parts.some((p) => p.claimMode === 'highlight')) parts.push('numbered claims');
+  else if (lesson.parts.every((p) => p.claimMode === 'tap')) parts.push('tap the sentences');
+  else if (lesson.parts.every((p) => p.claimMode === 'marked')) parts.push('numbered claims');
   const done = progressText(lesson, progress);
   if (done) parts.push(done);
   return parts.join(' · ');

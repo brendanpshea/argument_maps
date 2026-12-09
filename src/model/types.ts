@@ -43,6 +43,9 @@ export interface Claim {
   wordingChoices?: WordingChoice[];
 }
 
+/** `marked`: numbered, clickable claims. `highlight`: students select the words. `tap`: plain prose in tappable sentences. */
+export type ClaimMode = 'marked' | 'highlight' | 'tap';
+
 export type RewordingMode = 'none' | 'free' | 'choose';
 
 export interface Relation {
@@ -129,8 +132,12 @@ export interface Question {
   hint?: string;
   /** Shown once the question is answered correctly. */
   explain?: string;
-  /** Questions expanded from one `classify` block share a group number (and the prompt). */
+  /** Questions expanded from one `classify` or `match` block share a group number (and the prompt). */
   group?: number;
+  /** A pair from a `match` block: the term whose meaning is chosen (the options are the block's meanings). */
+  term?: string;
+  /** A `match` block's closing note, on each of its questions; shown once every pair is right. */
+  groupExplain?: string;
   /** A picture the question is about, shown between the prompt and the options. */
   image?: LessonImage;
 }
@@ -143,6 +150,22 @@ export interface QuizState {
   right: boolean[];
   /** Checks on which the question was wrong, counted until it is first right. Polls stay 0. */
   misses: number[];
+}
+
+/** When a coach instruction is done. Claim ids as in the lesson file. */
+export type CoachCondition =
+  | { kind: 'checked' }
+  | { kind: 'claim'; claim: string }
+  | { kind: 'conclusion'; claim: string }
+  | { kind: 'relation'; type: RelationType; from: string[]; to: string };
+
+/** One instruction of a coached mapping step. */
+export interface CoachStep {
+  say: string;
+  /** All must hold. */
+  until: CoachCondition[];
+  /** Replaces the automatic "How:" line; `false` hides it. */
+  how?: string | false;
 }
 
 export interface Step {
@@ -161,6 +184,10 @@ export interface Step {
   evaluations: EvaluationKey[];
   /** Quiz steps: the questions (empty for every other task). */
   questions: Question[];
+  /** Conclusion and structure steps: instructions shown one at a time (empty if the step is not coached). */
+  coach: CoachStep[];
+  /** Mapping steps: the author's stronger hint for a student who is stuck (generous grading). */
+  strongHint?: string;
   /** The step's own picture, else its part's. */
   image?: LessonImage;
 }
@@ -173,7 +200,7 @@ export interface Step {
 export interface Part {
   title?: string;
   kind: LessonKind;
-  claimMode: 'marked' | 'highlight';
+  claimMode: ClaimMode;
   rewording: RewordingMode;
   /** Index of the part's first step in `lesson.steps`. */
   start: number;
@@ -183,10 +210,14 @@ export interface Part {
   image?: LessonImage;
 }
 
+/** How generously a lesson is scored (see storage/score.ts). */
+export type Grading = 'generous' | 'strict';
+
 export interface Lesson {
   id: string;
   title: string;
   description?: string;
+  grading: Grading;
   /** Always at least one; they cover every step in order. Kind, claim mode and rewording belong to parts, not the lesson. */
   parts: Part[];
   claims: Record<string, Claim>;

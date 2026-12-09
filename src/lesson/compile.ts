@@ -1,11 +1,26 @@
 import { parse as parseYaml } from 'yaml';
 import { z } from 'zod';
-import { lessonFileSchema, type imageSchema, quizClassifySchema, quizQuestionSchema, type AnswerFile, type RelationTypeFile } from './schema';
+import { lessonFileSchema, type coachStepSchema, type imageSchema, quizClassifySchema, quizMatchSchema, quizQuestionSchema, type AnswerFile, type RelationTypeFile } from './schema';
 import { stableShuffle } from '../model/shuffle';
 import { parsePassage } from './passage';
-import { isBank, QUALITIES, type Answer, type Claim, type Lesson, type LessonImage, type Part, type Question, type RelationType, type Step } from '../model/types';
+import { isBank, QUALITIES, type Answer, type Claim, type CoachCondition, type CoachStep, type Lesson, type LessonImage, type Part, type Question, type RelationType, type Step } from '../model/types';
 
 type ImageFile = z.infer<typeof imageSchema>;
+type CoachFile = z.infer<typeof coachStepSchema>;
+
+/** A coach script as the player uses it: every `until` a list of conditions. */
+const toCoach = (raw: CoachFile[] | undefined): CoachStep[] =>
+  (raw ?? []).map((c) => ({
+    say: c.say.trim(),
+    how: c.how,
+    until: (Array.isArray(c.until) ? c.until : [c.until]).map((u): CoachCondition => {
+      if (u === 'checked') return { kind: 'checked' };
+      if ('claim' in u) return { kind: 'claim', claim: u.claim };
+      if ('conclusion' in u) return { kind: 'conclusion', claim: u.conclusion };
+      if ('explanandum' in u) return { kind: 'conclusion', claim: u.explanandum };
+      return { kind: 'relation', type: relationType(u.relation.type), from: [...u.relation.from], to: u.relation.to };
+    }),
+  }));
 
 const relationType = (t: RelationTypeFile): RelationType =>
   t === 'support' ? 'support' : t === 'explanation' || t === 'explains' ? 'explanation' : 'objection';
@@ -19,6 +34,10 @@ const tidyText = (t: string) =>
     .join('\n\n');
 
 const issueList = (e: z.ZodError) => e.issues.map((i) => `${i.path.join('.') || '(entry)'}: ${i.message}`).join('; ');
+
+/** Limits on a `match` block, so it fits a phone screen (and the saved picks stay small). */
+export const MATCH_MAX_PAIRS = 8;
+export const MATCH_MAX_MEANINGS = 12;
 
 export const IMAGE_EXTENSIONS = ['png', 'jpg', 'jpeg', 'webp', 'svg', 'gif'];
 
@@ -160,6 +179,19 @@ export function compileLesson(yamlSource: string, fileName = 'lesson', options: 
     for (const id of Object.keys(stepFile.conclusionHints ?? {})) {
       if (!claims[id] || claimPart[id] !== part) fail(`step ${segment + 1} conclusionHints has "${id}", which is not a claim in this or an earlier step${file.parts ? ' of this part' : ''}`);
     }
+    if (quiz && stepFile.strongHint !== undefined) fail(`step ${segment + 1}: strongHint applies to mapping steps; a quiz step has no map`);
+    const coach = toCoach(stepFile.coach);
+    if (coach.length && stepFile.task !== 'conclusion' && stepFile.task !== 'structure') fail(`step ${segment + 1}: \`coach\` only applies to conclusion and structure steps`);
+    coach.forEach((c, k) => {
+      const label = `step ${segment + 1} coach ${k + 1}`;
+      for (const u of c.until) {
+        const ids = u.kind === 'checked' ? [] : u.kind === 'relation' ? [...u.from, u.to] : [u.claim];
+        for (const id of ids) {
+          if (!claims[id] || claimPart[id] !== part) fail(`${label} refers to "${id}", which is not a claim in this or an earlier step${file.parts ? ' of this part' : ''}`);
+        }
+        if (u.kind === 'checked' && k !== coach.length - 1) fail(`${label}: \`until: checked\` can only be the last instruction`);
+      }
+    });
     const questions = quiz ? compileQuestions(stepFile.questions!, `step ${segment + 1}`, `${file.id}:${segment}`, fail, image) : [];
     steps.push({
       title: stepFile.title,
@@ -177,6 +209,8 @@ export function compileLesson(yamlSource: string, fileName = 'lesson', options: 
         relation: { type: relationType(m.relation.type), from: m.relation.from, to: m.relation.to },
       })),
       questions,
+      coach,
+      strongHint: stepFile.strongHint?.trim(),
       image: image(stepFile.image, `step ${segment + 1}`) ?? parts[part].image,
     });
   });
@@ -265,6 +299,41 @@ export function compileLesson(yamlSource: string, fileName = 'lesson', options: 
       }
     }
   });
+  // A coach script must be possible: whatever accepted map the student builds, each instruction is met by it.
+  steps.forEach((step, i) => {
+    step.coach.forEach((c, k) => {
+      const label = `step ${i + 1} coach ${k + 1}`;
+      for (const u of c.until) {
+        if (u.kind === 'checked') continue;
+        for (const [n, a] of step.answers.entries()) {
+          const which = step.answers.length > 1 ? (n === 0 ? ' (in the answer)' : ` (in alternative ${n})`) : '';
+          const conclusion = canon(a.conclusion);
+          if (step.task === 'conclusion') {
+            if (u.kind === 'relation') fail(`${label}: a conclusion step has no links to draw; use \`claim\`, \`conclusion\` or \`checked\``);
+            else if (canon(u.claim) !== conclusion) fail(`${label}: "${u.claim}" is not the ${parts[partOfStep(i)].kind === 'explanation' ? 'explanandum' : 'main conclusion'}${which}, so a student who answers correctly never meets this instruction`);
+            continue;
+          }
+          if (u.kind === 'conclusion' && canon(u.claim) !== conclusion) fail(`${label}: "${u.claim}" is not the conclusion of the step's answer${which}`);
+          if (u.kind === 'claim') {
+            const required = [a.conclusion, ...a.relations.filter((r) => !r.optional).flatMap((r) => [...r.from, ...(r.to.length === 1 ? r.to : [])])].map(canon);
+            if (!required.includes(canon(u.claim))) fail(`${label}: "${u.claim}" is not a claim every correct map has${which}`);
+          }
+          if (u.kind === 'relation') {
+            const from = [...new Set(u.from.map(canon))];
+            const ok = a.relations.some((r) => {
+              const rFrom = [...new Set(r.from.map(canon))];
+              const rTo = [...new Set(r.to.map(canon))];
+              return (
+                r.type === u.type && !r.optional && rTo.length === 1 && rTo[0] === canon(u.to) &&
+                rFrom.length === from.length && rFrom.every((f) => from.includes(f)) && (r.grouping === 'exact' || rFrom.length === 1)
+              );
+            });
+            if (!ok) fail(`${label}: the link ${u.from.join(' + ')} → ${u.to} (${u.type}) is not one every correct map has${which}. It must be a required link of the answer with exactly these premises, one target and a fixed grouping`);
+          }
+        }
+      }
+    });
+  });
   if (file.wordingChoices && !parts.some((p) => p.rewording === 'choose')) {
     fail('wordingChoices are only used with `rewording: choose`');
   }
@@ -282,6 +351,7 @@ export function compileLesson(yamlSource: string, fileName = 'lesson', options: 
     id: file.id,
     title: file.title,
     description: file.description?.trim(),
+    grading: file.grading ?? 'generous',
     parts,
     claims,
     equivalent,
@@ -326,6 +396,35 @@ function compileQuestions(
           explain: item.explain,
           group: k,
           image: image(item.image, `${label} (classify) item ${j + 1}`),
+        });
+      });
+      return;
+    }
+    if (entry && typeof entry === 'object' && 'match' in entry) {
+      const parsed = quizMatchSchema.safeParse(entry);
+      if (!parsed.success) return fail(`${label} (match): ${issueList(parsed.error)}`);
+      const m = parsed.data.match;
+      const terms = m.pairs.map((p) => p.term.trim());
+      const meanings = [...m.pairs.map((p) => p.meaning.trim()), ...(m.extra ?? []).map((e) => e.trim())];
+      if (m.pairs.length < 2) fail(`${label} (match) needs at least 2 pairs`);
+      if (m.pairs.length > MATCH_MAX_PAIRS) fail(`${label} (match) has ${m.pairs.length} pairs; split it into blocks of at most ${MATCH_MAX_PAIRS}`);
+      if (meanings.length > MATCH_MAX_MEANINGS) fail(`${label} (match) has ${meanings.length} meanings; use at most ${MATCH_MAX_MEANINGS}, extras included`);
+      if (terms.some((t) => !t) || meanings.some((t) => !t)) fail(`${label} (match) has an empty term or meaning`);
+      if (new Set(terms).size !== terms.length) fail(`${label} (match) lists the same term twice`);
+      if (new Set(meanings).size !== meanings.length) fail(`${label} (match) lists the same meaning twice (extras included)`);
+      // One shuffled list of meanings for the whole block, so every term offers the same list in the same order.
+      const order = stableShuffle(meanings, (t) => `${meanings.indexOf(t)}:${t}`, `${seed}:${k}`);
+      m.pairs.forEach((p, j) => {
+        out.push({
+          prompt: m.prompt,
+          term: terms[j],
+          options: order.map((t) => ({ text: t, correct: t === meanings[j] })),
+          select: 'one',
+          poll: false,
+          hint: p.hint ?? m.hint,
+          explain: p.explain,
+          groupExplain: m.explain,
+          group: k,
         });
       });
       return;

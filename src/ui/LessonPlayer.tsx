@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { stringify as toYaml } from 'yaml';
 import { evaluationKeys, gradeStep, hasRewordStep, matchNodes, withKeyEvaluations, type GradeResult } from '../grading/grade';
-import { canCheckQuiz, checkQuiz, isQuizEmpty, normalizeQuiz, pickOption, quizFraction, quizPassed, type Verdict } from '../grading/quiz';
+import { canCheckQuiz, checkQuiz, isQuizEmpty, normalizeQuiz, pickMatch, pickOption, quizFraction, quizPassed, type Verdict } from '../grading/quiz';
 import { mapFromAnswer } from '../model/layout';
 import * as ops from '../model/ops';
 import { stableShuffle } from '../model/shuffle';
@@ -9,7 +9,9 @@ import { emptyMap, isBank, partIndexOf, type ArgumentMap, type ClaimSource, type
 import { vocab } from '../model/vocab';
 import { describeChanges } from '../model/describe';
 import { freshProgress, resetKeepingCredit, type LessonProgress, type ProgressStore } from '../storage/progress';
-import { lessonScore } from '../storage/score';
+import { ESCAPE, ESCAPE_TASKS, lessonScore } from '../storage/score';
+import { revealMap, strongHint } from '../grading/escape';
+import { GradingNote } from './GradingNote';
 import { downloadMapJson, readMapFile } from './exportMap';
 import { Feedback } from './Feedback';
 import { ClaimBank } from './ClaimBank';
@@ -18,6 +20,8 @@ import { Outline } from './Outline';
 import { Passage } from './Passage';
 import { LessonPicture } from './LessonPicture';
 import { Quiz } from './Quiz';
+import { Coach } from './Coach';
+import { coachHow, coachProgress, coachTargets } from '../grading/coach';
 
 interface Props {
   lesson: Lesson;
@@ -168,6 +172,21 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
   const unlocked = (index: number) => authorMode || index < progress.maps.length;
   const canAdvance = !isLast && (passed || unlocked(stepIndex + 1));
 
+  // Generous grading: a way out of a stuck mapping step (a stronger hint, then the map for half credit).
+  const [hintOpen, setHintOpen] = useState(false);
+  const stepMisses = progress.misses[stepIndex] ?? 0;
+  const revealed = !!progress.revealed?.[stepIndex];
+  const canEscape = lesson.grading === 'generous' && ESCAPE_TASKS.has(task) && !freeReword && !passed && !showModel;
+  const offerHint = canEscape && stepMisses >= ESCAPE.hintAfter;
+  const offerReveal = canEscape && stepMisses >= ESCAPE.revealAfter;
+
+  // Coached steps: the instruction to show, and what it points at.
+  const coached = step.coach.length > 0 && (task === 'conclusion' || task === 'structure') && !showModel;
+  const coachState = useMemo(() => (coached ? coachProgress(lesson, step, map, passed) : null), [coached, lesson, step, map, passed]);
+  const coachStep = coachState && coachState.current < step.coach.length ? step.coach[coachState.current] : null;
+  const coachPoint = coachStep ? coachTargets(lesson, coachStep.until, map, passed) : { claims: [], nodes: [], check: false };
+  const coachHowText = coachStep ? coachHow(lesson, part, task, coachStep.until, map, passed, outlineMode ? 'outline' : 'canvas') : '';
+
   // After moving to another step, focus its instructions and say which step this is.
   const instructions = useRef<HTMLParagraphElement>(null);
   const firstRender = useRef(true);
@@ -186,6 +205,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
     setCompared(false);
     setShowModel(false);
     setVerdicts([]);
+    setHintOpen(false);
     setProgress((p) => {
       const maps = [...p.maps];
       const scores = [...p.scores];
@@ -243,12 +263,38 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
     if (!(task === 'reword' && part.rewording === 'free')) recordScore(r.possible ? r.earned / r.possible : 0);
   };
 
+  /** "Show me the map and move on": the model map becomes the student's, and the step passes at half credit. */
+  const revealStep = () => {
+    const pct = Math.round(ESCAPE.revealCredit * 100);
+    if (!confirm(`Show the map for this step and move on?\n\nThis step will then be worth ${pct}% of its credit. This can't be undone.`)) return;
+    const model = revealMap(lesson, stepIndex);
+    setMap(model);
+    setResult(gradeStep(lesson, stepIndex, model));
+    setHintOpen(false);
+    setProgress((p) => {
+      const scores = [...p.scores];
+      scores[p.stepIndex] = 1;
+      const revealedSteps = [...(p.revealed ?? [])];
+      while (revealedSteps.length < scores.length) revealedSteps.push(false);
+      revealedSteps[p.stepIndex] = true;
+      return { ...p, scores, revealed: revealedSteps, completed: p.completed || p.stepIndex === lesson.steps.length - 1 };
+    });
+    announce(`The map for this step is shown. ${isLast ? 'Lesson complete.' : 'You can go on to the next step.'}`);
+  };
+
   const pickAnswer = (question: number, option: number) => {
     const q = step.questions[question];
     if (quizState.right[question]) return;
     const next = structuredClone(quizState);
     next.picks[question] = pickOption(q, quizState.picks[question], option);
     setVerdicts((v) => v.map((x, i) => (i === question ? null : x)));
+    setProgress((p) => ({ ...p, quiz: p.quiz.map((s, i) => (i === p.stepIndex ? next : s)) }));
+  };
+
+  const matchAnswer = (question: number, option: number) => {
+    const { state: next, changed } = pickMatch(step.questions, quizState, question, option);
+    if (!changed.length) return;
+    setVerdicts((v) => v.map((x, i) => (changed.includes(i) ? null : x)));
     setProgress((p) => ({ ...p, quiz: p.quiz.map((s, i) => (i === p.stepIndex ? next : s)) }));
   };
 
@@ -342,7 +388,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
   };
 
   return (
-    <div className="player">
+    <div className={`player${coachState ? ' has-coach' : ''}`}>
       <div className="visually-hidden" role="status" aria-live="polite">
         {spoken}
       </div>
@@ -408,6 +454,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
             {step.image?.size === 'small' && <LessonPicture image={step.image} />}
           </div>
           {step.image?.size === 'large' && <LessonPicture image={step.image} />}
+          {coachState && <Coach key={stepIndex} coach={step.coach} met={coachState.met} current={coachState.current} how={coachHowText} />}
           {(!isQuiz || lesson.steps.slice(part.start, stepIndex + 1).some((s) => s.passage)) && (
             <Passage
               lesson={lesson}
@@ -417,6 +464,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
               readOnly={showModel || isQuiz || task === 'reword' || task === 'evaluate'}
               addLabel={task === 'conclusion' ? `This is the ${vocab(part.kind).conclusion}` : undefined}
               onAddClaim={(span: Span, text: string) => (task === 'conclusion' ? pickConclusion(span, text) : setMap(ops.addNode(map, text, span)))}
+              pointAt={coachPoint.claims}
             />
           )}
           {task === 'structure' && (
@@ -426,12 +474,13 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
               used={map.nodes.flatMap((n) => (isBank(n.source) ? [n.source.bank] : []))}
               readOnly={showModel}
               onAdd={(claim) => setMap(ops.addNode(map, claim.passageText, claim.source))}
+              pointAt={coachPoint.claims}
             />
           )}
 
           {!isQuiz && (
           <div className="actions">
-            <button className="primary" onClick={check} disabled={task === 'conclusion' ? !map.conclusion : !map.nodes.length}>
+            <button className={`primary${coachPoint.check ? ' coach-target' : ''}`} onClick={check} disabled={task === 'conclusion' ? !map.conclusion : !map.nodes.length}>
               {task === 'conclusion' ? 'Check' : task === 'reword' ? 'Check wording' : task === 'evaluate' ? 'Check evaluations' : 'Check my map'}
             </button>
             {authorMode && (
@@ -463,6 +512,32 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
               }}
             />
           )}
+          {offerHint && (
+            <section className="escape" aria-label="Stuck?">
+              <p className="escape-lead">
+                Stuck? You have checked this step {stepMisses} times.
+              </p>
+              <button aria-expanded={hintOpen} onClick={() => setHintOpen(!hintOpen)}>
+                {hintOpen ? 'Hide the stronger hint' : 'Show a stronger hint'}
+              </button>
+              {hintOpen && (
+                <p className="escape-hint" role="status">
+                  <strong>Stronger hint: </strong>
+                  {strongHint(lesson, stepIndex, result)}
+                </p>
+              )}
+              {offerReveal ? (
+                <button className="escape-reveal" onClick={revealStep}>
+                  Show me the map and move on <span className="escape-cost">(worth half credit for this step)</span>
+                </button>
+              ) : (
+                <p className="hint">
+                  After {ESCAPE.revealAfter} checks you can also have the map shown and move on, for half credit on this step.
+                </p>
+              )}
+            </section>
+          )}
+          {!isQuiz && revealed && <p className="hint revealed-note">The map for this step was shown, so it counts for half credit.</p>}
           {!isQuiz && passed && !isLast && <p className="done">Step complete. Continue to the next step when you're ready.</p>}
           {!isQuiz && passed && isLast && <p className="done">Lesson complete. Nice work!</p>}
 
@@ -485,6 +560,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
             </details>
           )}
 
+          <GradingNote grading={lesson.grading} open={stepIndex === 0 && progress.scores.every((s) => s == null)} />
           <details className="more">
             <summary>Save, load, and reset</summary>
             <div className="actions">
@@ -514,7 +590,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
         {isQuiz ? (
           <section className="canvas quiz-main" aria-label="Questions">
             {showModel && <div className="model-banner">Model answer (read-only)</div>}
-            <Quiz stepIndex={stepIndex} questions={step.questions} state={quizState} verdicts={verdicts} showModel={showModel} onPick={pickAnswer} />
+            <Quiz stepIndex={stepIndex} questions={step.questions} state={quizState} verdicts={verdicts} showModel={showModel} onPick={pickAnswer} onMatch={matchAnswer} />
             <div className="actions">
               <button className="primary" onClick={checkAnswers} disabled={showModel || passed || !canCheckQuiz(step.questions, quizState)}>
                 Check answers
@@ -556,6 +632,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
                 editFor={(id) => editFor(map, id)}
                 locked={task === 'reword' || task === 'evaluate'}
                 evaluateFor={(id) => (evaluated.has(id) ? step.ask : null)}
+                pointAt={coachPoint.nodes}
               />
             </div>
           ) : (
@@ -578,6 +655,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
               return n && isBank(n.source) ? 'unstated' : undefined;
             }}
             exportName={`${lesson.id}-step${stepIndex + 1}${showModel ? '-model' : ''}`}
+            pointAt={showModel ? undefined : coachPoint.nodes}
           />
           )}
         </section>

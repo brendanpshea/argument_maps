@@ -8,10 +8,12 @@ interface Props {
   used: string[];
   readOnly?: boolean;
   onAdd: (claim: Claim) => void;
+  /** Claim ids the coach is pointing at (outlined). */
+  pointAt?: string[];
 }
 
 /** Claims that are not in the passage: unstated premises the argument needs, plus decoys. */
-export function ClaimBank({ lesson, stepIndex, used, readOnly, onAdd }: Props) {
+export function ClaimBank({ lesson, stepIndex, used, readOnly, onAdd, pointAt }: Props) {
   const available = Object.values(lesson.claims).filter((c) => isBank(c.source) && (c.bankStep ?? 0) <= stepIndex && partOf(lesson, c.bankStep ?? 0) === partOf(lesson, stepIndex));
   if (!available.length) return null;
   const claims = stableShuffle(available, (c) => c.id, lesson.id);
@@ -25,7 +27,7 @@ export function ClaimBank({ lesson, stepIndex, used, readOnly, onAdd }: Props) {
         {claims.map((c) => {
           const inMap = used.includes(c.id);
           return (
-            <li key={c.id}>
+            <li key={c.id} className={pointAt?.includes(c.id) ? 'coach-target' : undefined}>
               <span>{c.passageText}</span>
               <button
                 disabled={readOnly || inMap}

@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { isBank, type Claim, type Lesson, type Part, type Span } from '../model/types';
+import { tapSegments } from '../lesson/tapSegments';
 
 interface Props {
   lesson: Lesson;
@@ -12,6 +13,8 @@ interface Props {
   /** Label for the highlight-mode button (default "Add claim"). */
   addLabel?: string;
   onAddClaim: (span: Span, text: string) => void;
+  /** Claims the coach is pointing at (outlined in marked and tap mode). */
+  pointAt?: string[];
 }
 
 /** Offset of (node, offset) measured in characters from the start of `root`. */
@@ -22,7 +25,7 @@ function textOffset(root: HTMLElement, node: Node, offset: number) {
   return range.toString().length;
 }
 
-function MarkedSegment({ lesson, segment, usedSpans, readOnly, onAddClaim }: Omit<Props, 'stepIndex' | 'part'> & { segment: number }) {
+function MarkedSegment({ lesson, segment, usedSpans, readOnly, onAddClaim, pointAt }: Omit<Props, 'stepIndex' | 'part'> & { segment: number }) {
   const text = lesson.steps[segment].passage;
   const claims = Object.values(lesson.claims)
     .flatMap((c) => (isBank(c.source) || c.source.segment !== segment ? [] : [{ ...c, span: c.source }]))
@@ -39,7 +42,7 @@ function MarkedSegment({ lesson, segment, usedSpans, readOnly, onAddClaim }: Omi
         role="button"
         tabIndex={readOnly || used ? -1 : 0}
         aria-disabled={readOnly || used}
-        className={`passage-claim${used ? ' in-map' : ''}`}
+        className={`passage-claim${used ? ' in-map' : ''}${pointAt?.includes(c.id) ? ' coach-target' : ''}`}
         title={used ? 'Already on your map' : 'Add this claim to your map'}
         onClick={() => !readOnly && !used && onAddClaim(c.span, c.passageText)}
         onKeyDown={(e) => {
@@ -174,13 +177,63 @@ function HighlightSegment({ lesson, segment, usedSpans, readOnly, addLabel, onAd
   );
 }
 
+/**
+ * Tap mode: plain prose in which every claim and every other sentence is a tappable piece, styled alike,
+ * so the styling never shows which pieces are claims. Tapping one adds it to the map.
+ */
+function TapSegment({ lesson, segment, usedSpans, readOnly, onAddClaim, addLabel, pointAt }: Omit<Props, 'stepIndex' | 'part'> & { segment: number }) {
+  const text = lesson.steps[segment].passage;
+  const claims = Object.values(lesson.claims).flatMap((c) => (isBank(c.source) || c.source.segment !== segment ? [] : [{ id: c.id, start: c.source.start, end: c.source.end }]));
+  const pieces = tapSegments(text, claims);
+  const [flash, setFlash] = useState<number | null>(null);
+  const add = (start: number, end: number) => {
+    onAddClaim({ segment, start, end }, text.slice(start, end).trim());
+    setFlash(start);
+    setTimeout(() => setFlash((f) => (f === start ? null : f)), 700);
+  };
+  return (
+    <div className="passage-text tap-text">
+      {pieces.map((p) => {
+        const piece = text.slice(p.start, p.end);
+        if (!p.tappable) return <span key={p.start}>{piece}</span>;
+        const used = usedSpans.some((s) => s.segment === segment && s.start === p.start && s.end === p.end);
+        const off = readOnly || used;
+        return (
+          <span
+            key={p.start}
+            role="button"
+            tabIndex={off ? -1 : 0}
+            aria-disabled={off}
+            aria-label={used ? `On your map: ${piece}` : `${addLabel ? `${addLabel}: ` : 'Add to map: '}${piece}`}
+            className={`tap-piece${used ? ' in-map' : ''}${flash === p.start ? ' just-added' : ''}${p.claimId && pointAt?.includes(p.claimId) ? ' coach-target' : ''}`}
+            onClick={() => !off && add(p.start, p.end)}
+            onKeyDown={(e) => {
+              if ((e.key === 'Enter' || e.key === ' ') && !off) {
+                e.preventDefault();
+                add(p.start, p.end);
+              }
+            }}
+          >
+            {used && <span className="tap-check" aria-hidden="true">✓ </span>}
+            {piece}
+          </span>
+        );
+      })}
+    </div>
+  );
+}
+
 export function Passage(props: Props) {
-  const Segment = props.part.claimMode === 'marked' ? MarkedSegment : HighlightSegment;
+  const mode = props.part.claimMode;
+  const Segment = mode === 'marked' ? MarkedSegment : mode === 'tap' ? TapSegment : HighlightSegment;
   return (
     <section className="passage" aria-labelledby="passage-heading">
       <h2 id="passage-heading" className="visually-hidden">
         Passage
       </h2>
+      {props.part.claimMode === 'tap' && !props.readOnly && (
+        <p className="hint tap-hint">{props.addLabel ? 'Tap the sentence you choose. Tap another one to change your answer.' : 'Tap a sentence to add it to your map. Not every sentence belongs on the map.'}</p>
+      )}
       {props.lesson.steps.slice(props.part.start, props.stepIndex + 1).map((step, k) => {
         const i = props.part.start + k;
         // Steps without new text (e.g. reword steps) add nothing to the passage.

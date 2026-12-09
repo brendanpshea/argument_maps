@@ -22,6 +22,8 @@ interface Props {
   locked?: boolean;
   /** Evaluate steps: what to ask about a link, or null if it isn't evaluated. */
   evaluateFor?: (relationId: string) => 'type' | 'full' | null;
+  /** Node ids the coach is pointing at (outlined). */
+  pointAt?: string[];
 }
 
 function ClaimWording({ node, edit, label, onChange }: { node: MapNode; edit: WordingEdit; label: string; onChange: (text: string) => void }) {
@@ -59,7 +61,7 @@ function ClaimWording({ node, edit, label, onChange }: { node: MapNode; edit: Wo
  * drag-and-drop canvas. Every action is a labelled control, and focus stays
  * somewhere sensible after each change.
  */
-export function Outline({ map, onChange, nameFor, labelFor, tagFor, editFor, locked, evaluateFor, kind = 'argument' }: Props) {
+export function Outline({ map, onChange, nameFor, labelFor, tagFor, editFor, locked, evaluateFor, pointAt, kind = 'argument' }: Props) {
   const V = vocab(kind);
   const explanation = kind === 'explanation';
   const [premises, setPremises] = useState<string[]>([]);
@@ -113,7 +115,7 @@ export function Outline({ map, onChange, nameFor, labelFor, tagFor, editFor, loc
           const isConclusion = map.conclusion === n.id;
           const tag = tagFor?.(n.id);
           return (
-            <li key={n.id}>
+            <li key={n.id} className={pointAt?.includes(n.id) ? 'coach-target' : undefined}>
               <p className="outline-claim">
                 {labelFor?.(n.id) && <strong>{labelFor(n.id)} </strong>}
                 {isConclusion && <span className="conclusion-tag">{V.Conclusion}: </span>}
