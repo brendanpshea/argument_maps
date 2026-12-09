@@ -51,21 +51,21 @@ Cells are numbered left to right, top to bottom.
 
 | Cell | File name | Used on |
 |---|---|---|
-| 1 | `socrates.png` | 1A · What Socrates had been doing; Back to the trial |
+| 1 | `socrates.png` | 1A · The man and the charges |
 | 2 | `hemlock-cup.png` | 1A · How it ended |
-| 3 | `ballots.png` | 1A · How it ended (replaces the photo placeholder) |
+| 3 | `ballots.png` | not placed at present |
 | 4 | `megaphone.png` | 1A · Counterfeits ("saying it louder") |
 | 5 | `phone-pouch.png` | 1A · First look; Your turn: phones in school |
 | 6 | `umbrella.png` | 1A · Finding the conclusion |
 | 7 | `broken-glass.png` | 1A · Words that point the way; 1B · A loose end from last time |
-| 8 | `scroll-coins.png` | 1A · Why he lost (the sophists) |
-| 9 | `semmelweis.png` | 1B · The clue; Back to Vienna |
+| 8 | `scroll-coins.png` | not placed at present |
+| 9 | `semmelweis.png` | 1B · Vienna, 1847: two clinics |
 | 10 | `germs.png` | 1B · His explanation; How it ended |
 | 11 | `wash-basin.png` | 1B · The test |
 | 12 | `handbell.png` | 1B · The explanations on offer (the priest's bell) |
 | 13 | `asteroid.png` | 1B · Context decides |
 | 14 | `moliere.png` | 1B · Counterfeit 2: the circle |
-| 15 | `freud.png` | 1B · Freud's own caution |
+| 15 | `freud.png` | 1B · Counterfeit 3 |
 | 16 | `onion.png` | Activity 1, part 3 |
 
 ## If the 4×4 comes out badly

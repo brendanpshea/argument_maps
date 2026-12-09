@@ -2,7 +2,7 @@
 
 Unit 1: Arguments and explanations
 
-Note: 75 minutes. Opener 8 · The trial 8 · The tools 17 · Back to the trial 12 · Why he lost 6 · Your turn 14 · Counterfeits 7 · Return 3. This deck doubles as the textbook chapter, so it is longer than you will show: the slides marked "Reference" in their notes can be skipped in class and left for the reading. Questions marked Q are for discussion in class and for annotation online.
+Note: 75 minutes. Opener 8 · The trial 6 · The tools 22 · Back to the trial 8 · Why he lost 5 · Your turn 12 · Counterfeits 7 · Review 7. This deck doubles as the textbook chapter, so it is longer than you will show: the slides marked "Reference" in their notes can be skipped in class and left for the reading. Questions marked Q are for discussion in class and for annotation online.
 
 ---
 
@@ -99,9 +99,13 @@ Note: Say out loud why we are going to Athens: the trial is the test piece for t
 
 ---
 
-## The charges
+## The man and the charges
 
-<img class="sticker" src="deck-images/u01/ballots.png" alt="Two bronze jurors' ballots, one with a solid axle and one with a hollow axle">
+<img class="sticker" src="deck-images/u01/socrates.png" alt="Cartoon of Socrates">
+
+For decades he stood in the marketplace asking people questions: "You're a general. What is courage?" Then: "**Why do you think so?**"
+
+Powerful people did not enjoy this. The charges:
 
 - He does not honor the city's gods.
 - He corrupts the young.
@@ -111,28 +115,9 @@ The jury: about 500 citizens, chosen by lot. No judge. No lawyers. Each side spe
 Q: With no judge and no lawyers, what would you expect a speaker to do to win over 500 strangers?
 
 Reading:
-An Athenian trial was nothing like a modern one. Any citizen could bring a charge, and the accused spoke for himself in front of a jury of hundreds. There was nobody to rule a speech out of order. Whatever moved the jury, worked. Keep that in mind as you think about the question on the slide.
+Socrates' habit was to find someone who was supposed to be an expert, ask a simple-sounding question, and then ask for the reasons behind the answer. Usually the expert turned out to have no good reasons, often in front of a crowd, and you can see why he made enemies. An Athenian trial was nothing like a modern one. The accused spoke for himself in front of a jury of hundreds, and there was nobody to rule a speech out of order. Whatever moved the jury, worked. Keep that in mind as you think about the question on the slide.
 
-Note: Students usually say: flatter them, cry, bring your children, attack the accuser. All of these were standard in Athenian courts. Socrates mentions that other defendants bring their weeping families, and says he won't.
-
----
-
-## What Socrates had been doing
-
-<img class="sticker" src="deck-images/u01/socrates.png" alt="Cartoon of Socrates">
-
-For decades he stood in the marketplace asking people questions.
-
-- "You're a general. What is courage?"
-- "You're a priest. What is holiness?"
-- Then: "Why do you think so?"
-
-Powerful people did not enjoy this. Now he has to give reasons of his own.
-
-Reading:
-Socrates' habit was to find someone who was supposed to be an expert and ask a simple-sounding question. Whatever answer came back, he asked for the reasons behind it, and then tested them. Usually the expert turned out to have no good reasons, often in front of a crowd. You can see why he made enemies.
-
-Note: The method matters more than the biography. He asks for a definition, then asks for the reasons behind it, then tests the reasons. That last step is this course.
+Note: Students usually say: flatter them, cry, bring your children, attack the accuser. All of these were standard in Athenian courts. Socrates mentions that other defendants bring their weeping families, and says he won't. His method is this course in miniature: ask for the reasons, then test them.
 
 ---
 
@@ -470,72 +455,28 @@ Two questions, always:
 Q: Look at the unstated premise. You don't know whether a strange dog is dangerous. Is it a mistake to be wary of it?
 
 Reading:
-So far we have only found the argument. Judging it is a separate job, and it always comes down to two questions: are the premises true, and if they were, would they support the conclusion? Try the first question on the unstated premise. Is it always a mistake to treat something as bad when you don't know whether it is?
+So far we have only found the argument. Judging it is a separate job, and it always comes down to two questions: are the premises true, and if they were, would they support the conclusion? Try the first question on the unstated premise. Is it always a mistake to treat something as bad when you don't know whether it is? A defender of Socrates might answer that being wary helps with the dog because you can keep away from it, and nobody can keep away from death. Decide whether that reply works. Raising an objection and answering it is the subject of unit 3.
 
-Note: This is the standard objection and students find it fast: under uncertainty, caution can be reasonable. Don't resolve it. The point today is that mapping shows you exactly where to push.
-
----
-
-## A reply Socrates could give
-
-```argmap
-C*: We should not fear death
-P1: To fear something is to treat it as bad
-P2: Nobody knows whether death is bad
-P3 (unstated): We should not treat something as bad when we don't know whether it is
-O: It is sensible to be wary of an unknown dog   @2
-R: You can avoid the dog; nobody can avoid death   @3
-P1 + P2 + P3 -> C
-O -x P3  @2
-R -x O  @3
-```
-
-Q: Does the reply work? Is fear only useful when it helps you avoid something?
-
-Reading:
-The map now has two new boxes. The first is an objection to the unstated premise: being wary of an unknown dog seems sensible. The second is a reply on Socrates' behalf: wariness helps with the dog because you can keep away from it, and nobody can keep away from death. Notice that a map can record a whole exchange. It shows who has answered whom, and leaves you to judge who is right.
-
-Note: Objections and replies are unit 3; this is a preview so students see that a map can grow. Notice the map marks P3 as challenged, then answered. That records the state of the debate, not who is right.
+Note: This is the standard objection and students find it fast: under uncertainty, caution can be reasonable. If there is time, offer the reply (you can avoid the dog; nobody can avoid death) and ask whether it works. Don't resolve it. The point today is that mapping shows you exactly where to push.
 
 ---
 
-## How it ended
+## How it ended, and why
 
 <img class="sticker" src="deck-images/u01/hemlock-cup.png" alt="A clay cup">
 
-The jury found him guilty by a narrow margin.
+The jury found him guilty by a narrow margin. Asked to propose his own penalty, he suggested free meals for life. They voted for death, by a wider margin.
 
-Asked to propose his own penalty, he suggested free meals for life at public expense.
+The jury had grown up on the **sophists**: teachers who trained rich young men to **win**. To sound confident. To move a crowd.
 
-They voted for death, by a wider margin.
+Socrates asked a different question: not "Did it work?" but "**Is it a good reason?**"
 
-Q: He had good arguments and lost. What does that tell you about the difference between a good argument and a persuasive one?
-
-Reading:
-Socrates was convicted. Athenian law then let each side propose a penalty. His accusers proposed death. Socrates proposed that the city reward him with free meals for life. More jurors voted for death than had voted him guilty. He drank the poison a month later.
-
-Note: Take a few answers and don't settle it; the next two slides are the answer. The picture on the charges slide shows jurors' ballots: a solid axle for acquittal, a hollow one for conviction, held so nobody could see which you dropped.
-
----
-
-## Why he lost: what Athens was used to
-
-<img class="sticker" src="deck-images/u01/scroll-coins.png" alt="A scroll beside a pile of coins">
-
-The jury had grown up on the **sophists**: travelling teachers who taught rich young men to **win**.
-
-- How to sound confident.
-- How to make the weaker case look stronger.
-- How to move a crowd.
-
-Socrates' question was different: not "Did it work?" but "**Is it a good reason?**"
-
-Q: Where do you see people today being trained to win rather than to be right?
+Q: He had good arguments and lost. Where do you see people today being trained to win rather than to be right?
 
 Reading:
-Why would a jury condemn a man whose reasoning they could not fault? Part of the answer is what they were used to hearing. Athens was a democracy in which a good speech could win you a lawsuit or an election, so teachers of public speaking did well. These teachers were called sophists, and they taught how to win. A jury raised on such speeches got, from Socrates, no flattery, no tears and no weeping children. Socrates asked a different question about any speech: leaving aside whether it worked, were the reasons in it any good?
+Socrates was convicted. Athenian law then let each side propose a penalty. His accusers proposed death; Socrates proposed that the city reward him with free meals for life. More jurors voted for death than had voted him guilty, and he drank the poison a month later. Why would a jury condemn a man whose reasoning they could not fault? Part of the answer is what they were used to hearing. Athens was a democracy in which a good speech could win you a lawsuit or an election, so teachers of public speaking, called sophists, did well. A jury raised on such speeches got, from Socrates, no flattery, no tears and no weeping children.
 
-Note: Debate clubs, advertising, courtroom drama, social media. Be fair to the sophists: persuasion is a real skill and democracy needs it. The distinction we want is between what persuades and what supports.
+Note: Debate clubs, advertising, courtroom drama, social media. Be fair to the sophists: persuasion is a real skill and democracy needs it. The next slide puts the distinction in a table. Jurors voted with bronze ballots, a solid axle for acquittal and a hollow one for conviction, held so nobody could see which you dropped.
 
 ---
 
@@ -604,23 +545,6 @@ Reading:
 Here is someone on the other side. Map this passage yourself; there is no model answer on the slides. Then compare it with the first argument. Does this speaker deny anything the first speaker said, or give new reasons pointing the other way?
 
 Note: They are giving separate reasons for the opposite conclusion; none of the first argument's premises is denied. This distinction comes back in unit 3. Let students map it themselves; no model map on the slides for this one.
-
----
-
-## Your turn: a second argument about death
-
-A century after Socrates, another Greek philosopher argued for the same conclusion in a different way:
-
-> Death, therefore, the most awful of evils, is nothing to us, seeing that, when we are, death is not come, and, when death is come, we are not.
-
-<p class="credit">Epicurus, <em>Letter to Menoeceus</em>, translated by R. D. Hicks (1925)</p>
-
-Q: Put this in standard form. Then map it. Do the two reasons work alone or as a pair?
-
-Reading:
-Use both sets of steps. The signal words help: "therefore" marks the conclusion and "seeing that" marks the reasons. In plain words, the conclusion is that death is nothing to us. The reasons are that while we exist, death is not here, and once death is here, we no longer exist. Apply the cover test. Either reason alone leaves a gap, so they work as a pair and share one arrow. Then compare with Socrates: the same conclusion reached from different premises.
-
-Note: Five minutes, individually then in pairs. Standard form: (1) While we exist, death is not present. (2) When death is present, we do not exist. So, (3) death is nothing to us. Linked premises. Ask which of the two arguments, Socrates' or Epicurus', they find stronger, and why.
 
 ---
 
@@ -784,10 +708,12 @@ Q: Put it in standard form: "Why wouldn't you wear a helmet? It takes two second
 
 Q: How many arrows? "Adopt, don't shop. Shelters are full, and adopting costs less."
 
+Q: Stretch: put this in standard form and map it. "Death … is nothing to us, seeing that, when we are, death is not come, and, when death is come, we are not." (Epicurus, about a century after Socrates)
+
 Q: A politician's speech gets a standing ovation. What does that tell you about the quality of the arguments in it?
 
 Reading:
-One question for each outcome. Answers: (1) Not an argument: two reports, and neither is offered as a reason for the other. (2) "We should clear out the cupboard." It sits in the middle. (3) Premises: putting on a helmet takes two seconds; a helmet could save your life. Conclusion: you should wear a helmet. The question became a statement and "it" became "a helmet". (4) Two arrows: each reason passes the cover test. (5) Nothing. Applause measures persuasion.
+One question for each outcome, and one stretch. Answers: (1) Not an argument: two reports, and neither is offered as a reason for the other. (2) "We should clear out the cupboard." It sits in the middle. (3) Premises: putting on a helmet takes two seconds; a helmet could save your life. Conclusion: you should wear a helmet. The question became a statement and "it" became "a helmet". (4) Two arrows: each reason passes the cover test. (5) Premises: while we exist, death is not present; when death is present, we do not exist. Conclusion: death is nothing to us. "Seeing that" marks the reasons. Either reason alone leaves a gap, so they share one arrow. Compare Socrates: the same conclusion from different premises. (6) Nothing. Applause measures persuasion.
 
 Note: Five minutes at the end of class, or leave entirely for the reading. The answers are in the students' reading text, so in class ask for the reasoning.
 

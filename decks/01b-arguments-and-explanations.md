@@ -5,7 +5,7 @@ Unit 1: Arguments and explanations
 Reading:
 Last time we learned to spot an argument: reasons offered for a conclusion. Today's lecture is about the thing most often mistaken for an argument, the explanation. The two use the same words and do different jobs.
 
-Note: This deck doubles as the textbook chapter, so it is longer than you will show: slides marked "Reference" in their notes can be skipped in class and left for the reading. 75 minutes. Opener 8 · Vienna 14 · The pattern 15 · Arguing for an explanation 12 · Your turn 14 · Counterfeits 9 · Return 3.
+Note: This deck doubles as the textbook chapter, so it is longer than you will show: slides marked "Reference" in their notes can be skipped in class and left for the reading. 75 minutes. Opener 8 · Vienna 11 · The pattern 18 · Arguing for an explanation 10 · Your turn 13 · Counterfeits 8 · Review 7.
 
 ---
 
@@ -63,26 +63,11 @@ Note: Take a few answers. You want someone to say "it tells you why" or "how it 
 
 ---
 
-## Vienna, 1847
+## Vienna, 1847: two clinics
 
-![Portrait of Ignaz Semmelweis in 1860](https://commons.wikimedia.org/wiki/Special:FilePath/Ignaz_Semmelweis_1860.jpg?width=800)
+<img class="sticker" src="deck-images/u01/semmelweis.png" alt="Cartoon of Ignaz Semmelweis">
 
-<p class="credit">Ignaz Semmelweis in 1860. Public domain, via Wikimedia Commons.</p>
-
-Ignaz Semmelweis is 28, a junior doctor in the largest maternity hospital in the world.
-
-Women are begging not to be admitted to his ward.
-
-Reading:
-Our story today is about a young Hungarian doctor, Ignaz Semmelweis, who worked at the Vienna General Hospital. The hospital offered free care to poor women giving birth, and in exchange the women were used to train doctors and midwives. It should have been the safest place in the city to have a baby.
-
-Note: Set the scene quickly. Germ theory does not exist yet. Doctors do not wash their hands between patients, and a stained coat is a sign of experience.
-
----
-
-## Two clinics, one hospital
-
-The hospital had two maternity clinics, side by side. Women were sent to one or the other depending on the day of the week.
+Ignaz Semmelweis is 28, a junior doctor in the largest maternity hospital in the world. It has two clinics, side by side. Women are begging not to be sent to his.
 
 | In 1846 | First Clinic | Second Clinic |
 |---|---|---|
@@ -92,9 +77,9 @@ The hospital had two maternity clinics, side by side. Women were sent to one or 
 Q: You are Semmelweis. What is the first question you want answered?
 
 Reading:
-The two clinics took turns admitting patients, so the women in each were much the same. Yet a woman sent to the First Clinic was about four times as likely to die of "childbed fever", an infection that set in a day or two after the birth. Women in Vienna knew this. Some gave birth in the street on the way in, to avoid the First Clinic.
+Our story today is about a young Hungarian doctor at the Vienna General Hospital, which offered free care to poor women giving birth and used them to train doctors and midwives. The two clinics took turns admitting patients, so the women in each were much the same. Yet a woman sent to the First Clinic was about four times as likely to die of "childbed fever", an infection that set in a day or two after the birth. Women in Vienna knew this. Some gave birth in the street on the way in, to avoid the First Clinic.
 
-Note: Figures are from Semmelweis's own tables as reported by Hempel, Philosophy of Natural Science, ch. 2 (11.4% and 2.7% for 1846); check before quoting. Students will say "why is the first one worse?" That is the question; get them to notice it is a why-question.
+Note: Germ theory does not exist yet; doctors do not wash their hands between patients. Figures are from Semmelweis's own tables as reported by Hempel, Philosophy of Natural Science, ch. 2 (11.4% and 2.7% for 1846); check before quoting. Students will say "why is the first one worse?" Get them to notice it is a why-question.
 
 ---
 
@@ -120,43 +105,23 @@ Note: Point at the "WHY" on the board. Stress that an explanation starts from so
 
 <img class="sticker" src="deck-images/u01/handbell.png" alt="A handbell">
 
-Doctors in 1847 had several:
-
-- **Bad air.** An unhealthy "atmosphere" hangs over the city.
-- **Overcrowding.** Too many women in each ward.
-- **Fear.** A priest with a bell walks through the First Clinic to reach the dying. The sight terrifies the patients.
-- **Rough handling.** Medical students examine women less gently than midwives do.
-
-Q: Pick one of these. If it were the right explanation, what else would you expect to be true?
-
-Reading:
-Notice that every one of these was a sensible suggestion for its time, and that they can't all be right. An explanation is itself a claim, and it can be true or false. The useful question to ask of each one is: if this really were the reason, what else would we expect to see?
-
-Note: This question is the heart of hypothesis testing (unit 10) in plain words. Let them work one through aloud: if it were the air, both clinics would suffer, since they share it.
-
----
-
-## Checking them
-
 | Explanation | If it were right… | What he found |
 |---|---|---|
-| Bad air | both clinics would suffer | they share the same air |
-| Overcrowding | the fuller clinic would be worse | the Second Clinic was more crowded |
-| Fear of the priest | rerouting the priest would help | he rerouted the priest; no change |
-| Rough handling | gentler exams would help | exams were reduced; no change |
+| **Bad air** over the city | both clinics would suffer | they share the same air |
+| **Overcrowding** | the fuller clinic would be worse | the Second Clinic was more crowded |
+| **Fear** of the priest and his bell, walking through to the dying | rerouting the priest would help | he rerouted the priest; no change |
+| **Rough handling** by students | gentler exams would help | exams were reduced; no change |
 
-Each explanation failed its check.
+Q: Cover the last two columns. For one explanation, say what else you would expect to be true if it were right.
 
 Reading:
-Semmelweis went through the suggestions one at a time. The air could not be the answer, because both clinics breathed it. Crowding could not be the answer, because the safer clinic was the more crowded one. He even persuaded the priest to take a different route and to stop ringing the bell. The deaths went on as before.
+Every one of these was a sensible suggestion for its time, and they can't all be right. An explanation is itself a claim, and it can be true or false. The useful question to ask of each one is: if this really were the reason, what else would we expect to see? Semmelweis went through them one at a time. The air could not be the answer, because both clinics breathed it. Crowding could not be the answer, because the safer clinic was the more crowded one. He even persuaded the priest to take a different route and stop ringing the bell. The deaths went on as before.
 
-Note: Don't linger on each row. The pattern is what matters: each explanation predicts something, and the prediction can be checked.
+Note: Show the first column first if you can (or ask before advancing): let them work one through aloud before revealing his checks. This question is the heart of hypothesis testing (unit 10) in plain words. The pattern matters more than the rows: each explanation predicts something, and the prediction can be checked.
 
 ---
 
 ## The clue
-
-<img class="sticker" src="deck-images/u01/semmelweis.png" alt="Cartoon of Ignaz Semmelweis">
 
 In March 1847 his friend and colleague, Jakob Kolletschka, was cut on the finger by a student's knife during an autopsy.
 
@@ -621,33 +586,22 @@ Note: Molière was mocking the doctors of his day. Modern versions: "she's shy b
 
 ## Counterfeit 3: explaining a belief away
 
+<img class="sticker" src="deck-images/u01/freud.png" alt="Cartoon of Sigmund Freud">
+
 "You only believe in God because you were raised that way."
 
 "You only support that tax because you'd never have to pay it."
 
 These explain **why someone holds** a belief. They say nothing about **whether it is true**.
 
-Reading:
-This is the most tempting of the three, and you will meet it every day. Explaining how a person came to believe something is different from showing that the belief is false. People come to true beliefs for bad reasons all the time. If you want to show a claim is wrong, you have to deal with the claim and the reasons for it.
+In 1927 Sigmund Freud explained religious belief as a wish for a protecting father. He added that this does **not** show the belief is false.
 
-Note: Philosophers call this the genetic fallacy. Don't require the name. It returns in unit 7 alongside ad hominem.
-
----
-
-## Freud's own caution
-
-<img class="sticker" src="deck-images/u01/freud.png" alt="Cartoon of Sigmund Freud">
-
-In 1927 Sigmund Freud explained religious belief as wish-fulfilment: we long for a protecting father, so we believe in one.
-
-He added that this does **not** show the belief is false. A girl may wish for a prince to come, he said, and now and then one does.
-
-Q: If explaining a belief doesn't show it is false, is the explanation any use at all in a debate? What could it do?
+Q: If explaining a belief doesn't show it is false, is the explanation any use at all in a debate?
 
 Reading:
-Freud thought religious beliefs came from our deepest wishes. He was careful to say that a belief produced by a wish might still be true. What an explanation like his can do is raise a question: if you would believe this whether or not it were true, what other reasons do you have? The reasons still have to be examined.
+This is the most tempting of the three, and you will meet it every day. Explaining how a person came to believe something is different from showing that the belief is false. People come to true beliefs for bad reasons all the time. Freud, who thought religious beliefs came from our deepest wishes, was careful to say so: a girl may wish for a prince to come, he wrote, and now and then one does. What an explanation like his can do is raise a question: if you would believe this whether or not it were true, what other reasons do you have? Those reasons still have to be examined.
 
-Note: The Future of an Illusion, ch. 6; check the passage before quoting. A good answer: it shifts the burden. It doesn't refute; it asks for independent reasons.
+Note: Philosophers call this the genetic fallacy; don't require the name. It returns in unit 7 alongside ad hominem. Freud: The Future of an Illusion, ch. 6; check the passage before quoting. A good answer to the question: it shifts the burden. It doesn't refute; it asks for independent reasons.
 
 ---
 
