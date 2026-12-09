@@ -647,7 +647,7 @@ The numbers (3, 6, 0.5, and the quiz 0.1 and 0.6) are in `src/storage/score.ts`
 
 With `generous`, a student who finishes every step without showing a map can't
 score below the share of mapping steps plus 0.6 × the share of quiz steps:
-84% for Activity 1 (6 mapping, 4 quiz steps) and 80% for Activity 2 (5 and 5).
+84% for Activity 1 (6 mapping, 4 quiz steps) and 82% for Activity 2 (12 and 10).
 Showing every map as well, the floor is 54% and 55%.
 
 Students see these rules in **How this is graded**, under the step's controls

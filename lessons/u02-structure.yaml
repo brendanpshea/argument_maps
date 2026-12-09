@@ -1,451 +1,1023 @@
 id: u02-structure
 title: "Activity 2: Structure"
 description: >-
-  Sort short arguments by how their reasons work; map a chain from a Sherlock
-  Holmes story, then Holmes's own argument with its unstated premise; and map
-  a letter about school start times on your own. Goes with lectures 2A and 2B.
-  About 30 minutes.
+  Match the key words; sort short arguments by how their reasons work; build a
+  guided map with a shared arrow and an intermediate conclusion; map four
+  arguments that get harder each time; fill the gaps in three more with
+  unstated premises from a claim bank; then map a longer speech on your own.
+  Goes with lectures 2A and 2B. About an hour and a half.
 
 parts:
+  # ------------------------------------------------------------------
+  # 1. Vocabulary
+  # ------------------------------------------------------------------
+  - title: Key words
+    steps:
+      - task: quiz
+        title: Match the words
+        instructions: >-
+          These are the key words from lectures 2A and 2B. Match each one to
+          its meaning. Two of the meanings are not used.
+        questions:
+          - match:
+              prompt: Match each term to its meaning.
+              pairs:
+                - term: Cover test
+                  meaning: Hide the other premises and ask whether this one is still any reason for the conclusion.
+                  hint: Which meaning describes something you do to a premise, one at a time?
+                - term: Premises that work separately
+                  meaning: Premises that each give some reason on their own. Each gets its own arrow.
+                  hint: Does each premise count on its own here, or only with the others?
+                - term: Premises that work together
+                  meaning: Premises that are no reason without each other. They share one arrow.
+                  hint: Does each premise count on its own here, or only with the others?
+                - term: Intermediate conclusion
+                  meaning: A claim that is argued for and then used as a premise for another claim.
+                  hint: Is it only supported, or does it also support something else?
+                - term: Chain of reasoning
+                  meaning: An argument in steps, where each step's conclusion is a premise of the next.
+                  hint: Is this one claim, or a whole argument?
+                - term: Gap
+                  meaning: What is missing when the stated premises, even if true, don't reach the conclusion.
+                  hint: Is it a claim you add, or the space a claim has to fill?
+                - term: Unstated premise
+                  meaning: A premise an argument needs but does not say.
+                  hint: Is it a claim you add, or the space a claim has to fill?
+                - term: Straw man
+                  meaning: Pinning on a speaker a claim they would reject, so that it is easier to attack.
+                  hint: Which meaning is about treating a speaker unfairly?
+              extra:
+                - "The claim the whole argument is for: it is supported, and it supports nothing."
+                - A premise offered with no reason given for it.
+              hint: Go back to the key-terms slides at the end of lectures 2A and 2B.
+              explain: >-
+                The two meanings left over are the main conclusion and a basic
+                premise. You will use both words below as well.
+
+      - task: quiz
+        title: Arrows and conclusions
+        instructions: >-
+          Three questions about the words from lecture 2A. Each statement may
+          be true or false. Choose every true one.
+        questions:
+          - prompt: Which of the following are true about the cover test?
+            select: all
+            options:
+              - text: You hide the other premises and ask whether this one is still any reason for the conclusion.
+                correct: true
+              - text: A weak reason that still counts on its own gets its own arrow.
+                correct: true
+              - text: You do the test on every premise, one at a time.
+                correct: true
+              - text: It asks whether a premise is strong enough to prove the conclusion alone.
+                why: >-
+                  In lecture 2A, "the horse is fast" was only a weak reason to
+                  think it may win. Did it still get its own arrow?
+              - text: It tells you whether a premise is true.
+                why: Does hiding the other premises tell you anything about whether this one is true?
+            hint: The test is about what each premise does, not whether it is true or how strong it is.
+            explain: >-
+              The cover test asks whether a premise is any reason at all on its
+              own. Two weak reasons that each count still get an arrow each.
+
+          - prompt: Which of the following are true about shared arrows?
+            select: all
+            options:
+              - text: Premises that share an arrow are no reason for the conclusion without each other.
+                correct: true
+              - text: If one premise on a shared arrow turns out false, the whole arrow fails.
+                correct: true
+              - text: A general rule and a case that falls under it usually share an arrow.
+                correct: true
+              - text: Premises joined by the word "and" always share an arrow.
+                why: >-
+                  "It pays more, and her sister lives there." Cover either half.
+                  Is the other still a reason to take the job?
+              - text: A shared arrow is stronger than two separate arrows, so it is the better choice when you are unsure.
+                why: >-
+                  If one premise fails, which loses more: a shared arrow or two
+                  separate ones? And which reading does charity pick when the
+                  text could go either way?
+            hint: Think about what happens to a shared arrow when one of its premises is false.
+            explain: >-
+              A shared arrow stands or falls as a whole. That is why, when the
+              text could go either way, charity picks separate arrows: the
+              argument then survives losing one reason.
+
+          - prompt: Which of the following are true about intermediate conclusions?
+            select: all
+            options:
+              - text: An intermediate conclusion is argued for, and then used as a reason for something else.
+                correct: true
+              - text: On a map it has an arrow coming in and an arrow going out.
+                correct: true
+              - text: A "so" in the middle of a passage often marks one.
+                correct: true
+              - text: It is the claim the whole argument is for.
+                why: That is the main conclusion. Does the main conclusion support anything?
+              - text: If it turns out false, the main conclusion keeps all its support.
+                why: What happens to the steps above a broken link in a chain?
+            hint: Ask two questions of the claim. Is it supported? Does it support something?
+            explain: >-
+              A chain is only as strong as its links. If an intermediate
+              conclusion fails, everything above it loses that support.
+
+  # ------------------------------------------------------------------
+  # 2. Warm-up
   # ------------------------------------------------------------------
   - title: Warm-up
     steps:
       - task: quiz
         title: How do the reasons work?
         instructions: >-
-          Some reasons work separately: each one would still be a reason if
-          the others were covered up. Some work together: each needs the
-          others. And in a chain, a conclusion becomes a reason for a further
-          conclusion. Sort these seven.
+          Some reasons work separately: each would still be a reason if the
+          others were covered up. Some work together: each needs the others.
+          In a chain, a conclusion becomes a reason for a further conclusion.
+          Use the cover test on each of these eight.
         questions:
           - classify:
               prompt: Separate reasons, reasons that work together, or a chain?
               categories: [Separate reasons, Reasons that work together, A chain]
               items:
-                - text: Watson should take his umbrella. Black clouds are coming in over the river, and Mrs Hudson says the barometer is falling fast.
+                - text: Edith should take the flat on Mill Lane. It is ten minutes from her work, and the rent is the lowest she has seen.
                   answer: Separate reasons
-                  hint: Cover the clouds with your thumb. Does what the barometer is doing still tell Watson anything about the umbrella?
-                  explain: The clouds alone would be a reason to take it, and so would the barometer alone. Two separate reasons, two arrows.
-                - text: Everyone who was at the inn on Tuesday night is a suspect. Irene Adler was at the inn on Tuesday night. So Irene Adler is a suspect.
+                  hint: Suppose the flat were far from her work. Would the low rent still count for something?
+                  explain: Being close to work is a reason on its own, and so is the low rent. Two arrows.
+                - text: Every member who has paid this year can vote at the meeting. Silas paid in January. So Silas can vote.
                   answer: Reasons that work together
-                  hint: Cover the first sentence. Does the fact that she was at the inn still tell you anything about whether she is a suspect?
-                  explain: The rule says nothing about Irene Adler, and her being at the inn means nothing without the rule. They share one arrow.
-                - text: Lestrade says the ink on the letter is still wet, so it was written in the last few minutes. So the writer must still be somewhere in the building.
+                  hint: Cover the first sentence. Does paying in January, by itself, tell you whether Silas can vote?
+                  explain: A rule plus a case that falls under it. Neither says anything about Silas voting without the other.
+                - text: The bakery's lights were off at nine, so it must have closed early. So we'll have to buy bread at the supermarket.
                   answer: A chain
-                  hint: Look at the middle claim, about when the letter was written. Is it only a reason, or is it also argued for?
-                  explain: '"Written in the last few minutes" is concluded from the wet ink, and then used as the reason for the last claim. That makes it an intermediate conclusion.'
-                - text: Only someone left-handed could have struck the blow. Colonel Ross is right-handed. So Colonel Ross did not strike it.
+                  hint: Count the "so"s. What does the middle claim do for the last one?
+                  explain: '"It closed early" is drawn from the lights and then used as the reason for going to the supermarket. It is an intermediate conclusion.'
+                - text: Either the battery is flat or the car is out of fuel. The tank is half full. So the battery is flat.
                   answer: Reasons that work together
-                  hint: Cover the first sentence. Does being right-handed, by itself, show that Colonel Ross is innocent?
-                  explain: Neither premise says anything about the blow and the Colonel at once. Only together do they reach the conclusion.
-                - text: Violet Hunter should take the post in London. It pays twice what she earns now, and her brother lives five minutes from the house.
+                  hint: Cover the sentence about the tank. Does "battery or fuel" still point at the battery?
+                  explain: An either-or plus a fact that rules one option out. Only together do they settle it.
+                - text: Roger should take his bike in for a service. The brakes squeal, and the chain keeps slipping off.
                   answer: Separate reasons
-                  hint: Suppose the pay were no better. Would living near her brother still count for something?
-                  explain: Better pay is a reason on its own, and so is being near her brother. Each gets its own arrow.
-                - text: The rubber in the seal stays squashed for several seconds when it is freezing. So in freezing weather the seal cannot close the gap in time. So the rocket should not be launched on a freezing morning.
-                  answer: A chain
-                  hint: Count the "so"s. What does the second sentence do for the third?
-                  explain: The second sentence is concluded from the first and is then the reason for the third. Each step rests on the one before.
-                - text: The thief came in either through the door or through the window. The door was bolted on the inside all night. So the thief came in through the window.
+                  hint: Suppose the chain were fine. Would squealing brakes still be a reason for a service?
+                  explain: Each fault is a reason on its own to get the bike serviced. Each gets its own arrow.
+                - text: Gwyneth's train leaves at 7:10, and the walk to the station takes her forty minutes. So she must leave home by 6:30.
                   answer: Reasons that work together
-                  hint: Cover the sentence about the bolt. Does "the door or the window" still point to the window?
-                  explain: '"Door or window" leaves both open, and "the door was bolted" says nothing about the window. Together they settle it.'
-
-      - task: quiz
-        title: The words for structure
-        instructions: Four quick questions on the ideas from lectures 2A and 2B.
-        questions:
-          - prompt: >-
-              Mary Morstan gives two reasons for her conclusion. You cover the
-              first one, and the second is still a reason for the conclusion.
-              Covered the other way round, the same thing happens. What does
-              the cover test tell you to draw?
-            options:
-              - text: An arrow for each reason.
-                correct: true
-              - text: One arrow shared by both reasons.
-                why: Reasons share an arrow when each one needs the other. Did either need the other here?
-              - text: An arrow from the first reason to the second.
-                why: That would make the first a reason for the second. Does the test say anything about that?
-              - text: No arrows until the unstated premise is found.
-                why: The cover test is about the reasons that are stated. What did covering each one show?
-            explain: Each reason still counts with the other covered, so each works separately and gets its own arrow.
-
-          - prompt: >-
-              Mrs Hudson says: "The milk has gone sour overnight, so the
-              larder is too warm. So we should keep the butter in the
-              cellar." What is "the larder is too warm"?
-            options:
-              - text: An intermediate conclusion.
-                correct: true
-              - text: The main conclusion.
-                why: Is Mrs Hudson stopping there, or using it to argue for something else?
-              - text: A reason that works separately from the sour milk.
-                why: Where does she get the idea that the larder is too warm?
-              - text: An unstated premise.
-                why: Is it stated? Look at the passage again.
-            explain: It is concluded from the sour milk, and then it is the reason for keeping the butter in the cellar. It sits in the middle of a chain.
-
-          - prompt: >-
-              An argument has a gap, and you want to supply the premise the
-              speaker left unstated. Which claim should you choose?
-            options:
-              - text: The smallest claim that closes the gap and that the speaker would accept.
-                correct: true
-              - text: The strongest claim you can think of, so that the conclusion is certain.
-                why: Would the speaker sign up to a claim stronger than the argument needs?
-              - text: A claim you believe yourself, whether or not it closes the gap.
-                why: Whose argument are you mapping?
-              - text: A claim that is easy to show false, so the argument is easy to criticise.
-                why: Is that the argument the speaker actually gave?
-            explain: >-
-              The aim is the speaker's argument, made complete. A premise that
-              is too strong, or one the speaker would reject, sets up an
-              argument nobody gave.
-
-          - prompt: Once you have supplied an unstated premise, where does it go on a map?
-            options:
-              - text: It shares an arrow with the stated premise or premises it completes.
-                correct: true
-              - text: It gets its own arrow to the conclusion.
-                why: Use the cover test. Without the stated premise, does the unstated one reach the conclusion?
-              - text: It has an arrow pointing to the stated premise.
-                why: Is it a reason to believe the stated premise, or does it work alongside it?
-              - text: It stays off the map, because the speaker never said it.
-                why: Does the argument work without it?
-            explain: >-
-              An unstated premise fills a gap between what was said and the
-              conclusion. It works together with the stated premise, so they
-              share one arrow.
+                  hint: Cover the time of the train. Does the length of the walk, by itself, tell you when she must leave?
+                  explain: The train time and the walk only fix a time to leave when you put them together. One shared arrow.
+                - text: The library now closes at six, so students have nowhere quiet to work in the evening. So the college should open a study room at night.
+                  answer: A chain
+                  hint: Look at the middle claim, about having nowhere quiet to work. Is it only a reason, or is it also argued for?
+                  explain: The early closing is the reason for "nowhere quiet to work", and that is the reason for the study room. Two steps.
+                - text: The town should keep the swimming pool open. Hundreds of children learn to swim there each year, and it is the only place nearby where older people can exercise safely.
+                  answer: Separate reasons
+                  hint: Cover the swimming lessons. Is the pool being a safe place for older people to exercise still a reason to keep it?
+                  explain: Each group the pool serves is a reason on its own. Losing one reason would not take the other with it.
 
   # ------------------------------------------------------------------
-  - title: The curry and the opium
+  # 3. Guided map
+  # ------------------------------------------------------------------
+  - title: "Guided map: a kettle that overheats"
     claimMode: marked
     rewording: none
     steps:
-      - task: conclusion
-        title: Find the main conclusion
+      - title: Build a map with a shared arrow and a chain
         instructions: >-
-          In the Sherlock Holmes story "Silver Blaze", a valuable racehorse is
-          led out of its stable in the night. The stable lad who was guarding
-          it had been drugged: someone put powdered opium into his supper of
-          curried mutton. Inspector Gregory of the local police has arrested
-          Fitzroy Simpson, a stranger who came to the stable that evening.
-          Here is how Holmes might answer the inspector. Which claim is Holmes
-          trying to get him to accept? Click it.
+          Sally is in charge of product safety at a company that makes kitchen
+          appliances. She emails the board about the company's new cordless
+          kettle. Follow the steps in the box. Each one ticks itself off when
+          you have done it.
         passage: |
-          {{m0|You have arrested Fitzroy Simpson because he came to the stable that evening.}}
-          But {{m5|whoever drugged the lad's supper was someone in the household, not a visitor like Simpson.}}
-          {{m1|Powdered opium has a strong taste.}}
-          {{m2|Curried mutton is about the only supper that would hide it.}}
-          So {{m3|whoever drugged the lad must have known that curry was on the menu that night.}}
-          {{m4|Nobody outside the household could have known what was being cooked.}}
-          And besides, {{m6|Edith Baxter, the maid who carried the dish to the stable, says the stranger never touched it.}}
-        conclusionHints:
-          m0: Is Holmes trying to convince the inspector of that? The inspector knows what he did. What is Holmes saying back to him?
-
-      - title: Map the argument
-        instructions: >-
-          Add the claims that belong in Holmes's argument and draw the
-          arrows. Use the cover test on every group of reasons. Watch for a
-          claim that is argued for and then used as a reason in its turn.
+          {{k0|Our new cordless kettle went on sale in March.}}
+          {{kc|We should recall it now.}}
+          {{k1|Our lab has found that when the kettle goes back on its base still wet underneath, the base can overheat and start to smoke.}}
+          {{k2|People put kettles back wet every day.}}
+          So {{k3|this fault will turn up in ordinary kitchens, not just in our lab.}}
+          And {{k4|the lid can spring open while you pour and scald your hand.}}
+        coach:
+          - say: >-
+              Start with the conclusion: what Sally wants the board to do. It
+              is **we should recall it now**. Put it on the map.
+            until: { claim: kc }
+          - say: Mark it as the main conclusion.
+            until: { conclusion: kc }
+          - say: >-
+              Sally's first reason starts from two facts. Add both: **our lab
+              has found** that a wet base can overheat, and **people put
+              kettles back wet every day**.
+            until: [{ claim: k1 }, { claim: k2 }]
+          - say: >-
+              Now add what she draws from those two facts, the claim after
+              "So": **this fault will turn up in ordinary kitchens**.
+            until: { claim: k3 }
+          - say: >-
+              Use the cover test on the two facts. Cover the lab finding: does
+              "people put kettles back wet" show anything about the fault on
+              its own? No. Cover the other: does the lab finding alone show
+              that the fault will happen in kitchens? No. They work together,
+              so they share **one** arrow to the claim after "So".
+            until: { relation: { type: support, from: [k1, k2], to: k3 } }
+          - say: >-
+              The claim after "So" has an arrow coming in. It is also a reason
+              for recalling the kettle, so it needs an arrow going out to the
+              main conclusion. That makes it an **intermediate conclusion**.
+              Connect it.
+            until: { relation: { type: support, from: [k3], to: kc } }
+          - say: >-
+              Sally has one more reason: **the lid can spring open**. Cover
+              everything about the wet base. Is the lid still a reason to
+              recall the kettle? Yes, so it gets its **own** arrow. Add it and
+              connect it.
+            until: { relation: { type: support, from: [k4], to: kc } }
+            how: Add it from the passage, then connect it to the main conclusion the same way as before.
+          - say: >-
+              The first sentence is background, so leave it off. Your map now
+              has a shared arrow, a chain and a separate reason. Check it.
+            until: checked
         answer:
-          conclusion: m5
+          conclusion: kc
           relations:
-            - { type: support, from: [m1, m2], to: m3 }
-            - { type: support, from: [m3, m4], to: m5 }
-            - { type: support, from: [m6], to: m5 }
+            - { type: support, from: [k1, k2], to: k3 }
+            - { type: support, from: [k3], to: kc }
+            - { type: support, from: [k4], to: kc }
         mistakes:
-          - relation: { type: support, from: [m0], to: m5 }
-            message: >-
-              Is the arrest a reason to think the poisoner was in the
-              household? Or is it what Holmes is answering?
-          - relation: { type: objection, from: [m0], to: m5 }
-            message: >-
-              Holmes mentions the arrest to set up his reply. Does the arrest
-              itself give any reason against his conclusion, or only tell you
-              what the inspector did?
-          - relation: { type: support, from: [m1], to: m3 }
-            message: >-
-              Cover the claim about curried mutton. Does the taste of opium,
-              by itself, tell you anything about what the poisoner knew of
-              the menu?
-          - relation: { type: support, from: [m2], to: m3 }
-            message: >-
-              Cover the claim about the taste of opium. Does the curry, by
-              itself, tell you anything about what the poisoner knew?
-          - relation: { type: support, from: [m3], to: m5 }
-            message: >-
-              Cover the claim about who could know what was being cooked.
-              Does knowing the menu, by itself, place the poisoner inside the
-              household?
-          - relation: { type: support, from: [m4], to: m5 }
-            message: >-
-              Cover the claim about what the poisoner knew. Does the fact
-              that outsiders could not know the menu, by itself, tell you
-              anything about who the poisoner was?
-          - relation: { type: support, from: [m1, m2], to: m5 }
-            message: >-
-              Do the taste of opium and the curry point straight at the
-              household? Or does Holmes first draw something else from them?
-              Look for the word "So".
-          - relation: { type: support, from: [m1, m2, m3, m4], to: m5 }
-            message: >-
-              One of these claims begins with "So". What does that tell you
-              about where its own reasons should point?
-          - relation: { type: support, from: [m3, m4, m6], to: m5 }
-            message: >-
-              Cover the two claims about the menu. Does what the maid says
-              still count against Simpson? If so, it needs its own arrow.
-          - relation: { type: support, from: [m6], to: m3 }
-            message: >-
-              Does the maid's report tell you what the poisoner knew about
-              the menu, or bear on who the poisoner was?
+          - relation: { type: support, from: [k1], to: k3 }
+            message: Cover the claim about people at home. Does the lab finding, by itself, show the fault will happen in kitchens?
+          - relation: { type: support, from: [k2], to: k3 }
+            message: Cover the lab finding. Do wet kettles, by themselves, show that anything will go wrong?
+          - relation: { type: support, from: [k1, k2], to: kc }
+            message: Sally draws something from these two facts before she reaches the recall. Look for the word "So".
+          - relation: { type: support, from: [k3, k4], to: kc }
+            message: Cover the claim about the lid. Is the fault in ordinary kitchens still a reason to recall the kettle? If so, each needs its own arrow.
+          - relation: { type: support, from: [k4], to: k3 }
+            message: Is the lid a reason to think the wet-base fault will happen in kitchens? Or is it a different reason for the recall?
+          - relation: { type: support, from: [k0], to: kc }
+            message: Is the date the kettle went on sale a reason to recall it, or background?
 
       - task: quiz
         title: Look at your map
-        instructions: Two questions about the argument you have just mapped.
+        instructions: Two questions about the map you have just built.
         questions:
           - prompt: >-
-              Holmes goes from the taste of opium and the curry to "whoever
-              drugged the lad must have known that curry was on the menu".
-              That step takes something for granted. What?
+              Suppose the lab made a mistake, and a wet base does not overheat
+              after all. What is left of Sally's case?
             options:
-              - text: The poisoner wanted the opium to go unnoticed.
+              - text: The reason about the lid, because it has its own arrow.
                 correct: true
-              - text: Curried mutton was the lad's favourite supper.
-                why: Suppose that is true. Does it show that the poisoner knew about the curry?
-              - text: Every poisoner uses opium.
-                why: Is that needed to get from the taste of opium to what this poisoner knew?
-              - text: The household ate curry every night.
-                why: If it did, would the curry tell you anything special about that night?
+              - text: Nothing. The whole case falls.
+                why: Look at your map. Does the arrow from the lid pass through the lab finding?
+              - text: The claim that the fault will turn up in kitchens, because people really do put kettles back wet.
+                why: Cover the lab finding. Do wet kettles alone still show that a fault will turn up?
+              - text: Everything, because only one premise has gone.
+                why: What happens to a shared arrow when one of its premises fails?
+            hint: Follow the arrows from the lab finding up to the conclusion. Which arrows does it hold up?
             explain: >-
-              A poisoner who did not care whether the drug was tasted would
-              not need to know the menu. Holmes's step only works if the
-              poisoner meant to hide it.
-          - prompt: >-
-              Suppose it turns out that Edith Baxter is not telling the truth.
-              What is left of Holmes's case?
+              The lab finding shares an arrow, so losing it takes the whole
+              arrow, and with it the intermediate conclusion above. The lid
+              has its own arrow and still stands.
+          - prompt: How can you tell that "this fault will turn up in ordinary kitchens" is an intermediate conclusion?
             options:
-              - text: The argument from the curry still stands, because the maid's report has its own arrow.
+              - text: Sally argues for it, and then uses it as a reason for the recall.
                 correct: true
-              - text: Nothing. The whole case falls with her.
-                why: Look at your map. Do the claims about the curry depend on what the maid says?
-              - text: Only the claim that opium has a strong taste.
-                why: Does the maid's report hold up any of the claims about the menu?
-              - text: The case gets stronger.
-                why: Can losing a reason make a case stronger?
-            explain: >-
-              A reason with its own arrow can fall without taking the others
-              with it. That is what separate arrows show.
+              - text: It is the last thing Sally says about the wet base.
+                why: Does the position of a claim tell you what it does?
+              - text: It is the claim Sally most wants the board to accept.
+                why: Which claim is that? Look at what the board is being asked to do.
+              - text: It has no reason given for it.
+                why: Look at the word "So" in front of it. What comes before?
+            hint: Ask two questions. Is it supported? Does it support something?
+            explain: An arrow comes in from the two facts, and an arrow goes out to the recall. That is what an intermediate conclusion looks like on a map.
 
   # ------------------------------------------------------------------
-  - title: The dog in the night-time
+  # 4. Argument maps
+  # ------------------------------------------------------------------
+  - title: "Map 1: free lunches for every child"
     claimMode: marked
-    rewording: none
-    bank:
-      - id: b1
-        text: A dog barks loudly at a stranger who comes into its stable at night.
-      - id: b2
-        text: Every dog barks at every person it sees.
-      - id: b3
-        text: Holmes had been to the stable before.
-      - id: b4
-        text: The horse was worth a great deal of money.
-    steps:
-      - title: Map Holmes's argument
-        instructions: >-
-          Later in the same story, Holmes explains to his friend Dr Watson how
-          the stable dog told him who had come in that night. Two stable lads
-          were asleep in a loft above the horses. Here are Holmes's own words.
-          Map his argument. His evidence only reaches his conclusion with the
-          help of a claim he never states: find it in the claim bank and add
-          it where it belongs. Not every claim in the bank is needed.
-        passage: |
-          … {{d1|a dog was kept in the stables}}, and yet, though {{d2|some one had been in and had fetched out a horse}},
-          {{d3|he had not barked enough to arouse the two lads in the loft}}.
-          Obviously {{d4|the midnight visitor was some one whom the dog knew well}}.
-        answer:
-          conclusion: d4
-          relations:
-            - { type: support, from: [d1, d2, d3, b1], to: d4 }
-        alternatives:
-          - conclusion: d4
-            relations:
-              - { type: support, from: [d2, d3, b1], to: d4 }
-        mistakes:
-          - relation: { type: support, from: [d3], to: d4 }
-            message: >-
-              Cover everything else. Does the dog's silence, by itself, tell
-              you anything about who came in?
-          - relation: { type: support, from: [b1], to: d4 }
-            message: >-
-              Cover Holmes's evidence. Does a general claim about dogs, by
-              itself, tell you who came into this stable?
-          - relation: { type: support, from: [b1], to: d3 }
-            message: >-
-              Is the claim about dogs a reason to think this dog stayed
-              quiet? Or does it work alongside the fact that it did?
-          - relation: { type: support, from: [b2], to: d4 }
-            message: >-
-              If that were true, what would this dog have done when the
-              visitor came in? Look at what Holmes says it did.
-          - relation: { type: support, from: [d1, d2, d3, b2], to: d4 }
-            message: >-
-              If every dog barked at every person, what would this dog have
-              done when the visitor came in? Look at what Holmes says it did.
-          - relation: { type: support, from: [d2, d3, b2], to: d4 }
-            message: >-
-              If every dog barked at every person, what would this dog have
-              done when the visitor came in? Look at what Holmes says it did.
-          - relation: { type: support, from: [b3], to: d4 }
-            message: Does Holmes's own visit tell you anything about the person who came in at midnight?
-          - relation: { type: support, from: [b4], to: d4 }
-            message: Does the horse's value tell you anything about whether the dog knew the visitor?
-
-      - task: quiz
-        title: Judge it at the gap
-        instructions: Two questions about the claim you added.
-        questions:
-          - prompt: >-
-              Which of these, if it were true, would do most damage to
-              Holmes's argument?
-            options:
-              - text: This dog often slept through visitors, whether it knew them or not.
-                correct: true
-              - text: The horse was later found on a farm two miles away.
-                why: Does that touch any claim on your map?
-              - text: Holmes had never met the dog.
-                why: Does Holmes's argument need him to know the dog?
-              - text: The two lads in the loft had worked there for years.
-                why: Which claim on your map would that make less likely?
-            explain: >-
-              It strikes at the claim Holmes left unstated. If this dog does
-              not bark at strangers, its silence tells you nothing about who
-              came in. An argument is often weakest at the premise nobody said
-              out loud.
-          - prompt: >-
-              Why is "Every dog barks at every person it sees" a poor way to
-              fill the gap in Holmes's argument?
-            options:
-              - text: It claims far more than Holmes needs, and if it were true this dog would have barked at the visitor too.
-                correct: true
-              - text: It is too small a claim to close the gap.
-                why: Is it smaller or larger than the claim you used?
-              - text: Holmes says it out loud, so it is not unstated.
-                why: Look at the passage again. Is it there?
-              - text: It does not mention horses.
-                why: Does the claim you used mention horses?
-            explain: >-
-              Supply the smallest claim that closes the gap and that the
-              speaker would accept. Holmes needs dogs to bark at strangers, not
-              at everyone.
-
-  # ------------------------------------------------------------------
-  - title: On your own
-    claimMode: highlight
     rewording: none
     steps:
       - task: conclusion
         title: Find the main conclusion
         instructions: >-
-          This time the claims are not marked. A parent has written to the
-          local paper. Read the letter, then select the words that state its
-          main conclusion and add them as a claim.
+          Violet speaks at a meeting of her town's school board. At the
+          moment, free school lunches go only to families who earn less than
+          a set amount. Which claim is Violet trying to get the board to
+          accept? Click it, then press Check.
         passage: |
-          {{t1|The school board meets next week to set the timetable for next year.}}
-          {{t2|The board should move the first bell at our high school from 7:30 to 8:30.}}
-          {{t3|Most teenagers cannot fall asleep before about eleven at night, however early they go to bed.}}
-          So {{t4|a 7:30 start leaves most of them short of sleep on every school day.}}
-          {{t5|Students who are short of sleep learn less and fall ill more often.}}
-          So {{t6|the early bell is costing our students their learning and their health.}}
-          On top of that, {{t7|some districts that moved to a later start have seen fewer car crashes among teenage drivers.}}
+          Right now, free lunches only go to families under an income line.
+          {{m0|I have two children at Hillside Primary myself.}}
+          {{mc|Every child at our primary schools should get a free lunch, whatever their family earns.}}
+          {{m1|Plenty of families just above the line are struggling too.}}
+          {{m2|Some parents who qualify never fill in the forms.}}
+          And {{m3|when every child eats the same lunch, nobody is the poor kid with the different tray.}}
         conclusionHints:
-          t1: Is the writer arguing that the board meets next week, or telling you when the decision will be made?
+          m0: Does Violet need to convince the board of that? Or is she telling them who she is?
 
-      - title: Map the argument
+      - title: Map Violet's argument
         instructions: >-
-          Select each claim that belongs in the argument, add it to your map,
-          and draw the arrows. Use the cover test, and look out for a chain.
+          Add each claim that is a reason for the conclusion, and draw its
+          arrow. Use the cover test on every reason: cover the others, and
+          ask whether this one still gives the board any reason. One claim is
+          background. Leave it off.
+        strongHint: >-
+          There are three reasons, each about a different problem with the
+          income line. Cover any two of them. Does the third still give the
+          board a reason?
         answer:
-          conclusion: t2
+          conclusion: mc
           relations:
-            - { type: support, from: [t3], to: t4 }
-            - { type: support, from: [t4, t5], to: t6 }
-            - { type: support, from: [t6], to: t2 }
-            - { type: support, from: [t7], to: t2 }
+            - { type: support, from: [m1], to: mc }
+            - { type: support, from: [m2], to: mc }
+            - { type: support, from: [m3], to: mc }
         mistakes:
-          - relation: { type: support, from: [t1], to: t2 }
-            message: Does the date of the board's meeting give any reason to move the bell?
-          - relation: { type: support, from: [t4], to: t6 }
+          - relation: { type: support, from: [m1, m2, m3], to: mc }
             message: >-
-              Cover the claim about what lack of sleep does to students. Does
-              being short of sleep, by itself, show what the bell costs them
-              in learning and health?
-          - relation: { type: support, from: [t5], to: t6 }
+              Cover two of these. Is the one left still some reason for free
+              lunches for every child? Try it for each. A reason that counts
+              alone needs its own arrow.
+          - relation: { type: support, from: [m1, m2], to: mc }
+            message: Cover the claim about forms. Do the struggling families just above the line still give a reason on their own?
+          - relation: { type: support, from: [m1, m3], to: mc }
+            message: Cover the claim about the tray. Do the struggling families just above the line still give a reason on their own?
+          - relation: { type: support, from: [m2, m3], to: mc }
+            message: Cover the claim about the tray. Do the parents who never fill in the forms still give a reason on their own?
+          - relation: { type: support, from: [m0], to: mc }
+            message: Is the fact that Violet has children at the school a reason for the board, or is she telling them who she is?
+          - relation: { type: support, from: [m1], to: m2 }
+            message: Is the claim about families above the line a reason to think some parents skip the forms? Or are they two different problems?
+          - relation: { type: support, from: [m2], to: m3 }
+            message: Are the forms a reason to think about the tray? Or does each point straight at free lunches for all?
+
+  - title: "Map 2: bottles in the hedge"
+    claimMode: marked
+    rewording: none
+    steps:
+      - title: Map Ned's argument
+        instructions: >-
+          Ned runs a village litter-pick. He writes to a regional newspaper
+          about a plan to put a refundable deposit on drinks bottles and cans:
+          you pay a few pence extra and get it back when you return the
+          empty. Find the main conclusion, add the claims that are reasons
+          for it, and draw the arrows. Use the cover test on every reason.
+        passage: |
+          {{b0|Every spring our litter-pick fills twenty sacks, mostly with plastic bottles and cans.}}
+          {{bc|A small refundable deposit on drinks bottles and cans would clear most of them out of our hedges.}}
+          {{b1|A deposit of a few pence makes every empty bottle and can worth money.}}
+          {{b2|People pick up empties that are worth money.}}
+        strongHint: >-
+          Ned gives two reasons, and neither is any reason without the other.
+          One sentence tells you what the problem is but is not a reason for
+          the conclusion.
+        answer:
+          conclusion: bc
+          relations:
+            - { type: support, from: [b1, b2], to: bc }
+        mistakes:
+          - relation: { type: support, from: [b1], to: bc }
             message: >-
-              Cover the claim about a 7:30 start. Does what lack of sleep does
-              to students, by itself, say anything about the early bell?
-          - relation: { type: support, from: [t4, t5], to: t2 }
+              Cover the claim about what people pick up. Does a few pence on
+              each bottle, by itself, show the bottles will leave the hedges?
+          - relation: { type: support, from: [b2], to: bc }
             message: >-
-              The letter draws something from these two before it reaches its
-              conclusion. Look for the second "So".
-          - relation: { type: support, from: [t3], to: t2 }
-            message: >-
-              What does the letter draw straight from the claim about falling
-              asleep? Look at the sentence that follows it.
-          - relation: { type: support, from: [t4], to: t2 }
-            message: >-
-              Is that a reason for the conclusion directly, or for the claim
-              the letter draws a little later, after the second "So"?
-          - relation: { type: support, from: [t6, t7], to: t2 }
-            message: >-
-              Cover the claim about car crashes. Is what the early bell costs
-              students still a reason to move it? If so, each needs its own
-              arrow.
-          - relation: { type: support, from: [t3, t4, t5], to: t6 }
-            message: >-
-              One of these claims begins with "So". What does that tell you
-              about where its own reason should point?
-          - relation: { type: support, from: [t7], to: t6 }
-            message: >-
-              Are car crashes part of what the letter says the early bell
-              costs in learning and health, or a different reason altogether?
+              Cover the claim about the deposit. Today the empties are worth
+              nothing. Does what people do with valuable empties, by itself,
+              show that a deposit would clear the hedges?
+          - relation: { type: support, from: [b1], to: b2 }
+            message: Is the deposit a reason to believe that people pick up valuable empties? Or do the two work side by side?
+          - relation: { type: support, from: [b2], to: b1 }
+            message: Is what people pick up a reason to believe that a deposit makes empties worth money? Or do the two work side by side?
+          - relation: { type: support, from: [b0], to: bc }
+            message: Does the number of sacks show that a deposit would work? Or does it tell you what the problem is?
 
       - task: quiz
-        title: Last questions
-        instructions: One more question, and then tell us how it went.
+        title: When a premise fails
+        instructions: Two questions about the maps you drew for Violet and Ned.
         questions:
           - prompt: >-
-              The letter goes from "the early bell is costing our students
-              their learning and their health" to "the board should move the
-              first bell to 8:30". That step has a gap. Which claim best fills
-              it?
+              Suppose Ned is wrong that people pick up empties worth money: in
+              his village, nobody bothers with a bottle worth a few pence.
+              What is left of his case?
             options:
-              - text: If a later bell would stop the early start costing students their learning and health, the board should move it.
+              - text: Nothing. The shared arrow fails, and it was his only reason.
                 correct: true
-              - text: Teenagers need about nine hours of sleep a night.
-                why: That may be true. But which step does it help with? Is it the step to moving the bell?
-              - text: Nothing matters more in a teenager's life than sleep.
-                why: Would the writer need, or accept, a claim that strong?
-              - text: Every school in the country should start at 8:30.
-                why: The letter is about one school. Is a claim about every school needed?
+              - text: The claim that a deposit makes empties worth money still gives a reason on its own.
+                why: That claim is still true. But cover its partner. Does it still show the hedges will be cleared?
+              - text: Half of it, because one of his two premises still stands.
+                why: Do Ned's premises have an arrow each, or do they share one?
+              - text: All of it, because one premise is only a small part of the case.
+                why: What happens to a shared arrow when one of its premises fails?
+            hint: Find the arrow the failed premise is on. What else is on that arrow?
             explain: >-
-              The writer shows a cost, then asks for a change. The gap is the
-              claim that the change would remove the cost and that removing
-              it is worth doing. That unstated premise is also where a critic
-              would push: would a later bell really mean more sleep, and at
-              what price?
+              The two premises share one arrow, so it fails as a whole. The
+              claim about the deposit is still true, but it was never a reason
+              on its own.
+          - prompt: >-
+              Suppose one of Violet's three reasons turned out to be false.
+              How much of her map would fail with it?
+            options:
+              - text: One arrow. The other two reasons still stand.
+                correct: true
+              - text: The whole map, because the reasons all point at the same conclusion.
+                why: Do Violet's reasons share an arrow, or does each have its own?
+              - text: Two arrows.
+                why: Which arrows hold the false premise? Count them on your map.
+              - text: None, because a false reason still counts on a map.
+                why: Can a false claim give you a reason to believe anything?
+            hint: Each of Violet's reasons has its own arrow. What does that mean when one fails?
+            explain: Separate reasons fall one at a time. To defeat Violet, an opponent has to answer all three.
+
+  - title: "Map 3: the tip screen"
+    claimMode: marked
+    rewording: none
+    steps:
+      - title: Map Arline's argument
+        instructions: >-
+          Arline posts a comment under a newspaper column about tipping. Find
+          the main conclusion, add the claims that belong in the argument, and
+          draw the arrows. Look out for claims that are argued for and then
+          used as reasons.
+        passage: |
+          {{t0|I buy a coffee on the way to work most mornings.}}
+          {{tc|Cafés should get rid of the tip screen at the counter.}}
+          {{t1|The screen is turned round to face you while the person who served you stands and watches.}}
+          So {{t2|most people press a tip button just to avoid looking mean, however good or bad the service was.}}
+          That means {{t3|the café can keep wages low and leave its customers to make up the difference.}}
+        strongHint: >-
+          This argument is a chain. Two claims are each argued for and then
+          used as a reason for the next claim up. One sentence is background.
+        answer:
+          conclusion: tc
+          relations:
+            - { type: support, from: [t1], to: t2 }
+            - { type: support, from: [t2], to: t3 }
+            - { type: support, from: [t3], to: tc }
+            - { type: support, from: [t2], to: tc, optional: true }
+        mistakes:
+          - relation: { type: support, from: [t1], to: tc }
+            message: Does Arline go straight from the way the screen faces you to her conclusion? Or does she draw something from it first? Look for "So".
+          - relation: { type: support, from: [t1], to: t3 }
+            message: >-
+              Does the way the screen faces you lead straight to low wages? Or
+              is there a step in between? Look at the sentence that begins
+              with "So".
+          - relation: { type: support, from: [t1, t2], to: t3 }
+            message: >-
+              Arline gives one of these as the reason for the other. Look at
+              the word "So". Which claim does the screen facing you support?
+          - relation: { type: support, from: [t2], to: t1 }
+            message: Which way does the reasoning run? Look at the word "So" and what comes before it.
+          - relation: { type: support, from: [t3], to: t2 }
+            message: Which way does the reasoning run? Look at the words "That means" and what comes before them.
+          - relation: { type: support, from: [t0], to: tc }
+            message: Is Arline's morning coffee a reason for her conclusion, or is she telling you who she is?
+
+  - title: "Map 4: time for the coach to go?"
+    claimMode: tap
+    rewording: none
+    steps:
+      - task: conclusion
+        title: Find the main conclusion
+        instructions: >-
+          From now on the claims are not marked. Tap a sentence to choose it.
+          Donald writes in his football supporters' club newsletter, near the
+          end of a bad season. Tap the sentence that says what Donald wants,
+          then press Check.
+        passage: |
+          {{s0|It's time for the coach to go.}}
+          {{s1|We have lost the lead in the last ten minutes in five of our last seven games.}}
+          That isn't bad luck.
+          {{s2|It's a team that is not fit enough to last ninety minutes.}}
+          And {{s3|fitness is the coach's job.}}
+          So {{s4|the coach is failing at the part of the job that is costing us points.}}
+          {{s5|With nine games left, a new coach still has time to sort it out before we go down.}}
+          I've had a season ticket for twenty years.
+
+      - title: Map Donald's argument
+        instructions: >-
+          Tap each sentence that belongs in the argument, and draw the arrows.
+          Work from the top down: what is offered directly for the conclusion?
+          Then ask whether anything is offered for each of those, and go down
+          a level. Use the cover test at every level.
+        strongHint: >-
+          There is a chain of three steps, and its middle step is a shared
+          arrow. One more claim gives a reason at the top of the map. Two
+          sentences are not part of the argument.
+        answer:
+          conclusion: s0
+          relations:
+            - { type: support, from: [s1], to: s2 }
+            - { type: support, from: [s2, s3], to: s4 }
+            - { type: support, from: [s4, s5], to: s0, grouping: either }
+        mistakes:
+          - relation: { type: support, from: [s2], to: s4 }
+            message: >-
+              Cover the claim about whose job fitness is. Does a team that
+              isn't fit enough, by itself, show that the coach is failing?
+          - relation: { type: support, from: [s3], to: s4 }
+            message: >-
+              Cover the claim about the team's fitness. Does knowing whose job
+              fitness is, by itself, show that anyone is failing at it?
+          - relation: { type: support, from: [s1], to: s4 }
+            message: Does Donald go straight from the results to the coach failing? Or does he first draw something from the results?
+          - relation: { type: support, from: [s1, s3], to: s4 }
+            message: Does Donald go straight from the results to the coach failing? Or does he first draw something from the results?
+          - relation: { type: support, from: [s1, s2], to: s4 }
+            message: Is the run of results a reason that works beside the fitness claim, or a reason for it?
+          - relation: { type: support, from: [s2, s3], to: s0 }
+            message: Donald draws something from these two before he reaches his conclusion. Look for the word "So".
+          - relation: { type: support, from: [s1], to: s0 }
+            message: What does Donald draw from the results before he gets to the coach? Follow his reasoning one step at a time.
+          - relation: { type: support, from: [s5], to: s4 }
+            message: Is the time left in the season a reason to think the coach is failing? Or a reason about when to act?
+
+      - task: quiz
+        title: Look at your map
+        instructions: Two questions about Donald's argument.
+        questions:
+          - prompt: Which of the following are true about Donald's argument?
+            select: all
+            options:
+              - text: '"The coach is failing at the part of the job that is costing us points" is an intermediate conclusion.'
+                correct: true
+              - text: '"Not fit enough" and "fitness is the coach''s job" share one arrow.'
+                correct: true
+              - text: If the team turned out to be fit enough after all, every claim above it in the chain would lose that support.
+                correct: true
+              - text: The run of late defeats is a separate reason to sack the coach, with its own arrow to the conclusion.
+                why: What does Donald draw from the results before he gets to the coach?
+              - text: Every sentence in the passage belongs on the map.
+                why: What does the season ticket have to do with the coach?
+            hint: Look at your map. Which claims have an arrow in and an arrow out? Which share an arrow?
+            explain: >-
+              Results, so not fit; not fit plus whose job it is, so the coach is
+              failing; so he should go. A chain whose middle step is a shared
+              arrow.
+          - prompt: >-
+              Another fan replies: "We fade late because the coach makes bad
+              substitutions, not because we're unfit." Which arrow on
+              Donald's map does her reply attack?
+            options:
+              - text: The arrow from the late defeats to "not fit enough".
+                correct: true
+              - text: The shared arrow from fitness and the coach's job to "the coach is failing".
+                why: Does she deny that fitness is the coach's job? What does she offer instead of unfitness?
+              - text: The arrow from the time left in the season to the conclusion.
+                why: Does she say anything about the nine games left?
+              - text: None. She agrees with Donald.
+                why: Does she accept that the team is unfit?
+            hint: She agrees about the late defeats. What does she say they show?
+            explain: >-
+              She gives a different explanation of the same results, so she
+              aims at the first link in the chain. Donald's "That isn't bad
+              luck" rules out one rival, but not hers. And if that link
+              breaks, everything above it in the chain loses its support.
+
+  # ------------------------------------------------------------------
+  # 5. Unstated premises
+  # ------------------------------------------------------------------
+  - title: "Filling the gap: a tenant's deposit"
+    claimMode: marked
+    rewording: none
+    bank:
+      - id: tb1
+        text: A landlord may not keep deposit money to put right ordinary wear and tear.
+      - id: tb2
+        text: A landlord may never keep any part of a deposit, whatever the damage.
+      - id: tb3
+        text: Some landlords keep deposits they have no right to.
+      - id: tb4
+        text: Tenants can leave a home in any state they like.
+    steps:
+      - task: quiz
+        title: Unstated premises and charity
+        instructions: >-
+          Three questions on lecture 2B before you fill gaps in maps. The
+          principle of charity: when you restate or fill in someone's
+          argument, choose the reading that makes it as strong and sensible as
+          the text allows, in words the author would accept.
+        questions:
+          - prompt: Which of the following are true about unstated premises?
+            select: all
+            options:
+              - text: An unstated premise is a claim the argument needs but does not say.
+                correct: true
+              - text: On a map it shares an arrow with the stated premise whose gap it closes.
+                correct: true
+              - text: Of the premises that close the gap, charity picks one the author would accept, and usually the smallest.
+                correct: true
+              - text: If the most charitable unstated premise is false, the argument fails at that premise.
+                correct: true
+              - text: You should choose the strongest claim you can think of, so that the conclusion is certain.
+                why: Would the author sign up to more than the argument needs? And is a bigger claim easier or harder to knock down?
+              - text: If an argument has a gap, it is a bad argument.
+                why: Nearly every everyday argument leaves something out. Is finding the gap already a criticism?
+              - text: An unstated premise stays off the map, because the speaker never said it.
+                why: Can you judge an argument by a premise you can't see?
+            hint: Think of the two tests for a good unstated premise, and of what charity does and does not ask of you.
+            explain: >-
+              Charity is not repair. It asks for the premise the author would
+              accept that closes the gap. If that premise is false, the
+              argument fails there, and that is the finding.
+
+          - prompt: >-
+              On a cold evening, Gwyneth says this about the lemon tree in her
+              garden. The step from the frost to bringing the
+              tree in has a gap. Which unstated premise is the most charitable?
+            passage: |
+              The forecast says frost tonight. So we should bring the lemon tree indoors.
+            options:
+              - text: A night of frost can kill a lemon tree left outside.
+                correct: true
+              - text: Every plant in the garden must come indoors whenever the weather turns cold.
+                why: It would close the gap. But does Gwyneth need a claim that large? Would she accept it?
+              - text: Some plants don't like the cold.
+                why: Suppose that's true. Does it tell you anything about this tree and tonight's frost?
+              - text: Lemon trees should be kept indoors all year round.
+                why: Would Gwyneth say that? Her tree lives in the garden. Pinning that claim on her is a straw man.
+            hint: Use the two tests. Does it close the gap? Would Gwyneth accept it? Then pick the smallest claim that passes both.
+            explain: >-
+              The charitable premise says no more than the argument needs:
+              frost can kill this kind of tree. Gwyneth would accept it, and
+              with it her reason reaches her conclusion.
+
+          - prompt: >-
+              A friend says this to you. The most charitable premise that
+              closes the gap is something like "What happened to one person
+              shows what will happen to most people." That premise is false.
+              What follows?
+            passage: |
+              My grandfather smoked every day and lived to 95. So smoking can't be that bad for you.
+            options:
+              - text: The argument fails at that premise, even though you read it as charitably as you could.
+                correct: true
+              - text: You should swap in a true premise, such as "Some smokers live a long time."
+                why: With that premise, does the grandfather's long life still show that smoking isn't bad for you? And would it still be your friend's argument?
+              - text: You read your friend uncharitably, because a charitable premise is always true.
+                why: Charity asks for the premise your friend would accept that closes the gap. Does it promise that premise is true?
+              - text: The argument is fine, because its stated premise is true.
+                why: Does the grandfather's long life reach the conclusion on its own? What else did you need?
+            hint: Charity finds the premise. Does it also make the premise true?
+            explain: >-
+              Charity is not repair. You found the premise your friend needs,
+              the one they would accept, and it is false: one long life tells
+              you little about most smokers. That is the finding. The argument
+              fails there.
+
+      - title: "Guided map: adding an unstated premise"
+        instructions: >-
+          Irene is moving out of a rented flat. The letting agent has kept
+          part of her deposit, the money she paid at the start to cover any
+          damage, and she emails them. Her argument has one premise, one
+          conclusion and a gap. You will fill the gap from the claim bank.
+          Follow the steps in the box.
+        passage: |
+          {{d0|You have kept £300 of my deposit to repaint the living room.}}
+          {{d1|The only marks on that wall are ordinary wear and tear.}}
+          So {{dc|you should return my full deposit.}}
+        coach:
+          - say: >-
+              Start with what Irene wants from the agent: **you should return
+              my full deposit**. Put it on the map.
+            until: { claim: dc }
+          - say: Mark it as the main conclusion.
+            until: { conclusion: dc }
+          - say: "Add her premise, the claim before \"So\": **the only marks on that wall are ordinary wear and tear**."
+            until: { claim: d1 }
+          - say: >-
+              Now the gap. Suppose the marks are ordinary wear and tear. Does
+              it follow, with nothing more, that she gets her money back? Only
+              with a rule about deposits that Irene never states. Add **a
+              landlord may not keep deposit money to put right ordinary wear
+              and tear** from the claim bank. It closes the gap, and Irene
+              would accept it.
+            until: { claim: tb1 }
+          - say: >-
+              The unstated premise works together with Irene's premise. Cover
+              either one, and the conclusion no longer follows. Give them
+              **one shared arrow** to the conclusion.
+            until: { relation: { type: support, from: [d1, tb1], to: dc } }
+          - say: >-
+              The rest of the bank is there to tempt you. Leave it off, and
+              leave off the first sentence too: it tells you what Irene is
+              answering. Check your map.
+            until: checked
+        answer:
+          conclusion: dc
+          relations:
+            - { type: support, from: [d1, tb1], to: dc }
+        mistakes:
+          - relation: { type: support, from: [d1], to: dc }
+            message: >-
+              Suppose the marks are wear and tear. Does that alone mean the
+              agent must pay up? What rule is Irene relying on? Look in the
+              claim bank.
+          - relation: { type: support, from: [tb1], to: dc }
+            message: Cover what Irene says about the marks. Does a rule about wear and tear, by itself, say anything about her deposit?
+          - relation: { type: support, from: [tb1], to: d1 }
+            message: Is the rule a reason to think these marks are wear and tear? Or does it work alongside that claim?
+          - relation: { type: support, from: [d1, tb2], to: dc }
+            message: Would Irene need a rule that strong? It would let a tenant who wrecked a flat keep the whole deposit. Would she sign up to it?
+          - relation: { type: support, from: [d1, tb3], to: dc }
+            message: Suppose that's true. Does it show that this agent must give Irene her money back?
+          - relation: { type: support, from: [d1, tb4], to: dc }
+            message: Would Irene say that? She argues that these marks are fair wear, not that anything goes. That reading is a straw man.
+          - relation: { type: support, from: [d0], to: dc }
+            message: Is the money the agent kept a reason for Irene's conclusion, or what she is answering?
+
+  - title: "Unstated premise 1: e-bikes on the footpaths"
+    claimMode: tap
+    rewording: none
+    bank:
+      - id: eb1
+        text: Bikes that go fast should be kept off paths that are narrow with blind bends.
+      - id: eb2
+        text: Every kind of bike should be banned from the forest.
+      - id: eb3
+        text: Some walkers do not like sharing paths with bikes.
+      - id: eb4
+        text: Walkers are the only people with a right to use the forest.
+    steps:
+      - title: Map Richard's argument and fill its gap
+        instructions: >-
+          The owners of a forest are deciding whether to let electric
+          mountain bikes (e-bikes) onto the footpaths. Richard posts on his
+          walking club's forum. Tap the sentences that belong in his argument
+          and draw the arrows. His reasons don't reach his conclusion without
+          one more claim. Fill the gap with the most charitable claim from the
+          claim bank: one that closes the gap and that Richard would accept.
+          Not every claim in the bank is needed.
+        passage: |
+          I've walked in this forest every Sunday for twenty years.
+          {{e1|An e-bike can climb these paths at twenty miles an hour without the rider even breathing hard.}}
+          {{e2|The paths are one person wide, with blind bends.}}
+          So {{ec|e-bikes should be kept off the forest footpaths.}}
+        strongHint: >-
+          Richard's two reasons work together, and they need one claim from
+          the bank to reach his conclusion. All three share one arrow. One
+          sentence is background, and three claims in the bank are not needed.
+        answer:
+          conclusion: ec
+          relations:
+            - { type: support, from: [e1, e2, eb1], to: ec }
+        mistakes:
+          - relation: { type: support, from: [e1], to: ec }
+            message: Cover the claim about the paths. Is a fast bike, by itself, a reason to keep it off? On a wide, open road?
+          - relation: { type: support, from: [e2], to: ec }
+            message: Cover the claim about the bikes' speed. Are narrow paths, by themselves, a reason to keep anything off them?
+          - relation: { type: support, from: [e1, e2], to: ec }
+            message: >-
+              Suppose both are true. Does it follow, with nothing more, that
+              e-bikes should be kept off? What rule is Richard relying on?
+              Look in the claim bank.
+          - relation: { type: support, from: [eb1], to: ec }
+            message: Cover what Richard says about the bikes and the paths. Does a general rule, by itself, say anything about these paths?
+          - relation: { type: support, from: [e1, eb1], to: ec }
+            message: The rule in the bank is about fast bikes and paths of a certain kind. Which of Richard's claims tells you what these paths are like?
+          - relation: { type: support, from: [e2, eb1], to: ec }
+            message: The rule in the bank is about fast bikes and paths of a certain kind. Which of Richard's claims tells you how fast e-bikes go?
+          - relation: { type: support, from: [e1, e2, eb2], to: ec }
+            message: Would Richard sign up to that? He only talks about fast bikes on these narrow paths. It claims far more than he needs.
+          - relation: { type: support, from: [e1, e2, eb3], to: ec }
+            message: Suppose that's true. Does it get you to "should be kept off"? Does it even mention speed or blind bends?
+          - relation: { type: support, from: [e1, e2, eb4], to: ec }
+            message: Would Richard say that? His worry is fast bikes on blind bends, not who owns the forest. Pinning that on him is a straw man.
+
+      - task: quiz
+        title: Judge it at the gap
+        instructions: Two questions about the claims in the bank and where to aim.
+        questions:
+          - prompt: >-
+              Why is "Walkers are the only people with a right to use the
+              forest" a poor way to fill the gap in Richard's argument?
+            options:
+              - text: Richard would not accept it. It pins on him a claim that is easy to knock down, so it is a straw man.
+                correct: true
+              - text: It doesn't close the gap.
+                why: Add it to Richard's premises. Do they now reach "e-bikes should be kept off"?
+              - text: It is too weak.
+                why: Does it claim less than Richard needs, or something he never meant?
+              - text: Richard says it in the passage.
+                why: Read the passage again. Is it there?
+            hint: Ask the second test. Would Richard accept it?
+            explain: >-
+              It closes the gap, but Richard's reason is fast bikes on blind
+              bends, not who has rights in the forest. Pinning that claim on
+              him makes his argument easy to beat without touching what he
+              said.
+          - prompt: >-
+              A mountain biker replies: "Riders slow down for blind bends.
+              E-bikes have used paths like these in the next valley for years,
+              and nobody has been hurt." Which claim on Richard's map does that
+              reply aim at?
+            options:
+              - text: The unstated premise, that fast bikes should be kept off narrow paths with blind bends.
+                correct: true
+              - text: The claim that an e-bike can climb the paths at twenty miles an hour.
+                why: Does the biker deny how fast an e-bike can go? Or deny that its speed makes the paths unsafe?
+              - text: The claim that the paths are one person wide, with blind bends.
+                why: Does the biker say the paths are wide?
+              - text: The background sentence about walking every Sunday.
+                why: Is that sentence on the map at all?
+            hint: The biker accepts both of Richard's stated premises. Which claim is left to disagree with?
+            explain: >-
+              The biker grants what Richard said and denies what he left
+              unsaid. That is where the real disagreement is, and it is often
+              the weakest part of an argument.
+
+  - title: "Unstated premise 2: a cap on rents"
+    claimMode: tap
+    rewording: none
+    bank:
+      - id: rb1
+        text: Most small landlords in the city would face the same choice as me.
+      - id: rb2
+        text: Every landlord in the city would sell up the day a cap came in.
+      - id: rb3
+        text: Some other people in the city own flats to rent.
+      - id: rb4
+        text: Landlords' profits matter more than tenants' homes.
+    steps:
+      - title: Map Allan's argument and fill its gap
+        instructions: >-
+          A city council is deciding whether to cap how much rents can rise
+          each year. Allan calls in to a local radio phone-in. Tap the
+          sentences that belong in his argument and draw the arrows. One step
+          has a gap: the conclusion is about something no premise mentions.
+          Fill it with the most charitable claim from the claim bank.
+        passage: |
+          I own two flats, that's all.
+          {{r1|The cap they're proposing is less than my mortgage and repairs go up by each year}},
+          so {{r2|I'd have to sell.}}
+          {{r3|The people who buy will most likely live in the flats themselves.}}
+          So {{r4|that's two fewer flats for rent.}}
+          {{rc|A cap would make a place to rent harder to find in this city, not easier.}}
+        strongHint: >-
+          The map is a chain of three steps. The first step has one premise.
+          The other two each have a shared arrow, and one of those needs a
+          claim from the bank. One sentence is background.
+        answer:
+          conclusion: rc
+          relations:
+            - { type: support, from: [r1], to: r2 }
+            - { type: support, from: [r2, r3], to: r4 }
+            - { type: support, from: [r4, rb1], to: rc }
+        mistakes:
+          - relation: { type: support, from: [r4], to: rc }
+            message: >-
+              Allan's premise is about his own two flats. His conclusion is
+              about the whole city. What does he need to believe to get from
+              one to the other? Look in the claim bank.
+          - relation: { type: support, from: [r2], to: r4 }
+            message: Cover the claim about who buys. If Allan sells, does that by itself mean fewer flats for rent?
+          - relation: { type: support, from: [r3], to: r4 }
+            message: Cover the claim that Allan would sell. Do buyers who live in their homes, by themselves, mean fewer flats for rent?
+          - relation: { type: support, from: [r1, r3], to: r4 }
+            message: What does Allan draw from the size of the cap before he talks about buyers? Look for the first "so".
+          - relation: { type: support, from: [r1], to: r4 }
+            message: What does Allan draw from the size of the cap? Look for the first "so".
+          - relation: { type: support, from: [r2, r3], to: rc }
+            message: Allan draws something from these two before his conclusion. Look for the second "So".
+          - relation: { type: support, from: [rb1], to: rc }
+            message: Cover Allan's own story. Does a claim about other landlords' choices, by itself, show that renting gets harder?
+          - relation: { type: support, from: [r4, rb2], to: rc }
+            message: Would Allan need a claim that strong? Would he even believe it? One landlord who keeps his flats makes it false.
+          - relation: { type: support, from: [r4, rb3], to: rc }
+            message: Suppose that's true. Does it say those other owners would sell? Does it get you from two flats to the whole city?
+          - relation: { type: support, from: [r4, rb4], to: rc }
+            message: Would Allan say that? His argument is about how many flats there will be, not whose interests matter more. That reading is a straw man.
+
+      - task: quiz
+        title: Charity is not repair
+        instructions: Two questions about the premise you added.
+        questions:
+          - prompt: >-
+              The council finds that, for most small landlords, costs rise
+              more slowly than the cap would allow, so few of them would need
+              to sell. What does that do to Allan's argument?
+            options:
+              - text: It fails at the unstated premise, even though that was the most charitable premise to supply.
+                correct: true
+              - text: Nothing, because Allan's own two flats would still be sold.
+                why: That is still true. But does it reach a claim about the whole city without the premise from the bank?
+              - text: You should swap in a true premise, such as "Some small landlords would have to sell."
+                why: With that premise, do two flats fewer still add up to renting getting harder across the city? Charity is not repair.
+              - text: It shows you chose the wrong unstated premise.
+                why: Did that premise close the gap, and would Allan accept it? Then it was the right one to supply. Being false is a different problem.
+            hint: Charity found the premise. Does it also make the premise true?
+            explain: >-
+              The premise was fair to Allan: it closes the gap and he would
+              accept it. It is also where his argument is weakest. Saying it out
+              loud shows exactly what the council needs to check.
+          - prompt: Which question would best test Allan's unstated premise?
+            options:
+              - text: How many small landlords face costs that rise faster than the cap?
+                correct: true
+              - text: How much does Allan pay on his mortgage?
+                why: That tests Allan's own case. Is his own case the part he left unsaid?
+              - text: Do people who buy flats usually live in them?
+                why: That tests a premise Allan stated. Which premise did you add from the bank?
+              - text: Is Allan a good landlord?
+                why: Would the answer change how many flats are for rent?
+            hint: The premise you added is about many landlords, drawn from one. What would you need to count?
+            explain: An argument from one case to many is only as good as the claim that the case is typical. Count the cases.
+
+  # ------------------------------------------------------------------
+  # 6. On your own
+  # ------------------------------------------------------------------
+  - title: "On your own: a year of service"
+    claimMode: tap
+    rewording: none
+    steps:
+      - task: conclusion
+        title: Find the main conclusion
+        instructions: >-
+          Mary gives a speech in a school debating competition. Read the whole
+          speech first. Then tap the sentence that states its main conclusion,
+          and press Check.
+        passage: |
+          Imagine finishing school and spending a year not in a classroom and not stacking shelves,
+          but working in a care home, on a flood-defence crew or in a library in a town you have
+          never visited. Here is my case.
+          {{v0|Every 18-year-old should do a paid year of civic service.}}
+
+          First, {{v1|our care homes and councils are short of hands}},
+          and {{v2|young people have hands to give}}.
+          So {{v3|a year of service would fill real gaps, not invented ones.}}
+
+          Second, {{v4|most of us grow up meeting only people like us.}}
+          {{v5|In service teams that are mixed on purpose, the girl from the farm works beside the boy from the city.}}
+          So {{v6|both learn that the country is bigger than their street.}}
+
+          Third, {{v7|many of us leave school with no idea what we want to do.}}
+          {{v8|A year of real work, with a wage, is a better way to find out than starting a college course you don't care about.}}
+
+      - title: Map Mary's argument
+        instructions: >-
+          Map the whole speech. Use the order of work from lecture 2A: the
+          main conclusion, then what is offered directly for it, the cover
+          test, then down a level. Where the cover test could honestly go
+          either way, either answer is accepted.
+        strongHint: >-
+          Mary numbers three separate reasons. Two of them end in a claim that
+          is argued for, after "So". Where a step has two premises, use the
+          cover test on each to decide between one shared arrow and two.
+        answer:
+          conclusion: v0
+          relations:
+            - { type: support, from: [v1, v2], to: v3, grouping: either }
+            - { type: support, from: [v3], to: v0 }
+            - { type: support, from: [v4, v5], to: v6, grouping: either }
+            - { type: support, from: [v6], to: v0 }
+            - { type: support, from: [v7, v8], to: v0, grouping: either }
+        mistakes:
+          - relation: { type: support, from: [v3, v6], to: v0 }
+            message: Mary says "First" and "Second". Cover one of these. Is the other still a reason for a year of service? If so, each needs its own arrow.
+          - relation: { type: support, from: [v3, v6, v7, v8], to: v0 }
+            message: Mary numbers her reasons. Cover all but one. Is that one still a reason for a year of service?
+          - relation: { type: support, from: [v1, v2], to: v0 }
+            message: Mary draws something from these two before she reaches her conclusion. Look for "So" in the same paragraph.
+          - relation: { type: support, from: [v4, v5], to: v0 }
+            message: Mary draws something from these two before she reaches her conclusion. Look for "So" in the same paragraph.
+          - relation: { type: support, from: [v1], to: v0 }
+            message: What does Mary draw from the shortage of hands before she reaches her conclusion? Look for "So".
+          - relation: { type: support, from: [v5], to: v0 }
+            message: What does Mary draw from the mixed teams before she reaches her conclusion? Look for "So".
+          - relation: { type: support, from: [v8], to: v7 }
+            message: Is a year of work a reason to think school-leavers don't know what they want? Or do the two work side by side?
+          - relation: { type: support, from: [v3], to: v6 }
+            message: Is filling gaps in care homes a reason to think young people learn about the country? Mary marks them "First" and "Second".
+
+      - task: quiz
+        title: Last question
+        instructions: One more question about Mary's speech, and then tell us how it went.
+        questions:
+          - prompt: >-
+              Mary's second reason ends at "both learn that the country is
+              bigger than their street". To get from there to "every
+              18-year-old should do a paid year of civic service", which
+              unstated premise is the most charitable?
+            options:
+              - text: Learning to know people unlike yourself is worth a year of a young person's life.
+                correct: true
+              - text: Every experience that teaches young people something should be required by law.
+                why: Would Mary need a claim that large? It would require almost anything. Would she accept it?
+              - text: Some young people would enjoy meeting new people.
+                why: Suppose that's true. Does it get you to "every 18-year-old should"?
+              - text: Young people today are too narrow-minded to be trusted.
+                why: Would Mary say that about her own audience? That reading is a straw man.
+            hint: Use the two tests. Does it close the gap? Would Mary accept it? Then pick the smallest that passes both.
+            explain: >-
+              The gap is between a fact (what young people would learn) and a
+              should (a whole year of service). The charitable premise says the
+              lesson is worth the year. That is also where an opponent would
+              aim: is it worth a whole year, for everyone?
           - prompt: Which part of this activity did you find hardest? (Not graded.)
             poll: true
             shuffle: false
             options:
               - text: Telling separate reasons from reasons that work together
-                why: Go back to the cover test in lecture 2A and try it again on the passages you missed.
+                why: Go back to the cover test in lecture 2A and try it again on the warm-up passages you missed.
               - text: Spotting a chain and its intermediate conclusion
-                why: Look for a claim that is argued for and then used as a reason. Words like "so" in the middle of a passage are a clue.
-              - text: Finding the unstated premise
-                why: Ask what the speaker takes for granted between the reasons and the conclusion. Lecture 2B shows the steps.
+                why: Look for a claim that is argued for and then used as a reason. A "so" in the middle of a passage is a clue.
+              - text: Choosing the most charitable unstated premise
+                why: Use the two tests from lecture 2B. Does it close the gap? Would the speaker accept it? Then pick the smallest.
               - text: Using the claim bank or the mapping tool
-                why: The practice lessons on the course site are ungraded. "Drug testing for college athletes" uses the claim bank.
+                why: Do the two guided maps in this activity again. The coach shows each control as you need it.
               - text: None of it was hard
