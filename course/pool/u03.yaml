@@ -786,3 +786,253 @@ entries:
     why: "Shows that 'you too' can be true and still not an answer; students can point out that it is a good objection to Alexander's consistency, but still leaves the original charge standing."
     use: check yourself
     difficulty: 1
+
+  # ---------------- POPULAR ----------------
+  - id: "u03-popular-council-boromir"
+    pattern: objection to the plan (to the step)
+    field: popular
+    domain: war and politics
+    era: recent
+    author: "Peter Jackson, Fran Walsh and Philippa Boyens (screenplay), after J. R. R. Tolkien; spoken by Boromir"
+    work: "The Lord of the Rings: The Fellowship of the Ring (film), the Council of Elrond"
+    year: 2001
+    where: "Wikiquote, The Lord of the Rings: The Fellowship of the Ring (film), 'Boromir' quotations; the scene is described in Wikipedia, The Council of Elrond"
+    quote: null
+    objection_quote: "One does not simply walk into Mordor. Its Black Gates are guarded by more than just Orcs. There is evil there that does not sleep, and the Great Eye is ever watchful. … Not with ten thousand men could you do this. It is folly!"
+    reply_quote: null
+    paraphrase: true
+    checked: page
+    checked_against: "Boromir's words: Wikiquote, The Lord of the Rings: The Fellowship of the Ring (https://en.wikiquote.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring), quotations by Boromir (two sentences cut: 'It is a barren wasteland ... fume.'). The Council setting and the debate over what to do with the Ring: Wikipedia, The Council of Elrond (https://en.wikipedia.org/wiki/The_Council_of_Elrond), which has a still of Boromir addressing the Council in the 2001 film. Elrond's plan is paraphrased; the film's replies to Boromir were not found on a page, so reply_quote is null."
+    context: "A council of Men, Elves and Dwarves meets in Rivendell. Elrond says the evil Ring must be destroyed in the fire of Mount Doom, inside the enemy's land of Mordor. Boromir, a warrior from Gondor, objects."
+    standard_form:
+      - "P1 (Elrond, roughly): The Ring is too dangerous to keep or use and can be destroyed only in the fires of Mount Doom, in Mordor."
+      - "C (Elrond, roughly): Someone must carry the Ring into Mordor and destroy it."
+      - "O (Boromir, objection to the step P1 -> C, on feasibility): Mordor's gates are guarded by more than orcs and the land is deadly; not even ten thousand men could get in, so the plan is folly."
+      - "R (unstated in the lines checked): The quest is a small band moving in secret, not an army, and no better plan exists."
+    reconstructed: true
+    map: "P1 -> C; O -x (P1 -> C); R -x O"
+    why: "A neat case of an objection that grants the premise (the Ring must be destroyed) and attacks only whether the plan can be carried out; good for 'where does it land?', and a prompt for students to supply the best reply themselves. Boromir's point is strong as stated, yet the plan survives because it needs stealth, not force."
+    use: lecture example
+    difficulty: 1
+
+  - id: "u03-popular-civil-war-accords"
+    pattern: full exchange
+    field: popular
+    domain: war and politics
+    era: current
+    author: "Christopher Markus and Stephen McFeely (screenplay); spoken by Tony Stark and Steve Rogers"
+    work: "Captain America: Civil War (film), the Avengers' meeting on the Sokovia Accords"
+    year: 2016
+    where: "Wikiquote, Captain America: Civil War, 'Dialogue' section"
+    quote: "There's no decision-making process here. We need to be put in check. Whatever form that takes, I'm game. If we can't accept limitations, we're boundaryless, we're no better than the bad guys."
+    objection_quote: "If we sign these, we surrender our right to choose. What if this panel sends us somewhere we don't think we should go? What if there's somewhere we need to go, and they don't let us?"
+    reply_quote: "If we don't do this now, it's gonna be done to us later. That's a fact. That won't be pretty."
+    paraphrase: false
+    checked: page
+    checked_against: "Wikiquote, Captain America: Civil War (https://en.wikiquote.org/wiki/Captain_America:_Civil_War), 'Dialogue' section, the kitchen scene where the Avengers discuss the Accords; italics removed, nothing else changed."
+    context: "After civilians die in the Avengers' battles, the United Nations proposes the Sokovia Accords, which would put the team under a UN panel. Tony Stark argues for signing; Steve Rogers (Captain America) objects, and Tony replies."
+    standard_form:
+      - "P1 (Tony): The Avengers act without any decision-making process, and civilians have died."
+      - "P2 (Tony, unstated): A team that cannot accept limits is no better than the villains."
+      - "C (Tony): The Avengers should accept oversight and sign the Accords."
+      - "O (Steve, objection to the step, via a cost): Signing gives up the right to choose; the panel might stop them going where they need to go, and the safest hands are still their own."
+      - "R (Tony, reply to O): If the Avengers do not accept oversight now, it will be imposed on them later, in a worse way."
+    reconstructed: true
+    map: "P1 + P2 -> C; O -x (P1 + P2 -> C); R -x O"
+    why: "Steve concedes P1 and objects to the cost of the proposed fix; Tony's reply does not answer the cost but argues there is no alternative. Students can say whether the reply meets the objection or only changes the subject, and whether the debate is settled (both men leave unconvinced). Good argument pair, none of it settled."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u03-popular-house-pilot"
+    pattern: objection met by evidence
+    field: popular
+    domain: medicine
+    era: recent
+    author: "David Shore (writer); the speakers are Dr. Gregory House, his team and a patient"
+    work: "House, season 1, episode 1, 'Pilot'"
+    year: 2004
+    where: "Wikipedia, Pilot (House), 'Plot' section"
+    quote: null
+    objection_quote: null
+    reply_quote: null
+    paraphrase: true
+    checked: page
+    checked_against: "Wikipedia, Pilot (House) (https://en.wikipedia.org/wiki/Pilot_(House)), 'Plot': House diagnoses cerebral vasculitis 'despite having no proof' and treats with steroids; she improves, then seizes again; House concludes neurocysticercosis from the opened package of ham; the patient 'refuses to accept more random treatments unless there is conclusive evidence'; Chase suggests a non-invasive test and an X-ray of her thigh shows tapeworms. The summary names the objection and the test but gives no exact lines, so they are paraphrased; who objects first, the patient or the team, is not stated and is not claimed here."
+    context: "A kindergarten teacher is brought to the hospital with seizures and trouble speaking. Dr. House, a brilliant and rude diagnostician, first guesses an inflammation of the brain's blood vessels and treats her with steroids; she gets worse. House then proposes a tapeworm infection, and the patient refuses a risky treatment on a guess."
+    standard_form:
+      - "P1 (House): The patient's symptoms, her improvement and relapse on steroids, and the opened package of ham fit an infection with pork tapeworm."
+      - "C (House): The patient has a tapeworm infection in the brain and should be given the anti-parasite drugs."
+      - "O (patient, objection to the step P1 -> C): The first diagnosis had no proof and she nearly died; she will not take more treatments without conclusive evidence."
+      - "R (House's team, reply to O): Test the diagnosis without harming her: an X-ray of her thigh should show tapeworm cysts if the infection is there, and it does."
+    reconstructed: true
+    map: "P1 -> C; O -x (P1 -> C); R -x O"
+    why: "A good reply here is not a better argument but a test that could have failed (a prediction from the hypothesis) which answers the objection that the hypothesis is only a guess; compare the first diagnosis, which was acted on with no such test. A good argument after the reply, a poor one before it."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u03-popular-simpsons-bear-patrol"
+    pattern: objection by parallel case
+    field: popular
+    domain: science
+    era: recent
+    author: "John Swartzwelder (writer), 'Much Apu About Nothing'; the speakers are Homer and Lisa Simpson"
+    work: "The Simpsons, season 7, episode 23, 'Much Apu About Nothing'"
+    year: 1996
+    where: "Wikipedia, Much Apu About Nothing, 'Cultural references and analysis' sections (the Bear Patrol)"
+    quote: null
+    objection_quote: null
+    reply_quote: null
+    paraphrase: true
+    checked: page
+    checked_against: "Wikipedia, Much Apu About Nothing (https://en.wikipedia.org/wiki/Much_Apu_About_Nothing): 'after the creation of the Bear Patrol, bear sightings decrease to zero, so Homer concludes that the Bear Patrol must be working. Lisa attempts to demonstrate Homer's logical fallacy by the example of a tiger-repellent rock, but it goes over his head.' The exact lines were not found on a page that could be opened (Wikiquote's page for the episode could not be fetched), so none are quoted."
+    context: "After a bear wanders into Springfield, the town sets up a 'Bear Patrol', and soon no bears are seen. Homer says the patrol must be working. His daughter Lisa objects."
+    standard_form:
+      - "P1 (Homer): Since the Bear Patrol began, there have been no bears."
+      - "C (Homer): The Bear Patrol is working (it keeps the bears away)."
+      - "O (Lisa, objection to the step P1 -> C, by parallel case): By that reasoning, a rock that sits on the lawn keeps tigers away, since there are no tigers around; but nobody thinks the rock does anything."
+      - "R (Homer, as best the summary shows): He does not engage the parallel; the point goes over his head."
+    reconstructed: true
+    map: "P1 -> C; O -x (P1 -> C); R? does not engage O"
+    why: "Lisa's objection is a 'same reasoning, absurd result' objection (like Gaunilo's island) and shows the step is the problem, not P1, which may well be true; Homer's lack of reply is the interesting part: a reply has to answer the parallel, not ignore it. A satire that models the objection correctly."
+    use: lecture example
+    difficulty: 1
+
+  - id: "u03-popular-measure-of-a-man"
+    pattern: full exchange
+    field: popular
+    domain: technology and ethics
+    era: past
+    author: "Melinda M. Snodgrass (writer); the speakers are Commander Riker, Captain Picard and Judge Louvois"
+    work: "Star Trek: The Next Generation, season 2, episode 9, 'The Measure of a Man'"
+    year: 1989
+    where: "Wikiquote, Star Trek: The Next Generation, section 'The Measure of a Man [2.9]'"
+    quote: "It's a collection of neural nets and heuristic algorithms, its responses dictated by an elaborate software written by a man, its hardware built by a man, and now … a man will shut it off."
+    objection_quote: "Are you prepared to condemn him and all who will come after him to servitude and slavery?"
+    reply_quote: "Is Data a machine? Yes. Is he the property of Starfleet? No."
+    paraphrase: false
+    checked: page
+    checked_against: "Wikiquote, Star Trek: The Next Generation (https://en.wikiquote.org/wiki/Star_Trek:_The_Next_Generation), section 'The Measure of a Man [2.9]': Riker's speech (the cut is a pause in the speech), Picard's closing statement, and Judge Louvois's ruling. Wikiquote's page is a transcription; the episode was not watched."
+    context: "A hearing decides whether the android Data, an officer of the starship Enterprise, is a person or property of Starfleet that a scientist may take apart. Riker, forced to argue for Starfleet, says Data is only a machine; Picard defends Data."
+    standard_form:
+      - "P1 (Riker): Data is a machine: a collection of neural nets and software, designed and built by people."
+      - "P2 (unstated): Whatever is built by people to serve their purposes is their property."
+      - "C (Riker): Data is Starfleet's property and may be switched off or taken apart."
+      - "O (Picard, objection to the step, from consequences and rights): If this is so, then others like Data will be treated as disposable servants; that is slavery."
+      - "R (the judge, ruling): Data is a machine, but he is not the property of Starfleet; she cannot settle whether he has a soul, but he must be free to choose."
+    reconstructed: true
+    map: "P1 + P2 -> C; O -x P2; R: P1 true, C false"
+    why: "The 'can a chatbot understand?' question in a courtroom: the objection grants P1 (he is a machine) and attacks the hidden premise P2, and the judge's ruling accepts the fact but rejects the inference. Students can ask whether Picard's reply from consequences refutes P2 or only shows it has costs."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u03-popular-obi-wan-absolutes"
+    pattern: objection to premise (false dilemma)
+    field: popular
+    domain: war and politics
+    era: recent
+    author: "George Lucas (writer and director); the speakers are Anakin Skywalker (Darth Vader) and Obi-Wan Kenobi"
+    work: "Star Wars: Episode III - Revenge of the Sith (film), the duel on Mustafar"
+    year: 2005
+    where: "Wikiquote, Star Wars: Episode III - Revenge of the Sith, 'Dialogue' section"
+    quote: "If you're not with me, then you're my enemy!"
+    objection_quote: "Only a Sith deals in absolutes."
+    reply_quote: null
+    paraphrase: false
+    checked: page
+    checked_against: "Wikiquote, Star Wars: Episode III - Revenge of the Sith (https://en.wikiquote.org/wiki/Star_Wars:_Episode_III_-_Revenge_of_the_Sith), 'Dialogue' section, the exchange just before the lightsaber duel; Anakin's reply to Obi-Wan after it is 'You will try' (to Obi-Wan's 'I will do what I must'), which does not answer the objection."
+    context: "Anakin, a Jedi who has turned to the dark side and become Darth Vader, tells his old teacher Obi-Wan that there are only two sides. Obi-Wan answers with one sentence and then they fight."
+    standard_form:
+      - "P1 (Anakin): There are only two positions: with me, or against me."
+      - "P2 (unstated): Obi-Wan is not with me."
+      - "C (Anakin): Obi-Wan is my enemy."
+      - "O (Obi-Wan, objection to P1): Only a Sith deals in absolutes; (unstated) there are more than two positions, so one can refuse to join Anakin without being his enemy."
+    reconstructed: true
+    map: "P1 + P2 -> C; O -x P1"
+    why: "A one-line objection to a false dilemma, with the reasoning left unsaid for students to fill in; there is irony in that Obi-Wan's own line is itself a generalisation about the Sith, and Anakin does not reply, so the debate is not settled by argument at all."
+    use: your turn
+    difficulty: 1
+
+  - id: "u03-popular-vinny-grits"
+    pattern: objection with a failed reply
+    field: popular
+    domain: law and crime
+    era: past
+    author: "Dale Launer (screenplay); the speakers are the lawyer Vinny Gambini and the witness Mr. Tipton"
+    work: "My Cousin Vinny (film), the cross-examination of Mr. Tipton"
+    year: 1992
+    where: "Wikiquote, My Cousin Vinny, 'Dialogue' section"
+    quote: "No. They didn't have enough time."
+    objection_quote: "So, Mr. Tipton. How could it take you five minutes to cook your grits, when it takes the entire grit-eating world twenty minutes?"
+    reply_quote: "I dunno. I'm a fast cook, I guess."
+    paraphrase: false
+    checked: page
+    checked_against: "Wikiquote, My Cousin Vinny (https://en.wikiquote.org/wiki/My_Cousin_Vinny), 'Dialogue' section, the cross-examination of Tipton (the earlier answer 'Five minutes' is the time the boys were in the store); italics removed. Vinny's follow-up about 'the laws of physics' is not quoted; the film was not watched."
+    context: "Two young men are on trial for a shop robbery and murder. A witness, Mr. Tipton, says they were in the store only five minutes, which would not be long enough for both buying groceries and a second pair of men robbing it. Their lawyer, Vinny, questions the claim."
+    standard_form:
+      - "P1 (Tipton): The boys were in the store five minutes, because I had just started cooking my breakfast when they went in and the shot came when I was ready to eat."
+      - "P2 (Tipton, stated earlier): Five minutes is not long enough for them to buy things and for another pair of men to rob the store."
+      - "C (prosecution, via Tipton): The accused are the robbers."
+      - "O (Vinny, objection to P1): Grits take about twenty minutes to cook, so if his breakfast took five minutes his estimate of the time cannot be right."
+      - "R (Tipton, reply to O): He is a fast cook."
+    reconstructed: true
+    map: "P1 + P2 -> C; O -x P1; R -x O (weak)"
+    why: "A clean objection to a factual premise, using a fact the witness himself supplies; the reply is feeble and does not meet the objection, which Vinny then presses. Students can say why the objection works, and what a good reply would have had to show."
+    use: lecture example
+    difficulty: 1
+
+  - id: "u03-popular-holy-grail-witch"
+    pattern: counterfeit
+    field: popular
+    domain: satire
+    era: past
+    author: "Monty Python (Graham Chapman, John Cleese, Terry Gilliam, Eric Idle, Terry Jones, Michael Palin); the speakers are Bedevere and a villager"
+    work: "Monty Python and the Holy Grail (film), the scene 'Turned me into a newt'"
+    year: 1975
+    where: "Wikiquote, Monty Python and the Holy Grail, 'Turned me into a newt'"
+    quote: "She turned me into a newt!"
+    objection_quote: "What makes you think she is a witch?"
+    reply_quote: "I got better."
+    paraphrase: false
+    checked: page
+    checked_against: "Wikiquote, Monty Python and the Holy Grail (https://en.wikiquote.org/wiki/Monty_Python_and_the_Holy_Grail), the section 'Turned me into a newt'; the page's text, with 'Well,' before the quotation and 'Burn her anyway!' as the crowd's last line. The film was not watched."
+    context: "A crowd drags a woman to the knight Bedevere, calling her a witch to be burned. Bedevere asks them how they know, and each answer is tested."
+    standard_form:
+      - "P1 (villager): She looks like a witch; she is dressed as one."
+      - "O1 (Bedevere, objection to P1): Her hat, nose and costume were put on by the villagers."
+      - "P2 (villager): She turned me into a newt."
+      - "O2 (Bedevere): You are not a newt."
+      - "R (villager, to O2): I got better."
+      - "C (crowd): She is a witch; burn her (anyway)."
+    reconstructed: true
+    map: "P1 + P2 -> C; O1 -x P1; O2 -x P2; R? does not rescue P2; crowd restates C"
+    why: "Counterfeit because the replies do not meet the objections: 'I got better' tries to save a claim by explaining away the evidence against it, and the crowd's last line gives up arguing and repeats the conclusion. Useful for how to judge whether a reply answers an objection, and for a debate that ends because one side will not change, not because it is settled."
+    use: counterfeit
+    difficulty: 1
+
+  - id: "u03-popular-moneyball-howe"
+    pattern: objection with a weak reply
+    field: popular
+    domain: business and sport
+    era: recent
+    author: "Steven Zaillian and Aaron Sorkin (screenplay); the speakers are Billy Beane and manager Art Howe"
+    work: "Moneyball (film), the argument over who plays first base"
+    year: 2011
+    where: "Wikiquote, Moneyball (film), 'Dialogue' section"
+    quote: "Hattie gets on base more than Peña. In fact, 20 percent more."
+    objection_quote: "Peña is not only the best first baseman... he's the only first baseman."
+    reply_quote: "His fielding does not matter."
+    paraphrase: false
+    checked: page
+    checked_against: "Wikiquote, Moneyball (film) (https://en.wikiquote.org/wiki/Moneyball_(film)), 'Dialogue' section, the exchange between Billy Beane and Art Howe about Hatteberg and Peña; Howe's closing line (not quoted in the entry) is 'I'm playing my team in a way that I can explain in job interviews next winter.' The ellipsis in the objection is on the page. The film was not watched."
+    context: "The general manager of a poor baseball team, Billy Beane, believes players should be picked by how often they get on base, not by how they look or field. He orders the manager, Art Howe, to play a cheaper first baseman instead of the team's star."
+    standard_form:
+      - "P1 (Beane): Hatteberg gets on base 20 percent more than Peña."
+      - "P2 (Beane, unstated): Getting on base is what produces runs, and runs produce wins."
+      - "C (Beane): Hatteberg should play first base."
+      - "O (Howe, objection to the step): Peña is the best first baseman, and the only one; and what about his fielding?"
+      - "R (Beane, reply to O): His fielding does not matter."
+    reconstructed: true
+    map: "P1 + P2 -> C; O -x (P1 + P2 -> C); R -x O"
+    why: "Beane's reply is a bare assertion, not an argument; students must supply the reasoning behind it (P2) and check whether Howe's later reply (a personal risk) is a counter-argument at all, or the kind of reply that does not meet the point. An argument that looks strong but is not shown; use to practise asking for the missing support."
+    use: exercise
+    difficulty: 2
