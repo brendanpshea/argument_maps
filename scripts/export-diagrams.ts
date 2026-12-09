@@ -1,31 +1,27 @@
 /**
  * Renders every ```argmap and ```flow diagram in decks/*.md to PNG (and SVG) under
  * dist/diagrams/<deck>/<n>.png, for pasting into other slides, handouts, or an LMS.
- * Fails if any diagram has errors, so a broken diagram never deploys.
+ * Fails if any diagram, passage or citation has errors, so a broken one never deploys.
  *
  *   npx tsx scripts/export-diagrams.ts [outDir]
  */
-import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { Resvg } from '@resvg/resvg-js';
-import { buildDeck, renderDeckDiagram } from '../src/diagram/deck';
-import { compileLesson } from '../src/lesson/compile';
-import type { Lesson } from '../src/model/types';
+import { renderDeckDiagram } from '../src/diagram/deck';
+import { loadDecks, root } from './deckSources';
 
-const root = join(import.meta.dirname, '..');
 const outDir = process.argv[2] ?? join(root, 'dist', 'diagrams');
-
-const lessons = new Map<string, Lesson>();
-for (const file of readdirSync(join(root, 'lessons')).filter((f) => /\.ya?ml$/.test(f))) {
-  const lesson = compileLesson(readFileSync(join(root, 'lessons', file), 'utf8'), file, { images: readdirSync(join(root, 'lessons', 'images')) });
-  lessons.set(lesson.id, lesson);
-}
 
 let failures = 0;
 let count = 0;
-for (const file of readdirSync(join(root, 'decks')).filter((f) => f.endsWith('.md') && f !== 'README.md')) {
-  const id = file.replace(/\.md$/, '');
-  const deck = buildDeck(id, readFileSync(join(root, 'decks', file), 'utf8'), (l) => lessons.get(l));
+for (const { file, deck } of loadDecks()) {
+  const id = deck.id;
+  // Passages and citations are HTML, not diagrams, but their errors stop the build the same way.
+  for (const e of deck.errors) {
+    failures++;
+    console.error(`${file}, slide ${e.slide}:\n  ${e.message}`);
+  }
   const dir = join(outDir, id);
   mkdirSync(dir, { recursive: true });
   for (const d of deck.diagrams) {
