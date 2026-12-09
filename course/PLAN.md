@@ -69,6 +69,9 @@ Rules:
 - **Names in made-up examples** come from that lecture's own sources and examples (1A: Austen,
   Plato, Conan Doyle; 1B: Dickens), never from a stock list of generic names, and each lecture
   uses an even mix of men's and women's names.
+- **Current issues can use arguments we write ourselves**, representing how people really
+  reason about the issue, so long as nobody is quoted or named as having said them. Label them
+  as written for the course in the Note. Real quotations still have to be real and checked.
 - **One move per slide.** A slide does one thing a teacher can point at: state a fact, show a
   quotation, compare two things, build one map. If a slide introduces a case AND quotes someone
   AND gives a reply AND tests it, split it, or reveal it a step at a time.
