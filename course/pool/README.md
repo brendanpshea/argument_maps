@@ -28,7 +28,7 @@ This file is also the brief for whoever fills a pool file.
 
 ## The mix
 
-**25 entries per file, no more.** Aim for:
+**25 entries per file from real-world sources, plus up to 10 from popular sources.** For the 25, aim for:
 
 | Share | What |
 |---|---|
@@ -38,16 +38,54 @@ This file is also the brief for whoever fills a pool file.
 
 Within those, include:
 
-- **2 to 4 from popular books, films or television** (field `fiction` or
-  `popular`): a detective's inference, a courtroom or jury-room speech, a
-  character arguing someone into or out of something. Best when the reasoning is
-  open to question. Quote the line or lines; put the scene in `context` so that
-  no one needs to have seen it. No spoilers that matter for anything released
-  in the last ten years.
+- **6 to 10 from popular books, films, television and games** (field `fiction`
+  or `popular`), on top of the 25. See "Popular sources" below.
 - **3 to 5 counterfeits** (`use: counterfeit`): things that look like the unit's
   skill done well but are not.
 - At most **2 entries on any one topic** (two on school phone bans is the limit,
   whoever the authors are). No limit per author, but prefer variety.
+
+## Popular sources
+
+Stories let us bring in reasoning from fields our real-world sources reach
+poorly, and students already know the characters. Use them to widen the range
+of **domains**, and record the domain in a `domain:` field (medicine, business,
+law, science, war and politics, ethics, family, sport, crime, technology …):
+
+- **Medicine:** diagnostic reasoning in medical dramas (*House*, *Scrubs*, *ER*,
+  *Grey's Anatomy*): ruling out rivals, testing a hypothesis, trusting or
+  doubting the patient's report.
+- **Business and work:** *The Office*, *Parks and Recreation*, *Shark Tank*,
+  *Moneyball*, *Succession*: pitches, forecasts, excuses, arguments from
+  authority and from "we've always done it this way".
+- **Satire:** *The Simpsons*, *Futurama*, *Monty Python*, *The Onion*: usually a
+  bad argument made on purpose, which makes a clean counterfeit.
+- **Law and crime:** courtroom and detective stories.
+- **The big shared worlds:** Marvel, DC, Disney and Pixar, *Star Wars*,
+  *Harry Potter*, Tolkien, *Star Trek*: a villain's justification, a council
+  debating what to do, a mentor's advice, a hero's dilemma.
+
+Many of the best are arguments to criticise; some are good arguments. Say which
+in `why`.
+
+Rules for these entries:
+
+- **The spirit is enough.** An exact quotation is welcome when it can be
+  checked, but it is not required. Otherwise set `quote: null`,
+  `paraphrase: true`, and write the character's reasoning in `standard_form`
+  in plain words. On a slide this will appear as "X argues, roughly: …", never
+  in quotation marks.
+- **Pin down the scene.** `work` names the film, or the series with season and
+  episode where you can; `context` says who is speaking to whom and what is at
+  stake, for someone who has never seen it. If you are not sure the scene
+  exists as you remember it, check Wikipedia's plot summary or Wikiquote, and
+  drop it if you cannot find it.
+- **`checked`** for a paraphrase says how the scene was confirmed: `page` (the
+  plot summary or Wikiquote page describes it), or `memory`.
+- Keep to scenes a general classroom can watch. No spoilers that matter for
+  anything released in the last ten years.
+- Spread them: no more than two entries per franchise in one file, and at
+  least four different domains.
 
 ## Fields of an entry
 

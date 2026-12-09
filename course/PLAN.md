@@ -116,9 +116,12 @@ debate returns in units 1, 8 and 9).
 - **How many:** twenty-five candidates per unit, of which a unit uses ten to
   fifteen.
 - **Mix per unit:** about eight philosophy, eight from other fields, nine
-  recent or current; within those, two to four from popular books, films or
-  television (always with enough context for someone who has never seen
-  them) and three to five counterfeits.
+  recent or current, with three to five counterfeits. On top of the 25, six
+  to ten from popular books, films, television and games, chosen to widen
+  the range of domains (medical dramas, workplace comedies, satire, the big
+  shared worlds). These may capture the spirit of a character's reasoning
+  without an exact quotation, and always carry enough context for someone
+  who has never seen them.
 - **Checking levels:** `text` (found in one of the two course books),
   `page` (found on the source page itself), `summary` (matches a web-search
   report only), `memory`. Only `text` and `page` go on a slide without the
