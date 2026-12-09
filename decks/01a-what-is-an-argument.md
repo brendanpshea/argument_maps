@@ -8,6 +8,8 @@ Note: 75 minutes. Opener 8 · The trial 8 · The tools 17 · Back to the trial 1
 
 ## First look
 
+<img class="sticker" src="deck-images/u01/phone-pouch.png" alt="A phone in a locked pouch">
+
 Three people are talking about phones in school.
 
 **Ana:** "Phone bans are stupid and everyone knows it. Anyone who wants one has never met a teenager."
@@ -82,6 +84,8 @@ Note: Say out loud why we are going to Athens: the trial is the test piece for t
 
 ## The charges
 
+<img class="sticker" src="deck-images/u01/ballots.png" alt="Two bronze jurors' ballots, one with a solid axle and one with a hollow axle">
+
 - He does not honor the city's gods.
 - He corrupts the young.
 
@@ -98,7 +102,7 @@ Note: Students usually say: flatter them, cry, bring your children, attack the a
 
 ## What Socrates had been doing
 
-IMAGE: Map of ancient Athens showing the agora, or a photograph of the agora today | Public domain map from Wikimedia Commons, or generate: "clean illustrated map of ancient Athens, agora highlighted, muted earth colours, labelled, textbook style"
+<img class="sticker" src="deck-images/u01/socrates.png" alt="Cartoon of Socrates">
 
 For decades he stood in the marketplace asking people questions.
 
@@ -193,6 +197,8 @@ Note: A rhetorical question is a claim wearing a costume. When you map an argume
 ---
 
 ## Finding the conclusion
+
+<img class="sticker" src="deck-images/u01/umbrella.png" alt="An umbrella in the rain">
 
 Ask: **what is this person trying to get me to believe or do?**
 
@@ -377,24 +383,26 @@ Note: Objections and replies are unit 3; this is a preview so students see that 
 
 ## How it ended
 
+<img class="sticker" src="deck-images/u01/hemlock-cup.png" alt="A clay cup">
+
 The jury found him guilty by a narrow margin.
 
 Asked to propose his own penalty, he suggested free meals for life at public expense.
 
 They voted for death, by a wider margin.
 
-IMAGE: Ancient Athenian jurors' ballots (bronze discs with solid and hollow axles), Agora Museum | Photograph on Wikimedia Commons; check the licence on the individual photo
-
 Q: He had good arguments and lost. What does that tell you about the difference between a good argument and a persuasive one?
 
 Reading:
 Socrates was convicted. Athenian law then let each side propose a penalty. His accusers proposed death. Socrates proposed that the city reward him with free meals for life. More jurors voted for death than had voted him guilty. He drank the poison a month later.
 
-Note: Take a few answers and don't settle it; the next two slides are the answer. The ballots are worth showing: a solid axle for acquittal, a hollow one for conviction, held so nobody could see which you dropped.
+Note: Take a few answers and don't settle it; the next two slides are the answer. The picture on the charges slide shows jurors' ballots: a solid axle for acquittal, a hollow one for conviction, held so nobody could see which you dropped.
 
 ---
 
 ## Why he lost: what Athens was used to
+
+<img class="sticker" src="deck-images/u01/scroll-coins.png" alt="A scroll beside a pile of coins">
 
 The jury had grown up on the **sophists**: travelling teachers who taught rich young men to **win**.
 
@@ -495,6 +503,8 @@ Note: The last sentence heads off an objection ("it's too much trouble") before 
 ---
 
 ## Counterfeits: things that sound like arguments
+
+<img class="sticker" src="deck-images/u01/megaphone.png" alt="A megaphone">
 
 **Saying it louder.**
 

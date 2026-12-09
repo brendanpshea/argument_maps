@@ -15,6 +15,8 @@ const scormLesson = process.env.SCORM_LESSON;
 export default defineConfig({
   base: './',
   plugins: [react(), lessonSources(join(import.meta.dirname, 'lessons'), scormLesson)],
+  // public/ holds pictures for the slide decks; lesson packages don't need them.
+  publicDir: scormLesson ? false : 'public',
   build: scormLesson
     ? {
         outDir: process.env.SCORM_OUT,

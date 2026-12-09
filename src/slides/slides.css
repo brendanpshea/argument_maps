@@ -55,6 +55,8 @@ html:has(body:not(.deck-index)) { height: 100%; }
 /* Pictures: fit the slide, with a small credit line underneath (an italic paragraph after the image). */
 .reveal section img { max-height: 420px; max-width: 100%; border-radius: 6px; }
 .reveal section img + em, .reveal p.credit { display: block; font-size: 0.45em; color: #5f6670; }
+/* A small cut-out illustration beside the text (public/deck-images; see decks/README.md). */
+.reveal section img.sticker { float: right; max-height: 200px; max-width: 24%; margin: 0 0 0.3em 0.8em; border-radius: 0; }
 /* Long decks: slightly smaller body text and left-aligned lists read better from the back of a room. */
 .reveal .slides section { font-size: 0.92em; }
 .reveal .slides section ul, .reveal .slides section ol { display: block; text-align: left; }

@@ -28,6 +28,8 @@ Note: Two minutes of silent writing. Don't confirm anything. Many students say t
 
 ## A loose end from last time
 
+<img class="sticker" src="deck-images/u01/broken-glass.png" alt="A broken glass">
+
 - "You should take an umbrella, **because** it's going to rain."
 - "The glass broke **because** it fell."
 
@@ -99,6 +101,8 @@ Note: Point at the "WHY" on the board. Stress that an explanation starts from so
 
 ## The explanations on offer
 
+<img class="sticker" src="deck-images/u01/handbell.png" alt="A handbell">
+
 Doctors in 1847 had several:
 
 - **Bad air.** An unhealthy "atmosphere" hangs over the city.
@@ -135,6 +139,8 @@ Note: Don't linger on each row. The pattern is what matters: each explanation pr
 
 ## The clue
 
+<img class="sticker" src="deck-images/u01/semmelweis.png" alt="Cartoon of Ignaz Semmelweis">
+
 In March 1847 his friend and colleague, Jakob Kolletschka, was cut on the finger by a student's knife during an autopsy.
 
 Within days Kolletschka was dead, with the same symptoms as the mothers.
@@ -168,6 +174,8 @@ Note: Three clicks. The word "explanandum" appears in the mapping tool, so intro
 ---
 
 ## The test
+
+<img class="sticker" src="deck-images/u01/wash-basin.png" alt="A wash basin, jug and towel">
 
 In May 1847 he ordered everyone to wash their hands in a chlorine solution before entering the ward.
 
@@ -306,6 +314,8 @@ Note: Explanation; argument; argument. The Mia pair is useful because it is the 
 
 ## Context decides
 
+<img class="sticker" src="deck-images/u01/asteroid.png" alt="An asteroid">
+
 "The dinosaurs died out because an asteroid struck the Earth."
 
 - Said to a ten-year-old at a museum: an **explanation**. She knows they died out.
@@ -362,6 +372,8 @@ Note: Three clicks. Ask which premise they find strongest. Most pick P1; point o
 ---
 
 ## How it ended
+
+<img class="sticker" src="deck-images/u01/germs.png" alt="Cartoon germs">
 
 He was right, and he lost.
 
@@ -489,6 +501,8 @@ Note: In the sugar studies, parents who were told their child had been given sug
 
 ## Counterfeit 2: the circle
 
+<img class="sticker" src="deck-images/u01/moliere.png" alt="Cartoon of Molière">
+
 In a play from 1673, a medical student is asked why opium puts people to sleep. He answers, to applause:
 
 > Because it contains a sleep-producing power.
@@ -520,6 +534,8 @@ Note: Philosophers call this the genetic fallacy. Don't require the name. It ret
 ---
 
 ## Freud's own caution
+
+<img class="sticker" src="deck-images/u01/freud.png" alt="Cartoon of Sigmund Freud">
 
 In 1927 Sigmund Freud explained religious belief as wish-fulfilment: we long for a protecting father, so we believe in one.
 

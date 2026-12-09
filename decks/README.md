@@ -34,6 +34,11 @@ into the site and listed at `slides.html`; a deck's address is
   note under "Students read:". In the handout (below), it appears under the
   slide, and the teacher `Note:` is left out. `Reading:` and `Note:` lines
   inside code fences are ordinary text.
+- Pictures stored with the site live in `public/deck-images/`. A small cut-out
+  beside the text is `<img class="sticker" src="deck-images/u01/socrates.png" alt="…">`
+  on a line by itself under the slide's heading. `decks/images/` holds the
+  prompt sheets and the generated sheets they were cut from
+  (`python3 scripts/slice-sheet.py` does the cutting).
 
 While presenting: arrow keys move through slides, **F** is full screen,
 **Esc** shows an overview. For a PDF (one page per slide), add
