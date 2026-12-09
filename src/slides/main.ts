@@ -5,6 +5,7 @@ import 'reveal.js/reveal.css';
 import 'reveal.js/theme/white.css';
 import './slides.css';
 import { buildDeck } from '../diagram/deck';
+import { course } from '../course/course';
 import { parseBibtex, type Reference } from '../diagram/refs';
 import { findLesson } from '../lesson/registry';
 
@@ -164,6 +165,25 @@ if (!deck) {
   root.querySelector('textarea')!.textContent = deck.markdown;
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  /**
+   * The title slide (the one with the deck's `# Heading`): the course name above the title, the
+   * author and licence below it, and up to three of the deck's own pictures beside it.
+   */
+  const dressTitleSlide = () => {
+    const h1 = document.querySelector('.reveal .slides > section h1');
+    const slide = h1?.closest('section');
+    if (!h1 || !slide) return;
+    slide.classList.add('title-slide');
+    const [, lecture, name] = h1.textContent!.match(/^(\d+[A-Z])\s*·\s*(.+)$/) ?? [];
+    if (lecture) h1.innerHTML = `<span class="ts-lecture">Lecture ${escapeHtml(lecture)}</span>${escapeHtml(name)}`;
+    h1.insertAdjacentHTML('beforebegin', `<p class="ts-course">${escapeHtml(course.title)}</p>`);
+    const pictures = [...new Set([...document.querySelectorAll<HTMLImageElement>('.reveal img.sticker')].map((img) => img.getAttribute('src')!))].slice(0, 3);
+    slide.insertAdjacentHTML('beforeend', `
+      <p class="ts-byline"><strong>${escapeHtml(course.author)}</strong>
+        <a href="${escapeHtml(course.licenseUrl)}" rel="license">${escapeHtml(course.license)}</a></p>
+      ${pictures.length ? `<div class="ts-pictures" aria-hidden="true">${pictures.map((src) => `<img src="${escapeHtml(src)}" alt="">`).join('')}</div>` : ''}`);
+  };
+
   /** Presenting: the reading isn't on the slide; it goes in the speaker notes after the teacher's note. */
   const readingsToNotes = () => {
     for (const reading of document.querySelectorAll('.reveal .slides .reading')) {
@@ -192,7 +212,7 @@ if (!deck) {
     const pages = [...document.querySelectorAll('#stage .slides > section')].map((section, i) => {
       const slide = section.cloneNode(true) as HTMLElement;
       slide.removeAttribute('style');
-      slide.className = 'present';
+      slide.className = section.classList.contains('title-slide') ? 'present title-slide' : 'present';
       slide.querySelectorAll('aside.notes').forEach((n) => n.remove());
       // Every step and fragment showing (reveal's own `visible` class, so fade-outs finish too).
       slide.querySelectorAll('.fragment').forEach((f) => f.classList.add('visible'));
@@ -229,6 +249,7 @@ if (!deck) {
     // PDF handouts: one page per slide, showing every step.
     pdfSeparateFragments: false,
   }).then(() => {
+    dressTitleSlide();
     if (handout) return showHandout();
     readingsToNotes();
     // reveal.js puts its arrows in an <aside>, a landmark nested inside the page; they're just controls.

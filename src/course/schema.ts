@@ -26,6 +26,11 @@ export const courseSchema = z.strictObject({
   /** The tool's name, shown small above the course title. */
   site: z.string().min(1),
   title: z.string().min(1),
+  /** Who wrote the course; shown on the site and on every deck's title slide. */
+  author: z.string().min(1),
+  /** The licence for the course materials: its short name and the page that states it. */
+  license: z.string().min(1),
+  licenseUrl: z.url(),
   description: z.string().min(1),
   units: z.array(unitSchema).min(1),
   samples: z

@@ -122,3 +122,20 @@ html:has(body.handout) { height: auto; overflow: auto; }
 .reveal .slides section.compact .references { font-size: 0.62em; }
 cite.ref { font-style: normal; }
 .reveal .cite-error { display: inline; padding: 0 0.3em; font-size: 0.8em; }
+
+/* The title slide (dressed by the slides script): course name, lecture, title, author and licence,
+   in the course site's colours, with a few of the deck's own pictures on the right. */
+.reveal .slides section.title-slide { text-align: left; box-sizing: border-box; padding: 0 30% 0 56px; border-left: 14px solid #d9a441; font-size: 1em; min-height: 560px; display: flex !important; flex-direction: column; justify-content: center; }
+.reveal .slides section.title-slide[hidden] { display: none !important; }
+.reveal .title-slide .ts-course { margin: 0 0 1.4em; font-size: 0.62em; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #a8462a; }
+.reveal .title-slide h1 { margin: 0; font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, ui-serif, serif; font-size: 2.05em; font-weight: 600; line-height: 1.12; letter-spacing: -0.01em; text-transform: none; color: #1c2a48; text-wrap: balance; }
+.reveal .title-slide .ts-lecture { display: block; margin-bottom: 0.5em; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 0.36em; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #1d6b68; }
+.reveal .title-slide h1 + p { margin: 0.7em 0 0; font-size: 0.95em; color: #4f5a6e; }
+.reveal .title-slide .ts-byline { margin: 2.2em 0 0; padding-top: 0.8em; border-top: 2px solid #e4d8bf; font-size: 0.72em; color: #1c2a48; display: flex; gap: 1.2em; align-items: baseline; }
+.reveal .title-slide .ts-byline a { font-size: 0.85em; font-weight: 600; color: #4f5a6e; text-decoration: none; border: 1.5px solid #b9ae95; border-radius: 999px; padding: 0.1em 0.7em; }
+.reveal .title-slide .ts-pictures { position: absolute; right: 0; top: 50%; width: 27%; height: 440px; transform: translateY(-50%); }
+.reveal .title-slide .ts-pictures img { position: absolute; max-width: 62%; max-height: 190px; border-radius: 0; filter: drop-shadow(0 4px 5px rgb(28 42 72 / 0.16)); }
+.reveal .title-slide .ts-pictures img:nth-child(1) { left: 0; top: 0; transform: rotate(-6deg); }
+.reveal .title-slide .ts-pictures img:nth-child(2) { right: 0; top: 130px; transform: rotate(7deg); }
+.reveal .title-slide .ts-pictures img:nth-child(3) { left: 6%; bottom: 0; transform: rotate(-4deg); }
+.handout .reveal .slides > section.title-slide { left: 4%; right: 4%; width: 92%; }

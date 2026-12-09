@@ -39,6 +39,13 @@ export function SiteFooter() {
   return (
     <footer className="cs-footer">
       <p>
+        <strong>{course.title}</strong> by {course.author}. The slides, readings and activities are licensed{' '}
+        <a href={course.licenseUrl} rel="license">
+          {course.license}
+        </a>
+        : you may share and adapt them for non-commercial use, with credit.
+      </p>
+      <p>
         The mapping tool is open source: <a href={REPO_URL}>github.com/brendanpshea/argument_maps</a>.
       </p>
       <p>
@@ -147,6 +154,7 @@ export function CourseHome({ findLesson, store, notFound }: PageProps) {
   return (
     <div className="course-site">
       <Masthead title={course.title}>
+        <p className="cs-byline">{course.author}</p>
         <p className="cs-lede">{course.description}</p>
       </Masthead>
       <main className="cs-main">

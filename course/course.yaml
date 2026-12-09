@@ -6,7 +6,11 @@
 # The build stops if a deck or lesson named here does not exist.
 
 site: Argument Maps
-title: Logic and Critical Thinking
+title: Intro to Logic and Critical Thinking
+author: Brendan Shea, PhD
+# The licence for the course materials (slides, readings, activities). The software has its own (LICENSE).
+license: CC BY-NC 4.0
+licenseUrl: https://creativecommons.org/licenses/by-nc/4.0/
 description: >-
   A course in reasoning built around mapping arguments: finding the argument in
   what people say or write, drawing its structure as a map, and judging whether

@@ -350,3 +350,12 @@ An unknown key is an error: it is shown in a red box on the slide and
 the slide and the key. Entries that no deck cites are fine. Check a file with
 `npx tsx scripts/check-decks.ts`, which also reads `refs.bib` and stops on a syntax
 error in it.
+
+## The title slide
+
+The slide with the deck's `# Heading` is dressed automatically: the course name above
+the title, "Lecture 2A" split off a heading written `# 2A · Title`, the line under the
+heading as a subtitle, the author and licence below, and up to three of the deck's own
+sticker pictures on the right. The course name, author and licence come from
+`course/course.yaml` (`title`, `author`, `license`, `licenseUrl`); the site's masthead
+and footer show the same.

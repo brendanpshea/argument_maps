@@ -25,7 +25,7 @@ describe('course/course.yaml', () => {
 
 describe('checkCourse', () => {
   const unit = (n: number, extra = {}) => ({ number: n, title: 'U', summary: 'S', lectures: [{ title: 'L' }], ...extra });
-  const base = { site: 'S', title: 'T', description: 'D' };
+  const base = { site: 'S', title: 'T', author: 'A', license: 'L', licenseUrl: 'https://example.org/l', description: 'D' };
   const existing = { lessons: ['a'], decks: ['d'] };
 
   it('accepts a course with unbuilt units', () => {

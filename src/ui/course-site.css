@@ -265,3 +265,5 @@ body:has(> #root > .course-site) { background: #fbf6ec; }
   .course-site *, .course-site *::before, .course-site *::after { transition: none !important; animation: none !important; }
   .course-site .lesson-cards a:hover { transform: none; }
 }
+
+.cs-byline { margin-top: 0.7rem; font-family: var(--cs-serif); font-size: 1.25rem; font-weight: 600; color: var(--cs-terracotta); }
