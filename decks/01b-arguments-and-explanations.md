@@ -31,7 +31,7 @@ Note: Two minutes of silent writing. Don't confirm anything. Many students say t
 By the end of this lecture you can:
 
 1. **Tell** an argument from an explanation, using the doubt test.
-2. **Name** the fact being explained (the explanandum) and the claims that explain it.
+2. **Name** the two parts of an explanation: the fact being explained (the **explanandum**) and what explains it (the **explanans**).
 3. **Draw** a map of a simple explanation.
 4. **Ask** the two questions that test any explanation: is the fact real, and is there a rival?
 5. **Spot** three counterfeits: explaining what isn't so, the circular explanation, and explaining a belief away.
@@ -94,10 +94,19 @@ The question was **why**.
 - An answer to "Is it true?" is an **argument**.
 - An answer to "Why is it so?" is an **explanation**.
 
-Reading:
-This is the idea the whole lecture hangs on. Sometimes we don't know whether a claim is true, and we want reasons to believe it: that calls for an argument. Sometimes we already know that something is true, and we want to know why it is so: that calls for an explanation. Semmelweis did not need convincing that women were dying. He needed to know what was killing them.
+Every explanation has two parts:
 
-Note: Point at the "WHY" on the board. Stress that an explanation starts from something already accepted.
+| | **Explanandum**: the fact to be explained | **Explanans**: what explains it |
+|---|---|---|
+| The glass | The glass broke | It fell |
+| Vienna | More mothers die in the First Clinic | **?** |
+
+Reading:
+This is the idea the whole lecture hangs on. Sometimes we don't know whether a claim is true, and we want reasons to believe it: that calls for an argument. Sometimes we already know that something is true, and we want to know why it is so: that calls for an explanation.
+
+An explanation has two parts, and they have names you will use all unit. The *explanandum* (say "ex-pla-NAN-dum") is the fact to be explained. The *explanans* ("ex-PLAY-nanz") is whatever does the explaining, whether it is one claim or several. The words are Latin for "what is to be explained" and "what explains". In "the glass broke because it fell", the explanandum is that the glass broke and the explanans is that it fell. Semmelweis had his explanandum from the hospital records. He did not need convincing that women were dying. What he lacked was the explanans.
+
+Note: Point at the "WHY" on the board. Stress that an explanation starts from something already accepted. Say both words aloud and have the class repeat them once; write them under "WHY" as "explanandum ← explanans". A quick check: "The bus was late because of roadworks." Which part is which? The terms are used on almost every slide from here on.
 
 ---
 
@@ -105,7 +114,7 @@ Note: Point at the "WHY" on the board. Stress that an explanation starts from so
 
 <img class="sticker" src="deck-images/u01/handbell.png" alt="A handbell">
 
-| Explanation | If it were right… | What he found |
+| Proposed explanans | If it were right… | What he found |
 |---|---|---|
 | **Bad air** over the city | both clinics would suffer | they share the same air |
 | **Overcrowding** | the fuller clinic would be worse | the Second Clinic was more crowded |
@@ -146,12 +155,14 @@ X3: Midwives do not handle corpses   @3
 X1 + X2 + X3 => E
 ```
 
+The top box is the **explanandum**. The three below are the **explanans**.
+
 The arrow says **explains**, not *supports*.
 
 Reading:
-Here is Semmelweis's explanation as a map. The claim at the top is the fact everyone already accepted. Philosophers call the thing being explained the *explanandum*, which is Latin for "what is to be explained". The claims below it say why it is so. The three of them only do the job together, so they share one arrow.
+Here is Semmelweis's explanation as a map. The claim at the top is the explanandum, the fact everyone already accepted. The three claims below it are his explanans: they say why it is so. They only do the job together, so they share one arrow.
 
-Note: Three clicks. The word "explanandum" appears in the mapping tool, so introduce it here, once, without fuss. He called the something "cadaverous particles".
+Note: Three clicks. Ask the class to name the explanandum and the explanans before you say them; the mapping tool uses the word "explanandum". He called the something "cadaverous particles".
 
 ---
 
@@ -179,6 +190,7 @@ Note: A doubter could say: maybe something else changed that spring; maybe it wa
 | Answers | Is it true? | Why is it so? |
 | Starts from | a claim someone might doubt | a fact already accepted |
 | Gives | reasons to believe it | what brought it about |
+| Parts | premises → conclusion | explanans → explanandum |
 | Aim | to convince | to help you understand |
 
 Reading:
@@ -233,12 +245,12 @@ X: It rained last night
 X => E
 ```
 
-Dee knows it rained. The rain is the **cause**.
+Dee knows it rained. The wet street is her **explanandum**; the rain is her **explanans**.
 
-In an argument the arrow runs from evidence to what it shows. In an explanation it runs from cause to effect.
+In an argument the arrow runs from evidence to what it shows. In an explanation it runs from explanans to explanandum: here, from cause to effect.
 
 Reading:
-Dee can see the street is wet, and so can you. She is telling you why. Compare this map with the last one: the same two claims, with the arrow turned round. What was the conclusion of Eli's argument is the explaining claim in Dee's explanation.
+Dee can see the street is wet, and so can you. She is telling you why. Compare this map with the last one: the same two claims, with the arrow turned round. What was the conclusion of Eli's argument is the explanans in Dee's explanation.
 
 Note: This pair of slides is the answer to the opener. Don't announce that yet; let students notice.
 
@@ -488,8 +500,8 @@ Note: Odgers, Nature, 29 March 2024; check the wording before quoting. No verdic
 
 ## Mapping an explanation: the steps
 
-1. **Find the fact being explained** (the explanandum). Put it in a box at the top.
-2. **Put each claim that says why in its own box** underneath.
+1. **Find the explanandum**, the fact being explained. Put it in a box at the top.
+2. **Find the explanans.** Put each claim that says why in its own box underneath.
 3. **Draw an arrow from each explaining claim to what it explains.** The arrow reads "explains".
 4. **Cover test.** Does this claim explain the fact with the others covered? Give it its own arrow. Does it only explain together with a partner? Join them into one arrow.
 5. **Leave off** background, advice, and anything that doesn't answer "why?".
@@ -508,7 +520,7 @@ IMAGE: The dome of the Pantheon in Rome, interior view looking up at the oculus 
 
 > Roman concrete has lasted two thousand years, while modern concrete can crumble in fifty. The Romans mixed in lumps of quicklime. When a crack forms and rainwater gets in, the lime dissolves and hardens again, sealing the crack.
 
-Q: What is the explanandum? Which claims do the explaining, and do they work together or separately?
+Q: What is the explanandum? Which claims make up the explanans, and do they work together or separately?
 
 Reading:
 The dome of the Pantheon was poured about 1,900 years ago and is still the largest dome of its kind. In 2023 a team of engineers proposed the explanation in this passage. Draw the map before you look at the next slide: put the fact to be explained at the top and decide whether the explaining claims need each other.
@@ -653,7 +665,8 @@ If you remember one thing, remember the doubt test. The rest of the list follows
 | Term | Meaning |
 |---|---|
 | **Explanation** | An account of why an accepted fact is so. |
-| **Explanandum** | The fact being explained. |
+| **Explanandum** | The fact being explained. In a map, the top box. |
+| **Explanans** | The claim or claims that do the explaining. |
 | **Doubt test** | Is the main claim treated as doubtful (argument) or as known (explanation)? |
 | **Evidence** | A fact offered as a reason to believe something you can't observe directly. |
 | **Rival explanation** | A different account of the same fact. |
@@ -661,7 +674,7 @@ If you remember one thing, remember the doubt test. The rest of the list follows
 | **Explaining a belief away** | Saying why someone holds a belief, as if that showed the belief is false. Also called the genetic fallacy. |
 
 Reading:
-This is your glossary for the lecture. The first three terms are the ones the unit activity uses. The last four come back later in the course, when we test explanations properly.
+This is your glossary for the lecture. The first four terms are the ones the unit activity uses. The last four come back later in the course, when we test explanations properly.
 
 Note: Reference.
 
@@ -675,14 +688,14 @@ Q: Argument or explanation? "The lake froze early this year because November was
 
 Q: Argument or explanation? "November must have been unusually cold, because the lake froze early."
 
-Q: Name the explanandum: "Bees dance when they return to the hive. The dance tells the other bees where the flowers are."
+Q: Name the explanandum and the explanans: "Bees dance when they return to the hive. The dance tells the other bees where the flowers are."
 
 Q: "Why do men never ask for directions?" What should you ask first?
 
 Q: "You only think the exam was unfair because you failed it." What has the speaker shown about the exam?
 
 Reading:
-Answers: (1) Explanation: the early freeze is known and the cold accounts for it. (2) Argument: the same two facts, with the freeze now used as evidence for the cold. (3) "Bees dance when they return to the hive." The second sentence gives the dance's function. (4) Whether it is true. Before you ask why, ask whether. (5) Nothing. The speaker has offered an account of why you believe it, and the exam may still have been unfair.
+Answers: (1) Explanation: the early freeze is known and the cold accounts for it. (2) Argument: the same two facts, with the freeze now used as evidence for the cold. (3) The explanandum is "Bees dance when they return to the hive." The explanans is the second sentence, which gives the dance's function. (4) Whether it is true. Before you ask why, ask whether. (5) Nothing. The speaker has offered an account of why you believe it, and the exam may still have been unfair.
 
 Note: Five minutes at the end of class, or leave for the reading. The first two are the opener in new clothes.
 
