@@ -139,3 +139,4 @@ cite.ref { font-style: normal; }
 .reveal .title-slide .ts-pictures img:nth-child(2) { right: 0; top: 130px; transform: rotate(7deg); }
 .reveal .title-slide .ts-pictures img:nth-child(3) { left: 6%; bottom: 0; transform: rotate(-4deg); }
 .handout .reveal .slides > section.title-slide { left: 4%; right: 4%; width: 92%; }
+.reveal .argmap-split.passage-first { grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); }

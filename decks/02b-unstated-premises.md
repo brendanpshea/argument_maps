@@ -16,7 +16,9 @@ Note: 75 minutes. Opening 6 · Gaps 10 · Supplying the premise 14 · Putting it
 
 February 1986: a physicist at the inquiry into a space-shuttle disaster.
 
-> I put it in ice water, and I discovered that when you put some pressure on it for a while and then undo it it doesn't stretch back. … there is no resilience in this particular material when it is at a temperature of 32 degrees. I believe that has some significance for our problem.
+```passage marks=off
+I put it in ice water, and I discovered that when you put some pressure on it for a while and then undo it it doesn't stretch back. … there is no resilience in this particular material when it is at a temperature of 32 degrees. I believe that has some significance for our problem.
+```
 
 <p class="credit">[@feynman-1986-hearing]</p>
 
@@ -62,7 +64,7 @@ Note: One minute. Ask for one more row from the students' own week.
 By the end of this lecture you can:
 
 1. **Notice** when an argument has a gap.
-2. **Supply** the unstated premise that closes the gap.
+2. **Supply** the most charitable unstated premise that closes the gap.
 3. **Add** an unstated premise to a map and to standard form.
 4. **Judge** an argument by its unstated premise.
 5. **Map** a longer passage that needs every skill from this unit.
@@ -148,20 +150,20 @@ Note: Two clicks. Checked against the Project Gutenberg text of Hume's Enquiry (
 
 <img class="sticker" src="deck-images/u02/ice-water.png" alt="A glass of ice water with a strip of rubber held in a small clamp">
 
-```flow dir=right
-shown: At 32 °F, the seal rubber doesn't spring back      [fact]
-conc: Cold made the seal fail on launch day               [key] @2
-shown --> conc : ?  @2
+```passage
+I put it in ice water, and I discovered that when you put some pressure on it for a while and then undo it [p: it doesn't stretch back]. … [p: there is no resilience in this particular material when it is at a temperature of 32 degrees]. I believe that has some significance for our problem.
 ```
 
-<p class="fragment" data-fragment-index="2">The conclusion talks about <strong>launch day</strong> and the seal <strong>failing</strong>. The demonstration showed neither.</p>
+<p class="credit">[@feynman-1986-hearing]</p>
+
+<p class="fragment" data-fragment-index="2">The audience concluded: cold made the seal fail on launch day. He never mentioned launch day, or what the seal must do.</p>
 
 Reading:
-Now Feynman. What he showed is on the left: the rubber does not spring back when it is at freezing point. What he wanted the inquiry to accept is on the right: that cold is why the seal failed.
+Back to the words from the first slide. Read them plainly, then look at what he actually states. Both marked claims say the same thing: at freezing point, this rubber does not spring back.
 
-Apply the first sign. The conclusion mentions two things his demonstration said nothing about. One is the weather on the morning of the launch. The other is what the seal had to do to work: why should it matter whether rubber springs back? Until those are filled in, a cold piece of rubber in a glass is a curiosity, not evidence. His audience could fill them in, which is why the demonstration made headlines. We will fill them in properly in the third block.
+He never states a conclusion. "Some significance for our problem" is only a hint. The conclusion his audience drew, and the one he wanted them to draw, was that cold is why the seal failed on launch day. Now apply the first sign. That conclusion mentions two things his words say nothing about. One is the weather on the morning of the launch. The other is what the seal had to do to work: why should it matter whether rubber springs back? Until those are filled in, a cold piece of rubber in a glass is a curiosity, not evidence. His audience could fill them in, which is why the demonstration made headlines. We will fill them in properly in the third block.
 
-Note: One click.
+Note: Two clicks: the marks, then the conclusion the audience drew. Stress that the conclusion is not in his words. Same quotation and source as the first slide.
 
 ---
 
@@ -221,14 +223,16 @@ Note: Reference if short of time. Sally Ride sat on the Challenger inquiry; Arli
 | **closes the gap** | With it added, do the premises reach the conclusion? |
 | **is one the speaker would accept** | Would the person arguing agree that this is what they meant? |
 
-Of the claims that pass both tests, choose the **smallest**.
+If several pass, the **principle of charity** picks: the most sensible one, usually the smallest.
 
 Reading:
 Once you have found a gap, the next job is to fill it. The claim you add is called an *unstated premise* (some books say "missing", "hidden" or "assumed" premise).
 
-A good unstated premise passes two tests. First, it must close the gap: with it added, the premises should reach the conclusion. Second, the speaker must be someone who would accept it. You are reconstructing their argument, not writing a worse one for them to lose. Among the claims that pass both tests, choose the smallest, the one that claims no more than the argument needs. A bigger claim is easier to knock down, and knocking it down would prove nothing about what the speaker actually believes.
+A good unstated premise passes two tests. First, it must close the gap: with it added, the premises should reach the conclusion. Second, the speaker must be someone who would accept it. You are reconstructing their argument, not writing a worse one for them to lose.
 
-Note: Board: "CLOSES THE GAP? / WOULD THEY SAY IT? / SMALLEST?"
+Often more than one claim passes both tests. To choose, use the principle of charity from lecture 1A. **Principle of charity: when you restate or fill in someone's argument, choose the reading that makes it as strong and sensible as the text allows, in words the author would accept.** In practice that usually means the smallest claim, the one that claims no more than the argument needs. A bigger claim is easier to knock down, and if you knock down a weak version, you have learned nothing about whether the conclusion is true.
+
+Note: Board: "CLOSES THE GAP? / WOULD THEY SAY IT? / MOST CHARITABLE?" Charity is introduced in 1A; here it decides which premise to supply.
 
 ---
 
@@ -259,66 +263,78 @@ Note: Two clicks.
 
 <img class="sticker" src="deck-images/u02/hume.png" alt="Cartoon head of David Hume">
 
-"There is a watch on this island, so people were once here."
+```passage
+A man [p: finding a watch or any other machine in a desert island], would conclude [c: that there had once been men in that island].
+```
 
-<p class="fragment" data-fragment-index="1"><strong>1. Join.</strong> "If there is a watch on this island, people were once here."</p>
-<p class="fragment" data-fragment-index="2"><strong>2. Make it general.</strong> "Watches, and machines like them, are made by people."</p>
-<p class="fragment" data-fragment-index="3"><strong>3. Check.</strong> It closes the gap, and Hume would say it: such reasoning, he wrote, always supposes "a connexion" between the two facts.</p>
+<p class="credit">[@hume-1748, sect. 4]</p>
+
+<p class="fragment" data-fragment-index="2"><strong>1. Join.</strong> "If there is a watch on this island, there were once men in it."</p>
+<p class="fragment" data-fragment-index="3"><strong>2. Make it general.</strong> "Watches, and machines like them, are made by people."</p>
+<p class="fragment" data-fragment-index="4"><strong>3. Check.</strong> It closes the gap, and Hume would say it: such reasoning, he wrote, always supposes "a connexion" between the two facts.</p>
 
 Reading:
-Here is the recipe at work on Hume's example. Step 1 gives a sentence that closes the gap but sounds odd: it seems to be a fact about one island. Step 2 asks what makes it true, and the answer is general: watches do not grow on trees; people make them.
+Here is the recipe at work on Hume's example, the passage you met in the first block. Step 1 gives a sentence that closes the gap but sounds odd: it seems to be a fact about one island. Step 2 asks what makes it true, and the answer is general: watches do not grow on trees; people make them.
 
 Step 3 checks both tests. With "machines are made by people" added, the watch does point to people. And Hume would accept it. In the very next lines he says that in all reasoning of this kind "it is constantly supposed that there is a connexion between the present fact and that which is inferred from it. Were there nothing to bind them together, the inference would be entirely precarious." He is describing the unstated premise.
 
-Note: Three clicks. Hume's sentence is checked against the Project Gutenberg text (ebook 9662), section IV, paragraph 22. Hume (1711–1776) is in the picture.
+Note: Four clicks: the marks, then the three steps. Hume's sentences are checked against the Project Gutenberg text (ebook 9662), section IV, paragraph 22. Hume (1711–1776) is in the picture.
 
 ---
 
-## Worked example: too strong, too weak, just right
-
-<!-- outcome: 2 model -->
-
-<img class="sticker" src="deck-images/u02/sleeping-dog.png" alt="A stable dog asleep on straw">
-
-Holmes: the dog didn't bark, so "the midnight visitor was some one whom the dog knew well."
-
-| Candidate unstated premise | Closes the gap? | Would Holmes say it? |
-|---|---|---|
-| "Dogs bark at anything that moves." | yes | **no**: too strong, and false |
-| "Some dogs bark at night." | **no**: too weak | |
-| "This dog would have barked at a stranger." | yes | yes |
-
-<p class="credit">[@doyle-silver-blaze]</p>
-
-Reading:
-You met this case in lecture 2A. A racehorse was led out of its stable at night, and the dog kept there did not bark loudly enough to wake the two stable lads sleeping in the loft. Holmes concludes that the dog knew the visitor.
-
-Three candidates for the missing premise. The first closes the gap, but it claims far more than Holmes needs, and it is false, so a critic could knock it down without touching his real reasoning. The second is true and harmless, but it does not close the gap: that some dogs bark tells you nothing about this one. The third is just right. It is the smallest claim that turns the dog's silence into evidence, and it is what Holmes was relying on.
-
-Note: A short call-back only; 2A used this story in full. The quotation is checked against the Project Gutenberg text of "Silver Blaze" (ebook 834), where "some one" is two words.
-
----
-
-## Worked example: be fair to the speaker
+## Worked example: the principle of charity
 
 <!-- outcome: 2 model -->
 
 <img class="sticker" src="deck-images/u02/alarm-clock.png" alt="An alarm clock ringing">
 
-"Teenagers' body clocks run later than adults', so high schools should start later."
+```passage
+[p: Teenagers' body clocks run later than adults'], {so} [c: high schools should start later].
+```
 
 | Candidate | Verdict |
 |---|---|
-| "Schools should do whatever suits teenagers." | Closes the gap, but **unfair**: no one arguing this believes it |
-| "Teenagers sleep better with a later start." | Fair, but **doesn't close the gap**: still no *should* |
-| "Schools shouldn't start before their students can be alert." | **Closes the gap and fair** |
+| "Schools should do whatever suits teenagers." | Closes the gap, but no one arguing this believes it: a **straw man** |
+| "Teenagers sleep better with a later start." | They would accept it, but it **doesn't close the gap**: still no *should* |
+| "Schools shouldn't start before their students can be alert." | Closes the gap, and they would accept it: **the charitable choice** |
+
+<p class="fragment" data-fragment-index="2">Charity, from 1A: the strongest, most sensible reading, in words the speaker would accept.</p>
 
 Reading:
+You met the principle of charity in lecture 1A: when you restate or fill in someone's argument, choose the reading that makes it as strong and sensible as the text allows, in words the author would accept. Here it decides which unstated premise to supply.
+
 This argument has the second sign of a gap: a fact about body clocks, then a *should*. Try three candidates.
 
-The first closes the gap, since if schools should do whatever suits teenagers, they should start later. But nobody arguing for later start times believes it, and it is easy to ridicule. Pinning an argument on a claim the speaker would reject, so that it is easier to attack, is called a *straw man*, and unit 3 has more on it. The second is a claim the speaker would happily accept, but it is still only a fact: it says nothing about what schools should do. The third does both jobs. It is the speaker's real assumption, and it is a fair thing to argue about.
+The first closes the gap, since if schools should do whatever suits teenagers, they should start later. But nobody arguing for later start times believes it, and it is easy to ridicule. Pinning on a speaker a claim they would reject, so that it is easier to attack, is called a *straw man*. It is what breaking the principle of charity looks like, and unit 3 has more on it. The second is a claim the speaker would happily accept, but it is still only a fact: it says nothing about what schools should do. The third does both jobs. It is the speaker's real assumption, and it is a fair thing to argue about.
 
-Note: Written for the course. "Straw man" returns in unit 3; don't require it now.
+Note: Written for the course. Two clicks: the marks, then the reminder of the principle. Charity was introduced by name in 1A; recall it, don't re-teach it. "Straw man" returns in unit 3; don't require it now.
+
+---
+
+## Worked example: charity in action
+
+<!-- outcome: 2 model -->
+
+<img class="sticker" src="deck-images/u02/sleeping-dog.png" alt="A stable dog asleep on straw">
+
+```passage
+… a dog was kept in the stables, and yet, though some one had been in and had fetched out a horse, [p: he had not barked enough to arouse the two lads in the loft]. {Obviously} [c: the midnight visitor was some one whom the dog knew well].
+```
+
+<p class="credit">[@doyle-silver-blaze]</p>
+
+| Candidate unstated premise | Closes the gap? | Would Holmes accept it? |
+|---|---|---|
+| "Dogs bark at anything that moves." | yes | **no**: too strong, and false |
+| "Some dogs bark at night." | **no**: too weak | yes |
+| "This dog would have barked at a stranger." | yes | yes: **the charitable choice** |
+
+Reading:
+You met this case in lecture 2A. A racehorse was led out of its stable at night, and the dog kept there did not bark loudly enough to wake the two stable lads sleeping in the loft. Holmes concludes that the dog knew the visitor. Nothing in his words says how this dog treats strangers: that is the gap.
+
+Now apply the principle of charity to three candidates. The first closes the gap, but it claims far more than Holmes needs, and it is false. A critic could knock it down without touching his real reasoning: a straw man. The second is true and harmless, but it does not close the gap: that some dogs bark tells you nothing about this one. The third is the charitable choice. It is the smallest claim that turns the dog's silence into evidence, Holmes would accept it, and it makes his argument as strong as his words allow.
+
+Note: One click, for the marks. A short call-back only; 2A used this story in full. The passage is the one 2A quotes, checked against the Project Gutenberg text of "Silver Blaze" (ebook 834), where "some one" is two words.
 
 ---
 
@@ -326,7 +342,9 @@ Note: Written for the course. "Straw man" returns in unit 3; don't require it no
 
 <!-- outcome: 2 practice -->
 
-> death is nothing dreadful, or else Socrates would have thought it so.
+```passage marks=off
+death is nothing dreadful, or else Socrates would have thought it so.
+```
 
 <p class="credit">[@epictetus-handbook, sect. 5], about 125 CE</p>
 
@@ -353,12 +371,18 @@ Note: Five minutes. The Epictetus line is checked against the translation printe
 
 <!-- outcome: 3 teach -->
 
-```argmap
-C*: Elizabeth is at least 18
-P: Elizabeth voted in the last election
-U (unstated): You must be 18 to vote
-P + U -> C
+```passage
+[p: Elizabeth voted in the last election]. {So} [c: she is at least 18].
 ```
+
+```argmap
+C*: Elizabeth is at least 18                @2
+P: Elizabeth voted in the last election     @2
+U (unstated): You must be 18 to vote        @3
+P + U -> C                                  @4
+```
+
+<div class="fragment" data-fragment-index="5">
 
 ```standard
 Elizabeth voted in the last election.
@@ -366,14 +390,16 @@ Elizabeth voted in the last election.
 So, Elizabeth is at least 18.
 ```
 
+</div>
+
 Reading:
-Once you have supplied an unstated premise, write it down where you can see it. In a map it gets its own box, drawn with a dashed border and tagged "unstated", and it shares the arrow of the premise whose gap it closes. In standard form it goes on its own numbered line, marked *(unstated)*.
+Here is the second argument from the gap-or-no-gap table. First mark what the passage actually says: one premise and a conclusion. Then supply what it leaves out, and write it down where you can see it. In a map the stated claims get ordinary boxes, worded as in the passage. The unstated premise gets its own box, drawn with a dashed border and tagged "unstated", and it shares the arrow of the premise whose gap it closes. In standard form it goes on its own numbered line, marked *(unstated)*, so that nobody mistakes your words for the speaker's.
 
 Why a shared arrow? Use the cover test from 2A. Cover the unstated premise, and the stated one no longer reaches the conclusion: that was the gap. Cover the stated premise, and the unstated one is only a general rule, with nothing to apply it to. Neither works alone, so they share one arrow. That is always true of an unstated premise that closes a gap.
 
 Why bother writing it down at all? Because an argument can only be judged on what is in front of you. Once the silent premise is on the page, you can ask whether it is true.
 
-Note: This is the "what the tool is for" slide for the block. The two forms show the same argument.
+Note: Five clicks: the marks, the stated boxes, the dashed box, the arrow, the standard form. This is the "what the tool is for" slide for the block. The map and the standard form show the same argument.
 
 ---
 
@@ -381,50 +407,39 @@ Note: This is the "what the tool is for" slide for the block. The two forms show
 
 <!-- outcome: 3 model -->
 
+```passage
+… [p: there is no resilience in this particular material when it is at a temperature of 32 degrees]. I believe that has some significance for our problem.
+```
+
+<p class="credit">[@feynman-1986-hearing]</p>
+
 ```argmap
-C*: Cold probably made the seal fail
-P1: At 32 °F the seal rubber doesn't spring back for some seconds   @2
-U1 (unstated): The seal was below freezing on the morning of the launch   @3
-U2 (unstated): The seal works only if the rubber springs back at once   @4
+P1: At 32 degrees this rubber has no resilience: it doesn't spring back     @2
+C* (unstated): Cold probably made the seal fail                             @3
+U1 (unstated): The seal was below freezing on the morning of the launch     @4
+U2 (unstated): The seal works only if the rubber springs back at once       @4
 P1 + U1 + U2 -> C   @5
 ```
 
-<p><strong>1.</strong> The conclusion he wanted drawn.</p>
-<p class="fragment" data-fragment-index="2"><strong>2.</strong> What he showed.</p>
-<p class="fragment" data-fragment-index="3"><strong>3.</strong> First gap: the weather. Dashed box.</p>
-<p class="fragment" data-fragment-index="4"><strong>4.</strong> Second gap: what the seal has to do.</p>
-<p class="fragment" data-fragment-index="5"><strong>5.</strong> Cover test: none works alone. One shared arrow.</p>
+<p class="fragment" data-fragment-index="3">The conclusion is dashed: the audience drew it, he never said it.</p>
 
 Reading:
-Here is Feynman's argument mapped, one step at a time. The conclusion goes at the top, though he never said it aloud. His demonstration is the one stated premise.
+Here is Feynman's argument mapped, one step at a time, from the end of the passage you read in the first block. His words give one stated premise: at freezing point, this rubber has no resilience. That box goes in first, worded as he put it. The conclusion goes at the top, but it is dashed and tagged "unstated", because he never said it: "some significance for our problem" is only a hint, and the audience drew the conclusion themselves.
 
 Then the two gaps from the first block. The night before the launch was the coldest in the shuttle's history: the temperature at the launch pad fell to about 18 °F (−8 °C), and ice hung from the launch tower. That is the first unstated premise. The second is what the seal had to do. When a booster fires, its joints flex open very slightly, and the rubber rings must spring out at once to keep the hot gas in. A ring that stays squashed for a few seconds leaves a gap. Feynman's audience had been hearing about both for days, which is why he did not need to say them.
 
-All three boxes share one arrow. Cover any one and the others show nothing about the disaster.
-
-Note: Four clicks. Temperatures follow Wikipedia's "Space Shuttle Challenger disaster", which cites the Rogers Commission report and Allan McDonald's memoir; launch-time air temperature is usually given as about 36 °F.
-
----
-
-## Worked example: the same argument in standard form
-
-<!-- outcome: 3 model -->
+All three premises share one arrow. Cover any one and the others show nothing about the disaster. In standard form, each unstated line is marked so a reader can see which words are yours:
 
 ```standard
-At 32 °F the seal rubber doesn't spring back for some seconds.
+At 32 degrees this rubber has no resilience.
 (unstated) The seal was below freezing on the morning of the launch.
 (unstated) The seal works only if the rubber springs back at once.
 So, cold probably made the seal fail.
 ```
 
-Mark every premise you added, so a reader can see which words are yours.
+Notice the word "probably". Even with all three premises, a demonstration in a glass of water makes the conclusion likely, not certain. The inquiry went on to confirm it with tests and photographs of the launch.
 
-Reading:
-The same argument in standard form. Each unstated premise gets its own numbered line, like any other premise, and is marked so that nobody mistakes your words for the speaker's.
-
-Read it back as "1, and 2, and 3, so 4". It now makes sense to someone who was not in the room and who has never seen a rocket booster. That is a good test that you have found every gap. Notice the word "probably" in the conclusion. Even with all three premises, a demonstration in a glass of water makes the conclusion likely, not certain. The inquiry went on to confirm it with tests and photographs of the launch.
-
-Note: Reference if short of time; the map slide carries the same content.
+Note: Five clicks: the mark, the stated box, the conclusion the audience drew, the two unstated premises, the shared arrow. The quotation is the end of the one on the first slide. Temperatures follow Wikipedia's "Space Shuttle Challenger disaster", which cites the Rogers Commission report and Allan McDonald's memoir; launch-time air temperature is usually given as about 36 °F. The separate standard-form slide for this example was folded into this Reading.
 
 ---
 
@@ -433,19 +448,19 @@ Note: Reference if short of time; the map slide carries the same content.
 <!-- outcome: 3 model -->
 
 ```passage
-{Because} [p1@1: you obviously have no control over events that occurred before your birth], and {because} [p2@1: these earlier events determined the later ones], {it follows that} [ic@2: you have no control over your present actions]. {In short}, [c@3: you do not have free will].
+{Because} [p1: you obviously have no control over events that occurred before your birth], and {because} [p2: these earlier events determined the later ones], {it follows that} [ic: you have no control over your present actions]. {In short}, [c: you do not have free will].
 ```
 
 <p class="credit">[@cahn-2018, part 5]</p>
 
 ```argmap
-C*: You do not have free will                                 @3
+C*: You do not have free will                                 @2
 IC: You have no control over your present actions            @2
-P1: You have no control over events before your birth        @1
-P2: Those earlier events determined the later ones           @1
+P1: You have no control over events before your birth        @2
+P2: These earlier events determined the later ones           @2
+P1 + P2 -> IC   @3
 U (unstated): If you have no control over your actions, you do not have free will   @4
-P1 + P2 -> IC   @2
-IC + U -> C     @4
+IC + U -> C     @5
 ```
 
 Reading:
@@ -453,7 +468,7 @@ Unstated premises can sit anywhere in a chain, and they go on the step whose gap
 
 The first step, from P1 and P2 to the intermediate conclusion, has no gap: if earlier events fix later ones and you could not control the earlier ones, you cannot control the later ones. The second step is different. "In short" makes it sound like a restatement, but the conclusion brings in something new: *free will*. The step needs a claim about what free will is. That unstated premise goes on the upper arrow, beside the intermediate conclusion, and nowhere else.
 
-Note: Four clicks. Checked against Cahn, *Exploring Philosophy* (6th ed.), introduction to the free-will readings. Philosophers called compatibilists reject exactly U; mention it if asked.
+Note: Five clicks: the marks, the stated boxes, the first arrow, the dashed box, its arrow. Checked against Cahn, *Exploring Philosophy* (6th ed.), introduction to the free-will readings. Philosophers called compatibilists reject exactly U; mention it if asked.
 
 ---
 
@@ -516,23 +531,31 @@ Note: Three clicks. In a map, an objection is drawn with `-x` to the claim it at
 
 <img class="sticker" src="deck-images/u02/rock.png" alt="A plain grey rock sitting on a patch of grass">
 
-```argmap
-C*: The Bear Patrol is working
-P: Since the patrol started, no bears have been seen       @2
-U (unstated): If no bears are seen after a patrol starts, the patrol is the reason   @3
-O: By that reasoning, a rock keeps tigers away: no tigers are seen near it   @4
-P + U -> C   @3
-O -x U   @4
+```passage
+**Homer:** [p: We haven't seen a single bear since the Bear Patrol started]. {So} [c: it's working].
+
+**Lisa:** Then this rock keeps tigers away. We haven't seen a single tiger since I picked it up.
 ```
 
-<p class="credit">after [@simpsons-1996]</p>
+```argmap
+C*: The Bear Patrol is working                                                @2
+P: No bears have been seen since the patrol started                           @2
+U (unstated): If no bears are seen after the patrol starts, the patrol is the reason   @3
+P + U -> C   @4
+O: By the same reasoning, Lisa's rock keeps tigers away                       @5
+O -x U   @5
+```
+
+<p class="fragment" data-fragment-index="6">Charity is not repair: Homer would accept the dashed premise, and it is false. That is the finding.</p>
 
 Reading:
-In an episode of the cartoon *The Simpsons*, a bear wanders into the town of Springfield. The mayor sets up an expensive Bear Patrol. No more bears are seen, and Homer Simpson concludes, roughly, that the patrol is working. His daughter Lisa picks up a rock and tells him it keeps tigers away: after all, there are no tigers around.
+In an episode of the cartoon *The Simpsons*, a bear wanders into the town of Springfield. The mayor sets up an expensive Bear Patrol, and no more bears are seen. The passage is our paraphrase of what Homer Simpson and his daughter Lisa say next.
 
 Homer's stated premise is true. The gap is the step from "no bears since" to "because of the patrol", and the unstated premise that closes it is false: things that were going to happen anyway (no bears) happen after all sorts of things. Lisa does not argue about bears at all. She gives the unstated premise a case where it obviously fails, and her objection lands on the dashed box.
 
-Note: Three clicks. Homer's and Lisa's lines are paraphrased, not quoted. The scene is described in Wikipedia's article on "Much Apu About Nothing" (season 7, 1996); the episode was not watched for this slide.
+Notice what the principle of charity does and does not ask of you here. It asks for the premise Homer would accept, and this is it. It does not ask you to repair a bad argument until it is good. If the only premise that closes the gap is one the speaker would accept but that is false or doubtful, that is the finding: the argument fails there.
+
+Note: Six clicks. Homer's and Lisa's lines are paraphrased for the course, not quoted. The scene is described in Wikipedia's article on "Much Apu About Nothing" (season 7, 1996); the episode was not watched for this slide. The last click is the limit of charity: say it aloud.
 
 ---
 
@@ -540,23 +563,42 @@ Note: Three clicks. Homer's and Lisa's lines are paraphrased, not quoted. The sc
 
 <!-- outcome: 4 model -->
 
+```passage
+[p: Every flight with seal damage has come home safely]. {So} [c: it is safe to fly again].
+```
+
+<p class="fragment" data-fragment-index="2">Feynman found NASA's managers reasoning like this before <em>Challenger</em>. Where is the gap?</p>
+
+Reading:
+Before *Challenger*, engineers had found damage to the seals after many flights: rubber partly burned away, and soot blown past the rings. Every one of those flights had come home safely. Feynman found that managers had reasoned from this to the safety of the next flight. In his own report he wrote: "The argument that the same risk was flown before without failure is often accepted as an argument for the safety of accepting it again" [@feynman-1986, appendix F]. The passage on the slide is our summary of that reasoning, in the words someone might have used.
+
+Mark it first. One premise, one conclusion, joined by "so". The premise is about flights that have already happened; the conclusion is about one that has not. That is a gap, and the next slide fills it.
+
+Note: Two clicks. The passage is written for the course from Feynman's description; nobody is quoted in it. Feynman's sentence is checked against Wikiquote (Richard Feynman, section on the Rogers Commission Report, Appendix F), which links the NASA copy of the report; that page could not be opened from here.
+
+---
+
+## Building a map: "it flew before"
+
+<!-- outcome: 4 model -->
+
 ```argmap
-C*: It is safe to fly again with the same seal damage
-P: Earlier flights with seal damage came back safely      @2
-U (unstated): A danger that hasn't caused a disaster yet won't cause one next time   @3
-O: "When playing Russian roulette the fact that the first shot got off safely is little comfort for the next."   @4
-P + U -> C   @3
-O -x U   @4
+C*: It is safe to fly again                                                   @2
+P: Every flight with seal damage has come home safely                         @2
+U (unstated): What hasn't caused a disaster yet won't cause one   @3
+P + U -> C   @4
+O: "When playing Russian roulette the fact that the first shot got off safely is little comfort for the next."   @5
+O -x U   @5
 ```
 
 <p class="credit">[@feynman-1986, appendix F]</p>
 
 Reading:
-Before *Challenger*, engineers had found damage to the seals after many flights: rubber partly burned away, and soot blown past the rings. Every one of those flights had come home safely. Feynman found that managers had reasoned from this to the safety of the next flight. In his own report he wrote: "The argument that the same risk was flown before without failure is often accepted as an argument for the safety of accepting it again."
+Here is the passage from the last slide mapped. The two stated boxes come straight from it. The stated premise is true. The unstated premise that closes the gap says that past survival guarantees future survival: it is the one the managers needed, and the one they would have accepted.
 
-Map it and the gap shows. The stated premise is true. The unstated premise that closes the gap says that past survival guarantees future survival. Feynman's objection goes straight at it. In Russian roulette, a gamble with a loaded revolver, surviving the first pull of the trigger tells you nothing about the second. A danger that is not understood can strike at any time.
+Feynman's objection, from the same appendix, goes straight at it. In Russian roulette, a gamble with a loaded revolver, surviving the first pull of the trigger tells you nothing about the second. A danger that is not understood can strike at any time. As with the Bear Patrol, charity found the premise; the premise is what fails.
 
-Note: Three clicks. Both Feynman sentences are checked against Wikiquote (Richard Feynman, section on the Rogers Commission Report, Appendix F), which links the NASA copy of the report; that page could not be opened from here.
+Note: Four clicks: the stated boxes, the dashed box, the arrow, the objection. Feynman's sentence is checked as on the previous slide.
 
 ---
 
@@ -564,23 +606,27 @@ Note: Three clicks. Both Feynman sentences are checked against Wikiquote (Richar
 
 <!-- outcome: 4 model -->
 
-A $15 federal minimum wage by 2025, estimated by the Congressional Budget Office in 2021:
+```passage
+**For:** [p: A $15 minimum wage would give 17 million people a raise and lift 900,000 out of poverty]. {So} [c: Congress should pass it].
 
-| | Argument for | Argument against |
-|---|---|---|
-| Stated | 17 million get a raise; 900,000 leave poverty | 1.4 million lose their jobs |
-| Unstated | The gains outweigh the lost jobs | The lost jobs outweigh the gains |
+**Against:** [p: A $15 minimum wage would cost 1.4 million people their jobs]. {So} [c: Congress should reject it].
+```
 
-<p class="credit">[@selyukh-2021]</p>
+<p class="credit">Figures: [@selyukh-2021]</p>
 
-<p class="fragment" data-fragment-index="1">Both accept the estimate. They disagree about what neither says aloud.</p>
+| | Unstated premise |
+|---|---|
+| For | The raises outweigh the lost jobs |
+| Against | The lost jobs outweigh the raises |
+
+<p class="fragment" data-fragment-index="2">Both accept the estimate. They disagree about what neither says aloud.</p>
 
 Reading:
-Raising the minimum wage is a long-running dispute in the United States, where the federal minimum has been $7.25 an hour since 2009. In 2021 the Congressional Budget Office, Congress's non-partisan forecaster, estimated what a $15 minimum would do: raise wages for at least 17 million people, lift about 900,000 out of poverty, and put about 1.4 million out of work.
+Raising the minimum wage is a long-running dispute in the United States, where the federal minimum has been $7.25 an hour since 2009. In 2021 the Congressional Budget Office, Congress's non-partisan forecaster, estimated what a $15 minimum by 2025 would do: raise wages for at least 17 million people, lift about 900,000 out of poverty, and put about 1.4 million out of work. The two short arguments on the slide are written for the course, one from each side.
 
 Supporters cite the first two figures; opponents cite the third. Each argument has a gap, because none of these figures, on its own, says what Congress should do. Supply the unstated premises and you find the real disagreement: a judgement about how to weigh raises for many against lost jobs for some. Shouting the figures at each other will never settle that. Arguing about the unstated premise might.
 
-Note: One click. Figures checked against NPR's text edition, "$15 Minimum Wage Would Reduce Poverty But Cost Jobs, CBO Says" (Alina Selyukh, 8 February 2021). Keep this even-handed: the point is where each side's weight falls, not who is right.
+Note: Two clicks: the marks, then the point. Both arguments are written for the course; nobody is quoted. Figures checked against NPR's text edition, "$15 Minimum Wage Would Reduce Poverty But Cost Jobs, CBO Says" (Alina Selyukh, 8 February 2021). Keep this even-handed: the point is where each side's weight falls, not who is right.
 
 ---
 
@@ -588,7 +634,9 @@ Note: One click. Figures checked against NPR's text edition, "$15 Minimum Wage W
 
 <!-- outcome: 4 practice -->
 
-> Since reason alone can never produce any action or give rise to volition [desire], I infer that the same faculty [reason] is incapable of preventing volition …
+```passage marks=off
+Since reason alone can never produce any action or give rise to volition [desire], I infer that the same faculty [reason] is incapable of preventing volition …
+```
 
 <p class="credit">[@hume-1739], as quoted in Salmon</p>
 
@@ -708,9 +756,9 @@ Note: Five clicks. Checked against Wikiquote (Richard Feynman, section on the Ro
 ```argmap
 C*: Earlier safe flights are no guarantee that the next will be safe
 P1: Erosion and blow-by are not what the design expected                @2
-P2: The seals are not working as designed                              @2
+P2: The equipment is not operating as expected                        @2
 U (unstated): A part that misbehaves in ways nobody understands may misbehave worse next time   @3
-P3: The seals may fail more badly on a later flight                    @3
+P3: There is a danger it can go even further wrong                     @3
 P1 -> P2   @2
 P2 + U -> P3   @3
 P3 -> C   @4
@@ -721,11 +769,11 @@ P3 -> C   @4
 <p class="fragment" data-fragment-index="4"><strong>3.</strong> The conclusion follows.</p>
 
 Reading:
-The map is a chain of three steps. The first arrow is short: damage the design did not expect means the seals are not working as designed. The last arrow is short too: if worse failure is possible, past safe flights guarantee nothing.
+The map is a chain of three steps. The first arrow is short: damage the design did not expect means the equipment is not operating as expected. The last arrow is short too: if worse failure is possible, past safe flights guarantee nothing.
 
-The middle step has the gap. Feynman's "therefore" runs from "not working as designed" to "may fail worse next time". What joins them is a claim he does not state: that a part misbehaving in ways nobody understands might misbehave in bigger ways too. It shares the arrow with P2. Step 6 asks which premise is weakest. NASA's managers would have had to deny the unstated premise, and they could not explain why the damage varied from flight to flight. Feynman's argument is strong exactly where theirs was weak.
+The middle step has the gap. Feynman's "therefore" runs from "not operating as expected" to "even wider deviations" next time. What joins them is a claim he does not state: that a part misbehaving in ways nobody understands might misbehave in bigger ways too. It shares the arrow with P2. Step 6 asks which premise is weakest. NASA's managers would have had to deny the unstated premise, and they could not explain why the damage varied from flight to flight. Feynman's argument is strong exactly where theirs was weak.
 
-Note: Three clicks. The text in P1 is Feynman's; P2, P3 and U are reworded so each box stands alone.
+Note: Three clicks. P1 and P2 are Feynman's words from the previous slide; C and P3 are shortened from his so each box stands alone; U is ours.
 
 ---
 
@@ -777,7 +825,7 @@ Note: Ten minutes. Both passages are written for the course from Wikipedia's acc
 
 ```argmap
 CE*: Don't launch until the seals are warmer than 53 °F
-E: There is no evidence the seals work below 53 °F
+E: There are no test results for seals colder than 53 °F
 UE (unstated): Don't launch unless there is evidence it is safe
 CM: The launch can go ahead
 M: The evidence that cold makes the seals fail is inconclusive
@@ -803,13 +851,13 @@ Note: Answer slide for the previous question. "Burden of proof" returns in units
 <!-- outcome: none -->
 
 - A **gap**: the stated premises don't reach the conclusion.
-- The **unstated premise** is the smallest claim that closes the gap and that the speaker would accept.
-- On a map it is a **dashed box** on a shared arrow. In standard form it is marked "unstated".
+- The **unstated premise**: by the **principle of charity**, the most sensible claim that closes the gap and that the speaker would accept.
+- On a map: a **dashed box** on a shared arrow. In standard form: marked "unstated".
 - It is very often the **weakest** part: aim objections there.
 - For a long passage: conclusion, steps, arrows, **gaps**, then judge.
 
 Reading:
-If you remember one thing, remember to say the silent part out loud. Most of the arguments that go wrong, from a cartoon Bear Patrol to a launch decision, go wrong in a premise nobody stated.
+If you remember one thing, remember to say the silent part out loud, in the most charitable form the speaker would accept, and then ask whether it is true. Charity is not repair: if that premise is false, the argument fails there. Most of the arguments that go wrong, from a cartoon Bear Patrol to a launch decision, go wrong in a premise nobody stated.
 
 Note: One minute.
 
@@ -826,12 +874,13 @@ Note: One minute.
 | **Gap** | What is missing when the stated premises, even if true, don't reach the conclusion. |
 | **Unstated premise** | A premise an argument needs but does not say. |
 | **The two tests** | A good unstated premise closes the gap, and the speaker would accept it. |
+| **Principle of charity** | When you restate or fill in someone's argument, choose the reading that makes it as strong and sensible as the text allows, in words the author would accept. |
 | **The recipe** | Write "If [premises], then [conclusion]"; make it general; check the two tests. |
-| **Straw man** | Pinning on a speaker a claim they would reject, so it is easier to attack. |
+| **Straw man** | Breaking the principle of charity: pinning on a speaker a claim they would reject, so it is easier to attack. |
 | **Objection** | A reason against a claim. On a map, drawn with a crossed arrow to the claim it attacks. |
 
 Reading:
-This is your glossary for the lecture, alongside the terms from 2A (linked premises, separate reasons, intermediate conclusion, the cover test). If you can explain each term and give an example of your own, you are ready for the unit activity.
+This is your glossary for the lecture, alongside the terms from 2A (linked premises, separate reasons, intermediate conclusion, the cover test). The principle of charity comes from 1A; here it decides which unstated premise to supply. If you can explain each term and give an example of your own, you are ready for the unit activity.
 
 Note: Reference.
 
@@ -845,15 +894,15 @@ Note: Reference.
 
 Q: "Donald is an Air Force general, so he must know about rubber seals." Is there a gap? Which sign shows it?
 
-Q: "Gwyneth has a fever, so she should stay home today." Supply the unstated premise.
+Q: "Gwyneth has a fever, so she should stay home today." Which unstated premise is the most charitable? (a) "Anyone who feels at all unwell must stay in bed." (b) "Fevers are common." (c) "Someone with a fever should stay home."
 
-Q: Write the argument in the previous question in standard form, and say whether its two premises share an arrow on a map.
+Q: Write the argument in the previous question in standard form, with your answer as its unstated premise, and say whether its two premises share an arrow on a map.
 
 Q: "Nobody has been hurt on this ride yet, so it's safe." Where should an objection aim?
 
 Q: "Phones distract students, so schools that ban them will see better grades. Better grades get more students into college. So schools should ban phones." Find the chain, and one unstated premise.
 
 Reading:
-Answers. (1) Yes: the conclusion mentions rubber seals, which the premise does not. The missing claim is roughly "Air Force generals know about rubber seals". (In fact General Donald Kutyna, on the inquiry, did: he was the one who nudged Feynman towards the cold.) (2) "Someone with a fever should stay home." (3) 1. Gwyneth has a fever. 2. *(unstated)* Someone with a fever should stay home. So, 3. Gwyneth should stay home today. On a map they share one arrow, as every unstated premise does with the premise it completes. (4) At the unstated premise, "what hasn't hurt anyone yet won't hurt anyone": Feynman's Russian roulette. (5) The chain: phones distract, so a ban improves grades; better grades get more students into college; so ban phones. One unstated premise, at the last step: "schools should do what gets more students into college." There is another in the first step: "students who are less distracted get better grades."
+Answers. (1) Yes: the conclusion mentions rubber seals, which the premise does not. The missing claim is roughly "Air Force generals know about rubber seals". (In fact General Donald Kutyna, on the inquiry, did: he was the one who nudged Feynman towards the cold.) (2) (c). It closes the gap, and Gwyneth would accept it. (a) also closes the gap, but it claims far more than she needs and is false: a straw man. (b) is true, but it does not close the gap: there is still no *should*. (3) 1. Gwyneth has a fever. 2. *(unstated)* Someone with a fever should stay home. So, 3. Gwyneth should stay home today. On a map they share one arrow, as every unstated premise does with the premise it completes. (4) At the unstated premise, "what hasn't hurt anyone yet won't hurt anyone": Feynman's Russian roulette. (5) The chain: phones distract, so a ban improves grades; better grades get more students into college; so ban phones. One unstated premise, at the last step: "schools should do what gets more students into college." There is another in the first step: "students who are less distracted get better grades."
 
 Note: Five minutes at the end of class, or leave for the reading. One question per outcome, in order.

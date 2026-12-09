@@ -147,6 +147,11 @@ if (!deck) {
     container.replaceWith(wrap);
     wrap.append(figure, text);
     text.append(...rest);
+    // A passage the map was drawn from reads first: passage on the left, its map on the right.
+    if (text.querySelector('.passage')) {
+      wrap.classList.add('passage-first');
+      wrap.prepend(text);
+    }
     fit();
   };
 
