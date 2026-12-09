@@ -5,6 +5,7 @@ import 'reveal.js/reveal.css';
 import 'reveal.js/theme/white.css';
 import './slides.css';
 import { buildDeck } from '../diagram/deck';
+import { parseBibtex, type Reference } from '../diagram/refs';
 import { findLesson } from '../lesson/registry';
 
 // Decks are Markdown files in decks/, bundled at build time like lessons.
@@ -14,11 +15,19 @@ const sources = import.meta.glob(['../../decks/*.md', '!../../decks/README.md'],
   import: 'default',
   eager: true,
 }) as Record<string, string>;
+// course/refs.bib holds the sources that `[@key]` citations in a deck refer to.
+const bibSources = import.meta.glob('../../course/refs.bib', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
+let references: Reference[] = [];
+try {
+  references = Object.values(bibSources).flatMap((src) => parseBibtex(src));
+} catch (error) {
+  console.error(error);
+}
 const decks = Object.entries(sources)
   .map(([path, src]) => {
     const id = path.split('/').pop()!.replace(/\.md$/, '');
     // Exported PNGs live next to this page (see scripts/export-diagrams.ts).
-    return buildDeck(id, src, findLesson, (n) => `diagrams/${id}/${n}.png`);
+    return buildDeck(id, src, findLesson, (n) => `diagrams/${id}/${n}.png`, references);
   })
   .sort((a, b) => a.title.localeCompare(b.title));
 

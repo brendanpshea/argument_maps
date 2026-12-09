@@ -169,3 +169,139 @@ show the finished diagram (everything from every click). On a
 slide, hover over a diagram for a **PNG** download link, to paste into
 other slides, handouts, or an LMS. The build fails if any diagram has an
 error, and `npm test` checks every deck too.
+
+## Teaching to the outcomes
+
+Every lecture must teach to its stated learning outcomes, and the build shows
+whether it does. Tag each slide with an HTML comment (readers never see it, and
+reveal's own `<!-- .slide: … -->` comments keep working):
+
+| Comment | Meaning |
+|---|---|
+| `<!-- outcomes -->` | On the slide that lists the outcomes. The outcomes are the items of the **first ordered list** on that slide (Markdown emphasis is dropped in the report). Outcome 1 is the first item. |
+| `<!-- outcome: 2 teach -->` | Outcome 2 is **taught** here: the idea or definition is stated. |
+| `<!-- outcome: 2 model -->` | A **worked example**, done for the student. |
+| `<!-- outcome: 2 practice -->` | The student **does one**. |
+| `<!-- outcome: 2 check -->` | The end-of-lecture **self-test**. |
+| `<!-- outcome: 1, 3 model -->` | Outcome numbers are separated by commas; one role per comment. |
+| `<!-- outcome: none -->` | A **framing** slide: title, the outcomes list, takeaways, glossary, references. |
+
+A slide may carry several tag comments, anywhere in its body. Tags inside code
+fences are ignored.
+
+````markdown
+## What you will be able to do
+<!-- outcomes -->
+<!-- outcome: none -->
+
+1. **Find** the conclusion of a short argument.
+2. **Write** it in standard form.
+
+---
+
+## The conclusion
+<!-- outcome: 1 teach -->
+
+> The conclusion is the claim the argument is trying to get you to accept.
+````
+
+`npm run check:decks` prints, for each deck, a table with the number of slides
+that teach, model, practise and check each outcome, then the problems below with
+the slide number and heading, and exits 1 if any deck has an error.
+`npm run build` runs it at the end as a report only (`--report-only` always exits
+0), so the build does not fail on it yet. `npm test` does not require it of the
+existing decks. A deck without an `<!-- outcomes -->` slide gets the single
+warning "no outcome tags".
+
+**Errors** (decks that have an outcomes slide):
+
+- an outcome with no `teach` slide, fewer than 2 `model` slides, no `practice` slide, or no `check` slide;
+- an outcome whose first `practice` slide comes before its second `model` slide;
+- a tag naming an outcome number the list does not have, a tag that cannot be read, or a slide with no tag at all;
+- a `Q:` question that assumes other people are present (*partner*, *neighbour*, *person next to you*, *in pairs*, *with a pair*, *your group*, *in groups*, *as a class*, *with a classmate*, *turn to*). Online students answer alone, so write the question so that it works for one person.
+
+**Warnings:**
+
+- more than 2 slides in a row without a visual (an argmap, flow chart, passage, image, `IMAGE:` placeholder, table or block quote on the slide itself, not in its `Reading:`); `outcome: none` slides are skipped, neither counted nor breaking the run;
+- more than 40 slides (the generated References slides are not counted).
+
+## Marked-up passages
+
+A `passage` block shows a passage with its conclusion, premises and indicator
+words marked, so students learn to find them. Marks can switch on one click at a
+time.
+
+````markdown
+```passage
+[c@2: You should take an umbrella], {because}@2 [p1@3: it's going to rain] and [p2@4: you have a long walk]. [x: My cousin never carries one.]
+
+A second paragraph, with **bold** and *italics* if you need them.
+```
+````
+
+| Write | Marks |
+|---|---|
+| `[c: …]` | the conclusion: bold, solid amber underline, tag CONCLUSION |
+| `[p: …]`, `[p1: …]`, `[p2: …]` | a premise: green, dashed underline, tag PREMISE or P1, P2 … |
+| `{…}` | an indicator word: a small rounded outline box |
+| `[x: …]` | not part of the argument: faded, tag ASIDE |
+| anything else | plain text. A `[` that is not followed by a mark name and a colon is plain text too. |
+| `[c@2: …]`, `{because}@2` | the mark switches on at click 2 (the same numbers as `@2` in diagrams, so a passage and a map can be revealed together). The **text is always visible**; only the colour, underline and tag change. Without `@n` the mark is on from the start. |
+
+The colours are the diagram palette (amber conclusion, green support), so the
+passage and the map beside it agree. Nothing depends on colour alone: the tag,
+the underline style and the weight differ, and the tags are real text that
+screen readers read. In the handout and in `&print-pdf` every mark is on.
+
+Put `marks=off` on the fence line (```` ```passage marks=off ````) to show the
+same text with the same typography and no marks, for a "try it yourself" slide.
+Blank lines make paragraph breaks.
+
+A passage that cannot be read is an error, shown on the slide in the same red box
+as a broken diagram and failing `npm run diagrams` and the tests: an unclosed `[`
+or `{`, an unknown mark such as `[q: …]`, a mark inside another mark (marks do not
+nest), or an unknown option. A passage counts as a visual for the deck report,
+and is not exported as a PNG (it is HTML, and diagram numbers are unchanged).
+
+## Citations
+
+Sources live in `course/refs.bib`, an ordinary BibTeX file (entries
+`@type{key, field = {value} | "value" | number, …}`, nested braces, `%`
+comments, any case for field names). The fields used are `author`, `editor`,
+`title`, `shorttitle`, `year`, `translator`, `journal` or `booktitle`, `volume`,
+`number`, `pages`, `publisher`, `url` and `note`. Authors are separated by ` and `;
+`Last, First` and `First Last` both work, and a single name such as `{{Plato}}`
+stays as it is.
+
+```bibtex
+@book{plato-apology,
+  author = {{Plato}},
+  title  = {Apology},
+  note   = {Translations from Plato are the course author's own unless noted},
+}
+```
+
+In a deck, write `[@key]` or `[@key, locator]` anywhere outside code, including
+inside `Reading:` and `Note:` text and `<p class="credit">` lines. The locator is
+free text (`29a`, `ch. 19`, `29a, our translation`).
+
+| You write | The slide shows |
+|---|---|
+| `[@plato-apology, 29a]` | Plato, *Apology* 29a (a work with no year: author, title, locator; `shorttitle` is used when present) |
+| `[@austen1813, ch. 19]` | Austen 1813, ch. 19 (author and year) |
+| two authors / three or more | Smith and Brown 2010 / Smith et al. 2010 |
+
+Each citation is a `<cite class="ref" data-key="key">`. A deck with at least one
+citation gets a **References** slide as its last slide, made by the build: full
+entries sorted by author, then year, in a simple author-date style (italic titles
+for books, quoted titles for articles, translator, a link for the URL). It counts
+as a framing slide for the outcomes report and not toward the 40-slide limit. It
+has 14 entries at most, in smaller type (`compact`) from 9 entries or when the
+entries are long, and carries on to a "References (continued)" slide when needed.
+It prints as an ordinary page in the handout.
+
+An unknown key is an error: it is shown in a red box on the slide and
+`npm run diagrams` (part of `npm run build`) and `npm test` fail, naming the deck,
+the slide and the key. Entries that no deck cites are fine. Check a file with
+`npx tsx scripts/check-decks.ts`, which also reads `refs.bib` and stops on a syntax
+error in it.

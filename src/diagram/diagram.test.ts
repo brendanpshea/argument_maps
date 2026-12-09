@@ -5,6 +5,7 @@ import { compileLesson } from '../lesson/compile';
 import { lessonImageFiles } from '../lesson/lessonImages';
 import type { Lesson } from '../model/types';
 import { buildDeck } from './deck';
+import { parseBibtex } from './refs';
 import { parseArgmap } from './parse';
 import { renderDiagramSvg } from './svg';
 import { claimStatuses } from '../model/dialectic';
@@ -218,9 +219,12 @@ describe('deck readings', () => {
 describe('decks', () => {
   const decks = readdirSync(join(root, 'decks')).filter((f) => f.endsWith('.md') && f !== 'README.md');
 
-  it.each(decks)('%s: every diagram renders', (file) => {
-    const deck = buildDeck(file, readFileSync(join(root, 'decks', file), 'utf8'), (id) => lessons.get(id));
+  const references = parseBibtex(readFileSync(join(root, 'course', 'refs.bib'), 'utf8'));
+
+  it.each(decks)('%s: every diagram, passage and citation renders', (file) => {
+    const deck = buildDeck(file, readFileSync(join(root, 'decks', file), 'utf8'), (id) => lessons.get(id), undefined, references);
     for (const d of deck.diagrams) expect(d.errors, `diagram ${d.index}`).toEqual([]);
+    expect(deck.errors.map((e) => `${file}, slide ${e.slide}: ${e.message}`)).toEqual([]);
     expect(deck.markdown).not.toMatch(/```argmap/);
   });
 

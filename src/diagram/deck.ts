@@ -4,6 +4,9 @@ import type { Diagram } from './model';
 import { parseArgmap } from './parse';
 import { describeFlow, parseFlow, renderFlowSvg, type FlowChart } from './flow';
 import { describe, renderDiagramSvg } from './svg';
+import { parsePassage, renderPassage } from './passage';
+import { CITATION, citationHtml, referenceHtml, sortReferences, type Reference } from './refs';
+import { esc, inline } from './text';
 
 /** One ```argmap or ```flow block in a deck, numbered from 1 in the order they appear (one sequence for both). */
 export interface DeckDiagram {
@@ -37,8 +40,41 @@ export interface Deck {
   images: DeckImage[];
   /** How many slides have a `Reading:` block (student-facing prose; see decks/README.md). */
   readings: number;
-  /** How many slides the deck has. */
+  /** How many slides the deck has (including a generated References slide). */
   slides: number;
+  /** The learning outcomes: the items of the first ordered list on the slide marked `<!-- outcomes -->`. */
+  outcomes: string[];
+  /** What each slide teaches and shows, for the deck report (src/diagram/deckReport.ts). */
+  slideInfo: DeckSlide[];
+  /** Problems in passages and citations, with the slide they are on. (Diagram errors are in `diagrams`.) */
+  errors: DeckError[];
+}
+
+export type OutcomeRole = 'teach' | 'model' | 'practice' | 'check';
+
+/** One `<!-- outcome: 2 model -->` comment: `role` is 'none' for a framing slide, 'invalid' if it can't be read. */
+export interface OutcomeTag {
+  outcomes: number[];
+  role: OutcomeRole | 'none' | 'invalid';
+  /** The comment's text, for an invalid tag. */
+  raw?: string;
+}
+
+export interface DeckSlide {
+  /** The slide's number, from 1: the page in the handout. */
+  index: number;
+  heading: string;
+  tags: OutcomeTag[];
+  questions: number;
+  /** Has an argmap, flow chart, passage, image, table or block quote. */
+  visual: boolean;
+  /** Made by the build (the References slide), not written in the deck. */
+  generated?: boolean;
+}
+
+export interface DeckError {
+  slide: number;
+  message: string;
 }
 
 /** A picture a deck asks for but doesn't have yet. */
@@ -50,14 +86,7 @@ export interface DeckImage {
 
 const FENCE = /^```(argmap|flow)(?![\w-])[ \t]*([^\n]*)\n([\s\S]*?)^```[ \t]*$/gm;
 
-const esc = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;');
-
-/** The inline Markdown a question may use: **bold**, *italics* and `code`. */
-const inline = (t: string) =>
-  esc(t)
-    .replace(/`([^`]+)`/g, '<code>$1</code>')
-    .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
-    .replace(/\*([^*]+)\*/g, '<em>$1</em>');
+const PASSAGE_FENCE = /^```passage(?![\w-])[ \t]*([^\n]*)\n([\s\S]*?)^```[ \t]*$/gm;
 
 /** Options after `argmap`, e.g. `lesson=zoos step=2 kind=explanation`. */
 function parseOptions(info: string): Record<string, string> {
@@ -66,18 +95,93 @@ function parseOptions(info: string): Record<string, string> {
   return options;
 }
 
+/** Which slide (from 1, counting only slides with something on them) a position in the source is on. */
+function slideAt(source: string, offset: number): number {
+  const chunks = source.split(/^---$/m);
+  let pos = 0;
+  let n = 0;
+  for (const chunk of chunks) {
+    if (chunk.trim()) n++;
+    pos += chunk.length + 3;
+    if (offset < pos) return Math.max(n, 1);
+  }
+  return Math.max(n, 1);
+}
+
+const OUTCOME_ROLES = ['teach', 'model', 'practice', 'check'];
+
+/** The text of one `<!-- outcome: … -->` comment: `2 model`, `1, 3 practice` or `none`. */
+function parseOutcomeTag(body: string): OutcomeTag {
+  const text = body.trim().toLowerCase();
+  if (text === 'none') return { outcomes: [], role: 'none' };
+  const m = text.match(/^(\d+(?:\s*,\s*\d+)*)\s+([a-z]+)$/);
+  if (!m || !OUTCOME_ROLES.includes(m[2])) return { outcomes: [], role: 'invalid', raw: body.trim() };
+  return { outcomes: m[1].split(',').map((n) => Number(n.trim())), role: m[2] as OutcomeRole };
+}
+
+/** Markdown emphasis, code and links removed, for a heading or list item shown as plain text. */
+const plainText = (t: string) =>
+  t
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
+    .replace(/(\*\*|__|\*|_|`)/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+/** The items of the first ordered list in some lines of Markdown. */
+function firstOrderedList(lines: string[]): string[] {
+  const items: string[] = [];
+  let started = false;
+  for (let k = 0; k < lines.length; k++) {
+    const item = lines[k].match(/^\s*\d+[.)]\s+(.*)$/);
+    if (item) {
+      started = true;
+      items.push(item[1]);
+    } else if (started && lines[k].trim()) {
+      if (/^\s{2,}\S/.test(lines[k])) items[items.length - 1] += ` ${lines[k].trim()}`;
+      else break;
+    } else if (started && !/^\s*\d+[.)]\s/.test(lines.slice(k + 1).find((l) => l.trim()) ?? '')) break;
+  }
+  return items.map(plainText);
+}
+
+const TABLE_ROW = /^\s*\|.*\|\s*$|^\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)+\|?\s*$/;
+const VISUAL_LINE = /<figure class="argmap|<div class="passage|<img[\s>]|!\[[^\]]*\]\(|^IMAGE:[ \t]|^\s*>/;
+
 /**
- * Renders every ```argmap block in a deck. `findLesson` resolves `lesson=` references.
- * `pngPath` gives each diagram's exported PNG (for the download link), if any.
+ * Renders every ```argmap, ```flow and ```passage block in a deck, and the deck's citations.
+ * `findLesson` resolves `lesson=` references. `pngPath` gives each diagram's exported PNG (for the
+ * download link), if any. `references` are the entries of course/refs.bib (see refs.ts) that `[@key]` citations look up.
  */
 export function buildDeck(
   id: string,
   source: string,
   findLesson: (id: string) => Lesson | undefined,
   pngPath?: (index: number) => string,
+  references: Reference[] = [],
 ): Deck {
+  const errors: DeckError[] = [];
+  let passageCount = 0;
+  const withPassages = source.replace(PASSAGE_FENCE, (_, info: string, body: string, offset: number) => {
+    const index = ++passageCount;
+    const options = parseOptions(info);
+    const problems: string[] = [];
+    for (const [name, value] of Object.entries(options)) {
+      if (name !== 'marks') problems.push(`unknown option "${name}" (the only option is marks=off)`);
+      else if (value !== 'on' && value !== 'off') problems.push(`marks=${value} is not allowed (use marks=on or marks=off)`);
+    }
+    const passage = parsePassage(body);
+    problems.push(...passage.errors);
+    if (!passage.paragraphs.length && !problems.length) problems.push('the passage is empty');
+    if (problems.length) {
+      const slide = slideAt(source, offset);
+      for (const message of problems) errors.push({ slide, message: `passage ${index}: ${message}` });
+      const list = problems.map((e) => `<li>${esc(e)}</li>`).join('');
+      return `\n<div class="argmap-error"><strong>Passage ${index} has errors:</strong><ul>${list}</ul></div>\n`;
+    }
+    return `\n${renderPassage(passage, { marks: options.marks !== 'off' })}\n`;
+  });
   const diagrams: DeckDiagram[] = [];
-  const withDiagrams = source.replace(FENCE, (_, type: 'argmap' | 'flow', info: string, body: string) => {
+  const withDiagrams = withPassages.replace(FENCE, (_, type: 'argmap' | 'flow', info: string, body: string) => {
     const index = diagrams.length + 1;
     const options = parseOptions(info);
     let result: { diagram?: Diagram; chart?: FlowChart; errors: string[] };
@@ -125,37 +229,132 @@ export function buildDeck(
     inReading = false;
     return wasOpen ? '\n</div>\n' : '';
   };
-  const markdown = withDiagrams
-    .split('\n')
-    .map((line) => {
-      if (/^(```|~~~)/.test(line)) fenced = !fenced;
-      if (fenced) return line;
-      if (line === '---') slideHasReading = false;
-      if (line === '---' || line.startsWith('Note:')) return closeReading() + line;
-      const reading = line.match(/^Reading:(.*)$/);
-      if (reading && !slideHasReading) {
-        inReading = slideHasReading = true;
-        readings++;
-        return `<div class="reading">\n\n${reading[1].trim()}`;
-      }
-      // `Q: …` is a question for the class, numbered through the deck.
-      const q = line.match(/^Q:[ \t]+(.+)$/);
-      if (q) {
-        questions.push(q[1].trim());
-        // Written as HTML: reveal's `.element` comment would put the class on the last inline element instead.
-        return `<p class="question"><strong>Q${questions.length}.</strong> ${inline(q[1].trim())}</p>`;
-      }
-      // `IMAGE: what it shows | where to get it` holds the place of a picture that isn't in the deck yet.
-      const img = line.match(/^IMAGE:[ \t]+(.+)$/);
-      if (img) {
-        const [description, ...rest] = img[1].split('|').map((part) => part.trim());
-        const source = rest.join(' | ');
-        images.push({ description, source });
-        return `<div class="image-wanted"><strong>Image:</strong> ${esc(description)}${source ? `<small>${esc(source)}</small>` : ''}</div>`;
-      }
-      return line;
-    })
-    .join('\n');
-  const slides = withDiagrams.split(/^---$/m).filter((chunk) => chunk.trim()).length;
-  return { id, title, markdown: markdown + closeReading(), diagrams, questions, images, readings, slides };
+
+  // What each slide holds, collected as the lines go by (for the deck report).
+  const slideInfo: DeckSlide[] = [];
+  let outcomes: string[] = [];
+  const blankSlide = () => ({
+    heading: '',
+    tags: [] as OutcomeTag[],
+    questions: 0,
+    visual: false,
+    /** Past the `Reading:` or `Note:` line: what follows is not on the slide itself. */
+    past: false,
+    lines: [] as string[],
+    used: false,
+    outcomesHere: false,
+  });
+  let slide = blankSlide();
+  const endSlide = () => {
+    if (slide.used) {
+      slideInfo.push({ index: slideInfo.length + 1, heading: slide.heading, tags: slide.tags, questions: slide.questions, visual: slide.visual });
+      if (slide.outcomesHere && !outcomes.length) outcomes = firstOrderedList(slide.lines);
+    }
+    slide = blankSlide();
+  };
+
+  // Citations: `[@key, locator]` becomes a short citation; the keys used are listed on a References slide.
+  const byKey = new Map(references.map((r) => [r.key, r]));
+  const cited: Reference[] = [];
+  const cite = (line: string) =>
+    line
+      .split(/(`[^`]*`)/)
+      .map((piece, k) =>
+        k % 2
+          ? piece
+          : piece.replace(CITATION, (_whole, key: string, locator?: string) => {
+              const ref = byKey.get(key);
+              if (!ref) {
+                errors.push({ slide: slideInfo.length + 1, message: `unknown reference "${key}" (not in refs.bib)` });
+                return `<span class="argmap-error cite-error">unknown reference “${esc(key)}”</span>`;
+              }
+              if (!cited.includes(ref)) cited.push(ref);
+              return citationHtml(ref, locator);
+            }),
+      )
+      .join('');
+
+  const out: string[] = [];
+  for (const rawLine of withDiagrams.split('\n')) {
+    let line = rawLine;
+    if (/^(```|~~~)/.test(line)) fenced = !fenced;
+    if (fenced) {
+      if (line.trim()) slide.used = true;
+      out.push(line);
+      continue;
+    }
+    if (line === '---') {
+      endSlide();
+      out.push(closeReading() + line);
+      slideHasReading = false;
+      continue;
+    }
+    if (line.trim()) slide.used = true;
+    // Outcome tags are HTML comments for the report; they are taken out so nothing of them can show.
+    if (/<!--\s*outcomes?\b/.test(line)) {
+      for (const m of line.matchAll(/<!--\s*outcome:([^>]*?)-->/g)) slide.tags.push(parseOutcomeTag(m[1]));
+      if (/<!--\s*outcomes\s*-->/.test(line)) slide.outcomesHere = true;
+      const stripped = line.replace(/<!--\s*outcomes?\s*(?::[^>]*?)?-->/g, '');
+      if (!stripped.trim()) continue;
+      line = stripped.trimEnd();
+    }
+    if (line.startsWith('Note:') || /^Reading:/.test(line)) slide.past = true;
+    if (!slide.heading) slide.heading = plainText(line.match(/^#{1,6}[ \t]+(.+)$/)?.[1] ?? '');
+    if (!slide.past && (VISUAL_LINE.test(line) || TABLE_ROW.test(line))) slide.visual = true;
+    slide.lines.push(line);
+
+    if (line.startsWith('Note:')) {
+      out.push(closeReading() + cite(line));
+      continue;
+    }
+    const reading = line.match(/^Reading:(.*)$/);
+    if (reading && !slideHasReading) {
+      inReading = slideHasReading = true;
+      readings++;
+      out.push(`<div class="reading">\n\n${cite(reading[1].trim())}`);
+      continue;
+    }
+    // `Q: …` is a question for the class, numbered through the deck.
+    const q = line.match(/^Q:[ \t]+(.+)$/);
+    if (q) {
+      questions.push(q[1].trim());
+      slide.questions++;
+      // Written as HTML: reveal's `.element` comment would put the class on the last inline element instead.
+      out.push(cite(`<p class="question"><strong>Q${questions.length}.</strong> ${inline(q[1].trim())}</p>`));
+      continue;
+    }
+    // `IMAGE: what it shows | where to get it` holds the place of a picture that isn't in the deck yet.
+    const img = line.match(/^IMAGE:[ \t]+(.+)$/);
+    if (img) {
+      const [description, ...rest] = img[1].split('|').map((part) => part.trim());
+      const where = rest.join(' | ');
+      images.push({ description, source: where });
+      out.push(`<div class="image-wanted"><strong>Image:</strong> ${esc(description)}${where ? `<small>${esc(where)}</small>` : ''}</div>`);
+      continue;
+    }
+    out.push(line.startsWith('<figure class="argmap') || line.startsWith('<div class="argmap-error') ? line : cite(line));
+  }
+  endSlide();
+  let markdown = out.join('\n') + closeReading();
+
+  // A deck that cites anything ends with its References: 14 to a slide, in smaller type from 9 up.
+  if (cited.length) {
+    // 14 entries to a slide, or fewer if they are long enough to fill it. Heights are estimated
+    // in pixels of the 1280x800 slide (about 540 are free under the heading) for normal and compact type.
+    const height = (entries: string[], compact: boolean) =>
+      entries.reduce((n, e) => n + Math.ceil(e.replace(/<[^>]*>/g, '').length / (compact ? 88 : 70)) * (compact ? 25 : 35) + (compact ? 10 : 16), 0);
+    const pages: string[][] = [];
+    for (const html of sortReferences(cited).map(referenceHtml)) {
+      const last = pages[pages.length - 1];
+      if (last && last.length < 14 && height([...last, html], true) <= 540) last.push(html);
+      else pages.push([html]);
+    }
+    pages.forEach((page, k) => {
+      const heading = k ? 'References (continued)' : 'References';
+      const compact = page.length > 8 || height(page, false) > 480 ? '\n\n<!-- .slide: class="compact" -->' : '';
+      markdown += `\n\n---\n\n## ${heading}${compact}\n\n<div class="references">\n${page.map((e) => `<p>${e}</p>`).join('\n')}\n</div>\n`;
+      slideInfo.push({ index: slideInfo.length + 1, heading, tags: [{ outcomes: [], role: 'none' }], questions: 0, visual: false, generated: true });
+    });
+  }
+  return { id, title, markdown, diagrams, questions, images, readings, slides: slideInfo.length, outcomes, slideInfo, errors };
 }

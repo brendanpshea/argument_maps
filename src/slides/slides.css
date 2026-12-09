@@ -80,3 +80,29 @@ html:has(body.handout) { height: auto; overflow: auto; }
 .handout .reading-text p { margin: 0 0 0.7em; }
 .handout .reading-text ul, .handout .reading-text ol { margin: 0 0 0.7em; padding-left: 1.4em; }
 .handout .handout-page footer { margin-top: auto; padding-top: 0.2in; font: 8.5pt system-ui, sans-serif; color: #5f6670; }
+
+/* ---- Marked-up passages (```passage; see decks/README.md) ----
+   A block-quote-like panel. Each mark has a tag (real text, so screen readers read it), an underline
+   and a colour from the diagram palette (src/diagram/svg.ts): amber conclusion, green premises.
+   Nothing depends on colour alone: tag text, underline style (solid / dashed) and weight differ.
+   Marks with @n are reveal.js `fragment custom`s: the words are always there; the marking switches on at the click. */
+.reveal .passage { text-align: left; width: 90%; box-sizing: border-box; margin: 0.5em auto; padding: 0.3em 1em; font-size: 0.9em; line-height: 1.75; color: #1f2328; background: #fbf9f4; border-left: 8px solid #8a8f98; border-radius: 6px; }
+.reveal .passage p { margin: 0.45em 0; }
+/* The mark is on: no fragment, or the fragment has come. */
+.reveal .passage .mark { border-radius: 4px; transition: background-color 0.3s ease, color 0.3s ease; }
+.reveal .passage .mark-tag { display: none; font-size: 0.55em; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; vertical-align: 0.2em; margin-right: 0.3em; white-space: nowrap; }
+.reveal .passage .mark:is(:not(.fragment), .fragment.visible) > .mark-tag { display: inline-block; }
+.reveal .passage .mark:is(:not(.fragment), .fragment.visible) > .mark-tag.visually-hidden { display: block; }
+.reveal .passage .mark-c:is(:not(.fragment), .fragment.visible) { font-weight: 700; background: #fdf0d0; text-decoration: underline solid #b7791f 3px; text-underline-offset: 0.2em; text-decoration-skip-ink: none; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.reveal .passage .mark-c:is(:not(.fragment), .fragment.visible) > .mark-tag { color: #7a4d00; }
+.reveal .passage .mark-p:is(:not(.fragment), .fragment.visible) { background: #e8f3e8; text-decoration: underline dashed #2f7d32 3px; text-underline-offset: 0.2em; text-decoration-skip-ink: none; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.reveal .passage .mark-p:is(:not(.fragment), .fragment.visible) > .mark-tag { color: #1e5c22; }
+.reveal .passage .mark-i:is(:not(.fragment), .fragment.visible) { border: 2px solid #3d434b; border-radius: 0.6em; padding: 0 0.4em; margin: 0 0.1em; font-size: 0.92em; font-style: italic; }
+.reveal .passage .mark-x:is(:not(.fragment), .fragment.visible) { color: #666b73; font-style: italic; }
+.reveal .passage .mark-x:is(:not(.fragment), .fragment.visible) > .mark-tag { color: #5a5f67; font-style: normal; }
+/* Paper and PDF (reveal's print-pdf mode and the handout): every fragment is made .visible, so every mark is on. */
+.reveal .references { text-align: left; font-size: 0.7em; line-height: 1.3; }
+.reveal .references p { margin: 0.4em 0; padding-left: 2em; text-indent: -2em; }
+.reveal .slides section.compact .references { font-size: 0.62em; }
+cite.ref { font-style: normal; }
+.reveal .cite-error { display: inline; padding: 0 0.3em; font-size: 0.8em; }
