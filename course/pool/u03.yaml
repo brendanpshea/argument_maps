@@ -875,10 +875,10 @@ entries:
     field: popular
     domain: science
     era: recent
-    author: "John Swartzwelder (writer), 'Much Apu About Nothing'; the speakers are Homer and Lisa Simpson"
+    author: "David X. Cohen (writer), 'Much Apu About Nothing'; the speakers are Homer and Lisa Simpson"
     work: "The Simpsons, season 7, episode 23, 'Much Apu About Nothing'"
     year: 1996
-    where: "Wikipedia, Much Apu About Nothing, 'Cultural references and analysis' sections (the Bear Patrol)"
+    where: "Wikipedia, Much Apu About Nothing, 'Legacy' section (the Bear Patrol)"
     quote: null
     objection_quote: null
     reply_quote: null
@@ -989,7 +989,7 @@ entries:
     work: "Monty Python and the Holy Grail (film), the scene 'Turned me into a newt'"
     year: 1975
     where: "Wikiquote, Monty Python and the Holy Grail, 'Turned me into a newt'"
-    quote: "She turned me into a newt!"
+    quote: "Well, she turned me into a newt!"
     objection_quote: "What makes you think she is a witch?"
     reply_quote: "I got better."
     paraphrase: false
