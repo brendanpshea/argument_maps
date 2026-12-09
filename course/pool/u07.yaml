@@ -185,7 +185,7 @@ entries:
       - "P1: Linus Pauling is a Nobel-winning chemist."
       - "P2 (unstated): Chemical expertise makes his claims about vitamin C and disease reliable."
       - "C: Large doses of vitamin C prevent colds and treat cancer."
-      - "O: Pauling's expertise is in chemistry, not in medicine or clinical trials; the medical studies did not replicate his claims."
+      - "O: Pauling's expertise is in chemistry, not in medicine or clinical trials; the medical studies did not replicate his claims (Mayo Clinic trials in 1979 and later found high-dose vitamin C no better than placebo against advanced cancer; per Wikipedia 'Linus Pauling')."
     reconstructed: true
     map: "P1 + P2 -> C; O -x P2"
     why: "A famous, genuine expert speaking outside his field: shows that authority is about the topic, not the person. The Nobel Prizes are not in dispute; the studies matter more than Taleb's remark, which is commentary."
@@ -272,7 +272,7 @@ entries:
     quote: "More doctors smoke Camels than any other cigarette"
     paraphrase: false
     checked: summary
-    checked_against: "Web search results describing the slogan and the survey of 113,597 doctors; pages not opened (tobacco.stanford.edu; Harvard dash analysis reports many doctors were surveyed just after receiving free Camels). Wording of the slogan matches several results."
+    checked_against: "Web search results describing the slogan and the survey of 113,597 doctors; pages not opened (tobacco.stanford.edu; Harvard dash analysis reports many doctors were surveyed just after receiving free Camels). Wording of the slogan matches several results. Update: the slogan wording 'More doctors smoke Camels than any other cigarette' is also given in the Wikipedia article https://en.wikipedia.org/wiki/Camel_(cigarette) (campaign 1946 to 1952); the survey figure and the free-cigarettes claim are NOT in that article, so keep them as 'reportedly'. Still summary: no page that is the ad itself was opened."
     context: "In the 1940s a cigarette maker ran ads saying that doctors preferred its brand. Doctors were chosen as the authority because people trusted them about health, and the company paid for the ads."
     standard_form:
       - "P1: More doctors smoke Camels than any other brand."
@@ -296,7 +296,7 @@ entries:
     quote: "the claims in the original paper that children were 'consecutively referred' and that investigations were 'approved' by the local ethics committee have been proven to be false. Therefore we fully retract this paper from the published record."
     paraphrase: false
     checked: summary
-    checked_against: "Web search results quoting the retraction notice (ABC News, Nature Medicine, PMC listing); notice not opened because pmc.ncbi.nlm.nih.gov is blocked from this environment. 'Therefore we fully retract...' matched in several results."
+    checked_against: "Web search results quoting the retraction notice (ABC News, Nature Medicine, PMC listing); notice itself not opened (Lancet paywalled). Update: Wikipedia https://en.wikipedia.org/wiki/Wakefield_MMR-autism_fraud quotes only 'fully retract this paper from the published record' (2 February 2010) and Horton calling the paper 'utterly false'; the 'consecutively referred ... proven to be false' sentence is not on that page, so the full quotation stays summary."
     context: "In 1998 a medical journal published a small study by Andrew Wakefield suggesting a link between a childhood vaccine and autism. In 2010, after a UK medical regulator found misconduct, the journal withdrew the paper and said some claims about how the children were selected and approved were false."
     standard_form:
       - "P1: The study's claims about how the children were chosen and ethically approved were false."
@@ -319,7 +319,7 @@ entries:
     quote: "forget everything which has been learned in the last 70 years"
     paraphrase: false
     checked: summary
-    checked_against: "Web search results (Oxford University Press chapter; Smithsonian; University of Calgary PDF) agree on the gist but differ on speaker (R. Chamberlin or Thomas Chamberlin or an unnamed geologist he quoted), date (1926/1928) and exact words; no page opened. Use the paraphrase on a slide until the original is checked."
+    checked_against: "Web search results (Oxford University Press chapter; Smithsonian; University of Calgary PDF) agree on the gist but differ on speaker (R. Chamberlin or Thomas Chamberlin or an unnamed geologist he quoted), date (1926/1928) and exact words; no page opened. Use the paraphrase on a slide until the original is checked. Update: Wikipedia 'Alfred Wegener' (https://en.wikipedia.org/wiki/Alfred_Wegener) confirms that mainstream geology did not accept drift until the 1960s but has no Chamberlin quotation; Wikiquote 'Alfred Wegener' also has none. Quotation unconfirmed."
     context: "In the 1910s-20s Alfred Wegener, a German meteorologist, said the continents had moved. Most geologists, especially in America, rejected the idea because he had no mechanism and it overturned what they had learned; the continents were later shown to move (plate tectonics, 1960s)."
     standard_form:
       - "P1: Wegener's idea contradicts decades of accepted geology."
@@ -365,7 +365,7 @@ entries:
     quote: null
     paraphrase: true
     checked: summary
-    checked_against: "Web search results (Snopes, Wikipedia, EBSCO, Skeptical Science). Reported figures: about 31,000 signers claimed, including about 9,000 with PhDs; signing required only a degree in some science; reportedly under 2 percent atmospheric scientists; list reportedly not verified. Figures come from the petition's sponsors and its critics; no page opened."
+    checked_against: "Web search results (Snopes, Wikipedia, EBSCO, Skeptical Science). Figures corrected from Wikipedia 'Oregon Petition' (https://en.wikipedia.org/wiki/Oregon_Petition), which quotes the sponsors' own site (as of 2013): 31,487 signers, 9,029 with PhDs (most in engineering); 3,805 listed under 'Atmospheric, Environmental and Earth sciences', of whom 39 under climatology. So about 12 percent are in the broad earth-science group and about 0.1 percent in climatology; the earlier 'under 2 percent atmospheric scientists' figure was not supported and is dropped. Sources of the list were questioned (fake names such as M*A*S*H characters were added in 1998, per the article). Wikipedia only, so summary."
     context: "A petition said to carry over 31,000 'American scientists' was sent around to argue that scientists reject the view that humans cause global warming. Critics point out that signing required only a science degree of any kind, so very few signers work in climate science."
     standard_form:
       - "P1: Over 31,000 people with science degrees signed a statement opposing climate agreements."
@@ -512,7 +512,7 @@ entries:
     quote: "Four out of five dentists surveyed recommend sugarless gum for their patients who chew gum"
     paraphrase: false
     checked: summary
-    checked_against: "Web search results describing the slogan and the 1976 survey by a market research firm for the maker; exact slogan wording not confirmed on any opened page. Reported: the survey asked about sugarless gum in general, not Trident, with three answer choices."
+    checked_against: "Web search results describing the slogan and the 1976 survey by a market research firm for the maker; slogan wording now confirmed on Wikipedia https://en.wikipedia.org/wiki/Trident_(gum) (cites New York Times, 27 July 2009), exact match; still summary because Wikipedia is not the ad. Reported: the survey asked about sugarless gum in general, not Trident, with three answer choices."
     context: "Gum ads for decades told viewers that 'four out of five dentists' recommended the product. The dentists are never named, the survey was reportedly paid for by the gum maker, and it asked about sugarless gum in general, not the brand."
     standard_form:
       - "P1: Four out of five dentists surveyed recommend sugarless gum for patients who chew gum."
@@ -537,7 +537,7 @@ entries:
     quote: "the vast majority of actively publishing climate scientists – 97 percent – agree that humans are causing global warming and climate change"
     paraphrase: false
     checked: summary
-    checked_against: "Web search result quoting the current science.nasa.gov page; the older climate.nasa.gov wording was 'Multiple studies published in peer-reviewed scientific journals show that 97 percent or more of actively publishing climate scientists agree'. The pages themselves are not reachable from this environment (000), so the exact wording needs checking before use."
+    checked_against: "Web search result quoting the current science.nasa.gov page; the older climate.nasa.gov wording was 'Multiple studies published in peer-reviewed scientific journals show that 97 percent or more of actively publishing climate scientists agree'. The pages themselves are not reachable from this environment (000), so the exact wording needs checking before use. Update: Wikipedia 'Scientific consensus on climate change' (https://en.wikipedia.org/wiki/Scientific_consensus_on_climate_change) reports the 97 percent figure from Cook et al. (2013, 2016); NASA page still not reachable."
     context: "NASA, a U.S. government science agency, states how many working climate researchers agree that people are driving the warming of the planet. The number comes from studies that counted what such scientists say in their published papers."
     standard_form:
       - "P1: About 97 percent of climate scientists actively publishing in the field agree that humans are causing global warming."
@@ -560,7 +560,7 @@ entries:
     quote: "Mitigating the risk of extinction from AI should be a global priority alongside other societal-scale risks such as pandemics and nuclear war."
     paraphrase: false
     checked: summary
-    checked_against: "Web search returned the quoted sentence as the title phrase of CAIS's page and in news coverage (PBS, Irish Times, NPR); safe.ai itself is blocked from this environment. Sentence also from memory of the statement, so confirm on safe.ai before slides."
+    checked_against: "Web search returned the quoted sentence as the title phrase of CAIS's page and in news coverage (PBS, Irish Times, NPR); safe.ai itself is blocked from this environment. Sentence also from memory of the statement, so confirm on safe.ai before slides. Update: Wikipedia https://en.wikipedia.org/wiki/Existential_risk_from_artificial_intelligence gives the sentence word for word as the statement; safe.ai still blocked, so summary."
     context: "In May 2023 hundreds of AI researchers and executives, including leaders of firms that build AI, signed a one-sentence statement. Some critics said it was marketing or an attempt to shape regulation; other AI experts disagree about the risk."
     standard_form:
       - "P1: Many leading AI researchers and company heads signed a statement that AI could cause human extinction."

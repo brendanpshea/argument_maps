@@ -1,0 +1,350 @@
+unit: 1
+entries:
+- id: u01-legally-blonde-endorphins
+  pattern: 'argument: short chain'
+  field: fiction
+  domain: law
+  era: recent
+  author: Karen McCullough Lutz and Kirsten Smith (screenplay)
+  work: Legally Blonde (film)
+  year: 2001
+  where: Film; Wikiquote page for Legally Blonde, under Elle Woods
+  quote: Exercise gives you endorphins. Endorphins make you happy. Happy people just don't shoot their
+    husbands. They just don't!
+  paraphrase: false
+  checked: page
+  checked_against: https://en.wikiquote.org/wiki/Legally_Blonde (Elle Woods section, wording matches);
+    scene context from https://en.wikipedia.org/wiki/Legally_Blonde plot summary
+  context: Elle Woods, a first-year law student, believes Brooke Windham, a fitness instructor accused
+    of murdering her husband, is innocent. She gives her reason in three short sentences.
+  standard_form:
+  - 'P1: Exercise gives you endorphins.'
+  - 'P2: Endorphins make you happy.'
+  - 'P3: Happy people do not shoot their husbands.'
+  - 'P4 (unstated): Brooke exercises a lot.'
+  - 'C (unstated): Brooke did not shoot her husband.'
+  reconstructed: false
+  map: P1 -> P2 -> P3 + P4 -> C
+  why: 'Premises and a conclusion that the speaker never states; a clear chain students can put into standard
+    form. It is also a good argument to criticise: P3 is a generalisation, and the chain is weak at its
+    last link.'
+  use: lecture example
+  difficulty: 1
+- id: u01-yoda-fear-chain
+  pattern: 'argument: chain'
+  field: fiction
+  domain: ethics and psychology
+  era: recent
+  author: George Lucas (writer)
+  work: 'Star Wars: Episode I - The Phantom Menace (film), Yoda to Anakin Skywalker'
+  year: 1999
+  where: Film; Wikiquote page for Yoda, film quotes
+  quote: Fear is the path to the dark side. Fear leads to anger, anger leads to hate, hate leads to suffering.
+    I sense much fear in you.
+  paraphrase: false
+  checked: page
+  checked_against: https://en.wikiquote.org/wiki/Yoda (Film quotes, first entry)
+  context: Yoda, a Jedi master, is advising the Jedi Council on whether the nine-year-old Anakin Skywalker
+    should be trained as a Jedi. He gives a chain of 'leads to' claims and applies it to the boy.
+  standard_form:
+  - 'P1: Fear leads to anger.'
+  - 'P2: Anger leads to hate.'
+  - 'P3: Hate leads to suffering.'
+  - 'P4: I sense much fear in Anakin.'
+  - 'IC (unstated): Anakin is on a path toward suffering.'
+  - 'C (unstated): Anakin should not be trained.'
+  reconstructed: false
+  map: P1 -> P2 -> P3 + P4 -> IC -> C
+  why: A chain whose links are all conditionals, ending in a conclusion the listener has to supply. Good
+    for finding the conclusion when no 'therefore' is used and for asking whether each link is as strong
+    as it sounds (a slippery slope).
+  use: lecture example
+  difficulty: 2
+- id: u01-few-good-men-handle-truth
+  pattern: 'counterfeit: saying it louder'
+  field: fiction
+  domain: war and law
+  era: recent
+  author: Aaron Sorkin (screenplay)
+  work: A Few Good Men (film), Colonel Jessup to Lt. Kaffee
+  year: 1992
+  where: Film; Wikiquote page for A Few Good Men
+  quote: You can't handle the truth! … You don't want the truth, because deep down in places you don't
+    talk about at parties, you want me on that wall.
+  paraphrase: false
+  checked: page
+  checked_against: https://en.wikiquote.org/wiki/A_Few_Good_Men (courtroom scene; two spans joined by
+    the ellipsis)
+  context: In a military courtroom, a young lawyer demands that a colonel admit he ordered a hazing that
+    killed a Marine. The colonel answers the demand for the truth with an outburst rather than an answer.
+  standard_form:
+  - 'P1: You cannot handle the truth.'
+  - 'P2: You need me on that wall.'
+  - 'C (unstated): You have no right to question what I did.'
+  reconstructed: false
+  map: P1 + P2 -> C
+  why: 'Famous for its force, not for giving reasons: the opening line is a claim about the audience,
+    not evidence for the colonel''s position. Contrast it with the longer speech that follows, which does
+    offer a reason (his actions save lives) that could be assessed. Use to show how volume can pose as
+    reasoning.'
+  use: counterfeit
+  difficulty: 2
+- id: u01-spock-needs-of-many
+  pattern: 'argument: unstated premise'
+  field: fiction
+  domain: war and ethics
+  era: recent
+  author: Jack B. Sowards and others (screenplay)
+  work: 'Star Trek II: The Wrath of Khan (film), Spock to Kirk'
+  year: 1982
+  where: Film; Wikiquote page for the film
+  quote: In any case, were I to invoke logic, logic clearly dictates that the needs of the many outweigh
+    the needs of the few.
+  paraphrase: false
+  checked: page
+  checked_against: https://en.wikiquote.org/wiki/Star_Trek_II:_The_Wrath_of_Khan (Spock-Kirk exchange);
+    the sacrifice in the engine room is in the plot summary at https://en.wikipedia.org/wiki/Star_Trek_II:_The_Wrath_of_Khan
+  context: Spock, a half-Vulcan starship officer who prizes logic, tells his friend Captain Kirk why Kirk's
+    talents are better used commanding a ship than sitting behind a desk. Later Spock repeats the principle
+    when he gives up his own life to save the crew.
+  standard_form:
+  - 'P1: The needs of the many outweigh the needs of the few (or the one).'
+  - 'P2 (unstated): Kirk''s skill as a captain serves the needs of many.'
+  - 'C (unstated): Kirk should command a ship rather than take a desk job.'
+  reconstructed: false
+  map: P1 + P2 -> C
+  why: The famous line is a premise, and the conclusion has to be recovered from the scene. A good case
+    for asking 'what is the speaker trying to get us to accept?' and for noticing that 'logic dictates'
+    is a claim of validity, not proof.
+  use: exercise
+  difficulty: 2
+- id: u01-12-angry-men-i-could-kill-you
+  pattern: 'argument: premises for a doubt'
+  field: fiction
+  domain: law
+  era: recent
+  author: Reginald Rose (screenplay)
+  work: 12 Angry Men (film), Juror 8
+  year: 1957
+  where: Film; Wikiquote page for 12 Angry Men (1957 film)
+  quote: This phrase, how many times has each of us used it? Probably hundreds. "I could kill you for
+    that, darling." "If you do that once more, junior, I'm going to kill you." … We say it every day.
+    It doesn't mean we're going to kill someone.
+  paraphrase: false
+  checked: page
+  checked_against: 'https://en.wikiquote.org/wiki/12_Angry_Men_(1957_film) (Juror #8, ''But supposing
+    he really did hear it''; spans joined by the ellipsis)'
+  context: A jury is deciding whether a teenage boy killed his father. A witness says the boy shouted
+    'I'm going to kill you' earlier that night; one juror argues that this does not show what the others
+    think it shows.
+  standard_form:
+  - 'P1: People say ''I''m going to kill you'' all the time without meaning it.'
+  - 'P2 (unstated): The boy is a person, and the situation was one of ordinary anger.'
+  - 'C: The boy''s saying it is weak evidence that he meant to kill his father.'
+  reconstructed: false
+  map: P1 + P2 -> C
+  why: A clean, short argument against a piece of evidence (not for a conclusion about guilt). Premises
+    and conclusion are all stated; good for a first standard-form exercise and for showing how a good
+    argument is modest about what it proves.
+  use: lecture example
+  difficulty: 1
+- id: u01-simpsons-bear-patrol
+  pattern: 'counterfeit: explaining what is not so'
+  field: fiction
+  domain: science and public policy
+  era: recent
+  author: John Swartzwelder (writer)
+  work: The Simpsons, season 5, "Much Apu About Nothing" (1996), Homer and Lisa
+  year: 1996
+  where: Television; plot summary on Wikipedia
+  quote: null
+  paraphrase: true
+  checked: page
+  checked_against: 'https://en.wikipedia.org/wiki/Much_Apu_About_Nothing (plot and ''Cultural references''
+    sections: after the Bear Patrol, sightings drop to zero, Homer concludes it works; Lisa answers with
+    the tiger-repellent rock)'
+  context: After a bear wanders into Springfield, the town sets up a 'Bear Patrol'. No more bears appear,
+    and Homer says that proves the patrol works; Lisa answers with a tiger-repelling rock.
+  standard_form:
+  - 'P1 (Homer): There have been no bears since the Bear Patrol began.'
+  - 'C (Homer): So the Bear Patrol is working.'
+  - 'Lisa''s reply, in plain words: by that reasoning a rock keeps away tigers, since there are no tigers
+    either.'
+  reconstructed: false
+  map: 'P1 -> C; Lisa: same pattern -> absurd result -x C'
+  why: 'Homer offers an explanation (the patrol is why there are no bears) that is no better supported
+    than a rock. Lisa''s reply is a ready-made method: test the pattern on a silly case. A good argument-or-explanation-in-disguise
+    and a bad one to criticise.'
+  use: counterfeit
+  difficulty: 2
+- id: u01-moneyball-last-dog
+  pattern: 'argument: problem and solution'
+  field: fiction
+  domain: business and sport
+  era: recent
+  author: Steven Zaillian and Aaron Sorkin (screenplay)
+  work: Moneyball (film), Billy Beane to his scouts
+  year: 2011
+  where: Film; Wikiquote page for Moneyball (film)
+  quote: The problem we're trying to solve is that there are rich teams and there are poor teams. … It's
+    an unfair game. … We've got to think differently. We are the last dog at the bowl. You see what happens
+    to the runt of the litter? He dies.
+  paraphrase: false
+  checked: page
+  checked_against: https://en.wikiquote.org/wiki/Moneyball_(film) (Billy Beane section, address to scouts;
+    three spans joined by ellipses)
+  context: Billy Beane runs a baseball team with far less money than its rivals, who keep buying away
+    its best players. In a meeting he tells his scouts why the old way of picking players has to change.
+  standard_form:
+  - 'P1: Rich teams can pay more for players than we can.'
+  - 'P2: Playing the old game, we will lose (the runt of the litter dies).'
+  - 'P3 (unstated): If we keep doing what we have done, we play the old game.'
+  - 'C: We have to think differently about how we pick players.'
+  reconstructed: true
+  map: P1 + P2 + P3 -> C
+  why: A pitch in which the conclusion is a call to action and the premises are scattered in metaphor;
+    the work is to line them up. Reconstructed since the premises are loosely worded.
+  use: exercise
+  difficulty: 2
+- id: u01-lion-king-circle-of-life
+  pattern: explanation
+  field: fiction
+  domain: nature
+  era: recent
+  author: Irene Mecchi, Jonathan Roberts and Linda Woolverton (screenplay)
+  work: The Lion King (film), Mufasa to Simba
+  year: 1994
+  where: Film; Wikiquote page for The Lion King
+  quote: Yes, Simba, but let me explain. When we die, our bodies become the grass, and the antelope eat
+    the grass. And so, we are all connected in the great Circle of Life.
+  paraphrase: false
+  checked: page
+  checked_against: https://en.wikiquote.org/wiki/The_Lion_King (Mufasa and Simba on the savannah)
+  context: Mufasa, the lion king, is teaching his young son Simba to respect every creature. Simba asks
+    why that is fair when lions eat antelope.
+  standard_form:
+  - 'Explanandum: Why a lion who respects antelope can still eat them.'
+  - 'Explanans: Lions die and become grass; antelope eat grass; so predator and prey are part of one cycle.'
+  reconstructed: false
+  map: (grass, antelope, lions) => why lions may eat antelope
+  why: 'Mufasa is not trying to make Simba doubt that lions eat antelope; he is accounting for it. A clean
+    explanation to set beside an argument. It also invites the doubt test: the explanation presupposes
+    the fact, but may also carry a hidden moral conclusion.'
+  use: lecture example
+  difficulty: 1
+- id: u01-harry-potter-love-mark
+  pattern: explanation
+  field: fiction
+  domain: fantasy and family
+  era: recent
+  author: Steve Kloves (screenplay), from J. K. Rowling
+  work: Harry Potter and the Philosopher's Stone (film), Dumbledore to Harry
+  year: 2001
+  where: Film; Wikiquote page for the film
+  quote: Harry, do you know why Professor Quirrell couldn't bear to have you touch him? … It was because
+    of your mother. She sacrificed herself for you, and that kind of act leaves a mark.
+  paraphrase: false
+  checked: page
+  checked_against: https://en.wikiquote.org/wiki/Harry_Potter_and_the_Philosopher%27s_Stone_(film) (Dumbledore
+    in the hospital wing; two spans joined by the ellipsis)
+  context: Harry, a boy wizard, has just defeated the teacher who carried the dark wizard Voldemort on
+    the back of his head. Headmaster Dumbledore explains why that teacher's skin burned whenever Harry
+    touched him.
+  standard_form:
+  - 'Explanandum: Quirrell could not bear to touch Harry.'
+  - 'Explanans: Harry''s mother sacrificed herself for him, and such an act leaves a protective mark.'
+  reconstructed: false
+  map: (mother's sacrifice -> protective mark) => Quirrell cannot touch Harry
+  why: An explanation of an event nobody doubts, and a good example of an explanans that is itself a new,
+    untested claim. The two-line pair with 'how did Harry get the Stone?' in the same scene lets students
+    tell explanation from argument.
+  use: lecture example
+  difficulty: 1
+- id: u01-princess-bride-iocane
+  pattern: 'counterfeit: everyone knows'
+  field: fiction
+  domain: games of wit
+  era: past
+  author: William Goldman (screenplay)
+  work: The Princess Bride (film), Vizzini in the battle of wits
+  year: 1987
+  where: Film; Wikiquote page for The Princess Bride (film)
+  quote: Not remotely! Because iocane comes from Australia, as everyone knows! And Australia is entirely
+    peopled with criminals, and criminals are used to having people not trust them, as you are not trusted
+    by me, so I can clearly not choose the wine in front of you.
+  paraphrase: false
+  checked: page
+  checked_against: https://en.wikiquote.org/wiki/The_Princess_Bride_(film) (Vizzini, battle of wits; lines
+    in the poison scene)
+  context: Vizzini, a self-styled genius, must choose which of two goblets of wine has no poison. He reasons
+    aloud for several minutes; here is the third step.
+  standard_form:
+  - 'P1: Iocane comes from Australia.'
+  - 'P2: Australia is entirely peopled with criminals.'
+  - 'P3: Criminals are used to being distrusted.'
+  - 'C: I cannot choose the wine in front of you (the poisoner is expecting that).'
+  - '(The whole chain: each step sounds like a reason, but P1 and P2 are asserted with ''as everyone knows''.)'
+  reconstructed: true
+  map: P1 + P2 + P3 -> C
+  why: 'A long chain of ''therefores'' whose key premise is backed only by ''as everyone knows'' and which
+    is false. A good one to criticise: the form is valid-looking, but the premises are bluster, and Vizzini
+    ends dead.'
+  use: counterfeit
+  difficulty: 2
+- id: u01-princess-bride-inconceivable
+  pattern: 'counterfeit: saying it again'
+  field: fiction
+  domain: language
+  era: past
+  author: William Goldman (screenplay)
+  work: The Princess Bride (film), Vizzini and Inigo Montoya
+  year: 1987
+  where: Film; Wikiquote page for The Princess Bride (film)
+  quote: He didn't fall?! Inconceivable! … You keep using that word. I do not think it means what you
+    think it means.
+  paraphrase: false
+  checked: page
+  checked_against: https://en.wikiquote.org/wiki/The_Princess_Bride_(film) ('You keep using that word'
+    section; the words are in two adjacent lines, with an unquoted speaker label cut)
+  context: 'Vizzini, a kidnapper, says ''Inconceivable!'' each time his plans fail: a man in black is
+    following them and keeps surviving. His hired swordsman finally tells him the word does not fit what
+    he is seeing.'
+  standard_form:
+  - 'Vizzini''s repeated line: It is inconceivable that he is following us.'
+  - 'Inigo''s reply, in plain words: He is following you, so it plainly is conceivable; you are repeating
+    a word instead of giving a reason.'
+  reconstructed: false
+  map: '''Inconceivable!'' (repeated) = no argument'
+  why: 'A repeated claim is a pseudo-argument: repeating ''inconceivable'' adds nothing, and the facts
+    keep contradicting it. Short and comic, so students can name the counterfeit quickly.'
+  use: counterfeit
+  difficulty: 1
+- id: u01-hp-fudge-explains-away
+  pattern: 'counterfeit: explaining a belief away'
+  field: fiction
+  domain: politics and fantasy
+  era: current
+  author: Michael Goldenberg (screenplay), from J. K. Rowling
+  work: Harry Potter and the Order of the Phoenix (film), the Ministry of Magic and Harry
+  year: 2007
+  where: Film; plot summary on Wikipedia
+  quote: null
+  paraphrase: true
+  checked: page
+  checked_against: 'https://en.wikipedia.org/wiki/Harry_Potter_and_the_Order_of_the_Phoenix_(film) (plot:
+    the Ministry stonewalls rumours of Voldemort''s return and Harry is punished for ''lying'' about it)'
+  context: Harry says that the dark wizard Voldemort has returned. The Minister for Magic and his appointee
+    Umbridge do not examine the claim; they treat Harry as a liar who wants attention and punish him for
+    saying it.
+  standard_form:
+  - 'The Ministry, in plain words: Harry says Voldemort is back.'
+  - 'P1: Harry is a teenager who craves attention, and his story is a lie.'
+  - 'C: There is no reason to believe Voldemort is back.'
+  - '(Missing: any look at the evidence for what Harry saw.)'
+  reconstructed: false
+  map: '''Harry wants attention'' => he says it; (nothing about whether it is so)'
+  why: 'The Ministry explains why Harry says it rather than whether it is true: a belief explained away.
+    Students see the difference between ''why does he believe it?'' and ''is it so?''. A good one to criticise,
+    sharpened by the fact that the claim is true in the story.'
+  use: counterfeit
+  difficulty: 2
