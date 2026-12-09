@@ -84,12 +84,7 @@ Note: Thirty seconds.
 | **A quarrel** | "My parents had an argument last night." |
 | **A case** | "She gave a good argument for raising the voting age." |
 
-This course is about the second one.
-
-An **argument** is a set of claims in which some are offered as **reasons** for another.
-
-- The reasons are called **premises**.
-- The claim they are reasons for is the **conclusion**.
+This course is about the second: an **argument** is a set of claims in which some, the **premises**, are offered as reasons for another, the **conclusion**.
 
 Reading:
 In everyday talk, "argument" often means a quarrel. In this course it means a case: someone offers reasons in support of a claim. A quarrel can contain no arguments at all (two people repeating "yes it is" and "no it isn't"), and an argument can be made calmly by one person, alone, on paper.
@@ -110,11 +105,7 @@ P: It is going to rain
 P -> C
 ```
 
-One premise, one conclusion. The arrow means **"is a reason for"**.
-
-Take away the premise and you have only a claim: "You should take an umbrella."
-
-**No reason, no argument.**
+One premise, one conclusion; the arrow means **"is a reason for"**. No reason, no argument.
 
 Reading:
 This is the simplest argument there can be: one premise, one conclusion. The diagram is our first argument map. The conclusion sits in the top box, the premise underneath, and the arrow between them reads "is a reason for" or "supports".
@@ -190,9 +181,7 @@ In 2023 several hundred AI researchers and company heads signed this one-sentenc
 
 <p class="credit">[@cais-2023]</p>
 
-**The first is an argument:** a claim (require a label) and a reason (labels worked for tobacco).
-
-**The second is not:** one claim, no reason, however expert its signers.
+The first is an **argument**: a claim and a reason. The second is **not**: one claim, no reason.
 
 Reading:
 Two statements from debates going on now. Apply the test: is one claim offered as a reason for another? The Surgeon General, the United States' chief public health officer, makes a claim and backs it with evidence about tobacco labels. That is an argument. Whether it is a good one is a separate question, and we come back to it at the end of the lecture.
@@ -272,12 +261,7 @@ Note: Point out the marking scheme: it matches the colours of the maps later (co
 | given that | which means |
 | after all | it follows that |
 
-They are clues, not proof:
-
-- "I've lived here **since** 2019." Time, not a reason.
-- "The glass broke **because** it fell." A cause, not a reason to believe the glass broke.
-
-And many arguments have none at all.
+They are clues, not proof: in "I've lived here **since** 2019", the word marks a time, not a reason.
 
 Reading:
 Certain words often signal that a premise or a conclusion is coming. They are called *indicator words* (some books say "signal words"). Learn the two lists. A word from the left column usually introduces a reason; a word from the right column usually introduces what the reasons are for.
@@ -753,7 +737,7 @@ Note: Board: "TRUE?" and "SUPPORT?" side by side.
 | "Everything that lives in the sea is a fish. Whales live in the sea. So whales are fish." | **No**: the first premise is false | **Yes**: if both were true, the conclusion would follow |
 | "Whales are fish. So whales are the largest animals alive." | **No** | **No** |
 
-Only the first is a good argument. And notice the last: a **true conclusion** does not make an argument good.
+Only the first is a good argument.
 
 Reading:
 Four tiny arguments about whales, one for each combination of answers. The first passes both tests. The second has true premises that have nothing to do with the conclusion. The third is the instructive one: its reasoning is fine, in the sense that if everything in the sea were a fish, whales would be fish. It fails because that premise is false. The fourth fails both ways, even though its conclusion happens to be true: blue whales are the largest animals alive.
@@ -774,11 +758,7 @@ P: Warning labels on tobacco increased awareness and changed behaviour
 P -> C
 ```
 
-**1. Is the premise true?** This is a question of fact, and you can check it: studies of tobacco labels support it.
-
-**2. Does it support the conclusion?** Only if social media is like tobacco in the ways that matter. Is it?
-
-So the place to push is **question 2**.
+The premise is true. The place to push is **question 2**: is social media like tobacco in the ways that matter?
 
 Reading:
 Here is the Surgeon General's argument from earlier, as a map. Take the questions one at a time. The premise is a claim about what studies of cigarette labels found, and that can be checked; the research broadly supports it. So the argument passes the first question.

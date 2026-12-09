@@ -157,11 +157,7 @@ Note: Ask which claim each speaker would defend if challenged. Belle would not d
 | **so** | "The lights are off, so nobody's in." | "The power failed, so the lights went off." |
 | **since** | "Since he's limping, he must be hurt." | "He's limping since he twisted his ankle." |
 
-In the left column the speaker **works something out** from a clue.
-
-In the right column the speaker **already knows** the fact and says what produced it.
-
-The words won't tell you which. The doubt test will.
+The words won't tell you which job is being done. The doubt test will.
 
 Reading:
 Every indicator word from last lecture can also introduce an explanation. Read across each row. "She's home, because her car is outside": the speaker has not seen her, and the car is the clue. "She's home because her shift was cancelled": the speaker knows she is home and is telling you how that came about.
@@ -212,7 +208,7 @@ A detective, about a stranger he has just met:
 
 <p class="credit">Sherlock Holmes [@doyle-scarlet, ch. 2]</p>
 
-**Explanation, then argument.** Jordan starts from something known, his success, and says what lies behind it. Holmes does not know where the man has been. He works it out.
+**Explanation, then argument.** Jordan says why he succeeds. Holmes works out where the man has been.
 
 Reading:
 Two well-known lines. Michael Jordan takes his success as a known fact, which in 1997 it certainly was, and says what produced it: an explanation, and a surprising one.
@@ -285,8 +281,6 @@ Note: Reference if short of time; the unit activity opens with the same kind of 
 | Vienna, 1846 | More mothers die in the First Clinic | **?** |
 
 Say "ex-pla-**NAN**-dum" and "ex-**PLAY**-nanz".
-
-An argument has premises and a conclusion. An explanation has an **explanans** and an **explanandum**.
 
 Reading:
 An explanation has two parts, and they have names you will use all unit. The *explanandum* is the fact to be explained. The *explanans* is whatever does the explaining, whether it is one claim or several. The words are Latin for "what is to be explained" and "what explains".
@@ -403,7 +397,7 @@ Note: Reference if short of time.
 | Arrow reads | "is a reason to believe" | "**explains**" |
 | Cover test | Is this premise still a reason alone? | Does this claim still explain the fact alone? |
 
-**Why map an explanation?** For the same reason as an argument: to see whether the explaining claims work separately or only together, and so what happens if one of them is false.
+**Why map it?** To see whether the explaining claims work separately or only together.
 
 Reading:
 An explanation map is drawn with the same boxes and arrows as an argument map. Two things change. The top box holds a fact everyone accepts, where an argument map has a conclusion. And the arrows say "explains", where an argument map's arrows say "supports".
@@ -497,9 +491,7 @@ X2: When water enters a crack, the lime dissolves and hardens again, sealing the
 X1 + X2 => E
 ```
 
-The two explaining claims share **one arrow**: the lime being there explains nothing unless you also know what the lime does.
-
-The remark about modern concrete is **left off**. It sharpens the question. It does not answer it.
+**One shared arrow:** the lime explains nothing unless you know what it does. The remark about modern concrete is left off.
 
 Reading:
 The two explaining claims are linked. Cover the second, and "the Romans mixed in quicklime" does not tell you why the concrete lasted. Cover the first, and the account of what lime does is not about Roman concrete at all.
@@ -526,10 +518,7 @@ q2 -> ok : yes
 q2 -> no2 : no
 ```
 
-For the second question, ask two things of the explanans:
-
-- **Does it add anything?** Or does it repeat the fact in other words?
-- **What about the rivals?** If this explanation were right, what else would you expect to find? What would each rival lead you to expect?
+For the second question, ask: does the explanans **add anything**, and what would it and its **rivals** lead you to expect?
 
 Reading:
 Last lecture ended with two questions for judging an argument. Explanations have two of their own. The first is easy to skip: before you ask why something is so, check that it is so. The second is harder: an explanation can be offered sincerely, sound convincing, and be wrong.
@@ -552,8 +541,6 @@ Note: Board: "REAL?" and "RIGHT?" under "WHY?".
 |---|---|
 | We use only ten per cent of our brains | No. Brain scans show activity throughout the brain. |
 | Sugar makes children hyperactive | No. Controlled studies find no effect of sugar on children's behaviour. |
-
-Both fail the **first** question. There is nothing to explain.
 
 **Before you ask why, ask whether.**
 
@@ -626,21 +613,15 @@ Note: Compare with the student guesses collected at the start: for each, ask wha
 
 <!-- .slide: class="compact" -->
 
-Surveys in several countries show that reports of anxiety and depression among teenagers rose sharply after about 2012. In 2024 the psychologist Jonathan Haidt offered an explanans: once teenagers had smartphones,
+**Explanandum:** after about 2012, teenagers' reports of anxiety and depression rose sharply.
 
-> childhood was rewired into a form that was more sedentary, solitary, virtual, and incompatible with healthy human development.
-
-<p class="credit">[@haidt-2024]</p>
-
-The psychologist Candice Odgers replied that the claim "is not supported by science" [@odgers-2024]. One rival: teenagers became more willing to **report** distress.
-
-| | If it were right, we would expect… |
-|---|---|
-| Smartphones | the rise to be larger among heavier users, and to begin when phones arrived |
-| More willingness to report | survey answers to rise, but hospital admissions for self-harm **not** to rise |
+| Proposed explanans | Who | If it were right, we would expect… |
+|---|---|---|
+| Smartphones "rewired" childhood | [@haidt-2024] | the rise to be larger among heavier users, and to begin when phones arrived |
+| Teenagers became more willing to report distress | a rival; [@odgers-2024] calls Haidt's claim "not supported by science" | survey answers to rise, but hospital admissions for self-harm **not** to rise |
 
 Reading:
-Here is a live dispute with the same shape as the Vienna case. Separate the two parts. The explanandum is something most researchers accept: reported anxiety and depression among teenagers rose. The explanans is Haidt's account of why. That account is disputed, in public, by other experts.
+Here is a live dispute with the same shape as the Vienna case. In 2024 the psychologist Jonathan Haidt argued that once teenagers had smartphones, "childhood was rewired into a form that was more sedentary, solitary, virtual, and incompatible with healthy human development". Separate the two parts. The explanandum is something most researchers accept: reported anxiety and depression among teenagers rose. The explanans is Haidt's account of why. That account is disputed, in public, by other experts.
 
 Do what Semmelweis did. Take each explanation in turn and ask what you would expect to see if it were the real reason. If the rise were only a matter of being more willing to talk about feelings, you would not expect emergency admissions to rise as well. Whether they did is a factual question you could look up. You do not need to settle the dispute here. The skill is knowing what to ask.
 
@@ -675,17 +656,13 @@ Note: Five minutes.
 
 <!-- outcome: 5 teach -->
 
-An explanans is a **claim**. A claim can be **doubted**.
-
-When it is, the explainer has to turn round and **argue** for it.
+An explanans is a **claim**, and a claim can be **doubted**. Then the explainer has to **argue** for it.
 
 | | Vienna |
 |---|---|
 | The **explanation** | Something from corpses on students' hands *explains* the deaths. |
 | The doubt | Semmelweis's colleagues did not believe it. |
 | So he needed an **argument** | …with that same claim as its **conclusion**. |
-
-The claim that was doing the explaining moves to the top of an argument map, and evidence is lined up underneath it.
 
 Reading:
 So far we have treated arguments and explanations as two separate things, and they are. But they are constantly found together, because an explanation is itself a claim, and claims can be doubted.
@@ -727,7 +704,7 @@ Note: Three clicks. If there is time, ask why a good argument might fail with th
 
 <!-- outcome: 5 model -->
 
-In 1980 Luis and Walter Alvarez found a thin layer of clay, all around the world, rich in **iridium**: a metal rare on Earth and common in asteroids.
+In 1980 two scientists argued for an asteroid impact that almost nobody then believed in:
 
 ```argmap
 C*: An asteroid struck the Earth when the dinosaurs died out
@@ -738,7 +715,7 @@ P1 + P2 -> C
 
 <p class="credit">[@alvarez-1980]</p>
 
-"An asteroid struck" is the **explanans** for the extinction. Because scientists doubted it, the Alvarezes had to make it the **conclusion** of an argument.
+The **explanans** for the extinction was doubted, so it became the **conclusion** of an argument.
 
 Reading:
 Here is the geologist's argument from earlier. To the ten-year-old, the asteroid was simply the explanation of why the dinosaurs died out. To the scientists of 1980 it was a doubtful claim, so the Alvarez team argued for it: a layer of clay laid down at just the right time, found worldwide, full of a metal that mostly arrives from space. The two premises share an arrow, because the clay layer shows nothing about asteroids unless you know where iridium comes from.
@@ -776,22 +753,17 @@ Note: Three clicks.
 
 <!-- outcome: 5 model -->
 
-<img class="sticker" src="deck-images/u01/freud.png" alt="Cartoon of Sigmund Freud">
+| Said to a believer | What it does | What it does not do |
+|---|---|---|
+| "You only believe in God because you were raised that way." | **Explains** why the person holds the belief | **Argue** that the belief is false |
+| A miser to his dead partner's ghost: "There's more of gravy than of grave about you." | **Explains** the sight as indigestion | **Show** there is no ghost |
 
-"You only believe in God because you were raised that way."
-
-| What it does | What it does not do |
-|---|---|
-| **Explains** why the person holds the belief | **Argue** that the belief is false |
-
-In a story of 1843, a miser sees the ghost of his dead partner and explains it away as indigestion: "There's more of gravy than of grave about you" [@dickens-1843, stave 1]. In the story, the ghost is standing there all the same.
-
-In 1927 Sigmund Freud explained religious belief as a wish for a protecting father, and added that this does **not** show the belief is false [@freud-1927, ch. 6].
+<p class="credit">[@dickens-1843, stave 1]</p>
 
 Reading:
 This is the confusion of explanation with argument that you will meet most often. Someone says why you hold a belief (your upbringing, your interests, your mood) and treats that as if it showed the belief to be false. It does not. An explanation of a belief has the belief as its explanandum. Whether the belief is true is a separate question, and it needs an argument.
 
-People come to true beliefs for bad reasons all the time. In Dickens's *A Christmas Carol*, Scrooge's account of why a man might see things is perfectly reasonable, and the ghost is real anyway. Freud, who thought religious beliefs grew from our deepest wishes, was careful about this: a girl may wish for a prince to come, he wrote, and now and then one does. What such an explanation can fairly do is raise a question: if you would believe this whether or not it were true, what other reasons do you have?
+People come to true beliefs for bad reasons all the time. In Dickens's *A Christmas Carol*, Scrooge's account of why a man might see things is perfectly reasonable, and the ghost is real anyway. Sigmund Freud, who in 1927 explained religious belief as a wish for a protecting father [@freud-1927, ch. 6], was careful about this: a girl may wish for a prince to come, he wrote, and now and then one does. What such an explanation can fairly do is raise a question: if you would believe this whether or not it were true, what other reasons do you have?
 
 Note: Philosophers call this the genetic fallacy; don't require the name. It returns in unit 7 with attacks on the person. Scrooge's line is checked against the Project Gutenberg text; the Freud passage is from memory.
 

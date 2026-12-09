@@ -69,6 +69,9 @@ Rules:
 - **Names in made-up examples** come from that lecture's own sources and examples (1A: Austen,
   Plato, Conan Doyle; 1B: Dickens), never from a stock list of generic names, and each lecture
   uses an even mix of men's and women's names.
+- **Slides are not busy.** A slide is its table, map, passage or quotation plus at most one
+  sentence under it; everything else goes in the Reading. The deck check warns when the
+  commentary under a visual passes about 26 words or a slide passes 120.
 - **Visual interest:** no more than two text-only slides in a row. Maps,
   flow charts, marked passages, tables, cartoons from the unit's sheet
   (`decks/images/uNN-prompts.md`, heads only for the long dead), and

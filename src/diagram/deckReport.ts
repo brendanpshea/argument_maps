@@ -20,6 +20,8 @@ export interface DeckProblem {
 
 /** What `<!-- outcome: … -->` tags promise: see decks/README.md, "Teaching to the outcomes". */
 export const MAX_SLIDES = 40;
+const MAX_WORDS_ON_SLIDE = 120;
+const MAX_WORDS_BELOW_VISUAL = 26;
 export const MAX_SLIDES_WITHOUT_VISUAL = 2;
 
 /** Phrases in a `Q:` question that only make sense with other people in the room. */
@@ -98,6 +100,17 @@ export function reportDeck(deck: Deck): { rows: OutcomeRow[]; problems: DeckProb
     else run.push(slide.index);
   }
   endRun();
+
+  // Busy slides: a slide is read in a few seconds; the detail belongs in the Reading.
+  for (const slide of slides) {
+    if (slide.generated) continue;
+    if (slide.wordsBelow > MAX_WORDS_BELOW_VISUAL) {
+      problems.push({ level: 'warning', slide: slide.index, message: `${slide.wordsBelow} words of commentary under the visual (keep it to one sentence, about ${MAX_WORDS_BELOW_VISUAL} words; the rest goes in the Reading)` });
+    }
+    if (slide.words <= MAX_WORDS_ON_SLIDE) continue;
+    if (slide.tags.every((t) => t.role === 'none' || t.role === 'check' || t.role === 'practice')) continue;
+    problems.push({ level: 'warning', slide: slide.index, message: `${slide.words} words on the slide (more than ${MAX_WORDS_ON_SLIDE} is busy: move commentary to the Reading)` });
+  }
 
   const written = slides.filter((s) => !s.generated).length;
   if (written > MAX_SLIDES) problems.push({ level: 'warning', message: `${written} slides; more than ${MAX_SLIDES} is too long for one lecture` });

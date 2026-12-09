@@ -68,6 +68,10 @@ export interface DeckSlide {
   questions: number;
   /** Has an argmap, flow chart, passage, image, table or block quote. */
   visual: boolean;
+  /** Words on the slide itself (not the Reading or Note, and not inside a diagram). */
+  words: number;
+  /** Words of plain commentary below the slide's last table, diagram, passage or quotation (0 if it has none). */
+  wordsBelow: number;
   /** Made by the build (the References slide), not written in the deck. */
   generated?: boolean;
 }
@@ -85,6 +89,27 @@ export interface DeckImage {
 }
 
 const FENCE = /^```(argmap|flow)(?![\w-])[ \t]*([^\n]*)\n([\s\S]*?)^```[ \t]*$/gm;
+
+/** Words a student sees on a slide: diagrams, comments, tags and table rules don't count. */
+function countWords(lines: string[]): number {
+  const text = lines
+    .filter((l) => !/^\s*<figure/.test(l) && !/^\s*\|[-| :]+\|\s*$/.test(l))
+    .join(' ')
+    .replace(/<!--.*?-->/g, ' ')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\[@[^\]]*\]/g, ' ');
+  return (text.match(/[\p{L}\p{N}][\p{L}\p{N}'’-]*/gu) ?? []).length;
+}
+
+/** Commentary under the last visual: click-by-click captions, questions and credits don't count. */
+function wordsBelowVisual(lines: string[]): number {
+  let last = -1;
+  lines.forEach((l, i) => {
+    if ((VISUAL_LINE.test(l) && !/class="sticker"/.test(l)) || TABLE_ROW.test(l)) last = i;
+  });
+  if (last < 0) return 0;
+  return countWords(lines.slice(last + 1).filter((l) => !/^Q:|class="(fragment|credit)"|^<\/?div/.test(l)));
+}
 
 const STANDARD_FENCE = /^```standard(?![\w-])[ \t]*\n([\s\S]*?)^```[ \t]*$/gm;
 
@@ -260,13 +285,15 @@ export function buildDeck(
     /** Past the `Reading:` or `Note:` line: what follows is not on the slide itself. */
     past: false,
     lines: [] as string[],
+    /** The lines before `Reading:` / `Note:`. */
+    shown: [] as string[],
     used: false,
     outcomesHere: false,
   });
   let slide = blankSlide();
   const endSlide = () => {
     if (slide.used) {
-      slideInfo.push({ index: slideInfo.length + 1, heading: slide.heading, tags: slide.tags, questions: slide.questions, visual: slide.visual });
+      slideInfo.push({ index: slideInfo.length + 1, heading: slide.heading, tags: slide.tags, questions: slide.questions, visual: slide.visual, words: countWords(slide.shown), wordsBelow: wordsBelowVisual(slide.shown) });
       if (slide.outcomesHere && !outcomes.length) outcomes = firstOrderedList(slide.lines);
     }
     slide = blankSlide();
@@ -321,6 +348,7 @@ export function buildDeck(
     if (!slide.heading) slide.heading = plainText(line.match(/^#{1,6}[ \t]+(.+)$/)?.[1] ?? '');
     if (!slide.past && (VISUAL_LINE.test(line) || TABLE_ROW.test(line))) slide.visual = true;
     slide.lines.push(line);
+    if (!slide.past) slide.shown.push(line);
 
     if (line.startsWith('Note:')) {
       out.push(closeReading() + cite(line));
@@ -372,7 +400,7 @@ export function buildDeck(
       const heading = k ? 'References (continued)' : 'References';
       const compact = page.length > 8 || height(page, false) > 480 ? '\n\n<!-- .slide: class="compact" -->' : '';
       markdown += `\n\n---\n\n## ${heading}${compact}\n\n<div class="references">\n${page.map((e) => `<p>${e}</p>`).join('\n')}\n</div>\n`;
-      slideInfo.push({ index: slideInfo.length + 1, heading, tags: [{ outcomes: [], role: 'none' }], questions: 0, visual: false, generated: true });
+      slideInfo.push({ index: slideInfo.length + 1, heading, tags: [{ outcomes: [], role: 'none' }], questions: 0, visual: false, words: 0, wordsBelow: 0, generated: true });
     });
   }
   return { id, title, markdown, diagrams, questions, images, readings, slides: slideInfo.length, outcomes, slideInfo, errors };
