@@ -98,6 +98,15 @@ export interface EvaluationKey {
   hint?: string;
 }
 
+/** A picture from `lessons/images/`: the file name (resolved to a URL by the UI), its alt text, and how it is shown. */
+export interface LessonImage {
+  src: string;
+  /** Empty for a purely decorative picture. */
+  alt: string;
+  /** `small`: a cut-out beside the text. `large`: a figure students must read. */
+  size: 'small' | 'large';
+}
+
 /** One answer choice of a quiz question (already in the order students see). */
 export interface QuizOption {
   text: string;
@@ -122,6 +131,8 @@ export interface Question {
   explain?: string;
   /** Questions expanded from one `classify` block share a group number (and the prompt). */
   group?: number;
+  /** A picture the question is about, shown between the prompt and the options. */
+  image?: LessonImage;
 }
 
 /** A student's work on one quiz step: everything is per question, in the step's question order. */
@@ -150,6 +161,8 @@ export interface Step {
   evaluations: EvaluationKey[];
   /** Quiz steps: the questions (empty for every other task). */
   questions: Question[];
+  /** The step's own picture, else its part's. */
+  image?: LessonImage;
 }
 
 /**
@@ -166,6 +179,8 @@ export interface Part {
   start: number;
   /** Index just past the part's last step (exclusive). */
   end: number;
+  /** A picture for the whole part. */
+  image?: LessonImage;
 }
 
 export interface Lesson {

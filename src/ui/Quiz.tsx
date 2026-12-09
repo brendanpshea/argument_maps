@@ -1,5 +1,6 @@
 import { GENERIC_WRONG, gradeQuestion, type Verdict } from '../grading/quiz';
 import type { Question, QuizState } from '../model/types';
+import { LessonPicture } from './LessonPicture';
 
 interface Props {
   /** Used to give each question's inputs a unique name. */
@@ -38,6 +39,7 @@ function QuestionView({ q, i, props, compact }: { q: Question; i: number; props:
         {q.select === 'all' && <span className="quiz-select-note"> (choose all that apply)</span>}
       </legend>
       {!compact && q.passage && <div className="quiz-passage">{paragraphs(q.passage)}</div>}
+      <LessonPicture image={q.image} />
       <div className="quiz-options">
         {q.options.map((o, k) => (
           <label key={k} className="quiz-option">

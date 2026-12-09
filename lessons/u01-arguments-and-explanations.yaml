@@ -185,6 +185,7 @@ parts:
 
   # ------------------------------------------------------------------
   - title: Why onions make you cry
+    image: { src: onion.png, alt: A cut onion with a teardrop beside it }
     kind: explanation
     claimMode: marked
     rewording: none

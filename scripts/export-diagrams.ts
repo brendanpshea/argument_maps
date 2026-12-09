@@ -18,7 +18,7 @@ const outDir = process.argv[2] ?? join(root, 'dist', 'diagrams');
 
 const lessons = new Map<string, Lesson>();
 for (const file of readdirSync(join(root, 'lessons')).filter((f) => /\.ya?ml$/.test(f))) {
-  const lesson = compileLesson(readFileSync(join(root, 'lessons', file), 'utf8'), file);
+  const lesson = compileLesson(readFileSync(join(root, 'lessons', file), 'utf8'), file, { images: readdirSync(join(root, 'lessons', 'images')) });
   lessons.set(lesson.id, lesson);
 }
 

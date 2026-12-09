@@ -16,6 +16,7 @@ import { ClaimBank } from './ClaimBank';
 import { MapEditor, type WordingEdit } from './MapEditor';
 import { Outline } from './Outline';
 import { Passage } from './Passage';
+import { LessonPicture } from './LessonPicture';
 import { Quiz } from './Quiz';
 
 interface Props {
@@ -398,9 +399,13 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
               {step.title && <span className="step-name"> · {step.title}</span>}
             </p>
           )}
-          <p className="instructions" ref={instructions} tabIndex={-1}>
-            {step.instructions}
-          </p>
+          <div className={`instructions-row${step.image?.size === 'small' ? ' with-image' : ''}`}>
+            <p className="instructions" ref={instructions} tabIndex={-1}>
+              {step.instructions}
+            </p>
+            {step.image?.size === 'small' && <LessonPicture image={step.image} />}
+          </div>
+          {step.image?.size === 'large' && <LessonPicture image={step.image} />}
           {(!isQuiz || lesson.steps.slice(part.start, stepIndex + 1).some((s) => s.passage)) && (
             <Passage
               lesson={lesson}

@@ -369,6 +369,52 @@ parts:
 
 See `u01-arguments-and-explanations.yaml` for a lesson with four parts.
 
+## Pictures
+
+A lesson can show pictures: a cartoon beside a passage, a portrait beside a
+quotation, a chart a question asks about. Put the file in `lessons/images/`
+and refer to it by name:
+
+```yaml
+parts:
+  - title: Why onions make you cry
+    image: { src: onion.png, alt: A cut onion with a teardrop beside it }   # shown for the whole part
+    steps:
+      - task: conclusion
+        image: { src: other.png, alt: "..." }     # a step's own picture replaces the part's for that step
+      - task: quiz
+        questions:
+          - prompt: What does the chart show?
+            image: { src: chart.png, alt: "...", size: large }   # shown above the options
+            options: [...]
+          - classify:
+              prompt: ...
+              categories: [...]
+              items:
+                - { text: ..., answer: ..., image: { src: x.png, alt: "..." } }
+```
+
+- `image` is allowed on a part, on a step (also in a one-part lesson with
+  top-level `steps`), on a quiz question and on a `classify` item. In a one-part
+  lesson you can also put it at the top level; it then means the same as a part
+  picture. A step inherits its part's picture unless it has its own.
+- `src` is a file name inside `lessons/images/`: no folders, no URLs, and a
+  `png`, `jpg`, `jpeg`, `webp`, `svg` or `gif` file. `npm test` fails if the file
+  is not there.
+- `alt` is required. Describe what the picture shows for someone who cannot see
+  it. Write `alt: ""` for a purely decorative picture, which screen readers then
+  skip.
+- `size: small` (the default) is a cut-out beside the text, at most about 160
+  pixels across. `size: large` is a figure students must read: the full width of
+  its column, at most about 360 pixels high.
+- A part or step picture sits with the instructions (a small one beside them, a
+  large one under them, above the passage; on a phone a small one sits below
+  them). A question picture sits between the question and its options. Transparent
+  PNGs about 400 pixels wide work well for cut-outs.
+- Only the pictures a lesson names are bundled with it. The site contains every
+  picture the lessons use, and a SCORM package contains just its own lesson's
+  pictures, so pictures work inside an LMS.
+
 ## Multi-step lessons
 
 Each step adds text to the passage, and its `answer` is the **whole** map

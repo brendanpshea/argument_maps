@@ -8,8 +8,9 @@ import { emptyMap, partIndexOf, partOf, type ArgumentMap } from '../model/types'
 import { type LessonProgress } from '../storage/progress';
 import { decodeProgress, encodeProgress, lessonKey, SUSPEND_TARGET } from '../storage/suspend';
 import { compileLesson } from './compile';
+import { lessonImageFiles } from './lessonImages';
 
-const u01 = () => compileLesson(readFileSync(join(__dirname, '../../lessons/u01-arguments-and-explanations.yaml'), 'utf8'), 'u01');
+const u01 = () => compileLesson(readFileSync(join(__dirname, '../../lessons/u01-arguments-and-explanations.yaml'), 'utf8'), 'u01', { images: lessonImageFiles });
 
 const structure = (a: string, b: string, extra = '') => `      - instructions: s${extra}
         passage: "{{${a}|A ${a}}} so {{${b}|B ${b}}}"

@@ -2,6 +2,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { compileLesson } from '../lesson/compile';
+import { lessonImageFiles } from '../lesson/lessonImages';
 import type { Lesson } from '../model/types';
 import { buildDeck } from './deck';
 import { parseArgmap } from './parse';
@@ -14,7 +15,7 @@ const lessons = new Map<string, Lesson>(
   readdirSync(join(root, 'lessons'))
     .filter((f) => /\.ya?ml$/.test(f))
     .map((f) => {
-      const l = compileLesson(readFileSync(join(root, 'lessons', f), 'utf8'), f);
+      const l = compileLesson(readFileSync(join(root, 'lessons', f), 'utf8'), f, { images: lessonImageFiles });
       return [l.id, l];
     }),
 );

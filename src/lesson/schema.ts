@@ -46,8 +46,23 @@ export const mistakeSchema = z.object({
   message: z.string(),
 });
 
+/**
+ * A picture from `lessons/images/`. `alt` is required (`alt: ""` marks a purely decorative picture).
+ * `small` is a cut-out beside the text; `large` is a figure students must read, the full width of its column.
+ * Whether the file exists and has a sensible name is checked in compile.ts.
+ */
+export const imageSchema = z
+  .object({
+    src: z.string({ error: '`src` is required: a file name in lessons/images/' }),
+    alt: z.string({ error: '`alt` is required (write `alt: ""` for a purely decorative picture)' }),
+    size: z.enum(['small', 'large']).default('small'),
+  })
+  .strict();
+
 export const stepSchema = z.object({
   title: z.string().optional(),
+  /** A picture for this step; it replaces the part's picture for this step. */
+  image: imageSchema.optional(),
   /**
    * What the student does in this step:
    * `conclusion`: pick the main conclusion (answer taken from the next structure step);
@@ -102,6 +117,8 @@ export const quizQuestionSchema = z
     select: z.enum(['one', 'all']).default('one'),
     shuffle: z.boolean().default(true),
     poll: z.boolean().default(false),
+    /** A picture the question is about, shown between the prompt and the options. */
+    image: imageSchema.optional(),
   })
   .strict();
 
@@ -111,13 +128,15 @@ export const quizClassifySchema = z
       .object({
         prompt: z.string(),
         categories: z.array(text),
-        items: z.array(z.object({ text, answer: text, hint: z.string().optional(), explain: z.string().optional() }).strict()),
+        items: z.array(z.object({ text, answer: text, hint: z.string().optional(), explain: z.string().optional(), image: imageSchema.optional() }).strict()),
       })
       .strict(),
   })
   .strict();
 
 const partFields = {
+  /** A picture shown for the whole part (a step's own picture replaces it). */
+  image: imageSchema.optional(),
   /** `argument` (the default) or `explanation`: links read "explains", the conclusion is the explanandum. */
   kind: z.enum(['argument', 'explanation']).optional(),
   /**

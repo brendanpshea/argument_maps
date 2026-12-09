@@ -8,9 +8,10 @@ import { freshProgress, resetKeepingCredit, validProgress, type LessonProgress }
 import { lessonScore, MISS_FACTOR, quizCredit } from '../storage/score';
 import { decodeProgress, encodeProgress, lessonKey, SUSPEND_TARGET } from '../storage/suspend';
 import { compileLesson } from './compile';
+import { lessonImageFiles } from './lessonImages';
 
 const lessonsDir = join(__dirname, '../../lessons');
-const sample = () => compileLesson(readFileSync(join(lessonsDir, 'u01-arguments-and-explanations.yaml'), 'utf8'), 'u01-arguments-and-explanations.yaml');
+const sample = () => compileLesson(readFileSync(join(lessonsDir, 'u01-arguments-and-explanations.yaml'), 'utf8'), 'u01-arguments-and-explanations.yaml', { images: lessonImageFiles });
 
 const quizLesson = (steps: string, extra = '') => `
 id: t

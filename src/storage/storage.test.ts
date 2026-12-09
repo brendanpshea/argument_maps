@@ -3,6 +3,7 @@ import { join } from 'node:path';
 import { describe, expect, it, vi } from 'vitest';
 import { withKeyEvaluations } from '../grading/grade';
 import { compileLesson } from '../lesson/compile';
+import { lessonImageFiles } from '../lesson/lessonImages';
 import { autoLayout, mapFromAnswer } from '../model/layout';
 import { emptyQuizState } from '../grading/quiz';
 import { emptyMap, partOf, type ArgumentMap, type Lesson, type QuizState, type StepTask } from '../model/types';
@@ -14,7 +15,7 @@ import { decodeProgress, encodeProgress, SUSPEND_LIMIT, SUSPEND_TARGET } from '.
 const lessonsDir = join(__dirname, '../../lessons');
 const lessons = readdirSync(lessonsDir)
   .filter((f) => /\.ya?ml$/.test(f))
-  .map((f) => compileLesson(readFileSync(join(lessonsDir, f), 'utf8'), f));
+  .map((f) => compileLesson(readFileSync(join(lessonsDir, f), 'utf8'), f, { images: lessonImageFiles }));
 
 /** Quiz state with every question answered correctly (the first correct option, and for polls the first option). */
 function rightQuiz(questions: Lesson['steps'][number]['questions'], seed = 0): QuizState {

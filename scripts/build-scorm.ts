@@ -172,7 +172,7 @@ async function main() {
   const lessonsDir = join(root, 'lessons');
   const all = readdirSync(lessonsDir)
     .filter((f) => /\.ya?ml$/.test(f))
-    .map((f) => compileLesson(readFileSync(join(lessonsDir, f), 'utf8'), f));
+    .map((f) => compileLesson(readFileSync(join(lessonsDir, f), 'utf8'), f, { images: readdirSync(join(lessonsDir, 'images')) }));
   const wanted = process.argv.slice(2);
   const targets = wanted.length ? wanted.map((id) => all.find((l) => l.id === id) ?? Object.assign(new Error(`No lesson "${id}"`), { fatal: true })) : all;
   for (const t of targets) if (t instanceof Error) throw t;

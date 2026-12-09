@@ -1,9 +1,11 @@
 import { parse as parseYaml } from 'yaml';
 import { z } from 'zod';
-import { lessonFileSchema, quizClassifySchema, quizQuestionSchema, type AnswerFile, type RelationTypeFile } from './schema';
+import { lessonFileSchema, type imageSchema, quizClassifySchema, quizQuestionSchema, type AnswerFile, type RelationTypeFile } from './schema';
 import { stableShuffle } from '../model/shuffle';
 import { parsePassage } from './passage';
-import { isBank, QUALITIES, type Answer, type Claim, type Lesson, type Part, type Question, type RelationType, type Step } from '../model/types';
+import { isBank, QUALITIES, type Answer, type Claim, type Lesson, type LessonImage, type Part, type Question, type RelationType, type Step } from '../model/types';
+
+type ImageFile = z.infer<typeof imageSchema>;
 
 const relationType = (t: RelationTypeFile): RelationType =>
   t === 'support' ? 'support' : t === 'explanation' || t === 'explains' ? 'explanation' : 'objection';
@@ -18,8 +20,15 @@ const tidyText = (t: string) =>
 
 const issueList = (e: z.ZodError) => e.issues.map((i) => `${i.path.join('.') || '(entry)'}: ${i.message}`).join('; ');
 
+export const IMAGE_EXTENSIONS = ['png', 'jpg', 'jpeg', 'webp', 'svg', 'gif'];
+
+export interface CompileOptions {
+  /** The file names in `lessons/images/`. When given, a picture that is not among them is an error. */
+  images?: Iterable<string>;
+}
+
 /** Parses and validates a lesson YAML file. Throws with a readable message on any problem. */
-export function compileLesson(yamlSource: string, fileName = 'lesson'): Lesson {
+export function compileLesson(yamlSource: string, fileName = 'lesson', options: CompileOptions = {}): Lesson {
   const parsed = lessonFileSchema.safeParse(parseYaml(yamlSource));
   if (!parsed.success) {
     const issues = parsed.error.issues.map((i) => `  ${i.path.join('.')}: ${i.message}`).join('\n');
@@ -36,18 +45,28 @@ export function compileLesson(yamlSource: string, fileName = 'lesson'): Lesson {
   if (file.parts && file.steps) fail('give either `steps` or `parts`, not both');
   if (!file.parts && !file.steps) fail('a lesson needs `steps` (or `parts`, for several passages)');
   if (file.parts) {
-    for (const field of ['kind', 'claimMode', 'rewording', 'bank'] as const) {
+    for (const field of ['kind', 'claimMode', 'rewording', 'bank', 'image'] as const) {
       if (file[field] !== undefined) fail(`\`${field}\` belongs on each part when a lesson has \`parts\`; remove it from the top level`);
     }
   }
-  const partFiles = file.parts ?? [{ title: undefined, kind: file.kind, claimMode: file.claimMode, rewording: file.rewording, bank: file.bank, steps: file.steps! }];
+  const imageFiles = options.images && new Set(options.images);
+  /** Checks a picture's file name (and that the file exists, when the list of files is known). */
+  const image = (img: ImageFile | undefined, where: string): LessonImage | undefined => {
+    if (!img) return undefined;
+    if (!/^[^/\\]+$/.test(img.src) || /^[a-z]+:/i.test(img.src)) fail(`${where}: image src "${img.src}" must be a file name in lessons/images/, not a path or URL`);
+    const ext = img.src.split('.').pop()!.toLowerCase();
+    if (!img.src.includes('.') || !IMAGE_EXTENSIONS.includes(ext)) fail(`${where}: image "${img.src}" must be a ${IMAGE_EXTENSIONS.join(', ')} file`);
+    if (imageFiles && !imageFiles.has(img.src)) fail(`${where}: no image "${img.src}" in lessons/images/`);
+    return { src: img.src, alt: img.alt, size: img.size };
+  };
+  const partFiles = file.parts ?? [{ title: undefined, kind: file.kind, claimMode: file.claimMode, rewording: file.rewording, bank: file.bank, image: file.image, steps: file.steps! }];
   const parts: Part[] = [];
   const flat: { stepFile: (typeof partFiles)[number]['steps'][number]; part: number }[] = [];
   const bankAt: { id: string; text: string; at: number }[] = [];
   partFiles.forEach((pf, part) => {
     const start = flat.length;
     pf.steps.forEach((stepFile) => flat.push({ stepFile, part }));
-    parts.push({ title: pf.title, kind: pf.kind ?? 'argument', claimMode: pf.claimMode ?? 'marked', rewording: pf.rewording ?? 'free', start, end: flat.length });
+    parts.push({ title: pf.title, kind: pf.kind ?? 'argument', claimMode: pf.claimMode ?? 'marked', rewording: pf.rewording ?? 'free', start, end: flat.length, image: image(pf.image, file.parts ? `part ${part + 1}` : 'lesson') });
     for (const b of pf.bank ?? []) {
       if ((b.step ?? 1) > pf.steps.length) {
         fail(`bank claim "${b.id}" is offered at step ${b.step}, but there are only ${pf.steps.length} steps${file.parts ? ` in part ${part + 1}` : ''}`);
@@ -141,7 +160,7 @@ export function compileLesson(yamlSource: string, fileName = 'lesson'): Lesson {
     for (const id of Object.keys(stepFile.conclusionHints ?? {})) {
       if (!claims[id] || claimPart[id] !== part) fail(`step ${segment + 1} conclusionHints has "${id}", which is not a claim in this or an earlier step${file.parts ? ' of this part' : ''}`);
     }
-    const questions = quiz ? compileQuestions(stepFile.questions!, `step ${segment + 1}`, `${file.id}:${segment}`, fail) : [];
+    const questions = quiz ? compileQuestions(stepFile.questions!, `step ${segment + 1}`, `${file.id}:${segment}`, fail, image) : [];
     steps.push({
       title: stepFile.title,
       task: stepFile.task,
@@ -158,6 +177,7 @@ export function compileLesson(yamlSource: string, fileName = 'lesson'): Lesson {
         relation: { type: relationType(m.relation.type), from: m.relation.from, to: m.relation.to },
       })),
       questions,
+      image: image(stepFile.image, `step ${segment + 1}`) ?? parts[part].image,
     });
   });
 
@@ -275,7 +295,13 @@ export function compileLesson(yamlSource: string, fileName = 'lesson'): Lesson {
  * shuffled here, once, from a seed built from the lesson, step and question, so every student and every
  * reload sees the same order and saved picks stay valid.
  */
-function compileQuestions(raw: unknown[], where: string, seed: string, fail: (msg: string) => never): Question[] {
+function compileQuestions(
+  raw: unknown[],
+  where: string,
+  seed: string,
+  fail: (msg: string) => never,
+  image: (img: ImageFile | undefined, where: string) => LessonImage | undefined,
+): Question[] {
   const out: Question[] = [];
   raw.forEach((entry, k) => {
     const label = `${where} question ${k + 1}`;
@@ -299,6 +325,7 @@ function compileQuestions(raw: unknown[], where: string, seed: string, fail: (ms
           hint: item.hint,
           explain: item.explain,
           group: k,
+          image: image(item.image, `${label} (classify) item ${j + 1}`),
         });
       });
       return;
@@ -320,6 +347,7 @@ function compileQuestions(raw: unknown[], where: string, seed: string, fail: (ms
       poll: q.poll,
       hint: q.hint,
       explain: q.explain,
+      image: image(q.image, label),
     });
   });
   return out;

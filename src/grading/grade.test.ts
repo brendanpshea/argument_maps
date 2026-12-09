@@ -2,6 +2,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { compileLesson } from '../lesson/compile';
+import { lessonImageFiles } from '../lesson/lessonImages';
 import { parsePassage } from '../lesson/passage';
 import { mapFromAnswer } from '../model/layout';
 import { asAnswer, expandVariants } from '../lesson/variants';
@@ -10,7 +11,7 @@ import { gradeStep, withKeyEvaluations } from './grade';
 
 const lessonsDir = join(__dirname, '../../lessons');
 const lessonFiles = readdirSync(lessonsDir).filter((f) => /\.ya?ml$/.test(f));
-const load = (file: string) => compileLesson(readFileSync(join(lessonsDir, file), 'utf8'), file);
+const load = (file: string) => compileLesson(readFileSync(join(lessonsDir, file), 'utf8'), file, { images: lessonImageFiles });
 
 describe('lesson files', () => {
   it('have distinct ids (progress is saved by id)', () => {
