@@ -12,7 +12,7 @@ Note: 75 minutes. Opening 6 · Gaps 10 · Supplying the premise 14 · Putting it
 
 <!-- outcome: none -->
 
-IMAGE: Cartoon head of Richard Feynman | u02 sheet: public/deck-images/u02/feynman.png
+<img class="sticker" src="deck-images/u02/feynman.png" alt="Cartoon head of Richard Feynman">
 
 February 1986: a physicist at the inquiry into a space-shuttle disaster.
 
@@ -123,7 +123,7 @@ Note: Both signs come back in every worked example in this block.
 
 <!-- outcome: 1 model -->
 
-IMAGE: A pocket watch lying on the sand of a tiny desert island with one palm tree | u02 sheet: public/deck-images/u02/watch-island.png
+<img class="sticker" src="deck-images/u02/watch-island.png" alt="A pocket watch lying on the sand of a tiny desert island with one palm tree">
 
 ```passage
 A man [p: finding a watch or any other machine in a desert island], would conclude [c: that there had once been men in that island].
@@ -146,7 +146,7 @@ Note: Two clicks. Checked against the Project Gutenberg text of Hume's Enquiry (
 
 <!-- outcome: 1 model -->
 
-IMAGE: A glass of ice water with a strip of rubber held in a small clamp | u02 sheet: public/deck-images/u02/ice-water.png
+<img class="sticker" src="deck-images/u02/ice-water.png" alt="A glass of ice water with a strip of rubber held in a small clamp">
 
 ```flow dir=right
 shown: At 32 °F, the seal rubber doesn't spring back      [fact]
@@ -189,7 +189,7 @@ Note: Roger Boisjoly was the Morton Thiokol engineer who warned against the Chal
 
 <!-- outcome: 1 practice -->
 
-IMAGE: A lit window at night in a small house | u02 sheet: public/deck-images/u02/lit-window.png
+<img class="sticker" src="deck-images/u02/lit-window.png" alt="A lit window at night in a small house">
 
 Q: "Sally's light is on, so she's still awake." Gap or not? If there is one, what is missing?
 
@@ -257,7 +257,7 @@ Note: Two clicks.
 
 <!-- outcome: 2 model -->
 
-IMAGE: Cartoon head of David Hume | u02 sheet: public/deck-images/u02/hume.png
+<img class="sticker" src="deck-images/u02/hume.png" alt="Cartoon head of David Hume">
 
 "There is a watch on this island, so people were once here."
 
@@ -278,7 +278,7 @@ Note: Three clicks. Hume's sentence is checked against the Project Gutenberg tex
 
 <!-- outcome: 2 model -->
 
-IMAGE: A stable dog asleep on straw (same picture as 2A) | u02 sheet: public/deck-images/u02/sleeping-dog.png
+<img class="sticker" src="deck-images/u02/sleeping-dog.png" alt="A stable dog asleep on straw">
 
 Holmes: the dog didn't bark, so "the midnight visitor was some one whom the dog knew well."
 
@@ -303,7 +303,7 @@ Note: A short call-back only; 2A used this story in full. The quotation is check
 
 <!-- outcome: 2 model -->
 
-IMAGE: An alarm clock ringing (same picture as 2A) | u02 sheet: public/deck-images/u02/alarm-clock.png
+<img class="sticker" src="deck-images/u02/alarm-clock.png" alt="An alarm clock ringing">
 
 "Teenagers' body clocks run later than adults', so high schools should start later."
 
@@ -514,7 +514,7 @@ Note: Three clicks. In a map, an objection is drawn with `-x` to the claim it at
 
 <!-- outcome: 4 model -->
 
-IMAGE: A plain grey rock sitting on a patch of grass | u02 sheet: public/deck-images/u02/rock.png
+<img class="sticker" src="deck-images/u02/rock.png" alt="A plain grey rock sitting on a patch of grass">
 
 ```argmap
 C*: The Bear Patrol is working
@@ -754,7 +754,7 @@ Note: Ten minutes, or set as the reading. Figures as on the minimum-wage slide (
 
 <!-- outcome: 1, 2, 3, 4, 5 practice -->
 
-IMAGE: A shuttle on its pad, icicles on the tower | u02 sheet: public/deck-images/u02/shuttle-ice.png
+<img class="sticker" src="deck-images/u02/shuttle-ice.png" alt="A shuttle on its pad, icicles on the tower">
 
 ```passage marks=off
 **The engineers:** The coldest launch so far had seals at 53 °F, and even then hot gas got past them. We have no test results for colder seals. Tomorrow will be far below freezing. So don't launch until the seals are warmer than 53 °F.

@@ -12,7 +12,7 @@ Note: 75 minutes. Opening 6 · The cover test 12 · Separate and shared arrows 1
 
 <!-- outcome: none -->
 
-IMAGE: sticker: a stable dog asleep on straw | u02 sheet, sleeping-dog.png
+<img class="sticker" src="deck-images/u02/sleeping-dog.png" alt="A stable dog asleep on straw">
 
 A racehorse has vanished. A police inspector asks Sherlock Holmes:
 
@@ -259,7 +259,7 @@ Note: The right-hand group shows the shared arrow as lines meeting at a label, s
 
 <!-- outcome: 2 model -->
 
-IMAGE: sticker: a red and black silk cravat | u02 sheet, cravat.png
+<img class="sticker" src="deck-images/u02/cravat.png" alt="A red and black silk cravat">
 
 Inspector Gregory has arrested Fitzroy Simpson, a gambler who was seen at the stable that evening:
 
@@ -486,7 +486,7 @@ Note: Checked against Project Gutenberg ebook 834; three cuts are marked. The pa
 
 <!-- outcome: 3 model -->
 
-IMAGE: sticker: a bowl of curry beside a small folded paper packet of powder | u02 sheet, curry.png
+<img class="sticker" src="deck-images/u02/curry.png" alt="A bowl of curry beside a small folded paper packet of powder">
 
 ```argmap
 C*: Simpson did not drug the stable-boy: Straker or his wife did
@@ -518,7 +518,7 @@ Note: Four clicks. "Straker or his wife" is as far as this chain goes; the dog t
 
 <!-- outcome: 3 model -->
 
-IMAGE: sticker: a calligraphy pen beside a small pot of ink | u02 sheet, calligraphy-pen.png
+<img class="sticker" src="deck-images/u02/calligraphy-pen.png" alt="A calligraphy pen beside a small pot of ink">
 
 In 2005 Steve Jobs, who co-founded Apple, told Stanford's graduates about a calligraphy class he sat in on after dropping out of college. Ten years later:
 
@@ -661,7 +661,7 @@ Note: Reference in class: go to the worked example and point back at the steps a
 
 <!-- outcome: 4 model -->
 
-IMAGE: sticker: a racehorse with a white blaze on its forehead | u02 sheet, racehorse.png
+<img class="sticker" src="deck-images/u02/racehorse.png" alt="A racehorse with a white blaze on its forehead">
 
 Holmes reasons about where the missing horse has gone:
 
@@ -718,7 +718,7 @@ Note: Four clicks. The map rewords the questions as statements; P2 says "travell
 
 <!-- outcome: 4 model -->
 
-IMAGE: sticker: an alarm clock ringing beside a yellow school bus | u02 sheet, alarm-clock.png
+<img class="sticker" src="deck-images/u02/alarm-clock.png" alt="An alarm clock ringing beside a yellow school bus">
 
 ```passage
 [c: High schools should start no earlier than 8:30 in the morning.] At puberty [p1: the body clock shifts later], {so} [ic: teenagers can't easily fall asleep before eleven]. [p2: A school that starts at 7:30 has them up by 6:30.] {So} [ic: early starts cost them sleep they need.] And [p3: schools that moved their start later found that their students slept longer].
@@ -769,7 +769,7 @@ Note: Compare 1B's closing passage, which also used later school start times; th
 
 <!-- outcome: 4 practice -->
 
-IMAGE: sticker: a glass jar of coins with a pay packet beside it | u02 sheet, wage-jar.png
+<img class="sticker" src="deck-images/u02/wage-jar.png" alt="A glass jar of coins with a pay packet beside it">
 
 ```passage marks=off
 The city should raise its minimum wage. Rents here have risen by a third in five years, while the minimum wage has not moved. So a full-time worker on the minimum can no longer afford a one-bedroom flat. Besides, low-paid workers spend almost all of any raise, and they spend it close to home. So a higher minimum wage would bring more money into local shops.
