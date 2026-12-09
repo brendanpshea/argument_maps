@@ -457,14 +457,14 @@ entries:
     author: "The Literary Digest (magazine)"
     work: "Presidential poll, issue of 31 October 1936"
     year: 1936
-    where: "Reported by Wikipedia 'The Literary Digest'; Lusinchi, Social Science History (2012); the magazine itself not opened"
+    where: "Wikipedia 'The Literary Digest' and '1936 United States presidential election' (opened); the magazine itself not opened"
     quote: null
     paraphrase: true
     checked: summary
-    checked_against: "Web search results (Wikipedia 'The Literary Digest'; Social Science History article by Lusinchi; Squire 1988) agree that the issue of 31 Oct 1936 predicted Landon with 57 percent of the popular vote and 370 electoral votes from more than 2,000,000 returned postcards. No page containing the magazine's own words could be opened; the exact editorial wording is unconfirmed."
+    checked_against: "https://en.wikipedia.org/wiki/The_Literary_Digest and https://en.wikipedia.org/wiki/1936_United_States_presidential_election (both opened, wikitext). Both say the issue of 31 Oct 1936 announced Landon with 57.08% of the popular vote and 370 electoral votes, from 10 million questionnaires mailed and 2.38 million returned. The magazine's own wording was not opened, so this stays summary."
     context: "The Literary Digest was a popular magazine that had picked the winner of every presidential election since 1916 by mailing postcards to readers and others. In 1936 it said that Alf Landon would beat President Franklin Roosevelt; Roosevelt won in a landslide."
     standard_form:
-      - "P1: More than 2,000,000 people who returned postcards favoured Landon (57 percent)."
+      - "P1: About 2.38 million people who returned questionnaires favoured Landon (57.08 percent)."
       - "P2 (unstated): The people who returned postcards are like the voters as a whole."
       - "C: Landon will win the election."
     reconstructed: false
@@ -473,8 +473,11 @@ entries:
     use: story
     difficulty: 2
     figures:
-      - "More than 2,000,000 postcards returned; predicted Landon 57 percent of the popular vote and 370 electoral votes (Wikipedia 'The Literary Digest'; Lusinchi 2012, per web search)"
-      - "Roosevelt actually won about 61 percent of the popular vote (US Census figures cited via web search; another source gave 62.5 percent, to be checked)"
+      - "10 million questionnaires mailed, 2.38 million returned (Wikipedia 'The Literary Digest'; same in Wikipedia '1936 United States presidential election', citing Freedman, Pisani and Purves, Statistics, 4th ed.)"
+      - "Predicted Landon 57.08 percent and 370 electoral votes, announced in the 31 October 1936 issue (both Wikipedia articles; first cites The Pittsburgh Press, 2 Nov 1936)"
+      - "Actual: Roosevelt 60.8 percent of ALL votes (Landon 36.56, Lemke 1.96), 523 of 531 electoral votes, every state but Maine and Vermont (Wikipedia '1936 United States presidential election'). The Digest article's 24.92-point margin and Gallup comparison of 62.5 percent use Roosevelt's share of the two-party vote (27,752,648 of about 44.4 million for the two), so compare like with like."
+      - "Margin error: 39.08 points (Wikipedia 'The Literary Digest')"
+      - "Causes: sampling frame (readers, car and telephone owners) and non-response; Squire (1988) found both mattered, Bryson (1976) stressed volunteer response (Wikipedia, both)"
 
   - id: "u06-gallup-1936"
     pattern: good generalization
@@ -483,12 +486,12 @@ entries:
     author: "George Gallup"
     work: "1936 forecast from a smaller, quota-based sample"
     year: 1936
-    where: "Reported by Wikipedia 'Polling for United States presidential elections' and 'The Literary Digest' (web search)"
+    where: "Wikipedia 'The Literary Digest' and '1936 United States presidential election' (opened)"
     quote: null
     paraphrase: true
     checked: summary
-    checked_against: "Web search results only (Wikipedia 'Polling for United States presidential elections' and others). The reported figures disagree on the size of Gallup's own sample (about 50,000 is reported), so no figure should go on a slide before it is checked."
-    context: "George Gallup, a young pollster, interviewed a far smaller group than the Digest but chose the people to match the country's makeup (by region, age, income, and so on). He forecast that Roosevelt would win, and he predicted the Digest's wrong answer in advance."
+    checked_against: "https://en.wikipedia.org/wiki/The_Literary_Digest and https://en.wikipedia.org/wiki/1936_United_States_presidential_election (opened). Both give Gallup's sample as 50,000 (the second calls it a quota sample); the first gives his final forecast as 55.7 percent for Roosevelt, from Gallup's own 1972 book. The earlier doubt about the sample size is resolved; the claim of a separate forecast of the Digest's number from about 3,000 interviews was NOT found and has been dropped."
+    context: "George Gallup, a young pollster, interviewed a far smaller group than the Digest but chose the people to match the country's makeup (by region, age, income, and so on). He forecast that Roosevelt would win (55.7 percent in his final poll)."
     standard_form:
       - "P1: A smaller sample, chosen to match the population on key features, favoured Roosevelt."
       - "P2 (unstated): Matching the population on those features makes the sample representative."
@@ -499,8 +502,8 @@ entries:
     use: story
     difficulty: 2
     figures:
-      - "Gallup final forecast 55.7 percent for Roosevelt (web search report; actual about 61 to 62.5 percent)"
-      - "Gallup sample reported as about 50,000 (to be checked); he also forecast the Digest's number from about 3,000 interviews"
+      - "Gallup sample about 50,000, a quota sample (Wikipedia '1936 United States presidential election'; 'The Literary Digest')"
+      - "Gallup final forecast: Roosevelt 55.7 percent; official tally 62.5 percent as the Digest article states it, which is the two-party share (Roosevelt got 60.8 percent of all votes). Gallup's error was about 6.8 points on that measure (Wikipedia 'The Literary Digest')."
 
   - id: "u06-dewey-truman"
     pattern: biased sample
@@ -509,21 +512,26 @@ entries:
     author: "Chicago Daily Tribune (headline); pollsters of 1948"
     work: "Front page of 4 November 1948 and the 1948 polls"
     year: 1948
-    where: "Widely reproduced; photo of Truman holding the paper; to be confirmed from a primary source"
+    where: "Wikipedia 'Dewey Defeats Truman' and '1948 United States presidential election' (opened); Mosteller's 1949 Social Science Research Council report is the standard analysis (not opened)"
     quote: null
     paraphrase: true
-    checked: memory
-    checked_against: "Recalled only; the headline DEWEY DEFEATS TRUMAN is confirmed by the Wikiquote page for Harry S. Truman (a humorous passage by Dave Barry, not a source for the polling details). No polling figures are claimed."
+    checked: summary
+    checked_against: "https://en.wikipedia.org/wiki/Dewey_Defeats_Truman and https://en.wikipedia.org/wiki/1948_United_States_presidential_election (opened). The first confirms the headline, the early press deadline (printers' strike and a new typesetting method), that polls and conventional wisdom were almost unanimous for Dewey, and about 150,000 copies printed before the headline was changed. The second gives the polling table and Roper's September stop. Wikipedia does not analyse why the polls failed; Mosteller's report was not opened, so the cause stays unconfirmed."
     context: "In 1948 almost every pollster and newspaper said that Thomas Dewey would beat President Harry Truman. A paper went to press early with the wrong headline, and Truman won."
     standard_form:
-      - "P1: Polls taken weeks before the vote showed Dewey ahead."
+      - "P1: Polls showed Dewey ahead (Gallup, 15-25 Oct: Dewey 49.5, Truman 44.5), and Roper stopped polling after 9 September until the last week."
       - "P2 (unstated): Opinion had not shifted since the polls were taken, and the interviewed people matched the voters."
       - "C: Dewey will win."
     reconstructed: false
     map: "P1 + P2 -> C; P3 -x P2"
-    why: "Counterfeit certainty: methods that worked in 1936 had stopped sampling the whole population, and the polling stopped too early. Needs checking, since accounts differ on the main cause."
+    why: "Counterfeit certainty: the polls were wrong and the paper printed a certainty anyway, with the press deadline pushed earlier. Wikipedia confirms the stopped polling (Roper) and the early deadline; the causes of the polling error (quota sampling, late-deciding voters) are not established here and should be checked in Mosteller before a slide says them."
     use: counterfeit
     difficulty: 2
+    figures:
+      - "Actual result 2 Nov 1948: Truman 49.55 percent, Dewey 45.07, Thurmond 2.41, Wallace 2.37; electoral vote 303-189-39 (Wikipedia '1948 United States presidential election'; '...Dewey Defeats Truman')"
+      - "Last Gallup poll before the vote, 15-25 October: Dewey 49.5, Truman 44.5 (Wikipedia '1948 United States presidential election', polling table, citing Gallup 1983)"
+      - "Roper announced on 9 September that Dewey was 'almost as good as elected' and stopped polling until the week before the election (same article, citing Manchester)"
+      - "About 150,000 copies of the Tribune printed with the wrong headline (Wikipedia 'Dewey Defeats Truman')"
 
   - id: "u06-wald-bombers"
     pattern: survivorship
@@ -532,11 +540,11 @@ entries:
     author: "Abraham Wald"
     work: "A Method of Estimating Plane Vulnerability Based on Damage of Survivors (1943 report for the Statistical Research Group)"
     year: 1943
-    where: "Described by AMS Feature Column 'The Legend of Abraham Wald' (Casselman, 2016) and John D. Cook's blog; web search only"
+    where: "Wikipedia 'Abraham Wald' and 'Survivorship bias' (opened); the 1943 memo is held by DTIC, which could not be reached; AMS Feature Column 'The Legend of Abraham Wald' (2016) could not be reached"
     quote: null
     paraphrase: true
     checked: summary
-    checked_against: "Web search results only (AMS Feature Column 2016; johndcook.com). The AMS column says the popular story is partly legend and that Wald did not say to put armor where the holes are not; no short wording of his could be confirmed. The report title is as reported by Cook."
+    checked_against: "https://en.wikipedia.org/wiki/Abraham_Wald and https://en.wikipedia.org/wiki/Survivorship_bias (opened). Documented: Wald was in the Statistical Research Group at Columbia; the SRG issued eight memoranda on damaged aircraft; memo five (A Method of Estimating Plane Vulnerability Based on Damage of Survivors, 1943, reprinted 1980 by the Center for Naval Analyses, DTIC ADA091073) estimates vulnerability of parts from damage to returning planes, and so addresses survivorship bias. Wikipedia does NOT say he told the military to armor the places without holes, nor give the bullet-hole story; the AMS column (not reachable here, so this part is from earlier web-search reports) calls that popular version partly legend."
     context: "In the Second World War, analysts counted bullet holes on bombers that returned from missions and thought of adding armor where the holes were. Wald, a mathematician, pointed out that planes hit in other places never returned to be counted."
     standard_form:
       - "P1: Returning bombers show many holes in certain areas and few in others."
@@ -556,7 +564,7 @@ entries:
     author: "Joseph Henrich, Steven J. Heine and Ara Norenzayan"
     work: "The weirdest people in the world?, Behavioral and Brain Sciences 33(2-3), 61-83"
     year: 2010
-    where: "Cambridge University Press abstract; PDF on authors' pages (not opened)"
+    where: "Cambridge University Press abstract; PDF on authors' pages (not opened). PubMed, PubMed Central, Europe PMC and the journal page were tried and could not be opened (blocked or reCAPTCHA)."
     quote: "members of WEIRD societies, including young children, are among the least representative populations one could find for generalizing about humans."
     paraphrase: false
     checked: summary
@@ -594,4 +602,152 @@ entries:
     map: "P1 + P2 -> C; O -x P2"
     why: "A modern, familiar self-selected sample; students use ratings daily and can propose who is missing."
     use: activity
+    difficulty: 2
+
+  # ---------------- POPULAR ----------------
+  - id: "u06-pop-slytherin-ron"
+    pattern: biased sample
+    field: fiction
+    domain: school and fantasy
+    era: recent
+    author: "Steve Kloves (screenplay), from J. K. Rowling"
+    work: "Harry Potter and the Philosopher's Stone (film, 2001), the Sorting Hat scene"
+    year: 2001
+    where: "Wikiquote, page 'Harry Potter and the Philosopher's Stone (film)', dialogue section, right after Draco is sorted"
+    quote: "There's not a witch or wizard who went bad who wasn't in Slytherin."
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikiquote.org/wiki/Harry_Potter_and_the_Philosopher%27s_Stone_(film) (via Wikiquote; Ron whispering to Harry just after Draco Malfoy is sorted into Slytherin)"
+    context: "On the first night at Hogwarts, new students are sorted into four houses. Ron Weasley, raised in a wizarding family, whispers this to Harry just after Draco Malfoy is placed in Slytherin, while Harry is hoping not to be put there himself."
+    standard_form:
+      - "P1: Every dark wizard Ron has heard of was in Slytherin."
+      - "P2 (unstated): So being in Slytherin goes with turning bad, and a Slytherin student is likely to go bad."
+      - "P3 (unstated): Nobody checked how many Slytherins did not go bad, or how many bad wizards came from other houses."
+      - "C (implied): Slytherin is a house to avoid."
+    reconstructed: true
+    map: "P1 + P2 -> C; P3 -x P2"
+    why: "Starts from the bad wizards and reasons back to the whole house, a one-way sample: it never counts the many Slytherins who did not go bad. Good example of the difference between 'all bad ones are X' and 'all X are bad'; also an anecdote passed on by family, not counted."
+    use: lecture example
+    difficulty: 1
+
+  - id: "u06-pop-zootopia-gideon"
+    pattern: hasty generalization
+    field: fiction
+    domain: family and prejudice
+    era: current
+    author: "Screenplay by Jared Bush and Phil Johnston (story credits to several writers)"
+    work: "Zootopia (Disney film, 2016), the family farewell scene near the start"
+    year: 2016
+    where: "Wikiquote, page 'Zootopia'; the scene where Judy's parents see her off to become a police officer"
+    quote: null
+    paraphrase: true
+    checked: page
+    checked_against: "https://en.wikiquote.org/wiki/Zootopia (via Wikiquote, dialogue among Stu, Bonnie and Judy before Judy leaves for Zootopia: Stu says 'pretty much all predators' are bad, Bonnie says 'It's in their biology. Remember what happened with Gideon Grey?', Judy replies that Gideon was 'a jerk who happened to be a fox' and she knows 'plenty of bunnies who are jerks'). Wording above is paraphrase except where marked."
+    context: "Judy Hopps, a rabbit, is leaving her family's carrot farm to become the first rabbit police officer in the city of Zootopia, where predators and prey live together. Her parents worry about the foxes she will meet there, and her mother points to a fox named Gideon Grey who bullied Judy when she was nine."
+    standard_form:
+      - "Bonnie argues, roughly: P1: One fox, Gideon Grey, was cruel to Judy."
+      - "P2 (unstated): One fox is a fair sample of foxes, and what he did comes from being a fox."
+      - "C: Foxes are dangerous by nature."
+      - "Judy replies, roughly: Gideon was a jerk who happened to be a fox, and she knows plenty of rabbits who are jerks, so being a jerk does not come from the species."
+    reconstructed: false
+    map: "P1 + P2 -> C; O1 -x P2"
+    why: "A one-case generalization about a group, followed at once by a clean counterexample from the objector (a comparison class: bullies exist among rabbits too). Good argument by Judy, bad one by her mother; a soft way into stereotyping."
+    use: lecture example
+    difficulty: 1
+
+  - id: "u06-pop-zootopia-press"
+    pattern: biased sample
+    field: fiction
+    domain: politics and public health
+    era: current
+    author: "Screenplay by Jared Bush and Phil Johnston"
+    work: "Zootopia (Disney film, 2016), the press conference scene and Nick's reaction"
+    year: 2016
+    where: "Wikiquote, page 'Zootopia'; lines of Dr. Badger and Mayor Lionheart, then Judy and Nick after the press conference"
+    quote: null
+    paraphrase: true
+    checked: page
+    checked_against: "https://en.wikiquote.org/wiki/Zootopia (via Wikiquote). Dr. Badger says: 'The only animals going savage are predators.' After the conference Nick quotes Judy as saying 'Clearly there's a biological component' and 'These predators may be reverting back to their primitive, savage ways'; Judy answers 'I just stated the facts of the case.' The paraphrase below follows these lines."
+    context: "In the city of Zootopia, about a dozen animals have gone wild with no known reason, and every one so far is a predator. Rabbit police officer Judy Hopps, asked to speak to the press, says this may be a matter of biology. Her fox friend Nick, who is a predator, is hurt by what she says."
+    standard_form:
+      - "P1: All the cases we know of are predators (Mayor Lionheart says 'a dozen-and-a-half animals')."
+      - "P2 (unstated): The cases we know of are typical of how predators behave, and the pattern is not caused by something else that affects predators."
+      - "C: There is a biological reason predators may be reverting to a savage state, so predators in general may be dangerous."
+    reconstructed: true
+    map: "P1 + P2 -> C; P3 -x P2"
+    why: "A small, possibly unrepresentative sample used to speak about a whole group, with a hidden alternative cause the audience is not told about; the film then shows the harm of announcing it. A good case for 'who is missing from the sample, and what else do these cases share?' Contains a plot turn; use the scene only. The two Zootopia entries should not be used in the same lecture."
+    use: exercise
+    difficulty: 2
+
+  - id: "u06-pop-ratatouille-django"
+    pattern: biased sample
+    field: fiction
+    domain: family and survival
+    era: recent
+    author: "Brad Bird, Jan Pinkava and Jim Capobianco (story), Brad Bird (screenplay)"
+    work: "Ratatouille (Pixar, 2007), Django shows Remy the rat-catcher's shop"
+    year: 2007
+    where: "Wikiquote, page 'Ratatouille', Django section"
+    quote: "The world we live in belongs to the enemy."
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikiquote.org/wiki/Ratatouille (via Wikiquote; Django's speech at the rat-catcher shop: 'This is the way things are. You can't change nature.'; Remy's answer 'Change is nature, Dad')"
+    context: "Remy is a rat who loves to cook. His father Django, who leads their rat colony, takes him to a rat-catcher's shop window full of dead rats to show him what humans do. Remy refuses to accept that this is all there is."
+    standard_form:
+      - "P1: The rat-catcher's shop displays dead rats and rat traps."
+      - "P2 (unstated): What humans do to rats at this shop is what all humans do to all rats."
+      - "C: Humans are the enemy and rats must keep away from them."
+    reconstructed: false
+    map: "P1 + P2 -> C; P3 -x P2"
+    why: "What the shop shows is a selected sample: a place that exists to kill rats. Django generalises from it to all humans, and the film later shows a human who helps Remy (Linguini; from memory of the plot). Useful for asking where a piece of evidence comes from before asking what it shows; a bad argument with an understandable cause."
+    use: lecture example
+    difficulty: 1
+
+  - id: "u06-pop-moneyball-scouts"
+    pattern: good generalization
+    field: fiction
+    domain: sport and business
+    era: recent
+    author: "Steven Zaillian and Aaron Sorkin (screenplay), from Michael Lewis"
+    work: "Moneyball (film, 2011), Peter Brand explains to Billy Beane why scouts misjudge players"
+    year: 2011
+    where: "Wikiquote, page 'Moneyball (film)', Peter Brand section"
+    quote: null
+    paraphrase: true
+    checked: page
+    checked_against: "https://en.wikiquote.org/wiki/Moneyball_(film) (via Wikiquote; Brand: 'People are overlooked... for a variety of biased reasons and perceived flaws. Age, appearance, personality. Bill James and mathematics cut straight through that'; scout Grady Fuson speaks for 'intangibles that only baseball people understand'). The scene is a film version of events in the book; the real figures are not claimed here."
+    context: "Billy Beane runs the Oakland A's, a baseball team with little money. His young assistant Peter Brand argues that scouts judge players by how they look and by hunches, while statistics from many games show who actually helps a team win. A veteran scout objects that the numbers miss 'intangibles'."
+    standard_form:
+      - "Brand argues, roughly: P1: A scout forms a view of a player from a few games, seen through his own impressions (appearance, age, manner)."
+      - "P2: A player's record over hundreds of games, in a measure such as getting on base, is a much larger and more even sample of what he does."
+      - "P3 (unstated): What helps a team win is what the record shows, not what scouts notice."
+      - "C: Buy players on the numbers and not on the scouts' impressions."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "A lively case of a good argument for large, systematic samples over vivid impressions (anecdote against data), with the opposing view stated fairly by the scout, whose long experience is itself a kind of sample. The film is a dramatisation, so the claim about real baseball should not be taken from it."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u06-pop-house-lies"
+    pattern: generalization from experience
+    field: fiction
+    domain: medicine
+    era: recent
+    author: "David Shore (creator and writer of the pilot)"
+    work: "House (TV series), season 1, episode 1, 'Pilot' ('Everybody Lies' on Wikiquote)"
+    year: 2004
+    where: "Wikiquote, page 'House (Season 1)', first episode"
+    quote: "Everybody lies."
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikiquote.org/wiki/House_(Season_1) (via Wikiquote, episode 1.01; Dr. House says 'Everybody lies' to his team). Wikiquote does not give the surrounding reasoning; the standard form below is the show's well-known rule of thumb, reconstructed."
+    context: "Dr. Gregory House heads a team that diagnoses puzzling cases at a hospital. His rule of thumb is that patients cannot be taken at their word about their symptoms or habits, so he checks for himself."
+    standard_form:
+      - "P1: In case after case, patients have turned out to hide or misreport things (drinking, drugs, sex, medicines)."
+      - "P2 (unstated): The cases we see are a fair sample of patients."
+      - "C: Any patient may be lying, so check what they say."
+    reconstructed: true
+    map: "P1 + P2 -> C; P3 -x P2"
+    why: "A broad generalization from a very large body of experience that is partly right (people do misreport) but is stated as an absolute, and House sees only difficult cases, which is a selected sample. Whether it is a good argument depends on whether 'everybody lies' means 'always' or 'often enough to check'."
+    use: exercise
     difficulty: 2

@@ -503,22 +503,47 @@ entries:
     field: politics
     era: current
     author: "Barack Obama"
-    work: "Speech on the Iran nuclear agreement, American University, 5 August 2015"
+    work: "Remarks at American University, 5 August 2015 (speech on the Iran nuclear agreement)"
     year: 2015
-    where: "American Presidency Project (presidency.ucsb.edu) transcript; reported in CSMonitor and CFR"
-    quote: "the choice we face is ultimately between diplomacy or some form of war"
+    where: "https://www.presidency.ucsb.edu/documents/remarks-american-university-1 (American Presidency Project)"
+    quote: "The choice we face is ultimately between agreement diplomacy or some form of war, maybe not tomorrow, maybe not 3 months from now, but soon."
     paraphrase: false
-    checked: summary
-    checked_against: "Web search results quoting the White House tweet and press reports of the speech; the transcript was not opened. Wording of the verb varies between outlets ('between diplomacy and some form of war' elsewhere). Critics' side: Council on Foreign Relations article 'Obama's False Dichotomy on the Iran Nuclear Deal'."
+    checked: page
+    checked_against: "https://www.presidency.ucsb.edu/documents/remarks-american-university-1, downloaded; paragraph beginning 'So let's not mince words.' (the transcript reads 'between agreement diplomacy or', apparently a transcription slip for 'between diplomacy or'; copied as printed). The paragraph before it gives his reason that no third option exists: 'Sanctions alone are not going to force Iran to completely dismantle all vestiges of its nuclear infrastructure'. Critics' side: Council on Foreign Relations article 'Obama's False Dichotomy on the Iran Nuclear Deal' (web search only, not opened)."
     context: >
       The American president was defending a deal in which Iran agreed to limits on its nuclear programme in return for the end of some sanctions. Some in Congress opposed the deal; he said rejecting it would leave only war.
     standard_form:
-      - "P1: Either the U.S. accepts this deal, or it ends up at war with Iran."
-      - "P2 (unstated): There is no better deal or other pressure available."
+      - "P1: Either the U.S. accepts this deal (diplomacy), or it ends up with some form of war with Iran."
+      - "P2: Sanctions alone will not make Iran give up its whole nuclear infrastructure, and neither Iran's government nor its people would accept a total surrender of sovereignty, so a 'better deal' is not on offer."
       - "C: Congress should accept the deal."
     reconstructed: true
     map: "P1 + P2 -> C"
-    why: "A live contested either-or from one side of a debate; critics said there was a third path (a tougher deal). The class can weigh whether 'some form of war' is the only alternative. Pair with the critics' view so both sides are shown."
+    why: "A live contested either-or from one side of a debate; critics said there was a third path (a tougher deal). Unlike many slogans, he gives a reason in the paragraph before for why no third option exists (P2), so students can test that reason. Pair with the critics' view so both sides are shown."
+    use: activity
+    difficulty: 2
+
+  - id: "u05-biden-afghanistan-choice"
+    pattern: false dilemma (contested)
+    field: politics
+    era: current
+    author: "Joe Biden"
+    work: "Remarks on the Situation in Afghanistan, 16 August 2021"
+    year: 2021
+    where: "https://www.presidency.ucsb.edu/documents/remarks-the-situation-afghanistan (American Presidency Project)"
+    quote: "The choice I had to make, as your President, was either to follow through on that agreement or be prepared to go back to fighting the Taliban in the middle of the spring fighting season."
+    paraphrase: false
+    checked: page
+    checked_against: "https://www.presidency.ucsb.edu/documents/remarks-the-situation-afghanistan, downloaded; paragraph beginning 'U.S. forces had already drawn down' (the same speech repeats the point two paragraphs later: 'only the cold reality of either following through on the agreement to withdraw our forces or escalating the conflict')."
+    context: >
+      The American president spoke just after the Taliban took control of Kabul. His predecessor had agreed to withdraw U.S. troops by 1 May 2021, and he was explaining why he did not change course.
+    standard_form:
+      - "P1: Either the U.S. follows through on the withdrawal agreement or it goes back to fighting the Taliban."
+      - "P2: There was no cease-fire, and no agreement protecting U.S. forces, after 1 May."
+      - "P3 (unstated): There was no third option, such as a small force staying on or a delayed, slower withdrawal."
+      - "C: Withdrawing was the right decision."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "A leader's either-or about a decision already made. Critics said a third path existed (a small residual force, a slower exit), so the class can test P3, and ask whether the options were exhaustive or just the two he chose to describe. Pair with the Obama entry: a similar 'only two options' form on a different issue."
     use: activity
     difficulty: 2
 
@@ -594,4 +619,211 @@ entries:
     map: "P1 + P2 + P3 -> C"
     why: "Vizzini assumes the either-or is exhaustive (only one cup is poisoned), then reasons about each option. Without giving away the ending of a film older than ten years: the choice he thinks he has is not the one he really has."
     use: counterfeit
+    difficulty: 2
+
+  # ---------------- POPULAR ----------------
+  - id: "u05-sith-absolutes"
+    pattern: false dilemma (and its rebuttal)
+    field: fiction
+    domain: war and politics
+    era: past
+    author: "George Lucas (screenplay)"
+    work: "Star Wars: Episode III - Revenge of the Sith (2005), the duel on Mustafar (via Wikiquote)"
+    year: 2005
+    where: "https://en.wikiquote.org/wiki/Star_Wars:_Episode_III_%E2%80%93_Revenge_of_the_Sith"
+    quote: "If you're not with me, then you're my enemy! … Only a Sith deals in absolutes."
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikiquote.org/w/index.php?title=Star_Wars:_Episode_III_%E2%80%93_Revenge_of_the_Sith&action=raw, downloaded; Vader's line and Obi-Wan's reply on consecutive lines (217-218); the cut is Obi-Wan's act of drawing his lightsaber"
+    context: >
+      Anakin Skywalker, now Darth Vader, has turned to the dark side and is serving the new Emperor. His old teacher Obi-Wan Kenobi says his loyalty is to the Republic and democracy, and Anakin answers with this ultimatum.
+    standard_form:
+      - "Vader P1: Either you are with me, or you are my enemy."
+      - "Vader P2 (unstated): There is no neutral or independent position."
+      - "Vader C: You are my enemy."
+      - "Obi-Wan: Treating every question as a choice between two absolutes is itself a mistake, so P1 is false."
+    reconstructed: true
+    map: "P2 -x P1"
+    why: "The film's own statement of 'with us or against us', and a one-line reply that denies the either-or. Odd twist for discussion: Obi-Wan's reply ('only a Sith deals in absolutes') is itself an absolute, which makes a good test of when a claim about 'always' or 'never' is fair. A false dilemma to criticise; pairs with the Bush entry."
+    use: counterfeit
+    difficulty: 1
+
+  - id: "u05-twelve-angry-men-doubt"
+    pattern: conditionals; sufficient condition
+    field: fiction
+    domain: law
+    era: past
+    author: "Reginald Rose (screenplay)"
+    work: "12 Angry Men (1957), the judge's instructions to the jury (via Wikiquote)"
+    year: 1957
+    where: "https://en.wikiquote.org/wiki/12_Angry_Men_(1957_film)"
+    quote: "If there's a reasonable doubt in your minds as to the guilt of the accused, a reasonable doubt, then you must bring me a verdict of not guilty. If however, there is no reasonable doubt, then you must in good conscience find the accused guilty."
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikiquote.org/w/index.php?title=12_Angry_Men_(1957_film)&action=raw, downloaded; the Judge's speech, line 25"
+    context: >
+      A young man is on trial for killing his father, and twelve jurors must reach a unanimous verdict. Before they leave the courtroom, the judge tells them the rule they must apply, and the rest of the film is about one juror who says he has a reasonable doubt.
+    standard_form:
+      - "P1: If there is a reasonable doubt about guilt, then the verdict must be not guilty."
+      - "P2: If there is no reasonable doubt, then the verdict must be guilty."
+      - "P3 (applied by Juror 8): There is a reasonable doubt (the witnesses' evidence could be wrong)."
+      - "C: The verdict must be not guilty."
+    reconstructed: false
+    map: "P1 + P3 -> C"
+    why: "The legal standard written as two clean conditionals, with 'reasonable doubt' as a sufficient condition for acquittal; the film then shows how hard it is to establish P3. A good argument form, whose hard part is the factual premise. Use to practise modus ponens and to ask which side has to prove what."
+    use: lecture example
+    difficulty: 1
+
+  - id: "u05-joker-ferries"
+    pattern: forced dilemma / false dilemma
+    field: fiction
+    domain: crime and ethics
+    era: recent
+    author: "Jonathan Nolan and Christopher Nolan (screenplay)"
+    work: "The Dark Knight (2008), the two ferries (via Wikiquote)"
+    year: 2008
+    where: "https://en.wikiquote.org/wiki/The_Dark_Knight_(film)"
+    quote: "At midnight, I blow you all up. If, however, one of you presses the button, I'll let that boat live."
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikiquote.org/w/index.php?title=The_Dark_Knight_(film)&action=raw, downloaded; the Joker's announcement on the ferries' speakers, line 272 (the silence at midnight at line 277)"
+    context: >
+      The Joker, a criminal who wants to prove people are selfish, has put bombs on two ferries, one of civilians and one of prisoners. Each boat has the trigger for the other, and he tells both crews that only one will be left alive.
+    standard_form:
+      - "Joker P1: Either one boat presses the button and its boat lives, or at midnight I blow up both."
+      - "Joker P2 (unstated): People will always choose their own lives over others."
+      - "Joker C (unstated): One boat will press the button."
+      - "Result: Neither boat presses it, so a third option, refusing to play, existed and the prediction fails."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "A villain's dilemma in the trolley-problem mould, where the 'you must pick one' is a claim made by the person who has the power to make it true. The film shows both crews finding the third option (neither presses). Good for asking who sets the options, and whether a threat can be called a dilemma at all."
+    use: activity
+    difficulty: 2
+
+  - id: "u05-house-dentist"
+    pattern: either-or from a diagnosis (possibly incomplete)
+    field: fiction
+    domain: medicine
+    era: recent
+    author: "David Shore (creator)"
+    work: "House, season 1, episode 'Sports Medicine' (2005), the clinic scene (via Wikiquote)"
+    year: 2005
+    where: "https://en.wikiquote.org/wiki/House_(Season_1), section 'Sports Medicine' [1.12]"
+    quote: "You're a dentist. Nitrous oxide poisoning, which means you're either dipping into your own supply, or you've got a bad valve in the office."
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikiquote.org/w/index.php?title=House_(Season_1)&action=raw, downloaded; line 336, under the heading 'Sports Medicine' [1.12] on Wikiquote"
+    context: >
+      Dr. Gregory House, a brilliant and rude doctor, is working a shift in a hospital's walk-in clinic. A patient with numbness and other symptoms is a dentist, and House names the cause in seconds.
+    standard_form:
+      - "P1: The symptoms point to nitrous oxide ('laughing gas') poisoning."
+      - "P2: Either the dentist is breathing it for fun, or the equipment in his office is leaking."
+      - "P3 (unstated): There is no other way a dentist could be exposed."
+      - "C: One of these two is the cause, so the cure is to fix one or the other."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "A quick diagnostic either-or: House uses the patient's job to narrow the cause to two. The list may not be complete (a faulty mask, a nurse or a leak in storage), which makes it a good small test for whether a doctor's 'either-or' is a real dilemma or just two likely causes. Persuasive and probably fine, but the premise P3 is unstated."
+    use: exercise
+    difficulty: 2
+
+  - id: "u05-michael-scott-feared-loved"
+    pattern: refusing a false dilemma (comic)
+    field: fiction
+    domain: business and work
+    era: recent
+    author: "The Office writers (US version)"
+    work: "The Office (US), season 2, episode 'The Fight' (2005), Michael Scott's interview comment (via Wikiquote)"
+    year: 2005
+    where: "https://en.wikiquote.org/wiki/The_Office_(season_2), section 'The Fight' [2.06]"
+    quote: "Would I rather be feared or loved? … easy, both. I want people to be afraid of how much they love me."
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikiquote.org/w/index.php?title=The_Office_(season_2)&action=raw, downloaded; line 50, under 'The Fight' [2.06] (Wikiquote prints 'Umm...' where the cut is)"
+    context: >
+      Michael Scott is the not very capable manager of a paper-company branch office. In a short interview to the documentary camera, he answers the old question of whether it is better for a boss to be feared or loved.
+    standard_form:
+      - "P1: People say a boss must choose to be either feared or loved."
+      - "P2: A boss can be both."
+      - "C: The either-or is false; a boss should be both, and Michael wants people 'afraid of how much they love me'."
+    reconstructed: true
+    map: "P2 -x P1"
+    why: "A sitcom refusal of a false dilemma that echoes Machiavelli's answer in the same question (see the Machiavelli entry), and the joke is the answer itself: 'both' is a coherent choice, but his version (afraid of how much they love him) is incoherent. Use to separate 'denies the either-or' from 'gives a good answer'."
+    use: lecture example
+    difficulty: 1
+
+  - id: "u05-simpsons-bear-patrol"
+    pattern: affirming the consequent (converse mistake)
+    field: fiction
+    domain: politics (satire)
+    era: recent
+    author: "The Simpsons writers"
+    work: "The Simpsons, season 7, episode 'Much Apu About Nothing' (1996), the Bear Patrol and the tiger-repellent rock"
+    year: 1996
+    where: "https://en.wikipedia.org/wiki/Much_Apu_About_Nothing (plot summary and 'Cultural references' section)"
+    quote: null
+    paraphrase: true
+    checked: page
+    checked_against: "https://en.wikipedia.org/w/index.php?title=Much_Apu_About_Nothing&action=raw, downloaded; plot summary: Springfield deploys a 'bear patrol' after a bear appears, and 'Lisa attempts to demonstrate Homer's logical fallacy by the example of a tiger-repellent rock, but it goes over his head'. The exact lines were not on a page opened, so no quotation is given."
+    context: >
+      After a bear wanders into Springfield, the town sets up a Bear Patrol, and no more bears appear. Homer says this shows the patrol works, and his daughter Lisa tries to show him why that does not follow.
+    standard_form:
+      - "Homer P1: If the Bear Patrol works, there will be no bears in town."
+      - "Homer P2: There are no bears in town."
+      - "Homer C: So the Bear Patrol works."
+      - "Lisa's reply: By the same reasoning a rock that she says keeps tigers away 'works', since there are no tigers either."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "A famous counterfeit: affirming the consequent, answered by Lisa with a parallel case (a rock). Students can fill in the missing rival explanation: there were few bears to begin with. Lisa's rock is the counterexample method from unit 4 in a joke."
+    use: counterfeit
+    difficulty: 1
+
+  - id: "u05-grail-witch-duck"
+    pattern: chain of conditionals (converse mistakes)
+    field: fiction
+    domain: satire
+    era: past
+    author: "Monty Python"
+    work: "Monty Python and the Holy Grail (1975), the witch trial scene"
+    year: 1975
+    where: "https://en.wikipedia.org/wiki/Monty_Python_and_the_Holy_Grail (plot summary mentions an 'impromptu witch trial'); the scene is the one after 'Burn her!' in the Wikiquote transcript"
+    quote: null
+    paraphrase: true
+    checked: memory
+    checked_against: "Wikipedia's plot summary (https://en.wikipedia.org/w/index.php?title=Monty_Python_and_the_Holy_Grail&action=raw, downloaded) confirms the witch trial at which Bedevere is recruited; the Wikiquote transcript (downloaded) gives the first part, 'Burn her!', but has no wooden-duck lines. The weighing logic is from memory of the film and has not been confirmed on a page."
+    context: >
+      A crowd has accused a woman of being a witch and wants to burn her. The knight Bedevere, called in as the wise man of the village, asks them how to tell, and gets them to agree to a series of 'if...then' steps about wood, ducks and weight.
+    standard_form:
+      - "P1: Witches burn, and wood burns, so (the crowd concludes) witches are made of wood."
+      - "P2: Wood floats, and so does a duck, so something that weighs as much as a duck is made of wood."
+      - "P3: So if she weighs the same as a duck, then she is made of wood, and therefore a witch."
+      - "C: She weighs as much as a duck, so she is a witch."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "A chain of conditionals where some steps are fine ('if wood, then burns') and one is the converse ('burns, so wood'), which is exactly the check students need to make step by step. The result is bad logic made to look like a method. Use as a counterfeit to practise finding the flipped conditional; check the exact lines against the film before quoting."
+    use: counterfeit
+    difficulty: 2
+
+  - id: "u05-hermione-potions"
+    pattern: elimination of alternatives / conditionals
+    field: fiction
+    domain: logic puzzle (magic school)
+    era: recent
+    author: "J. K. Rowling"
+    work: "Harry Potter and the Philosopher's Stone (1997), the potion-bottles logic puzzle (ch. 16; not in the film)"
+    year: 1997
+    where: "Rowling's novel, chapter 16; Wikipedia's article on the novel notes that Hermione says one obstacle is 'a test of logic rather than magical power'"
+    quote: null
+    paraphrase: true
+    checked: memory
+    checked_against: "Wikipedia (https://en.wikipedia.org/w/index.php?title=Harry_Potter_and_the_Philosopher%27s_Stone&action=raw, downloaded; 'Themes'): Hermione notes that one obstacle is a test of logic. The details (seven bottles, riddle clues, which one is safe) are from the novel, recalled, not checked on a page. Scene is in the book only; not in the film."
+    context: >
+      Harry and Hermione must pass through black flames to reach the next room. A riddle gives clues about seven bottles (three poison, two plain wine, one to go forward and one to go back), and Hermione works out which is which from the clues alone.
+    standard_form:
+      - "P1: Each clue gives a rule: if a bottle is one kind (poison, wine, forward or back), then it sits in a certain place or does not."
+      - "P2: Rule out each bottle that breaks a clue (eliminate the impossible)."
+      - "C: The one bottle left must be the safe one for going forward."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "A good argument: a closed puzzle in which the list of options really is complete, so ruling out rivals proves the answer. It contrasts with Holmes' 'when you have eliminated the impossible' in the same file, where nobody can check that the list is complete. Hermione's comment that most wizards would be stuck shows reasoning as a different skill from magic."
+    use: exercise
     difficulty: 2
