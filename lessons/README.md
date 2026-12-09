@@ -449,12 +449,12 @@ alphabetical order. Nothing is printed twice. The meanings appear in a fixed
 shuffled order. Choosing a term that another row has moves it to this row.
 **Check answers** marks each pair right (✓, locked; its term can't be taken
 by another row) or wrong (✗ with the pair's `hint`, else the block's `hint`,
-else "Not quite. Look again."). The right meaning of a wrong pair is never
+else "Not quite. Look again."). The right term of a wrong pair is never
 shown, so don't put it in a hint.
 
-- The meanings (pairs' meanings plus `extra`) are shuffled once, the same way
-  for every student and visit, and every term offers them in that order.
-- 2 to 8 pairs, at most 12 meanings including extras; terms and meanings must
+- The rows are shuffled once, the same way for every student and visit; every
+  row offers the same alphabetical list of terms (pairs' terms plus `extra`).
+- 2 to 8 pairs, at most 12 terms including extras; terms and meanings must
   be distinct.
 - Scoring: each pair counts as one question of the step (the usual per-question
   rule for wrong checks on that pair, until it is right). A block of four
