@@ -659,11 +659,12 @@ entries:
   work: Press conference, Canberra, 7 November 2024, announcing a minimum age of 16 for social media
   year: 2024
   where: pm.gov.au transcripts; reported by NPR (npr.org/2024/11/07/nx-s1-5182775/australia-social-media-ban-children)
-  quote: Social media is doing harm to our kids and I'm calling time on it
+  quote: Social media is doing harm to our kids and I’m calling time on it
   paraphrase: false
-  checked: summary
-  checked_against: NPR, 7 Nov 2024, via search results; another search summary gave the same sentence
-    with a comma before "and". Check the PM's transcript for punctuation.
+  checked: page
+  checked_against: NPR text edition (https://text.npr.org/nx-s1-5182775), "Australia proposes social media
+    ban for children under the age of 16", where the sentence is a direct quotation of the Prime Minister
+    (curly apostrophe as on the page; no comma before "and"). The PM's own transcript was not opened.
   context: The Australian government announces a plan to bar under-16s from social media accounts.
   standard_form:
   - 'P1: Social media is doing harm to our kids.'
@@ -801,7 +802,7 @@ entries:
   checked: summary
   checked_against: 'Paraphrase only, no words quoted. Reported in search results (Filmsite synopsis, TV
     Tropes, Ranker) as: witches burn; wood burns; wood floats, so does a duck; so weigh her against a
-    duck. I did not see the script text, so check the exact lines before any slide quotes them.'
+    duck. I did not see the script text, so check the exact lines before any slide quotes them. Tried in Job B: Wikiquote''s Holy Grail page has the newt exchange but not the duck lines, and Wikipedia''s film article does not mention the duck, so this stays unconfirmed.'
   context: A mob has accused a woman of being a witch and a knight walks them through a way to test it.
   standard_form:
   - 'P1: Witches burn.'
