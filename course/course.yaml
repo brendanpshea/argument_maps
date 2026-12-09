@@ -30,6 +30,7 @@ units:
     summary: Reasons that work alone, together or in chains, and the unstated premises an argument depends on.
     lectures:
       - title: "Reasons that work alone, together, and in chains"
+        deck: 02a-reasons-alone-together-chains
       - title: "Unstated premises"
         deck: 02b-unstated-premises
     activity: u02-structure
