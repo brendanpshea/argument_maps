@@ -87,20 +87,40 @@ Rules:
 
 ## What an activity contains
 
-One lesson file, four parts, about ten steps and thirty minutes
-(`lessons/u01-arguments-and-explanations.yaml` is the model):
+One lesson file per unit: a proper homework assignment of **one to two hours**,
+not a thirty-minute check. About twenty to twenty-five steps in six parts:
 
-1. **Warm-up:** a sorting block of six to eight short passages, then three or
-   four questions on the unit's terms.
-2. **Guided map:** a marked passage. Find the conclusion, build the map, then
-   one or two questions about the finished map.
-3. **Second map** of a different kind (in unit 1, an explanation).
-4. **On your own:** an unmarked passage on a current issue, then a last
-   question and an ungraded "what was hardest" poll.
+1. **Vocabulary:** a matching question on the unit's key terms, then two or
+   three "which of the following are true about X?" questions (choose all that
+   apply).
+2. **Warm-up:** a sorting block of six to eight short passages.
+3. **Tutorial:** a coached map. The tool tells the student each move (add this
+   claim, make it the conclusion, connect these two) and confirms it before the
+   next. Every activity that introduces a new kind of map or a new tool feature
+   starts with one; unit 1's is the student's first map of any kind.
+4. **Argument maps:** three or four, rising in difficulty: a marked passage with
+   strong hints, then marked passages with less help, then one where the student
+   picks out the claims by tapping sentences.
+5. **Second kind of map:** two of whatever else the unit teaches (in unit 1,
+   two explanations).
+6. **On your own:** an unmarked passage on a current issue, a last question, and
+   an ungraded "what was hardest" poll.
 
-Mapping steps earn full credit once right. Questions lose a fifth of their
-credit per wrong try. Every hint points back at the text and never gives the
-answer.
+Rules:
+
+- **A passage reads as what it is.** An explanation passage uses causal and
+  explanatory words ("because", "that is why", "as a result", "which causes");
+  an argument passage sounds like someone trying to convince.
+- **Works on a phone.** Students pick claims by tapping a sentence, not by
+  dragging a highlight, unless choosing where a claim starts and stops is the
+  skill being taught.
+- Mapping steps earn full credit once right. Questions lose a fifth of their
+  credit per wrong try. Every hint points back at the text and never gives the
+  answer.
+- Passages on current issues are written for the course (see the pool's
+  course-written entries); real quotations must be real and checked.
+
+`lessons/u01-arguments-and-explanations.yaml` is the model.
 
 ## The units
 
