@@ -382,7 +382,7 @@ entries:
     quote: "Judges are like umpires. Umpires don't make the rules; they apply them."
     paraphrase: false
     checked: summary
-    checked_against: "Web search results quoting the uscourts.gov excerpt and the NPR transcript for 'Judges are like umpires' and 'Umpires don't make the rules; they apply them'. The longer line 'it's my job to call balls and strikes, and not to pitch or bat' is reported with small variants across sources and is not used here."
+    checked_against: "Retried: uscourts.gov, pbs.org and cbsnews.com could not be opened from this environment, so still summary. Web search results quoting the uscourts.gov excerpt and the NPR transcript for 'Judges are like umpires' and 'Umpires don't make the rules; they apply them'. The longer line 'it's my job to call balls and strikes, and not to pitch or bat' is reported with small variants across sources and is not used here."
     context: "A nominee to the highest court, speaking to senators, describes the job of a judge as being like that of a baseball umpire. Commentators at the time noted that a judge has more discretion than an umpire, who has a short rulebook."
     standard_form:
       - "P1: An umpire applies rules made by others and does not make them."
@@ -401,11 +401,11 @@ entries:
     author: "Judge Peter Leisure"
     work: "Cubby, Inc. v. CompuServe Inc., 776 F. Supp. 135 (S.D.N.Y.)"
     year: 1991
-    where: "As quoted in Mike Godwin's EFF essay and Wikipedia (not opened); full text in the Federal Supplement"
+    where: "Quoted in the Wikipedia article 'Cubby, Inc. v. CompuServe Inc.' (en.wikipedia.org/wiki/Cubby,_Inc._v._CompuServe_Inc.); full text in the Federal Supplement (not opened)"
     quote: "no more editorial control over such a publication than does a public library, book store, or newsstand"
     paraphrase: false
     checked: summary
-    checked_against: "Web search results quoting this phrase from Godwin's EFF essay and the Wikipedia article on the case (both spell 'book store' as two words)."
+    checked_against: "Found in the Wikipedia article (https://en.wikipedia.org/w/index.php?title=Cubby,_Inc._v._CompuServe_Inc.&action=raw: 'no more editorial control over such a publication [as Rumorville] than does a public library, book store, or news stand'), so still summary: the opinion itself was not opened. Wikipedia spells 'news stand' as two words; the quotation here has 'newsstand', so check the opinion before a slide."
     context: "An early online service (CompuServe) was sued for libel over something a user posted. The judge compared it to a library or newsstand, which are not liable for what they carry, rather than a newspaper, which is. The choice of comparison decided the case."
     standard_form:
       - "P1: A library, book store or newsstand is not liable for a defamatory statement in a publication it carries, because it does not review what it sells."
@@ -425,13 +425,13 @@ entries:
     author: "Vivek Murthy (US Surgeon General)"
     work: "Opinion essay, New York Times, 'Surgeon General: Why I'm Calling for a Warning Label on Social Media Platforms'"
     year: 2024
-    where: "The New York Times, 17 June 2024 (not opened); quoted by APHA and others"
-    quote: "Evidence from tobacco studies show that warning labels can increase awareness and change behavior"
+    where: "NPR, All Things Considered, 17 June 2024, interview with Murthy (text.npr.org/nx-s1-5008816); the op-ed is in the New York Times, 17 June 2024 (not opened)"
+    quote: "This is a label that we have used in the past for tobacco products and for alcohol products as well. And the data we have from that experience, particularly from tobacco labels, shows us that these can actually be effective in increasing awareness and in changing behavior."
     objection_quote: null
     reply_quote: null
     paraphrase: false
-    checked: summary
-    checked_against: "Web search results quoting this sentence (as given by the American Public Health Association newswire; Gulf News gives a slightly different wording, so check the original before it goes on a slide)."
+    checked: page
+    checked_against: "https://text.npr.org/nx-s1-5008816 (transcript; Murthy answering why a warning is a solution; wording changed from the op-ed sentence reported by APHA, which could not be opened, to Murthy's spoken words on this page)."
     context: "The US Surgeon General, the government's top public-health officer, asked Congress to require warning labels on social media, as is done for cigarettes and alcohol. He said social media has 'not been proved safe' for young people and that tobacco's labels showed such warnings can change behaviour."
     standard_form:
       - "P1: Tobacco warning labels increased awareness and changed behaviour."
@@ -447,14 +447,14 @@ entries:
     pattern: disanalogy objection
     field: politics
     era: current
-    author: "Critics of the warning-label proposal (ITIF commentary; Rosa Li, UNC psychologist, in Slate)"
+    author: "Aaron Mackey (Electronic Frontier Foundation), speaking on NPR; also ITIF commentary and Rosa Li (UNC psychologist, in Slate), reported"
     work: "Replies to the Surgeon General's June 2024 call for social media warning labels"
     year: 2024
-    where: "ITIF, 'The Surgeon General's Misleading Claims…' (25 June 2024); Slate piece by Rosa Li, as described on unc.edu (neither opened)"
-    quote: null
-    paraphrase: true
-    checked: summary
-    checked_against: "Web search summaries of the ITIF commentary (argues there is no scientific consensus that social media causes youth mental-health problems) and of the UNC description of Li's Slate piece (argues moderate use may be harmless or even good, unlike cigarettes). Wording not confirmed."
+    where: "NPR, Morning Edition / All Things Considered, 20 June 2024 (text.npr.org/nx-s1-5010804, Mackey interview); ITIF and Slate pieces not opened"
+    quote: "the state of science and our understanding of social media's impact on children is far more nuanced and complex than what the surgeon general paints."
+    paraphrase: false
+    checked: page
+    checked_against: "https://text.npr.org/nx-s1-5010804 (Mackey's first answer). He attacks the evidence the tobacco comparison depends on rather than mentioning tobacco by name. A second NPR piece (text.npr.org/nx-s1-5010412, psychologist Jensen: 'we can't conclude that at population level, social media causes changes in adolescent mental health') says the same. ITIF and Rosa Li points remain reported, not opened."
     context: "After the Surgeon General compared social media to tobacco, critics said the two are unlike: cigarettes harm nearly everyone who uses them, while social media's effects are disputed and may depend on how it is used."
     standard_form:
       - "P1: Tobacco warning labels were justified by strong, settled evidence that tobacco harms users, in proportion to use."
@@ -503,7 +503,7 @@ entries:
     quote: null
     paraphrase: true
     checked: summary
-    checked_against: "Web search summaries: one source says Thatcher cited the family budget to defend limits on public spending; economists have called the analogy misleading because governments differ from households (they can create money and borrow in their own currency); UCL study found the analogy was linked to dislike of government borrowing but did not change support for austerity. No Thatcher wording confirmed."
+    checked_against: "Wikipedia 'Household analogy' (https://en.wikipedia.org/w/index.php?title=Household_analogy&action=raw) confirms economists (Krugman, Wren-Lewis) call the analogy misleading because governments and households differ, but it does not mention Thatcher, so the attribution to her stays unconfirmed. Earlier web search summaries: one source says Thatcher cited the family budget to defend limits on public spending; economists have called the analogy misleading because governments differ from households (they can create money and borrow in their own currency); UCL study found the analogy was linked to dislike of government borrowing but did not change support for austerity. No Thatcher wording confirmed."
     context: "Politicians often say a government, like a family, must not spend more than it earns. Many economists reply that a government and a family differ in how they pay for things and how long they last."
     standard_form:
       - "P1: A household that spends more than it earns gets into trouble."

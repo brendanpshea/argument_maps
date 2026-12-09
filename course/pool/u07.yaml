@@ -215,6 +215,30 @@ entries:
     use: lecture example
     difficulty: 2
 
+  - id: "u07-pauling-cameron-1976"
+    pattern: authority's own claim, weak evidence
+    field: medicine
+    era: past
+    author: "Ewan Cameron and Linus Pauling"
+    work: "Supplemental ascorbate in the supportive treatment of cancer: prolongation of survival times in terminal human cancer, Proceedings of the National Academy of Sciences 73(10), 1976, abstract"
+    year: 1976
+    where: "https://pmc.ncbi.nlm.nih.gov/articles/PMC431183/ (PNAS 73:3685-3689)"
+    quote: "The results clearly indicate that this simple and safe form of medication is of definite value in the treatment of patients with acvanced cancer."
+    paraphrase: false
+    checked: page
+    checked_against: "pmc_cp.txt (PMC431183, abstract), last sentence; 'acvanced' is the typo in the PMC abstract text. Study design (100 treated patients compared with 1000 'similar' patients) from the same abstract; the later finding that the groups were not comparable and the Mayo Clinic trials (1979) are from Wikipedia 'Linus Pauling' (https://en.wikipedia.org/wiki/Linus_Pauling), not opened at source."
+    context: "Linus Pauling, a Nobel Prize-winning chemist, and a Scottish surgeon reported that terminal cancer patients given extra vitamin C lived about four times longer than comparable patients who were not. The comparison group was chosen after the fact, not by random assignment. Later trials at the Mayo Clinic found no benefit over a placebo."
+    standard_form:
+      - "P1: 100 terminal cancer patients given vitamin C survived on average more than 210 days; 1000 'similar' patients not given it survived 50 days."
+      - "P2 (unstated): The two groups were alike in every way that matters except the vitamin."
+      - "C: Vitamin C is of definite value in treating advanced cancer."
+      - "O: The comparison patients were picked from records, not assigned at random, and a later review found the vitamin C group was less sick at the start (per Wikipedia); a placebo-controlled trial found no benefit."
+    reconstructed: true
+    map: "P1 + P2 -> C; O -x P2"
+    why: "The other half of the Pauling story: not a man speaking outside his field by accident, but a famous authority making a strong claim ('clearly indicate') from a weak design. It shows that an expert's own paper still has to be checked, and that a fair challenge goes at the study (P2), not at Pauling's character."
+    use: lecture example
+    difficulty: 2
+
   - id: "u07-alvarez-nas"
     pattern: authority and consensus overreach
     field: science
@@ -595,4 +619,104 @@ entries:
     map: "P1 + P2 + P3 -> C"
     why: "Shows the difference between asking 'who benefits?' (a fair question about a source) and ad hominem (rejecting the claim). The claim may still be true; interest lowers how much weight the testimony carries."
     use: activity
+    difficulty: 1
+
+  # ---------------- POPULAR ----------------
+  - id: "u07-house-everybody-lies"
+    pattern: trusting or doubting a witness's report
+    field: popular
+    domain: medicine
+    era: recent
+    author: "David Shore (creator), House"
+    work: "House (TV series, 2004-2012), Dr. Gregory House's recurring line, 'Everybody lies'"
+    year: 2004
+    where: "https://en.wikipedia.org/wiki/Gregory_House (character article, section on personality); Wikiquote 'House (TV series)' lists it as a tagline"
+    quote: null
+    paraphrase: true
+    checked: page
+    checked_against: "wp_Gregory_House.txt (Wikipedia 'Gregory House'), line 66: 'House frequently says, \"Everybody lies\"', and Wikiquote 'House (TV series)' taglines list; no single episode confirmed, so name the series, not an episode"
+    context: "In this medical drama a brilliant, rude diagnostician, Dr. House, refuses to take patients' accounts of their own symptoms and habits at face value. He says that everybody lies, so he looks for physical evidence (and sometimes searches a patient's home) before accepting what he is told."
+    standard_form:
+      - "P1: Patients often hide or misstate things (drug use, affairs, what they ate) that matter to the diagnosis."
+      - "P2 (unstated): A report that may be false should be checked against independent evidence before it is relied on."
+      - "C: Do not diagnose on a patient's say-so alone; look for physical evidence."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "A good argument in its limited form (weigh testimony against what can be checked, especially when the witness has a reason to hide something) and a bad one in its slogan form: 'everybody lies' cannot be true of every claim, or House could not rely on any test result or colleague either. Students can ask when doubt is reasonable and when it is a reflex."
+    use: lecture example
+    difficulty: 1
+
+  - id: "u07-simpsons-lisa-skeptic"
+    pattern: interested source; expert who did not check
+    field: popular
+    domain: science and satire
+    era: recent
+    author: "The Simpsons (writers of the episode)"
+    work: "The Simpsons, season 9, 'Lisa the Skeptic' (1997)"
+    year: 1997
+    where: "https://en.wikipedia.org/wiki/Lisa_the_Skeptic (plot summary)"
+    quote: null
+    paraphrase: true
+    checked: page
+    checked_against: "wp_Lisa_the_Skeptic.txt (Wikipedia plot section): skeleton with wings found at the mall site; townspeople take it for an angel; Lisa asks Dr. Stephen Jay Gould to test it; the skeleton turns out to be a publicity stunt for the mall; 'Dr. Gould confesses that he never actually tested the sample'"
+    context: "Lisa finds a skeleton with wings, and Springfield decides it is an angel. Lisa asks a real scientist, Dr. Gould, to test it. Later the skeleton is revealed as a stunt by the company building the mall, and Gould admits he never ran the test."
+    standard_form:
+      - "P1: A skeleton with wings was found, and everyone in town says it is an angel."
+      - "P2 (unstated): If many people are sure and no test has been done, that is enough to believe it."
+      - "C: The skeleton is an angel."
+      - "O (Lisa): Nobody has tested it, and the people who benefit from the story (the mall) have a reason to push it."
+    reconstructed: true
+    map: "P1 + P2 -> C; O -x P2"
+    why: "The town's reasoning is a clean counterfeit of testimony: a crowd's confidence and an interested party, with no checking. Lisa's request for a test is the right instinct, though the episode adds a twist: the expert she trusts never did the test, which shows why even a good source's claim to have checked is worth checking."
+    use: counterfeit
+    difficulty: 1
+
+  - id: "u07-obiwan-certain-point-of-view"
+    pattern: misleading a listener while telling the literal truth
+    field: popular
+    domain: war and ethics
+    era: past
+    author: "Lawrence Kasdan and George Lucas (screenwriters), Star Wars"
+    work: "Return of the Jedi (1983 film), Obi-Wan Kenobi explains to Luke Skywalker why he said Darth Vader killed Luke's father"
+    year: 1983
+    where: "Wikiquote 'Return of the Jedi'; film"
+    quote: "So what I told you was true, from a certain point of view."
+    paraphrase: false
+    checked: page
+    checked_against: "wq_Return_of_the_Jedi.txt (Wikiquote 'Return of the Jedi', raw), line 84; Luke's question and Obi-Wan's reply 'many of the truths we cling to depend greatly on our own point of view' follow"
+    context: "In the first film Luke's mentor, Obi-Wan, told him that Darth Vader had betrayed and murdered Luke's father. Later Luke learns Vader is his father, and asks why Obi-Wan said it. Obi-Wan answers that the good man who was his father was destroyed when he became Vader, so what he said was true in one sense."
+    standard_form:
+      - "P1: I told you Vader killed your father."
+      - "P2: The man who was your father became Vader, and the good man he had been was destroyed."
+      - "P3 (unstated): A statement that is true in some sense is not a lie, even if the listener takes it in another."
+      - "C: What I told you was true, from a certain point of view."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "A case for the unit on trusting a source: even a source you trust and who is mostly honest can mislead by saying something literally defensible that you will read wrongly, so ask not only 'is this person honest?' but 'what would I have to believe for this to be true as stated?' The defence (P3) is weak: what matters for testimony is what the speaker expected the listener to understand."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u07-lockhart-books-misleading"
+    pattern: reputation built on one's own account
+    field: popular
+    domain: education and publishing
+    era: recent
+    author: "Steve Kloves (screenwriter), from J. K. Rowling's novel; Gilderoy Lockhart"
+    work: "Harry Potter and the Chamber of Secrets (2002 film), Harry and Ron confront Lockhart as he packs to flee"
+    year: 2002
+    where: "Wikiquote 'Harry Potter and the Chamber of Secrets (film)'; Wikipedia plot summary https://en.wikipedia.org/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)"
+    quote: "My books wouldn't have sold half as well if people didn't think I'd done all those things!"
+    paraphrase: false
+    checked: page
+    checked_against: "wq_Harry_Potter_and_the_Chamber_of_Secrets_film.txt (Wikiquote), lines 540-542 ('Books can be misleading' and the quoted reply); Wikipedia plot: 'Harry and Ron find Lockhart preparing to flee and realize he is a fraud'"
+    context: "Gilderoy Lockhart is a celebrity author who has become the new Defence Against the Dark Arts teacher at Hogwarts, the wizard school. The students had believed his bestselling books about defeating monsters. When a girl is taken by a monster, Harry and Ron find him packing to run and he admits his books were misleading."
+    standard_form:
+      - "P1: Lockhart is famous and his bestselling books say he defeated many monsters."
+      - "P2 (unstated): A famous author with a bestseller is an authority on the subject he writes about."
+      - "C: Lockhart is qualified to teach defence against the dark arts and to fight the monster."
+      - "O: He says himself the books were misleading; he took credit for other wizards' work and was running away."
+    reconstructed: true
+    map: "P1 + P2 -> C; O -x P2"
+    why: "A clean counterfeit authority: fame, sales and his own account are not evidence he can do the thing. The only evidence for his expertise came from himself, an interested source; track record that can be checked independently (the plumber test in this pool) would have exposed him."
+    use: lecture example
     difficulty: 1

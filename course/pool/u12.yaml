@@ -166,11 +166,11 @@ entries:
   author: Jeremy Bentham
   work: An Introduction to the Principles of Morals and Legislation, ch. 17 (footnote)
   year: 1789
-  where: Econlib and UCL Bentham Project editions; not confirmed on Gutenberg
-  quote: The question is not, Can they reason? nor, Can they talk? but, Can they suffer?
+  where: Wikiquote (Jeremy Bentham); Econlib and UCL Bentham Project editions
+  quote: The question is not Can they reason?, nor Can they talk?, but Can they suffer?
   paraphrase: false
-  checked: summary
-  checked_against: Wording as reported by web search results (Wikipedia 'An Introduction to the Principles of Morals and Legislation'; Econlib edition). Page not opened; punctuation varies by edition. A UCL page notes it is a partial quotation of a longer passage.
+  checked: page
+  checked_against: "https://en.wikiquote.org/wiki/Jeremy_Bentham (via Wikiquote; italics dropped; downloaded file bq.txt line 88). Wikiquote files it under ch. 1, but the passage is the footnote to ch. 17, section 1, para. IV; the Wikisource chapter text omits the footnote. Printed editions punctuate it 'Can they reason? nor, Can they talk? but, Can they suffer?'. Corrected from the earlier wording, which followed search-result punctuation."
   context: Bentham, an English reformer, was arguing that animals deserve moral concern. His test is whether a creature can suffer, not whether it can think or speak.
   standard_form:
   - "P1 (stated): The morally relevant question about a creature is whether it can suffer, not whether it can reason or talk."
@@ -324,19 +324,20 @@ entries:
   author: Frederick Douglass
   work: What, to the Slave, Is the Fourth of July? (speech, Rochester NY)
   year: 1852
-  where: Many editions; Wikisource and teachingamericanhistory.org have full text; this wording reported from My Bondage and My Freedom (1855)
+  where: Wikisource, What to the Slave Is the Fourth of July? (full text, 1852 pamphlet); many other editions
   quote: Must I undertake to prove that the slave is a man? That point is conceded already.
   paraphrase: false
-  checked: summary
-  checked_against: Wording as reported by a web search result that attributed it to the 1852 address as reprinted in My Bondage and My Freedom (1855). Page not opened (Wikisource returned 429 and the title is a transcription project page).
+  checked: page
+  checked_against: "https://en.wikisource.org/wiki/Page:What_to_the_Slave_Is_the_Fourth_of_July.pdf/17 and /18 (Wikisource transcription of the 1852 pamphlet; downloaded file pages.txt lines 6-7). Quotation is word for word; the passage continues with the Virginia figures and the laws against teaching slaves to read."
   context: Douglass, who escaped slavery, was invited to speak on 5 July 1852. He tells his white audience they already treat enslaved people as moral agents (laws punish them for crimes), so denying their humanity is inconsistent.
   standard_form:
-  - "P1: Slave states make laws that punish enslaved people for wrongdoing, as they would anyone with responsibility for their acts."
-  - "P2: Laws like that treat people as persons, not as animals."
-  - "C: The humanity of the enslaved person is conceded already, so it needs no proof from me."
+  - "P1: Slaveholders make laws that punish enslaved people for disobedience and crimes (Douglass cites seventy-two capital crimes in Virginia for a black man, two for a white man)."
+  - "P2: Slave states also forbid by law the teaching of slaves to read or write; no such laws exist for beasts of the field."
+  - "P3 (unstated): Laws that punish, and laws that forbid teaching, are made only for beings who are moral, intellectual and responsible."
+  - "C: The slave's manhood is conceded already, so it needs no proof from me."
   reconstructed: true
-  map: P1 + P2 -> C
-  why: A textbook 'you accept X, so you must accept Y' argument. The quoted wording is a summary of a longer passage; the premises are reconstructed from the speech's well-known later lines and need checking against the full text.
+  map: P1 + P2 + P3 -> C
+  why: A textbook 'you accept X, so you must accept Y' argument, now checked against the full 1852 text. The unstated P3 is where a slaveholder could push back. (Punishing a dog for biting is also a kind of law, which students may raise.)
   use: lecture example
   difficulty: 2
 - id: u12-truth-christ
@@ -565,3 +566,146 @@ entries:
   why: A live campus issue with real arguments on both sides, and explicit principles at stake. Needs a second candidate for the other side (speech that harms access to education) before use; wording must be confirmed first.
   use: activity
   difficulty: 2
+# ---------------- POPULAR ----------------
+- id: u12-infinitywar-thanos
+  pattern: "value premise hidden in a factual claim (resource scarcity -> kill half)"
+  field: popular
+  domain: politics / population policy
+  era: current
+  author: Marvel Studios (Christopher Markus and Stephen McFeely, screenplay); Josh Brolin as the character Thanos
+  work: "Avengers: Infinity War (film)"
+  year: 2018
+  where: "Wikiquote, Avengers: Infinity War; plot summary in Wikipedia"
+  quote: This universe is finite, its resources finite. If life is left unchecked, life will cease to exist. It needs correction.
+  paraphrase: false
+  checked: page
+  checked_against: "https://en.wikiquote.org/wiki/Avengers:_Infinity_War (via Wikiquote; Thanos section, line 95 of downloaded wq1.txt). Scene and aim confirmed by https://en.wikipedia.org/wiki/Avengers:_Infinity_War plot summary (Thanos plans to destroy half of all life)."
+  context: Thanos, the film's villain, wants to use six powerful stones to wipe out half of all life in the universe. He says this will save the rest from running out of resources, and that on his home planet a random cull was the solution that was rejected.
+  standard_form:
+  - "P1: The universe and its resources are finite."
+  - "P2 (unstated): Life, left alone, will keep growing until the resources run out."
+  - "P3 (unstated value premise): Ending half of all life at random is an acceptable price for saving the rest, and it is fair if it is random."
+  - "C: Half of all life must be ended; this is mercy."
+  reconstructed: true
+  map: P1 + P2 + P3 -> C
+  why: "An argument to criticise. Students can attack the factual premise (P2: growth need not outrun resources; the film itself shows his own planet's story only from his side) and the value premise (P3: randomness makes it fair, not just). A clean case of an unstated value premise doing the real work, with a villain who sounds reasonable."
+  use: exercise
+  difficulty: 2
+- id: u12-darkknight-ferries
+  pattern: "test of a principle under pressure (consistency / is humanity good?)"
+  field: popular
+  domain: crime / ethics
+  era: recent
+  author: Christopher Nolan, Jonathan Nolan (screenplay); Heath Ledger as the Joker
+  work: The Dark Knight (film)
+  year: 2008
+  where: Wikiquote, The Dark Knight
+  quote: At midnight, I blow you all up. If, however, one of you presses the button, I'll let that boat live.
+  paraphrase: false
+  checked: page
+  checked_against: "https://en.wikiquote.org/wiki/The_Dark_Knight_(film) (via Wikiquote; the Joker's announcement to the two ferries, downloaded wq2.txt line 270). The ferries are two boats, one of civilians and one of prisoners, each given the remote to blow up the other."
+  context: The Joker, a criminal, puts two ferries in Gotham Bay on a timer. One carries ordinary people and one carries prisoners; each boat holds a detonator for the other, and he says only the boat that blows up the other will survive. Nobody presses the button.
+  standard_form:
+  - "P1 (the Joker's): Faced with a choice between your lives and strangers', people will save themselves."
+  - "P2 (unstated): If people will do this, then the idea that people are decent is false."
+  - "C (the Joker's, shown by the setup): Everyone is as ruthless as he is."
+  reconstructed: true
+  map: P1 + P2 -> C
+  why: "An argument to criticise: a single staged test is offered as a proof about human nature, and the film's outcome refutes it. Useful for testing a general principle against a case and asking whether one case can ever prove a rule."
+  use: exercise
+  difficulty: 2
+- id: u12-trek-needs
+  pattern: consequences principle stated by a character, then acted on
+  field: popular
+  domain: war / military duty
+  era: past
+  author: Nicholas Meyer and others (screenplay); Leonard Nimoy as Spock
+  work: "Star Trek II: The Wrath of Khan (film)"
+  year: 1982
+  where: "Wikiquote, Star Trek II: The Wrath of Khan"
+  quote: were I to invoke logic, logic clearly dictates that the needs of the many outweigh the needs of the few.
+  paraphrase: false
+  checked: page
+  checked_against: "https://en.wikiquote.org/wiki/Star_Trek_II:_The_Wrath_of_Khan (via Wikiquote; Spock to Kirk, downloaded wq5.txt line 53; the later line 'or the one' is at line 116)."
+  context: Spock, a Vulcan officer who prides himself on logic, tells his friend Admiral Kirk that logic says the many matter more than the few. Later in the film Spock acts on this to save the ship's crew, and says the same rule when he is dying.
+  standard_form:
+  - "P1 (stated): The needs of the many outweigh the needs of the few."
+  - "P2 (unstated): Logic alone, without any value premise, settles which needs matter more."
+  - "C (implicit): In a case of conflict, the greater number should be favoured."
+  reconstructed: true
+  map: P1 + P2 -> C
+  why: "A nice test of is and ought: Spock says 'logic dictates' the principle, but counting heads is a logical step only after a value premise (that the numbers decide) is accepted. Pair with Thomson's trolley cases and Mill; good for the question 'where did the value premise come from?'"
+  use: lecture example
+  difficulty: 2
+- id: u12-jurassic-should
+  pattern: "could vs should (a fact does not settle an ought)"
+  field: popular
+  domain: science and technology
+  era: recent
+  author: Michael Crichton and David Koepp (screenplay); Jeff Goldblum as Ian Malcolm
+  work: Jurassic Park (film)
+  year: 1993
+  where: Wikiquote, Jurassic Park (film), Ian Malcolm section
+  quote: Your scientists were so preoccupied with whether they could that they didn’t stop to think if they should.
+  paraphrase: false
+  checked: page
+  checked_against: "https://en.wikiquote.org/wiki/Jurassic_Park_(film) (via Wikiquote; Ian Malcolm, downloaded wq3.txt line 23; italics dropped)."
+  context: Ian Malcolm, a mathematician who studies chaos, is invited to a theme park where scientists have brought dinosaurs back to life. He tells the park's owner, John Hammond, that his team asked only whether it could be done, not whether it ought to be.
+  standard_form:
+  - "P1 (stated): The scientists asked whether they could bring dinosaurs back, and did not ask whether they should."
+  - "P2 (unstated): That something can be done does not settle whether it ought to be done."
+  - "C (implicit): The park needed a moral and safety judgement, and it never had one."
+  reconstructed: true
+  map: P1 + P2 -> C
+  why: "A short, familiar statement of the is/ought gap in action (what we can do is a fact; whether we should needs a value premise). The charge itself is fair, but the film does not say what the value premise should be, which leaves students to supply it."
+  use: lecture example
+  difficulty: 1
+- id: u12-fellowship-pity
+  pattern: argument against a rule (deserving death) by pointing to our limits
+  field: fiction
+  domain: war / justice
+  era: recent
+  author: J. R. R. Tolkien (novel); Fran Walsh, Philippa Boyens and Peter Jackson (screenplay); Ian McKellen as Gandalf
+  work: "The Lord of the Rings: The Fellowship of the Ring (film)"
+  year: 2001
+  where: "Wikiquote, The Lord of the Rings: The Fellowship of the Ring"
+  quote: Many who live deserve death, and some that die deserve life. Can you give it to them, Frodo? Do not be too eager to deal out death in judgment.
+  paraphrase: false
+  checked: page
+  checked_against: "https://en.wikiquote.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring (via Wikiquote; Gandalf to Frodo in Moria, downloaded wq4.txt line 177; the wording of the sentence 'Pity? It was pity that stayed Bilbo's hand' sits just before the quoted words and is left out)."
+  context: In the mines of Moria the wizard Gandalf tells the hobbit Frodo that the creature Gollum, who is following them, was once spared by Frodo's uncle Bilbo. When Frodo says Bilbo should have killed Gollum, Gandalf replies with this.
+  standard_form:
+  - "P1 (Frodo's): Gollum deserves death, so Bilbo should have killed him."
+  - "P2 (Gandalf's): Deserving death is not a fact anyone can read off; people who live may deserve death and people who die may deserve life."
+  - "P3 (Gandalf's): Whoever kills must be able to restore the life he takes, and no one can."
+  - "P4 (Gandalf's, a prediction): Gollum may have a part still to play."
+  - "C: One should be slow to judge that someone deserves death; Bilbo's pity was right."
+  reconstructed: true
+  map: P2 + P3 + P4 -> C; C -x P1
+  why: "A good argument with a value premise made explicit (mercy over judgement) and a fact premise (we cannot see all ends). Students can ask whether the argument proves too much (would it forbid all punishment?) and whether P4 is the real support, since the film's later plot vindicates him."
+  use: lecture example
+  difficulty: 2
+- id: u12-hp-choices
+  pattern: fact vs value (character is shown by choice, not ability)
+  field: fiction
+  domain: education / character
+  era: recent
+  author: J. K. Rowling (novel); Steve Kloves (screenplay); Richard Harris as Dumbledore
+  work: Harry Potter and the Chamber of Secrets (film)
+  year: 2002
+  where: Wikiquote, Harry Potter and the Chamber of Secrets (film), Albus Dumbledore section
+  quote: It is not our abilities that show us what we truly are. It is our choices.
+  paraphrase: false
+  checked: page
+  checked_against: "https://en.wikiquote.org/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film) (via Wikiquote; Dumbledore section, downloaded wq6.txt line 32). The film wording is shorter than the book's."
+  context: Harry, a young wizard, has found he has talents in common with the dark wizard Voldemort and fears he may be like him. His headmaster Dumbledore replies that what shows who we are is what we choose to do, not what we can do.
+  standard_form:
+  - "P1 (Harry's worry): Harry has abilities that Voldemort also had."
+  - "P2 (Dumbledore's, stated): Our abilities do not show what we truly are; our choices do."
+  - "P3 (unstated value premise): A person's moral worth depends on what they choose, not on talents they did not choose."
+  - "C (implicit): Having Voldemort's abilities does not make Harry like Voldemort."
+  reconstructed: true
+  map: P2 + P3 -> C; C -x P1
+  why: "A good argument, short enough for a first lecture: a fact (Harry has the ability) is separated from a value judgement (what makes someone good). Students can ask whether choices are really free of upbringing, and notice that the value premise P3 is unstated."
+  use: lecture example
+  difficulty: 1
