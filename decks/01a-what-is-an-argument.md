@@ -1,227 +1,270 @@
 # 1A · What Is an Argument?
 
+<!-- outcome: none -->
+
 Unit 1: Arguments and explanations
 
-Note: 75 minutes. Opener 8 · The trial 6 · The tools 22 · Back to the trial 8 · Why he lost 5 · Your turn 12 · Counterfeits 7 · Review 7. This deck doubles as the textbook chapter, so it is longer than you will show: the slides marked "Reference" in their notes can be skipped in class and left for the reading. Questions marked Q are for discussion in class and for annotation online.
+Note: 75 minutes. Opening 6 · Argument or not 10 · Conclusion and premises 16 · Standard form 12 · Maps 16 · Is it any good 8 · Putting it together 7. The deck doubles as the textbook chapter, so it is longer than you will show: slides marked "Reference" in their notes can be left for the reading. Each block teaches one outcome in the same order: the idea, worked examples, then a question the student answers alone. Questions marked Q are written for a single reader, so they work in class, online and in the handout; pair or group them as you see fit.
 
 ---
 
-## First look
+## An argument to start with
 
-<img class="sticker" src="deck-images/u01/phone-pouch.png" alt="A phone in a locked pouch">
+<!-- outcome: none -->
 
-Three people are talking about phones in school.
+Athens, 399 BCE. Socrates, aged seventy, is on trial for his life. He tells the jury he is not afraid:
 
-**Ana:** "Phone bans are stupid and everyone knows it. Anyone who wants one has never met a teenager."
+> To fear death is to think you are wise when you are not, because it is to think you know what you don't know. Nobody knows whether death might be the greatest good that can happen to a person. Yet people fear it as if they knew for certain that it is the greatest evil.
 
-**Ben:** "My school banned phones last year. We put them in pouches at the door and get them back at three."
+<p class="credit">[@plato-apology, 29a, our translation]</p>
 
-**Cam:** "Schools should ban phones during class. Students who have them out learn less, and school exists so students can learn."
-
-Q: Which one of these people is giving an *argument*? Write down your answer and one reason before we go on.
+Q: Do you agree with him? Write down one sentence saying why, or why not.
 
 Reading:
-Three people are talking about the same topic, phones in school, and they are not all doing the same thing. Before reading on, decide which of them is giving an argument, and write down your answer with one reason for it. Don't worry about getting it right. We come back to your answer at the end of the lecture.
+We begin with an argument that is about 2,400 years old and still worth arguing with. Socrates was a philosopher in Athens who spent his days asking people for the reasons behind their beliefs. At seventy he was charged with corrupting the young and tried before a jury of 501 citizens. The penalty his accusers wanted was death. In his defence speech he said that fearing death makes no sense, and he gave the reason you see here.
 
-Note: Give two full minutes of silent writing. Don't confirm an answer yet; we come back to this at the end. Most students pick Ana ("she's arguing") or Cam. That split is the point of the lecture.
+Read it twice. Then write down whether you agree and why. Keep what you write: by the end of this lecture you will be able to say exactly which part of his reasoning you accept or reject.
+
+Note: Two minutes of writing, then a few answers. Don't resolve it. Most first answers react to the conclusion ("of course death is bad"); by the end students should be able to point at a premise. The translation is ours, simplified; compare any published version at 29a–b.
+
+---
+
+## Why this matters
+
+<!-- outcome: none -->
+
+<img class="sticker" src="deck-images/u01/socrates.png" alt="Cartoon of Socrates">
+
+Socrates could have begged, or wept, or flattered the jury. He gave **reasons** instead, and asked the jurors to judge them.
+
+You are handed reasons all day:
+
+- A doctor recommends a treatment.
+- A video says a food is poisoning you.
+- A candidate says a policy will make you safer.
+- A friend says you should take the job.
+
+Deciding well means telling good reasons from bad ones. That starts with noticing when you have been given a reason at all.
+
+Reading:
+This lecture is not about Socrates. It is about a skill he thought was the centre of a good life: asking what the reasons are for a claim, and whether they are any good. He famously said that a life without that kind of examination is not worth living [@plato-apology, 38a]. You don't need to go that far to see the point. Most of what you believe about health, money, politics and other people came to you as somebody's claim, with or without reasons attached.
+
+We will use a few of Socrates' arguments as examples today, alongside arguments from detectives, courts and current debates, because they are short, clear, and open to challenge.
+
+Note: One minute. The message for students: he is a source of examples, not the topic.
 
 ---
 
 ## What you will be able to do
 
+<!-- outcomes -->
+<!-- outcome: none -->
+
 By the end of this lecture you can:
 
-1. **Tell** an argument from a report, a description, a bare opinion and an "if".
-2. **Find** the conclusion and the premises of a short argument, even when the conclusion is left unstated.
-3. **Write** a short argument in standard form.
-4. **Draw** a simple argument map.
-5. **Explain** why a persuasive speech and a good argument are different things.
+1. **Tell** an argument from things that are not arguments.
+2. **Find** the conclusion and the premises of an argument, using indicator words where there are any.
+3. **Rewrite** an argument in standard form.
+4. **Draw** a simple argument map, and say what the map shows that the sentences hide.
+5. **Ask** the two questions that judge any argument: are the premises true, and do they support the conclusion?
 
 Reading:
-These five outcomes are what the lecture is for, and the activity at the end of the unit tests the first four. Come back to this list when you finish: the "Check yourself" slide near the end has one question for each.
+These five outcomes are what the lecture is for. Each gets its own section, in this order. In every section you first see the idea, then examples worked for you, and only then a question to try alone. The "Check yourself" slide at the end has one question for each outcome, and the unit activity tests the first four.
 
-Note: Thirty seconds. Read them out and move on; they mean little until the end, when the review slide returns to them.
+Note: Thirty seconds.
 
 ---
 
 ## Two meanings of "argument"
 
-- **A fight:** "My parents had an argument last night."
-- **A case:** "She gave a good argument for raising the voting age."
+<!-- outcome: 1 teach -->
+
+| | Example |
+|---|---|
+| **A quarrel** | "My parents had an argument last night." |
+| **A case** | "She gave a good argument for raising the voting age." |
 
 This course is about the second one.
 
-> An argument is a connected series of statements intended to establish a proposition.
+An **argument** is a set of claims in which some are offered as **reasons** for another.
 
-<p class="credit">Monty Python, "Argument Clinic" (1972)</p>
-
-Q: In the sketch, a man pays for an argument and gets a man who just says "No it isn't." Why does he feel cheated?
+- The reasons are called **premises**.
+- The claim they are reasons for is the **conclusion**.
 
 Reading:
-In everyday talk, "argument" often means a quarrel: two people shouting at each other. In this course it means something else: a case, in which someone offers reasons to support a claim.
+In everyday talk, "argument" often means a quarrel. In this course it means a case: someone offers reasons in support of a claim. A quarrel can contain no arguments at all (two people repeating "yes it is" and "no it isn't"), and an argument can be made calmly by one person, alone, on paper.
 
-That is why the man in the sketch feels cheated. He paid for an argument but got only contradiction. Saying "No it isn't" gives no reason, so it is not an argument in our sense.
+A *claim* is a sentence that says something is so, and is therefore true or false. "The exam is on Friday" is a claim. "Is the exam on Friday?" and "Close the door!" are not: you can't sensibly call a question or a command true or false.
 
-Note: Check the exact wording of the quotation against the sketch before using it. If time allows, play the first 90 seconds. Contradiction is not argument: saying "no" gives no reason.
+Note: Write "premises → conclusion" on the board and leave it there for the whole lecture.
 
 ---
 
-## Why bother?
+## The smallest argument
 
-Most of what you believe, you believe because someone gave you reasons, or failed to.
-
-- A doctor recommends a treatment.
-- A video says a food is poisoning you.
-- A politician says a policy will make you safer.
-- A friend says you should break up with someone.
-
-Q: Think of something you changed your mind about in the last year. What changed it: a reason, a person, or an experience?
-
-Reading:
-You already deal with arguments all day, whether or not you call them that. Every item on this list is someone giving you reasons, good or bad, to believe or do something. This course is about telling the good reasons from the bad ones, and it starts with a simpler skill: noticing when you are being given a reason at all.
-
-Note: Take three or four answers. Sort them aloud into "reasons" and "other". No judgment: people change their minds for all three. The course is about getting better at the first.
-
----
-
-## Athens, 399 BCE
-
-![Jacques-Louis David, The Death of Socrates: Socrates, sitting up on a bed among grieving friends, reaches for a cup of poison](https://commons.wikimedia.org/wiki/Special:FilePath/David_-_The_Death_of_Socrates.jpg?width=1600)
-
-<p class="credit">Jacques-Louis David, <em>The Death of Socrates</em> (1787). Metropolitan Museum of Art. Public domain, via Wikimedia Commons.</p>
-
-A seventy-year-old man is on trial for his life. His accusers want to **win**. He insists on giving **reasons**.
-
-Reading:
-You have just had to decide who, out of Ana, Ben and Cam, was really arguing. People have been mixing up *winning people over* and *giving them reasons* for a very long time, and the most famous case is a trial held in Athens twenty-four centuries ago. We are going to use one short passage from that trial as our test piece for the whole lecture. Socrates was about seventy. He had written nothing, held no office, and spent his days talking with people in the streets of Athens. The painting shows his death, a month after the trial, as imagined by a French painter more than two thousand years later.
-
-Note: Say out loud why we are going to Athens: the trial is the test piece for today's tools, and it is the oldest clear case of someone insisting on reasons when everyone else was playing to win. The painting shows his death, a month after the trial. David painted it more than two thousand years later; nobody knows what Socrates looked like, though ancient writers say he was famously ugly, which David has politely ignored.
-
----
-
-## The man and the charges
-
-<img class="sticker" src="deck-images/u01/socrates.png" alt="Cartoon of Socrates">
-
-For decades he stood in the marketplace asking people questions: "You're a general. What is courage?" Then: "**Why do you think so?**"
-
-Powerful people did not enjoy this. The charges:
-
-- He does not honor the city's gods.
-- He corrupts the young.
-
-The jury: about 500 citizens, chosen by lot. No judge. No lawyers. Each side speaks, then the jury votes.
-
-Q: With no judge and no lawyers, what would you expect a speaker to do to win over 500 strangers?
-
-Reading:
-Socrates' habit was to find someone who was supposed to be an expert, ask a simple-sounding question, and then ask for the reasons behind the answer. Usually the expert turned out to have no good reasons, often in front of a crowd, and you can see why he made enemies. An Athenian trial was nothing like a modern one. The accused spoke for himself in front of a jury of hundreds, and there was nobody to rule a speech out of order. Whatever moved the jury, worked. Keep that in mind as you think about the question on the slide.
-
-Note: Students usually say: flatter them, cry, bring your children, attack the accuser. All of these were standard in Athenian courts. Socrates mentions that other defendants bring their weeping families, and says he won't. His method is this course in miniature: ask for the reasons, then test them.
-
----
-
-## What he said about death
-
-The jury can have him killed. He tells them he is not afraid, and says why:
-
-> For the fear of death is indeed the pretence of wisdom, and not real wisdom, being a pretence of knowing the unknown; and no one knows whether death, which men in their fear apprehend to be the greatest evil, may not be the greatest good.
-
-<p class="credit">Plato, <em>Apology</em> 29a, translated by Benjamin Jowett (1871)</p>
-
-Q: Write down exactly what he wants the jury to believe, and exactly what reasons he gives. Then compare with a neighbour. Did you write the same thing?
-
-Reading:
-The jury had the power to put Socrates to death, and he knew it. Here is part of what he said to them, as reported by his student Plato, in a well-known Victorian translation. "Pretence of wisdom" means claiming to know what you don't; "apprehend" here means "take to be". Try the exercise on the slide properly, in writing. Most people find it harder than it looks: you can feel that there is reasoning here, yet it is hard to point to the sentence that states his point, and two readers rarely write down the same reasons. That difficulty is what the next part of the lecture is for.
-
-Note: Three minutes. Let pairs discover that they disagree, about the conclusion and about how many reasons there are. Do not resolve it. Being stuck here is the motivation for everything up to "Back to the trial".
-
----
-
-## What we need
-
-You can tell he is reasoning. Saying exactly **how** is harder.
-
-To take the passage apart we need three things:
-
-1. A way to find the **conclusion**, even when it is never stated.
-2. A way to pick out the **reasons**.
-3. A way to **draw** how they connect.
-
-We build these on easy cases. Then we come back and finish the job.
-
-Reading:
-This slide is the plan for the next part of the lecture. The examples that follow are deliberately simple, about umbrellas and flu shots. Keep the Socrates passage in the back of your mind as you go: each tool is one you will need for it.
-
-Note: One minute. Point at the passage, then at the list. From here to "Back to the trial" is the toolkit; say so, so nobody wonders where Socrates went.
-
----
-
-## The parts of an argument
-
-- **Conclusion:** the claim the speaker wants you to accept.
-- **Premises:** the reasons given for it.
-
-An **argument** is one or more premises offered in support of a conclusion.
+<!-- outcome: 1 teach -->
 
 ```argmap
-C*: Schools should ban phones during class
-P: Students who have phones out learn less
+C*: You should take an umbrella
+P: It is going to rain
 P -> C
 ```
 
-Reading:
-Every argument has two kinds of parts. The conclusion is the claim you are being asked to accept. The premises are the reasons you are given for accepting it. The diagram shows the simplest possible argument, with one premise and one conclusion. Read the arrow as "supports" or "is a reason for".
+One premise, one conclusion. The arrow means **"is a reason for"**.
 
-Note: This is Cam's argument from the opener, with one premise for now. The arrow runs from the reason to what it supports. Students draw it the other way round surprisingly often.
+Take away the premise and you have only a claim: "You should take an umbrella."
+
+**No reason, no argument.**
+
+Reading:
+This is the simplest argument there can be: one premise, one conclusion. The diagram is our first argument map. The conclusion sits in the top box, the premise underneath, and the arrow between them reads "is a reason for" or "supports".
+
+The test for whether something is an argument is whether a reason is being offered. If nothing is offered in support of anything else, there is no argument, however long or forceful the passage is.
+
+Note: Keep it this simple. Maps are built properly in the fourth block.
 
 ---
 
-## Claims
+## Same topic, five ways
 
-Premises and conclusions are **claims**: sentences that are true or false.
+<!-- outcome: 1 model -->
 
-| Claim | Not a claim |
-|---|---|
-| "The exam is on Friday." | "Is the exam on Friday?" |
-| "Zoos should be closed." | "Close the zoos!" |
-| "There is life on Mars." | "Wow, Mars." |
+| What it is | Example | Argument? |
+|---|---|---|
+| A report | "The council voted 5–4 to close the library." | No |
+| A description | "The library is small, dark, and smells of carpet." | No |
+| An opinion with no reason | "Closing the library is a disgrace." | No |
+| An "if" sentence | "If the library closes, kids will have nowhere to study." | No |
+| **An argument** | "The council should keep the library open, **because** it is the only quiet place many kids have to study." | **Yes** |
 
-You don't need to *know* whether it's true. It only has to be the kind of thing that could be.
-
-Q: "Shouldn't we be doing more about this?" Question or claim?
+Only the last one offers one claim as a reason for another.
 
 Reading:
-Premises and conclusions have to be claims: sentences that say something is so, and are therefore true or false. Questions, commands and exclamations are not claims, because it makes no sense to call them true or false. A claim doesn't have to be known to be true. "There is life on Mars" is a claim although nobody knows the answer.
+Here is one topic treated five ways. A report says what happened. A description says what something is like. A bare opinion gives a view and no reason for it. An "if" sentence is the tricky one: it does not say the library will close, and it does not say kids will have nowhere to study. It only says that one would follow from the other. That is a single claim, with no reason offered for it.
 
-Note: A rhetorical question is a claim wearing a costume. When you map an argument, rewrite it as the statement it stands for: "We should be doing more about this."
+The last row is different. It makes one claim (the council should keep the library open) and offers another (it is the only quiet place many kids have) as a reason to accept it.
+
+Note: The conditional is the subtle one. It becomes part of an argument when someone adds "and the library is closing" or "so we shouldn't close it".
 
 ---
 
-## Finding the conclusion
+## Sounding like an argument
+
+<!-- outcome: 1 model -->
+
+<img class="sticker" src="deck-images/u01/megaphone.png" alt="A megaphone">
+
+| Move | Example | Reason given? |
+|---|---|---|
+| Saying it louder | "Phone bans are STUPID. End of story." | None |
+| Saying it again | "It's wrong. It's just wrong. It's always been wrong." | None |
+| "Everyone knows" | "Everyone knows kids can't learn with a phone in the room." | None |
+| **Giving a reason** | "A phone ban is a mistake, **because** students need to reach their parents in an emergency." | **Yes** |
+
+Force, repetition and "everyone knows" can **persuade**. None of them is a **reason**.
+
+Reading:
+Some things feel like arguments because they are forceful. Look for the premise in the first three rows and you will find none. Saying a thing loudly, or three times, adds nothing to it. "Everyone knows" is a claim about what people believe, offered in place of a reason to believe it.
+
+The fourth row is on the same side of the debate as the first, and it is an argument: it gives a reason, which you can then examine. That is the difference between persuading someone and giving them an argument. Persuasion is measured by whether they come round. An argument is measured by whether its reasons hold up.
+
+Note: Jane Austen opens Pride and Prejudice with an "everyone knows" as a joke ("It is a truth universally acknowledged…") if you want a literary example.
+
+---
+
+## Two statements from current debates
+
+<!-- outcome: 1 model -->
+
+<!-- .slide: class="compact" -->
+
+In 2024 the US Surgeon General wrote:
+
+> It is time to require a surgeon general's warning label on social media platforms … Evidence from tobacco studies show that warning labels can increase awareness and change behavior.
+
+<p class="credit">[@murthy-2024]</p>
+
+In 2023 several hundred AI researchers and company heads signed this one-sentence statement:
+
+> Mitigating the risk of extinction from AI should be a global priority alongside other societal-scale risks such as pandemics and nuclear war.
+
+<p class="credit">[@cais-2023]</p>
+
+**The first is an argument:** a claim (require a label) and a reason (labels worked for tobacco).
+
+**The second is not:** one claim, no reason, however expert its signers.
+
+Reading:
+Two statements from debates going on now. Apply the test: is one claim offered as a reason for another? The Surgeon General, the United States' chief public health officer, makes a claim and backs it with evidence about tobacco labels. That is an argument. Whether it is a good one is a separate question, and we come back to it at the end of the lecture.
+
+The second statement is a single sentence, and that sentence is a claim with no premise. Calling it "not an argument" is not a criticism. Its authors meant it as a short statement of position. Whether the signatures of experts can stand in for reasons is a real question, taken up in unit 7.
+
+Note: The Murthy sentences are joined with an ellipsis and match reports of his New York Times essay of 17 June 2024; the Center for AI Safety statement is quoted from memory. Check both before quoting further.
+
+---
+
+## Try it: argument or not?
+
+<!-- outcome: 1 practice -->
+
+Q: "The bus was twenty minutes late again this morning." Argument or not? If not, what is it?
+
+Q: "You should leave earlier, since the bus is late most mornings." Argument or not?
+
+Q: "If the bus is late again, I'm going to miss my exam." Argument or not?
+
+Q: "The bus company is useless. Useless! Everybody says so." Argument or not?
+
+Reading:
+Decide on all four before reading on.
+
+(1) Not an argument. It is a report: one claim, no reason.
+
+(2) An argument. The claim that you should leave earlier is supported by the reason that the bus is late most mornings.
+
+(3) Not an argument. It is an "if" sentence: one claim about what follows from what. It does not say the bus will be late.
+
+(4) Not an argument. The opinion is repeated and then backed with "everybody says so", which tells you who agrees and gives no reason to agree.
+
+Note: Reference if short of time; the unit activity opens with the same kind of sorting.
+
+---
+
+## Conclusion and premises
+
+<!-- outcome: 2 teach -->
 
 <img class="sticker" src="deck-images/u01/umbrella.png" alt="An umbrella in the rain">
 
-Ask: **what is this person trying to get me to believe or do?**
+To take an argument apart, ask two questions in this order:
 
-Then ask: **what reasons do they give?**
+1. **What am I being asked to believe or do?** That is the **conclusion**.
+2. **What reasons am I given?** Those are the **premises**.
 
-The conclusion can come first, last, or in the middle.
+The conclusion can come first, last, or in the middle:
 
-- "Take an umbrella. It's going to rain."
-- "It's going to rain, so take an umbrella."
-- "Since it's going to rain, take an umbrella, because you hate getting wet."
+```passage
+[c: Take an umbrella.] [p: It's going to rain.]
+
+[p: It's going to rain], {so} [c: take an umbrella].
+
+{Since} [p1: it's going to rain], [c: take an umbrella], {because} [p2: you hate getting wet].
+```
 
 Reading:
-Don't look for the conclusion in a particular place. Ask what the speaker is trying to get you to believe or do, then ask what reasons they give. The three umbrella sentences are one argument arranged three ways. In each, "take an umbrella" is the conclusion, wherever it sits.
+Finding the parts of an argument always starts with the conclusion. Do not look for it in a particular place. Ask what the speaker wants you to believe or do. Then ask what reasons you are given for that.
 
-Note: Same argument three ways. In the third, the conclusion is in the middle with a premise on each side. Position tells you nothing; the question on the slide does.
+The three umbrella passages show why position is no guide. The same conclusion comes first, then last, then in the middle. From here on, passages on the slides are marked the same way every time: the conclusion is underlined and labelled, each premise is labelled P1, P2 and so on, and the small boxed words are indicator words, which the next slide explains.
+
+Note: Point out the marking scheme: it matches the colours of the maps later (conclusion amber, premises green).
 
 ---
 
-## Words that point the way
+## Indicator words
 
-| Before a premise | Before a conclusion |
+<!-- outcome: 2 teach -->
+
+| Usually comes before a **premise** | Usually comes before a **conclusion** |
 |---|---|
 | because | so |
 | since | therefore |
@@ -229,119 +272,199 @@ Note: Same argument three ways. In the third, the conclusion is in the middle wi
 | given that | which means |
 | after all | it follows that |
 
-Useful, but not reliable.
+They are clues, not proof:
 
-- "I've lived here **since** 2019." (time, not a reason)
-- "The glass broke **because** it fell." (a cause, not a reason to believe)
+- "I've lived here **since** 2019." Time, not a reason.
+- "The glass broke **because** it fell." A cause, not a reason to believe the glass broke.
+
+And many arguments have none at all.
 
 Reading:
-Certain words often signal that a premise or a conclusion is coming. They are worth learning, but treat them as clues. The two examples at the bottom use "since" and "because" with no argument in sight. The second, about the glass, is an explanation, and explanations are the subject of the next lecture.
+Certain words often signal that a premise or a conclusion is coming. They are called *indicator words* (some books say "signal words"). Learn the two lists. A word from the left column usually introduces a reason; a word from the right column usually introduces what the reasons are for.
 
-Note: The second example is next lecture's whole topic: explanations use the same words as arguments. Flag it and move on.
+Treat them as clues. The two examples at the bottom use "since" and "because" with no argument in sight. The second one, about the glass, is an explanation: it says why something happened, not why you should believe it happened. Telling arguments from explanations is the subject of the next lecture.
+
+Note: "For" as a premise word is old-fashioned; students meet it in the Holmes example next.
 
 ---
 
-## Try these
+## Worked example: a detective
+
+<!-- outcome: 2 model -->
 
 <!-- .slide: class="compact" -->
 
-Q: "You should get the flu shot. It cuts your risk of getting sick, and it protects people around you who can't be vaccinated." Conclusion? Premises?
+Sherlock Holmes meets a stranger and says at once where he has been. He explains his reasoning:
 
-Q: "Chatbots sometimes make up sources. So you shouldn't trust one for your research paper without checking." Conclusion? Premises?
+```passage
+[c@2: He has just come from the tropics], {for}@1 [p1@3: his face is dark], and [p2@3: that is not the natural tint of his skin], {for}@1 [p3@4: his wrists are fair].
+```
 
-Q: Mr Collins, a pompous clergyman, proposes: "My reasons for marrying are, first, that I think it a right thing for every clergyman … to set the example of matrimony in his parish; secondly, that I am convinced it will add very greatly to my happiness; and, thirdly, … that it is the particular advice and recommendation of the very noble lady whom I have the honour of calling patroness." Conclusion? Premises?
+<p class="credit">[@doyle-scarlet, ch. 2]</p>
 
-<p class="credit">Jane Austen, <em>Pride and Prejudice</em> (1813), ch. 19.</p>
+<p class="fragment" data-fragment-index="1"><strong>1.</strong> Spot the indicator words: "for", twice.</p>
+<p class="fragment" data-fragment-index="2"><strong>2.</strong> What are we asked to believe? That the man has come from the tropics.</p>
+<p class="fragment" data-fragment-index="3"><strong>3.</strong> What reasons follow the first "for"? His face is dark, and that isn't his natural colour.</p>
+<p class="fragment" data-fragment-index="4"><strong>4.</strong> And the second "for" gives the reason for <em>that</em>: his wrists are pale.</p>
 
 Reading:
-Try all three before reading on. In each, find the one claim the speaker wants you to accept, then list the reasons. Answers: (1) Conclusion: you should get the flu shot. Two premises: it cuts your risk, and it protects others. There is no signal word, and you can still find the conclusion by asking what the speaker wants from you. (2) Conclusion: you shouldn't trust a chatbot for your paper without checking. Premise: chatbots sometimes make up sources. (3) Mr Collins never states his conclusion; it is that he should marry. He gives three premises and even numbers them: a clergyman ought to set an example by marrying, marrying will make him happier, and his patroness has advised it. He is doing half the work of standard form for us. Notice what is missing from a proposal of marriage: any reason that has to do with the woman he is proposing to. Finding an argument's parts is the first step towards seeing what is wrong with it.
+Watch the two questions at work on a real passage. The speaker is Sherlock Holmes, the detective in Arthur Conan Doyle's stories, explaining how he knew a man he had just met had been abroad.
 
-Note: One minute each, answer in pairs, then call on a pair. The first has two premises and no indicator word. Point that out: you found it anyway, by asking what the speaker wants you to believe. The Collins passage is checked against the Project Gutenberg text (ebook 1342); the two cuts are marked. He is proposing to Elizabeth Bennet, who refuses him. Students enjoy saying why.
+Start with the indicator words. "For" appears twice, and "for" usually comes before a premise. So what comes before the first "for" is probably the conclusion: the man has just come from the tropics. The reasons are that his face is dark, and that this is not his natural skin colour. The last clause, after the second "for", is the evidence for that second reason: his wrists, which the sun has not reached, are pale. Reasons can have reasons of their own, and unit 2 is about arguments built like that.
+
+Note: Four clicks. Checked against the Project Gutenberg text of A Study in Scarlet. If someone asks whether the inference is safe, good: that is outcome 5.
 
 ---
 
-## Real arguments: a detective and a scientist
+## Worked example: indicator words in different places
 
-<!-- .slide: class="compact" -->
+<!-- outcome: 2 model -->
 
-> He has just come from the tropics, for his face is dark, and that is not the natural tint of his skin, for his wrists are fair.
+```passage
+[p@1: Chatbots sometimes invent sources that do not exist.] {So}@1 [c@1: you should not cite anything a chatbot gives you without checking it.]
+```
 
-<p class="credit">Sherlock Holmes, in Arthur Conan Doyle, <em>A Study in Scarlet</em> (1887)</p>
+<p class="fragment" data-fragment-index="1">"So" comes before the conclusion. The reason is the sentence before it.</p>
 
-> As many more individuals of each species are born than can possibly survive; and as, consequently, there is a frequently recurring struggle for existence, it follows that any being, if it vary however slightly in any manner profitable to itself … will have a better chance of surviving.
+```passage
+{Given that}@2 [p1@2: rents have risen every year for a decade], [c@2: the city should allow more apartments to be built], {since}@2 [p2@2: more housing is the only thing that has brought rents down elsewhere].
+```
 
-<p class="credit">Charles Darwin, <em>On the Origin of Species</em> (1859), Introduction</p>
-
-Q: In each passage, circle the signal words. What is the conclusion?
+<p class="fragment" data-fragment-index="2">Two premise words, one on each side. The conclusion is in the middle, with no indicator of its own.</p>
 
 Reading:
-Signal words are everywhere in real writing once you look. Holmes uses "for" twice, each time to introduce a reason. His conclusion comes first: the man has just come from the tropics. Darwin uses "as" twice for premises and "it follows that" for his conclusion: a creature with a helpful difference will have a better chance of surviving. Notice that Darwin's sentence is long and old-fashioned, and the signal words still let you find its skeleton.
+Two more, from current debates. In the first, "so" tells you the conclusion is coming, and the reason is the sentence before it.
 
-Note: Holmes: conclusion first, then "for… for…". The second "for" supports the first reason, which makes a chain; chains are unit 2, so just notice it. Darwin: "as… as, consequently… it follows that". Check both quotations against the texts before class.
+In the second, the conclusion has no indicator word at all. You find it by elimination: "given that" and "since" each introduce a premise, and the claim left over in the middle is what those premises are reasons for. This is common. Writers often mark their reasons and leave the conclusion unmarked.
+
+Note: Two clicks. Both passages are written for the course.
 
 ---
 
-## Real arguments: a court and a campaigner
+## Worked example: no indicator words
 
-<!-- .slide: class="compact" -->
+<!-- outcome: 2 model -->
 
-> We conclude that, in the field of public education, the doctrine of "separate but equal" has no place. Separate educational facilities are inherently unequal.
+Martin Luther King Jr., in jail in Birmingham, Alabama, in 1963, answers critics who called him an outsider with no business there:
 
-<p class="credit">US Supreme Court, <em>Brown v. Board of Education</em> (1954), opinion by Chief Justice Earl Warren</p>
+```passage
+[c@1: Injustice anywhere is a threat to justice everywhere.] [p1@2: We are caught in an inescapable network of mutuality, tied in a single garment of destiny.] [p2@2: Whatever affects one directly, affects all indirectly.]
+```
 
-> Injustice anywhere is a threat to justice everywhere. We are caught in an inescapable network of mutuality, tied in a single garment of destiny. Whatever affects one directly, affects all indirectly.
+<p class="credit">[@king-1963]</p>
 
-<p class="credit">Martin Luther King Jr., "Letter from Birmingham Jail" (1963)</p>
-
-Q: Neither passage says "because" or "therefore". In each, which sentence is the conclusion and which gives the reason?
+<p class="fragment" data-fragment-index="1"><strong>1.</strong> What am I asked to accept? That injustice in one place threatens justice in every place.</p>
+<p class="fragment" data-fragment-index="2"><strong>2.</strong> What reasons am I given? We are all bound together, so what harms one reaches all.</p>
 
 Reading:
-Arguments are the working language of courts and of political movements. Neither passage has a signal word for its reason, so use the question: what am I being asked to accept? In the court's ruling the first sentence is the conclusion, and it even says "we conclude": "separate but equal" has no place in schools. The second sentence is the reason. King's conclusion is also his first sentence. The reason follows: we are all bound together, so what harms one person reaches everyone.
+Many of the best-known arguments have no indicator words. Then the two questions are all you have, and they are enough.
 
-Note: Reference; in class, do one. Both put the conclusion first and the reason after, with nothing but a full stop between. King was answering clergymen who called him an outside agitator; the sentence explains why Birmingham was his business. Check both quotations before class.
+King was a leader of the American civil rights movement. He had come to Birmingham to protest against racial segregation, was arrested, and wrote this letter from his cell to local clergymen who had called him an outside agitator. What is he asking them to accept? That injustice anywhere is everyone's concern, including his. What reasons does he give? That people's lives are tied together, so that what harms some of them harms all of them. A useful check: put "because" between the conclusion and the reasons and see whether it reads naturally. "Injustice anywhere is a threat to justice everywhere, because we are caught in an inescapable network of mutuality." It does.
+
+Note: The "insert because" test is worth saying aloud. King's wording is quoted from memory of the Letter; check before quoting further.
 
 ---
 
-## Real arguments: today's debates
+## Worked example: the opening argument
+
+<!-- outcome: 2 model -->
+
+```passage
+[c@1: To fear death is to think you are wise when you are not], {because}@1 [p1@2: it is to think you know what you don't know]. [p2@2: Nobody knows whether death might be the greatest good that can happen to a person.] [x@3: Yet people fear it as if they knew for certain that it is the greatest evil.]
+```
+
+<p class="credit">[@plato-apology, 29a, our translation]</p>
+
+<p class="fragment" data-fragment-index="1"><strong>1.</strong> "Because" marks a premise, so the conclusion is what comes before it.</p>
+<p class="fragment" data-fragment-index="2"><strong>2.</strong> Two reasons: fearing death treats something as known; and nobody does know it.</p>
+<p class="fragment" data-fragment-index="3"><strong>3.</strong> The last sentence repeats the point as a complaint about other people. It adds no new reason.</p>
+
+Reading:
+Now the argument we started with. "Because" tells you a premise is coming, so the conclusion is the clause before it: to fear death is to think you are wise when you are not. Two reasons are given. One is about what fear involves: to fear something is to take yourself to know that it is bad. The other is about what we know: nobody knows whether death is bad, and it might even be good.
+
+The last sentence is marked as an aside. It restates the conclusion as an observation about how people behave. Real passages are full of sentences like this, which belong to the passage and not to the argument. Part of the skill is leaving them out.
+
+Note: Three clicks. Students who disagreed at the start can now say which premise they reject. Most go for the first: is fearing something the same as claiming to know it is bad?
+
+---
+
+## Try it: find the conclusion and premises
+
+<!-- outcome: 2 practice -->
 
 <!-- .slide: class="compact" -->
 
-> It is time to require a surgeon general's warning label on social media platforms, stating that social media is associated with significant mental health harms for adolescents. … Evidence from tobacco studies show that warning labels can increase awareness and change behavior.
+Q: "The Lakers will lose tonight. Their two best players are injured." Conclusion? Premises?
 
-<p class="credit">Vivek Murthy, US Surgeon General, <em>The New York Times</em>, 17 June 2024</p>
+Q: A clergyman in a novel of 1813 begins his proposal of marriage: "My reasons for marrying are, first, that I think it a right thing for every clergyman … to set the example of matrimony in his parish; secondly, that I am convinced it will add very greatly to my happiness; and, thirdly, … that it is the particular advice and recommendation of the very noble lady whom I have the honour of calling patroness." Conclusion? Premises?
 
-> Mitigating the risk of extinction from AI should be a global priority alongside other societal-scale risks such as pandemics and nuclear war.
+<p class="credit">[@austen1813, ch. 19]</p>
 
-<p class="credit">Statement on AI Risk, Center for AI Safety, 30 May 2023, signed by several hundred AI researchers and company heads</p>
-
-Q: One of these gives a reason for its claim. The other gives none. Which is which?
+Q: "Since no one under 16 can sign a contract, and opening a social media account means agreeing to one, children under 16 should not be allowed to open accounts." Conclusion? Premises? Which words helped?
 
 Reading:
-Two statements from current debates. The Surgeon General gives a conclusion (require a warning label) and a reason (labels worked for tobacco), so the first is an argument. Whether it is a good one is a separate matter: is social media enough like cigarettes? The second is one sentence long, and that sentence is a claim with no premise. It is not an argument, however important it is and however expert the people who signed it. Whether expert signatures can stand in for reasons is a real question, and we take it up in unit 7.
+Try all three before reading on.
 
-Note: Students often say the AI statement is an argument "because experts signed it". Good: that is an argument someone could build around it ("these experts say so, therefore…"), and the statement itself doesn't make it. The Murthy quotation joins two sentences from the article with an ellipsis; check it against the original before class.
+(1) Conclusion: the Lakers will lose tonight. Premise: their two best players are injured. There is no indicator word; the first sentence is what you are asked to believe.
+
+(2) The speaker, Mr Collins in Jane Austen's *Pride and Prejudice*, never states his conclusion. It is that he should marry. He gives three premises and numbers them himself: a clergyman ought to set an example by marrying; marrying will make him happier; and his patroness has advised it. Notice what is missing from a proposal of marriage: any reason to do with the woman he is proposing to.
+
+(3) Conclusion: children under 16 should not be allowed to open accounts. Premises: no one under 16 can sign a contract; opening an account means agreeing to one. "Since" marks the first premise, and "and" joins the second to it.
+
+Note: The Collins passage is checked against the Project Gutenberg text; the two cuts are marked. A conclusion left unstated is worth a sentence here; it returns in unit 2.
+
+---
+
+## Standard form
+
+<!-- outcome: 3 teach -->
+
+**Standard form** is an argument written as a numbered list: the premises, a line, then the conclusion.
+
+> You should get the flu shot. It cuts your risk of getting sick, and it protects people around you who can't be vaccinated.
+
+1. The flu shot cuts your risk of getting sick.
+2. The flu shot protects people around you who can't be vaccinated.
+
+<hr>
+
+3. So, you should get the flu shot.
+
+**Why bother?** It strips away everything that is not the argument, and it makes you commit to what each premise says.
+
+Reading:
+Standard form is the first of our two ways of setting an argument out. You write each premise on a numbered line, draw a line under them, and write the conclusion below it, beginning "So,".
+
+It is worth doing for two reasons. Ordinary speech wraps arguments in asides, repetition and rhetorical questions, and standard form removes them. And it forces you to write each premise as a complete sentence, which is when you discover that you are not sure what a premise says.
+
+Note: "So," before the conclusion is our convention; some books use three dots or "Therefore".
 
 ---
 
 ## Standard form: the steps
 
-**Standard form** is an argument written as a numbered list: premises, a line, then the conclusion.
+<!-- outcome: 3 teach -->
 
 1. **Find the conclusion.** Write it last, under a line, beginning "So,".
 2. **List each reason** above the line, one per numbered line.
 3. **Make every line a full sentence that stands alone.** Replace "it", "they", "this" with what they refer to.
 4. **Turn questions and commands into statements.**
-5. **Leave out** background, repetition and asides.
-6. **Read it back:** "1, and 2, so 3." Does it say what the speaker meant?
+5. **Keep an "if… then" sentence together** as one line. It is one claim.
+6. **Leave out** background, repetition and asides.
+7. **Read it back:** "1, and 2, so 3." Does it say what the speaker meant?
 
 Reading:
-Standard form is the first of our two ways of setting an argument out. Follow the steps in order. Step 3 matters more than it looks: once a line is separated from its neighbours, a word like "it" no longer points at anything. Step 6 is your check. If the read-back sounds like a different argument from the one in the passage, go back to step 1.
+Follow the steps in order. Step 3 matters more than it looks: once a line is separated from its neighbours, a word like "it" no longer points at anything. Step 5 is a common slip. "If it rains, the match is off" is a single claim about what follows from what. Splitting it into "it rains" and "the match is off" turns one claim the speaker made into two claims the speaker did not make.
 
-Note: Two habits to build from day one: one claim per line, and no pronouns that depend on another line. The next slide runs the steps on an example.
+Step 7 is your check. If the read-back sounds like a different argument from the one in the passage, go back to step 1.
+
+Note: Reference in class: go straight to the worked examples and point back at the steps as each is used.
 
 ---
 
-## Standard form: a worked example
+## Worked example: the cable bill
+
+<!-- outcome: 3 model -->
 
 > Honestly, why are we still paying for cable? We watch it maybe once a month, and it costs more than all our streaming put together. My brother cancelled his years ago.
 
@@ -352,359 +475,422 @@ Note: Two habits to build from day one: one claim per line, and no pronouns that
 
 3. So, we should stop paying for cable.
 
-Q: Which step dealt with the first sentence? What happened to the brother?
+- **Steps 1 and 4:** the conclusion was hiding in a question.
+- **Step 3:** "it" became "cable", twice.
+- **Step 6:** "Honestly" and the brother were left out.
 
 Reading:
-Watch each step at work. The conclusion was hiding in a question ("why are we still paying for cable?"), so steps 1 and 4 turn it into a statement and put it last. Step 3 replaces "it" with "cable" in both premises. Step 5 leaves out "Honestly" and the brother: his cancelling is an aside, since the speaker doesn't offer it as a reason. Read back: we watch cable about once a month, and it costs more than all our streaming, so we should stop paying for it.
+Watch each step at work. The conclusion was hiding in a question ("why are we still paying for cable?"), so steps 1 and 4 turn it into a statement and put it last. Step 3 replaces "it" with "cable" in both premises. Step 6 leaves out "Honestly" and the brother: his cancelling is an aside, because the speaker does not offer it as a reason.
 
-Note: Ask whether the brother could be a reason. Someone will say yes ("other people manage without it"). Fair: that is a judgment call about what the speaker intends, and noticing the judgment call is the point.
+Could the brother be a reason? Possibly: "other people manage without it". That is a judgement about what the speaker intends, and standard form makes you decide. Read it back: we watch cable about once a month, and it costs more than all our streaming, so we should stop paying for it.
+
+Note: The judgement call about the brother is the point, not a flaw.
 
 ---
 
-## Drawing a map: the steps
+## Worked example: Socrates on the charge against him
 
-An **argument map** shows the same argument as boxes and arrows.
-
-1. **Conclusion in a box at the top.**
-2. **Each reason in its own box underneath.** One claim per box.
-3. **Draw an arrow from each reason to the claim it supports.** Arrows point at what is being supported.
-4. **Cover test.** Cover the other reasons. Is this one still a reason? Give it its own arrow. Does it only work with a partner? Join the two into one arrow.
-5. **Leave off** anything that is neither the conclusion nor a reason.
-6. **Read each arrow aloud** as "…, so …". If it sounds wrong, the arrow is wrong.
-
-Reading:
-A map starts from the same two jobs as standard form: find the conclusion, list the reasons. What it adds is step 4. Standard form lists the premises without showing how they connect. A map shows whether each premise is a reason by itself or only as part of a team. Use the cover test every time; it settles most questions about where the arrows go.
-
-Note: The next slide maps the flu-shot argument with these steps. Students draw arrows backwards (from conclusion to reason) surprisingly often; step 6 catches it.
-
----
-
-## Drawing it
-
-```argmap
-C*: You should get the flu shot
-P1: The flu shot cuts your risk of getting sick
-P2: The flu shot protects people around you who can't be vaccinated   @2
-P1 -> C
-P2 -> C  @2
-```
-
-Cover test: each premise is still a reason with the other one covered. So: **two arrows.**
-
-Reading:
-Here are the steps applied to the flu-shot argument. The conclusion is in the top box. Each premise has its own box, and each arrow says "supports". The two premises here have separate arrows because each is a reason by itself: if you took one away, the other would still count for something. Maps come into their own when arguments get longer.
-
-Note: Click to add the second premise. Each has its own arrow because each is a reason by itself: delete one and the other still counts for something. Next week: premises that only work together.
-
----
-
-## What is not an argument
+<!-- outcome: 3 model -->
 
 <!-- .slide: class="compact" -->
 
-> "An argument is a connected series of statements intended to establish a definite proposition."
+Socrates is accused of corrupting the young. He replies:
 
-<p class="credit">Monty Python, "Argument Clinic" (1972). A man has paid for an argument and is getting only "No it isn't."</p>
-
-These are not arguments:
-
-- **A report:** "The council voted 5–4 to close the library."
-- **A description:** "The library is small, dark, and smells of carpet."
-- **An opinion with no reason:** "Closing the library is a disgrace."
-- **An "if":** "If the library closes, kids will have nowhere to study."
-- **An explanation:** "The library closed because the roof collapsed."
-
-Q: Pick one of these and add a sentence that turns it into an argument.
-
-Reading:
-In a famous comedy sketch, a man pays for a five-minute argument and gets a clerk who simply contradicts everything he says. The customer complains, and in doing so gives a definition as good as any textbook's: a connected series of statements, meant to establish one of them. Contradiction has the statements and lacks the connection.
-
-Plenty of speech and writing contains no argument, and there is nothing wrong with that. A report tells you what happened. A description tells you what something is like. A bare opinion gives a view and no reason for it. An "if" sentence doesn't say that either of its parts is true. An explanation says why something happened. Each can be turned into an argument by adding a conclusion or a reason. The Athenian courtroom had its own example: defendants often brought their weeping children before the jury. It moved juries, and it contained no claim and no reason.
-
-Note: The Python line is as quoted in the Wikipedia article on the sketch (written by John Cleese and Graham Chapman; the line follows the Oxford English Dictionary's definition almost word for word). Not checked against the script. The sketch is easy to find and two minutes of it works well in class. The conditional is the subtle one: it asserts neither part. It becomes an argument when someone adds "and the library is closing" or "so we shouldn't close it". Explanations get all of next lecture.
-
----
-
-## Back to the trial
-
-**In plain words:**
-
-> To fear death is to think you know something you don't. Nobody knows whether death might turn out to be the best thing that can happen to a person. Yet people fear it as if they were sure it is the worst.
-
-Q: Now use the tools. What is he trying to get the jury to believe? Is that a sentence in the passage?
-
-Reading:
-Here is the passage you got stuck on, put into plain modern English. Putting a passage into your own words is a fair first step with any old or difficult text, as long as you change the wording and leave the reasoning alone. Start with the first tool: ask what he wants the jury to believe. Then try to point to the sentence that says it. You will find you can't. Socrates never states his conclusion; he leaves the jury to draw it. That is one reason the exercise was hard, and it is common in real arguments.
-
-Note: This time they have the question to ask. The conclusion is implied: "We should not fear death" or "Fearing death is a mistake". Name the earlier difficulty: you disagreed because the conclusion was never stated.
-
----
-
-## Socrates' argument, mapped
-
-```argmap
-C*: We should not fear death
-P1: To fear something is to treat it as bad
-P2: Nobody knows whether death is bad   @2
-P3 (unstated): We should not treat something as bad when we don't know whether it is   @3
-P1 + P2 + P3 -> C
+```passage
+[p1: Either I do not corrupt the young, or I corrupt them without meaning to.] [p2: If I do not corrupt them, I should not be punished.] And [p3: if I corrupt them without meaning to, the law says I should be taught better, not punished]. {So} [c: either way, I should not be punished].
 ```
 
-Reading:
-The conclusion at the top is the one Socrates left unstated. The first two premises are in the passage. The third, with the dashed border, is not in the passage, yet the argument needs it: something has to connect "we don't know whether death is bad" to "we shouldn't fear it". The three premises share one arrow because none of them supports the conclusion without the others.
+<p class="credit">[@plato-apology, 25c–26a, our translation, shortened]</p>
 
-Note: Three clicks. P1 and P2 are in the text. P3 isn't, but the argument needs it: without P3, nothing connects "we don't know" to "we shouldn't fear". The dashed border marks a premise the speaker left unstated. All three work together, so they share one arrow.
+1. Either Socrates does not corrupt the young, or he corrupts them without meaning to.
+2. If Socrates does not corrupt the young, he should not be punished.
+3. If Socrates corrupts the young without meaning to, he should be taught, not punished.
+
+<hr>
+
+4. So, Socrates should not be punished.
+
+Reading:
+A second example, with an indicator word and "if… then" sentences. "So" marks the conclusion. ("Either" and "if" are not indicator words: they are part of what the premises say.) Each of the three sentences before it is one premise, and each stays whole: an "either… or" sentence is one claim, and so is an "if… then" sentence (step 5).
+
+Step 3 was needed three times: "I" became "Socrates", so that each line can be read without knowing who is speaking. Step 4 was not needed, and step 6 removed only "either way". Read it back: either he doesn't corrupt them or he does so unintentionally; if the first, no punishment; if the second, teaching and not punishment; so he should not be punished. In the original he also gives a reason for premise 1: nobody would deliberately make the people he lives among worse, since they would then harm him.
+
+Note: This shape (either A or B; if A then C; if B then C; so C) is called a dilemma and returns in unit 5. Don't name it now. The translation is ours and compressed; compare a published version at 25c–26a.
 
 ---
 
-## Is it any good?
+## Try it: standard form
 
-Finding an argument is one job. **Judging** it is another.
+<!-- outcome: 3 practice -->
 
-Two questions, always:
+> A full-day phone ban goes too far. How are students supposed to reach their parents in an emergency? Some rely on their phones to manage conditions like diabetes. And honestly, we had phones at my school and we turned out fine.
 
-1. Are the premises true?
-2. If they were true, would they support the conclusion?
-
-Q: Look at the unstated premise. You don't know whether a strange dog is dangerous. Is it a mistake to be wary of it?
+Q: Put this argument in standard form. Which steps did you need? What did you leave out, and why?
 
 Reading:
-So far we have only found the argument. Judging it is a separate job, and it always comes down to two questions: are the premises true, and if they were, would they support the conclusion? Try the first question on the unstated premise. Is it always a mistake to treat something as bad when you don't know whether it is? A defender of Socrates might answer that being wary helps with the dog because you can keep away from it, and nobody can keep away from death. Decide whether that reply works. Raising an objection and answering it is the subject of unit 3.
+Write your version before reading on.
 
-Note: This is the standard objection and students find it fast: under uncertainty, caution can be reasonable. If there is time, offer the reply (you can avoid the dog; nobody can avoid death) and ask whether it works. Don't resolve it. The point today is that mapping shows you exactly where to push.
+One good answer:
+
+1. Students need their phones to reach their parents in an emergency.
+2. Some students rely on their phones to manage medical conditions such as diabetes.
+
+So, schools should not ban phones for the whole school day.
+
+Step 4 turned the question into premise 1. Step 3 made the conclusion stand alone: "goes too far" became a full statement of what should not be done. Step 6 left out "And honestly" and, arguably, the last sentence. If you kept the last sentence as a third premise ("students at one school had phones and turned out fine"), that is defensible, and now that it is written out you can see how little it shows.
+
+Note: Reference if short of time. Accept two or three premises; ask what the third one would have to say.
 
 ---
 
-## How it ended, and why
+## Why draw a map?
 
-<img class="sticker" src="deck-images/u01/hemlock-cup.png" alt="A clay cup">
+<!-- outcome: 4 teach -->
 
-The jury found him guilty by a narrow margin. Asked to propose his own penalty, he suggested free meals for life. They voted for death, by a wider margin.
+Standard form **lists** the premises. It does not show how they **work**.
 
-The jury had grown up on the **sophists**: teachers who trained rich young men to **win**. To sound confident. To move a crowd.
+1. The flu shot cuts your risk of getting sick.
+2. The flu shot protects people around you.
 
-Socrates asked a different question: not "Did it work?" but "**Is it a good reason?**"
+So, you should get the flu shot.
 
-Q: He had good arguments and lost. Where do you see people today being trained to win rather than to be right?
+1. Maya voted in the last election.
+2. You must be 18 to vote.
+
+So, Maya is at least 18.
+
+Cross out premise 2 in each. The first argument still stands on one leg. The second collapses.
+
+**An argument map shows that difference.**
 
 Reading:
-Socrates was convicted. Athenian law then let each side propose a penalty. His accusers proposed death; Socrates proposed that the city reward him with free meals for life. More jurors voted for death than had voted him guilty, and he drank the poison a month later. Why would a jury condemn a man whose reasoning they could not fault? Part of the answer is what they were used to hearing. Athens was a democracy in which a good speech could win you a lawsuit or an election, so teachers of public speaking, called sophists, did well. A jury raised on such speeches got, from Socrates, no flattery, no tears and no weeping children.
+Standard form has a blind spot. These two arguments look the same on the page: two premises and a conclusion. They are built differently. In the flu-shot argument each premise is a reason by itself, so losing one weakens the argument and does not destroy it. In the voting argument neither premise is a reason without the other: that Maya voted tells you nothing about her age unless you also know the voting age.
 
-Note: Debate clubs, advertising, courtroom drama, social media. Be fair to the sophists: persuasion is a real skill and democracy needs it. The next slide puts the distinction in a table. Jurors voted with bronze ballots, a solid axle for acquittal and a hollow one for conviction, held so nobody could see which you dropped.
+That difference matters when you come to judge an argument, because it tells you what happens if a premise turns out to be false. An argument map shows it at a glance. Later in the course, maps also show exactly where an objection lands and where a premise has been left unstated.
+
+Note: This is the motivation slide the old deck lacked. Have students actually cover premise 2 with a hand.
 
 ---
 
-## Persuading vs. giving reasons
+## Building a map: reasons that work separately
 
-| | Persuasion | Argument |
-|---|---|---|
-| Aim | You agree | You have a reason to agree |
-| Works by | Whatever works | Premises that support a conclusion |
-| Test | Did they change their mind? | Do the reasons hold up? |
+<!-- outcome: 4 model -->
 
-An argument can persuade. Plenty of persuasion contains no argument.
+```argmap
+C*: You should get the flu shot
+P1: The flu shot cuts your risk of getting sick   @2
+P2: The flu shot protects people around you who can't be vaccinated   @3
+P1 -> C  @2
+P2 -> C  @4
+```
 
-Q: Can you think of something that persuaded you without giving you any reason at all?
+<p><strong>1.</strong> Conclusion in a box at the top.</p>
+<p class="fragment" data-fragment-index="2"><strong>2.</strong> First reason in its own box, with an arrow to what it supports.</p>
+<p class="fragment" data-fragment-index="3"><strong>3.</strong> Second reason in its own box.</p>
+<p class="fragment" data-fragment-index="4"><strong>4.</strong> <strong>Cover test:</strong> cover P1. Is P2 still a reason? Yes. So it gets <strong>its own arrow</strong>.</p>
 
 Reading:
-Here is the lesson of the trial as a table, and it marks a distinction we use for the rest of the course. Persuasion is measured by its result: did the listener come round? An argument is measured by its reasons: do they give you grounds to accept the conclusion? The two can come apart in both directions. Bad reasons often persuade, and good reasons often fail to.
+Here is a map being built, one step at a time. The conclusion goes in a box at the top. Each reason goes in its own box underneath, one claim per box. An arrow runs from a reason to the claim it supports, and reads "is a reason for".
 
-Note: Ads are the easy example: a car on an empty mountain road gives no reason to buy the car. Socrates gave the right-hand column to a jury that judged by the left. We come back to this table in "counterfeits", after the practice.
+The step that decides where the arrows go is the *cover test*. Cover one premise with your hand and ask whether the other is still a reason for the conclusion. Here it is: "it protects people around you" is a reason to get the shot even if you knew nothing about your own risk. So each premise gets its own arrow. Two arrows mean two separate reasons.
+
+Note: Three clicks. Draw it on the board in the same order.
 
 ---
 
-## Your turn: phones in school
+## Building a map: reasons that work together
 
-Many schools and several countries have recently restricted phones in classrooms.
+<!-- outcome: 4 model -->
+
+```argmap
+C*: Maya is at least 18
+P1: Maya voted in the last election   @2
+P2: You must be 18 to vote   @3
+P1 + P2 -> C  @4
+```
+
+<p><strong>1.</strong> Conclusion at the top.</p>
+<p class="fragment" data-fragment-index="2"><strong>2.</strong> First reason in its own box.</p>
+<p class="fragment" data-fragment-index="3"><strong>3.</strong> Second reason in its own box.</p>
+<p class="fragment" data-fragment-index="4"><strong>4.</strong> <strong>Cover test:</strong> cover P2. Is "Maya voted" still a reason to think she is 18? No. The two only work as a team, so they <strong>share one arrow</strong>.</p>
+
+Reading:
+The same steps on the voting argument give a different picture. Cover "you must be 18 to vote" and ask whether "Maya voted" is still a reason to think she is at least 18. It is not: without the rule, her voting tells you nothing about her age. Cover the other premise and the same thing happens. Neither is a reason without the other.
+
+Premises like these are joined before the arrow, so that a single arrow runs from the pair to the conclusion. One shared arrow means one reason, made of two parts. If either part is false, the whole reason fails. Unit 2 is about this difference; for now you only need to be able to draw it.
+
+Note: Three clicks. In the activity, students join premises by dragging one onto another.
+
+---
+
+## Reading a map
+
+<!-- outcome: 4 teach -->
+
+| On the map | What it means |
+|---|---|
+| Box at the top | The conclusion |
+| Other boxes | Premises, one claim each |
+| Arrow | "is a reason for" |
+| Two arrows into one box | Two separate reasons. Lose one and the other still stands. |
+| Premises joined into one arrow | One reason in several parts. Lose a part and the reason fails. |
+
+**Check your map** by reading each arrow aloud as "…, so …". If it sounds wrong, the arrow is wrong.
+
+Reading:
+This table is your reference for reading and drawing maps in this unit. The last two rows are what a map adds to standard form.
+
+To check a map, read each arrow aloud. For the flu shot: "The flu shot cuts your risk of getting sick, so you should get the flu shot." That works, and so does the other arrow read the same way. For the voting argument: "Maya voted in the last election and you must be 18 to vote, so Maya is at least 18." That works. Try reading it with only one of the premises and it does not, which is how you know they belong on one arrow.
+
+Note: Reference.
+
+---
+
+## Worked example: mapping the opening argument
+
+<!-- outcome: 4 model -->
+
+```argmap
+C*: To fear death is to think you are wise when you are not
+P1: To fear death is to think you know that death is bad   @2
+P2: Nobody knows whether death is bad   @3
+P1 + P2 -> C  @4
+```
+
+<p><strong>1.</strong> Conclusion at the top.</p>
+<p class="fragment" data-fragment-index="2"><strong>2.</strong> First premise: what fearing involves.</p>
+<p class="fragment" data-fragment-index="3"><strong>3.</strong> Second premise: what we know.</p>
+<p class="fragment" data-fragment-index="4"><strong>4.</strong> Cover test: with either one covered, the other shows nothing. One shared arrow.</p>
+
+Reading:
+Now the argument from the first slide. We already found its parts. The cover test tells us how they fit. Cover the second premise: the claim that fearing death means thinking you know it is bad does not, alone, show there is anything unwise about it. Perhaps we do know. Cover the first premise instead: that nobody knows whether death is bad does not, alone, show anything about fear. The two only work together, so they share an arrow.
+
+That tells you something useful if you disagree with Socrates. You do not have to reject both premises. Knock out either one and his reason is gone.
+
+Note: Three clicks. The premises are reworded so that each stands alone (standard-form step 3).
+
+---
+
+## Try it: map an argument
+
+<!-- outcome: 4 practice -->
+
+<img class="sticker" src="deck-images/u01/phone-pouch.png" alt="A phone in a locked pouch">
 
 > Schools should require students to lock their phones away during the school day. Students who can see their phones are distracted even when they don't touch them. Schools that removed phones report fewer fights and less bullying at lunch. And a rule for the whole school spares each teacher from fighting the same battle in every class.
 
-Q: What is the conclusion? How many separate reasons are given for it?
+Q: Draw a map of this argument. Use the cover test on each reason. How many arrows does your map have?
 
 Reading:
-Back to the present, and to a debate where you can use everything from today. Read the passage and find the conclusion first. Then count the reasons. Ask of each sentence whether it would still be a reason if the other sentences were deleted.
+Draw your map before turning to the next slide. Find the conclusion first. Then put each reason in its own box. Then, for each reason, cover the others and ask whether it is still a reason for the conclusion.
 
-Note: Individual work, three minutes, on paper or in the mapping tool. Then compare with a neighbour. Check the current state of phone policies in your region before class so the framing is accurate.
+Note: Three or four minutes. Many schools and several countries have restricted phones in classrooms in the last few years; students will have views. Keep them to the structure for now.
 
 ---
 
 ## One way to map it
 
+<!-- outcome: 4 model -->
+
 ```argmap
 C*: Schools should require students to lock their phones away during the school day
 P1: Students who can see their phones are distracted even when they don't touch them
 P2: Schools that removed phones report fewer fights and less bullying
-P3: A whole-school rule spares each teacher from enforcing it alone   @2
+P3: A whole-school rule spares each teacher from enforcing it alone
 P1 -> C
 P2 -> C
-P3 -> C  @2
+P3 -> C
 ```
 
-Q: Which of the three reasons do you find strongest? Which would you want evidence for?
+Three reasons, each of which passes the cover test alone. **Three arrows.**
 
 Reading:
-There are three separate reasons, so there are three arrows. Compare this with your own answer. Then look closely at the third premise: it is a different sort of reason from the other two. It says nothing about phones doing harm. It supports having one rule for the whole school.
+Each of the three reasons is still a reason with the other two covered, so there are three arrows. Compare this with your own map. If you joined two of them, try the cover test on that pair again.
 
-Note: Three independent reasons. P3 is a different kind of reason from the other two: it supports a whole-school rule over leaving it to teachers, not the claim that phones are harmful. Good students notice this.
+Look at the third premise. It is a different sort of reason from the other two: it says nothing about phones doing harm. It supports having one rule for the whole school. A map makes that kind of difference easy to see, because each reason sits in its own box.
+
+Note: If a student drew one shared arrow, ask them to cover two boxes and read the third arrow aloud.
 
 ---
 
-## The other side
+## Is it any good? Two questions
 
-> A full-day ban goes too far. Students use phones to reach their parents in an emergency, and some rely on them to manage medical conditions like diabetes. Teaching teenagers to control their own phone use is better preparation for adult life than taking the phones away.
+<!-- outcome: 5 teach -->
 
-Q: Find the conclusion and the reasons. Then decide: is this person disagreeing with a *premise* of the first argument, or giving separate reasons for the opposite conclusion?
+Finding an argument is one job. **Judging** it is another.
+
+```flow dir=right
+q1: Are the premises true?                                   [question]
+q2: If they were true, would they support the conclusion?    [question]
+good: A good argument                                        [key]
+bad1: The argument fails                                     [out]
+bad2: The argument fails                                     [out]
+q1 -> q2 : yes
+q1 -> bad1 : no
+q2 -> good : yes
+q2 -> bad2 : no
+```
+
+The two questions are separate. An argument can pass one and fail the other.
 
 Reading:
-Here is someone on the other side. Map this passage yourself; there is no model answer on the slides. Then compare it with the first argument. Does this speaker deny anything the first speaker said, or give new reasons pointing the other way?
+Everything so far has been about finding and setting out an argument. Judging it comes down to two questions. First: are the premises true? Second: if they were true, would they give you good reason to accept the conclusion?
 
-Note: They are giving separate reasons for the opposite conclusion; none of the first argument's premises is denied. This distinction comes back in unit 3. Let students map it themselves; no model map on the slides for this one.
+Keep the questions apart. The first is about the world: you may have to look something up. The second is about the connection between premises and conclusion, and you can often answer it without knowing whether the premises are true. A good argument needs a yes to both. Most of this course, from unit 4 on, is about answering the second question well for different kinds of argument.
+
+Note: Board: "TRUE?" and "SUPPORT?" side by side.
 
 ---
 
-## Counterfeits: things that sound like arguments
+## The two questions on four small arguments
 
-<img class="sticker" src="deck-images/u01/megaphone.png" alt="A megaphone">
+<!-- outcome: 5 model -->
 
-**Saying it louder.**
+<!-- .slide: class="compact" -->
 
-"Phone bans are stupid and everyone knows it."
+| Argument | Premises true? | Do they support it? |
+|---|---|---|
+| "All mammals are warm-blooded. Whales are mammals. So whales are warm-blooded." | **Yes** | **Yes** |
+| "Whales live in the sea. Whales are very large. So whales are fish." | **Yes** | **No**: nothing about size or sea makes a fish |
+| "Everything that lives in the sea is a fish. Whales live in the sea. So whales are fish." | **No**: the first premise is false | **Yes**: if both were true, the conclusion would follow |
+| "Whales are fish. So whales are the largest animals alive." | **No** | **No** |
 
-No premise. A claim with volume.
-
-**Saying it again.** "Four legs good, two legs bad!"
-
-The sheep in George Orwell's *Animal Farm* (1945) bleat it for minutes on end, whenever anyone starts to argue.
-
-**"Everyone knows."** "It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife."
-
-<p class="credit">Jane Austen, <em>Pride and Prejudice</em> (1813). She was joking.</p>
+Only the first is a good argument. And notice the last: a **true conclusion** does not make an argument good.
 
 Reading:
-A counterfeit looks like the real thing and isn't. These three are the most common. The first states a view forcefully. The second states it more than once. In Orwell's fable about a farm taken over by its animals, the sheep learn one slogan and chant it over every debate until nobody else can be heard. Repeating a claim adds nothing to it; it only makes it harder to answer. The third says that everybody already agrees. Jane Austen opens her novel with it as a joke: the only people who "universally acknowledge" this truth are mothers with unmarried daughters. In all three cases, look for a premise and you will find none.
+Four tiny arguments about whales, one for each combination of answers. The first passes both tests. The second has true premises that have nothing to do with the conclusion. The third is the instructive one: its reasoning is fine, in the sense that if everything in the sea were a fish, whales would be fish. It fails because that premise is false. The fourth fails both ways, even though its conclusion happens to be true: blue whales are the largest animals alive.
 
-Note: The sheep's slogan is as given on Wikiquote's Animal Farm page; their drowning out of debate (chapter 5) is described from memory, not quoted. This is Ana from the opener. Ask: what would she have to add to turn it into an argument? Any reason at all.
+Two lessons follow. A bad argument can have a true conclusion, so finding a flaw in an argument does not show that its conclusion is false. And to criticise an argument you must say which question it fails: "that premise is false" or "even if that's true, it doesn't show what you say it shows".
+
+Note: Ask students to cover the right-hand columns and answer each row first.
 
 ---
 
-## More counterfeits
+## The two questions on a real argument
 
-**The insult.**
-
-"Anyone who wants a phone ban has never met a teenager."
-
-About the speaker's opponents, not the ban.
-
-**The question that isn't one.**
-
-"Do you really want your kids staring at screens all day?"
-
-A claim hiding in a question, with no reason given.
-
-Q: Find a counterfeit in something you read or watched this week. What would it take to turn it into a real argument?
-
-Reading:
-Two more. An insult tells you about the speaker's opinion of an opponent and nothing about the issue. A loaded question smuggles in a claim, here that kids will be staring at screens all day, without backing it up. With every counterfeit, the useful exercise is to ask what the person would have to add to make a real argument.
-
-Note: The repair question is the important half. We are not collecting insults; we are practising the move from "that's not an argument" to "here is the argument they could have made".
-
----
-
-## A test you can use anywhere
-
-Faced with something that wants to change your mind, ask:
-
-1. **What** am I being asked to believe or do?
-2. **Why?** What reasons are given?
-3. **So what?** If those reasons were true, would they support it?
-
-If there is no answer to question 2, it is not an argument.
-
-Reading:
-These three questions work on an advert, a speech, a post or a conversation. The first two are the subject of this unit. The third takes the rest of the course.
-
-Note: Three questions students can carry out of the room. Unit 1 is questions 1 and 2. The rest of the course is question 3.
-
----
-
-## Return to the first look
-
-**Ana:** "Phone bans are stupid and everyone knows it. Anyone who wants one has never met a teenager."
-
-**Ben:** "My school banned phones last year. We put them in pouches at the door and get them back at three."
-
-**Cam:** "Schools should ban phones during class. Students who have them out learn less, and school exists so students can learn."
-
-Q: Look at what you wrote at the start. Would you change it? Say what each person is doing, in one word each.
-
-Reading:
-Go back to what you wrote at the start. Ana states an opinion loudly and insults those who disagree, with no premise anywhere. Ben reports what happened at his school. Only Cam gives a reason for a conclusion, so only Cam is arguing. If you picked Ana at the start, you were using "argument" in its other sense, the fight.
-
-Note: Ana: asserting (and insulting). Ben: reporting. Cam: arguing. Ask who changed their answer and why.
-
----
-
-## Cam's argument, complete
+<!-- outcome: 5 model -->
 
 ```argmap
-C*: Schools should ban phones during class
-P1: Students who have phones out learn less
-P2: School exists so students can learn
+C*: Social media platforms should carry a Surgeon General's warning label
+P: Warning labels on tobacco increased awareness and changed behaviour
+P -> C
+```
+
+**1. Is the premise true?** This is a question of fact, and you can check it: studies of tobacco labels support it.
+
+**2. Does it support the conclusion?** Only if social media is like tobacco in the ways that matter. Is it?
+
+So the place to push is **question 2**.
+
+Reading:
+Here is the Surgeon General's argument from earlier, as a map. Take the questions one at a time. The premise is a claim about what studies of cigarette labels found, and that can be checked; the research broadly supports it. So the argument passes the first question.
+
+The second question is harder. That labels worked for tobacco supports the same policy for social media only if the two are alike in the relevant ways: that the harm is as well established, and that people respond to a label on an app as they do to one on a packet. Someone who rejects this argument is most likely rejecting that link, not the premise. Arguments that reason from one case to another like this are arguments from analogy, and unit 8 is about how to test them.
+
+Note: The point is where the weight falls, not who is right. This argument returns in unit 8.
+
+---
+
+## Try it: judge the opening argument
+
+<!-- outcome: 5 practice -->
+
+```argmap
+C*: To fear death is to think you are wise when you are not
+P1: To fear death is to think you know that death is bad
+P2: Nobody knows whether death is bad
 P1 + P2 -> C
 ```
 
-One arrow, two premises: neither is a reason without the other.
+Q: Take each premise in turn. Is it true? Then: if both were true, would the conclusion follow?
+
+Q: You see a large dog you don't know, off its lead. You don't know whether it is dangerous. Is it a mistake to be wary of it? What does your answer do to premise 1?
 
 Reading:
-Here is Cam's whole argument. The two premises share one arrow because they only work as a pair: the fact that school is for learning says nothing about phones, and the fact that phones reduce learning matters only if learning is what school is for. Premises that work together like this are the subject of the next unit.
+Look back at what you wrote at the start, then answer both questions.
 
-Note: A preview of next week's linked premises. P2 alone says nothing about phones; P1 alone doesn't say why learning less matters to a school.
+Most people find that the argument passes the second question: if both premises were true, the conclusion would follow. The pressure is on the first question, and on premise 1 in particular. The dog suggests that you can sensibly fear something without claiming to know it is bad. It is enough to think it might be. If that is right, premise 1 is false, and because the premises share one arrow, the argument fails.
+
+A defender of Socrates has replies. Being wary of the dog is useful because you can keep away from it, and nobody can keep away from death. Decide whether that reply works. You have just made an objection and considered a reply, which is the subject of unit 3.
+
+Note: Five minutes. Ask who can now say something more exact than they wrote at the start.
+
+---
+
+## Putting it together: should Socrates escape?
+
+<!-- outcome: 2 practice -->
+<!-- outcome: 3 practice -->
+<!-- outcome: 4 practice -->
+<!-- outcome: 5 practice -->
+
+<!-- .slide: class="compact" -->
+
+<img class="sticker" src="deck-images/u01/hemlock-cup.png" alt="A cup of hemlock">
+
+The jury condemned him. In prison, a rich friend offers to bribe the guards and get him out. Socrates refuses:
+
+> One must never do wrong, not even in return for a wrong. Breaking a fair agreement is doing wrong. By living my whole life in Athens when I was free to leave, I agreed to obey its laws. If I escape now, I break that agreement. So I must not escape.
+
+<p class="credit">[@plato-crito, 49e–52d, our translation, shortened]</p>
+
+Q: Find the conclusion and premises. Write the argument in standard form. Draw the map. Then ask the two questions: which premise would you challenge?
+
+Reading:
+This one uses every skill from the lecture. Work through all four tasks before reading on.
+
+Conclusion: Socrates must not escape ("so" marks it). Standard form:
+
+1. One must never do wrong.
+2. Breaking a fair agreement is doing wrong.
+3. By living his whole life in Athens when he was free to leave, Socrates agreed to obey its laws.
+4. If Socrates escapes, he breaks that agreement.
+
+So, Socrates must not escape.
+
+Map: cover any one premise and the others no longer reach the conclusion, so all four share a single arrow. Judging: if all four were true, the conclusion would follow, so the questions to ask are about truth. Most readers challenge premise 3 (does staying in the place you were born count as agreeing to anything?) or add a condition to premise 2 (is the agreement still fair when the city has condemned you unjustly?). He stayed, and drank the poison the law prescribed.
+
+Note: Ten minutes, or set as the reading. Our translation compresses a long passage of the Crito; compare a published version at 49e–52d.
 
 ---
 
 ## What to take away
 
-- An **argument** is premises offered in support of a conclusion.
-- To find it, ask what you're being asked to believe, and why.
-- Indicator words help; they don't decide.
-- Reports, descriptions, bare opinions and "ifs" are not arguments.
-- Finding an argument and judging it are different jobs.
+<!-- outcome: none -->
+
+- An **argument** offers some claims (premises) as reasons for another (the conclusion). No reason, no argument.
+- Find the conclusion first: **what am I being asked to believe or do?** Indicator words help; they are clues, not proof.
+- **Standard form** strips an argument down to numbered premises and a conclusion.
+- A **map** shows how the premises work: separately (their own arrows) or together (one shared arrow). Use the cover test.
+- Judge with **two questions**: are the premises true, and do they support the conclusion?
 
 Reading:
-These five points are what you need from today. If one of them is unclear, find the slide where it came up and add a question there.
+If you remember one thing, remember the order of work: find the conclusion, find the reasons, set them out, and only then judge. Most bad criticism of arguments comes from skipping straight to the last step.
+
+Note: One minute.
 
 ---
 
 ## Review: key terms
 
+<!-- outcome: none -->
+
+<!-- .slide: class="compact" -->
+
 | Term | Meaning |
 |---|---|
 | **Claim** | A sentence that is true or false. |
-| **Argument** | One or more premises offered in support of a conclusion. |
-| **Conclusion** | The claim the speaker wants you to accept. |
+| **Argument** | One or more premises offered as reasons for a conclusion. |
+| **Conclusion** | The claim you are being asked to accept. |
 | **Premise** | A reason given for the conclusion. |
-| **Signal word** | A word that often marks a premise (*because*, *since*, *for*) or a conclusion (*so*, *therefore*). Also called an indicator word. |
-| **Unstated** | Left for the listener to supply. Conclusions and premises can both be unstated. |
-
-Reading:
-This slide and the next are your glossary for the lecture. If you can explain each term to someone else and give an example of your own, you have what you need.
-
-Note: Reference. Skip in class or use as a one-minute recap.
-
----
-
-## Review: more key terms
-
-| Term | Meaning |
-|---|---|
+| **Indicator word** | A word that often marks a premise (*because*, *since*, *for*) or a conclusion (*so*, *therefore*). |
 | **Standard form** | An argument written as numbered premises, a line, and the conclusion. |
 | **Argument map** | A diagram of an argument: a box for each claim, an arrow from each reason to what it supports. |
 | **Cover test** | Cover the other premises. A premise that is still a reason gets its own arrow; premises that need each other share one. |
-| **Persuasion** | Getting someone to agree, by whatever works. |
-| **Counterfeit** | Something that sounds like an argument and gives no reason: repetition, volume, insult, a loaded question. |
+| **The two questions** | Are the premises true? If they were, would they support the conclusion? |
 
 Reading:
-Notice which of these are tools (standard form, map, cover test) and which are distinctions (argument against persuasion, argument against counterfeit). The tools are what the unit activity asks you to use.
+This is your glossary for the lecture. If you can explain each term to someone else and give an example of your own, you have what you need for the unit activity.
 
 Note: Reference.
 
@@ -712,35 +898,21 @@ Note: Reference.
 
 ## Check yourself
 
+<!-- outcome: 1, 2, 3, 4, 5 check -->
+
 <!-- .slide: class="compact" -->
 
-Q: Argument or not? "The museum is closed on Mondays. It has been since 2019."
+Q: Argument or not? "If the minimum wage goes up, some small shops will close."
 
-Q: Find the conclusion: "Since nobody has ever seen the back of this cupboard, I say we clear it out. Half of what's in there has expired."
+Q: Find the conclusion: "Since the library is the only free place to study after 6 pm, and half our students have nowhere quiet at home, the college should keep it open late."
 
-Q: Put it in standard form: "Why wouldn't you wear a helmet? It takes two seconds, and it could save your life."
+Q: Put the argument in the previous question into standard form.
 
-Q: How many arrows? "Adopt, don't shop. Shelters are full, and adopting costs less."
+Q: In a map of that argument, do the two premises get separate arrows or share one? Use the cover test.
 
-Q: Stretch: put this in standard form and map it. "Death … is nothing to us, seeing that, when we are, death is not come, and, when death is come, we are not." (Epicurus, about a century after Socrates)
-
-Q: A politician's speech gets a standing ovation. What does that tell you about the quality of the arguments in it?
+Q: "All birds can fly. Penguins are birds. So penguins can fly." Which of the two questions does this argument fail?
 
 Reading:
-One question for each outcome, and one stretch. Answers: (1) Not an argument: two reports, and neither is offered as a reason for the other. (2) "We should clear out the cupboard." It sits in the middle. (3) Premises: putting on a helmet takes two seconds; a helmet could save your life. Conclusion: you should wear a helmet. The question became a statement and "it" became "a helmet". (4) Two arrows: each reason passes the cover test. (5) Premises: while we exist, death is not present; when death is present, we do not exist. Conclusion: death is nothing to us. "Seeing that" marks the reasons. Either reason alone leaves a gap, so they share one arrow. Compare Socrates: the same conclusion from different premises. (6) Nothing. Applause measures persuasion.
+Answers. (1) Not an argument: it is a single "if" claim, with no reason offered for it. (2) The college should keep the library open late; "since" marks the premises. (3) 1. The library is the only free place to study after 6 pm. 2. Half the college's students have nowhere quiet to study at home. So, the college should keep the library open late. (4) Separate arrows is the better answer: each is some reason to open late with the other covered, though they are stronger together. If you argued that they need each other, say why; the cover test sometimes takes judgement. (5) The first. If both premises were true the conclusion would follow, but the first premise is false.
 
-Note: Five minutes at the end of class, or leave entirely for the reading. The answers are in the students' reading text, so in class ask for the reasoning.
-
----
-
-## Before next time
-
-- **Practice:** try one of the ungraded lessons on the course site to get used to the mapping tool.
-- **Next lecture:** arguments vs. explanations. "The glass broke because it fell" uses the word *because*. Why isn't it an argument?
-
-Q: One thing from today that is still unclear, or that you'd argue with.
-
-Reading:
-The practice lessons let you try this with instant feedback. The graded activity for this unit comes after the next lecture. Next lecture takes up the loose end from the slide on signal words: sentences that use "because" without arguing for anything.
-
-Note: The last question is the exit ticket in class and the final annotation prompt online.
+Note: Five minutes at the end of class, or leave for the reading. One question per outcome, in order.
