@@ -114,9 +114,14 @@ Rules:
 - **Works on a phone.** Students pick claims by tapping a sentence, not by
   dragging a highlight, unless choosing where a claim starts and stops is the
   skill being taught.
-- Mapping steps earn full credit once right. Questions lose a fifth of their
-  credit per wrong try. Every hint points back at the text and never gives the
-  answer.
+- **Grading is generous by default**, so students experiment. Nothing on a map
+  costs credit: maps, picking the conclusion and coached steps earn full credit
+  once right. A question's first wrong try is free, later ones cost a tenth, and
+  a question never earns less than 60%. A student stuck on a map gets a stronger
+  hint after three wrong checks, and after six can choose to see the model map
+  and move on for half credit on that step. A `strict` setting keeps the old
+  rules for later units. Ordinary hints still point back at the text and never
+  give the answer.
 - Passages on current issues are written for the course (see the pool's
   course-written entries); real quotations must be real and checked.
 
