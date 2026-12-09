@@ -402,10 +402,10 @@ entries:
     work: "Cubby, Inc. v. CompuServe Inc., 776 F. Supp. 135 (S.D.N.Y.)"
     year: 1991
     where: "Quoted in the Wikipedia article 'Cubby, Inc. v. CompuServe Inc.' (en.wikipedia.org/wiki/Cubby,_Inc._v._CompuServe_Inc.); full text in the Federal Supplement (not opened)"
-    quote: "no more editorial control over such a publication than does a public library, book store, or newsstand"
+    quote: "no more editorial control over such a publication than does a public library, book store, or news stand"
     paraphrase: false
     checked: summary
-    checked_against: "Found in the Wikipedia article (https://en.wikipedia.org/w/index.php?title=Cubby,_Inc._v._CompuServe_Inc.&action=raw: 'no more editorial control over such a publication [as Rumorville] than does a public library, book store, or news stand'), so still summary: the opinion itself was not opened. Wikipedia spells 'news stand' as two words; the quotation here has 'newsstand', so check the opinion before a slide."
+    checked_against: "Found in the Wikipedia article (https://en.wikipedia.org/w/index.php?title=Cubby,_Inc._v._CompuServe_Inc.&action=raw: 'no more editorial control over such a publication [as Rumorville] than does a public library, book store, or news stand'), so still summary: the opinion itself was not opened. Wikipedia spells 'news stand' as two words; the quotation now follows Wikipedia's spelling; check the opinion before a slide."
     context: "An early online service (CompuServe) was sued for libel over something a user posted. The judge compared it to a library or newsstand, which are not liable for what they carry, rather than a newspaper, which is. The choice of comparison decided the case."
     standard_form:
       - "P1: A library, book store or newsstand is not liable for a defamatory statement in a publication it carries, because it does not review what it sells."
@@ -450,7 +450,7 @@ entries:
     author: "Aaron Mackey (Electronic Frontier Foundation), speaking on NPR; also ITIF commentary and Rosa Li (UNC psychologist, in Slate), reported"
     work: "Replies to the Surgeon General's June 2024 call for social media warning labels"
     year: 2024
-    where: "NPR, Morning Edition / All Things Considered, 20 June 2024 (text.npr.org/nx-s1-5010804, Mackey interview); ITIF and Slate pieces not opened"
+    where: "NPR, All Things Considered, 20 June 2024 (text.npr.org/nx-s1-5010804, Mackey interview); ITIF and Slate pieces not opened"
     quote: "the state of science and our understanding of social media's impact on children is far more nuanced and complex than what the surgeon general paints."
     paraphrase: false
     checked: page
@@ -584,3 +584,152 @@ entries:
     why: "A vivid refutation by parallel case that depends on a disputed relevant similarity (does life adapt to its world, as a puddle does, or is the world's fit for life a separate fact?); worth presenting as contested."
     use: lecture example
     difficulty: 2
+
+  # ---------------- POPULAR ----------------
+  - id: "u08-shrek-onions"
+    pattern: analogy as illustration only
+    field: fiction
+    domain: self and relationships
+    era: recent
+    author: "Shrek (screenwriters Ted Elliott, Terry Rossio, Joe Stillman, Roger S. H. Schulman); Shrek and Donkey"
+    work: "Shrek (film, DreamWorks)"
+    year: 2001
+    where: "Wikiquote, Shrek (dialogue after leaving Duloc)"
+    quote: "Ogres are like onions."
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikiquote.org/w/index.php?title=Shrek&action=raw (the scene with Donkey in the sunflower fields: Donkey guesses 'They stink?' and 'Or they make you cry?'; Shrek answers 'No! Layers!')"
+    context: "Donkey asks why the ogre Shrek does not behave like the terrifying monster everyone expects. Shrek says ogres are like onions. Donkey tries the likeness on the wrong features (smell, tears, going brown in the sun) until Shrek spells out the one he means: layers."
+    standard_form:
+      - "P1: Onions have layers (there is more under the surface than you first see)."
+      - "P2 (unstated): Ogres are like onions in that respect and that is the respect that matters here."
+      - "C: There is more to ogres than people assume (they are not simply monsters)."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "Instructively messy: the whole analogy depends on which feature is picked as relevant, and Donkey shows the comparison can be run on other features that lead nowhere (and then on cake). Good for showing that a speaker must name the feature, and that a comparison is an illustration, not evidence, until it does."
+    use: exercise
+    difficulty: 1
+
+  - id: "u08-simpsons-tiger-rock"
+    pattern: refutation by parallel case
+    field: fiction
+    domain: satire, science
+    era: recent
+    author: "The Simpsons (episode written by David Richardson); Lisa Simpson to Homer"
+    work: "The Simpsons, season 7, episode 23, 'Much Apu About Nothing' (the Bear Patrol)"
+    year: 1996
+    where: "Wikipedia, 'Much Apu About Nothing' (plot and cultural references)"
+    quote: null
+    paraphrase: true
+    checked: page
+    checked_against: "https://en.wikipedia.org/w/index.php?title=Much_Apu_About_Nothing&action=raw: after the town creates a Bear Patrol and bear sightings drop to zero, Homer concludes it works; Lisa 'attempts to demonstrate Homer's logical fallacy by the example of a tiger-repellent rock'. The exact lines were not checked; the article names Harvard Business Review's description of the scene."
+    context: "After a bear wanders into Springfield, the town sets up a Bear Patrol, and no more bears are seen. Homer says this proves the patrol works. His daughter Lisa holds up an ordinary rock and says, roughly, that it keeps away tigers, and points out there are no tigers around."
+    standard_form:
+      - "P1 (Homer): Since the Bear Patrol began, no bears have been seen, so the Bear Patrol works."
+      - "P2 (Lisa): By that same reasoning, since I got this rock, no tigers have been seen, so the rock keeps away tigers."
+      - "P3: The rock claim is plainly absurd, and Homer's reasoning has the same form."
+      - "C: Homer's reasoning does not show that the Bear Patrol works."
+    reconstructed: false
+    map: "P2 + P3 -> C"
+    why: "A good argument (made by a child to a fool). Lisa builds a parallel case with the same structure and an obviously silly conclusion. The students' task is to check that the cases really are parallel, which is what makes the refutation fair."
+    use: lecture example
+    difficulty: 1
+
+  - id: "u08-moneyball-jeans"
+    pattern: disanalogy objection
+    field: popular
+    domain: sport and business
+    era: recent
+    author: "Moneyball (screenwriters Steven Zaillian and Aaron Sorkin); Billy Beane to his scouts"
+    work: "Moneyball (film)"
+    year: 2011
+    where: "Wikiquote, Moneyball (film), Billy Beane section (addressing his baseball scouts)"
+    quote: "you guys just sit around talking the same old 'good body' nonsense like we're selling jeans. Like we're looking for Fabio."
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikiquote.org/w/index.php?title=Moneyball_(film)&action=raw (first quotation under 'Billy Beane'; double quotation marks inside the line are changed to single)"
+    context: "The general manager of a low-budget baseball team tells his scouts that picking players by how they look is the wrong method. His job is to win games with little money, so he wants to choose players by what they actually contribute."
+    standard_form:
+      - "P1: Choosing a model to sell jeans is rightly done by looks."
+      - "P2: The scouts choose players by looks ('good body')."
+      - "P3 (unstated): Selling jeans and winning baseball games are different jobs: appearance matters for the first and not for the second."
+      - "C: Choosing players by looks is the wrong method for a team trying to win games."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "A compact disanalogy objection delivered as a joke. It names the feature that makes the source case work (looks sell jeans) and says the target case lacks it. Worth discussing: it is a good start, but the film's real argument for the replacement method is made with statistics, not with this comparison."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u08-holmes-drop-of-water"
+    pattern: argument from analogy
+    field: fiction
+    domain: crime and detection
+    era: past
+    author: "Arthur Conan Doyle (the magazine article that Sherlock Holmes wrote, read aloud by Dr. Watson)"
+    work: "A Study in Scarlet, ch. 2 ('The Science of Deduction')"
+    year: 1887
+    where: "Project Gutenberg ebook 244"
+    quote: "From a drop of water, a logician could infer the possibility of an Atlantic or a Niagara without having seen or heard of one or the other. So all life is a great chain, the nature of which is known whenever we are shown a single link of it."
+    paraphrase: false
+    checked: page
+    checked_against: "https://www.gutenberg.org/cache/epub/244/pg244.txt (downloaded; paragraph beginning 'From a drop of water'; lines are rejoined across line breaks, curly quotes omitted)"
+    context: "Dr. Watson, newly sharing rooms with Holmes, reads an article called 'The Book of Life' that claims a trained observer can read a stranger's job and history at a glance. Watson thinks it rubbish; the article is in fact Holmes's own."
+    standard_form:
+      - "P1: A single drop of water has the same nature as the ocean or a great waterfall."
+      - "P2: A chain is known from one link."
+      - "P3 (unstated): Human lives and everyday traces are like a chain or a drop of water: a small sample is enough to tell what the whole is."
+      - "C: A skilled observer can deduce a person's history from small details."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "A weak analogy to criticise. The two comparisons are picked for how well they fit the conclusion, and the key step P3 is not defended: a drop of water is uniform, but one boot does not tell you a person's whole life. Watson's reaction ('far-fetched and exaggerated') is the right instinct."
+    use: exercise
+    difficulty: 2
+
+  - id: "u08-yoda-size"
+    pattern: disanalogy objection
+    field: fiction
+    domain: mentoring and training
+    era: past
+    author: "The Empire Strikes Back (screenplay by Leigh Brackett and Lawrence Kasdan); Luke Skywalker and Yoda"
+    work: "Star Wars: Episode V, The Empire Strikes Back (Dagobah swamp, X-wing scene)"
+    year: 1980
+    where: "Wikiquote, The Empire Strikes Back"
+    quote: "Master, moving stones around is one thing, but this is... totally different! … No! No different! Only different in your mind."
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikiquote.org/w/index.php?title=The_Empire_Strikes_Back&action=raw (Dagobah scene; the cut joins Luke's line and Yoda's reply, with 'Yoda: ' and 'Luke: ' labels dropped). A second exchange in the scene, 'I can't. It's too big.' / 'Size matters not.', is on the same page."
+    context: "Luke has been learning to use the Force by lifting small stones. His spacecraft is stuck in the swamp, and Yoda, his teacher, tells him to lift it out. Luke says that lifting a ship is not the same as lifting a stone."
+    standard_form:
+      - "P1 (Luke): Lifting stones is one thing, lifting a ship is totally different (so success with the first does not show I can do the second)."
+      - "P2 (Yoda): The difference you see, size, is only in your mind; the thing that does the lifting is the same in both cases."
+      - "C (Yoda): What you can do with the stone, you can do with the ship."
+    reconstructed: true
+    map: "P2 -> C; P1 -x C"
+    why: "A clean dispute over a relevant difference. Luke names a difference (size); Yoda says it is not relevant to what makes the lifting work. Students can ask who has the better case, and notice that the film settles it by the result (Yoda lifts the ship), not by the argument."
+    use: activity
+    difficulty: 2
+
+  - id: "u08-python-witch-logic"
+    pattern: argument from analogy
+    field: fiction
+    domain: law and superstition
+    era: past
+    author: "Monty Python (Graham Chapman, John Cleese, Terry Gilliam, Eric Idle, Terry Jones, Michael Palin)"
+    work: "Monty Python and the Holy Grail (the 'witch logic' scene)"
+    year: 1975
+    where: "Wikipedia, 'Duck test' (describes the scene); Wikiquote's page for the film omits the exchange"
+    quote: null
+    paraphrase: true
+    checked: page
+    checked_against: "https://en.wikipedia.org/w/index.php?title=Duck_test&action=raw: 'a mob of villagers reason that because witches burn, they must be made of wood, which floats in water, and since ducks also float in water'. Wikipedia's film article confirms an 'impromptu witch trial'. The exact lines were not checked."
+    context: "A village mob has brought a woman to Sir Bedevere, a knight, claiming she is a witch, and wants her burned. Bedevere leads them through a chain of questions: witches burn, wood burns, wood floats, a duck floats, so a witch weighs the same as a duck, and they test it on the scales."
+    standard_form:
+      - "P1: Witches burn, and wood burns, so witches are made of wood."
+      - "P2: Wood floats, and a duck floats, so something that weighs the same as a duck is made of wood."
+      - "P3: So anything that weighs the same as a duck is a witch."
+      - "C: The woman, if she weighs the same as a duck, is a witch."
+    reconstructed: true
+    map: "P1 + P2 -> P3; P3 -> C"
+    why: "A counterfeit, on purpose: each step treats one shared feature (burns, floats) as proof of being the same kind of thing, and the chain slides from 'shares a property' to 'is the same'. Students can name the feature and ask whether it is relevant to being a witch. Satire on how much weight a single likeness can bear."
+    use: counterfeit
+    difficulty: 1

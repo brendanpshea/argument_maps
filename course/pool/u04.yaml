@@ -1,5 +1,5 @@
 # Unit 4 pool: guarantee and likelihood. Quotation marks inside quotations are normalised to single quotes.
-# `checked` is the LOWEST level among the quotes in the entry. 21 entries (brief asks 25; see report).
+# `checked` is the LOWEST level among the quotes in the entry. 22 real-world entries (brief asks 25; see report) plus 6 popular entries at the end.
 unit: 4
 entries:
 
@@ -178,7 +178,7 @@ entries:
     quote: null
     paraphrase: true
     checked: summary
-    checked_against: "Web search results reported: Fermat checked the first five cases (n = 0 to 4), all prime, and conjectured all were; Euler showed in 1732 that 641 divides the n = 5 case, 4,294,967,297 = 641 x 6,700,417. No page opened."
+    checked_against: "Wikipedia 'Fermat number' (https://en.wikipedia.org/w/index.php?title=Fermat_number&action=raw, downloaded): says Fermat conjectured all Fermat numbers are prime, the first five (F0 to F4) are prime, and Euler refuted the conjecture in 1732 by dividing by 641; its table gives F5 = 641 x 6,700,417, and the product was checked by hand-calculation (= 4,294,967,297). Wikipedia article only, so stays summary."
     context: "Fermat noticed that the first five numbers in a certain list (3, 5, 17, 257, 65537) are prime and guessed all would be. A century later Euler found that the next one is divisible by 641."
     standard_form:
       - "P1: The first five numbers of the form 2^(2^n)+1 are prime."
@@ -266,8 +266,8 @@ entries:
     where: "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0020124 (abstract); also PMC1182327"
     quote: "for most study designs and settings, it is more likely for a research claim to be false than true."
     paraphrase: false
-    checked: summary
-    checked_against: "Web search result summarising the abstract's 'Summary' (including the words 'increasing concern that most current published research findings are false'); the article itself could not be opened from the course environment."
+    checked: page
+    checked_against: "PMC1182327 (https://pmc.ncbi.nlm.nih.gov/articles/PMC1182327/, downloaded), Abstract, 'Results': 'Simulations show that for most study designs and settings, it is more likely for a research claim to be false than true.' The quotation is the second half of that sentence, matched exactly."
     context: "Ioannidis, a Stanford medical researcher, argues that a single published study showing a 'significant' result is often wrong, because of small samples, bias, and many teams testing the same question. This is relevant to headlines saying 'a study shows'."
     standard_form:
       - "P1: A new study found a statistically significant effect."
@@ -275,7 +275,7 @@ entries:
       - "C: The finding is more likely to be false than true, unless it has been replicated."
     reconstructed: true
     map: "P1 + P2 -> C"
-    why: "Frames 'every study shows' in terms of strength: one study gives weak inductive support, many independent studies give stronger support; verify the sentence on the PLOS page before use."
+    why: "Frames 'every study shows' in terms of strength: one study gives weak inductive support, many independent studies give stronger support. Note the claim rests on simulations with stated assumptions, not on a count of failed replications."
     use: your turn
     difficulty: 3
 
@@ -287,10 +287,10 @@ entries:
     work: "Physical interventions to interrupt or reduce the spread of respiratory viruses, Cochrane Database of Systematic Reviews (2023); Cochrane statement, March 2023"
     year: 2023
     where: "https://www.cochrane.org/CD006207; https://www.cochrane.org/news/statement-physical-interventions-interrupt-or-reduce-spread-respiratory-viruses-review"
-    quote: "The pooled results of randomised controlled trials did not show a clear reduction in respiratory viral infection with the use of medical/surgical masks."
+    quote: "The pooled results of RCTs did not show a clear reduction in respiratory viral infection with the use of medical/surgical masks."
     paraphrase: false
-    checked: summary
-    checked_against: "Web search result quoted this sentence as the review's finding and reported the editor's reply that the review 'is not able to address the question of whether mask-wearing itself reduces people's risk'. No page opened."
+    checked: page
+    checked_against: "PMC9885521 (https://pmc.ncbi.nlm.nih.gov/articles/PMC9885521/, downloaded; Cochrane Database Syst Rev, published 30 Jan 2023, CD006207.pub6), Plain-language/Authors' conclusions text; wording corrected from 'randomised controlled trials' to 'RCTs' to match. The same text confirms P2 (adherence low in many studies; risk of bias mostly high or unclear). NOT verified: the editor's March 2023 reply (cochrane.org could not be opened; known only from web-search summaries), so quote it only after checking that page."
     context: "A review of trials on masks and similar measures was widely quoted as showing 'masks don't work'. The editor of the publishing organisation replied that the review found the evidence inconclusive, not that masks do nothing."
     standard_form:
       - "P1: The pooled randomised trials did not show a clear reduction in infection with masks."
@@ -313,7 +313,7 @@ entries:
     quote: null
     paraphrase: true
     checked: summary
-    checked_against: "Web search reported: processed meat placed in Group 1 'carcinogenic to humans' on 'sufficient evidence' for colorectal cancer; red meat in Group 2A 'probably carcinogenic'; the IARC Q&A says each 50 g portion of processed meat eaten daily raises colorectal cancer risk by about 18%; Harvard Nutrition Source stresses the classification gives strength of evidence, not size of risk. No page opened."
+    checked_against: "Web search reported: processed meat placed in Group 1 'carcinogenic to humans' on 'sufficient evidence' for colorectal cancer; red meat in Group 2A 'probably carcinogenic'; the IARC Q&A says each 50 g portion of processed meat eaten daily raises colorectal cancer risk by about 18%; Harvard Nutrition Source stresses the classification gives strength of evidence, not size of risk. Not verified on an IARC page (iarc.who.int could not be opened). Wikipedia 'Processed meat' (https://en.wikipedia.org/w/index.php?title=Processed_meat&action=raw) confirms only that IARC classifies processed meat Group 1 on sufficient evidence for colorectal cancer; its 18% figure comes from a later meta-analysis, not IARC, so do not attribute that figure to IARC without the IARC Q&A."
     context: "A WHO agency said processed meat belongs in the same cancer-evidence category as tobacco smoking. Headlines suggested the two are equally dangerous; the agency said the category describes how sure scientists are, not how big the risk is."
     standard_form:
       - "P1: Many studies find a link between eating processed meat and colorectal cancer, and there is a plausible mechanism."
