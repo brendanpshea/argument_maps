@@ -103,9 +103,67 @@ evaluation step). Evaluation steps include their badges. Because the diagram
 comes from the lesson file, the slide and the practice exercise can't drift
 apart.
 
+## Flow charts
+
+Use a `flow` block for ordinary flowcharts and relationship diagrams:
+decision procedures, rival explanations pointing at one fact, cause chains,
+evidence fanning into a hypothesis. Use `argmap` when the diagram is an
+argument or an explanation that students will map themselves in the practice
+lessons (claims, supports, objections, explains); use `flow` for anything else.
+
+````markdown
+```flow dir=right
+fact: More mothers die in the First Clinic      [fact]
+air: Bad air over the city                      [out]
+crowd: Overcrowding                             [out]
+hands: Something carried on students' hands     [key] @2
+air -> fact : would explain
+crowd --> fact : would explain
+hands -> fact : explains @2
+group Rivals: air crowd hands
+```
+````
+
+| Line | Meaning |
+|---|---|
+| `id: text` | A node. IDs are `[A-Za-z][\w-]*`; `row` and `group` are reserved. |
+| `id: text [style]` | A node with a style (below). `[style]` and `@n` can end the line in either order. |
+| `a -> b` | An arrow. An edge to an ID with no node line is an error, so typos are caught. |
+| `a --> b` | A dashed arrow. |
+| `a -- b` | A plain line, no arrowhead. |
+| `a -x b` | Blocked: an arrow broken by a small circled ✗. |
+| `a -> b : label` | Any edge can end with `: label` (small text on a white pill at the middle of the edge). |
+| `a -> b -> c` | A chain: the same as `a -> b` and `b -> c`. A label or `@n` at the end applies to every edge. |
+| `a, b, c -> d` | A fan: three separate arrows. Also `a -> b, c`. |
+| `… @2` | Appears on the 2nd click (nodes and edges), as in `argmap`. An edge appears no earlier than both its nodes; a group box appears with its earliest member. |
+| `row: a b c` | Put these nodes on the same rank (side by side when `dir=down`, stacked when `dir=right`). |
+| `group Title: a b c` | Draw a light rounded box titled "Title" around these nodes. A node can be in one group. Members should be neighbours in the layout, or the box will cover whatever sits between them. |
+| `# …` or `// …` | A comment, on a line of its own. (A `#` later in a line is just text.) |
+
+**Options** on the fence line: `dir=down` (default), `right`, `up` or `left`
+set the direction the chart flows. Unknown options and values are errors.
+
+**Styles** (nothing depends on colour alone):
+
+| Style | Look |
+|---|---|
+| (none) | White box, grey border, rounded corners. |
+| `fact` | Heavy dark border, very light fill. |
+| `key` | The highlighted one: purple border, tinted fill, bold text. |
+| `out` | Ruled out: grey dashed border, grey text, and a circled ✗ on the corner. |
+| `question` | A decision: a hexagon with pointed left and right ends, amber border. |
+| `plain` | Text only, no box. |
+
+New styles are one entry in `FLOW_STYLES` in `src/diagram/flow.ts`.
+
+Flow charts are numbered together with `argmap` diagrams (in order of
+appearance), exported to PNG by `npm run build`, sized to the slide, revealed
+click by click, and read out to screen readers from a text description, all
+like `argmap` diagrams. The build fails on any error in a `flow` block.
+
 ## PNG images
 
-`npm run build` renders every diagram to `diagrams/<deck>/<n>.png` (and
+`npm run build` renders every `argmap` or `flow` diagram to `diagrams/<deck>/<n>.png` (and
 `.svg`) on the site, numbered in the order they appear in the deck. Images
 show the finished diagram (everything from every click). On a
 slide, hover over a diagram for a **PNG** download link, to paste into

@@ -14,7 +14,7 @@ import { CHALLENGED_COLOR, CHALLENGED_FILL, claimStatuses, STATUS_LABEL, type Cl
 import type { Diagram, DiagramLink } from './model';
 
 /** Colours match the interactive map. Failed inferences (invalid or weak) are drawn in neutral grey. */
-const COLOR = { support: '#2f7d32', objection: '#c62828', explanation: '#5b3fa8', failed: FAILED_COLOR } as const;
+export const COLOR = { support: '#2f7d32', objection: '#c62828', explanation: '#5b3fa8', failed: FAILED_COLOR } as const;
 const PILL_FILL = { support: '#e8f3e8', objection: '#fbe9e9', explanation: '#efeafa', failed: FAILED_FILL } as const;
 
 const failed = (l: DiagramLink) => isFailed(l.evaluation);
@@ -25,7 +25,7 @@ const pillText = (d: Diagram, l: DiagramLink) => (verdictLabel(l.evaluation) ?? 
 const badgeFor = (l: DiagramLink) => typeBadge(l.evaluation);
 
 /** The point halfway along a path through dagre's edge points (matching pathThrough's curve). */
-function midpoint(points: { x: number; y: number }[]): { x: number; y: number } {
+export function midpoint(points: { x: number; y: number }[]): { x: number; y: number } {
   if (points.length === 3) {
     const [a, b, c] = points;
     return { x: 0.25 * a.x + 0.5 * b.x + 0.25 * c.x, y: 0.25 * a.y + 0.5 * b.y + 0.25 * c.y };
@@ -33,20 +33,20 @@ function midpoint(points: { x: number; y: number }[]): { x: number; y: number } 
   const i = Math.floor((points.length - 1) / 2);
   return { x: (points[i].x + points[i + 1].x) / 2, y: (points[i].y + points[i + 1].y) / 2 };
 }
-const FONT = "system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', 'Liberation Sans', sans-serif";
+export const FONT = "system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', 'Liberation Sans', sans-serif";
 
 /** Claim box widths to try; the one that shows the diagram largest on a slide wins. */
-const CLAIM_WIDTHS = [250, 320, 400];
-const PAD = 12;
-const FONT_SIZE = 15;
-const LINE = 20;
+export const CLAIM_WIDTHS = [250, 320, 400];
+export const PAD = 12;
+export const FONT_SIZE = 15;
+export const LINE = 20;
 const TAG_LINE = 16;
 /** Characters per line for wrapping (no DOM to measure text in Node); conservative for wide fonts. */
 const CHARS_PER_LINE = 25;
 /** Characters per line for a claim box of the given width (25 at the narrowest). */
-const charsFor = (width: number) => Math.floor((CHARS_PER_LINE * (width - 2 * PAD)) / (250 - 2 * PAD));
+export const charsFor = (width: number) => Math.floor((CHARS_PER_LINE * (width - 2 * PAD)) / (250 - 2 * PAD));
 /** The area a diagram gets on a slide (1280×800, less the title and margins). */
-const SLIDE_AREA = { width: 1180, height: 560 };
+export const SLIDE_AREA = { width: 1180, height: 560 };
 
 // Layout node ids: claims and link labels get different prefixes, so a claim id can never
 // collide with a link's (or with an Object.prototype name, which breaks dagre).
@@ -54,12 +54,12 @@ const C = (id: string) => `c:${id}`;
 const L = (i: number) => `l:${i}`;
 
 // Also drops control characters that XML doesn't allow.
-const esc = (s: string) =>
+export const esc = (s: string) =>
   s
     .replace(/[\x00-\x08\x0B\x0C\x0E-\x1F\uFFFE\uFFFF]/g, '')
     .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
-function wrap(text: string, max = CHARS_PER_LINE): string[] {
+export function wrap(text: string, max = CHARS_PER_LINE): string[] {
   const lines: string[] = [];
   let line = '';
   // Words longer than a line (e.g. URLs) are broken into line-sized pieces.
@@ -87,7 +87,7 @@ const linkLabel = (d: Diagram, l: DiagramLink) => {
  * Wraps an element in a reveal.js fragment if it appears after the first step. `@n` becomes
  * data-fragment-index n, so text marked with the same index appears on the same click.
  */
-const fragment = (step: number, body: string) =>
+export const fragment = (step: number, body: string) =>
   step > 1 ? `<g class="fragment" data-fragment-index="${step}">${body}</g>` : `<g>${body}</g>`;
 
 /** Shown from step `from` until step `until` (exclusive), when it fades out. */
@@ -116,7 +116,7 @@ function statusSpans(d: Diagram, animate: boolean): Map<string, [number, number 
 }
 
 /** A smooth path through dagre's edge points. */
-function pathThrough(points: { x: number; y: number }[]): string {
+export function pathThrough(points: { x: number; y: number }[]): string {
   if (points.length < 3) return `M${points.map((p) => `${p.x},${p.y}`).join(' L')}`;
   let d = `M${points[0].x},${points[0].y}`;
   for (let i = 1; i < points.length - 1; i++) {

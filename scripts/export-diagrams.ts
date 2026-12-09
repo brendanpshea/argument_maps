@@ -1,5 +1,5 @@
 /**
- * Renders every ```argmap diagram in decks/*.md to PNG (and SVG) under
+ * Renders every ```argmap and ```flow diagram in decks/*.md to PNG (and SVG) under
  * dist/diagrams/<deck>/<n>.png, for pasting into other slides, handouts, or an LMS.
  * Fails if any diagram has errors, so a broken diagram never deploys.
  *
@@ -8,8 +8,7 @@
 import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { Resvg } from '@resvg/resvg-js';
-import { buildDeck } from '../src/diagram/deck';
-import { renderDiagramSvg } from '../src/diagram/svg';
+import { buildDeck, renderDeckDiagram } from '../src/diagram/deck';
 import { compileLesson } from '../src/lesson/compile';
 import type { Lesson } from '../src/model/types';
 
@@ -36,7 +35,7 @@ for (const file of readdirSync(join(root, 'decks')).filter((f) => f.endsWith('.m
       continue;
     }
     // Fragments are for live reveals; the exported image shows the finished diagram.
-    const svg = renderDiagramSvg(d.diagram!, { animate: false });
+    const svg = renderDeckDiagram(d, { animate: false })!;
     const png = new Resvg(svg, {
       fitTo: { mode: 'zoom', value: 2 },
       background: '#ffffff',

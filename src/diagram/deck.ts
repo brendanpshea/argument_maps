@@ -2,15 +2,27 @@ import type { Lesson } from '../model/types';
 import { diagramFromLesson } from './fromLesson';
 import type { Diagram } from './model';
 import { parseArgmap } from './parse';
+import { describeFlow, parseFlow, renderFlowSvg, type FlowChart } from './flow';
 import { describe, renderDiagramSvg } from './svg';
 
-/** One ```argmap block in a deck, numbered from 1 in the order it appears. */
+/** One ```argmap or ```flow block in a deck, numbered from 1 in the order they appear (one sequence for both). */
 export interface DeckDiagram {
   index: number;
+  type: 'argmap' | 'flow';
   /** The rendered SVG, or undefined if the block has errors. */
   svg?: string;
+  /** The parsed argmap (type 'argmap'). */
   diagram?: Diagram;
+  /** The parsed flow chart (type 'flow'). */
+  chart?: FlowChart;
   errors: string[];
+}
+
+/** Renders a deck diagram of either kind; undefined if it has errors. `animate: false` is for PNG export. */
+export function renderDeckDiagram(d: DeckDiagram, { animate = true }: { animate?: boolean } = {}): string | undefined {
+  if (d.errors.length) return undefined;
+  if (d.type === 'flow') return d.chart ? renderFlowSvg(d.chart, { animate }) : undefined;
+  return d.diagram ? renderDiagramSvg(d.diagram, { animate }) : undefined;
 }
 
 export interface Deck {
@@ -36,7 +48,7 @@ export interface DeckImage {
   source: string;
 }
 
-const FENCE = /^```argmap[ \t]*([^\n]*)\n([\s\S]*?)^```[ \t]*$/gm;
+const FENCE = /^```(argmap|flow)(?![\w-])[ \t]*([^\n]*)\n([\s\S]*?)^```[ \t]*$/gm;
 
 const esc = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 
@@ -65,11 +77,13 @@ export function buildDeck(
   pngPath?: (index: number) => string,
 ): Deck {
   const diagrams: DeckDiagram[] = [];
-  const withDiagrams = source.replace(FENCE, (_, info: string, body: string) => {
+  const withDiagrams = source.replace(FENCE, (_, type: 'argmap' | 'flow', info: string, body: string) => {
     const index = diagrams.length + 1;
     const options = parseOptions(info);
-    let result: { diagram?: Diagram; errors: string[] };
-    if (options.lesson) {
+    let result: { diagram?: Diagram; chart?: FlowChart; errors: string[] };
+    if (type === 'flow') {
+      result = parseFlow(body, options);
+    } else if (options.lesson) {
       const lesson = findLesson(options.lesson);
       if (!lesson) result = { errors: [`no lesson with id "${options.lesson}"`] };
       else {
@@ -79,8 +93,9 @@ export function buildDeck(
     } else {
       result = parseArgmap(body, { kind: options.kind });
     }
-    const svg = result.diagram && !result.errors.length ? renderDiagramSvg(result.diagram) : undefined;
-    diagrams.push({ index, svg, diagram: result.diagram, errors: result.errors });
+    const entry: DeckDiagram = { index, type, diagram: result.diagram, chart: result.chart, errors: result.errors };
+    const svg = result.diagram || result.chart ? renderDeckDiagram(entry) : undefined;
+    diagrams.push({ ...entry, svg });
     if (!svg) {
       const list = result.errors.map((e) => `<li>${e.replace(/</g, '&lt;')}</li>`).join('');
       return `\n<div class="argmap-error"><strong>Diagram ${index} has errors:</strong><ul>${list}</ul></div>\n`;
@@ -91,9 +106,9 @@ export function buildDeck(
       : '';
     // Screen readers get the description once, as text; the drawing itself is hidden from them
     // (otherwise its labels are read out as a jumble, and the description twice).
-    const description = describe(result.diagram!).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+    const description = (result.chart ? describeFlow(result.chart) : describe(result.diagram!)).replace(/&/g, '&amp;').replace(/</g, '&lt;');
     const hidden = svg.replace(/ role="img" aria-label="[^"]*"/, ' aria-hidden="true"');
-    return `\n<figure class="argmap">${hidden}<figcaption class="visually-hidden">Diagram: ${description}</figcaption>${download}</figure>\n`;
+    return `\n<figure class="argmap${type === 'flow' ? ' flow' : ''}">${hidden}<figcaption class="visually-hidden">Diagram: ${description}</figcaption>${download}</figure>\n`;
   });
   // From the Markdown after the diagrams are replaced, so a `# comment` in a diagram isn't the title.
   const title = withDiagrams.match(/^#[ \t]+(.+)$/m)?.[1].trim() ?? id;
