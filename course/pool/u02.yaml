@@ -978,3 +978,168 @@ entries:
     be fooled) is a good closer.
   use: lecture example
   difficulty: 2
+# ---------------- POPULAR ----------------
+- id: u02-house-pilot-tapeworm
+  pattern: chain
+  field: popular
+  domain: medicine
+  era: recent
+  author: David Shore (creator and writer)
+  work: House (TV series), season 1, episode 1, "Pilot"; the speaker is Dr. Gregory House
+  year: 2004
+  where: Wikipedia, "Pilot (House)", Plot section
+  quote: null
+  paraphrase: true
+  checked: page
+  checked_against: Wikipedia, "Pilot (House)" (https://en.wikipedia.org/wiki/Pilot_(House)), Plot section. It says House
+    concludes Adler has neurocysticercosis from undercooked pork after his team finds an opened package
+    of ham in her kitchen, and that an X-ray of her thigh then shows other tapeworms. The episode was
+    not watched; the standard form is my wording of that summary.
+  context: A kindergarten teacher has seizures and trouble speaking. The first guess of her doctor, House,
+    (an inflammation of the brain, treated with steroids) fails when she gets worse, so he sends his
+    team to search her home for clues.
+  standard_form:
+  - 'P1: The patient has seizures and speech problems that steroids helped for a time and then did not.'
+  - 'P2: There was an opened package of ham in her kitchen, so she eats pork.'
+  - 'P3 (unstated): Undercooked pork can carry tapeworm larvae, which can form cysts in the brain and
+    cause these symptoms.'
+  - 'IC: She probably has a tapeworm infection of the brain.'
+  - 'P4 (unstated): If she has tapeworm cysts in the brain, she probably has some in other tissue where
+    an X-ray can show them.'
+  - 'P5: An X-ray of her thigh shows tapeworm cysts.'
+  - 'C: She has the tapeworm infection and it can be treated.'
+  reconstructed: true
+  map: P1 + P2 + P3 -> IC; IC + P4 + P5 -> C
+  why: A fair argument worth imitating, because the doctor turns a guess (IC) into a testable prediction
+    (P4) and then tests it; students can find the unstated medical premises and see why the patient would
+    not accept the conclusion without P5.
+  use: lecture example
+  difficulty: 2
+- id: u02-moneyball-buy-runs
+  pattern: chain
+  field: popular
+  domain: business
+  era: recent
+  author: Steven Zaillian and Aaron Sorkin (screenplay); the speaker is Peter Brand
+  work: Moneyball (film, directed by Bennett Miller)
+  year: 2011
+  where: Wikiquote, Moneyball (film), section "Peter Brand"
+  quote: Your goal shouldn't be to buy players, your goal should be to buy wins. And in order to buy wins,
+    you need to buy runs.
+  paraphrase: false
+  checked: page
+  checked_against: Wikiquote, Moneyball (film) (https://en.wikiquote.org/w/index.php?title=Moneyball_(film)),
+    section "Peter Brand", the speech beginning "There is an epidemic failure within the game"; the two
+    sentences are consecutive. The film was not watched.
+  context: The general manager of a poor baseball team (the Oakland A's) has lost his best players and cannot
+    afford replacements. A young analyst named Brand tells him how he thinks teams should spend money
+    and which players to buy instead.
+  standard_form:
+  - 'P1: A team''s goal should be to win games, not to own good-looking players.'
+  - 'P2: To win games you need to score runs.'
+  - 'IC: A team should spend its money on whatever buys runs.'
+  - 'P3 (unstated; Brand argues it elsewhere in the film): Players who reach base often produce runs
+    cheaply, even if they do not look like stars.'
+  - 'C (unstated in this passage): A poor team should buy players who reach base often, and not the
+    stars the rich teams pay for.'
+  reconstructed: true
+  map: P1 + P2 -> IC; IC + P3 -> C
+  why: A clear chain in which each step turns a goal into a means, and which students can extend by
+    finding the missing premise (P3), which is a factual claim that can be tested and was; a good
+    argument with a strong chain, though its weak point is whether runs are the only thing that wins.
+  use: lecture example
+  difficulty: 2
+- id: u02-simpsons-bear-patrol
+  pattern: counterfeit
+  field: popular
+  domain: satire
+  era: past
+  author: David X. Cohen (writer)
+  work: The Simpsons, season 7, episode 23, "Much Apu About Nothing"; the speakers are Homer and Lisa
+    Simpson
+  year: 1996
+  where: Wikipedia, "Much Apu About Nothing"
+  quote: null
+  paraphrase: true
+  checked: page
+  checked_against: Wikipedia, "Much Apu About Nothing" (https://en.wikipedia.org/wiki/Much_Apu_About_Nothing),
+    the passage on the bear scene and the tiger-repellent rock. It says that after the creation of the Bear Patrol, bear sightings
+    fall to zero, so Homer concludes the patrol works, and that Lisa answers with a tiger-repellent
+    rock. No lines are quoted. The episode was not watched.
+  context: After a bear wanders into the town of Springfield, the mayor sets up an expensive Bear Patrol.
+    The next day no bears are seen, and Homer says this proves the patrol works. His daughter Lisa tries
+    to show him why that does not follow.
+  standard_form:
+  - 'P1: The Bear Patrol was set up.'
+  - 'P2: Since then no bears have been seen.'
+  - 'P3 (unstated): If no bears are seen after the patrol starts, the patrol is the reason.'
+  - 'C: The Bear Patrol is working.'
+  reconstructed: true
+  map: P1 + P2 + P3 -> C
+  why: Two true facts look like they establish the conclusion, but all the work is done by the unstated
+    P3, which is false in general; Lisa shows it by giving a rock, kept for tigers, the same argument.
+    One to criticise, and a quick way to teach students to say the missing premise out loud.
+  use: counterfeit
+  difficulty: 1
+- id: u02-spock-needs-of-many
+  pattern: linked
+  field: popular
+  domain: ethics
+  era: past
+  author: Harve Bennett and Jack B. Sowards (screenplay); the speaker is Spock
+  work: 'Star Trek II: The Wrath of Khan (film, directed by Nicholas Meyer)'
+  year: 1982
+  where: 'Wikiquote, Star Trek II: The Wrath of Khan'
+  quote: Don't grieve, Admiral. It's logical. The needs of the many outweigh— … —or the one.
+  paraphrase: false
+  checked: page
+  checked_against: Wikiquote, Star Trek II (https://en.wikiquote.org/w/index.php?title=Star_Trek_II:_The_Wrath_of_Khan),
+    final-scenes dialogue with Kirk; the cut is Kirk's interruption "The needs of the few?", and the
+    dash after "outweigh" is as the page prints it. The same page gives the full sentence "logic clearly
+    dictates that the needs of the many outweigh the needs of the few" from an earlier scene. The film
+    was not watched.
+  context: A starship is about to be destroyed. Its science officer, Spock, who is half Vulcan (a race
+    that prizes logic), has gone into a radioactive room to repair the engines and is dying as the ship
+    escapes. He says this to his captain and friend, Kirk, who is grieving.
+  standard_form:
+  - 'P1: The needs of the many outweigh the needs of the few, or the one.'
+  - 'P2 (unstated): The ship''s crew are the many, and Spock is the one.'
+  - 'P3 (unstated): Entering the radiation to repair the engines was the only way to save the crew.'
+  - 'C: His sacrifice was the right thing to do, and Kirk should not grieve over it.'
+  reconstructed: true
+  map: P1 + P2 + P3 -> C
+  why: A linked argument whose general principle is stated and whose facts are left out; students can
+    find P2 and P3 and also ask whether P1 is true as a general rule (it is the central claim of a major
+    ethical theory). Fair to treat as a good argument given P3, which is shown on screen.
+  use: lecture example
+  difficulty: 2
+- id: u02-anakin-with-me
+  pattern: unstated premise
+  field: popular
+  domain: war and politics
+  era: recent
+  author: George Lucas (screenplay); the speakers are Anakin Skywalker and Obi-Wan Kenobi
+  work: 'Star Wars: Episode III, Revenge of the Sith (film)'
+  year: 2005
+  where: 'Wikiquote, Star Wars: Episode III - Revenge of the Sith'
+  quote: If you're not with me, then you're my enemy! … Only a Sith deals in absolutes.
+  paraphrase: false
+  checked: page
+  checked_against: 'Wikiquote, Star Wars: Episode III - Revenge of the Sith (https://en.wikiquote.org/w/index.php?title=Star_Wars:_Episode_III_%E2%80%93_Revenge_of_the_Sith),
+    the duel scene on the volcanic planet; the words are consecutive lines, the cut is the stage direction
+    about the lightsaber. The page labels the first speaker "Vader" because he has turned to the dark
+    side; I name him Anakin. The film was not watched.'
+  context: Two former friends and fellow warriors, Anakin and Obi-Wan, confront each other. Obi-Wan says
+    his loyalty is to the Republic (a democracy). Anakin, who has just joined the villains, answers with
+    the line quoted, and Obi-Wan answers back.
+  standard_form:
+  - 'P1: Obi-Wan is not with me.'
+  - 'P2 (unstated): Everyone is either with me or my enemy; there is no one in between.'
+  - 'C: Obi-Wan is my enemy.'
+  reconstructed: false
+  map: P1 + P2 -> C
+  why: One to criticise. The stated premise is not in question; the argument depends on a false either-or
+    P2 (Obi-Wan can oppose Anakin without being his enemy). Obi-Wan's reply is a one-line objection to P2,
+    though it is itself a sweeping claim, which makes a lively classroom question.
+  use: your turn
+  difficulty: 1
