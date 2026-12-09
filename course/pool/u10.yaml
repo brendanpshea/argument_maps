@@ -207,8 +207,8 @@ entries:
     where: "NOVA, 'The Ninth Planet That Wasn't' (pbs.org/wgbh/nova/article/hunt-for-vulcan); Wikipedia 'Vulcan (hypothetical planet)'"
     quote: null
     paraphrase: true
-    checked: summary
-    checked_against: "Web search results only (NOVA article, Wikipedia, JSTOR Daily, National Geographic) describing: Mercury's orbit turns faster than Newton's laws predict; Le Verrier proposed a planet (or asteroids) inside Mercury's orbit; a country doctor, Lescarbault, reported seeing a transit in 1859; later searches found nothing; Einstein's 1915 general relativity accounted for the extra turning. Pages not opened; no quotation confirmed."
+    checked: page
+    checked_against: "https://en.wikipedia.org/wiki/Vulcan_(hypothetical_planet) (fetched; facts only, no quotation): Le Verrier, who predicted Neptune, found by 1859 that Mercury's perihelion advances 43 arcseconds per century more than classical mechanics predicts; physician Lescarbault reported a transit on 26 March 1859; Le Verrier announced 'Vulcan' on 2 January 1860; astronomer Liais, observing at the same moment from Brazil, denied it; later searches found nothing; general relativity (1915) accounted for the 43 arcseconds. Upgraded from summary: figures and dates now read on the article."
     context: "The same method that found Neptune was tried on a small mismatch in Mercury's orbit. Le Verrier proposed an unseen planet closer to the sun and an amateur astronomer claimed to have seen it, but nobody could find it again, and it turned out the mismatch needed a new theory of gravity instead."
     standard_form:
       - "P1: Mercury's orbit turns around the sun slightly faster than Newton's laws say it should."
@@ -232,11 +232,11 @@ entries:
     where: "Royal Society paper; PDFs on Zenodo (zenodo.org/records/1432106) and Berkeley (not reachable from the course environment)"
     quote: null
     paraphrase: true
-    checked: summary
-    checked_against: "Web search results only: the 1920 paper reports the 29 May 1919 eclipse expeditions to Sobral and Principe; a Newtonian-style calculation gives about 0.87 arcseconds of deflection at the sun's edge, Einstein's general relativity about 1.75; the measured values were closer to Einstein's. The paper PDFs could not be opened (host blocked), so no quotation is given."
+    checked: page
+    checked_against: "https://en.wikipedia.org/wiki/Eddington_experiment (fetched; facts only, no quotation): the Newtonian value, which Einstein's 1911 paper also gave, was 0.83 arcseconds at the sun's edge; Einstein's 1915 general-relativity value was 1.75. (An earlier version of this entry said 0.87, a figure from the 1920 paper that was not checked; 0.83 is the figure on the article.) The article also says the main Sobral telescope's blurred plates, whose values were closer to the Newtonian figure, were discarded; that doubts about biased analysis arose in the 1970s; and that Kennefick defends the result because the clearer Sobral plates came out slightly above Einstein's prediction. The 1920 paper itself was not opened."
     context: "Two theories of gravity predicted different amounts of bending of starlight passing near the sun, and a solar eclipse is the only time the stars near the sun can be photographed. Teams led by Eddington in 1919 measured the bending; the results favoured Einstein. A later debate asks whether the analysis was biased towards Einstein."
     standard_form:
-      - "P1: If Newton's theory of gravity is the right one, starlight passing the sun is bent by about 0.87 arcseconds."
+      - "P1: If Newton's theory of gravity is the right one, starlight passing the sun is bent by about 0.83 arcseconds (the figure on Wikipedia; the 1920 paper may use a slightly different one)."
       - "P2: If Einstein's theory is right, it is bent by about 1.75 arcseconds."
       - "P3: Measurements during the 1919 eclipse found bending close to 1.75."
       - "C: The measurements support Einstein's theory over the Newtonian one."
@@ -302,8 +302,8 @@ entries:
     where: "Lasker Foundation, 'Gut Feeling'; Scientific American guest blog 'When Scientists Experiment on Themselves: H. pylori and Ulcers'; Nobel Prize educational page 'Self-experimentation'"
     quote: null
     paraphrase: true
-    checked: summary
-    checked_against: "Web search results only (Lasker Foundation, Scientific American, Nobel Prize site, MJA); the Lasker summary has Marshall calling the result 'objective evidence that nobody could argue with', not confirmed by opening the page. Accounts differ on who prepared the broth."
+    checked: page
+    checked_against: "https://en.wikipedia.org/wiki/Barry_Marshall (fetched; facts only, no quotation): after a baseline endoscopy and failed attempts to infect piglets, Marshall drank a broth of cultured H. pylori in 1984, expecting an ulcer only after years; he developed nausea within days and, at the second endoscopy, massive gastritis with H. pylori recovered by culture; he began antibiotics on day 14. The article says this met Koch's postulates for gastritis but not for peptic ulcers, and that he developed no antibodies. Published in the Medical Journal of Australia 1985, 142(8):436-9. The earlier Lasker 'objective evidence' wording was not confirmed and is dropped."
     context: "Until the 1980s, doctors believed that stomach ulcers came from stress and too much stomach acid. Two Australian doctors suggested a bacterium instead, and Marshall, the younger one, drank a culture of it to show that it could make a healthy stomach ill."
     standard_form:
       - "P1: If stress and acid cause ulcers, a bacterium should not by itself make a healthy stomach ill."
@@ -326,13 +326,13 @@ entries:
     where: "Scientific American 'Faster-than-light neutrinos explained?'; NBC / LiveScience / Space.com, 'Loose cable explains faulty faster-than-light neutrino result'; CSMonitor 23 Feb 2012"
     quote: null
     paraphrase: true
-    checked: summary
-    checked_against: "Web search results only (Scientific American, NBC News, LiveScience, Space.com, CSMonitor). They report: a fibre-optic cable linking a GPS receiver to a computer was loose; tightening it changed a timing delay by about 60 nanoseconds, the size of the apparent early arrival; the final re-measurement in May 2012 is from background memory and not confirmed in this search."
-    context: "In 2011 a physics experiment reported neutrinos arriving at a detector about 60 billionths of a second earlier than light would. Rival explanations: Einstein's rule that nothing goes faster than light is wrong, or there is a measurement error. The team itself said it expected an error, and months later found a loose cable."
+    checked: page
+    checked_against: "https://en.wikipedia.org/wiki/2011_OPERA_faster-than-light_neutrino_anomaly (fetched; facts only, no quotation). CORRECTIONS to the earlier version: the early arrival was about 60 ns (57.8 ns in the November 2011 analysis, 62.1 ns in the repeat run); the loose fibre link between the GPS receiver and the master clock made the reported flight time too short by 73 ns (not 'about 60'), and a second fault, a clock running fast, pulled the other way, so the net error had to be put together from two faults. OPERA's final paper (12 July 2012) gave 6.5 +/- 15 ns, consistent with light speed, and the ICARUS experiment in March 2012 independently found light speed. The OPERA paper itself called the result an 'anomaly' that would point to new physics if confirmed; the team had asked others to check it."
+    context: "In 2011 a physics experiment reported neutrinos arriving at a detector about 60 billionths of a second earlier than light would. Rival explanations: Einstein's rule that nothing goes faster than light is wrong, or there is a measurement error. The team itself asked others to check the result, and months later found a loose cable (and a second timing fault)."
     standard_form:
       - "P1: The measurement says neutrinos arrived slightly earlier than light could have."
       - "P2 (unstated): Many experiments over a century agree that nothing goes faster than light."
-      - "P3: A loose cable could shift the timing by about the same amount."
+      - "P3: A loose fibre-optic cable in the timing system shifted the timing by 73 nanoseconds, the same order as the apparent early arrival (about 60)."
       - "C: An instrument error is a better explanation than new physics, until a repeat measurement shows otherwise."
     reconstructed: true
     map: "P1 + P2 -> RIVAL(new physics less likely); P3 -> RIVAL(error); RIVAL(error) -> C"
@@ -352,7 +352,7 @@ entries:
     quote: "The surprising fact, C, is observed; But if A were true, C would be a matter of course, Hence, there is reason to suspect that A is true."
     paraphrase: false
     checked: summary
-    checked_against: "Web search results only: Stanford Encyclopedia (plato.stanford.edu/entries/abduction/peirce.html) and other sources give this schema; the search reported the first two lines and the schema's source (CP 5.189); the page itself could not be opened. The SEP also notes that Peirce does not speak of 'best' explanation."
+    checked_against: "Web search results only: Stanford Encyclopedia (plato.stanford.edu/entries/abduction/peirce.html) and other sources give this schema; the search reported the first two lines and the schema's source (CP 5.189); the page itself could not be opened (host blocked). The same three lines also appear in the Wikipedia article https://en.wikipedia.org/wiki/Abductive_reasoning (fetched, 'Minute Logic (1902) and after' section), which agrees; because Wikipedia is not the source, the level stays summary. The SEP also notes that Peirce does not speak of 'best' explanation."
     context: "Peirce, an American philosopher and scientist, gave a pattern for how a new idea gets a first hearing: a surprising fact appears, and a possible cause is the thing that would make it unsurprising. He called this 'abduction'; critics say that many causes can make a fact unsurprising."
     standard_form:
       - "P1: The surprising fact C is observed."
@@ -421,7 +421,7 @@ entries:
     quote: "Just how does what you call an invisible, intangible, eternally elusive gardener differ from an imaginary gardener or even from no gardener at all?"
     paraphrase: false
     checked: summary
-    checked_against: "Web search results only (CUNY course text, Cambridge 'Think' article by Stephen Law, Wikipedia) which agree on the wording; the pages could not be opened (host blocked)."
+    checked_against: "Web search results only (CUNY course text, Cambridge 'Think' article by Stephen Law, Wikipedia) which agree on the wording; the CUNY and Cambridge pages could not be opened (host blocked). The Wikipedia article https://en.wikipedia.org/wiki/Parable_of_the_Invisible_Gardener (fetched) gives the line with 'incorporeal' where this entry has 'intangible'; the search-reported CUNY text has 'intangible'. The wording is therefore not settled: the instructor should check the CUNY page before putting it on a slide. Wisdom's original parable is in 'Gods' (1944-45); Flew's version is from the 1950 symposium, reprinted in New Essays in Philosophical Theology (1955)."
     context: "Two explorers find a clearing with flowers and weeds. One says a gardener tends it; the other disagrees. Every test (a watch, a fence, bloodhounds) finds nothing, but the first explorer adds a qualification each time (the gardener is invisible, intangible, silent), until the second asks what is left."
     standard_form:
       - "P1: Each test that should show a gardener finds nothing."
@@ -562,7 +562,7 @@ entries:
     quote: null
     paraphrase: true
     checked: summary
-    checked_against: "Web search results only (The Debrief, Metabunk, San Diego Union-Tribune, Cybernews): West says the 'Go Fast' video's apparent speed is parallax from the jet's own motion, the 'Tic Tac' shape comes from glare on the camera lens, and the 2004 Nimitz object may have been a weather balloon whose range was overestimated; others (e.g. retired admiral Tim Gallaudet, pilot reports) dispute parts of this. No page opened; wording not confirmed."
+    checked_against: "Web search results only (The Debrief, Metabunk, San Diego Union-Tribune, Cybernews): West says the 'Go Fast' video's apparent speed is parallax from the jet's own motion, the 'Tic Tac' shape comes from glare on the camera lens, and the 2004 Nimitz object may have been a weather balloon whose range was overestimated; others (e.g. retired admiral Tim Gallaudet, pilot reports) dispute parts of this. No page opened; wording not confirmed. The Wikipedia article https://en.wikipedia.org/wiki/Pentagon_UFO_videos (fetched) confirms the setting (videos published by the New York Times and Washington Post 2017-18; Navy confirmed them as genuine) and lists parallax, instrument artefacts, drones and misidentification among the proposed ordinary explanations, but does not attribute the specific claims to West, so that attribution stays unconfirmed."
     context: "Between 2017 and 2020 the US Navy confirmed as real a set of infrared videos showing unidentified objects. Rival explanations: a secret aircraft, foreign technology, something extraordinary, or ordinary things (balloons, glare, motion of the camera) that look odd on video. The sceptic West offers ordinary explanations; some witnesses disagree."
     standard_form:
       - "P1: The videos show an object that appears to move very fast and has an odd shape."
@@ -585,7 +585,7 @@ entries:
     quote: "It is not ad hoc to suppose that false and misleading data will be thrown your way when one supposes that there is somebody out there actively throwing that data at you."
     paraphrase: false
     checked: summary
-    checked_against: "Web search results only: a search reported this sentence as Keeley's argument about why a conspiracy theory's unfalsifiability is 'not as ad hoc as it might initially seem'. The PDF could not be opened; the wording is as the search gave it and may be a close paraphrase."
+    checked_against: "Web search results only: a search reported this sentence as Keeley's argument about why a conspiracy theory's unfalsifiability is 'not as ad hoc as it might initially seem'. The PDF could not be opened; the wording is as the search gave it and may be a close paraphrase. Not found on any page that could be fetched."
     context: "A philosopher asks what is wrong with conspiracy theories, since real conspiracies exist. He notes that when the evidence goes against a conspiracy theory, believers can say the conspirators planted the evidence, which looks like an ad hoc rescue. His reply is that, if there really were a conspiracy, planted evidence is just what we would expect."
     standard_form:
       - "P1: A conspiracy theory explains evidence against it as planted by the conspirators."
@@ -596,3 +596,251 @@ entries:
     why: "A disputed case of 'rescue': the same move is a fallacy in the invisible gardener and a reasonable move for a real cover-up. Students must decide when it is which, a difficult but fair question."
     use: lecture example
     difficulty: 3
+
+  # ---------------- ADDED: RECENT / CURRENT REAL-WORLD ----------------
+  - id: "u10-moon-frames"
+    pattern: testing a hypothesis by what it predicts
+    field: technology
+    era: current
+    author: "Howard Berry (University of Hertfordshire), for The Conversation"
+    work: "Moon landings footage would have been impossible to fake - a film expert explains why"
+    year: 2019
+    where: "theconversation.com/moon-landings-footage-would-have-been-impossible-to-fake-a-film-expert-explains-why-118426 (published 10 July 2019)"
+    quote: "If we go along with the idea that the moon landings were taped in a TV studio, then we would expect them to be 30 frames per second video, which was the television standard at the time. However, we know that video from the first moon landing was recorded at ten frames per second"
+    paraphrase: false
+    checked: page
+    checked_against: "https://theconversation.com/moon-landings-footage-would-have-been-impossible-to-fake-a-film-expert-explains-why-118426 (fetched; first section, \"The moon landings were filmed in a TV studio.\"; the link text and a 'SSTV' clause are cut where the quotation ends)."
+    context: "A common conspiracy theory says the 1969 moon landings were faked in a TV studio. A film-production lecturer takes that rival at its word and asks what it would lead us to expect about the footage, then compares with what the footage is."
+    standard_form:
+      - "P1: If the landings were filmed in a TV studio, the footage would be 30-frames-per-second video, the television standard of the time."
+      - "P2: The first landing's footage was recorded at ten frames per second with a special camera."
+      - "C: The studio hypothesis does not fit the footage (and the author goes on to argue that slowing it down or shooting on film would not have worked either)."
+    reconstructed: false
+    map: "P1 + P2 -> C"
+    why: "A clean modus tollens test of a rival: say what the hypothesis predicts, check, and note the prediction fails. The author is a film expert, not a space expert, and says so; the argument is about footage only and does not by itself show the landings happened. Use with the chemtrail entry, which shows the opposite design."
+    use: lecture example
+    difficulty: 1
+
+  - id: "u10-chemtrail-nonfalsifiable"
+    pattern: unfalsifiable explanation
+    field: other
+    era: current
+    author: "Calum Lister Matheson (University of Pittsburgh), for The Conversation"
+    work: "Why the chemtrail conspiracy theory lingers and grows - and why Tucker Carlson is talking about it"
+    year: 2025
+    where: "theconversation.com/why-the-chemtrail-conspiracy-theory-lingers-and-grows-and-why-tucker-carlson-is-talking-about-it-269770 (published 14 November 2025)"
+    quote: "People who subscribe to the conspiracy theory consider anyone who confirms it to be a brave whistleblower and anyone who denies it to be foolish, evil or paid off. Therefore, no amount of information could even hypothetically disprove it for true believers."
+    paraphrase: false
+    checked: page
+    checked_against: "https://theconversation.com/why-the-chemtrail-conspiracy-theory-lingers-and-grows-and-why-tucker-carlson-is-talking-about-it-269770 (fetched; paragraph after the 'heads I win, tails you lose' remark attributed to the psychologist Rob Brotherton)."
+    context: "Some people believe the white trails behind planes are chemicals sprayed on purpose by the government; scientists say they are ordinary condensation trails. A communication professor explains why the theory is hard to shake."
+    standard_form:
+      - "P1: Believers count anyone who confirms the theory as a brave whistleblower and anyone who denies it as foolish, evil or paid off."
+      - "P2 (unstated): Evidence that counts for the theory and evidence that counts against it are both taken as support."
+      - "C: No evidence could even in principle disprove the theory for believers, so it is not falsifiable."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "A present-day unfalsifiable explanation to set beside Keeley, who argues that such a move is not automatically ad hoc if a cover-up is real. The article states the diagnosis and lets students ask how a cover-up theory could be made testable. Pair with the moon-frames entry, whose rival made a risky prediction."
+    use: counterfeit
+    difficulty: 2
+
+  - id: "u10-odni-uap"
+    pattern: rival explanations sorted into categories
+    field: politics
+    era: current
+    author: "Office of the Director of National Intelligence (US)"
+    work: "Preliminary Assessment: Unidentified Aerial Phenomena (nine pages)"
+    year: 2021
+    where: "dni.gov (PDF named Prelimary-Assessment-UAP-20210625; not reachable from the course environment); described at en.wikipedia.org/wiki/UFO_Report_(U.S._Intelligence)"
+    quote: null
+    paraphrase: true
+    checked: page
+    checked_against: "https://en.wikipedia.org/wiki/UFO_Report_(U.S._Intelligence) (fetched; facts only, no quotation). It says the report, issued 25 June 2021, covers 144 reports from 2004 to 2021, mostly by Navy personnel; one was identified 'with high confidence' (a large deflating balloon) and 143 were not; 18 involved unusual flight characteristics; and it sorted possible explanations into five categories: airborne clutter, natural atmospheric phenomena, US government or industry programmes, foreign adversary systems, and 'other'. The report's own wording was not read (host blocked)."
+    context: "Congress asked the US intelligence community to say what it knew about unidentified objects reported by military pilots. The short public report did not claim aliens or any other cause; it listed the kinds of explanation that would have to be checked and said most cases lacked enough data."
+    standard_form:
+      - "P1: Of 144 reports, only one could be identified (a deflating balloon); the other 143 lacked enough information to explain."
+      - "P2: Some reports involved unusual flight characteristics, but those may come from sensor error."
+      - "P3 (unstated): With so little data, no rival (clutter, nature, our own or foreign technology, or something else) can yet be preferred."
+      - "C: The report names five kinds of explanation but endorses none, and calls for more and better data."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "An official example of withholding judgement between rivals when the evidence does not discriminate: listing the rivals is progress, picking one would not be. Good contrast with the Navy videos entry, where a sceptic does pick. Wording of the report is not confirmed; show students the PDF before use."
+    use: activity
+    difficulty: 2
+
+  # ---------------- POPULAR ----------------
+  - id: "u10-house-occam"
+    pattern: rival explanations tested by prediction
+    field: popular
+    domain: medicine
+    era: recent
+    author: "David Shore (writer), directed by Bryan Singer"
+    work: "House, season 1 episode 3, 'Occam's Razor' (2004)"
+    year: 2004
+    where: "Wikipedia 'House season 1' episode list, entry for episode 3"
+    quote: null
+    paraphrase: true
+    checked: page
+    checked_against: "https://en.wikipedia.org/wiki/House_season_1 (fetched; episode 3 'Occam's Razor' summary): a college student collapses with symptoms 'too numerous to be explained by just one disease'; Foreman and House each argue their own diagnosis better fits Occam's razor; the patient's white-cell count drops, 'proving both doctors wrong'; House theorises the pharmacy gave him colchicine instead of cough medicine, treats him, he recovers, and the patient's remark that his cough pills 'did not have letters on them' leads House to find similar-looking colchicine pills."
+    context: "In a hospital drama, a young man is admitted with a long list of symptoms, and the doctors argue about the cause. The doctors disagree over which single disease is simplest, until a new test result breaks both of their theories."
+    standard_form:
+      - "P1: Foreman's and House's first single-disease diagnoses each predicted what a blood test would show."
+      - "P2: The white-cell count came back different, so neither diagnosis can be right."
+      - "P3: A different explanation, poisoning from the wrong pills, fits every symptom except the cough."
+      - "P4: If the pill mix-up is real, the patient will recover when treated for it and the pills in his home should look alike."
+      - "C: The poisoning explanation is the best one (the treatment worked and the lookalike pills were found)."
+    reconstructed: true
+    map: "P1 + P2 -x P1; P3 + P4 -> C"
+    why: "Differential diagnosis in a nutshell: each rival is made to predict a result, failed predictions remove rivals, and the survivor is confirmed by a new prediction (the pills). A good argument; students can also note that 'Occam's razor' alone did not settle the question, since both doctors claimed it."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u10-house-pilot"
+    pattern: rival eliminated by a test
+    field: popular
+    domain: medicine
+    era: recent
+    author: "David Shore (writer), directed by Bryan Singer"
+    work: "House, season 1 episode 1, 'Pilot' (2004)"
+    year: 2004
+    where: "Wikipedia 'House season 1' episode list, entry for episode 1"
+    quote: null
+    paraphrase: true
+    checked: page
+    checked_against: "https://en.wikipedia.org/wiki/House_season_1 (fetched; episode 1 summary): a kindergarten teacher collapses with a seizure and loses the ability to speak; House diagnoses cerebral vasculitis and she improves with treatment; then she suffers a seizure and loss of vision; tapeworm is found to be the cause (neurocysticercosis); when she refuses treatment House supports the diagnosis with a non-invasive X-ray that shows a larva in her leg."
+    context: "The show's first episode: a young teacher has a seizure in class and a brilliant, rude doctor takes the case. His first diagnosis seems to work, but it is not the real cause."
+    standard_form:
+      - "P1: She improved when treated for vasculitis, which fits vasculitis."
+      - "P2: But she then got worse, which vasculitis does not predict, and a tapeworm larva in the brain explains the seizures and the later loss of sight."
+      - "P3: If a larva is in her brain, others may be elsewhere in her body, so an X-ray of her leg should show one."
+      - "C: The X-ray showed a larva, so tapeworm infection is the better explanation."
+    reconstructed: true
+    map: "P1 -> E1; P2 -x E1; P2 -> E2; P3 -> E2"
+    why: "A good lesson that early improvement does not confirm a diagnosis, and that the surviving rival is confirmed by a prediction elsewhere in the body that could have failed. Both House entries are generally sound reasoning; the show's 'everybody lies' premise about patients is a separate topic."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u10-scooby-mask"
+    pattern: supernatural explanation versus mundane explanation
+    field: popular
+    domain: crime and mystery
+    era: past
+    author: "Hanna-Barbera (the series' recurring formula)"
+    work: "Scooby-Doo, Where Are You! (1969-70), the recurring ending of each episode, e.g. the first episode 'What a Night for a Knight'"
+    year: 1969
+    where: "Wikipedia 'Scooby-Doo, Where Are You!', description of the show"
+    quote: null
+    paraphrase: true
+    checked: page
+    checked_against: "https://en.wikipedia.org/wiki/Scooby-Doo,_Where_Are_You! (fetched): the gang 'travel in a van known as the Mystery Machine, encountering and solving mysteries. Once solved, the group typically discovers that the perpetrator of the mystery is a disguised person who seeks to exploit a local legend or myth for personal gain.' The first-episode title was confirmed as listed on the page; no scene is described."
+    context: "Four teenagers and a dog investigate a ghost or monster that is scaring people away from a place. By the end they pull off its mask to show a human being, usually someone who gains if the place is empty."
+    standard_form:
+      - "P1: A 'monster' that leaves footprints, can be caught in a trap and stands to benefit a particular person is behaving like a person in costume."
+      - "P2 (unstated): Real ghosts would not need traps, tricks or a motive tied to a living person."
+      - "P3: The person who profits from the haunting is the one behind the mask."
+      - "C: The monster is a disguised person with a motive, not a ghost."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "The mundane rival is always right in this show, which is both its lesson and its flaw: a series in which the ghost is always a man in a mask would never test the ghost rival in the world where it is true. Use it for 'what would each rival lead you to expect' and for the difference between a good explanation and a lucky formula."
+    use: story
+    difficulty: 1
+
+  - id: "u10-xfiles-pilot"
+    pattern: rival explanations
+    field: popular
+    domain: science and the paranormal
+    era: recent
+    author: "Chris Carter (creator and writer)"
+    work: "The X-Files, season 1 episode 1, 'Pilot' (1993)"
+    year: 1993
+    where: "Wikipedia 'Pilot (The X-Files)', plot section"
+    quote: null
+    paraphrase: true
+    checked: page
+    checked_against: "https://en.wikipedia.org/wiki/Pilot_(The_X-Files) (fetched; plot and production sections): the creator made Mulder 'a believer and the female a skeptic'; Scully discovers ash on the ground in the forest 'leading her to suspect cult activity', while Mulder, after the car loses power and nine minutes go missing, concludes alien abduction; Billy Miles later recalls an abduction under hypnosis; the implant Scully hands her boss ends up in a Pentagon evidence room."
+    context: "An FBI agent, Dana Scully, is assigned to work with a colleague, Fox Mulder, who believes in aliens, to review the unsolved 'X-Files'. They investigate a string of teenagers' deaths marked by strange skin marks."
+    standard_form:
+      - "P1: Scully (rival 1): ash on the forest floor and the bodies fit a human cult, an ordinary type of crime."
+      - "P2: Mulder (rival 2): missing time, a flash, electrical failures and the same marks on all victims fit abduction by non-human visitors."
+      - "P3 (unstated): Both of them need more evidence that separates the explanations, such as the hypnosis session and the implant."
+      - "C: Neither rival has yet been shown to be the better explanation until the evidence separates them."
+    reconstructed: true
+    map: "P1 -> E1; P2 -> E2; P3 -> C"
+    why: "Two investigators with different standards of what is plausible look at the same facts: the sceptic prefers explanations that use only causes we already know, the believer prefers the one that explains the oddest facts. Both are partly right; students can decide which facts each rival has to leave unexplained. Not a verdict on the paranormal."
+    use: activity
+    difficulty: 2
+
+  - id: "u10-simpsons-bear-patrol"
+    pattern: rival explanation ignored (counterfeit)
+    field: popular
+    domain: satire of government
+    era: recent
+    author: "Matt Groening, with the Simpsons writers"
+    work: "The Simpsons, season 7 episode 23, 'Much Apu About Nothing' (1996)"
+    year: 1996
+    where: "Wikipedia 'Much Apu About Nothing', cultural references section"
+    quote: null
+    paraphrase: true
+    checked: page
+    checked_against: "https://en.wikipedia.org/wiki/Much_Apu_About_Nothing (fetched): 'after the creation of the Bear Patrol, bear sightings decrease to zero, so Homer concludes that the Bear Patrol must be working. Lisa attempts to demonstrate Homer's logical fallacy by the example of a tiger-repellent rock, but it goes over his head.' The article quotes a Harvard Business Review writer calling it a classic example of mistaking correlation for cause. Exact lines not confirmed."
+    context: "A bear wanders into Springfield, and the town forms a costly 'Bear Patrol' in response. A while later no bears are seen, and Homer says the patrol is the reason; his daughter Lisa answers with a rock."
+    standard_form:
+      - "P1: After the Bear Patrol started, no bears were seen."
+      - "P2 (unstated): Nothing else could explain why there are no bears."
+      - "C: The Bear Patrol is working."
+      - "Lisa's reply: by that reasoning a rock would also keep tigers away, since there are no tigers around either."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "Homer treats a fact that fits his explanation as if it were evidence for it, without asking how likely it is that bears would be absent anyway (a single bear that was tranquilised). A clear counterfeit for the lesson that evidence must favour one rival over another; Lisa's rock supplies the test."
+    use: counterfeit
+    difficulty: 1
+
+  - id: "u10-grail-newt"
+    pattern: ad hoc rescue (played for laughs)
+    field: popular
+    domain: satire of medieval superstition
+    era: past
+    author: "Monty Python (Graham Chapman, John Cleese, Terry Gilliam, Eric Idle, Terry Jones, Michael Palin)"
+    work: "Monty Python and the Holy Grail (film), the village witch-trial scene"
+    year: 1975
+    where: "Wikiquote page 'Monty Python and the Holy Grail', section 'Turned me into a newt'"
+    quote: "What makes you think she is a witch? … Well, she turned me into a newt! … A newt? … I got better."
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikiquote.org/w/index.php?title=Monty_Python_and_the_Holy_Grail&action=raw (via Wikiquote; fetched, 'Turned me into a newt' section, the exchange between Bedevere and the Peasant; stage directions and the intervening lines are cut and marked with '…')."
+    context: "A crowd drags a woman before the knight Bedevere and demands she be burned as a witch. He asks for their evidence, and each answer collapses or is patched in turn."
+    standard_form:
+      - "P1: The villagers claim she is a witch because she looks like one, but they admit they made her costume and false nose themselves."
+      - "P2: They then claim she turned a man into a newt."
+      - "P3: The man is plainly not a newt, so he adds: 'I got better.'"
+      - "C: The crowd's charge is held in place by patches to the explanation, not by evidence, and they say to burn her anyway."
+    reconstructed: true
+    map: "P1 -x C; P2 + P3 -x C"
+    why: "A compressed ad hoc rescue: when the observation (the man is not a newt) contradicts the claim, an extra assumption is added that no one could check. Clearly a bad argument. Students can identify what auxiliary assumption was added and why it has no independent support."
+    use: counterfeit
+    difficulty: 1
+
+  - id: "u10-vinny-tires"
+    pattern: rival eliminated by a test
+    field: popular
+    domain: law
+    era: recent
+    author: "Dale Launer (screenplay), directed by Jonathan Lynn"
+    work: "My Cousin Vinny (film), the courtroom scene with the tire marks"
+    year: 1992
+    where: "Wikiquote page 'My Cousin Vinny', scene with the photograph of the tire marks"
+    quote: "The car that made these two equal-length tire marks had positraction. Can't make those marks without positraction, which was not available on the '64 Buick Skylark!"
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikiquote.org/w/index.php?title=My_Cousin_Vinny&action=raw (via Wikiquote; fetched, Lisa's testimony on the tire-mark photograph; one continuous passage, unaltered). The same scene has her argue that the marks show an independent rear suspension, which the '64 Skylark also lacked."
+    context: "Two young men are on trial for murder, partly on the evidence that their car, a green Buick Skylark, left tire marks at the scene. The defendant's lawyer, Vinny, calls his fiancée Lisa, a car expert, to look at a photograph of the marks."
+    standard_form:
+      - "P1: If the defendants' 1964 Buick Skylark left the marks, the marks should show what a Skylark's rear axle produces (one spinning wheel, a tilting right tire)."
+      - "P2: The marks are equal in length and the right tire stayed flat, as in a car with positraction and independent rear suspension."
+      - "P3: The Skylark did not have those features."
+      - "C: A different car made the marks, so the marks do not show that the defendants' car was at the scene."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "A courtroom version of testing a rival by what it predicts: the prosecution's explanation (the Skylark left the marks) predicts a pattern the photograph does not show. A good argument within the story: it removes one rival but, as in the film, only a better-fitting one (the other car) finishes the job."
+    use: lecture example
+    difficulty: 2

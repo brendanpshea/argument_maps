@@ -178,7 +178,7 @@ entries:
     quote: null
     paraphrase: true
     checked: summary
-    checked_against: "Wikipedia 'Fermat number' (https://en.wikipedia.org/w/index.php?title=Fermat_number&action=raw, downloaded): says Fermat conjectured all Fermat numbers are prime, the first five (F0 to F4) are prime, and Euler refuted the conjecture in 1732 by dividing by 641; its table gives F5 = 641 x 6,700,417, and the product was checked by hand-calculation (= 4,294,967,297). Wikipedia article only, so stays summary."
+    checked_against: "Wikipedia 'Fermat number' (https://en.wikipedia.org/w/index.php?title=Fermat_number&action=raw, downloaded): says Fermat conjectured all Fermat numbers are prime, the first five (F0 to F4) are prime, and Euler refuted the conjecture in 1732 by dividing by 641; its table gives F5 = 641 x 6,700,417, and the product 641 x 6,700,417 = 4,294,967,297 was checked by arithmetic. Wikipedia article only, so stays summary."
     context: "Fermat noticed that the first five numbers in a certain list (3, 5, 17, 257, 65537) are prime and guessed all would be. A century later Euler found that the next one is divisible by 641."
     standard_form:
       - "P1: The first five numbers of the form 2^(2^n)+1 are prime."
@@ -370,6 +370,30 @@ entries:
     use: lecture example
     difficulty: 2
 
+  - id: u04-parachute-trial
+    pattern: inductive strong or weak
+    field: medicine
+    era: current
+    author: Robert W. Yeh and colleagues
+    work: "Parachute use to prevent death and major trauma when jumping from aircraft: randomized controlled trial, BMJ 363: k5094"
+    year: 2018
+    where: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6298200/ (open access; DOI 10.1136/bmj.k5094)"
+    quote: "Parachute use did not reduce death or major traumatic injury when jumping from aircraft in the first randomized evaluation of this intervention. However, the trial was only able to enroll participants on small stationary aircraft on the ground, suggesting cautious extrapolation to high altitude jumps."
+    paraphrase: false
+    checked: page
+    checked_against: "PMC6298200 (downloaded), abstract, 'Conclusions' (both sentences, exact). The 'Results' text gives 0% death or major injury in both groups, and says participants were on aircraft at a mean height of 0.6 m, against a mean of 9146 m for people who were screened but not enrolled."
+    context: "Doctors ran a real randomised trial of parachutes, and found that people who jumped with one fared no better than people who jumped without. The twist is that the aircraft were parked on the ground, and the authors say so themselves."
+    standard_form:
+      - "P1: In this trial, jumpers with parachutes and jumpers without parachutes were equally unharmed."
+      - "P2: The jumps were from stationary aircraft about 0.6 metres up."
+      - "P3 (unstated): Jumps from a plane at cruising height are very unlike jumps from a parked plane."
+      - "C: The trial gives almost no support for the claim that parachutes do not help in real jumps."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "A published, tongue-in-cheek example of premises that are true and a generalisation that is very weak because the sample differs from the case we care about; the authors themselves flag it. Good for 'strong versus weak' without any statistics."
+    use: lecture example
+    difficulty: 1
+
   # ---------------- FICTION AND POPULAR ----------------
   - id: u04-holmes-afghanistan
     pattern: unclear which is intended
@@ -488,4 +512,156 @@ entries:
     map: "P1 + P2 + P3 -> C"
     why: "A courtroom argument against a weak inductive inference ('I heard running, so it was the boy'); the juror aims for 'probable', not 'certain', which is the right standard in the setting and shows 'beyond reasonable doubt' differs from a guarantee."
     use: activity
+    difficulty: 2
+
+  # ---------------- POPULAR ----------------
+  - id: u04-house-three-stories
+    pattern: inductive strong
+    field: popular
+    domain: medicine
+    era: recent
+    author: "David Shore and the House writers (speaking character: Dr Gregory House)"
+    work: "House (TV series), season 1, episode 21, 'Three Stories' (2005)"
+    year: 2005
+    where: "Wikipedia plot summary of 'Three Stories'"
+    quote: null
+    paraphrase: true
+    checked: page
+    checked_against: "https://en.wikipedia.org/w/index.php?title=Three_Stories_(House)&action=raw (downloaded), Plot: the farmer's snake-bite case (venom sac test showed the snake had not recently bitten anyone; the patient asked about his dog; House 'deduced' a dog bite and bacterial infection)."
+    context: "A doctor lecturing students describes a farmer who seemed to have been bitten by a snake and is getting worse. The anti-venom is making him sicker, and a test on the snake found it had not bitten anyone recently."
+    standard_form:
+      - "P1: The farmer's symptoms did not improve, and he reacted badly, when treated for snake bite."
+      - "P2: The snake's venom sac showed it had not recently bitten anyone."
+      - "P3: Told he was dying, the farmer's main worry was what would happen to his dog."
+      - "P4 (unstated): A dog's mouth carries bacteria that can cause a serious leg infection."
+      - "C: The farmer was bitten by his dog, not the snake, and has a bacterial infection."
+    reconstructed: true
+    map: "P1 + P2 + P3 + P4 -> C"
+    why: "A good argument. The episode says House 'deduced' the answer, but the conclusion is strongly supported, not guaranteed, so it is inductive; students can name what further evidence would settle it. Shows how everyday talk of 'deduction' blurs the two kinds."
+    use: lecture example
+    difficulty: 2
+
+  - id: u04-python-newt
+    pattern: inductive weak
+    field: popular
+    domain: satire
+    era: past
+    author: Monty Python (Graham Chapman, John Cleese, Terry Gilliam, Eric Idle, Terry Jones, Michael Palin)
+    work: Monty Python and the Holy Grail (film), the village 'witch' scene
+    year: 1975
+    where: "Wikiquote 'Monty Python and the Holy Grail', section 'Turned me into a newt'"
+    quote: "Well, she turned me into a newt! … I got better."
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikiquote.org/w/index.php?title=Monty_Python_and_the_Holy_Grail&action=raw (downloaded), section 'Turned me into a newt'. The ellipsis cuts Sir Bedevere's line 'A newt?' and a silence. The villagers' other reasons in the scene: 'She looks like one', the hat, the wart."
+    context: "A crowd drags a young woman to a knight and demands she be burned as a witch. Asked for their evidence, they offer her looks, her hat, her wart and a man's claim that she changed him into a newt."
+    standard_form:
+      - "P1: She looks like a witch (the nose, the hat, the wart)."
+      - "P2: She turned me into a newt (but I got better)."
+      - "P3 (unstated): Anyone who looks like a witch or has done magic is a witch."
+      - "C: She is a witch and should be burned."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "A counterfeit: every reason is either admitted to be dressing-up ('they did the nose') or an absurd testimony, so the premises are weak even if we grant them. Comic, and a clean way to ask 'if all that were true, would the conclusion follow?'"
+    use: counterfeit
+    difficulty: 1
+
+  - id: u04-simpsons-bear-patrol
+    pattern: inductive weak
+    field: popular
+    domain: satire
+    era: recent
+    author: David X. Cohen (writer); Homer and Lisa Simpson speaking
+    work: The Simpsons, season 7, episode 'Much Apu About Nothing' (1996)
+    year: 1996
+    where: "Wikipedia article 'Much Apu About Nothing'"
+    quote: null
+    paraphrase: true
+    checked: page
+    checked_against: "https://en.wikipedia.org/w/index.php?title=Much_Apu_About_Nothing&action=raw (downloaded), Plot and 'Reception and legacy': after the Bear Patrol is created, bear sightings drop to zero and Homer concludes the Patrol must be working; Lisa offers the tiger-repellent rock to show his reasoning is faulty, and it goes over his head. Wikiquote could not be opened; no exact lines quoted."
+    context: "After a bear wanders into Springfield, the town sets up a 'Bear Patrol'. Some time later Homer points out that there are no bears in sight, and his daughter Lisa tries to show him why that proves little."
+    standard_form:
+      - "P1 (Homer): Since the Bear Patrol started, no bears have been seen."
+      - "C (Homer): The Bear Patrol must be working."
+      - "P1 (Lisa): Since I got this rock, no tigers have been seen."
+      - "C (Lisa): By Homer's logic, the rock keeps tigers away."
+    reconstructed: true
+    map: "P1 -> C"
+    why: "Homer's argument is weak because the premise would be equally true if the Patrol did nothing. Lisa uses the counterexample method: she builds a parallel argument with the same form and an obviously false conclusion. A very short model of 'testing a form by counterexample'."
+    use: counterfeit
+    difficulty: 1
+
+  - id: u04-moneyball-runs
+    pattern: inductive strong
+    field: popular
+    domain: business and sport
+    era: recent
+    author: Steven Zaillian and Aaron Sorkin (screenplay, from Michael Lewis's book); speaking is the character Peter Brand
+    work: Moneyball (film)
+    year: 2011
+    where: "Wikiquote 'Moneyball (film)', section 'Peter Brand'"
+    quote: "Your goal shouldn't be to buy players, your goal should be to buy wins. And in order to buy wins, you need to buy runs."
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikiquote.org/w/index.php?title=Moneyball_(film)&action=raw (downloaded), 'Peter Brand' section, first bulleted speech (his pitch to Billy Beane). Screenwriters from the page's introductory line."
+    context: "A small-budget baseball team has lost its best players to richer clubs. A young analyst tells the manager that teams pay too much for things that look like talent and too little for what the numbers show wins games."
+    standard_form:
+      - "P1: Teams win games by scoring more runs than their opponents."
+      - "P2 (unstated): Across many seasons of records, a player's getting on base predicts the runs a team scores better than the things scouts value."
+      - "P3: Players who get on base are cheaper than their record suggests."
+      - "C: The team should buy players who get on base, to buy wins cheaply."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "A good inductive argument built on thousands of past games rather than on one vivid case, so students can say 'strong, not certain': it supports a bet, and a bad season would not refute it."
+    use: lecture example
+    difficulty: 2
+
+  - id: u04-mockingbird-left-hand
+    pattern: inductive strong
+    field: popular
+    domain: law
+    era: past
+    author: Horton Foote (screenplay, from Harper Lee's novel); speaking is the lawyer Atticus Finch
+    work: To Kill a Mockingbird (film), closing argument
+    year: 1962
+    where: "Wikiquote 'To Kill a Mockingbird (film)'; plot in the Wikipedia article"
+    quote: "there is circumstantial evidence to indicate that Mayella Ewell was beaten - savagely, by someone who led exclusively with his left. And Tom Robinson now sits before you having taken the oath with the only good hand he possesses: his right."
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikiquote.org/w/index.php?title=To_Kill_a_Mockingbird_(film)&action=raw (downloaded), Atticus's closing argument, line 15 of the page. The Wikipedia plot (https://en.wikipedia.org/w/index.php?title=To_Kill_a_Mockingbird_(film)&action=raw) confirms Atticus argues the attacker must have been left-handed and that Tom had lost the use of his left arm."
+    context: "In a 1930s Southern town, Atticus Finch defends a Black man, Tom Robinson, accused of attacking a white woman, Mayella Ewell. In his closing speech he points to a physical clue that points away from Tom."
+    standard_form:
+      - "P1: Mayella's injuries were on the right side of her face, as if from a left-handed attacker."
+      - "P2: Tom Robinson's left arm is useless; he has only his right."
+      - "P3 (unstated): Someone with no use of his left arm is very unlikely to have given such injuries."
+      - "C: Tom Robinson probably did not beat Mayella."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "A strong inductive argument in a setting that requires only 'beyond reasonable doubt', not proof; Atticus himself calls it 'circumstantial evidence to indicate', so the wording matches the strength. Students can ask what would make it a guarantee, and what a rival (another left-hander) does to it."
+    use: lecture example
+    difficulty: 2
+
+  - id: u04-potter-potions-puzzle
+    pattern: deductive valid
+    field: popular
+    domain: puzzle and logic
+    era: recent
+    author: J. K. Rowling (novel); the character is Hermione Granger
+    work: "Harry Potter and the Philosopher's Stone (novel 1997, film 2001), the logic puzzle guarding the stone"
+    year: 1997
+    where: "Wikipedia 'Harry Potter and the Philosopher's Stone' (existence of the logic test only); scene details from memory"
+    quote: null
+    paraphrase: true
+    checked: memory
+    checked_against: "Wikipedia (https://en.wikipedia.org/w/index.php?title=Harry_Potter_and_the_Philosopher%27s_Stone&action=raw, downloaded) says only that Hermione notes one obstacle to finding the stone is a test of logic rather than magic. The seven bottles, the riddle and her solving it are from memory of the book; the instructor should confirm against the text or film before use."
+    context: "Near the end of the first book, Harry and Hermione must pass a row of bottles, each holding something different: one gets you forward, one gets you back, and others are poison. A riddle gives the clues, and Hermione works out which is which."
+    standard_form:
+      - "P1: The riddle says exactly which kinds of bottle can stand in which positions (its clues)."
+      - "P2: Those clues are true."
+      - "P3: Only one bottle fits every clue as the one that goes forward."
+      - "C: That bottle is the safe one forward."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "A rare popular case of a real deduction: if the clues are true the answer cannot be otherwise, so students can try imagining the premises true and the conclusion false and find it impossible. Hermione's remark that it is a test of logic, not magic, makes the contrast with likelihood explicit."
+    use: exercise
     difficulty: 2

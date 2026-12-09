@@ -326,7 +326,7 @@ entries:
     quote: "no statistical basis"
     paraphrase: false
     checked: summary
-    checked_against: "Web search results quoting the RSS statement ('no statistical basis' for the '1 in 73 million' figure, via Wikipedia 'Sally Clark'); the statement itself and the judgment could not be opened (sites blocked from this environment). Also reported: the appeal judges said the figure was 'tantamount to saying that without consideration of the rest of the evidence one could be just about sure that this was a case of murder'."
+    checked_against: "https://en.wikipedia.org/wiki/Sally_Clark (section on the statistical evidence): says the RSS statement of October 2001 noted 'no statistical basis' for the '1 in 73 million' figure, and gives 1 in 8,543 for a single cot death. The RSS statement (rss.org.uk) and the judgment (bailii.org) cannot be reached from this environment, so the quotation stays at summary. The BMJ news article https://pmc.ncbi.nlm.nih.gov/articles/PMC1120949/ (Trevor Jackson, BMJ 2001;323:347) was opened and confirms that Meadow told the jury the chance was 'one in 73 million', that Meadow later said the figure came from a government report, and that a BMJ editorial put the odds for a second cot death in the same family at far less than that (1 in 8500). An earlier note about a quotation from the appeal judges ('tantamount to...') was not found on any opened page and has been dropped."
     context: >
       Sally Clark, an English solicitor, was convicted in 1999 of murdering her two baby sons, who died suddenly a year or more apart. A paediatrician told the jury that the chance of two such cot deaths in a family like hers was 1 in 73 million. Statisticians said that number was wrongly calculated and wrongly used, and she was freed on a second appeal in 2003.
     standard_form:
@@ -338,7 +338,8 @@ entries:
     map: "P1 + P2 -> P3; P3 -> C"
     why: "Three errors in one story: assumed independence, the 'transposed' step from a rarity of the evidence to the probability of innocence, and the failure to compare with the other rare explanation (double murder is also very rare). Frequency version: of 73 million families, about 1 would have two cot deaths, and about as few (perhaps fewer) would have two murders."
     figures:
-      - "1 in 8,543: chance of one cot death in the family type, as used at trial (reported by BMJ/Wikipedia; not opened)."
+      - "1 in 8,543: chance of one cot death in the family type, as used at trial (Wikipedia 'Sally Clark', which says 'around 1 in 73 million (8543 x 8543)'; BMJ PMC1120949 gives the 1 in 73 million figure)."
+      - "Ray Hill (2004), cited in Wikipedia: after a first cot death a second is 5 to 10 times more likely, and double cot death is roughly 4.5 to 9 times as likely as double murder (secondary, via Wikipedia)."
       - "8,543 x 8,543 = 72,982,849, about 73 million (arithmetic)."
     use: story
     difficulty: 3
@@ -351,10 +352,10 @@ entries:
     work: "People v. Collins, 68 Cal.2d 319"
     year: 1968
     where: "Stanford SCOCAL case page and Justia (not opened); Wikipedia 'People v. Collins'"
-    quote: "Mathematics, a veritable sorcerer in our computerized society, while assisting the trier of fact in the search of truth, must not cast a spell over him."
+    quote: "Mathematics, a veritable sorcerer in our computerized society, while assisting the trier of fact in the search for truth, must not cast a spell over him."
     paraphrase: false
     checked: summary
-    checked_against: "Web search result for People v. Collins quoting this sentence (Wikipedia 'People v. Collins' and case summaries); the opinion text was not opened."
+    checked_against: "https://en.wikipedia.org/wiki/People_v._Collins, citation to the opinion (CourtListener, which needs an account and could not be opened) carries the sentence with 'in the search for truth'; the earlier wording 'search of truth' has been corrected. The opinion text itself was not opened, so the entry stays at summary."
     context: >
       A Los Angeles couple were convicted of robbery after a prosecutor multiplied guesses about how common each of six features were (a yellow car, a beard, and so on) to say that only 1 couple in 12,000,000 would fit the description. The state's highest court overturned the conviction, partly because the guesses had no proof and the features were not shown to be independent.
     standard_form:
@@ -366,7 +367,7 @@ entries:
     map: "P1 + P2 -> P3; P3 -> C"
     why: "A cleaner 'transposed conditional' than Clark: even if 1 in 12 million is right, a large city holds several such couples, so the figure alone does not show these two did it. Also shows made-up input numbers."
     figures:
-      - "1 in 12,000,000, the prosecutor's multiplied figure (summary-level; not opened)."
+      - "1 in 12,000,000, the prosecutor's multiplied figure: Wikipedia 'People v. Collins' lists the assumed chances (yellow car 1 in 10, man with moustache 1 in 4, woman with ponytail 1 in 10, woman with blond hair 1 in 3, Black man with beard 1 in 10, interracial couple in a car 1 in 1,000), which multiply to 1 in 12,000,000 (arithmetic)."
     use: lecture example
     difficulty: 2
 
@@ -466,7 +467,7 @@ entries:
     quote: null
     paraphrase: true
     checked: summary
-    checked_against: "Web search results: black came up 26 times in a row at the Monte Carlo Casino on 18 August 1913; players reportedly lost heavily betting on red; the retold odds vary (1 in 66.6 million, 1 in 67 million, and a doubtful 1 in 145,000); the amount lost comes only from popular retellings, not a primary record."
+    checked_against: "https://en.wikipedia.org/wiki/Gambler%27s_fallacy (section 'Monte Carlo Casino'): ball fell on black 26 times in a row on 18 August 1913; 'gamblers lost millions of francs betting against black'; source cited there is a 2015 BBC Future article, not a primary record. Wikipedia's figure of about 1 in 68.4 million is for 26 in a row of EITHER colour; for black specifically it is (18/37)^26, about 1 in 137 million (arithmetic). Retellings give other odds (1 in 66.6 million, 1 in 67 million), so quote none of them as fact."
     context: >
       The story goes that as black came up again and again on the roulette wheel, gamblers piled onto red, sure it was due, and lost millions of francs. Details come from retellings written long afterwards, so tell it as a reported story.
     standard_form:
@@ -477,7 +478,8 @@ entries:
     map: "P1 + P2 -> C"
     why: "The gambler's fallacy named after a place. Students should be told the loss figures are legend: a good chance to practise asking 'who says so?'."
     figures:
-      - "26 blacks in a row, 18 August 1913 (as reported)."
+      - "26 blacks in a row, 18 August 1913 (Wikipedia 'Gambler's fallacy', citing BBC Future 2015)."
+      - "1 in 68.4 million for 26 of one colour in a row on a single-zero wheel (Wikipedia, 2 x (18/37)^26); about 1 in 137 million for black alone (arithmetic). Earlier retold figures of 1 in 66.6 million / 67 million are not reliable."
       - "The wheel has no memory: each spin has the same chance of black, 18 in 37 on a European wheel (our statement of the standard layout)."
     use: story
     difficulty: 1
@@ -493,7 +495,7 @@ entries:
     quote: "Is it to your advantage to switch your choice?"
     paraphrase: false
     checked: summary
-    checked_against: "Web search results quoting the question's last line; the full column not opened. Reported: her answer was to switch; about 10,000 readers, nearly 1,000 with PhDs, wrote to say she was wrong."
+    checked_against: "https://en.wikipedia.org/wiki/Monty_Hall_problem: the question is printed there as a block quotation from Whitaker's letter in 'Ask Marilyn', Parade, 9 September 1990, p. 16, and ends 'Is it to your advantage to switch your choice?'. The same article (citing Tierney, New York Times, 1991) says about 10,000 readers, nearly 1,000 with PhDs, wrote, most calling her wrong. Parade column itself (marilynvossavant.com) cannot be reached, so the quotation stays at summary."
     context: >
       A reader asked about a TV game show: three doors hide a car and two goats. You pick one, the host (who knows where the car is) opens a different door showing a goat, and offers you a switch. Vos Savant said you should switch, and thousands of readers insisted she was wrong.
     standard_form:
@@ -520,7 +522,7 @@ entries:
     quote: "Linda is 31 years old, single, outspoken, and very bright. She majored in philosophy."
     paraphrase: false
     checked: summary
-    checked_against: "Wording of the opening of the vignette as reported in web search results (a Psychology Today post and Wikipedia); the paper itself was not opened. Reported result: 85% of 142 respondents ranked 'bank teller and feminist' above 'bank teller'."
+    checked_against: "https://en.wikipedia.org/wiki/Conjunction_fallacy prints the vignette as 'Linda is 31 years old, single, outspoken, and very bright. She majored in philosophy. As a student, she was deeply concerned with issues of discrimination and social justice, and also participated in anti-nuclear demonstrations.' (matches our quotation). The same article says 85% chose the conjunction in the original setting, and that the figure falls to about 20% in a frequency format (Gigerenzer 1991) and to 57% when option 1 is reworded. The count '142 respondents' was not found on any opened page. The Tversky and Kahneman paper itself cannot be reached, so the entry stays at summary."
     context: >
       Psychologists described a woman called Linda (also active in anti-nuclear and social-justice causes) and asked which is more probable: that she is a bank teller, or that she is a bank teller active in the feminist movement. Most people said the second.
     standard_form:
@@ -531,7 +533,8 @@ entries:
     map: "P1 -> P2; O -x P2"
     why: "Cleanest case of the conjunction error. Frequency version: of 100 women like Linda, say 5 are bank tellers; feminists among those 5 are at most 5. Contested: critics say people read 'bank teller' as 'bank teller who is not a feminist', and the error falls when the wording is changed."
     figures:
-      - "85% of 142 respondents chose the conjunction (reported via MathWorld in search results)."
+      - "85% chose the conjunction (Wikipedia 'Conjunction fallacy'); the '142 respondents' count is from search results only (MathWorld), not confirmed."
+      - "Frequency wording ('how many of 100 people...') cut wrong answers to about 20% (Wikipedia, citing Gigerenzer 1991)."
     use: exercise
     difficulty: 2
 
@@ -546,7 +549,7 @@ entries:
     quote: null
     paraphrase: true
     checked: summary
-    checked_against: "Web search results: the 1985 study of Philadelphia 76ers shooting found no evidence for a positive link between successive shots and concluded the hot hand is a misperception; the 2018 reanalysis argues the original method had a small-sample bias and finds significant streak shooting. Sources differ on details."
+    checked_against: "https://en.wikipedia.org/wiki/Hot_hand: the 1985 paper (Gilovich, Vallone, Tversky) used 1980-81 Philadelphia 76ers records and found no significant difference between the chance of a hit after a hit and after a miss; Miller and Sanjurjo (Econometrica, 2018, 'Surprised by the Hot Hand Fallacy? A Truth in the Law of Small Numbers') say the method introduced a sampling bias and find 'significant evidence of streak shooting'. A 2021 study of NBA Three-Point Contests found evidence of a hot hand too, while other studies find only a small effect for a few players. Primary papers cannot be reached, so the entry stays at summary."
     context: >
       Fans and players are sure that a player who has hit several shots in a row is more likely to hit the next. In 1985 psychologists said the records showed no such effect; in 2018 two economists said the original method was biased and some effect exists.
     standard_form:
@@ -571,7 +574,7 @@ entries:
     quote: null
     paraphrase: true
     checked: summary
-    checked_against: "Web search results: Powerball's jackpot odds are 1 in 292.2 million regardless of jackpot size; Bernal called the lottery 'mathematically stacked against you' and said it targets low-income communities; Cohen replied that everyone faces the same terrible odds. Wording not opened."
+    checked_against: "https://en.wikipedia.org/wiki/Powerball gives jackpot odds of 1 in 292,201,338 (5 of 69 white balls plus 1 of 26 red). Web search results: the odds are the same regardless of jackpot size; Bernal called the lottery 'mathematically stacked against you' and said it targets low-income communities; Cohen replied that everyone faces the same terrible odds. Wording not opened."
     context: >
       When a US jackpot grows past a billion dollars, ticket sales jump, even though the chance of winning stays the same. A critic says lotteries are marketed to poorer people; a defender says the odds are the same for everyone.
     standard_form:
@@ -610,3 +613,158 @@ entries:
     why: "Shows where the plain rule 'weigh how likely by how much' bends: huge prizes with tiny chances. Hard for this audience unless given a simple version (win 1,000,000 with chance 1 in 1,000,000)."
     use: exercise
     difficulty: 3
+
+  # ---------------- POPULAR ----------------
+  - id: "u11-strange-14000605"
+    pattern: acting on a long shot (stakes outweigh odds)
+    field: fiction
+    domain: war and politics
+    era: recent
+    author: "Christopher Markus and Stephen McFeely (screenplay); character Doctor Strange"
+    work: "Avengers: Infinity War (film), scene on the planet Titan"
+    year: 2018
+    where: "Wikiquote, 'Avengers: Infinity War'"
+    quote: "I went forward in time to view alternate futures. To see all the possible outcomes of the coming conflict. … 14,000,605. … One."
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikiquote.org/w/index.php?title=Avengers:_Infinity_War&action=raw (via Wikiquote); lines of Strange answering Star-Lord's 'How many did you see?' and Stark's 'How many did we win?', joined with cuts marked"
+    context: >
+      A group of heroes is about to fight a villain who can wipe out half of all life. A wizard, Doctor Strange, has looked at millions of possible futures to see how the battle ends, and reports that in only one of them do the heroes win.
+    standard_form:
+      - "P1: Strange has looked at 14,000,605 possible futures, and the heroes win in exactly one."
+      - "P2 (unstated): The futures he saw are a fair sample of what could happen, so one in 14 million is a fair measure of the chance."
+      - "P3 (unstated): Losing means catastrophe for everyone, and there is no safer option on offer."
+      - "C (implied): The heroes should still go on with the plan that leads to the winning future, because it is the only one that avoids the catastrophe."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "The mirror image of Han Solo: here the odds are given AND the stakes are weighed, so a one-in-14-million chance is rational to act on when every other path is a sure loss. Students can ask what P2 assumes (are all futures equally likely? is a count of futures a chance?). Good argument if P3 holds; a nice case where a very low chance is not the end of the reasoning."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u11-spock-odds-devil-in-the-dark"
+    pattern: counterfeit (precise odds from a bad model)
+    field: fiction
+    domain: science and exploration
+    era: past
+    author: "Gene L. Coon (writer); character Spock"
+    work: "Star Trek (original series), season 1, episode 'The Devil in the Dark' (1967)"
+    year: 1967
+    where: "Wikiquote, 'Star Trek: The Original Series', section 'The Devil in the Dark'"
+    quote: "there are approximately one hundred of us engaged in this search against one creature. The odds against you and I both being killed are two thousand, twenty eight point seven to one."
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikiquote.org/w/index.php?title=Star_Trek:_The_Original_Series&action=raw (via Wikiquote), Spock's reply to Kirk in 'The Devil in the Dark'; the opening 'Captain,' is left out"
+    context: >
+      Captain Kirk and his second-in-command Spock are on a mining colony where an unseen creature has been killing miners. Kirk says the two of them should not both go hunting it, and Spock replies with a number to show the risk is small.
+    standard_form:
+      - "P1: About 100 people are searching for one creature."
+      - "P2 (unstated): The creature is equally likely to attack any of them, and each attack is independent of the others."
+      - "P3: On that basis, the chance that both Kirk and Spock are killed is about 1 in 2,000."
+      - "C (implied): It is safe enough for both to go."
+    reconstructed: true
+    map: "P1 + P2 -> P3; P3 -> C"
+    why: "Precise odds are only as good as the model behind them. P2 is doubtful: Kirk and Spock would be hunting together, so if one is attacked the other is probably in danger too, and the 'one in 2,000' multiplies chances that are not independent (the same slip as in the Sally Clark case). Kirk's reply, that with such odds he may as well stay, is itself a quick case of weighing a number without checking it."
+    use: counterfeit
+    difficulty: 2
+
+  - id: "u11-rain-man-card-counting"
+    pattern: chances that do change (cards have a memory)
+    field: fiction
+    domain: gambling and games
+    era: past
+    author: "Barry Morrow and Ronald Bass (screenplay); characters Charlie and Raymond Babbitt"
+    work: "Rain Man (film)"
+    year: 1988
+    where: "Wikipedia, 'Rain Man', plot summary"
+    quote: null
+    paraphrase: true
+    checked: page
+    checked_against: "https://en.wikipedia.org/wiki/Rain_Man, plot summary: Charlie and Raymond return to Caesars Palace and 'devise a plan to win the needed money by playing blackjack and counting cards with Raymond's abilities'; Charlie wins $86,000. The explanation of why counting works (the remaining cards change the odds) is our own gloss on the plot, not the film's dialogue."
+    context: >
+      Charlie, a salesman in debt, travels with his older brother Raymond, who has autism and can do huge calculations in his head. In a Las Vegas casino Charlie has Raymond keep track of the cards in blackjack so that he can bet more when the cards left in the deck favour the player.
+    standard_form:
+      - "P1: In blackjack, cards that have been dealt are not put back before the next hand, so the cards left change from hand to hand."
+      - "P2: When a deck has had many low cards dealt, more high cards remain, which helps the player."
+      - "P3: Raymond can keep an exact count of what has been dealt."
+      - "C: By betting big only when the count favours him, Charlie can expect to win over many hands."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "A good argument that marks the limit of the gambler's fallacy: roulette has no memory, but a deck of cards does, so past results DO change the next chance. Students can sort 'independent' from 'dependent' draws using a deck drawn as 52 cards. Good argument; the plan is a bet on a small edge repeated many times, not a certainty."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u11-21-monty-hall"
+    pattern: base rate / conditional chance (counterintuitive)
+    field: fiction
+    domain: education
+    era: current
+    author: "Peter Steinfeld and Allan Loeb (screenplay); character Ben Campbell"
+    work: "21 (film)"
+    year: 2008
+    where: "Wikipedia, '21 (2008 film)', plot summary"
+    quote: null
+    paraphrase: true
+    checked: memory
+    checked_against: "https://en.wikipedia.org/wiki/21_(2008_film), plot summary: at MIT 'Professor Micky Rosa challenges Ben with the Monty Hall problem, which he solves'. That Ben's answer is to switch, with the reasoning below, is from memory of the scene and matches the standard solution (see the Monty Hall entry); the film's exact wording was not checked."
+    context: >
+      A maths professor, Micky Rosa, tests a student, Ben, with the Monty Hall puzzle: you pick one of three doors, the host opens another that hides a goat, and you may switch. Ben answers it correctly, which wins him a place on a team that counts cards at blackjack.
+    standard_form:
+      - "P1: My first pick is right with chance 1 in 3, so the car is behind one of the other two doors with chance 2 in 3."
+      - "P2: The host knows where the car is and always opens a goat door among the two I did not pick."
+      - "P3: So the whole 2 in 3 now sits on the one unopened door."
+      - "C: Switch."
+    reconstructed: true
+    map: "P1 + P2 -> P3; P3 -> C"
+    why: "A familiar film showing that a correct answer can feel wrong: shows the point that the host's knowledge (P2) is what matters. Pair with the vos Savant entry; the film scene is a short way into the frequency picture of 300 contestants. Good argument."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u11-office-gretzky"
+    pattern: counterfeit (chance ignoring cost)
+    field: fiction
+    domain: business and work
+    era: recent
+    author: "Writers of The Office (US); character Michael Scott"
+    work: "The Office (US), season 5, episode 'Michael Scott Paper Company'"
+    year: 2009
+    where: "Scene on a whiteboard, recalled; the episode title is confirmed by web search results (Sportskeeda, Sports Illustrated)"
+    quote: null
+    paraphrase: true
+    checked: memory
+    checked_against: "Scene from memory; web search results (not an opened page) agree that in season 5, episode 23, Michael writes on a whiteboard the line 'You miss 100% of the shots you don't take', crediting Wayne Gretzky and then himself. The Wikipedia page for the episode does not mention it."
+    context: >
+      Michael Scott, a branch manager, has left his job and started a small paper company with two former co-workers. To encourage them to take a risky chance, he writes a famous hockey saying on a whiteboard and signs it with his own name after the player's.
+    standard_form:
+      - "P1: If you do not take a shot, you cannot score."
+      - "P2 (unstated): So taking a shot is always worth it."
+      - "C: Take the risky chance."
+    reconstructed: true
+    map: "P1 + P2 -> C (broken: P2 ignores the chance of failing and what it costs)"
+    why: "A slogan that sounds like weighing chances but leaves out half of the weighing: P1 is true, but 'you miss all the shots you do not take' says nothing about how likely the shot is, or what a miss costs. A decision needs both the odds and what is at stake; a counterfeit of the unit's skill, and a funny one."
+    use: counterfeit
+    difficulty: 1
+
+  - id: "u11-simpsons-lottery-book"
+    pattern: counterfeit (a system to beat pure chance)
+    field: fiction
+    domain: satire
+    era: past
+    author: "John Swartzwelder (writer); character Homer Simpson"
+    work: "The Simpsons, season 3, episode 'Dog of Death'"
+    year: 1992
+    where: "Wikipedia, 'Dog of Death', plot and cultural references"
+    quote: null
+    paraphrase: true
+    checked: page
+    checked_against: "https://en.wikipedia.org/wiki/Dog_of_Death: Kent Brockman announces that people hoping to get tips on how to win the lottery have checked out every copy of Shirley Jackson's 'The Lottery' at the Springfield library; Homer is among them and throws the book into the fireplace after learning that it contains no hints and is 'a chilling tale of conformity gone mad'. The wider reasoning is our reading of the scene."
+    context: >
+      Springfield has a lottery fever. A news presenter says that people hoping for tips on winning the lottery have borrowed every copy of a short story called 'The Lottery' from the library, and Homer is one of them; the story is a grim tale and has nothing to do with winning.
+    standard_form:
+      - "P1: A book about 'the lottery' will tell you how to win the lottery."
+      - "P2 (unstated): There are tips that raise your chance of winning a lottery."
+      - "C (implied): So borrowing the book will improve my chance of winning."
+    reconstructed: true
+    map: "P1 + P2 -> C (broken: P1 rests on a title; P2 is false for a fair draw)"
+    why: "A satire that is a counterfeit on two levels: P1 trusts a title without reading it, and P2 supposes a draw of numbers by chance can be beaten with tips. The honest answer is the frequency one: one ticket in millions wins, whatever you read. Easy and funny; the lottery part is a side joke in an episode about the dog."
+    use: counterfeit
+    difficulty: 1

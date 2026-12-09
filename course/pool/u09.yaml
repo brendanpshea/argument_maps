@@ -2,545 +2,764 @@
 # `checked` is the LOWEST level among the quotes in the entry.
 unit: 9
 entries:
-- paraphrase: false
-  reconstructed: false
-  id: u09-hume-cause-defined
-  pattern: what a cause is (definition)
-  field: philosophy
-  era: past
-  author: David Hume
-  work: An Enquiry Concerning Human Understanding, section 7
-  year: 1748
-  where: Project Gutenberg ebook 9662; Cahn, Exploring Philosophy (Hume reading) has the nearby 'constantly conjoined' passage
-  quote: we may define a cause to be an object, followed by another, and where all the objects similar to the first are followed by objects similar to the second. Or in other words where, if the first object had not been, the second never had existed.
+- author: David Hume
   checked: page
-  checked_against: https://www.gutenberg.org/cache/epub/9662/pg9662.txt, section 7 ('Of the Idea of Necessary Connexion'), paragraph beginning 'Similar objects are always conjoined…'; Gutenberg italics markers dropped. Related Cahn wording at cahn.txt lines 5332 and 5507-5508 ('constantly conjoined').
-  context: 'Hume, an eighteenth-century Scottish philosopher, asks what we actually observe when we say one thing causes another. He gives two definitions: one in terms of regular succession, one in terms of what would have happened without the first thing.'
+  checked_against: https://www.gutenberg.org/cache/epub/9662/pg9662.txt, section 7 ('Of the Idea of Necessary Connexion'), paragraph beginning 'Similar objects are always conjoined…'; Gutenberg italics
+    markers dropped. Related Cahn wording at cahn.txt lines 5332 and 5507-5508 ('constantly conjoined').
+  context: 'Hume, an eighteenth-century Scottish philosopher, asks what we actually observe when we say one thing causes another. He gives two definitions: one in terms of regular succession, one in terms
+    of what would have happened without the first thing.'
+  difficulty: 2
+  era: past
+  field: philosophy
+  id: u09-hume-cause-defined
+  map: P1 + P2 -> C
+  paraphrase: false
+  pattern: what a cause is (definition)
+  quote: we may define a cause to be an object, followed by another, and where all the objects similar to the first are followed by objects similar to the second. Or in other words where, if the first object
+    had not been, the second never had existed.
+  reconstructed: false
   standard_form:
   - 'P1: We never observe a hidden ''power'' joining a cause to its effect, only one kind of event regularly followed by another.'
   - 'P2 (unstated): A definition of ''cause'' should only use what we can observe or test.'
   - 'C: A cause is an event followed by an effect, such that without the cause the effect would not have occurred.'
-  map: P1 + P2 -> C
-  why: 'Gives the two ideas the unit needs: regular succession (correlation) and ''if it had not been, the effect would not have been'' (the test an experiment tries to run). Useful to show why correlation alone is not yet the second idea.'
   use: lecture example
-  difficulty: 2
-- paraphrase: false
-  reconstructed: false
-  id: u09-mill-difference
-  pattern: controlled comparison (method of difference)
-  field: philosophy
-  era: past
-  author: John Stuart Mill
-  work: A System of Logic, Book III, chapter 8 (Of the Four Methods of Experimental Inquiry)
-  year: 1843
-  where: Project Gutenberg ebook 27942
-  quote: If an instance in which the phenomenon under investigation occurs, and an instance in which it does not occur, have every circumstance in common save one, that one occurring only in the former; the circumstance in which alone the two instances differ, is the effect, or the cause, or an indispensable part of the cause, of the phenomenon.
+  where: Project Gutenberg ebook 9662; Cahn, Exploring Philosophy (Hume reading) has the nearby 'constantly conjoined' passage
+  why: 'Gives the two ideas the unit needs: regular succession (correlation) and ''if it had not been, the effect would not have been'' (the test an experiment tries to run). Useful to show why correlation
+    alone is not yet the second idea.'
+  work: An Enquiry Concerning Human Understanding, section 7
+  year: 1748
+- author: John Stuart Mill
   checked: page
   checked_against: https://www.gutenberg.org/cache/epub/27942/pg27942.txt, Book III ch. 8, section 2 (Method of Difference), paragraph beginning 'Second Method…'; italic markers dropped.
-  context: 'Mill, a Victorian philosopher and economist, set out rules for finding causes by comparing cases. This one is the logic behind every controlled experiment: make two cases alike in everything but one thing.'
+  context: 'Mill, a Victorian philosopher and economist, set out rules for finding causes by comparing cases. This one is the logic behind every controlled experiment: make two cases alike in everything
+    but one thing.'
+  difficulty: 3
+  era: past
+  field: philosophy
+  id: u09-mill-difference
+  map: P1 + P2 -> C
+  paraphrase: false
+  pattern: controlled comparison (method of difference)
+  quote: If an instance in which the phenomenon under investigation occurs, and an instance in which it does not occur, have every circumstance in common save one, that one occurring only in the former;
+    the circumstance in which alone the two instances differ, is the effect, or the cause, or an indispensable part of the cause, of the phenomenon.
+  reconstructed: false
   standard_form:
   - 'P1: Case A has the phenomenon and case B lacks it.'
   - 'P2: A and B are alike in every circumstance except one, X, which only A has.'
   - 'C: X is the cause, or an indispensable part of the cause, of the phenomenon.'
-  map: P1 + P2 -> C
-  why: States the logic of the controlled experiment and the natural experiment; P2 is the hard part (how do we know the cases are alike in everything else?), which is where confounders and randomization enter.
   use: lecture example
-  difficulty: 3
-- paraphrase: false
-  reconstructed: false
-  id: u09-mill-posthoc
-  pattern: post hoc / cum hoc
-  field: philosophy
-  era: past
-  author: John Stuart Mill
-  work: A System of Logic, Book V, chapter 5 (Fallacies of Generalization)
-  year: 1843
   where: Project Gutenberg ebook 27942
-  quote: The most vulgar form of this fallacy is that which is commonly called post hoc, ergo propter hoc, or, cum hoc, ergo propter hoc. As when it was inferred that England owed her industrial pre-eminence to her restrictions on commerce
+  why: States the logic of the controlled experiment and the natural experiment; P2 is the hard part (how do we know the cases are alike in everything else?), which is where confounders and randomization
+    enter.
+  work: A System of Logic, Book III, chapter 8 (Of the Four Methods of Experimental Inquiry)
+  year: 1843
+- author: John Stuart Mill
   checked: page
   checked_against: https://www.gutenberg.org/cache/epub/27942/pg27942.txt, Book V ch. 5, paragraph beginning 'There may, however, be incorrect generalization…'; italic markers dropped; text cut at 'commerce'.
-  context: 'Mill names the fallacy of inferring a cause from mere succession or togetherness (''after this, therefore because of this''; ''with this, therefore because of this''). His own example: a country grew rich while it had trade restrictions, so people said the restrictions made it rich.'
+  context: 'Mill names the fallacy of inferring a cause from mere succession or togetherness (''after this, therefore because of this''; ''with this, therefore because of this''). His own example: a country
+    grew rich while it had trade restrictions, so people said the restrictions made it rich.'
+  difficulty: 1
+  era: past
+  field: philosophy
+  id: u09-mill-posthoc
+  map: P1 + P2 -> C (weak)
+  paraphrase: false
+  pattern: post hoc / cum hoc
+  quote: The most vulgar form of this fallacy is that which is commonly called post hoc, ergo propter hoc, or, cum hoc, ergo propter hoc. As when it was inferred that England owed her industrial pre-eminence
+    to her restrictions on commerce
+  reconstructed: false
   standard_form:
   - 'P1: England became industrially pre-eminent.'
   - 'P2: England had restrictions on commerce at the time.'
   - 'C (the bad inference): The restrictions caused England''s pre-eminence.'
   - 'Mill''s point: P1 and P2 together do not support C.'
-  map: P1 + P2 -> C (weak)
-  why: A named historical case of post hoc and cum hoc with the unstated premise visible (anything present at the time is the cause), and an 1843 example with no modern politics to untangle.
   use: lecture example
-  difficulty: 1
-- paraphrase: false
-  reconstructed: false
-  id: u09-bacon-votive-tablets
-  pattern: selection (counting only the hits)
-  field: philosophy
-  era: past
-  author: Francis Bacon
-  work: Novum Organum, Book I, aphorism 46 (the story is told of Diagoras)
-  year: 1620
-  where: Project Gutenberg ebook 45988
-  quote: It was well answered by him who was shown in a temple the votive tablets suspended by such as had escaped the peril of shipwreck, and was pressed as to whether he would then recognize the power of the gods, by an inquiry, But where are the portraits of those who have perished in spite of their vows?
+  where: Project Gutenberg ebook 27942
+  why: A named historical case of post hoc and cum hoc with the unstated premise visible (anything present at the time is the cause), and an 1843 example with no modern politics to untangle.
+  work: A System of Logic, Book V, chapter 5 (Fallacies of Generalization)
+  year: 1843
+- author: Francis Bacon
   checked: page
   checked_against: https://www.gutenberg.org/cache/epub/45988/pg45988.txt, aphorism XLVI; the footnote marker '[15]' after 'him' removed.
-  context: Bacon, a founder of modern science, retells an old story. Sailors who survived storms hung painted thank-you tablets in a temple, as proof that prayer saved them. A skeptic asked where the paintings were of those who prayed and drowned anyway.
+  context: Bacon, a founder of modern science, retells an old story. Sailors who survived storms hung painted thank-you tablets in a temple, as proof that prayer saved them. A skeptic asked where the paintings
+    were of those who prayed and drowned anyway.
+  difficulty: 1
+  era: past
+  field: philosophy
+  id: u09-bacon-votive-tablets
+  map: P1 -> C; P2 -x (P1 -> C)
+  paraphrase: false
+  pattern: selection (counting only the hits)
+  quote: It was well answered by him who was shown in a temple the votive tablets suspended by such as had escaped the peril of shipwreck, and was pressed as to whether he would then recognize the power
+    of the gods, by an inquiry, But where are the portraits of those who have perished in spite of their vows?
+  reconstructed: false
   standard_form:
   - 'P1: The temple displays many sailors who prayed and survived.'
   - 'P2 (unstated): The sailors who prayed and drowned cannot paint tablets, so are missing from the display.'
   - 'C (the visitor''s argument): Prayer saves sailors.'
   - 'Objection: The sample is selected by survival, so it cannot show that prayer made a difference.'
-  map: P1 -> C; P2 -x (P1 -> C)
-  why: 'The oldest clear case of the selection rival: the evidence we see has been filtered by the outcome. Pairs with Bacon''s remark that believers ''neglect and pass over'' the failures.'
   use: lecture example
-  difficulty: 1
-- paraphrase: false
-  reconstructed: false
-  id: u09-mill-plurality
-  pattern: one effect, several possible causes
-  field: philosophy
-  era: past
-  author: John Stuart Mill
-  work: A System of Logic, Book III, chapter 10 (Of Plurality of Causes)
-  year: 1843
-  where: Project Gutenberg ebook 27942
-  quote: 'it is not true that the same phenomenon is always produced by the same cause: the effect a may sometimes arise from A, sometimes from B.'
+  where: Project Gutenberg ebook 45988
+  why: 'The oldest clear case of the selection rival: the evidence we see has been filtered by the outcome. Pairs with Bacon''s remark that believers ''neglect and pass over'' the failures.'
+  work: Novum Organum, Book I, aphorism 46 (the story is told of Diagoras)
+  year: 1620
+- author: John Stuart Mill
   checked: page
   checked_against: https://www.gutenberg.org/cache/epub/27942/pg27942.txt, heading 'Plurality Of Causes'; italics dropped. Found by grep of 'it is not true that the same phenomenon'.
   context: Mill warns that finding one cause of an effect does not show it is the only one. A death can come from poison, a fall or an illness.
+  difficulty: 2
+  era: past
+  field: philosophy
+  id: u09-mill-plurality
+  map: P1 -> C
+  paraphrase: false
+  pattern: one effect, several possible causes
+  quote: 'it is not true that the same phenomenon is always produced by the same cause: the effect a may sometimes arise from A, sometimes from B.'
+  reconstructed: false
   standard_form:
   - 'P1: The same effect can arise from different causes on different occasions.'
   - 'C: Finding a cause for the effect in one case does not show that every case of the effect has that cause.'
-  map: P1 -> C
-  why: Guards against over-reading a causal finding ('smoking causes lung cancer' does not say every lung cancer is from smoking). A short, safe companion to the four rivals.
   use: exercise
-  difficulty: 2
-- paraphrase: false
-  reconstructed: true
-  id: u09-snow-broad-street
-  pattern: common-factor search; test by exceptions
-  field: medicine
-  era: past
-  author: John Snow
-  work: On the Mode of Communication of Cholera, 2nd edition, section on the Broad Street outbreak
-  year: 1855
-  where: Project Gutenberg ebook 72894
-  quote: there was no other circumstance or agent common to the circumscribed locality in which this sudden increase of cholera occurred, and not extending beyond it, except the water of the above mentioned pump.
+  where: Project Gutenberg ebook 27942
+  why: Guards against over-reading a causal finding ('smoking causes lung cancer' does not say every lung cancer is from smoking). A short, safe companion to the four rivals.
+  work: A System of Logic, Book III, chapter 10 (Of Plurality of Causes)
+  year: 1843
+- author: John Snow
   checked: page
   checked_against: https://www.gutenberg.org/cache/epub/72894/pg72894.txt, paragraph beginning 'As soon as I became acquainted with the situation and extent of this irruption of cholera…'
-  context: In late August 1854, hundreds of people died of cholera within days in one small part of London. Most doctors blamed bad air; Snow, a physician, mapped the deaths and looked for what the victims had in common.
+  context: In late August 1854, hundreds of people died of cholera within days in one small part of London. Most doctors blamed bad air; Snow, a physician, mapped the deaths and looked for what the victims
+    had in common.
+  difficulty: 2
+  era: past
+  field: medicine
+  figures:
+  - 'Attacks by day after the handle was removed: 8 Sept, 12; 9th, 11; 10th, 5; 11th, 5; 12th, 1 (Snow 1855, Gutenberg 72894, Broad Street section)'
+  - Only 10 deaths in houses nearer another pump; in 5 of them the family sent to the Broad Street pump anyway (same source)
+  - 'Poland Street workhouse: 5 cholera deaths among 535 inmates, who had their own well; brewery: none of 70+ workmen died (same source)'
+  id: u09-snow-broad-street
+  map: P1 + P2 + P3 -> C
+  paraphrase: false
+  pattern: common-factor search; test by exceptions
+  quote: there was no other circumstance or agent common to the circumscribed locality in which this sudden increase of cholera occurred, and not extending beyond it, except the water of the above mentioned
+    pump.
+  reconstructed: true
   standard_form:
   - 'P1: Deaths cluster tightly around the Broad Street pump.'
   - 'P2: Nearly all who died drank that pump''s water, including some who lived nearer other pumps; a workhouse inside the area with its own well, and a brewery''s workers, mostly escaped.'
   - 'P3: No other circumstance common to the area and not beyond it was found.'
   - 'C: The pump water carried the cause of the outbreak.'
-  map: P1 + P2 + P3 -> C
-  why: 'Shows a common factor found by testing exceptions on both sides (people who drank and died away from the pump; people near it who did not drink and lived). Messy and teachable: the epidemic was already declining when the handle was removed on 8 September.'
-  figures:
-  - 'Attacks by day after the handle was removed: 8 Sept, 12; 9th, 11; 10th, 5; 11th, 5; 12th, 1 (Snow 1855, Gutenberg 72894, Broad Street section)'
-  - Only 10 deaths in houses nearer another pump; in 5 of them the family sent to the Broad Street pump anyway (same source)
-  - 'Poland Street workhouse: 5 cholera deaths among 535 inmates, who had their own well; brewery: none of 70+ workmen died (same source)'
   use: story
-  difficulty: 2
-- paraphrase: false
-  reconstructed: true
-  id: u09-snow-grand-experiment
-  pattern: natural experiment
-  field: medicine
-  era: past
-  author: John Snow
-  work: On the Mode of Communication of Cholera, 2nd edition, section on the south London water companies
-  year: 1855
   where: Project Gutenberg ebook 72894
-  quote: The experiment, too, was on the grandest scale. No fewer than three hundred thousand people of both sexes, of every age and occupation … were divided into two groups without their choice, and, in most cases, without their knowledge
+  why: 'Shows a common factor found by testing exceptions on both sides (people who drank and died away from the pump; people near it who did not drink and lived). Messy and teachable: the epidemic was
+    already declining when the handle was removed on 8 September.'
+  work: On the Mode of Communication of Cholera, 2nd edition, section on the Broad Street outbreak
+  year: 1855
+- author: John Snow
   checked: page
-  checked_against: https://www.gutenberg.org/cache/epub/72894/pg72894.txt, paragraph beginning 'The experiment, too, was on the grandest scale.'; cut at '…' after 'occupation'. Table row figures from the same page.
-  context: In south London in 1854, two water companies supplied pipes to houses on the same streets, often neighbouring houses. One company took its water from sewage-polluted parts of the Thames, the other from cleaner water upstream, so Snow could compare their customers.
+  checked_against: https://www.gutenberg.org/cache/epub/72894/pg72894.txt, paragraph beginning 'The experiment, too, was on the grandest scale.'; cut at '…' after 'occupation'. Table row figures from the
+    same page.
+  context: In south London in 1854, two water companies supplied pipes to houses on the same streets, often neighbouring houses. One company took its water from sewage-polluted parts of the Thames, the
+    other from cleaner water upstream, so Snow could compare their customers.
+  difficulty: 2
+  era: past
+  field: medicine
+  figures:
+  - 'Southwark and Vauxhall: 40,046 houses, 1,263 cholera deaths, 315 per 10,000 houses (Snow 1855, summary table)'
+  - 'Lambeth Company: 26,107 houses, 98 deaths, 37 per 10,000 houses (same)'
+  - 'Rest of London: 256,423 houses, 1,422 deaths, 59 per 10,000 houses (same)'
+  - 'Snow: mortality ''between eight and nine times as great'' in Southwark and Vauxhall houses (same)'
+  id: u09-snow-grand-experiment
+  map: P1 + P4 -> (groups comparable); (groups comparable) + P2 + P3 -> C
+  paraphrase: false
+  pattern: natural experiment
+  quote: The experiment, too, was on the grandest scale. No fewer than three hundred thousand people of both sexes, of every age and occupation … were divided into two groups without their choice, and,
+    in most cases, without their knowledge
+  reconstructed: true
   standard_form:
   - 'P1: Neighbouring houses were supplied by one of two companies, assigned by history, not by the residents'' choice.'
   - 'P2: One company''s water carried London''s sewage; the other''s did not.'
   - 'P3: Cholera deaths were many times higher in the houses with the sewage water.'
   - 'P4 (unstated): The two groups were otherwise alike (same streets, ranks and occupations).'
   - 'C: Polluted water causes cholera.'
-  map: P1 + P4 -> (groups comparable); (groups comparable) + P2 + P3 -> C
-  why: 'A natural experiment: nobody randomized, but the assignment was effectively unrelated to anything else about the households, which answers the confounder rival. Students can test P4 themselves.'
-  figures:
-  - 'Southwark and Vauxhall: 40,046 houses, 1,263 cholera deaths, 315 per 10,000 houses (Snow 1855, summary table)'
-  - 'Lambeth Company: 26,107 houses, 98 deaths, 37 per 10,000 houses (same)'
-  - 'Rest of London: 256,423 houses, 1,422 deaths, 59 per 10,000 houses (same)'
-  - 'Snow: mortality ''between eight and nine times as great'' in Southwark and Vauxhall houses (same)'
   use: story
-  difficulty: 2
-- paraphrase: false
-  reconstructed: true
-  id: u09-lind-scurvy
-  pattern: controlled comparison (small trial)
-  field: medicine
-  era: past
-  author: James Lind
-  work: A Treatise of the Scurvy, Part II, chapter 4
-  year: 1753
-  where: Internet Archive, 'treatisescurvyt00lind' (1753 edition, OCR full text)
-  quote: Their cases were as similar as I could have them. … The consequence was, that the most sudden and visible good effects were perceived from the use of the oranges and lemons
+  where: Project Gutenberg ebook 72894
+  why: 'A natural experiment: nobody randomized, but the assignment was effectively unrelated to anything else about the households, which answers the confounder rival. Students can test P4 themselves.'
+  work: On the Mode of Communication of Cholera, 2nd edition, section on the south London water companies
+  year: 1855
+- author: James Lind
   checked: page
-  checked_against: https://archive.org/stream/treatisescurvyt00lind/treatisescurvyt00lind_djvu.txt; OCR prints long s as f ('as fimilar as I could have'; 'the moft fudden and vifible good effects were perceived from the ufe of the oranges and lemons'); spelling modernised, cut at '…' across a long passage.
-  context: In 1747 a Navy surgeon, Lind, took twelve sailors with scurvy on one ship, kept their conditions and diet alike, and gave six pairs of them six different remedies (cider, vinegar, sea-water, oranges and lemons and others). The pair on oranges and lemons recovered fastest.
+  checked_against: https://archive.org/stream/treatisescurvyt00lind/treatisescurvyt00lind_djvu.txt; OCR prints long s as f ('as fimilar as I could have'; 'the moft fudden and vifible good effects were perceived
+    from the ufe of the oranges and lemons'); spelling modernised, cut at '…' across a long passage.
+  context: In 1747 a Navy surgeon, Lind, took twelve sailors with scurvy on one ship, kept their conditions and diet alike, and gave six pairs of them six different remedies (cider, vinegar, sea-water,
+    oranges and lemons and others). The pair on oranges and lemons recovered fastest.
+  difficulty: 2
+  era: past
+  field: medicine
+  figures:
+  - 12 patients, 6 pairs, 6 treatments (Lind 1753, Part II ch. 4)
+  - 'Oranges and lemons pair: one fit for duty after six days (same)'
+  id: u09-lind-scurvy
+  map: P1 + P2 + P3 + P4 -> C
+  paraphrase: false
+  pattern: controlled comparison (small trial)
+  quote: Their cases were as similar as I could have them. … The consequence was, that the most sudden and visible good effects were perceived from the use of the oranges and lemons
+  reconstructed: true
   standard_form:
   - 'P1: Twelve patients with similar cases lived on the same ship with the same diet.'
   - 'P2: Each pair got a different remedy.'
   - 'P3: The pair given oranges and lemons improved most (one was fit for duty in six days).'
   - 'P4 (unstated): Nothing else systematically differed between the pairs.'
   - 'C: Oranges and lemons are the best remedy for scurvy among those tried.'
-  map: P1 + P2 + P3 + P4 -> C
-  why: 'An early controlled trial (two sailors per treatment is tiny, and Lind did not himself decide it was citrus that mattered, which makes this an instructive mess: a good design with a small sample and a cautious author).'
-  figures:
-  - 12 patients, 6 pairs, 6 treatments (Lind 1753, Part II ch. 4)
-  - 'Oranges and lemons pair: one fit for duty after six days (same)'
   use: story
-  difficulty: 2
-- paraphrase: false
-  reconstructed: false
-  id: u09-fisher-genotype
-  pattern: common cause (confounder) offered as rival
-  field: science
-  era: past
-  author: R. A. Fisher
-  work: Cancer and Smoking, letter in Nature 182, p. 596
-  year: 1958
-  where: Collected Papers no. 276 (transcribed on the University of York 'histstat' site; not openable from the course environment)
-  quote: cigarette smoking and lung cancer, though not mutually causative, are both influenced by a common cause, in this case the individual genotype
+  where: Internet Archive, 'treatisescurvyt00lind' (1753 edition, OCR full text)
+  why: 'An early controlled trial (two sailors per treatment is tiny, and Lind did not himself decide it was citrus that mattered, which makes this an instructive mess: a good design with a small sample
+    and a cautious author).'
+  work: A Treatise of the Scurvy, Part II, chapter 4
+  year: 1753
+- author: R. A. Fisher
   checked: summary
-  checked_against: Web search result reporting the Nature letter's wording via the York transcription (york.ac.uk/depts/maths/histstat/fisher276.htm); page could not be fetched. Fisher's July 1958 letter in Nature 182, p. 108 makes the same point.
-  context: Ronald Fisher, one of the founders of modern statistics and himself a pipe smoker, answered the early studies linking cigarettes to lung cancer. He said the link might not be causal if some inherited trait made people both likelier to smoke and likelier to get cancer.
+  checked_against: 'Web search result reporting the Nature letter''s wording via the York transcription (york.ac.uk/depts/maths/histstat/fisher276.htm); York page could not be fetched (not reachable) and
+    BMJ/PMC copy of Fisher''s 1957 letter (PMC1961712) is scanned images with no text. Fisher''s July 1958 letter in Nature 182, p. 108 makes the same point.; Fisher''s opposition and the Nature letter''s
+    citation (Aug 1958, vol 182 no 4635, p. 596) confirmed at https://en.wikipedia.org/wiki/Ronald_Fisher, which does not give the sentence. Note: Wikipedia dates this Nature letter August 1958 and the
+    BMJ letter 6 July 1957; the Nature letter of July 1958 (p. 108) is a separate earlier one.'
+  context: Ronald Fisher, one of the founders of modern statistics and himself a pipe smoker, answered the early studies linking cigarettes to lung cancer. He said the link might not be causal if some inherited
+    trait made people both likelier to smoke and likelier to get cancer.
+  difficulty: 2
+  era: past
+  field: science
+  id: u09-fisher-genotype
+  map: P1 + P2 + P3 -> C
+  paraphrase: false
+  pattern: common cause (confounder) offered as rival
+  quote: cigarette smoking and lung cancer, though not mutually causative, are both influenced by a common cause, in this case the individual genotype
+  reconstructed: false
   standard_form:
   - 'P1: Smokers get lung cancer more often than non-smokers.'
   - 'P2: An inherited trait (genotype) could make people both more likely to smoke and more likely to get lung cancer.'
   - 'P3 (unstated): Nobody has shown that this trait does not exist or is not the whole explanation.'
   - 'C: The association alone does not show that smoking causes lung cancer.'
-  map: P1 + P2 + P3 -> C
-  why: 'A real, well-formed common-cause objection from a famous scientist. Its quality is disputed: it was possible in principle but unsupported, and later evidence (dose-response, twin studies, quitting) told against it. Good for asking what each fact would do to the objection.'
   use: lecture example
+  where: Collected Papers no. 276 (transcribed on the University of York 'histstat' site; not openable from the course environment)
+  why: 'A real, well-formed common-cause objection from a famous scientist. Its quality is disputed: it was possible in principle but unsupported, and later evidence (dose-response, twin studies, quitting)
+    told against it. Good for asking what each fact would do to the objection.'
+  work: Cancer and Smoking, letter in Nature 182, p. 596
+  year: 1958
+- author: Advisory Committee to the U.S. Surgeon General
+  checked: page
+  checked_against: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3972968/ (Samet et al., Am J Respir Crit Care Med 2014), Table 1 ''Conclusions reached by the Advisory Committee to the Surgeon General in 1964'',
+    Lung cancer row: the table reproduces the committee''s conclusion verbatim; the report itself was not opened. Committee size (10 members) and ''more than 7,000'' articles confirmed at https://en.wikipedia.org/wiki/Smoking_and_Health;
+    the same PMC article says the committee considered and set aside Fisher''s ''constitutional hypothesis''.'
+  context: After years of studies, a committee of ten experts, chosen because none had taken a public position on smoking, reviewed more than 7,000 articles and said in 1964 that smoking causes lung cancer
+    in men. The report is the main route from 'association' to 'cause' in the story of tobacco.
   difficulty: 2
-- paraphrase: false
-  reconstructed: true
-  id: u09-surgeon-general-1964
-  pattern: causal conclusion after many lines of evidence
-  field: medicine
   era: past
-  author: Advisory Committee to the U.S. Surgeon General
-  work: 'Smoking and Health: Report of the Advisory Committee to the Surgeon General of the Public Health Service'
-  year: 1964
-  where: U.S. National Library of Medicine profiles site 'The 1964 Report on Smoking and Health'; conclusion reproduced in a PubMed Central article
+  field: medicine
+  figures:
+  - Committee of 10 members; analysed more than 7,000 scientific articles (Wikipedia, 'Smoking and Health'; the 'more than 150 consultants' figure was not found and is dropped)
+  - 'Nine- to ten-fold risk for average smokers and twenty-fold for heavy smokers: NOT confirmed by any page opened; do not put on a slide without checking the report'
+  id: u09-surgeon-general-1964
+  map: P1 + P2 + P3 -> C
+  paraphrase: false
+  pattern: causal conclusion after many lines of evidence
   quote: Cigarette smoking is causally related to lung cancer in men; the magnitude of the effect of cigarette smoking far outweighs all other factors.
-  checked: summary
-  checked_against: Web search result reporting the report's conclusion as reproduced in a PubMed Central article (pmc.ncbi.nlm.nih.gov/articles/PMC3972968); original page not opened.
-  context: After years of studies, a committee of ten experts (some smokers) reviewed over 7,000 articles and said in 1964 that smoking causes lung cancer. The report is the main route from 'association' to 'cause' in the story of tobacco.
+  reconstructed: true
   standard_form:
   - 'P1: Many studies of different kinds find that smokers get lung cancer more often.'
   - 'P2: The risk rises with the amount smoked (a dose-response pattern) and falls for those who quit.'
   - 'P3: Smoking comes before the cancer, and rival explanations (genes, reverse causation, bias) do not fit the data.'
   - 'C: Smoking causes lung cancer.'
-  map: P1 + P2 + P3 -> C
-  why: 'Shows how a causal conclusion is built from several kinds of evidence, each answering a different rival. Check P2 and P3 against the report before use: they are the committee''s reasoning as widely summarised, not quoted.'
-  figures:
-  - 'Average smokers: nine- to ten-fold risk of lung cancer compared with non-smokers; heavy smokers at least twenty-fold (reported summary of the 1964 report; check against NLM page)'
-  - Over 7,000 articles reviewed with help of more than 150 consultants (same summary)
   use: lecture example
-  difficulty: 2
-- paraphrase: false
-  reconstructed: true
-  id: u09-hill-act-on-evidence
-  pattern: acting on imperfect causal evidence
-  field: medicine
-  era: past
-  author: Austin Bradford Hill
-  work: 'The Environment and Disease: Association or Causation?, Proceedings of the Royal Society of Medicine 58'
-  year: 1965
-  where: Wikiquote, 'Austin Bradford Hill' (sourced section)
-  quote: All scientific work is incomplete – whether it be observational or experimental. All scientific work is liable to be upset or modified by advancing knowledge. That does not confer upon us a freedom to ignore the knowledge we already have, or to postpone the action that it appears to demand at a given time.
+  where: U.S. National Library of Medicine 'The 1964 Report on Smoking and Health' (profiles.nlm.nih.gov); conclusion reproduced in Table 1 of PMC3972968
+  why: 'Shows how a causal conclusion is built from several kinds of evidence, each answering a different rival. Check P2 and P3 against the report before use: they are the committee''s reasoning as widely
+    summarised, not quoted.'
+  work: 'Smoking and Health: Report of the Advisory Committee to the Surgeon General of the Public Health Service'
+  year: 1964
+- author: Austin Bradford Hill
   checked: page
   checked_against: https://en.wikiquote.org/wiki/Austin_Bradford_Hill (opened via action=raw), sourced quotation under 'Sourced', citing the 1965 paper; via Wikiquote.
-  context: 'Hill, the statistician who helped show that smoking causes lung cancer, gave a lecture on when an association should be treated as a cause. This is the conclusion of the lecture: no evidence is perfect, but that is no reason to do nothing.'
+  context: 'Hill, the statistician who helped show that smoking causes lung cancer, gave a lecture on when an association should be treated as a cause. This is the conclusion of the lecture: no evidence
+    is perfect, but that is no reason to do nothing.'
+  difficulty: 2
+  era: past
+  field: medicine
+  id: u09-hill-act-on-evidence
+  map: P1 + P2 -> C
+  paraphrase: false
+  pattern: acting on imperfect causal evidence
+  quote: All scientific work is incomplete – whether it be observational or experimental. All scientific work is liable to be upset or modified by advancing knowledge. That does not confer upon us a freedom
+    to ignore the knowledge we already have, or to postpone the action that it appears to demand at a given time.
+  reconstructed: true
   standard_form:
   - 'P1: All scientific work, observational or experimental, is incomplete.'
   - 'P2: Waiting for certainty would mean never acting.'
   - 'C: We may not ignore the evidence we have or postpone action it appears to demand.'
-  map: P1 + P2 -> C
-  why: 'Gives the other side of ''correlation is not causation'': demanding perfect proof can itself be a bad argument. Use with the Fisher entry for a pair of positions to compare.'
   use: lecture example
-  difficulty: 2
-- paraphrase: false
-  reconstructed: true
-  id: u09-salmon-pottery
-  pattern: common cause
-  field: other
-  era: recent
-  author: Merrilee Salmon
-  work: Introduction to Logic and Critical Thinking, 6th ed., chapter 5, 'Ignoring a Common Cause'
-  year: 2013
-  where: Course book (Salmon), chapter 5, section VI; same example not tied to a later edition
-  quote: sites that contain pottery frequently have fragments of grinding stones (used for grinding corn) as well. But they do not conclude that the presence of pottery causes the presence of grinding stones
+  where: Wikiquote, 'Austin Bradford Hill' (sourced section)
+  why: 'Gives the other side of ''correlation is not causation'': demanding perfect proof can itself be a bad argument. Use with the Fisher entry for a pair of positions to compare.'
+  work: 'The Environment and Disease: Association or Causation?, Proceedings of the Royal Society of Medicine 58'
+  year: 1965
+- author: Merrilee Salmon
   checked: text
   checked_against: salmon.txt lines 9823-9825; cut after 'as well' joins two adjacent sentences; page break not involved.
   context: Archaeologists digging in Central and North America often find broken pottery and broken grinding stones in the same places. The textbook asks why nobody concludes that one caused the other.
+  difficulty: 1
+  era: recent
+  field: other
+  id: u09-salmon-pottery
+  map: P2 -> C; P1 -x (pottery causes grinding stones)
+  paraphrase: false
+  pattern: common cause
+  quote: sites that contain pottery frequently have fragments of grinding stones (used for grinding corn) as well. But they do not conclude that the presence of pottery causes the presence of grinding stones
+  reconstructed: true
   standard_form:
   - 'P1: Sites with pottery usually also have grinding stones.'
   - 'P2: Both are left by people who lived at the site.'
   - 'C: The association is due to a common cause (human habitation), not to pottery causing grinding stones or the reverse.'
-  map: P2 -> C; P1 -x (pottery causes grinding stones)
-  why: 'The cleanest harmless common-cause case: students can see the confounder instantly because there is no pull of belief. Good warm-up before smoking and phones.'
   use: exercise
-  difficulty: 1
-- paraphrase: false
-  reconstructed: true
-  id: u09-salmon-barometer
-  pattern: common cause
-  field: science
-  era: recent
-  author: Merrilee Salmon
-  work: Introduction to Logic and Critical Thinking, 6th ed., chapter 5
+  where: Course book (Salmon), chapter 5, section VI; same example not tied to a later edition
+  why: 'The cleanest harmless common-cause case: students can see the confounder instantly because there is no pull of belief. Good warm-up before smoking and phones.'
+  work: Introduction to Logic and Critical Thinking, 6th ed., chapter 5, 'Ignoring a Common Cause'
   year: 2013
-  where: Course book (Salmon), chapter 5, section VI
-  quote: a sharp drop in atmospheric pressure, accounts for the regular association between stormy weather and falling barometers.
+- author: Merrilee Salmon
   checked: text
   checked_against: salmon.txt line 9844 (one-line paragraph; the quoted words are inside it).
   context: Falling barometers reliably come just before storms. The textbook uses this to show how an association can be real, regular and still not a case of one thing causing the other.
+  difficulty: 1
+  era: recent
+  field: science
+  id: u09-salmon-barometer
+  map: P2 -> C; P1 -x (barometer fall causes storm)
+  paraphrase: false
+  pattern: common cause
+  quote: a sharp drop in atmospheric pressure, accounts for the regular association between stormy weather and falling barometers.
+  reconstructed: true
   standard_form:
   - 'P1: Barometer readings fall shortly before storms, very reliably.'
   - 'P2: A drop in air pressure causes both the barometer reading and the storm.'
   - 'C: Pushing a barometer''s needle up would not prevent a storm.'
-  map: P2 -> C; P1 -x (barometer fall causes storm)
-  why: 'The ''intervention'' test in one line: if we changed A directly, would B change? Introduces the idea that experiments work by changing one thing ourselves.'
   use: lecture example
-  difficulty: 1
-- paraphrase: false
-  reconstructed: false
-  id: u09-salmon-wednesdays
-  pattern: post hoc
-  field: other
-  era: recent
-  author: Merrilee Salmon
-  work: Introduction to Logic and Critical Thinking, 6th ed., chapter 5, 'Confusing Coincidental Relationships with Causes'
-  year: 2013
   where: Course book (Salmon), chapter 5, section VI
-  quote: If you receive bad news on three successive Wednesdays and conclude that Wednesday is your unlucky day (that this day of the week somehow causes you to receive bad news), you are committing a post hoc fallacy.
+  why: 'The ''intervention'' test in one line: if we changed A directly, would B change? Introduces the idea that experiments work by changing one thing ourselves.'
+  work: Introduction to Logic and Critical Thinking, 6th ed., chapter 5
+  year: 2013
+- author: Merrilee Salmon
   checked: text
   checked_against: salmon.txt lines 9780-9783 (page breaks not within the quoted span).
-  context: Salmon explains the post hoc fallacy, concluding that something caused an event because it came first. She gives a student-sized example and then notes that not much effort is required to recall momentous events in other months too.
+  context: Salmon explains the post hoc fallacy, concluding that something caused an event because it came first. She gives a student-sized example and then notes that not much effort is required to recall
+    momentous events in other months too.
+  difficulty: 1
+  era: recent
+  field: other
+  id: u09-salmon-wednesdays
+  map: P1 -> C (weak)
+  paraphrase: false
+  pattern: post hoc
+  quote: If you receive bad news on three successive Wednesdays and conclude that Wednesday is your unlucky day (that this day of the week somehow causes you to receive bad news), you are committing a post
+    hoc fallacy.
+  reconstructed: false
   standard_form:
   - 'P1: Bad news came on three Wednesdays in a row.'
   - 'C (fallacious): Wednesday causes bad news.'
   - 'Why it fails: three cases is a coincidence-sized sample, and other weekdays were not counted.'
-  map: P1 -> C (weak)
-  why: A tiny post hoc case that is also a chance case (the first of the four rivals). Students can name how many Wednesdays would be needed and what to compare them with.
   use: exercise
-  difficulty: 1
-- paraphrase: false
-  reconstructed: true
-  id: u09-salmon-placebo
-  pattern: controlled, blinded experiment
-  field: medicine
-  era: recent
-  author: Merrilee Salmon
-  work: Introduction to Logic and Critical Thinking, 6th ed., chapter 5, on controlled experiments
+  where: Course book (Salmon), chapter 5, section VI
+  why: A tiny post hoc case that is also a chance case (the first of the four rivals). Students can name how many Wednesdays would be needed and what to compare them with.
+  work: Introduction to Logic and Critical Thinking, 6th ed., chapter 5, 'Confusing Coincidental Relationships with Causes'
   year: 2013
-  where: Course book (Salmon), chapter 5, section on double-blind experiments
-  quote: members of the control group receive some inert substance (called a placebo) such as a sugar pill, whereas members of the experimental group get the drug. The people receiving these substances do not know whether they are members of the control group or the experimental group
+- author: Merrilee Salmon
   checked: text
   checked_against: salmon.txt lines 9182-9184 (line break after 'control'; no page break inside).
-  context: The textbook describes why drug trials give the comparison group a fake pill and keep both groups, and the investigators, unaware of who got what, since people often improve just because they believe they are being treated.
+  context: The textbook describes why drug trials give the comparison group a fake pill and keep both groups, and the investigators, unaware of who got what, since people often improve just because they
+    believe they are being treated.
+  difficulty: 1
+  era: recent
+  field: medicine
+  id: u09-salmon-placebo
+  map: P1 + P2 -> C
+  paraphrase: false
+  pattern: controlled, blinded experiment
+  quote: members of the control group receive some inert substance (called a placebo) such as a sugar pill, whereas members of the experimental group get the drug. The people receiving these substances
+    do not know whether they are members of the control group or the experimental group
+  reconstructed: true
   standard_form:
   - 'P1: Patients often improve when they believe they are treated.'
   - 'P2: In a blinded trial the control group gets a placebo and nobody knows who got the drug.'
   - 'C: Any extra improvement in the drug group is attributable to the drug, not belief or the experimenters'' hopes.'
-  map: P1 + P2 -> C
-  why: Explains placebo and blinding in two sentences, as the way an experiment shuts out a rival cause (belief) that observational comparison cannot.
   use: lecture example
-  difficulty: 1
-- paraphrase: false
-  reconstructed: true
-  id: u09-salmon-fibre-polyps
-  pattern: observational result vs randomized trial
-  field: medicine
-  era: recent
-  author: Merrilee Salmon (reporting studies from The New York Times, 28 Sept 2005)
-  work: Introduction to Logic and Critical Thinking, 6th ed., chapter 5, exercise 9
-  year: 2005
-  where: Course book (Salmon), exercise on controlled experiments, items a and c
-  quote: the study concluded that risk decreased as fiber intake increased. … The study concluded that adopting a diet high in fiber and low in fat does not influence the risk of recurrence of polyps.
+  where: Course book (Salmon), chapter 5, section on double-blind experiments
+  why: Explains placebo and blinding in two sentences, as the way an experiment shuts out a rival cause (belief) that observational comparison cannot.
+  work: Introduction to Logic and Critical Thinking, 6th ed., chapter 5, on controlled experiments
+  year: 2013
+- author: Merrilee Salmon (reporting studies from The New York Times, 28 Sept 2005)
   checked: text
   checked_against: salmon.txt lines 9346-9348 (item a) and 9357-9359 (item c, 'The study concluded…'); join marked with '…'. The studies are as summarised in the book, not opened.
-  context: 'A diet headline classic: people who eat more fibre have less bowel cancer, but when 2,079 people were randomly assigned to a high-fibre, low-fat diet, they did not get fewer growths (polyps) returning. The textbook asks students to say what kind of study each was.'
+  context: 'A diet headline classic: people who eat more fibre have less bowel cancer, but when 2,079 people were randomly assigned to a high-fibre, low-fat diet, they did not get fewer growths (polyps)
+    returning. The textbook asks students to say what kind of study each was.'
+  difficulty: 2
+  era: recent
+  field: medicine
+  figures:
+  - 'Study a: 5,287 cases vs 10,470 controls (Howe et al. 1992, as summarised by Salmon)'
+  - 'Study c: 2,079 patients randomized, followed four years (Schatzkin et al. 2000, as summarised by Salmon)'
+  id: u09-salmon-fibre-polyps
+  map: P1 -> C; P2 -x (fibre protects)
+  paraphrase: false
+  pattern: observational result vs randomized trial
+  quote: the study concluded that risk decreased as fiber intake increased. … The study concluded that adopting a diet high in fiber and low in fat does not influence the risk of recurrence of polyps.
+  reconstructed: true
   standard_form:
   - 'P1 (study a): In 5,287 colorectal cancer cases and 10,470 non-cases, higher fibre intake went with lower risk.'
   - 'P2 (study c): In a randomized trial of 2,079 patients, a high-fibre low-fat diet did not change the recurrence of polyps.'
   - 'C: Fibre intake and cancer risk are associated, but the association need not mean fibre protects; people who eat fibre differ in other ways.'
-  map: P1 -> C; P2 -x (fibre protects)
-  why: 'A realistic diet-headline pair: the observational result and the experiment disagree, so students must say why (confounding by other habits; different outcome; shorter follow-up) and not just pick one. Check item b and d too before use.'
-  figures:
-  - 'Study a: 5,287 cases vs 10,470 controls (Howe et al. 1992, as summarised by Salmon)'
-  - 'Study c: 2,079 patients randomized, followed four years (Schatzkin et al. 2000, as summarised by Salmon)'
   use: exercise
-  difficulty: 2
-- paraphrase: false
-  reconstructed: true
-  id: u09-greene-peanuts
-  pattern: reverse causation
-  field: popular
-  era: past
-  author: Graham Greene
-  work: The Human Factor (novel)
-  year: 1978
-  where: Quoted in Salmon, Introduction to Logic and Critical Thinking, ch. 5, section 'Confusing Cause and Effect'
-  quote: Peanuts when they go bad produce a mold. Caused by aspergillus flavus—but you can forget the name. It's not that important, and I know you were never any good at Latin.
+  where: Course book (Salmon), exercise on controlled experiments, items a and c
+  why: 'A realistic diet-headline pair: the observational result and the experiment disagree, so students must say why (confounding by other habits; different outcome; shorter follow-up) and not just pick
+    one. Check item b and d too before use.'
+  work: Introduction to Logic and Critical Thinking, 6th ed., chapter 5, exercise 9
+  year: 2005
+- author: Graham Greene
   checked: text
   checked_against: salmon.txt lines 9879-9880 (Salmon's quotation of Greene; 'aspergillus flavus—' ends one line and 'but you can forget the name' begins the next).
-  context: Two secret agents in a spy novel are planning to poison a colleague. One lectures the other, condescendingly, on peanut mould and the poison it makes. Salmon uses his lecture to show a speaker getting cause and effect the wrong way round.
+  context: Two secret agents in a spy novel are planning to poison a colleague. One lectures the other, condescendingly, on peanut mould and the poison it makes. Salmon uses his lecture to show a speaker
+    getting cause and effect the wrong way round.
+  difficulty: 1
+  era: past
+  field: popular
+  id: u09-greene-peanuts
+  map: P1 + P2 -> C; O -x P1
+  paraphrase: false
+  pattern: reverse causation
+  quote: Peanuts when they go bad produce a mold. Caused by aspergillus flavus—but you can forget the name. It's not that important, and I know you were never any good at Latin.
+  reconstructed: true
   standard_form:
   - 'P1 (spy): Bad peanuts produce a mould.'
   - 'P2 (spy): The mould makes the poison (aflatoxin).'
   - 'C (spy): Spoiled peanuts are the source of the poison.'
   - 'Salmon''s objection: The mould attacks the peanuts and makes them go bad; the mould is the cause, not the effect, of spoilage.'
-  map: P1 + P2 -> C; O -x P1
-  why: 'A fictional, low-stakes case of the second rival (reverse causation). No student needs to know the book: the whole point is which of two things came first.'
   use: exercise
-  difficulty: 1
-- paraphrase: true
-  reconstructed: true
-  id: u09-simpsons-bear-patrol
-  pattern: post hoc / counting absence as proof
-  field: popular
-  era: recent
-  author: The Simpsons (episode 'Much Apu About Nothing', 1996; Homer and Lisa Simpson)
-  work: The Simpsons, season 7, episode 23
-  year: 1996
-  where: TV Tropes episode recap, 'The Simpsons S7E23 Much Apu About Nothing'; the exact dialogue is not on Wikiquote
-  quote: null
+  where: Quoted in Salmon, Introduction to Logic and Critical Thinking, ch. 5, section 'Confusing Cause and Effect'
+  why: 'A fictional, low-stakes case of the second rival (reverse causation). No student needs to know the book: the whole point is which of two things came first.'
+  work: The Human Factor (novel)
+  year: 1978
+- author: Women's Health Initiative investigators (and the earlier observational studies, including the Nurses' Health Study)
   checked: summary
-  checked_against: 'Web search reported a TV Tropes recap: Homer says ''Not a bear in sight'' about the new Bear Patrol; Lisa calls it ''specious reasoning'' and says she could claim the rock she holds keeps tigers away, since she sees no tigers; Homer asks to buy the rock. Exact wording of Lisa''s line not confirmed; no transcript opened.'
-  context: After a bear wanders into a cartoon town, the town starts an expensive 'Bear Patrol' and Homer, the father, argues it works because there are no bears around. His daughter Lisa replies by holding up a rock.
-  standard_form:
-  - 'P1 (Homer): Since the Bear Patrol began, there is no bear in sight.'
-  - 'C (Homer): The Bear Patrol keeps bears away.'
-  - 'Lisa''s reply: By the same logic her rock keeps tigers away; absence of tigers is what we would see with or without it.'
-  map: P1 -> C (weak); Lisa's rock -x (P1 -> C)
-  why: 'The ''parallel case'' reply to a post hoc argument: build a silly claim with the same shape and the same evidence. Needs the real dialogue before use (watch the scene).'
-  use: counterfeit
-  difficulty: 1
-- paraphrase: true
-  reconstructed: true
-  id: u09-whi-hormone-therapy
-  pattern: observational result overturned by randomized trial
+  checked_against: 'Web search summarising PubMed and NHLBI reports: observational studies of the 1990s found 30-50% lower coronary disease among women using hormone therapy; the 16,608-woman randomized
+    trial found higher heart disease, stroke, breast cancer and clot risk and was stopped early. No page opened. Wikipedia ''Hormone replacement therapy'' (https://en.wikipedia.org/wiki/Hormone_replacement_therapy)
+    confirms the combined trial was stopped in 2002 and the estrogen-only trial was halted in February 2004 with slightly raised stroke and clot risk; the 16,608 and 30-50% figures were not found on any
+    page opened.'
+  context: For years large studies of nurses and others showed that women who took hormone pills after menopause had fewer heart attacks, and doctors prescribed them to protect the heart. A big randomized
+    trial then gave pills or look-alike placebos to thousands of women and found the opposite.
+  difficulty: 2
+  era: recent
   field: medicine
-  era: recent
-  author: Women's Health Initiative investigators (and the earlier observational studies, including the Nurses' Health Study)
-  work: Women's Health Initiative randomized trial of estrogen plus progestin, stopped early in 2002
-  year: 2002
-  where: Reported in NHLBI 'Women's Health Initiative' page and PubMed abstracts; searched but not opened
+  figures:
+  - 'Observational studies: 30-50% fewer coronary events among hormone users (summary of 1990s studies)'
+  - 'WHI estrogen-plus-progestin trial: 16,608 women with a uterus; stopped early 2002 (NHLBI/PubMed summaries)'
+  id: u09-whi-hormone-therapy
+  map: P1 -> (hormones protect); P2 + P3 -x (hormones protect)
+  paraphrase: true
+  pattern: observational result overturned by randomized trial
   quote: null
-  checked: summary
-  checked_against: 'Web search summarising PubMed and NHLBI reports: observational studies of the 1990s found 30-50% lower coronary disease among women using hormone therapy; the 16,608-woman randomized trial found higher heart disease, stroke, breast cancer and clot risk and was stopped early. No page opened.'
-  context: For years large studies of nurses and others showed that women who took hormone pills after menopause had fewer heart attacks, and doctors prescribed them to protect the heart. A big randomized trial then gave pills or look-alike placebos to thousands of women and found the opposite.
+  reconstructed: true
   standard_form:
   - 'P1: Women who took hormone therapy had 30-50% less heart disease in observational studies.'
   - 'P2: Women who chose hormone therapy were also healthier, wealthier and more likely to see doctors (unstated in the studies'' headline claim).'
   - 'P3: When women were assigned by lottery, the treatment group had more heart disease.'
   - 'C: The earlier association was mostly a confounder (who takes the pills), not a benefit of the pills.'
-  map: P1 -> (hormones protect); P2 + P3 -x (hormones protect)
-  why: 'A strong counterfeit: a large, careful-looking observational study that looked like proof and was reversed by a trial. Some of the gap may be timing of treatment rather than bias, so it is not a clean story; the sources disagree on how much.'
-  figures:
-  - 'Observational studies: 30-50% fewer coronary events among hormone users (summary of 1990s studies)'
-  - 'WHI estrogen-plus-progestin trial: 16,608 women with a uterus; stopped early 2002 (NHLBI/PubMed summaries)'
   use: counterfeit
-  difficulty: 2
-- paraphrase: true
-  reconstructed: true
-  id: u09-haidt-anxious-generation
-  pattern: causal claim from timing and experiments (disputed)
-  field: education
-  era: current
-  author: Jonathan Haidt
-  work: 'The Anxious Generation: How the Great Rewiring of Childhood Is Causing an Epidemic of Mental Illness (book), with his reply to critics on After Babel (Substack)'
-  year: 2024
-  where: Book (2024); reply essays at afterbabel.com; reported in Platformer, 'Inside the debate over The Anxious Generation'
-  quote: null
+  where: Reported in NHLBI 'Women's Health Initiative' page and PubMed abstracts; searched but not opened
+  why: 'A strong counterfeit: a large, careful-looking observational study that looked like proof and was reversed by a trial. Some of the gap may be timing of treatment rather than bias, so it is not a
+    clean story; the sources disagree on how much.'
+  work: Women's Health Initiative randomized trial of estrogen plus progestin, stopped early in 2002
+  year: 2002
+- author: Jonathan Haidt
   checked: summary
-  checked_against: Web search results (Platformer, CJR, 3 Quarks Daily repost) reporting that Haidt replied to Odgers that she was wrong to say he had no evidence of causation and that her alternative explanations did not fit the facts. No verbatim sentence confirmed; not opened.
-  context: Haidt, a social psychologist, argues that teen anxiety and depression, especially among girls, rose sharply in the early 2010s because smartphones and social media took over childhood. Critics say the evidence shows correlation only.
+  checked_against: 'Web search results (Platformer, CJR, 3 Quarks Daily repost) reporting that Haidt replied to Odgers that she was wrong to say he had no evidence of causation and that her alternative
+    explanations did not fit the facts. No verbatim sentence confirmed; not opened. Context pieces opened: https://theconversation.com/have-smartphones-created-an-anxious-generation-jonathan-haidt-sounds-the-alarm-227344
+    (review of the book) and https://theconversation.com/young-people-were-becoming-more-anxious-long-before-social-media-heres-the-evidence-243738 (a sociologist''s critique of the ''rising after 2012''
+    graphs: the graphs run roughly 2002-2018 and cannot settle cause). Haidt''s own words were not found on an openable page.'
+  context: Haidt, a social psychologist, argues that teen anxiety and depression, especially among girls, rose sharply in the early 2010s because smartphones and social media took over childhood. Critics
+    say the evidence shows correlation only.
+  difficulty: 3
+  era: current
+  field: education
+  id: u09-haidt-anxious-generation
+  map: P1 + P2 + P3 -> C
+  paraphrase: true
+  pattern: causal claim from timing and experiments (disputed)
+  quote: null
+  reconstructed: true
   standard_form:
   - 'P1: Teen mental health got worse around 2012, in several countries, just as smartphones and social media spread.'
   - 'P2: Experiments and studies show that heavy use is linked with, and when reduced can improve, wellbeing.'
   - 'P3: Rival explanations (the 2008 recession, school shootings, other changes) fit the timing less well.'
   - 'C: Heavy phone and social media use is a main cause of the rise in teen mental illness.'
-  map: P1 + P2 + P3 -> C
-  why: A live case with the four rivals in play and both sides serious. Students decide what each rival would predict and what evidence each side needs; do not present either side as settled. Needs verbatim wording before use.
   use: activity
-  difficulty: 3
-- paraphrase: false
-  reconstructed: false
-  id: u09-odgers-nature-review
-  pattern: 'objection: correlation only; reverse causation'
-  field: education
-  era: current
-  author: Candice Odgers
-  work: Review of The Anxious Generation, Nature, 29-30 (doi 10.1038/d41586-024-00902-2)
+  where: Book (2024); reply essays at afterbabel.com; reported in Platformer, 'Inside the debate over The Anxious Generation'
+  why: A live case with the four rivals in play and both sides serious. Students decide what each rival would predict and what evidence each side needs; do not present either side as settled. Needs verbatim
+    wording before use.
+  work: 'The Anxious Generation: How the Great Rewiring of Childhood Is Causing an Epidemic of Mental Illness (book), with his reply to critics on After Babel (Substack)'
   year: 2024
-  where: Nature, April 2024 (nature.com/articles/d41586-024-00902-2); also a PDF copy on a University of Wisconsin course site
-  quote: a mix of no, small and mixed associations
+- author: Candice Odgers
   checked: summary
-  checked_against: Web search (CJR, Fortune, others) reports this phrase in Odgers' review; also reports her saying the links suggest 'not that social-media use predicts or causes depression, but that young people who already have mental-health problems use such platforms more often'. Page could not be fetched.
-  context: Odgers, a psychologist who studies adolescents, reviewed Haidt's book for the journal Nature. She said researchers looking for strong links between social media and teen mental illness had found only weak and inconsistent ones, and that those links may run the other way.
+  checked_against: Web search (CJR, Fortune, others) reports this phrase in Odgers' review; also reports her saying the links suggest 'not that social-media use predicts or causes depression, but that young
+    people who already have mental-health problems use such platforms more often'. Page could not be fetched. Nature page and the Wisconsin PDF copy could not be fetched (blocked); the same Conversation
+    critique (https://theconversation.com/young-people-were-becoming-more-anxious-long-before-social-media-heres-the-evidence-243738) shows the debate but not her sentence.
+  context: Odgers, a psychologist who studies adolescents, reviewed Haidt's book for the journal Nature. She said researchers looking for strong links between social media and teen mental illness had found
+    only weak and inconsistent ones, and that those links may run the other way.
+  difficulty: 3
+  era: current
+  field: education
+  id: u09-odgers-nature-review
+  map: P1 + P2 -> C
+  paraphrase: false
+  pattern: 'objection: correlation only; reverse causation'
+  quote: a mix of no, small and mixed associations
+  reconstructed: false
   standard_form:
   - 'P1: Studies looking for conclusive links between social media use and depression or anxiety find no, small or mixed associations.'
   - 'P2: Where links exist, they may reflect young people who already have problems using these platforms more.'
   - 'C: The case that social media causes the rise in teen mental illness is not established.'
-  map: P1 + P2 -> C
-  why: 'The other side of the Haidt entry: invokes chance/weak association and reverse causation. Whether she is right is disputed (Haidt argues the evidence and timing support causation), so use both together and check the Nature text.'
   use: activity
-  difficulty: 3
-- paraphrase: true
-  reconstructed: false
-  id: u09-messerli-chocolate
-  pattern: spurious correlation presented as causal
-  field: medicine
-  era: recent
-  author: Franz H. Messerli
-  work: Chocolate Consumption, Cognitive Function, and Nobel Laureates, New England Journal of Medicine 367:1562-1564
-  year: 2012
-  where: PubMed 23050509; discussion on NEJM CardioExchange (not openable here)
-  quote: null
+  where: Nature, April 2024 (nature.com/articles/d41586-024-00902-2); also a PDF copy on a University of Wisconsin course site
+  why: 'The other side of the Haidt entry: invokes chance/weak association and reverse causation. Whether she is right is disputed (Haidt argues the evidence and timing support causation), so use both together
+    and check the Nature text.'
+  work: Review of The Anxious Generation, Nature, 29-30 (doi 10.1038/d41586-024-00902-2)
+  year: 2024
+- author: Franz H. Messerli
   checked: summary
-  checked_against: Web search results (NPR, Smithsonian, NEJM blog, PubMed) reporting r = 0.791 across 23 countries between chocolate consumption per person and Nobel laureates per 10 million people, Switzerland highest on both; the article raised reverse causation and is widely read as tongue-in-cheek. Not opened.
-  context: A physician plotted each country's chocolate eating against its number of Nobel prizes per person and found a strong correlation. Many news stories treated it as evidence that chocolate makes people smarter.
+  checked_against: 'Web search results (NPR, Smithsonian, NEJM blog, PubMed) reporting r = 0.791 across 23 countries between chocolate consumption per person and Nobel laureates per 10 million people, Switzerland
+    highest on both; the article raised reverse causation and is widely read as tongue-in-cheek. Not opened. Retried 2026: PubMed and NEJM still not openable; Wikipedia article on Messerli is a stub without
+    the figures.'
+  context: A physician plotted each country's chocolate eating against its number of Nobel prizes per person and found a strong correlation. Many news stories treated it as evidence that chocolate makes
+    people smarter.
+  difficulty: 1
+  era: recent
+  field: medicine
+  figures:
+  - Correlation r = 0.791, 23 countries (Messerli 2012, as reported)
+  - Excluding Sweden r rises to 0.862 (as reported)
+  id: u09-messerli-chocolate
+  map: P1 -> C (weak); common cause -x C
+  paraphrase: true
+  pattern: spurious correlation presented as causal
+  quote: null
+  reconstructed: false
   standard_form:
   - 'P1: Countries that eat more chocolate win more Nobel prizes per head (r = 0.791 across 23 countries).'
   - 'C (the headline): Chocolate makes people brainier.'
   - 'Rivals: A rich, educated, well-funded country both eats chocolate and funds science (common cause); 23 points is a small sample for a chance fit; Sweden is an outlier.'
-  map: P1 -> C (weak); common cause -x C
-  why: A real published case that looks like evidence and is a counterfeit as proof of cause (the author flagged it); good for naming which rival fits. Check what the paper itself says before using the author's own words.
-  figures:
-  - Correlation r = 0.791, 23 countries (Messerli 2012, as reported)
-  - Excluding Sweden r rises to 0.862 (as reported)
   use: counterfeit
-  difficulty: 1
-- paraphrase: false
-  reconstructed: false
-  id: u09-hofer-storks
-  pattern: spurious correlation (chance, common cause)
-  field: science
-  era: recent
-  author: Thomas Hofer, Hildegard Przyrembel and Silvia Verleger
-  work: New evidence for the Theory of the Stork, Paediatric and Perinatal Epidemiology 18, 88-92
-  year: 2004
-  where: PubMed 14738551; PDF copy on a University of Maryland course site
-  quote: a significant correlation between the increase in the stork population around the city and the increase in deliveries outside city hospitals
+  where: PubMed 23050509; discussion on NEJM CardioExchange (not openable here)
+  why: A real published case that looks like evidence and is a counterfeit as proof of cause (the author flagged it); good for naming which rival fits. Check what the paper itself says before using the
+    author's own words.
+  work: Chocolate Consumption, Cognitive Function, and Nobel Laureates, New England Journal of Medicine 367:1562-1564
+  year: 2012
+- author: Thomas Hofer, Hildegard Przyrembel and Silvia Verleger
   checked: summary
-  checked_against: 'Web search reporting the abstract''s wording from PubMed 14738551 (Berlin data: stork numbers vs out-of-hospital deliveries); page could not be opened.'
+  checked_against: 'Web search reporting the abstract''s wording from PubMed 14738551 (Berlin data: stork numbers vs out-of-hospital deliveries); page could not be opened. Retried: PubMed not openable.
+    A web search of the PubMed abstract again reports the Berlin out-of-hospital-deliveries and Lower Saxony 1970-85 findings.'
   context: Three German scientists show that, over years in Berlin and Lower Saxony, more storks went with more babies. The paper is a joke that teaches how a convincing-looking correlation can be coincidence.
+  difficulty: 1
+  era: recent
+  field: science
+  id: u09-hofer-storks
+  map: P1 -> C (weak)
+  paraphrase: false
+  pattern: spurious correlation (chance, common cause)
+  quote: a significant correlation between the increase in the stork population around the city and the increase in deliveries outside city hospitals
+  reconstructed: false
   standard_form:
   - 'P1: Around Berlin, stork numbers and out-of-hospital deliveries rose together.'
   - 'P2: Stork numbers and hospital deliveries were not correlated.'
   - 'C (the joke): Storks bring babies.'
   - 'Lesson: With many series to compare, some will line up by chance or through a third factor.'
-  map: P1 -> C (weak)
-  why: Humorous, safe example of the chance rival; students can propose a common cause (more countryside and more homes) and a chance explanation. Quote needs checking against the abstract.
   use: counterfeit
+  where: PubMed 14738551; PDF copy on a University of Maryland course site
+  why: Humorous, safe example of the chance rival; students can propose a common cause (more countryside and more homes) and a chance explanation. Quote needs checking against the abstract.
+  work: New evidence for the Theory of the Stork, Paediatric and Perinatal Epidemiology 18, 88-92
+  year: 2004
+# ---------------- POPULAR ----------------
+- author: The Simpsons (episode 'Much Apu About Nothing', 1996; Homer and Lisa Simpson)
+  checked: page
+  checked_against: 'https://en.wikipedia.org/wiki/Much_Apu_About_Nothing, plot and ''Cultural references / Bear Patrol'' sections: after the Bear Patrol starts, bear sightings fall to zero and Homer concludes
+    it works; Lisa ''attempts to demonstrate Homer''s logical fallacy by the example of a tiger-repellent rock, but it goes over his head''; the article cites Harvard Business Review calling it a ''classic
+    example'' of mistaking correlation for causation. Exact dialogue is not on Wikiquote, so it is paraphrased.'
+  context: After a bear wanders into a cartoon town, the town starts an expensive 'Bear Patrol' and Homer, the father, argues it works because there are no bears around. His daughter Lisa replies by holding
+    up a rock.
   difficulty: 1
+  domain: satire
+  era: recent
+  field: popular
+  id: u09-simpsons-bear-patrol
+  map: P1 -> C (weak); Lisa's rock -x (P1 -> C)
+  paraphrase: true
+  pattern: post hoc / counting absence as proof
+  quote: null
+  reconstructed: false
+  standard_form:
+  - 'P1 (Homer): Since the Bear Patrol began, there is no bear in sight.'
+  - 'C (Homer): The Bear Patrol keeps bears away.'
+  - 'Lisa''s reply: By the same logic her rock keeps tigers away; absence of tigers is what we would see with or without it.'
+  use: counterfeit
+  where: The Simpsons season 7, episode 23 'Much Apu About Nothing' (1996); Wikipedia episode article
+  why: 'The ''parallel case'' reply to a post hoc argument: build a silly claim with the same shape and the same evidence. Needs the real dialogue before use (watch the scene).'
+  work: The Simpsons, season 7, episode 23
+  year: 1996
+- author: House (TV series; Dr Gregory House, character)
+  checked: page
+  checked_against: 'https://en.wikipedia.org/wiki/Three_Stories_(House): first patient''s leg pain; venom sac test shows the snake had not recently bitten anyone, patient reacts badly to anti-venom, House
+    deduces the farmer''s dog bit him.'
+  context: Dr House, a brilliant, difficult diagnostician, is lecturing medical students about a farmer with a swollen, dying leg whom the team assumed was bitten by a snake found on his farm. The snake
+    is the obvious cause, since it was there, but tests do not fit.
+  difficulty: 2
+  domain: medicine
+  era: recent
+  field: fiction
+  id: u09-house-three-stories-snake
+  map: P1 -> (snake bite); P2 + P3 -x (snake bite); P2 -> C
+  paraphrase: true
+  pattern: rival cause found by testing the first guess
+  quote: null
+  reconstructed: true
+  standard_form:
+  - 'P1: The farmer has leg damage and a snake lives on his farm, so the snake bit him (the first guess).'
+  - 'P2: The snake''s venom sac shows it has not bitten anyone recently, and he reacts badly to anti-venom, which should have helped.'
+  - 'P3 (unstated): If the snake were the cause, the venom sac would show a recent bite and the anti-venom would help.'
+  - 'C (House): Something else caused it: the bite was from the farmer''s dog, whose mouth bacteria caused the infection.'
+  use: lecture example
+  where: Wikipedia episode article, Plot section
+  why: 'A good argument: shows rejecting a tempting cause because its predictions fail, and then finding the rival that fits (the dog). Teaches that something merely present near the effect (the snake)
+    is not thereby the cause.'
+  work: House, season 1, episode 21 'Three Stories'
+  year: 2005
+- author: Ron Shelton (writer-director); the speaker is Crash Davis (character)
+  checked: page
+  checked_against: 'https://en.wikiquote.org/wiki/Bull_Durham: Crash''s lines about never messing with a winning streak, and his speech to Annie that a player who believes his success is due to a lucky
+    habit or garment will, by believing it, play as well as he does. Wording not quoted here (some lines are not classroom-safe); paraphrased.'
+  context: In a minor-league baseball film, Crash is an experienced catcher coaching a young pitcher, Nuke, who is on a winning streak and has taken up a lucky habit (a garter belt under his uniform). Crash
+    explains to Annie, a fan who is dating Nuke, why he insists Nuke keep it up.
+  difficulty: 2
+  domain: sport
+  era: past
+  field: fiction
+  id: u09-bull-durham-streak
+  map: P1 -> (item causes wins); P2 -> C
+  paraphrase: true
+  pattern: superstition; credit assigned to the wrong cause
+  quote: null
+  reconstructed: true
+  standard_form:
+  - 'P1: Nuke is on a streak, and the streak began after he began wearing the lucky item.'
+  - 'P2 (Crash): A player who believes the item is why he is winning will pitch with more confidence.'
+  - 'C (Crash): So you do not change the routine while the streak lasts, whether or not the item does anything by itself.'
+  use: exercise
+  where: Wikiquote page for the film, dialogue between Crash and Annie
+  why: 'Instructive and mixed: the item has no known power and the streak after it is post hoc, yet Crash''s own claim is that the belief is the cause (a placebo-style effect). Good for separating ''the
+    garment helps'' from ''believing it helps'', and for asking what a test would look like.'
+  work: Bull Durham (film)
+  year: 1988
+- author: David S. Ward (writer-director); the speaker is Pedro Cerrano (character)
+  checked: page
+  checked_against: 'https://en.wikiquote.org/wiki/Major_League (page lists the dialogue): Pedro says his bats are sick, he cannot hit the curve ball, he asks Jobu to take fear from the bats and offers cigar
+    and rum; Eddie suggests Jesus; Pedro says he likes Jesus but ''he no help with curve ball''. Paraphrased.'
+  context: In a baseball comedy, Cerrano is a slugger who can hit fastballs but not curve balls. He keeps a small statue of a spirit, Jobu, in his locker and offers it cigars and rum so that his bats will
+    stop being 'afraid'.
+  difficulty: 1
+  domain: sport
+  era: past
+  field: fiction
+  id: u09-major-league-jobu
+  map: P1 + P2 + P3 -> C
+  paraphrase: true
+  pattern: post hoc / offering ritual treated as a cure
+  quote: null
+  reconstructed: true
+  standard_form:
+  - 'P1: Cerrano cannot hit curve balls, and his theory is that his bats are afraid.'
+  - 'P2: He offers Jobu a cigar and rum, so Jobu will remove the fear.'
+  - 'P3 (unstated): If he hits better after the offering, the offering caused it.'
+  - 'C: The offering is the way to fix his hitting.'
+  use: counterfeit
+  where: Wikiquote page for the film, scene in the clubhouse where Jake asks Pedro about his hitting
+  why: 'A clean counterfeit of a causal claim: no one has tested whether the offering matters, and the obvious alternative (practice, luck, the opposing pitcher) is never considered. Good for asking what
+    experiment would show the offering does nothing. Handle respectfully: the humour is about superstition, not about any religion.'
+  work: Major League (film)
+  year: 1989
+- author: J. K. Rowling; Harry Potter and the Half-Blood Prince
+  checked: page
+  checked_against: 'https://en.wikipedia.org/wiki/Ron_Weasley: ''To bolster Ron''s confidence for an upcoming Quidditch match, Harry pretends to give him a luck potion. Believing he has actually taken the
+    potion, Ron performs well and Gryffindor wins the match.'''
+  context: Ron Weasley, a boy in a wizard school, is a nervous goalkeeper in a sport called Quidditch. His friend Harry has a bottle of a luck potion. Before a match Harry pretends to put it into Ron's
+    drink.
+  difficulty: 1
+  domain: fantasy
+  era: recent
+  field: fiction
+  id: u09-hp-felix-ron
+  map: P1 + P2 -> C
+  paraphrase: true
+  pattern: placebo; belief as the cause
+  quote: null
+  reconstructed: true
+  standard_form:
+  - 'P1: Ron, who believes he took the luck potion, plays far better than before.'
+  - 'P2: Harry only pretended: there was no potion in Ron''s drink.'
+  - 'C: What improved Ron''s play was his belief that he was lucky, not the potion.'
+  use: lecture example
+  where: Wikipedia article on Ron Weasley, which cites chapter 14 of the book
+  why: 'A good argument in story form: a placebo effect with the control built in. Belief without the drug gives the same result as the drug, so the drug is not needed to explain it. Links to why trials
+    give some patients a dummy pill.'
+  work: Harry Potter and the Half-Blood Prince (novel), chapter 14
+  year: 2005
+- author: Disney (film); the speaker is Timothy Mouse (character)
+  checked: page
+  checked_against: https://en.wikiquote.org/wiki/Dumbo, Timothy's lines as Dumbo falls and loses the feather; the crows' scene where Dandy Crow gives Timothy the feather ('Use the magic feather!') is on
+    the same page.
+  context: Dumbo, a baby circus elephant with huge ears, is told by his friend Timothy Mouse that a feather gives him the power to fly, and he flies with it. During a dangerous jump, Dumbo drops the feather.
+  difficulty: 1
+  domain: family
+  era: past
+  field: fiction
+  id: u09-dumbo-magic-feather
+  map: P1 -> (feather causes flight); P2 -x P1
+  paraphrase: false
+  pattern: misattributed cause (magic feather)
+  quote: The magic feather was just a gag! You can fly! Honest, you can!
+  reconstructed: false
+  standard_form:
+  - 'P1: Dumbo flew every time he held the feather.'
+  - 'P2: When he dropped the feather he could fly anyway, once he used his ears.'
+  - 'C: The feather was not the cause of his flying; his ears and belief in himself were.'
+  use: lecture example
+  where: Wikiquote page for Dumbo, final scene; also crows' scene giving the feather
+  why: 'A very clean case of a difference test: remove the supposed cause and see if the effect remains. Shows that a belief about the cause can be false while the effect is real (a placebo), and that Dumbo''s
+    confidence needed the feather only as a belief.'
+  work: Dumbo (1941 film)
+  year: 1941
+- author: Aaron Sorkin and Steven Zaillian (screenplay), from Michael Lewis; the speaker is Peter Brand (character)
+  checked: page
+  checked_against: https://en.wikiquote.org/wiki/Moneyball_(film), Peter Brand's lines to Beane (sentence shown here is a contiguous extract); plot confirmed at https://en.wikipedia.org/wiki/Moneyball_(film)
+    (the team focuses on on-base percentage).
+  context: A small-budget baseball team's manager, Billy Beane, hires a young analyst, Peter Brand. Brand argues that clubs misjudge players because they do not understand what produces wins, and says that
+    the team should look at what produces runs rather than at stars' reputations.
+  difficulty: 2
+  domain: business
+  era: recent
+  field: fiction
+  id: u09-moneyball-where-runs-come-from
+  map: P1 + P2 -> C
+  paraphrase: false
+  pattern: good causal reasoning from data; rejecting folk causes
+  quote: Your goal shouldn't be to buy players, your goal should be to buy wins. And in order to buy wins, you need to buy runs.
+  reconstructed: false
+  standard_form:
+  - 'P1: Teams win by scoring more runs than they allow.'
+  - 'P2: Some measurable things (such as getting on base) produce runs more than the things clubs pay for (such as speed or a famous glove).'
+  - 'C: To win on a small budget, buy the things that produce runs, not the things that look like stars.'
+  use: lecture example
+  where: Wikiquote page for Moneyball, Peter Brand's speech to Billy Beane about replacing Johnny Damon
+  why: 'A good argument to praise, but one that depends on an unstated causal claim: that on-base skill produces runs, not just goes along with them. Good for asking what evidence (a long record of games,
+    a comparison across teams) separates a cause from a coincidence.'
+  work: Moneyball (film)
+  year: 2011
