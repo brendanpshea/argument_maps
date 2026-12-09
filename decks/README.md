@@ -239,6 +239,20 @@ So, we should stop paying for cable.
 ```
 ````
 
+A chain is one list: any earlier line beginning "So," is an intermediate
+conclusion and gets its own rule. Start a line with `(unstated)` for a premise the
+speaker did not say, and end a conclusion with `(from 1, 2)` to show what it rests on.
+
+````markdown
+```standard
+Opium has a taste.
+Curry hides the taste.
+So, the curry was chosen to hide the opium. (from 1, 2)
+(unstated) Only someone in the house could choose the supper.
+So, the poisoner was someone in the house. (from 3, 4)
+```
+````
+
 To set two side by side, wrap them in `<div class="standard-pair">` … `</div>`
 with a blank line after the opening tag and before the closing one.
 
@@ -263,6 +277,7 @@ A second paragraph, with **bold** and *italics* if you need them.
 | `{…}` | an indicator word: a small rounded outline box |
 | `[x: …]` | not part of the argument: faded, tag ASIDE |
 | anything else | plain text. A `[` that is not followed by a mark name and a colon is plain text too. |
+| `[ic: …]` | an intermediate conclusion: a claim that is argued for and then used as a premise. On a map, a claim with an arrow in and an arrow out is tagged INTERMEDIATE CONCLUSION automatically. |
 | `[c@2: …]`, `{because}@2` | the mark switches on at click 2 (the same numbers as `@2` in diagrams, so a passage and a map can be revealed together). The **text is always visible**; only the colour, underline and tag change. Without `@n` the mark switches on at the first click, so students always read the passage plain before they see its structure. |
 
 The colours are the diagram palette (amber conclusion, green support), so the
@@ -307,6 +322,9 @@ free text (`29a`, `ch. 19`, `29a, our translation`).
 | `[@plato-apology, 29a]` | Plato, *Apology* 29a (a work with no year: author, title, locator; `shorttitle` is used when present) |
 | `[@austen1813, ch. 19]` | Austen 1813, ch. 19 (author and year) |
 | two authors / three or more | Smith and Brown 2010 / Smith et al. 2010 |
+
+If the author's surname is the last word before the citation ("Richard Feynman `[@feynman-1986]`"),
+only the year is printed, so the name isn't repeated.
 
 Each citation is a `<cite class="ref" data-key="key">`. A deck with at least one
 citation gets a **References** slide as its last slide, made by the build: full

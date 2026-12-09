@@ -4,12 +4,12 @@ import { inline } from './text';
  * Marked-up passages: a ```passage block shows a few sentences with the conclusion, premises and
  * indicator words marked, optionally switched on one click at a time (see decks/README.md).
  *
- *   [c: …]  conclusion      [p: …] [p1: …]  premise      {…}  indicator word      [x: …]  not part of the argument
+ *   [c: …]  conclusion      [ic: …]  intermediate conclusion      [p: …] [p1: …]  premise      {…}  indicator word      [x: …]  not part of the argument
  *   add @n after the mark name (`[c@2: …]`) or after the closing brace (`{because}@2`) to switch the mark on at click n;
  *   without @n the mark switches on at the first click, so the passage is always read plain first.
  */
 
-export type MarkKind = 'conclusion' | 'premise' | 'indicator' | 'aside';
+export type MarkKind = 'conclusion' | 'intermediate' | 'premise' | 'indicator' | 'aside';
 
 export type PassagePart =
   | { text: string }
@@ -26,6 +26,7 @@ const MARK_START = /^\[([A-Za-z][A-Za-z0-9]*)(?:@(\d+))?:[ \t]*/;
 
 function markOf(name: string): { kind: MarkKind; label: string; className: string } | undefined {
   if (name === 'c') return { kind: 'conclusion', label: 'conclusion', className: 'mark-c' };
+  if (name === 'ic') return { kind: 'intermediate', label: 'intermediate conclusion', className: 'mark-ic' };
   if (name === 'x') return { kind: 'aside', label: 'aside', className: 'mark-x' };
   if (name === 'p') return { kind: 'premise', label: 'premise', className: 'mark-p' };
   const p = name.match(/^p(\d+)$/);
@@ -66,7 +67,7 @@ export function parsePassage(body: string): Passage {
       if (m) {
         const mark = markOf(m[1]);
         if (!mark) {
-          errors.push(`unknown mark "[${m[1]}:" (use c, p, p1, p2, … or x, or {…} for an indicator word)`);
+          errors.push(`unknown mark "[${m[1]}:" (use c, ic, p, p1, p2, … or x, or {…} for an indicator word)`);
         }
         const start = i + m[0].length;
         // Find the closing ], allowing plain [ ] pairs inside; marks do not nest.

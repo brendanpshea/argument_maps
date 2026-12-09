@@ -4,6 +4,7 @@ import type { Diagram } from './model';
 import { parseArgmap } from './parse';
 import { describeFlow, parseFlow, renderFlowSvg, type FlowChart } from './flow';
 import { describe, renderDiagramSvg } from './svg';
+import { citedSurnames } from './refs';
 import { parsePassage, renderPassage } from './passage';
 import { CITATION, citationHtml, referenceHtml, sortReferences, type Reference } from './refs';
 import { esc, inline } from './text';
@@ -114,9 +115,13 @@ function wordsBelowVisual(lines: string[]): number {
 const STANDARD_FENCE = /^```standard(?![\w-])[ \t]*\n([\s\S]*?)^```[ \t]*$/gm;
 
 /**
- * A ```standard block: one premise per line, the conclusion on the last line. Every argument in
- * standard form is drawn the same way: numbered premises, a rule, then the numbered conclusion
- * beginning "So,". Leading numbers and a leading "So," in the source are optional.
+ * A ```standard block: one claim per line, numbered in order. Every argument in standard form is
+ * drawn the same way: numbered premises, a rule, then the conclusion beginning "So,".
+ *
+ *   - The last line is the main conclusion ("So," is added if missing).
+ *   - An earlier line beginning "So," is an intermediate conclusion: a chain is one list.
+ *   - A line beginning "(unstated)" is a premise the speaker did not say.
+ *   - A line ending "(from 1, 2)" shows which lines a conclusion rests on.
  */
 export function renderStandardForm(body: string): string {
   const lines = body
@@ -124,9 +129,21 @@ export function renderStandardForm(body: string): string {
     .map((l) => l.trim().replace(/^\d+[.)]\s+/, ''))
     .filter(Boolean);
   if (lines.length < 2) return '<div class="argmap-error"><strong>A standard block needs at least one premise and a conclusion.</strong></div>';
-  const conclusion = lines.pop()!.replace(/^(so|therefore),?\s+/i, '');
-  const premises = lines.map((l) => `<li>${inline(l)}</li>`).join('');
-  return `<div class="standard-form" role="group" aria-label="Argument in standard form"><ol>${premises}</ol><ol class="standard-conclusion" start="${lines.length + 1}"><li>So, ${inline(conclusion)}</li></ol></div>`;
+  const items = lines.map((raw, i) => {
+    const last = i === lines.length - 1;
+    let text = raw;
+    const from = text.match(/\s*\((from [\d ,and–-]+)\)\s*$/i);
+    if (from) text = text.slice(0, from.index);
+    const unstated = /^\*?\(unstated\)\*?\s*/i.test(text);
+    if (unstated) text = text.replace(/^\*?\(unstated\)\*?\s*/i, '');
+    const so = last || /^(so|therefore),?\s+/i.test(text);
+    if (so) text = `So, ${text.replace(/^(so|therefore),?\s+/i, '')}`;
+    const classes = [so ? 'standard-so' : '', last ? 'standard-conclusion' : '', unstated ? 'standard-unstated' : ''].filter(Boolean).join(' ');
+    const tag = unstated ? '<span class="standard-tag">unstated</span>' : '';
+    const fromHtml = from ? `<span class="standard-from">(${esc(from[1])})</span>` : '';
+    return `<li${classes ? ` class="${classes}"` : ''}>${tag}${inline(text)}${fromHtml}</li>`;
+  });
+  return `<div class="standard-form" role="group" aria-label="Argument in standard form"><ol>${items.join('')}</ol></div>`;
 }
 
 const PASSAGE_FENCE = /^```passage(?![\w-])[ \t]*([^\n]*)\n([\s\S]*?)^```[ \t]*$/gm;
@@ -308,14 +325,17 @@ export function buildDeck(
       .map((piece, k) =>
         k % 2
           ? piece
-          : piece.replace(CITATION, (_whole, key: string, locator?: string) => {
+          : piece.replace(CITATION, (_whole, key: string, locator: string | undefined, offset: number, text: string) => {
               const ref = byKey.get(key);
               if (!ref) {
                 errors.push({ slide: slideInfo.length + 1, message: `unknown reference "${key}" (not in refs.bib)` });
                 return `<span class="argmap-error cite-error">unknown reference “${esc(key)}”</span>`;
               }
               if (!cited.includes(ref)) cited.push(ref);
-              return citationHtml(ref, locator);
+              // "Richard Feynman [@feynman-1986]" reads "Richard Feynman 1986", not "… Feynman Feynman 1986".
+              const before = text.slice(0, offset).replace(/<[^>]*>/g, '').trimEnd();
+              const named = citedSurnames(ref).some((n) => before.endsWith(n));
+              return citationHtml(ref, locator, named);
             }),
       )
       .join('');

@@ -468,7 +468,7 @@ Note: Reference in class; work from the examples. The flow chart is the same two
 Holmes explains how he cleared Simpson, "the first link in my chain of reasoning":
 
 ```passage
-[p1: Powdered opium is by no means tasteless.] … [p2: A curry was exactly the medium which would disguise this taste.] … it is surely too monstrous a coincidence to suppose that he happened to come along with powdered opium upon the very night when a dish happened to be served which would disguise the flavour. … {Therefore} [c: Simpson becomes eliminated from the case], … [p3: Straker and his wife, the only two people who could have chosen curried mutton for supper that night].
+[p1: Powdered opium is by no means tasteless.] … [p2: A curry was exactly the medium which would disguise this taste.] … [ic: it is surely too monstrous a coincidence to suppose that he happened to come along with powdered opium upon the very night when a dish happened to be served which would disguise the flavour.] … {Therefore} [c: Simpson becomes eliminated from the case], … [p3: Straker and his wife, the only two people who could have chosen curried mutton for supper that night].
 ```
 
 <p class="credit">[@doyle-silver-blaze]</p>
@@ -476,7 +476,7 @@ Holmes explains how he cleared Simpson, "the first link in my chain of reasoning
 Reading:
 The stable-boy's supper that night was curried mutton, carried down from the trainer's house by the maid, Edith Baxter. The leftovers contained powdered opium, a drug that made the boy sleep through the night. The household ate the same dish with no ill effects, so the opium was added to his portion only.
 
-Holmes starts from two facts: opium has a taste, and curry hides it. Then the middle sentence, left unmarked here: it would be an incredible coincidence if Simpson had turned up with opium on the one night a dish was served that could hide it. That sentence is not a basic premise and not the main conclusion. It is the step in between: the curry was no coincidence, so whoever drugged the boy chose it. The last premise is that only Straker and his wife could have chosen what was cooked. So Simpson is out of it. ("He" in the passage is Simpson.)
+Holmes starts from two facts: opium has a taste, and curry hides it. Then the middle sentence, marked as an intermediate conclusion: it would be an incredible coincidence if Simpson had turned up with opium on the one night a dish was served that could hide it. That sentence is not a basic premise and not the main conclusion. It is the step in between: the curry was no coincidence, so whoever drugged the boy chose it. The last premise is that only Straker and his wife could have chosen what was cooked. So Simpson is out of it. ("He" in the passage is Simpson.)
 
 Note: Checked against Project Gutenberg ebook 834; three cuts are marked. The passage marks have no tag for an intermediate conclusion, so it is left plain here and shown on the next slide's map. Holmes's own word "chain" is worth pointing out.
 
@@ -521,7 +521,7 @@ Note: Four clicks. "Straker or his wife" is as far as this chain goes; the dog t
 In 2005 Steve Jobs, who co-founded Apple, told Stanford's graduates about a calligraphy class he sat in on after dropping out of college. Ten years later:
 
 ```passage
-[p1: we designed it all into the Mac]. [x: It was the first computer with beautiful typography.] If I had never dropped in on that single course in college, the Mac would have never had multiple typefaces or proportionally spaced fonts. And {since} [p2: Windows just copied the Mac], [c: it's likely that no personal computer would have them].
+[p1: we designed it all into the Mac]. [x: It was the first computer with beautiful typography.] [ic: If I had never dropped in on that single course in college, the Mac would have never had multiple typefaces or proportionally spaced fonts.] And {since} [p2: Windows just copied the Mac], [c: it's likely that no personal computer would have them].
 ```
 
 <p class="credit">[@jobs-2005]</p>
@@ -531,7 +531,7 @@ IMAGE: sticker: a calligraphy pen beside a small pot of ink | u02 sheet, calligr
 Reading:
 Steve Jobs dropped out of college but stayed on the campus for a while, sitting in on classes that interested him. One was calligraphy, the art of beautiful handwriting, where he learned about different typefaces and the spacing between letters. Ten years later, he said, when Apple was designing the first Macintosh computer, "it all came back" to him.
 
-The conclusion, marked by "since … it's likely", is that without that class no personal computer would have multiple typefaces. The unmarked sentence in the middle, about the Mac, is the intermediate conclusion: it is supported by "we designed it all into the Mac", and with "Windows just copied the Mac" it supports the main conclusion. The sentence about beautiful typography is marked as an aside: it praises the Mac without adding a reason.
+The conclusion, marked by "since … it's likely", is that without that class no personal computer would have multiple typefaces. The sentence in the middle, about the Mac, is the intermediate conclusion: it is supported by "we designed it all into the Mac", and with "Windows just copied the Mac" it supports the main conclusion. The sentence about beautiful typography is marked as an aside: it praises the Mac without adding a reason.
 
 Note: Checked against the text printed in Salmon, Introduction to Logic and Critical Thinking, ch. 1 exercises, which rejoins the sentence across a page break; the Stanford transcript itself was not opened. "Co-founded Apple" is ours.
 
@@ -567,29 +567,21 @@ Note: Three clicks.
 
 <!-- outcome: 3 model -->
 
-<div class="standard-pair">
-
 ```standard
 What Jobs learned in the calligraphy class went into the design of the Mac.
-So, without that class, the Mac would never have had multiple typefaces.
-```
-
-```standard
-Without that class, the Mac would never have had multiple typefaces.
+So, without that class, the Mac would never have had multiple typefaces. (from 1)
 Windows copied the Mac.
-So, without that class, probably no personal computer would have multiple typefaces.
+So, without that class, probably no personal computer would have multiple typefaces. (from 2, 3)
 ```
 
-</div>
-
-The conclusion of the first step is a premise of the second.
+Line 2 is a conclusion and then a premise.
 
 Reading:
-Standard form, from the last unit, lists premises and one conclusion. A chain has more than one conclusion, so write it as a series of steps, one standard form for each. The intermediate conclusion appears twice: as the conclusion of the first step, and again as a premise of the second.
+Standard form, from the last unit, lists premises and one conclusion. A chain has more than one conclusion, so it has more than one "So," line. The intermediate conclusion gets its own numbered line with a rule above it, like any conclusion, and the note in brackets says which lines it rests on. Then it is used as a premise for the next step: the main conclusion here rests on lines 2 and 3.
 
 Writing it this way makes you check each step on its own. Does the first step work? Does the second? A chain can fail at either link, and you can now see the two links separately. On a map, the same claim is a single box with an arrow coming in and an arrow going out.
 
-Note: The tool has no single standard-form layout for a chain yet, so the steps are written as a pair.
+Note: One list, two "So," lines. Ask which line is both a conclusion and a premise.
 
 ---
 
@@ -672,7 +664,7 @@ Note: Reference in class: go to the worked example and point back at the steps a
 Holmes reasons about where the missing horse has gone:
 
 ```passage
-[p1: The horse is a very gregarious creature. If left to himself his instincts would have been either to return to King's Pyland or go over to Mapleton.] … And why should gypsies kidnap him? [p2: These people always clear out when they hear of trouble] … [p3: They could not hope to sell such a horse.] … He must have gone to King's Pyland or to Mapleton. [p4: He is not at King's Pyland.] {Therefore} [c: he is at Mapleton].
+[p1: The horse is a very gregarious creature. If left to himself his instincts would have been either to return to King's Pyland or go over to Mapleton.] … [ic: And why should gypsies kidnap him?] [p2: These people always clear out when they hear of trouble] … [p3: They could not hope to sell such a horse.] … [ic: He must have gone to King's Pyland or to Mapleton.] [p4: He is not at King's Pyland.] {Therefore} [c: he is at Mapleton].
 ```
 
 <p class="credit">[@doyle-silver-blaze]</p>
@@ -682,7 +674,7 @@ IMAGE: sticker: a racehorse with a white blaze on its forehead | u02 sheet, race
 Reading:
 King's Pyland is the stable the horse was taken from. Mapleton is a rival stable two miles away across the moor. A horse is "gregarious": it likes company, and left alone will head for other horses. The "gypsies" are Romani travellers camped on the moor, whom the police suspect; this is the 1890s word.
 
-Find the main conclusion first: "therefore" marks it. He is at Mapleton. Two claims are left unmarked, and both are intermediate conclusions. "He must have gone to King's Pyland or to Mapleton" is supported by what Holmes says before it and supports the conclusion. "Why should gypsies kidnap him?" is a question that means "gypsies did not take him", and Holmes gives two reasons for it. The next slide builds the map in the order of work.
+Find the main conclusion first: "therefore" marks it. He is at Mapleton. Two claims are marked as intermediate conclusions. "He must have gone to King's Pyland or to Mapleton" is supported by what Holmes says before it and supports the conclusion. "Why should gypsies kidnap him?" is a question that means "gypsies did not take him", and Holmes gives two reasons for it. The next slide builds the map in the order of work.
 
 Note: Checked against Project Gutenberg ebook 834; four cuts are marked, including Holmes's remarks about the horse running wild on the moor, which add a further branch. The story's word "gypsies" is kept in the quotation; the reading glosses it.
 
@@ -727,7 +719,7 @@ Note: Four clicks. The map rewords the questions as statements; P2 says "travell
 <!-- outcome: 4 model -->
 
 ```passage
-[c: High schools should start no earlier than 8:30 in the morning.] At puberty [p1: the body clock shifts later], so teenagers can't easily fall asleep before eleven. [p2: A school that starts at 7:30 has them up by 6:30.] So early starts cost them sleep they need. And [p3: schools that moved their start later found that their students slept longer].
+[c: High schools should start no earlier than 8:30 in the morning.] At puberty [p1: the body clock shifts later], {so} [ic: teenagers can't easily fall asleep before eleven]. [p2: A school that starts at 7:30 has them up by 6:30.] {So} [ic: early starts cost them sleep they need.] And [p3: schools that moved their start later found that their students slept longer].
 ```
 
 The 8:30 limit is the pediatricians' recommendation [@aap-2014].
@@ -737,7 +729,7 @@ IMAGE: sticker: an alarm clock ringing beside a yellow school bus | u02 sheet, a
 Reading:
 A current debate. In 2014 the American Academy of Pediatrics, the main professional body for children's doctors in the United States, recommended that middle and high schools start no earlier than 8:30 a.m. In 2019 California became the first state to require later starts by law. Others have argued against: later starts can mean higher bus costs and clash with after-school jobs and sports.
 
-This passage gives the case for the later start. The conclusion comes first. Two claims are left unmarked again, because they are intermediate conclusions: "teenagers can't easily fall asleep before eleven" and "early starts cost them sleep they need". Try the order of work on it before you look at the next slide.
+This passage gives the case for the later start. The conclusion comes first. Two claims are marked as intermediate conclusions: "teenagers can't easily fall asleep before eleven" and "early starts cost them sleep they need". Try the order of work on it before you look at the next slide.
 
 Note: The passage is written for the course; it quotes no one. The AAP recommendation and the California law (2019) are checked against Wikipedia, "Start School Later" (which cites the AAP statement, Pediatrics 134(3), 2014); the AAP statement itself could not be opened. The claim that schools that started later found more sleep is from memory of a 2018 Seattle study (Dunster et al., Science Advances); check before quoting a figure.
 

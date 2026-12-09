@@ -231,11 +231,15 @@ const surnames = (names: Name[]) => {
 };
 
 /** A work with no year (the classics) is cited by author and short title; otherwise author-date. */
-export function shortCitation(r: Reference, locator?: string): string {
-  const who = creators(r).length ? surnames(creators(r)) : '';
+/** The surnames a short citation would print, for spotting a name already written just before it. */
+export const citedSurnames = (r: Reference) => creators(r).map((n) => n.last).filter(Boolean);
+
+export function shortCitation(r: Reference, locator?: string, omitAuthor = false): string {
+  const who = !omitAuthor && creators(r).length ? surnames(creators(r)) : '';
   const loc = locator?.trim() ? inline(locator.trim()) : '';
   if (r.year) {
     // No author at all: lead with the title.
+    if (omitAuthor && creators(r).length) return `${esc(r.year)}${loc ? `, ${loc}` : ''}`;
     const lead = who ? esc(who) : `<em>${esc(r.shorttitle ?? r.title)}</em>`;
     return `${lead} ${esc(r.year)}${loc ? `, ${loc}` : ''}`;
   }
@@ -244,8 +248,8 @@ export function shortCitation(r: Reference, locator?: string): string {
 }
 
 /** `<cite class="ref" data-key="…">…</cite>` for a deck's `[@key, locator]`. */
-export const citationHtml = (r: Reference, locator?: string) =>
-  `<cite class="ref" data-key="${esc(r.key).replace(/"/g, '&quot;')}">${shortCitation(r, locator)}</cite>`;
+export const citationHtml = (r: Reference, locator?: string, omitAuthor = false) =>
+  `<cite class="ref" data-key="${esc(r.key).replace(/"/g, '&quot;')}">${shortCitation(r, locator, omitAuthor)}</cite>`;
 
 /** Finds `[@key]` and `[@key, locator]`. */
 export const CITATION = /\[@([\w:.+/-]+?)(?:,[ \t]*([^\]\n]*))?\]/g;

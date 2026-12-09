@@ -4,6 +4,7 @@ import { describe, expect, it } from 'vitest';
 import { buildDeck } from './deck';
 import { reportDeck } from './deckReport';
 import { parsePassage } from './passage';
+import { renderStandardForm } from './deck';
 import { BibtexError, parseBibtex, shortCitation, type Reference } from './refs';
 
 const build = (src: string, refs: Reference[] = []) => buildDeck('t', src, () => undefined, undefined, refs);
@@ -418,5 +419,21 @@ describe('citations', () => {
     expect(deck.markdown).not.toContain('References');
     expect(deck.slides).toBe(2);
     expect(deck.errors).toEqual([]);
+  });
+});
+
+describe('standard form and intermediate conclusions', () => {
+  it('draws a chain as one list, with unstated premises and what each conclusion rests on', () => {
+    const html = renderStandardForm('One.\nSo, two. (from 1)\n(unstated) Three.\nFour.');
+    expect(html).toContain('<li>One.</li>');
+    expect(html).toContain('<li class="standard-so">So, two.<span class="standard-from">(from 1)</span></li>');
+    expect(html).toContain('<li class="standard-unstated"><span class="standard-tag">unstated</span>Three.</li>');
+    expect(html).toContain('<li class="standard-so standard-conclusion">So, Four.</li>');
+  });
+
+  it('marks an intermediate conclusion in a passage', () => {
+    const { paragraphs, errors } = parsePassage('[p: A], so [ic: B], so [c: C].');
+    expect(errors).toEqual([]);
+    expect(paragraphs[0].filter((p) => 'kind' in p).map((p) => ('kind' in p ? p.kind : ''))).toEqual(['premise', 'intermediate', 'conclusion']);
   });
 });

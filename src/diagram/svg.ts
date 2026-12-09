@@ -139,7 +139,16 @@ let diagramCount = 0;
 export function renderDiagramSvg(d: Diagram, { animate = true }: { animate?: boolean } = {}): string {
   const V = vocab(d.kind);
   const arrowId = `argmap${++diagramCount}-arrow`;
-  const hasTag = (id: string) => id === d.conclusion || !!d.claims.find((c) => c.id === id)?.tag;
+  // An intermediate conclusion is supported by something and supports something else in turn.
+  const isSupport = (l: DiagramLink) => l.type === 'support';
+  const intermediate = new Set(
+    d.kind === 'explanation'
+      ? []
+      : d.claims
+          .filter((c) => c.id !== d.conclusion && !c.tag && d.links.some((l) => isSupport(l) && l.to === c.id) && d.links.some((l) => isSupport(l) && l.from.includes(c.id)))
+          .map((c) => c.id),
+  );
+  const hasTag = (id: string) => id === d.conclusion || intermediate.has(id) || !!d.claims.find((c) => c.id === id)?.tag;
   const keyWidth = d.links.some((l) => l.evaluation?.type) ? legend(0).width : 0;
 
   // Lay the diagram out with each claim width and keep the one that would show largest on a
@@ -229,8 +238,9 @@ export function renderDiagramSvg(d: Diagram, { animate = true }: { animate?: boo
     const x = n.x - n.width / 2;
     const y = n.y - n.height / 2;
     const isConclusion = c.id === d.conclusion;
-    const tag = isConclusion ? V.Conclusion.toUpperCase() : c.tag?.toUpperCase();
-    const tagColor = isConclusion ? '#b7791f' : '#6b4fa0';
+    const isIntermediate = intermediate.has(c.id);
+    const tag = isConclusion ? V.Conclusion.toUpperCase() : isIntermediate ? INTERMEDIATE_TAG : c.tag?.toUpperCase();
+    const tagColor = isConclusion ? '#b7791f' : isIntermediate ? '#0f6b6b' : '#6b4fa0';
     let ty = y + PAD + 13;
     const parts = [
       `<rect x="${x}" y="${y}" width="${n.width}" height="${n.height}" rx="8" fill="${isConclusion ? '#fdf6e7' : '#ffffff'}" stroke="${isConclusion ? '#b7791f' : '#8a8f98'}" stroke-width="${isConclusion ? 3 : 2}"${dashFor(c.tag)}/>`,
@@ -276,6 +286,8 @@ export function renderDiagramSvg(d: Diagram, { animate = true }: { animate?: boo
     `<defs>${markers}</defs>${claimEls.join('')}${linkEls.join('')}${statusEls.join('')}${key?.svg ?? ''}</svg>`
   );
 }
+
+const INTERMEDIATE_TAG = 'INTERMEDIATE CONCLUSION';
 
 /** Unstated premises have a dashed border. */
 const dashFor = (tag?: string) => (tag === 'unstated' ? ' stroke-dasharray="6 4"' : '');

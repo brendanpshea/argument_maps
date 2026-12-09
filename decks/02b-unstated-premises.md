@@ -362,7 +362,7 @@ P + U -> C
 
 ```standard
 Elizabeth voted in the last election.
-*(unstated)* You must be 18 to vote.
+(unstated) You must be 18 to vote.
 So, Elizabeth is at least 18.
 ```
 
@@ -412,8 +412,8 @@ Note: Four clicks. Temperatures follow Wikipedia's "Space Shuttle Challenger dis
 
 ```standard
 At 32 °F the seal rubber doesn't spring back for some seconds.
-*(unstated)* The seal was below freezing on the morning of the launch.
-*(unstated)* The seal works only if the rubber springs back at once.
+(unstated) The seal was below freezing on the morning of the launch.
+(unstated) The seal works only if the rubber springs back at once.
 So, cold probably made the seal fail.
 ```
 
@@ -433,7 +433,7 @@ Note: Reference if short of time; the map slide carries the same content.
 <!-- outcome: 3 model -->
 
 ```passage
-{Because} [p1@1: you obviously have no control over events that occurred before your birth], and {because} [p2@1: these earlier events determined the later ones], {it follows that} [p3@2: you have no control over your present actions]. {In short}, [c@3: you do not have free will].
+{Because} [p1@1: you obviously have no control over events that occurred before your birth], and {because} [p2@1: these earlier events determined the later ones], {it follows that} [ic@2: you have no control over your present actions]. {In short}, [c@3: you do not have free will].
 ```
 
 <p class="credit">[@cahn-2018, part 5]</p>
@@ -477,7 +477,7 @@ The gap: two possible sources of authority are ruled out, and the conclusion say
 ```standard
 No one has a natural authority over anyone else.
 Force is not the source of right.
-*(unstated)* Legitimate authority can come only from nature, force or agreement.
+(unstated) Legitimate authority can come only from nature, force or agreement.
 So, agreement is the basis of all legitimate authority.
 ```
 
@@ -634,7 +634,7 @@ Note: Leave this table up while doing the next two examples.
 <!-- outcome: 5 model -->
 
 ```passage
-[c@1: Our high school should start at 8:30, not 7:30.] At puberty [p1@2: teenagers' body clocks shift later], {so} [p2@2: most of our students can't fall asleep before eleven]. And [p3@3: a 7:30 start means getting up by half past six]. {So} [p4@3: our students get far less sleep than they need]. {Besides}, [p5@4: a later start would mean fewer students driving to school half-asleep].
+[c@1: Our high school should start at 8:30, not 7:30.] At puberty [p1@2: teenagers' body clocks shift later], {so} [ic@2: most of our students can't fall asleep before eleven]. And [p3@3: a 7:30 start means getting up by half past six]. {So} [ic@3: our students get far less sleep than they need]. {Besides}, [p5@4: a later start would mean fewer students driving to school half-asleep].
 ```
 
 <p class="fragment" data-fragment-index="4">Two "so"s: a chain. "Besides": a separate reason.</p>
@@ -687,7 +687,7 @@ Note: Four clicks. If time is short, ask which premise a school board treasurer 
 <!-- outcome: 5 model -->
 
 ```passage
-[x@1: The acceptance and success of these flights is taken as evidence of safety.] But [p1@2: erosion and blow-by are not what the design expected]. They are warnings that something is wrong. [p2@3: The equipment is not operating as expected], and {therefore} [p3@4: there is a danger that it can operate with even wider deviations in this unexpected and not thoroughly understood way]. [c@5: The fact that this danger did not lead to a catastrophe before is no guarantee that it will not the next time], unless it is completely understood.
+[x@1: The acceptance and success of these flights is taken as evidence of safety.] But [p1@2: erosion and blow-by are not what the design expected]. They are warnings that something is wrong. [p2@3: The equipment is not operating as expected], and {therefore} [ic@4: there is a danger that it can operate with even wider deviations in this unexpected and not thoroughly understood way]. [c@5: The fact that this danger did not lead to a catastrophe before is no guarantee that it will not the next time], unless it is completely understood.
 ```
 
 <p class="credit">[@feynman-1986, appendix F]</p>
