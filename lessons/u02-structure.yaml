@@ -1,0 +1,451 @@
+id: u02-structure
+title: "Activity 2: Structure"
+description: >-
+  Sort short arguments by how their reasons work; map a chain from a Sherlock
+  Holmes story, then Holmes's own argument with its unstated premise; and map
+  a letter about school start times on your own. Goes with lectures 2A and 2B.
+  About 30 minutes.
+
+parts:
+  # ------------------------------------------------------------------
+  - title: Warm-up
+    steps:
+      - task: quiz
+        title: How do the reasons work?
+        instructions: >-
+          Some reasons work separately: each one would still be a reason if
+          the others were covered up. Some work together: each needs the
+          others. And in a chain, a conclusion becomes a reason for a further
+          conclusion. Sort these seven.
+        questions:
+          - classify:
+              prompt: Separate reasons, reasons that work together, or a chain?
+              categories: [Separate reasons, Reasons that work together, A chain]
+              items:
+                - text: Watson should take his umbrella. Black clouds are coming in over the river, and Mrs Hudson says the barometer is falling fast.
+                  answer: Separate reasons
+                  hint: Cover the clouds with your thumb. Does what the barometer is doing still tell Watson anything about the umbrella?
+                  explain: The clouds alone would be a reason to take it, and so would the barometer alone. Two separate reasons, two arrows.
+                - text: Everyone who was at the inn on Tuesday night is a suspect. Irene Adler was at the inn on Tuesday night. So Irene Adler is a suspect.
+                  answer: Reasons that work together
+                  hint: Cover the first sentence. Does the fact that she was at the inn still tell you anything about whether she is a suspect?
+                  explain: The rule says nothing about Irene Adler, and her being at the inn means nothing without the rule. They share one arrow.
+                - text: Lestrade says the ink on the letter is still wet, so it was written in the last few minutes. So the writer must still be somewhere in the building.
+                  answer: A chain
+                  hint: Look at the middle claim, about when the letter was written. Is it only a reason, or is it also argued for?
+                  explain: '"Written in the last few minutes" is concluded from the wet ink, and then used as the reason for the last claim. That makes it an intermediate conclusion.'
+                - text: Only someone left-handed could have struck the blow. Colonel Ross is right-handed. So Colonel Ross did not strike it.
+                  answer: Reasons that work together
+                  hint: Cover the first sentence. Does being right-handed, by itself, show that Colonel Ross is innocent?
+                  explain: Neither premise says anything about the blow and the Colonel at once. Only together do they reach the conclusion.
+                - text: Violet Hunter should take the post in London. It pays twice what she earns now, and her brother lives five minutes from the house.
+                  answer: Separate reasons
+                  hint: Suppose the pay were no better. Would living near her brother still count for something?
+                  explain: Better pay is a reason on its own, and so is being near her brother. Each gets its own arrow.
+                - text: The rubber in the seal stays squashed for several seconds when it is freezing. So in freezing weather the seal cannot close the gap in time. So the rocket should not be launched on a freezing morning.
+                  answer: A chain
+                  hint: Count the "so"s. What does the second sentence do for the third?
+                  explain: The second sentence is concluded from the first and is then the reason for the third. Each step rests on the one before.
+                - text: The thief came in either through the door or through the window. The door was bolted on the inside all night. So the thief came in through the window.
+                  answer: Reasons that work together
+                  hint: Cover the sentence about the bolt. Does "the door or the window" still point to the window?
+                  explain: '"Door or window" leaves both open, and "the door was bolted" says nothing about the window. Together they settle it.'
+
+      - task: quiz
+        title: The words for structure
+        instructions: Four quick questions on the ideas from lectures 2A and 2B.
+        questions:
+          - prompt: >-
+              Mary Morstan gives two reasons for her conclusion. You cover the
+              first one, and the second is still a reason for the conclusion.
+              Covered the other way round, the same thing happens. What does
+              the cover test tell you to draw?
+            options:
+              - text: An arrow for each reason.
+                correct: true
+              - text: One arrow shared by both reasons.
+                why: Reasons share an arrow when each one needs the other. Did either need the other here?
+              - text: An arrow from the first reason to the second.
+                why: That would make the first a reason for the second. Does the test say anything about that?
+              - text: No arrows until the unstated premise is found.
+                why: The cover test is about the reasons that are stated. What did covering each one show?
+            explain: Each reason still counts with the other covered, so each works separately and gets its own arrow.
+
+          - prompt: >-
+              Mrs Hudson says: "The milk has gone sour overnight, so the
+              larder is too warm. So we should keep the butter in the
+              cellar." What is "the larder is too warm"?
+            options:
+              - text: An intermediate conclusion.
+                correct: true
+              - text: The main conclusion.
+                why: Is Mrs Hudson stopping there, or using it to argue for something else?
+              - text: A reason that works separately from the sour milk.
+                why: Where does she get the idea that the larder is too warm?
+              - text: An unstated premise.
+                why: Is it stated? Look at the passage again.
+            explain: It is concluded from the sour milk, and then it is the reason for keeping the butter in the cellar. It sits in the middle of a chain.
+
+          - prompt: >-
+              An argument has a gap, and you want to supply the premise the
+              speaker left unstated. Which claim should you choose?
+            options:
+              - text: The smallest claim that closes the gap and that the speaker would accept.
+                correct: true
+              - text: The strongest claim you can think of, so that the conclusion is certain.
+                why: Would the speaker sign up to a claim stronger than the argument needs?
+              - text: A claim you believe yourself, whether or not it closes the gap.
+                why: Whose argument are you mapping?
+              - text: A claim that is easy to show false, so the argument is easy to criticise.
+                why: Is that the argument the speaker actually gave?
+            explain: >-
+              The aim is the speaker's argument, made complete. A premise that
+              is too strong, or one the speaker would reject, sets up an
+              argument nobody gave.
+
+          - prompt: Once you have supplied an unstated premise, where does it go on a map?
+            options:
+              - text: It shares an arrow with the stated premise or premises it completes.
+                correct: true
+              - text: It gets its own arrow to the conclusion.
+                why: Use the cover test. Without the stated premise, does the unstated one reach the conclusion?
+              - text: It has an arrow pointing to the stated premise.
+                why: Is it a reason to believe the stated premise, or does it work alongside it?
+              - text: It stays off the map, because the speaker never said it.
+                why: Does the argument work without it?
+            explain: >-
+              An unstated premise fills a gap between what was said and the
+              conclusion. It works together with the stated premise, so they
+              share one arrow.
+
+  # ------------------------------------------------------------------
+  - title: The curry and the opium
+    claimMode: marked
+    rewording: none
+    steps:
+      - task: conclusion
+        title: Find the main conclusion
+        instructions: >-
+          In the Sherlock Holmes story "Silver Blaze", a valuable racehorse is
+          led out of its stable in the night. The stable lad who was guarding
+          it had been drugged: someone put powdered opium into his supper of
+          curried mutton. Inspector Gregory of the local police has arrested
+          Fitzroy Simpson, a stranger who came to the stable that evening.
+          Here is how Holmes might answer the inspector. Which claim is Holmes
+          trying to get him to accept? Click it.
+        passage: |
+          {{m0|You have arrested Fitzroy Simpson because he came to the stable that evening.}}
+          But {{m5|whoever drugged the lad's supper was someone in the household, not a visitor like Simpson.}}
+          {{m1|Powdered opium has a strong taste.}}
+          {{m2|Curried mutton is about the only supper that would hide it.}}
+          So {{m3|whoever drugged the lad must have known that curry was on the menu that night.}}
+          {{m4|Nobody outside the household could have known what was being cooked.}}
+          And besides, {{m6|Edith Baxter, the maid who carried the dish to the stable, says the stranger never touched it.}}
+        conclusionHints:
+          m0: Is Holmes trying to convince the inspector of that? The inspector knows what he did. What is Holmes saying back to him?
+
+      - title: Map the argument
+        instructions: >-
+          Add the claims that belong in Holmes's argument and draw the
+          arrows. Use the cover test on every group of reasons. Watch for a
+          claim that is argued for and then used as a reason in its turn.
+        answer:
+          conclusion: m5
+          relations:
+            - { type: support, from: [m1, m2], to: m3 }
+            - { type: support, from: [m3, m4], to: m5 }
+            - { type: support, from: [m6], to: m5 }
+        mistakes:
+          - relation: { type: support, from: [m0], to: m5 }
+            message: >-
+              Is the arrest a reason to think the poisoner was in the
+              household? Or is it what Holmes is answering?
+          - relation: { type: objection, from: [m0], to: m5 }
+            message: >-
+              Holmes mentions the arrest to set up his reply. Does the arrest
+              itself give any reason against his conclusion, or only tell you
+              what the inspector did?
+          - relation: { type: support, from: [m1], to: m3 }
+            message: >-
+              Cover the claim about curried mutton. Does the taste of opium,
+              by itself, tell you anything about what the poisoner knew of
+              the menu?
+          - relation: { type: support, from: [m2], to: m3 }
+            message: >-
+              Cover the claim about the taste of opium. Does the curry, by
+              itself, tell you anything about what the poisoner knew?
+          - relation: { type: support, from: [m3], to: m5 }
+            message: >-
+              Cover the claim about who could know what was being cooked.
+              Does knowing the menu, by itself, place the poisoner inside the
+              household?
+          - relation: { type: support, from: [m4], to: m5 }
+            message: >-
+              Cover the claim about what the poisoner knew. Does the fact
+              that outsiders could not know the menu, by itself, tell you
+              anything about who the poisoner was?
+          - relation: { type: support, from: [m1, m2], to: m5 }
+            message: >-
+              Do the taste of opium and the curry point straight at the
+              household? Or does Holmes first draw something else from them?
+              Look for the word "So".
+          - relation: { type: support, from: [m1, m2, m3, m4], to: m5 }
+            message: >-
+              One of these claims begins with "So". What does that tell you
+              about where its own reasons should point?
+          - relation: { type: support, from: [m3, m4, m6], to: m5 }
+            message: >-
+              Cover the two claims about the menu. Does what the maid says
+              still count against Simpson? If so, it needs its own arrow.
+          - relation: { type: support, from: [m6], to: m3 }
+            message: >-
+              Does the maid's report tell you what the poisoner knew about
+              the menu, or bear on who the poisoner was?
+
+      - task: quiz
+        title: Look at your map
+        instructions: Two questions about the argument you have just mapped.
+        questions:
+          - prompt: >-
+              Holmes goes from the taste of opium and the curry to "whoever
+              drugged the lad must have known that curry was on the menu".
+              That step takes something for granted. What?
+            options:
+              - text: The poisoner wanted the opium to go unnoticed.
+                correct: true
+              - text: Curried mutton was the lad's favourite supper.
+                why: Suppose that is true. Does it show that the poisoner knew about the curry?
+              - text: Every poisoner uses opium.
+                why: Is that needed to get from the taste of opium to what this poisoner knew?
+              - text: The household ate curry every night.
+                why: If it did, would the curry tell you anything special about that night?
+            explain: >-
+              A poisoner who did not care whether the drug was tasted would
+              not need to know the menu. Holmes's step only works if the
+              poisoner meant to hide it.
+          - prompt: >-
+              Suppose it turns out that Edith Baxter is not telling the truth.
+              What is left of Holmes's case?
+            options:
+              - text: The argument from the curry still stands, because the maid's report has its own arrow.
+                correct: true
+              - text: Nothing. The whole case falls with her.
+                why: Look at your map. Do the claims about the curry depend on what the maid says?
+              - text: Only the claim that opium has a strong taste.
+                why: Does the maid's report hold up any of the claims about the menu?
+              - text: The case gets stronger.
+                why: Can losing a reason make a case stronger?
+            explain: >-
+              A reason with its own arrow can fall without taking the others
+              with it. That is what separate arrows show.
+
+  # ------------------------------------------------------------------
+  - title: The dog in the night-time
+    claimMode: marked
+    rewording: none
+    bank:
+      - id: b1
+        text: A dog barks loudly at a stranger who comes into its stable at night.
+      - id: b2
+        text: Every dog barks at every person it sees.
+      - id: b3
+        text: Holmes had been to the stable before.
+      - id: b4
+        text: The horse was worth a great deal of money.
+    steps:
+      - title: Map Holmes's argument
+        instructions: >-
+          Later in the same story, Holmes explains to his friend Dr Watson how
+          the stable dog told him who had come in that night. Two stable lads
+          were asleep in a loft above the horses. Here are Holmes's own words.
+          Map his argument. His evidence only reaches his conclusion with the
+          help of a claim he never states: find it in the claim bank and add
+          it where it belongs. Not every claim in the bank is needed.
+        passage: |
+          … {{d1|a dog was kept in the stables}}, and yet, though {{d2|some one had been in and had fetched out a horse}},
+          {{d3|he had not barked enough to arouse the two lads in the loft}}.
+          Obviously {{d4|the midnight visitor was some one whom the dog knew well}}.
+        answer:
+          conclusion: d4
+          relations:
+            - { type: support, from: [d1, d2, d3, b1], to: d4 }
+        alternatives:
+          - conclusion: d4
+            relations:
+              - { type: support, from: [d2, d3, b1], to: d4 }
+        mistakes:
+          - relation: { type: support, from: [d3], to: d4 }
+            message: >-
+              Cover everything else. Does the dog's silence, by itself, tell
+              you anything about who came in?
+          - relation: { type: support, from: [b1], to: d4 }
+            message: >-
+              Cover Holmes's evidence. Does a general claim about dogs, by
+              itself, tell you who came into this stable?
+          - relation: { type: support, from: [b1], to: d3 }
+            message: >-
+              Is the claim about dogs a reason to think this dog stayed
+              quiet? Or does it work alongside the fact that it did?
+          - relation: { type: support, from: [b2], to: d4 }
+            message: >-
+              If that were true, what would this dog have done when the
+              visitor came in? Look at what Holmes says it did.
+          - relation: { type: support, from: [d1, d2, d3, b2], to: d4 }
+            message: >-
+              If every dog barked at every person, what would this dog have
+              done when the visitor came in? Look at what Holmes says it did.
+          - relation: { type: support, from: [d2, d3, b2], to: d4 }
+            message: >-
+              If every dog barked at every person, what would this dog have
+              done when the visitor came in? Look at what Holmes says it did.
+          - relation: { type: support, from: [b3], to: d4 }
+            message: Does Holmes's own visit tell you anything about the person who came in at midnight?
+          - relation: { type: support, from: [b4], to: d4 }
+            message: Does the horse's value tell you anything about whether the dog knew the visitor?
+
+      - task: quiz
+        title: Judge it at the gap
+        instructions: Two questions about the claim you added.
+        questions:
+          - prompt: >-
+              Which of these, if it were true, would do most damage to
+              Holmes's argument?
+            options:
+              - text: This dog often slept through visitors, whether it knew them or not.
+                correct: true
+              - text: The horse was later found on a farm two miles away.
+                why: Does that touch any claim on your map?
+              - text: Holmes had never met the dog.
+                why: Does Holmes's argument need him to know the dog?
+              - text: The two lads in the loft had worked there for years.
+                why: Which claim on your map would that make less likely?
+            explain: >-
+              It strikes at the claim Holmes left unstated. If this dog does
+              not bark at strangers, its silence tells you nothing about who
+              came in. An argument is often weakest at the premise nobody said
+              out loud.
+          - prompt: >-
+              Why is "Every dog barks at every person it sees" a poor way to
+              fill the gap in Holmes's argument?
+            options:
+              - text: It claims far more than Holmes needs, and if it were true this dog would have barked at the visitor too.
+                correct: true
+              - text: It is too small a claim to close the gap.
+                why: Is it smaller or larger than the claim you used?
+              - text: Holmes says it out loud, so it is not unstated.
+                why: Look at the passage again. Is it there?
+              - text: It does not mention horses.
+                why: Does the claim you used mention horses?
+            explain: >-
+              Supply the smallest claim that closes the gap and that the
+              speaker would accept. Holmes needs dogs to bark at strangers, not
+              at everyone.
+
+  # ------------------------------------------------------------------
+  - title: On your own
+    claimMode: highlight
+    rewording: none
+    steps:
+      - task: conclusion
+        title: Find the main conclusion
+        instructions: >-
+          This time the claims are not marked. A parent has written to the
+          local paper. Read the letter, then select the words that state its
+          main conclusion and add them as a claim.
+        passage: |
+          {{t1|The school board meets next week to set the timetable for next year.}}
+          {{t2|The board should move the first bell at our high school from 7:30 to 8:30.}}
+          {{t3|Most teenagers cannot fall asleep before about eleven at night, however early they go to bed.}}
+          So {{t4|a 7:30 start leaves most of them short of sleep on every school day.}}
+          {{t5|Students who are short of sleep learn less and fall ill more often.}}
+          So {{t6|the early bell is costing our students their learning and their health.}}
+          On top of that, {{t7|some districts that moved to a later start have seen fewer car crashes among teenage drivers.}}
+        conclusionHints:
+          t1: Is the writer arguing that the board meets next week, or telling you when the decision will be made?
+
+      - title: Map the argument
+        instructions: >-
+          Select each claim that belongs in the argument, add it to your map,
+          and draw the arrows. Use the cover test, and look out for a chain.
+        answer:
+          conclusion: t2
+          relations:
+            - { type: support, from: [t3], to: t4 }
+            - { type: support, from: [t4, t5], to: t6 }
+            - { type: support, from: [t6], to: t2 }
+            - { type: support, from: [t7], to: t2 }
+        mistakes:
+          - relation: { type: support, from: [t1], to: t2 }
+            message: Does the date of the board's meeting give any reason to move the bell?
+          - relation: { type: support, from: [t4], to: t6 }
+            message: >-
+              Cover the claim about what lack of sleep does to students. Does
+              being short of sleep, by itself, show what the bell costs them
+              in learning and health?
+          - relation: { type: support, from: [t5], to: t6 }
+            message: >-
+              Cover the claim about a 7:30 start. Does what lack of sleep does
+              to students, by itself, say anything about the early bell?
+          - relation: { type: support, from: [t4, t5], to: t2 }
+            message: >-
+              The letter draws something from these two before it reaches its
+              conclusion. Look for the second "So".
+          - relation: { type: support, from: [t3], to: t2 }
+            message: >-
+              What does the letter draw straight from the claim about falling
+              asleep? Look at the sentence that follows it.
+          - relation: { type: support, from: [t4], to: t2 }
+            message: >-
+              Is that a reason for the conclusion directly, or for the claim
+              the letter draws a little later, after the second "So"?
+          - relation: { type: support, from: [t6, t7], to: t2 }
+            message: >-
+              Cover the claim about car crashes. Is what the early bell costs
+              students still a reason to move it? If so, each needs its own
+              arrow.
+          - relation: { type: support, from: [t3, t4, t5], to: t6 }
+            message: >-
+              One of these claims begins with "So". What does that tell you
+              about where its own reason should point?
+          - relation: { type: support, from: [t7], to: t6 }
+            message: >-
+              Are car crashes part of what the letter says the early bell
+              costs in learning and health, or a different reason altogether?
+
+      - task: quiz
+        title: Last questions
+        instructions: One more question, and then tell us how it went.
+        questions:
+          - prompt: >-
+              The letter goes from "the early bell is costing our students
+              their learning and their health" to "the board should move the
+              first bell to 8:30". That step has a gap. Which claim best fills
+              it?
+            options:
+              - text: If a later bell would stop the early start costing students their learning and health, the board should move it.
+                correct: true
+              - text: Teenagers need about nine hours of sleep a night.
+                why: That may be true. But which step does it help with? Is it the step to moving the bell?
+              - text: Nothing matters more in a teenager's life than sleep.
+                why: Would the writer need, or accept, a claim that strong?
+              - text: Every school in the country should start at 8:30.
+                why: The letter is about one school. Is a claim about every school needed?
+            explain: >-
+              The writer shows a cost, then asks for a change. The gap is the
+              claim that the change would remove the cost and that removing
+              it is worth doing. That unstated premise is also where a critic
+              would push: would a later bell really mean more sleep, and at
+              what price?
+          - prompt: Which part of this activity did you find hardest? (Not graded.)
+            poll: true
+            shuffle: false
+            options:
+              - text: Telling separate reasons from reasons that work together
+                why: Go back to the cover test in lecture 2A and try it again on the passages you missed.
+              - text: Spotting a chain and its intermediate conclusion
+                why: Look for a claim that is argued for and then used as a reason. Words like "so" in the middle of a passage are a clue.
+              - text: Finding the unstated premise
+                why: Ask what the speaker takes for granted between the reasons and the conclusion. Lecture 2B shows the steps.
+              - text: Using the claim bank or the mapping tool
+                why: The practice lessons on the course site are ungraded. "Drug testing for college athletes" uses the claim bank.
+              - text: None of it was hard
