@@ -4,7 +4,7 @@
 
 Unit 2: Structure
 
-Note: 75 minutes. Opening 6 · Gaps 10 · Supplying the premise 14 · Putting it on the map 12 · Judging by the unstated premise 13 · Longer passages 14 · Putting it together 6. The deck doubles as the textbook chapter, so it is longer than you will show: slides marked "Reference" in their notes can be left for the reading. Each block teaches one outcome in the same order: the idea, worked examples, then a question the student answers alone. The Challenger inquiry of 1986, and Richard Feynman's part in it, supplies examples all the way through; it is not the topic. Students arrive from 2A with the cover test, separate and shared arrows, and chains.
+Note: 75 minutes. Opening 6 · Gaps 10 · Supplying the premise 14 · Putting it on the map 12 · Judging by the unstated premise 13 · Longer passages 10 · Putting it together 10. The deck doubles as the textbook chapter, so it is longer than you will show: slides marked "Reference" in their notes can be left for the reading. Each block teaches one outcome in the same order: the idea, worked examples, then a question the student answers alone. The Challenger inquiry of 1986 supplies examples all the way through; it is not the topic. Its arguments are given in plain words written for the course, because the real quotations use engineering terms; the quotations are in the readings. Difficulty rises in steps: one premise and one unstated premise first, two unstated premises only on the ice-water map, chains after that. Every Try-it has the same form as the worked examples before it. Students arrive from 2A with the cover test, separate and shared arrows, and chains.
 
 ---
 
@@ -14,24 +14,24 @@ Note: 75 minutes. Opening 6 · Gaps 10 · Supplying the premise 14 · Putting it
 
 <img class="sticker" src="deck-images/u02/feynman.png" alt="Cartoon head of Richard Feynman">
 
-February 1986: a physicist at the inquiry into a space-shuttle disaster.
+1986: the space shuttle *Challenger* breaks apart just after launch. At the inquiry, a physicist drops a piece of rubber from the rocket's seals into a glass of ice water. His point, in plain words:
 
 ```passage marks=off
-I put it in ice water, and I discovered that when you put some pressure on it for a while and then undo it it doesn't stretch back. … there is no resilience in this particular material when it is at a temperature of 32 degrees. I believe that has some significance for our problem.
+In ice water this rubber goes stiff and stays squashed. So the cold is why the seals failed.
 ```
 
-<p class="credit">[@feynman-1986-hearing]</p>
-
-Q: What does Feynman want the inquiry to conclude? Write it down, and one more thing they would need to believe.
+Q: Suppose he is right about the rubber. What else would you need to know before you accepted his conclusion? Write down two things.
 
 Reading:
 On 28 January 1986 the space shuttle *Challenger* broke apart 73 seconds after launch, and all seven people on board were killed. Among them was Christa McAuliffe, a schoolteacher, and millions of children were watching the launch live in their classrooms. The President set up an inquiry. One of its members was Richard Feynman, a physicist who had won the Nobel Prize and who was famous for explaining hard ideas simply. He died two years later, in 1988.
 
-At a televised hearing on 11 February, Feynman took a small piece of the rubber used to seal the joints of the shuttle's rocket boosters, squeezed it in a clamp, and dropped it into a glass of iced water. Then he took it out, released the clamp, and showed that the rubber stayed squashed. The quotation is what he said next. "32 degrees" is 32 °F, the freezing point of water (0 °C).
+You need one fact about the rocket. Each of the shuttle's two booster rockets was built in sections, and the joints between the sections were sealed with rings of rubber, much as a rubber ring seals the lid of a jar. If a seal failed, burning gas could escape through the joint.
 
-Notice what he does not say. He never states a conclusion, and he never says why a cold piece of rubber matters. Write down what you think he was getting at, and what else the audience needed to know to follow him. Keep your answer: by the end of the lecture you will be able to set out exactly what he left unsaid.
+At a televised hearing on 11 February, Feynman took a small piece of that rubber, squeezed it in a clamp, and dropped it into a glass of iced water. Then he took it out, released the clamp, and showed that the rubber stayed squashed. His own words were those of an engineer: "there is no resilience in this particular material when it is at a temperature of 32 degrees. I believe that has some significance for our problem" [@feynman-1986-hearing]. "Resilience" is springiness, and 32 °F is the freezing point of water (0 °C). The passage on the slide is our plain-words version of his point. It is not a quotation.
 
-Note: Two minutes of writing, then a few answers. Most students will say "the cold made the seal fail"; push for the extra things: that it was cold on launch day, and that the seal had to spring back. Those are the two unstated premises mapped later. The quotation is checked against Wikiquote (Richard Feynman, section on the Rogers Commission), which cites the Commission's report, vol. 4, p. 680; the cut leaves out "It stays the same dimension. In other words, for a few seconds at least, and more seconds than that,". Wikipedia's transcription differs slightly ("it maintains, it doesn't stretch back"); the NASA transcript itself could not be opened. Context facts follow Wikipedia's "Space Shuttle Challenger disaster" and "Rogers Commission Report", which cite the Commission's report.
+Now look at how much the argument leaves out. Grant that the rubber really does go stiff in ice water. What else must be true before that shows why a rocket failed? Write down two things. Keep your answer: later in the lecture you will put both on a map.
+
+Note: Two minutes of writing, then a few answers. Tell the story first, in your own words, with the jar-lid comparison; students need nothing more technical than that. Good answers: "was it that cold on the day?" and "why does it matter if the rubber is stiff?" Those are the two unstated premises mapped in the third block. The slide's passage is written for the course. The quotation in the reading is checked against Wikiquote (Richard Feynman, section on the Rogers Commission), which cites the Commission's report, vol. 4, p. 680; Wikipedia's transcription differs slightly; the NASA transcript itself could not be opened. Context facts follow Wikipedia's "Space Shuttle Challenger disaster" and "Rogers Commission Report", which cite the Commission's report.
 
 ---
 
@@ -144,26 +144,22 @@ Note: Two clicks. Checked against the Project Gutenberg text of Hume's Enquiry (
 
 ---
 
-## Worked example: the ice water
+## Worked example: a fact, then a should
 
 <!-- outcome: 1 model -->
 
-<img class="sticker" src="deck-images/u02/ice-water.png" alt="A glass of ice water with a strip of rubber held in a small clamp">
-
 ```passage
-I put it in ice water, and I discovered that when you put some pressure on it for a while and then undo it [p: it doesn't stretch back]. … [p: there is no resilience in this particular material when it is at a temperature of 32 degrees]. I believe that has some significance for our problem.
+[p: Our school starts at 7:20]. {So} [c: it should start later].
 ```
 
-<p class="credit">[@feynman-1986-hearing]</p>
-
-<p class="fragment" data-fragment-index="2">The audience concluded: cold made the seal fail on launch day. He never mentioned launch day, or what the seal must do.</p>
+<p class="fragment" data-fragment-index="2">The premise says what <strong>is</strong>; the conclusion says what <strong>should be</strong>. Nothing joins them: a gap.</p>
 
 Reading:
-Back to the words from the first slide. Read them plainly, then look at what he actually states. Both marked claims say the same thing: at freezing point, this rubber does not spring back.
+Now the second sign. Read the passage plainly, then mark it: one premise, one conclusion, joined by "so".
 
-He never states a conclusion. "Some significance for our problem" is only a hint. The conclusion his audience drew, and the one he wanted them to draw, was that cold is why the seal failed on launch day. Now apply the first sign. That conclusion mentions two things his words say nothing about. One is the weather on the morning of the launch. The other is what the seal had to do to work: why should it matter whether rubber springs back? Until those are filled in, a cold piece of rubber in a glass is a curiosity, not evidence. His audience could fill them in, which is why the demonstration made headlines. We will fill them in properly in the third block.
+The premise is a plain fact about a timetable. The conclusion is a recommendation. You may well agree with it, but that is not the question. The question is whether the stated premise reaches the conclusion on its own, and here is a quick way to tell: could someone accept the premise and still reject the conclusion? Easily. A person who thinks 7:20 is a fine time to start school accepts the premise and denies the conclusion. So the speaker is relying on something unsaid, some view about why 7:20 is too early. That is the gap.
 
-Note: Two clicks: the marks, then the conclusion the audience drew. Stress that the conclusion is not in his words. Same quotation and source as the first slide.
+Note: Two clicks. Written for the course. The "accept the premise, reject the conclusion" test is worth saying twice; it is the plainest way to check for a gap.
 
 ---
 
@@ -342,28 +338,22 @@ Note: One click, for the marks. A short call-back only; 2A used this story in fu
 
 <!-- outcome: 2 practice -->
 
-```passage marks=off
-death is nothing dreadful, or else Socrates would have thought it so.
-```
-
-<p class="credit">[@epictetus-handbook, sect. 5], about 125 CE</p>
-
-Q: What does Epictetus assume about Socrates? There are two unstated premises. Find both.
-
 Q: "Gwyneth's car is in the drive, so she's home." Use the recipe to supply the unstated premise.
 
 Q: "This bill raises the minimum wage, so it will help low-paid workers." Supply an unstated premise that the bill's supporters would accept.
 
+Q: "Roger has worked on these rockets for years. So we should listen to his warning." Supply the unstated premise. Then write a second one that closes the gap but is too strong.
+
 Reading:
-Epictetus was a Greek philosopher who had been born a slave. He taught that what upsets us is not events but what we think about them, and death is his example. You met Socrates in unit 1: he faced death calmly. Answer all three before reading on.
+Each argument has one stated premise and one conclusion, like the worked examples. Answer all three before reading on.
 
-(1) Epictetus says that if death were dreadful, Socrates would have thought so. To conclude that death is not dreadful, he needs two more claims: that Socrates did *not* think death dreadful, and that Socrates was a reliable judge of such things. The second is the interesting one.
+(1) Step 1: "If Gwyneth's car is in the drive, she's home." Step 2: "When Gwyneth's car is in the drive, she is home": she does not usually leave it there and go out on foot.
 
-(2) Step 1: "If Gwyneth's car is in the drive, she's home." Step 2: "When Gwyneth's car is in the drive, she is home": she does not usually leave it there and go out on foot.
+(2) "A higher minimum wage raises the pay of low-paid workers, and that helps them more than any jobs it costs." The last part is what the debate is about, and we come back to it.
 
-(3) "A higher minimum wage raises the pay of low-paid workers, and that helps them more than any jobs it costs." The last part is what the debate is about, and we come back to it.
+(3) "People who have worked with a machine for years are worth listening to about its dangers." Too strong: "People with experience are always right." That closes the gap as well, but nobody arguing this believes it, and it is easy to knock down. Supplying it would be a straw man.
 
-Note: Five minutes. The Epictetus line is checked against the translation printed in Cahn, *Exploring Philosophy*, Handbook section 5. Gwyneth was Feynman's third wife; the sentence is made up.
+Note: Four minutes in pairs. All three are written for the course. Each has exactly one stated premise and needs one unstated premise, the form just modelled; do not add harder cases here.
 
 ---
 
@@ -407,39 +397,41 @@ Note: Five clicks: the marks, the stated boxes, the dashed box, the arrow, the s
 
 <!-- outcome: 3 model -->
 
+<img class="sticker" src="deck-images/u02/ice-water.png" alt="A glass of ice water with a strip of rubber held in a small clamp">
+
 ```passage
-… [p: there is no resilience in this particular material when it is at a temperature of 32 degrees]. I believe that has some significance for our problem.
+[p: In ice water this rubber goes stiff and stays squashed]. {So} [c: the cold is why the seals failed].
 ```
 
-<p class="credit">[@feynman-1986-hearing]</p>
-
 ```argmap
-P1: At 32 degrees this rubber has no resilience: it doesn't spring back     @2
-C* (unstated): Cold probably made the seal fail                             @3
-U1 (unstated): The seal was below freezing on the morning of the launch     @4
-U2 (unstated): The seal works only if the rubber springs back at once       @4
+C*: The cold is why the seals failed                                      @2
+P1: In ice water this rubber goes stiff and stays squashed                @2
+U1 (unstated): The seals were about that cold on the morning of the launch   @3
+U2 (unstated): A seal only works if its rubber springs back at once       @4
 P1 + U1 + U2 -> C   @5
 ```
 
-<p class="fragment" data-fragment-index="3">The conclusion is dashed: the audience drew it, he never said it.</p>
+<p class="fragment" data-fragment-index="4">One step can need more than one unstated premise.</p>
 
 Reading:
-Here is Feynman's argument mapped, one step at a time, from the end of the passage you read in the first block. His words give one stated premise: at freezing point, this rubber has no resilience. That box goes in first, worded as he put it. The conclusion goes at the top, but it is dashed and tagged "unstated", because he never said it: "some significance for our problem" is only a hint, and the audience drew the conclusion themselves.
+Back to the argument from the first slide. You wrote down two things you would need to know. Here they are on a map.
 
-Then the two gaps from the first block. The night before the launch was the coldest in the shuttle's history: the temperature at the launch pad fell to about 18 °F (−8 °C), and ice hung from the launch tower. That is the first unstated premise. The second is what the seal had to do. When a booster fires, its joints flex open very slightly, and the rubber rings must spring out at once to keep the hot gas in. A ring that stays squashed for a few seconds leaves a gap. Feynman's audience had been hearing about both for days, which is why he did not need to say them.
+The passage states one premise and a conclusion, and those two boxes go in first, in the passage's own words. Then the gap. The premise is about rubber in a glass. The conclusion is about a rocket on a particular morning. Two things are missing, and each gets a dashed box.
+
+The first is the weather. The night before the launch was the coldest in the shuttle's history: the temperature at the launch pad fell to about 18 °F (−8 °C), and ice hung from the launch tower. The second is what a seal has to do. When a booster fires, its joints flex open very slightly, and the rubber rings must spring out at once to keep the burning gas in. A ring that stays squashed, even for a few seconds, leaves an opening. Feynman's audience had been hearing about both for days, which is why he did not need to say them.
 
 All three premises share one arrow. Cover any one and the others show nothing about the disaster. In standard form, each unstated line is marked so a reader can see which words are yours:
 
 ```standard
-At 32 degrees this rubber has no resilience.
-(unstated) The seal was below freezing on the morning of the launch.
-(unstated) The seal works only if the rubber springs back at once.
-So, cold probably made the seal fail.
+In ice water this rubber goes stiff and stays squashed.
+(unstated) The seals were about that cold on the morning of the launch.
+(unstated) A seal only works if its rubber springs back at once.
+So, the cold is why the seals failed.
 ```
 
-Notice the word "probably". Even with all three premises, a demonstration in a glass of water makes the conclusion likely, not certain. The inquiry went on to confirm it with tests and photographs of the launch.
+Even with all three premises, a demonstration in a glass of water makes the conclusion likely, not certain. The inquiry went on to confirm it with tests and with photographs of the launch.
 
-Note: Five clicks: the mark, the stated box, the conclusion the audience drew, the two unstated premises, the shared arrow. The quotation is the end of the one on the first slide. Temperatures follow Wikipedia's "Space Shuttle Challenger disaster", which cites the Rogers Commission report and Allan McDonald's memoir; launch-time air temperature is usually given as about 36 °F. The separate standard-form slide for this example was folded into this Reading.
+Note: Four clicks: marks, the two stated boxes, each dashed box, the arrow. This is the first example with two unstated premises; ask the class for both before you click, since they wrote them down on the first slide. The passage is written for the course. Temperatures follow Wikipedia's "Space Shuttle Challenger disaster", which cites the Rogers Commission report and Allan McDonald's memoir; launch-time air temperature is usually given as about 36 °F.
 
 ---
 
@@ -477,28 +469,28 @@ Note: Five clicks: the marks, the stated boxes, the first arrow, the dashed box,
 <!-- outcome: 3 practice -->
 
 ```passage marks=off
-Since no man has a natural authority over his fellow man, and since force is not the source of right, convention remains as the basis of all legitimate authority among men.
+My keys aren't in my bag, and they aren't in the car. So they must be on the kitchen table.
 ```
-
-<p class="credit">[@rousseau-1762, bk. 1, ch. 4]</p>
 
 Q: What unstated premise does this argument need? Draw the map with it, then write the argument in standard form.
 
 Reading:
-Jean-Jacques Rousseau is asking what could make it right for one person to rule another. "Convention" means agreement: rule that people have consented to. Find the gap first, then supply the premise, then draw and write. Do all three before reading on.
+Find the gap first, then supply the premise, then draw and write. Do all three before reading on.
 
-The gap: two possible sources of authority are ruled out, and the conclusion says the third is the source. That only follows if there are no other candidates. One answer:
+The gap: two places are ruled out, and the conclusion names a third. That only follows if there is nowhere else the keys could be. One answer:
 
 ```standard
-No one has a natural authority over anyone else.
-Force is not the source of right.
-(unstated) Legitimate authority can come only from nature, force or agreement.
-So, agreement is the basis of all legitimate authority.
+My keys aren't in my bag.
+My keys aren't in the car.
+(unstated) My keys can only be in my bag, in the car or on the kitchen table.
+So, my keys are on the kitchen table.
 ```
 
-In the map, all three share one arrow: rule out two options and you have shown nothing about the third, unless the list of options is complete. That unstated list is exactly where a critic would push. Could authority come from somewhere else, such as expertise, or God?
+In the map, all three share one arrow: rule out two places and you have shown nothing about the third, unless the list of places is complete. That unstated list is exactly where to push. A coat pocket? Left at work?
 
-Note: Five minutes. Rousseau is quoted as printed in Salmon, *Introduction to Logic and Critical Thinking* (6th ed.), exercises to ch. 1; checked against the course copy.
+Arguments of this shape are common, and not only about keys. In 1762 the philosopher Jean-Jacques Rousseau argued that a ruler's right to rule does not come from nature and does not come from force, so it must come from the agreement of the people ruled [@rousseau-1762, bk. 1, ch. 4]. It has the same shape, and the same place to push: is the list of possible sources complete?
+
+Note: Five minutes; have one pair draw theirs on the board. The passage is written for the course. Two stated premises and one unstated premise on a shared arrow: the same form as the two maps just built. Rousseau's argument is paraphrased from *The Social Contract*, book 1, chapter 4.
 
 ---
 
@@ -529,12 +521,10 @@ Note: Three clicks. In a map, an objection is drawn with `-x` to the claim it at
 
 <!-- outcome: 4 model -->
 
-<img class="sticker" src="deck-images/u02/rock.png" alt="A plain grey rock sitting on a patch of grass">
+In a cartoon, one bear wanders into a town. The town panics and pays for a daily Bear Patrol. Weeks later, Homer is pleased:
 
 ```passage
-**Homer:** [p: We haven't seen a single bear since the Bear Patrol started]. {So} [c: it's working].
-
-**Lisa:** Then this rock keeps tigers away. We haven't seen a single tiger since I picked it up.
+[p: We haven't seen a single bear since the Bear Patrol started]. {So} [c: it's working].
 ```
 
 ```argmap
@@ -542,20 +532,52 @@ C*: The Bear Patrol is working                                                @2
 P: No bears have been seen since the patrol started                           @2
 U (unstated): If no bears are seen after the patrol starts, the patrol is the reason   @3
 P + U -> C   @4
-O: By the same reasoning, Lisa's rock keeps tigers away                       @5
-O -x U   @5
 ```
 
-<p class="fragment" data-fragment-index="6">Charity is not repair: Homer would accept the dashed premise, and it is false. That is the finding.</p>
+<p class="fragment" data-fragment-index="4">Homer would accept the dashed premise. Is it true?</p>
 
 Reading:
-In an episode of the cartoon *The Simpsons*, a bear wanders into the town of Springfield. The mayor sets up an expensive Bear Patrol, and no more bears are seen. The passage is our paraphrase of what Homer Simpson and his daughter Lisa say next.
+This example comes from the cartoon *The Simpsons*, and you do not need to have seen it. A single bear wanders into the town of Springfield. Nobody is hurt, but the town panics, and the mayor sets up an expensive Bear Patrol with trucks and a plane. Weeks go by and no more bears appear. Homer Simpson, one of the townspeople, takes this as proof that the patrol works. The passage is our paraphrase of what he says.
 
-Homer's stated premise is true. The gap is the step from "no bears since" to "because of the patrol", and the unstated premise that closes it is false: things that were going to happen anyway (no bears) happen after all sorts of things. Lisa does not argue about bears at all. She gives the unstated premise a case where it obviously fails, and her objection lands on the dashed box.
+Do the steps in order. Mark what he states: one premise and a conclusion. The premise is true: there really have been no bears. Now the gap. "No bears since the patrol started" says when the bears stopped. "It's working" says why. Use the recipe to join them, and you get the dashed premise: if no bears are seen after the patrol starts, the patrol is the reason.
 
-Notice what the principle of charity does and does not ask of you here. It asks for the premise Homer would accept, and this is it. It does not ask you to repair a bad argument until it is good. If the only premise that closes the gap is one the speaker would accept but that is false or doubtful, that is the finding: the argument fails there.
+Homer would accept that premise, so charity is satisfied. The next question is the one from the last slide: is it true?
 
-Note: Six clicks. Homer's and Lisa's lines are paraphrased for the course, not quoted. The scene is described in Wikipedia's article on "Much Apu About Nothing" (season 7, 1996); the episode was not watched for this slide. The last click is the limit of charity: say it aloud.
+Note: Four clicks. Tell the set-up aloud before showing the passage. Paraphrased from *The Simpsons*, "Much Apu About Nothing" (1996); nothing is quoted. Ask the class whether the dashed premise is true before moving on.
+
+---
+
+## Worked example: Lisa's rock
+
+<!-- outcome: 4 model -->
+
+<img class="sticker" src="deck-images/u02/rock.png" alt="A plain grey rock sitting on a patch of grass">
+
+Homer's daughter Lisa picks up a rock from the lawn:
+
+```passage marks=off
+Then this rock keeps tigers away. I haven't seen a single tiger since I picked it up.
+```
+
+```argmap
+C*: The Bear Patrol is working
+P: No bears have been seen since the patrol started
+U (unstated): If no bears are seen after the patrol starts, the patrol is the reason
+P + U -> C
+O: By the same reasoning, Lisa's rock keeps tigers away   @1
+O -x U   @1
+```
+
+<p class="fragment" data-fragment-index="2">No tigers were ever coming, rock or no rock. <strong>Charity is not repair</strong>: the premise Homer needs is false.</p>
+
+Reading:
+Lisa is Homer's eight-year-old daughter. She does not argue about bears at all. She copies her father's reasoning exactly, with a rock in place of the patrol and tigers in place of bears. There are no tigers in Springfield and there never were. So "no tigers since I picked up the rock" is true, and it obviously does not show that the rock did anything.
+
+That is an objection, and look where it lands: on the dashed box. Homer's stated premise is untouched. What fails is the claim he never said, that when something stops after you act, your action is the reason. Bears hardly ever came to town before the patrol, and they would hardly ever have come without it.
+
+Notice what the principle of charity does and does not ask of you here. It asks for the premise Homer would accept, and you found it. It does not ask you to repair a bad argument until it is good. If the only premise that closes the gap is one the speaker would accept but that is false or doubtful, that is the finding: the argument fails there.
+
+Note: Two clicks: the objection, then the caption. Paraphrased, not quoted. The map is the one from the last slide with Lisa's objection added. In the episode Homer then offers to buy the rock; worth telling.
 
 ---
 
@@ -563,11 +585,13 @@ Note: Six clicks. Homer's and Lisa's lines are paraphrased for the course, not q
 
 <!-- outcome: 4 model -->
 
+Before *Challenger*, the seals had come back scorched from several flights. The managers reasoned like this:
+
 ```passage
 [p: Every flight with seal damage has come home safely]. {So} [c: it is safe to fly again].
 ```
 
-<p class="fragment" data-fragment-index="2">Feynman found NASA's managers reasoning like this before <em>Challenger</em>. Where is the gap?</p>
+<p class="fragment" data-fragment-index="2">Past flights in the premise; a future flight in the conclusion. A gap.</p>
 
 Reading:
 Before *Challenger*, engineers had found damage to the seals after many flights: rubber partly burned away, and soot blown past the rings. Every one of those flights had come home safely. Feynman found that managers had reasoned from this to the safety of the next flight. In his own report he wrote: "The argument that the same risk was flown before without failure is often accepted as an argument for the safety of accepting it again" [@feynman-1986, appendix F]. The passage on the slide is our summary of that reasoning, in the words someone might have used.
@@ -587,16 +611,16 @@ C*: It is safe to fly again                                                   @2
 P: Every flight with seal damage has come home safely                         @2
 U (unstated): What hasn't caused a disaster yet won't cause one   @3
 P + U -> C   @4
-O: "When playing Russian roulette the fact that the first shot got off safely is little comfort for the next."   @5
+O: Surviving one round of Russian roulette does not make the next round safe   @5
 O -x U   @5
 ```
 
-<p class="credit">[@feynman-1986, appendix F]</p>
+<p class="credit">Objection after [@feynman-1986, appendix F]</p>
 
 Reading:
 Here is the passage from the last slide mapped. The two stated boxes come straight from it. The stated premise is true. The unstated premise that closes the gap says that past survival guarantees future survival: it is the one the managers needed, and the one they would have accepted.
 
-Feynman's objection, from the same appendix, goes straight at it. In Russian roulette, a gamble with a loaded revolver, surviving the first pull of the trigger tells you nothing about the second. A danger that is not understood can strike at any time. As with the Bear Patrol, charity found the premise; the premise is what fails.
+Feynman's objection, from the same appendix, goes straight at it. Russian roulette is a deadly gamble with a revolver that has one bullet in it and five empty chambers. Surviving the first pull of the trigger tells you nothing about the second. In his words: "When playing Russian roulette the fact that the first shot got off safely is little comfort for the next." A danger that is not understood can strike at any time. As with the Bear Patrol, charity found the premise; the premise is what fails.
 
 Note: Four clicks: the stated boxes, the dashed box, the arrow, the objection. Feynman's sentence is checked as on the previous slide.
 
@@ -634,24 +658,18 @@ Note: Two clicks: the marks, then the point. Both arguments are written for the 
 
 <!-- outcome: 4 practice -->
 
-```passage marks=off
-Since reason alone can never produce any action or give rise to volition [desire], I infer that the same faculty [reason] is incapable of preventing volition …
-```
-
-<p class="credit">[@hume-1739], as quoted in Salmon</p>
-
-Q: Supply the unstated premise. Is it true? (Think of something that cannot start a thing but can stop it.)
+Q: "I've texted at the wheel for years and never had a crash. So it's safe for me." Supply the unstated premise. Is it true? Where in this lecture have you met that premise before?
 
 Q: "Later start times cost districts more for buses, so the state should drop its rule requiring them." Supply the unstated premise. Where would a supporter of later starts aim an objection?
 
 Reading:
-Hume is arguing that feelings, not reason, drive what we do. Answer both before reading on.
+Answer both before reading on.
 
-(1) The unstated premise is roughly: "Whatever cannot produce something cannot prevent it either." Without it, nothing joins "reason cannot start a desire" to "reason cannot stop one". It looks false. A wall cannot start a ball rolling, but it can stop one; brakes cannot start a car. If you can think of such cases, you have an objection that lands on the unstated premise.
+(1) The unstated premise is roughly: "What hasn't caused a crash yet won't cause one." It is the managers' premise from the last two slides, in a car in place of a rocket, and it fails in the same way. Years without a crash show that a crash is not certain on any one trip. They do not show that the risk is small, and the first crash may be the last. An objection should aim there, not at the stated premise, which may well be true.
 
 (2) Something like: "Saving the extra bus costs matters more than whatever later starts achieve." A supporter would object there, and would point to what the argument leaves out: the sleep and health of the students. Arguments like this one, about cost, are a common reply to proposals for later starts.
 
-Note: Five minutes. The Hume passage is checked against Salmon's printing (brackets are Salmon's); the cut drops "or of disputing the preference with any passion or emotion". The start-times argument in question 2 is written for the course.
+Note: Four minutes. Both are written for the course. The first has the same form as "it flew before"; let students see that for themselves.
 
 ---
 
@@ -730,53 +748,6 @@ Note: Four clicks. If time is short, ask which premise a school board treasurer 
 
 ---
 
-## Worked example: Feynman's warning
-
-<!-- outcome: 5 model -->
-
-```passage
-[x@1: The acceptance and success of these flights is taken as evidence of safety.] But [p1@2: erosion and blow-by are not what the design expected]. They are warnings that something is wrong. [p2@3: The equipment is not operating as expected], and {therefore} [ic@4: there is a danger that it can operate with even wider deviations in this unexpected and not thoroughly understood way]. [c@5: The fact that this danger did not lead to a catastrophe before is no guarantee that it will not the next time], unless it is completely understood.
-```
-
-<p class="credit">[@feynman-1986, appendix F]</p>
-
-Reading:
-A longer passage from Feynman's own appendix to the inquiry's report. "Erosion" means the rubber rings were partly burned away during a flight; "blow-by" means hot gas got past them. Both had been found after earlier flights that landed safely.
-
-Read it plainly first. Then the marks: the first sentence is the view he is attacking, so it is an aside to his argument. His conclusion comes last: past luck is no guarantee. On the way there are two stepping stones. The damage was not what the design expected, so the seals are not working as designed. And from that, "therefore", there is a danger of worse behaviour next time. The next slide maps it and finds the gap at the "therefore".
-
-Note: Five clicks. Checked against Wikiquote (Richard Feynman, section on the Rogers Commission Report, Appendix F); the sentences are consecutive.
-
----
-
-## Building a map: Feynman's warning
-
-<!-- outcome: 5 model -->
-
-```argmap
-C*: Earlier safe flights are no guarantee that the next will be safe
-P1: Erosion and blow-by are not what the design expected                @2
-P2: The equipment is not operating as expected                        @2
-U (unstated): A part that misbehaves in ways nobody understands may misbehave worse next time   @3
-P3: There is a danger it can go even further wrong                     @3
-P1 -> P2   @2
-P2 + U -> P3   @3
-P3 -> C   @4
-```
-
-<p class="fragment" data-fragment-index="2"><strong>1.</strong> The chain begins.</p>
-<p class="fragment" data-fragment-index="3"><strong>2.</strong> The gap at "therefore": dashed box, shared arrow.</p>
-<p class="fragment" data-fragment-index="4"><strong>3.</strong> The conclusion follows.</p>
-
-Reading:
-The map is a chain of three steps. The first arrow is short: damage the design did not expect means the equipment is not operating as expected. The last arrow is short too: if worse failure is possible, past safe flights guarantee nothing.
-
-The middle step has the gap. Feynman's "therefore" runs from "not operating as expected" to "even wider deviations" next time. What joins them is a claim he does not state: that a part misbehaving in ways nobody understands might misbehave in bigger ways too. It shares the arrow with P2. Step 6 asks which premise is weakest. NASA's managers would have had to deny the unstated premise, and they could not explain why the damage varied from flight to flight. Feynman's argument is strong exactly where theirs was weak.
-
-Note: Three clicks. P1 and P2 are Feynman's words from the previous slide; C and P3 are shortened from his so each box stands alone; U is ours.
-
----
-
 ## Try it: map a longer passage
 
 <!-- outcome: 5 practice -->
@@ -805,9 +776,9 @@ Note: Ten minutes, or set as the reading. Figures as on the minimum-wage slide (
 <img class="sticker" src="deck-images/u02/shuttle-ice.png" alt="A shuttle on its pad, icicles on the tower">
 
 ```passage marks=off
-**The engineers:** The coldest launch so far had seals at 53 °F, and even then hot gas got past them. We have no test results for colder seals. Tomorrow will be far below freezing. So don't launch until the seals are warmer than 53 °F.
+**The engineers:** We have never launched with the seals colder than 53 °F. Tomorrow they will be below freezing. So we should not launch tomorrow.
 
-**The managers, two hours later:** The evidence that cold makes the seals fail is inconclusive. So the launch can go ahead.
+**The managers, two hours later:** Nobody has shown that cold makes the seals fail. So the launch can go ahead.
 ```
 
 Q: Find the gap in each argument and supply its unstated premise. Then put both on one map. Where exactly do the two sides disagree?
@@ -824,13 +795,14 @@ Note: Ten minutes. Both passages are written for the course from Wikipedia's acc
 <!-- outcome: 3, 4 model -->
 
 ```argmap
-CE*: Don't launch until the seals are warmer than 53 °F
-E: There are no test results for seals colder than 53 °F
-UE (unstated): Don't launch unless there is evidence it is safe
+CE*: We should not launch tomorrow
+E1: We have never launched with the seals colder than 53 °F
+E2: Tomorrow the seals will be below freezing
+UE (unstated): Don't launch in conditions nobody has shown to be safe
 CM: The launch can go ahead
-M: The evidence that cold makes the seals fail is inconclusive
-UM (unstated): Launch unless there is clear evidence it is unsafe
-E + UE -> CE
+M: Nobody has shown that cold makes the seals fail
+UM (unstated): Launch unless someone shows it is unsafe
+E1 + E2 + UE -> CE
 M + UM -> CM
 UM -x UE
 ```
@@ -838,9 +810,9 @@ UM -x UE
 The two sides barely disagree about the facts. They disagree about their **unstated** premises.
 
 Reading:
-Each argument has a gap, and each gap is of the same kind: from a claim about evidence to a decision. The engineers' unstated premise puts the burden on safety: no launch without evidence that it is safe. The managers' puts the burden on danger: launch unless someone proves it is unsafe. (E here sums up the engineers' three premises; their first two say that 53 °F is the limit of experience and that even there the seals leaked.)
+Each argument has a gap, and each gap is of the same kind: from a claim about evidence to a decision. The engineers' unstated premise puts the burden on safety: no launch without evidence that it is safe. The managers' puts the burden on danger: launch unless someone proves it is unsafe.
 
-Look at the stated premises and you find the two sides nearly agree: nobody had good data below 53 °F, which is another way of saying the evidence was inconclusive. The whole disagreement is in the dashed boxes, and the objection between them. For a crewed rocket, which burden is right? The inquiry agreed with the engineers. Feynman's last line in his appendix puts it in nine words: "nature cannot be fooled."
+Look at the stated premises and you find the two sides nearly agree: nobody had ever flown seals that cold, so nobody had shown that cold was safe and nobody had shown that it was not. The whole disagreement is in the dashed boxes, and the objection between them. For a crewed rocket, which burden is right? The inquiry agreed with the engineers. Feynman ended his own report on the disaster with the words "nature cannot be fooled."
 
 Note: Answer slide for the previous question. "Burden of proof" returns in units 3 and 7. Feynman's final sentence ("For a successful technology, reality must take precedence over public relations, for nature cannot be fooled.") is checked against Wikiquote.
 

@@ -84,6 +84,26 @@ Rules:
   premises). Every later unit applies it to its own kind of argument at least once (in unit 3, for
   example, objecting to the best version of an argument). Each activity has at least one "which
   reading is most charitable?" question.
+**Readable at sight.** The audience is first-year and late-high-school students with no
+background. A passage on a slide or in an activity must make sense to them on one reading:
+no specialist words, no "it" or "our problem" that points outside the passage, and a stated
+conclusion unless leaving it out is the thing being taught. When a famous real quotation
+fails this (Feynman's "no resilience in this particular material" did), tell the story in
+plain words, give the argument in a plain-words passage written for the course and labelled
+as ours, and put the quotation in the Reading with its hard words explained. A popular-culture
+example gets its set-up on the slide, in a sentence or two, before the passage.
+
+**Teach it before you use it.** Sequence each block by difficulty, and check it:
+- The first worked example of a skill has that skill's difficulty and no other (for unstated
+  premises: one stated premise, one conclusion, one gap).
+- Nothing appears in an example before it has been taught (an unstated conclusion, two
+  unstated premises on one arrow, a gap inside a chain).
+- A Try-it has the same form as the worked examples just before it. It is never harder, and
+  never the first place a new complication appears.
+- Hard real quotations come late in a block, after the plain cases, or go in the Reading.
+- A map's boxes use the passage's words, one box per stated claim; a box never "sums up"
+  several sentences.
+
 - **No map without its passage.** In decks and activities, a map or standard form is always shown
   with, or straight after, the passage it comes from, and anything in it that the passage does not
   state is marked unstated.
