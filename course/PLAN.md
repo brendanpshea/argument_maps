@@ -111,21 +111,18 @@ A file of candidate arguments per unit, gathered ahead of the writing so that
 examples can be balanced across the course and reused on purpose (the phone
 debate returns in units 1, 8 and 9).
 
-- **Where:** `course/pool/uNN.yaml`.
-- **How many:** about twenty-five candidates per unit, of which a unit uses
-  ten to fifteen.
-- **Mix per unit:** roughly a third philosophy (classic and recent), a third
-  other fields from the past (courts, science, speeches, fiction), a third
-  current issues from the last few years, plus four or five counterfeits.
-- **Each entry records:** an id; the unit and the pattern it shows; the
-  field; author, work, year and where to find it; the exact quotation (sixty
-  words at most); how the quotation was checked; the argument in standard
-  form; a sketch of the map; one sentence on what makes it worth discussing;
-  suggested use (lecture example, your turn, activity, check yourself); and
-  difficulty.
-- **Checking levels:** `text` (compared with the source text itself),
-  `reported` (matches reputable reports that quote it), `memory` (not yet
-  checked). Nothing marked `memory` goes on a slide without a note saying so.
+- **Where:** `course/pool/uNN.yaml`. The brief, the entry format and the
+  list of sources that can be opened are in `course/pool/README.md`.
+- **How many:** twenty-five candidates per unit, of which a unit uses ten to
+  fifteen.
+- **Mix per unit:** about eight philosophy, eight from other fields, nine
+  recent or current; within those, two to four from popular books, films or
+  television (always with enough context for someone who has never seen
+  them) and three to five counterfeits.
+- **Checking levels:** `text` (found in one of the two course books),
+  `page` (found on the source page itself), `summary` (matches a web-search
+  report only), `memory`. Only `text` and `page` go on a slide without the
+  instructor seeing the source first.
 - **Sources:** the two course books held locally (never committed; short
-  quotations with citations only), the previous course's materials, and web
-  search for recent cases.
+  quotations with citations only), Project Gutenberg, Wikisource, Wikiquote,
+  the Supreme Court's site, and web search for recent cases.
