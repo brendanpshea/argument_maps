@@ -387,16 +387,16 @@ entries:
     objection_quote: "At a time like this, scorching irony, not convincing argument, is needed."
     reply_quote: null
     paraphrase: false
-    checked: memory
-    checked_against: "The objection_quote ('At a time like this, scorching irony, not convincing argument, is needed.') is found, word for word, on Wikiquote, Frederick Douglass (https://en.wikiquote.org/wiki/Frederick_Douglass), 1850s section, which cites the speech. The sentence 'Must I undertake to prove that the slave is a man?' was not found there or on the Wikisource page (its text is in sub-pages that could not be fetched), so the entry stays at memory."
+    checked: page
+    checked_against: "Wikisource, What to the Slave Is the Fourth of July? (https://en.wikisource.org/wiki/What_to_the_Slave_Is_the_Fourth_of_July%3F), fetched with the parse API, text of the 1852 pamphlet. Both sentences found word for word: 'Must I undertake to prove that the slave is a man? That point is conceded already. Nobody doubts it.' and, a little later, 'At a time like this, scorching irony, not convincing argument, is needed.' UPGRADED from memory to page."
     context: "Douglass anticipates that his audience expects him to argue point by point against slavery. He says the point is already admitted by the law and by the audience's own behaviour, so argument would insult them, and instead he answers with irony."
     standard_form:
       - "P1 (unstated; the demand Douglass anticipates): To oppose slavery one must first argue that the slave is a man."
-      - "O (Douglass, objection to P1): Everyone already admits that the slave is a man; the laws treat him as one, so there is nothing to prove."
+      - "O (Douglass, objection to P1): That point is conceded already; the slaveholders themselves acknowledge it in the laws they make for slaves, so there is nothing to prove."
       - "C (Douglass): What is needed is not argument but exposure of the contradiction in celebrating liberty while holding slaves."
     reconstructed: true
     map: "P1 -> demand for argument; O -x P1"
-    why: "An unusual case where the speaker declines to argue and says why; students must decide whether a refusal to answer an objection counts as an answer. The exact wording is unchecked."
+    why: "An unusual case where the speaker declines to argue and says why; students must decide whether a refusal to answer an objection counts as an answer. Both quoted sentences are now checked against the pamphlet text."
     use: activity
     difficulty: 3
 
@@ -434,20 +434,20 @@ entries:
     year: 2008
     where: "CAS jurisprudence database (jurisprudence.tas-cas.org); award dated 16 May 2008"
     quote: null
-    objection_quote: "not persuaded that there was sufficient evidence of any metabolic advantage in favor of a double-amputee using the Cheetah Flex-Foot"
+    objection_quote: null
     reply_quote: null
-    paraphrase: false
-    checked: memory
-    checked_against: "The objection wording appears inside quotation marks in a search-result summary of the award; the award itself was not opened. Treat as unchecked until read in CAS 2008/A/1480. The IAAF argument is paraphrased."
+    paraphrase: true
+    checked: page
+    checked_against: "Wikipedia, Oscar Pistorius (https://en.wikipedia.org/wiki/Oscar_Pistorius), section on the IAAF ruling and the CAS appeal: the Cologne report said his limbs used 25% less energy and needed 30% less mechanical work for lifting the body; CAS (16 May 2008) found the tests were at full speed in a straight line, ignored his disadvantages at the start and acceleration, and showed no net advantage. The award itself was not opened; the earlier 'not persuaded...' quotation could not be confirmed and has been removed (quote is now null, entry is a paraphrase)."
     context: "The IAAF barred the double-amputee sprinter Oscar Pistorius from able-bodied races, citing a study (the Cologne report) that said his carbon blades gave him an advantage. A CAS panel overturned the ban, saying the study did not show that the blades gave him an overall advantage."
     standard_form:
-      - "P1 (IAAF): A study of Pistorius's running found he used less energy than able-bodied runners at the same speed."
+      - "P1 (IAAF, from the Cologne report): At full speed, Pistorius's limbs used about 25% less energy than the legs of runners he was compared with, and needed about 30% less mechanical work for lifting the body."
       - "P2 (IAAF): Using less energy is an advantage over other runners."
       - "C (IAAF): The blades give him an unfair advantage, so he cannot compete."
-      - "O (CAS panel, objection to P1/P2 together): The evidence did not show an overall metabolic advantage, since the study did not measure the whole race, and so the ban was not justified."
+      - "O (CAS panel, objection to the step P1 + P2 -> C): The tests measured only straight-line running at full speed and ignored his disadvantages at the start and while accelerating, so they did not show any net advantage over a whole race; the ban was not justified."
     reconstructed: true
     map: "P1 + P2 -> C; O -x (P1 + P2 -> C)"
-    why: "The panel did not say the blades give no advantage; it said the advantage was not shown, which students find hard to tell from rejecting the claim. The IAAF premises are a simplification and must be checked against the award."
+    why: "The panel did not say the blades give no advantage; it said the advantage was not shown, which students find hard to tell from rejecting the claim. The IAAF premises are a simplification of the report, checked only against Wikipedia, not the award."
     use: activity
     difficulty: 3
 
