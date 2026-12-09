@@ -2,6 +2,7 @@ import { defineConfig } from 'vitest/config';
 import react from '@vitejs/plugin-react';
 import { join } from 'node:path';
 import { lessonSources } from './scripts/lessonSourcesPlugin.ts';
+import { courseManifest } from './scripts/courseManifestPlugin.ts';
 
 // `base: './'` keeps every asset path relative, so the same build works on
 // GitHub Pages (served under /argument_maps/) and inside a SCORM package
@@ -14,7 +15,12 @@ const scormLesson = process.env.SCORM_LESSON;
 
 export default defineConfig({
   base: './',
-  plugins: [react(), lessonSources(join(import.meta.dirname, 'lessons'), scormLesson)],
+  plugins: [
+    react(),
+    lessonSources(join(import.meta.dirname, 'lessons'), scormLesson),
+    // course/course.yaml, for the home page and the deck index. SCORM packages don't use it.
+    ...(scormLesson ? [] : [courseManifest(import.meta.dirname)]),
+  ],
   // public/ holds pictures for the slide decks; lesson packages don't need them.
   publicDir: scormLesson ? false : 'public',
   build: scormLesson

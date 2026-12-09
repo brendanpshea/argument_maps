@@ -30,26 +30,80 @@ const handout = new URLSearchParams(location.search).has('handout');
 const escapeHtml = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 if (!deck) {
-  // No deck chosen (or an unknown one): list the decks.
+  // No deck chosen (or an unknown one): list the decks the way the course home does (course units,
+  // then samples), in the same look. The course manifest and the site's stylesheet load only here.
   document.body.classList.add('deck-index');
-  root.innerHTML = `
-    <main class="deck-list">
-      <h1>Slide decks</h1>
-      ${deckId ? `<p class="message">There is no deck called “${escapeHtml(deckId)}”.</p>` : ''}
-      <ul>
-        ${decks
-          .map(
-            (d) =>
-              `<li><a class="deck-link" href="?deck=${encodeURIComponent(d.id)}"><h2>${escapeHtml(d.title)}</h2><span>${d.diagrams.length} diagram${d.diagrams.length === 1 ? '' : 's'}</span></a>
-                <p class="deck-extras"><a href="handouts/${encodeURIComponent(d.id)}.pdf">Handout (PDF)</a> · <a href="?deck=${encodeURIComponent(d.id)}&amp;handout">Handout page</a><span class="visually-hidden"> for ${escapeHtml(d.title)}</span></p></li>`,
-          )
-          .join('')}
-      </ul>
-      <p><a href="./">← Practice lessons</a></p>
-      <p class="hint">Press <kbd>S</kbd> during a presentation for speaker notes, <kbd>F</kbd> for full screen, and <kbd>Esc</kbd> for an overview.
-      The handout is one slide per page with the students' reading under it (the PDF is built when the site is deployed).
-      To save the slides themselves as PDF, add <code>&amp;print-pdf</code> to the address and print.</p>
-    </main>`;
+  void Promise.all([import('../course/course'), import('../ui/course-site.css')]).then(([{ course, deckLinks, deckTitle }]) => {
+    document.title = `Slides · ${course.site}`;
+    const deckCard = (id: string, label: string, title: string) => {
+      const links = deckLinks(id);
+      const name = escapeHtml(label ? `${label}: ${title}` : title);
+      return `<div class="cs-part">
+          ${label ? `<p class="cs-part-label">${escapeHtml(label)}</p>` : ''}
+          <h4 class="cs-part-title">${escapeHtml(title)}</h4>
+          <p class="cs-actions">
+            <a class="cs-button" href="${links.slides}">Present<span class="visually-hidden"> ${name}</span></a>
+            <a class="cs-link" href="${links.handout.replace('&', '&amp;')}">Handout<span class="visually-hidden"> for ${name}</span></a>
+            <a class="cs-link" href="${links.pdf}">PDF<span class="visually-hidden"> handout for ${name}</span></a>
+          </p>
+        </div>`;
+    };
+    const withDecks = course.units.filter((u) => u.lectures.some((l) => l.deck));
+    const coming = course.units.filter((u) => !u.lectures.some((l) => l.deck));
+    const listed = new Set<string | undefined>([...course.units.flatMap((u) => u.lectures.map((l) => l.deck)), ...course.samples.decks]);
+    const group = (id: string, heading: string, ids: string[]) =>
+      ids.length
+        ? `<section aria-labelledby="${id}">
+            <h2 id="${id}">${heading}</h2>
+            <ul class="cs-deck-list">${ids.map((d) => `<li>${deckCard(d, '', deckTitle(d))}</li>`).join('')}</ul>
+          </section>`
+        : '';
+    root.innerHTML = `
+      <div class="course-site">
+        <header class="cs-masthead">
+          <div class="cs-masthead-text">
+            <p class="cs-back"><a href="./">← ${escapeHtml(course.title)}</a></p>
+            <h1 id="page-title">Slide decks</h1>
+            <p class="cs-lede">The lecture slides, unit by unit. Each deck has a printable handout with the students' reading under every slide.</p>
+          </div>
+        </header>
+        <main class="cs-main">
+          ${deckId ? `<p class="cs-message" role="alert">There is no deck called “${escapeHtml(deckId)}”.</p>` : ''}
+          <section aria-labelledby="course-decks">
+            <h2 id="course-decks">Course lectures</h2>
+            <ol class="cs-deck-units">
+              ${withDecks
+                .map(
+                  (u) => `<li class="cs-deck-unit">
+                    <h3><span class="cs-unit-number" aria-hidden="true">${u.number}</span><span><span class="visually-hidden">Unit ${u.number}: </span>${escapeHtml(u.title)}</span></h3>
+                    ${u.lectures
+                      .map((l, i) => {
+                        const label = `Lecture ${u.number}${String.fromCharCode(65 + i)}`;
+                        return l.deck
+                          ? deckCard(l.deck, label, l.title)
+                          : `<div class="cs-part"><p class="cs-part-label">${label}</p><h4 class="cs-part-title">${escapeHtml(l.title)}</h4><p class="cs-coming-note">Coming</p></div>`;
+                      })
+                      .join('')}
+                  </li>`,
+                )
+                .join('')}
+            </ol>
+            ${coming.length ? `<p class="cs-coming-list"><strong>Coming:</strong> ${coming.map((u) => `${u.number}. ${escapeHtml(u.title)}`).join(' · ')}</p>` : ''}
+          </section>
+          ${group('sample-decks', 'Sample slides', course.samples.decks)}
+          ${group('other-decks', 'Other decks', decks.filter((d) => !listed.has(d.id)).map((d) => d.id))}
+          <div class="cs-hint">
+            <p>Press <kbd>S</kbd> during a presentation for speaker notes, <kbd>F</kbd> for full screen, and <kbd>Esc</kbd> for an overview.</p>
+            <p>The handout is one slide per page with the students' reading under it (the PDF is built when the site is deployed).
+            To save the slides themselves as PDF, add <code>&amp;print-pdf</code> to the address and print.</p>
+          </div>
+        </main>
+        <footer class="cs-footer">
+          <p>The mapping tool is open source: <a href="https://github.com/brendanpshea/argument_maps">github.com/brendanpshea/argument_maps</a>.</p>
+          <p>For instructors: each activity is also available as a SCORM package for a learning management system.</p>
+        </footer>
+      </div>`;
+  });
 } else {
   document.title = deck.title;
   const SLIDE_HEIGHT = 800 * (1 - 0.06);

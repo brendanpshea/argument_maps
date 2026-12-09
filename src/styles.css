@@ -39,18 +39,7 @@ button.link-button { border: none; background: none; color: var(--accent); paddi
 .hint { color: var(--muted); font-size: 0.85rem; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 
-/* Lesson list */
-.lesson-list { max-width: 760px; margin: 0 auto; padding: 2rem 16px; }
-.lesson-list .lede { color: var(--muted); }
-.lesson-list ul { list-style: none; padding: 0; display: grid; gap: 1rem; }
-.lesson-list a {
-  display: block; padding: 1rem 1.25rem; background: var(--panel); border: 1px solid var(--border);
-  border-radius: 10px; color: inherit; text-decoration: none;
-}
-.lesson-list a:hover { border-color: var(--accent); }
-.lesson-list h2 { margin: 0 0 0.25rem; font-size: 1.15rem; color: var(--accent); }
-.lesson-list p { margin: 0 0 0.5rem; }
-.lesson-list .meta { font-size: 0.85rem; color: var(--muted); }
+/* The course home and samples page have their own stylesheet: src/ui/course-site.css. */
 
 /* Player layout */
 .player { display: flex; flex-direction: column; height: 100vh; }

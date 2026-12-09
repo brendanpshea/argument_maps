@@ -9,3 +9,9 @@ declare module 'virtual:lesson-images' {
   const urls: Record<string, string>;
   export default urls;
 }
+
+declare module 'virtual:course' {
+  /** The checked course manifest and every deck's title (see scripts/courseManifestPlugin.ts). */
+  const data: { course: import('./course/schema').Course; deckTitles: Record<string, string> };
+  export default data;
+}

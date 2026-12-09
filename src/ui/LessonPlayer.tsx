@@ -25,6 +25,8 @@ interface Props {
   authorMode?: boolean;
   /** Hidden in single-lesson (SCORM) builds. */
   onExit?: () => void;
+  /** The exit button's text (where it goes). */
+  exitLabel?: string;
 }
 
 /** The main area of a conclusion step: the claim the student picked, if any. */
@@ -62,7 +64,7 @@ const fresh = freshProgress;
 const untouched = (p: LessonProgress) =>
   p.stepIndex === 0 && !p.completed && p.maps.length === 1 && !p.maps[0].nodes.length && p.scores.every((s) => s == null) && p.misses.every((m) => m === 0) && p.quiz.every(isQuizEmpty);
 
-export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
+export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '← All lessons' }: Props) {
   const [progress, setProgress] = useState<LessonProgress>(() => {
     const saved = store.load(lesson.id);
     // Saved before the lesson was shortened: start again rather than point past the last step.
@@ -347,7 +349,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit }: Props) {
       <header className="player-header">
         {onExit && (
           <button className="link-button" onClick={onExit}>
-            ← All lessons
+            {exitLabel}
           </button>
         )}
         <h1 tabIndex={-1} id="lesson-title">
