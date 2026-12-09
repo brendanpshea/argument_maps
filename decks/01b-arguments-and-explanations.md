@@ -602,7 +602,7 @@ Note: Molière was mocking the doctors of his day. Modern versions: "she's shy b
 
 "You only believe in God because you were raised that way."
 
-"You only support that tax because you'd never have to pay it."
+Scrooge, to the ghost in front of him: "You may be an undigested bit of beef… There's more of gravy than of grave about you."
 
 These explain **why someone holds** a belief. They say nothing about **whether it is true**.
 
@@ -611,9 +611,9 @@ In 1927 Sigmund Freud explained religious belief as a wish for a protecting fath
 Q: If explaining a belief doesn't show it is false, is the explanation any use at all in a debate?
 
 Reading:
-This is the most tempting of the three, and you will meet it every day. Explaining how a person came to believe something is different from showing that the belief is false. People come to true beliefs for bad reasons all the time. Freud, who thought religious beliefs came from our deepest wishes, was careful to say so: a girl may wish for a prince to come, he wrote, and now and then one does. What an explanation like his can do is raise a question: if you would believe this whether or not it were true, what other reasons do you have? Those reasons still have to be examined.
+This is the most tempting of the three, and you will meet it every day. Explaining how a person came to believe something is different from showing that the belief is false. People come to true beliefs for bad reasons all the time. In Dickens's *A Christmas Carol* (1843), the miser Scrooge sees the ghost of his dead partner and explains the sight away as indigestion. It is a perfectly good explanation of why a man might see things, and in the story the ghost is standing there all the same. Freud, who thought religious beliefs came from our deepest wishes, was careful to say so: a girl may wish for a prince to come, he wrote, and now and then one does. What an explanation like his can do is raise a question: if you would believe this whether or not it were true, what other reasons do you have? Those reasons still have to be examined.
 
-Note: Philosophers call this the genetic fallacy; don't require the name. It returns in unit 7 alongside ad hominem. Freud: The Future of an Illusion, ch. 6; check the passage before quoting. A good answer to the question: it shifts the burden. It doesn't refute; it asks for independent reasons.
+Note: Scrooge's line is checked against the Project Gutenberg text (ebook 46, stave 1); the cut is marked. Philosophers call this the genetic fallacy; don't require the name. It returns in unit 7 alongside ad hominem. Freud: The Future of an Illusion, ch. 6; check the passage before quoting. A good answer to the question: it shifts the burden. It doesn't refute; it asks for independent reasons.
 
 ---
 

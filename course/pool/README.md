@@ -117,9 +117,17 @@ with `grep`. Be gentle: one request at a time per site, and a pause after any
 | `en.wikiquote.org` | Film, television and book quotations, and sourced quotations by person: `/w/index.php?title=<Page_title>&action=raw`. Use only quotations the page gives a source for, and record that source. Counts as `page`, with "via Wikiquote" in `checked_against`. |
 | `www.supremecourt.gov` | Opinions from about 2000 on as PDF (`pdftotext` is installed). |
 | `archive.org` | Search works (`/advancedsearch.php?…&output=json`); full-text downloads may be redirected to hosts that are not allowed. Try, and move on if blocked. |
+| `en.wikipedia.org` | For finding the primary source and checking facts and figures: `/w/index.php?title=<Page_title>&action=raw`. A quotation found only here is `summary`, not `page`. |
+| `www.presidency.ucsb.edu` | Speeches, debates and statements by presidents and candidates, to the present. |
+| `api.oyez.org` | Supreme Court cases as JSON (`/cases/<term>/<docket>`), with links to oral-argument transcripts. |
+| `www.govinfo.gov` | Congressional hearings and the Congressional Record. |
+| `pmc.ncbi.nlm.nih.gov`, `arxiv.org` | Open-access papers. |
+| `theconversation.com` | Academics writing short pieces on current issues. |
+| `www.pewresearch.org`, `ourworldindata.org` | Polling methods and figures. |
+| `text.npr.org` | Plain-text news. |
 | Web search | Finds things and reports wording, but cannot open pages. On its own it supports only `summary`. |
 
-`www.imdb.com` is allowed but returns nothing to automated requests.
+Allowed but refusing automated requests when last tried: `www.imdb.com`, `www.britannica.com` and `www.procon.org` (ProCon), `www.hhs.gov`, `opentodebate.org`; `www.courtlistener.com` needs an account.
 
 ### The two course books
 

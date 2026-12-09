@@ -243,16 +243,20 @@ Note: The second example is next lecture's whole topic: explanations use the sam
 
 ## Try these
 
+<!-- .slide: class="compact" -->
+
 Q: "You should get the flu shot. It cuts your risk of getting sick, and it protects people around you who can't be vaccinated." Conclusion? Premises?
 
 Q: "Chatbots sometimes make up sources. So you shouldn't trust one for your research paper without checking." Conclusion? Premises?
 
-Q: "The Lakers will lose tonight. Their two best players are injured." Conclusion? Premises?
+Q: Mr Collins, a pompous clergyman, proposes: "My reasons for marrying are, first, that I think it a right thing for every clergyman … to set the example of matrimony in his parish; secondly, that I am convinced it will add very greatly to my happiness; and, thirdly, … that it is the particular advice and recommendation of the very noble lady whom I have the honour of calling patroness." Conclusion? Premises?
+
+<p class="credit">Jane Austen, <em>Pride and Prejudice</em> (1813), ch. 19.</p>
 
 Reading:
-Try all three before reading on. In each, find the one claim the speaker wants you to accept, then list the reasons. Answers: (1) Conclusion: you should get the flu shot. Two premises: it cuts your risk, and it protects others. There is no signal word, and you can still find the conclusion by asking what the speaker wants from you. (2) Conclusion: you shouldn't trust a chatbot for your paper without checking. Premise: chatbots sometimes make up sources. (3) Conclusion: the Lakers will lose tonight. Premise: their two best players are injured.
+Try all three before reading on. In each, find the one claim the speaker wants you to accept, then list the reasons. Answers: (1) Conclusion: you should get the flu shot. Two premises: it cuts your risk, and it protects others. There is no signal word, and you can still find the conclusion by asking what the speaker wants from you. (2) Conclusion: you shouldn't trust a chatbot for your paper without checking. Premise: chatbots sometimes make up sources. (3) Mr Collins never states his conclusion; it is that he should marry. He gives three premises and even numbers them: a clergyman ought to set an example by marrying, marrying will make him happier, and his patroness has advised it. He is doing half the work of standard form for us. Notice what is missing from a proposal of marriage: any reason that has to do with the woman he is proposing to. Finding an argument's parts is the first step towards seeing what is wrong with it.
 
-Note: One minute each, answer in pairs, then call on a pair. The first has two premises and no indicator word. Point that out: you found it anyway, by asking what the speaker wants you to believe.
+Note: One minute each, answer in pairs, then call on a pair. The first has two premises and no indicator word. Point that out: you found it anyway, by asking what the speaker wants you to believe. The Collins passage is checked against the Project Gutenberg text (ebook 1342); the two cuts are marked. He is proposing to Elizabeth Bennet, who refuses him. Students enjoy saying why.
 
 ---
 
@@ -396,6 +400,14 @@ Note: Click to add the second premise. Each has its own arrow because each is a 
 
 ## What is not an argument
 
+<!-- .slide: class="compact" -->
+
+> "An argument is a connected series of statements intended to establish a definite proposition."
+
+<p class="credit">Monty Python, "Argument Clinic" (1972). A man has paid for an argument and is getting only "No it isn't."</p>
+
+These are not arguments:
+
 - **A report:** "The council voted 5–4 to close the library."
 - **A description:** "The library is small, dark, and smells of carpet."
 - **An opinion with no reason:** "Closing the library is a disgrace."
@@ -405,9 +417,11 @@ Note: Click to add the second premise. Each has its own arrow because each is a 
 Q: Pick one of these and add a sentence that turns it into an argument.
 
 Reading:
+In a famous comedy sketch, a man pays for a five-minute argument and gets a clerk who simply contradicts everything he says. The customer complains, and in doing so gives a definition as good as any textbook's: a connected series of statements, meant to establish one of them. Contradiction has the statements and lacks the connection.
+
 Plenty of speech and writing contains no argument, and there is nothing wrong with that. A report tells you what happened. A description tells you what something is like. A bare opinion gives a view and no reason for it. An "if" sentence doesn't say that either of its parts is true. An explanation says why something happened. Each can be turned into an argument by adding a conclusion or a reason. The Athenian courtroom had its own example: defendants often brought their weeping children before the jury. It moved juries, and it contained no claim and no reason.
 
-Note: The conditional is the subtle one: it asserts neither part. It becomes an argument when someone adds "and the library is closing" or "so we shouldn't close it". Explanations get all of next lecture.
+Note: The Python line is as quoted in the Wikipedia article on the sketch (written by John Cleese and Graham Chapman; the line follows the Oxford English Dictionary's definition almost word for word). Not checked against the script. The sketch is easy to find and two minutes of it works well in class. The conditional is the subtle one: it asserts neither part. It becomes an argument when someone adds "and the library is closing" or "so we shouldn't close it". Explanations get all of next lecture.
 
 ---
 
@@ -558,18 +572,18 @@ Note: They are giving separate reasons for the opposite conclusion; none of the 
 
 No premise. A claim with volume.
 
-**Saying it again.** "It's wrong. It's just wrong. It's always been wrong."
+**Saying it again.** "Four legs good, two legs bad!"
 
-One claim, three times.
+The sheep in George Orwell's *Animal Farm* (1945) bleat it for minutes on end, whenever anyone starts to argue.
 
 **"Everyone knows."** "It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife."
 
 <p class="credit">Jane Austen, <em>Pride and Prejudice</em> (1813). She was joking.</p>
 
 Reading:
-A counterfeit looks like the real thing and isn't. These three are the most common. The first states a view forcefully. The second states it more than once. The third says that everybody already agrees. Jane Austen opens her novel with it as a joke: the only people who "universally acknowledge" this truth are mothers with unmarried daughters. In all three cases, look for a premise and you will find none.
+A counterfeit looks like the real thing and isn't. These three are the most common. The first states a view forcefully. The second states it more than once. In Orwell's fable about a farm taken over by its animals, the sheep learn one slogan and chant it over every debate until nobody else can be heard. Repeating a claim adds nothing to it; it only makes it harder to answer. The third says that everybody already agrees. Jane Austen opens her novel with it as a joke: the only people who "universally acknowledge" this truth are mothers with unmarried daughters. In all three cases, look for a premise and you will find none.
 
-Note: This is Ana from the opener. Ask: what would she have to add to turn it into an argument? Any reason at all.
+Note: The sheep's slogan is as given on Wikiquote's Animal Farm page; their drowning out of debate (chapter 5) is described from memory, not quoted. This is Ana from the opener. Ask: what would she have to add to turn it into an argument? Any reason at all.
 
 ---
 
