@@ -77,7 +77,7 @@ Rules:
   AND gives a reply AND tests it, split it, or reveal it a step at a time.
 - **Slides are not busy.** A slide is its table, map, passage or quotation plus at most one
   sentence under it; everything else goes in the Reading. The deck check warns when the
-  commentary under a visual passes about 26 words or a slide passes 120.
+  commentary under a visual passes about 26 words, a text-only slide passes 70, or any slide passes 120.
 - **Visual interest:** no more than two text-only slides in a row. Maps,
   flow charts, marked passages, tables, cartoons from the unit's sheet
   (`decks/images/uNN-prompts.md`, heads only for the long dead), and

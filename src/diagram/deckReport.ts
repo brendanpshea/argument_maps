@@ -21,6 +21,7 @@ export interface DeckProblem {
 /** What `<!-- outcome: … -->` tags promise: see decks/README.md, "Teaching to the outcomes". */
 export const MAX_SLIDES = 40;
 const MAX_WORDS_ON_SLIDE = 120;
+const MAX_WORDS_TEXT_ONLY = 70;
 const MAX_WORDS_BELOW_VISUAL = 26;
 export const MAX_SLIDES_WITHOUT_VISUAL = 2;
 
@@ -106,6 +107,11 @@ export function reportDeck(deck: Deck): { rows: OutcomeRow[]; problems: DeckProb
     if (slide.generated) continue;
     if (slide.wordsBelow > MAX_WORDS_BELOW_VISUAL) {
       problems.push({ level: 'warning', slide: slide.index, message: `${slide.wordsBelow} words of commentary under the visual (keep it to one sentence, about ${MAX_WORDS_BELOW_VISUAL} words; the rest goes in the Reading)` });
+    }
+    const practice = slide.tags.some((t) => t.role === 'check' || t.role === 'practice');
+    if (!slide.visual && !practice && slide.words > MAX_WORDS_TEXT_ONLY) {
+      problems.push({ level: 'warning', slide: slide.index, message: `${slide.words} words on a text-only slide (more than ${MAX_WORDS_TEXT_ONLY} is busy: cut it to the one point, use a table, or split it)` });
+      continue;
     }
     if (slide.words <= MAX_WORDS_ON_SLIDE) continue;
     if (slide.tags.every((t) => t.role === 'none' || t.role === 'check' || t.role === 'practice')) continue;

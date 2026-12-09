@@ -61,10 +61,10 @@ Note: One minute. Ask for one more row from the students' own week.
 
 By the end of this lecture you can:
 
-1. **Notice** when an argument has a gap: its stated premises alone don't reach the conclusion.
-2. **Supply** the unstated premise: the smallest claim that closes the gap and that the speaker would accept.
-3. **Add** an unstated premise to a map, on a shared arrow, and to standard form.
-4. **Judge** an argument by its unstated premise, which is very often where it is weakest and where an objection should aim.
+1. **Notice** when an argument has a gap.
+2. **Supply** the unstated premise that closes the gap.
+3. **Add** an unstated premise to a map and to standard form.
+4. **Judge** an argument by its unstated premise.
 5. **Map** a longer passage that needs every skill from this unit.
 
 Reading:
@@ -802,11 +802,11 @@ Note: Answer slide for the previous question. "Burden of proof" returns in units
 
 <!-- outcome: none -->
 
-- An argument has a **gap** when its stated premises don't reach the conclusion. Signs: a new subject in the conclusion, or a jump from *is* to *should*.
-- The **unstated premise** is the smallest claim that closes the gap and that the speaker would accept. Start with "If [premises], then [conclusion]" and make it general.
-- On a map it is a **dashed box** sharing the arrow of the premise it completes. In standard form it gets its own line, marked *(unstated)*.
-- The unstated premise is very often the **weakest** part. Ask whether it is true, and aim objections there.
-- For a longer passage: conclusion, steps, arrows, **gaps**, unstated premises, then judge.
+- A **gap**: the stated premises don't reach the conclusion.
+- The **unstated premise** is the smallest claim that closes the gap and that the speaker would accept.
+- On a map it is a **dashed box** on a shared arrow. In standard form it is marked "unstated".
+- It is very often the **weakest** part: aim objections there.
+- For a long passage: conclusion, steps, arrows, **gaps**, then judge.
 
 Reading:
 If you remember one thing, remember to say the silent part out loud. Most of the arguments that go wrong, from a cartoon Bear Patrol to a launch decision, go wrong in a premise nobody stated.

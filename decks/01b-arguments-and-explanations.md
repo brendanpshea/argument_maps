@@ -38,19 +38,16 @@ Note: Two minutes of writing, then collect guesses on the board and keep them; t
 
 <!-- outcome: none -->
 
-There are two different things you can want to know about a claim:
+| Is it true? | Why is it so? |
+|---|---|
+| "You should take an umbrella, **because** it's going to rain." | "The glass broke **because** it fell." |
+| An **argument**: last lecture | An **explanation**: this lecture |
 
-- **Is it true?**
-- **Why is it so?**
-
-Last lecture was about the first. Semmelweis's problem was the second. So is a mechanic's, a historian's, a doctor's, and yours whenever something goes wrong and you want to know the reason.
-
-The two are easy to confuse, because the **same words** do both jobs:
-
-- "You should take an umbrella, **because** it's going to rain."
-- "The glass broke **because** it fell."
+The same word, two different jobs.
 
 Reading:
+There are two different things you can want to know about a claim: whether it is true, and why it is so. Last lecture was about the first. Semmelweis's problem was the second, and so is a mechanic's, a historian's, a doctor's, and yours whenever something goes wrong and you want to know the reason. The two are easy to confuse, because the same words do both jobs.
+
 Last lecture we said that "because" often marks a premise, and then admitted that sometimes it does not. Nobody who says "the glass broke because it fell" is trying to persuade you that the glass broke. The pieces are on the floor. The sentence is doing a different job: it says why.
 
 Saying why is called explaining, and it is as common as arguing. Mixing the two up leads to real mistakes. People take an account of why something happened as proof that it did happen. They take an account of why someone believes a thing as proof that the belief is false. This lecture is about telling the two apart, and about what to ask of an explanation once you have found one.
@@ -67,9 +64,9 @@ Note: One minute. Write "TRUE?" and "WHY?" on the board and leave them up.
 By the end of this lecture you can:
 
 1. **Tell** an argument from an explanation, using the doubt test.
-2. **Name** the two parts of an explanation: the fact being explained (the **explanandum**) and what explains it (the **explanans**).
+2. **Name** the two parts of an explanation: the **explanandum** and the **explanans**.
 3. **Draw** a map of an explanation.
-4. **Ask** the two questions that test any explanation: is the fact real, and is this the right explanation?
+4. **Ask** the two questions that test any explanation.
 5. **Separate** the argument from the explanation when a passage contains both.
 
 Reading:
@@ -175,18 +172,16 @@ Note: Ask students to say each pair aloud; the stress falls differently, and the
 "The match was called off because the pitch was flooded."
 
 <p class="fragment" data-fragment-index="1"><strong>1. Find the pair.</strong> "The match was called off" and "the pitch was flooded".</p>
-<p class="fragment" data-fragment-index="2"><strong>2. Which is the main claim?</strong> The passage is about the match being called off.</p>
-<p class="fragment" data-fragment-index="3"><strong>3. Doubt test.</strong> The speaker isn't trying to convince you it was called off. That is taken as known.</p>
+<p class="fragment" data-fragment-index="2"><strong>2. Which is the main claim?</strong> The match was called off.</p>
+<p class="fragment" data-fragment-index="3"><strong>3. Doubt test.</strong> That is taken as known.</p>
 <p class="fragment" data-fragment-index="4"><strong>4. So:</strong> an <strong>explanation</strong>. The flooding says why.</p>
-
-<p class="fragment" data-fragment-index="5">Now change one word: "The match <strong>will be</strong> called off, because the pitch is flooded." Nobody knows that yet. The same flooding has become a <strong>premise</strong>.</p>
 
 Reading:
 Here is the doubt test set out as a procedure. Step 1: find the two claims that "because", "so" or "since" joins. Step 2: decide which of them the passage is about. Step 3: ask whether the speaker treats that claim as doubtful or as known. Step 4: draw the conclusion.
 
-The last line shows how little it takes to switch jobs. A claim about the future cannot be treated as already known, so "the match will be called off" needs reasons, and the flooded pitch is offered as one.
+It takes very little to switch jobs. Change one word: "The match *will be* called off, because the pitch is flooded." A claim about the future cannot be treated as already known, so "the match will be called off" needs reasons, and the flooded pitch is offered as one.
 
-Note: Five clicks.
+Note: Four clicks. Then say the "will be" version aloud and ask what changed.
 
 ---
 
@@ -561,11 +556,7 @@ Note: Both are well-established findings; a source for each is worth adding to t
 
 <img class="sticker" src="deck-images/u01/moliere.png" alt="Cartoon of Molière">
 
-In a comedy of 1673, a medical student is asked in his examination why opium puts people to sleep. He answers, to applause:
-
-> Because it contains a sleep-producing power.
-
-<p class="credit">[@moliere-1673], our paraphrase</p>
+In a comedy of 1673, a medical student explains why opium brings sleep: "it contains a sleep-producing power" [@moliere-1673].
 
 | Explanandum | Explanans | Does it add anything? |
 |---|---|---|
@@ -757,8 +748,6 @@ A doctor says:
 <p class="fragment" data-fragment-index="2"><strong>The argument.</strong> Premises: your sore throat is caused by a virus; antibiotics only kill bacteria. Conclusion: antibiotics won't help.</p>
 <p class="fragment" data-fragment-index="3"><strong>How they fit.</strong> The explanation is used as a <strong>premise</strong> in the argument.</p>
 
-To separate them, ask: **what is the speaker finally trying to get me to accept?**
-
 Reading:
 Real passages mix the two. Here a doctor first explains your sore throat (a virus is causing it) and then uses that explanation as a premise in an argument about what to do. Run the doubt test on each claim. You are in no doubt that your throat is sore: that part is explained. You may well doubt that antibiotics won't help, especially if you came in hoping for some: that part is argued for.
 
@@ -834,11 +823,11 @@ Note: Ten minutes, or set as the reading. The passage is written for the course;
 
 <!-- outcome: none -->
 
-- An **argument** gives reasons to believe a claim. An **explanation** says why an accepted fact is so.
-- The same words mark both. Use the **doubt test**: is the main claim treated as doubtful or as known?
-- An explanation has an **explanandum** (the fact) and an **explanans** (what explains it). Map it like an argument, with arrows that read "explains".
-- Test an explanation with **two questions**: is the fact real, and is this the right explanation?
-- An explanans is a claim. When it is doubted it needs an argument. And explaining why someone believes a thing does not show the belief is false.
+- An **argument** says a claim is true. An **explanation** says why an accepted fact is so.
+- **Doubt test:** is the main claim treated as doubtful or as known?
+- **Explanandum:** the fact. **Explanans:** what explains it.
+- **Two questions:** is the fact real, and is this the right explanation?
+- Explaining why someone believes a thing does not show the belief is false.
 
 Reading:
 If you remember one thing, remember the doubt test. The rest of the list follows from asking what a passage is trying to do.

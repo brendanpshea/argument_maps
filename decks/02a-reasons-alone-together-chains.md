@@ -63,7 +63,7 @@ Note: One minute. Last lecture introduced separate and shared arrows briefly; th
 By the end of this lecture you can:
 
 1. **Use** the cover test to decide whether premises work separately or together.
-2. **Map** an argument whose premises work separately (several arrows) and one whose premises work together (one shared arrow), and **say** what happens to each when a premise turns out false.
+2. **Map** separate reasons and shared reasons, and **say** what happens to each when a premise is false.
 3. **Spot** an intermediate conclusion and **map** a chain of reasoning.
 4. **Map** an argument that mixes separate reasons, shared reasons and chains.
 
@@ -884,11 +884,11 @@ Note: If students drew A and B on one shared arrow, ask: with the dog covered, i
 
 <!-- outcome: none -->
 
-- The **cover test**: cover the other premises. Still a reason? Its own arrow. Not a reason alone? A shared arrow.
-- If a **separate** reason fails, the others still stand. If part of a **shared** reason fails, the whole arrow fails.
-- An **intermediate conclusion** is supported by some premises and supports something else. Arguments built of such steps are **chains**.
+- **Cover test:** still a reason alone? Its own arrow. If not, a shared arrow.
+- A failed **separate** reason leaves the others standing. A failed **shared** premise takes the whole arrow.
+- An **intermediate conclusion** is argued for, then used as a premise. That makes a **chain**.
 - A chain is only as strong as its weakest link.
-- To map a long argument, work **from the top down**, one level at a time, and read every arrow aloud.
+- Map long arguments **from the top down**, level by level.
 
 Reading:
 If you remember one thing, remember to ask of every premise: what happens to the conclusion if this one is false? The shape of the map answers that question, and it tells you where to push when you disagree.

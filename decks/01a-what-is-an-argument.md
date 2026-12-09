@@ -35,16 +35,12 @@ Note: Two minutes of writing, then a few answers. Don't resolve it. Most first a
 
 <img class="sticker" src="deck-images/u01/socrates.png" alt="Cartoon of Socrates">
 
-Socrates could have begged, or wept, or flattered the jury. He gave **reasons** instead, and asked the jurors to judge them.
-
-You are handed reasons all day:
+On trial for his life, Socrates gave **reasons**. You are handed reasons all day:
 
 - A doctor recommends a treatment.
 - A video says a food is poisoning you.
 - A candidate says a policy will make you safer.
 - A friend says you should take the job.
-
-Deciding well means telling good reasons from bad ones. That starts with noticing when you have been given a reason at all.
 
 Reading:
 This lecture is not about Socrates. It is about a skill he thought was the centre of a good life: asking what the reasons are for a claim, and whether they are any good. He famously said that a life without that kind of examination is not worth living [@plato-apology, 38a]. You don't need to go that far to see the point. Most of what you believe about health, money, politics and other people came to you as somebody's claim, with or without reasons attached.
@@ -63,10 +59,10 @@ Note: One minute. The message for students: he is a source of examples, not the 
 By the end of this lecture you can:
 
 1. **Tell** an argument from things that are not arguments.
-2. **Find** the conclusion and the premises of an argument, using indicator words where there are any.
+2. **Find** the conclusion and the premises of an argument.
 3. **Rewrite** an argument in standard form.
-4. **Draw** a simple argument map, and say what the map shows that the sentences hide.
-5. **Ask** the two questions that judge any argument: are the premises true, and do they support the conclusion?
+4. **Draw** a simple argument map.
+5. **Ask** the two questions that judge any argument.
 
 Reading:
 These five outcomes are what the lecture is for. Each gets its own section, in this order. In every section you first see the idea, then examples worked for you, and only then a question to try alone. The "Check yourself" slide at the end has one question for each outcome, and the unit activity tests the first four.
@@ -163,11 +159,9 @@ Note: Jane Austen opens Pride and Prejudice with an "everyone knows" as a joke (
 
 ---
 
-## Two statements from current debates
+## Worked example: an argument from a current debate
 
 <!-- outcome: 1 model -->
-
-<!-- .slide: class="compact" -->
 
 In 2024 the US Surgeon General wrote:
 
@@ -175,20 +169,31 @@ In 2024 the US Surgeon General wrote:
 
 <p class="credit">[@murthy-2024]</p>
 
+<p class="fragment" data-fragment-index="1">An <strong>argument</strong>: a claim (require a label) and a reason (labels worked for tobacco).</p>
+
+Reading:
+A statement from a debate going on now. Apply the test: is one claim offered as a reason for another? The Surgeon General, the United States' chief public health officer, makes a claim and backs it with evidence about tobacco labels. That is an argument. Whether it is a good one is a separate question, and we come back to it at the end of the lecture.
+
+Note: One click for the verdict. The Murthy sentences are joined with an ellipsis and match reports of his New York Times essay of 17 June 2024; check before quoting further.
+
+---
+
+## Worked example: a statement that is not an argument
+
+<!-- outcome: 1 model -->
+
 In 2023 several hundred AI researchers and company heads signed this one-sentence statement:
 
 > Mitigating the risk of extinction from AI should be a global priority alongside other societal-scale risks such as pandemics and nuclear war.
 
 <p class="credit">[@cais-2023]</p>
 
-The first is an **argument**: a claim and a reason. The second is **not**: one claim, no reason.
+<p class="fragment" data-fragment-index="1"><strong>Not an argument</strong>: one claim, no reason, however expert its signers.</p>
 
 Reading:
-Two statements from debates going on now. Apply the test: is one claim offered as a reason for another? The Surgeon General, the United States' chief public health officer, makes a claim and backs it with evidence about tobacco labels. That is an argument. Whether it is a good one is a separate question, and we come back to it at the end of the lecture.
+This statement is a single sentence, and that sentence is a claim with no premise. Calling it "not an argument" is not a criticism. Its authors meant it as a short statement of position. Whether the signatures of experts can stand in for reasons is a real question, taken up in unit 7.
 
-The second statement is a single sentence, and that sentence is a claim with no premise. Calling it "not an argument" is not a criticism. Its authors meant it as a short statement of position. Whether the signatures of experts can stand in for reasons is a real question, taken up in unit 7.
-
-Note: The Murthy sentences are joined with an ellipsis and match reports of his New York Times essay of 17 June 2024; the Center for AI Safety statement is quoted from memory. Check both before quoting further.
+Note: One click for the verdict. The Center for AI Safety statement is quoted from memory; check before quoting further.
 
 ---
 
@@ -230,7 +235,18 @@ To take an argument apart, ask two questions in this order:
 1. **What am I being asked to believe or do?** That is the **conclusion**.
 2. **What reasons am I given?** Those are the **premises**.
 
-The conclusion can come first, last, or in the middle:
+Reading:
+Finding the parts of an argument always starts with the conclusion. Do not look for it in a particular place. Ask what the speaker wants you to believe or do. Then ask what reasons you are given for that.
+
+Note: Put the two questions on the board; they are used on every worked example that follows.
+
+---
+
+## The conclusion can be anywhere
+
+<!-- outcome: 2 teach -->
+
+First, last, or in the middle:
 
 ```passage
 [c: Take an umbrella.] [p: It's going to rain.]
@@ -241,11 +257,9 @@ The conclusion can come first, last, or in the middle:
 ```
 
 Reading:
-Finding the parts of an argument always starts with the conclusion. Do not look for it in a particular place. Ask what the speaker wants you to believe or do. Then ask what reasons you are given for that.
+These three umbrella passages show why position is no guide. The same conclusion comes first, then last, then in the middle. From here on, passages on the slides are marked the same way every time: the conclusion is underlined and labelled, each premise is labelled P1, P2 and so on, and the small boxed words are indicator words, which the next slide explains.
 
-The three umbrella passages show why position is no guide. The same conclusion comes first, then last, then in the middle. From here on, passages on the slides are marked the same way every time: the conclusion is underlined and labelled, each premise is labelled P1, P2 and so on, and the small boxed words are indicator words, which the next slide explains.
-
-Note: Point out the marking scheme: it matches the colours of the maps later (conclusion amber, premises green).
+Note: Read the three aloud plain, then click to show the marks. The marking scheme matches the colours of the maps later (conclusion amber, premises green).
 
 ---
 
@@ -413,8 +427,6 @@ The flu shot protects people around you who can't be vaccinated.
 So, you should get the flu shot.
 ```
 
-**Why bother?** It strips away everything that is not the argument, and it makes you commit to what each premise says.
-
 Reading:
 Standard form is the first of our two ways of setting an argument out. You write each premise on a numbered line, draw a line under them, and write the conclusion below it, beginning "So,".
 
@@ -428,13 +440,13 @@ Note: "So," before the conclusion is our convention; some books use three dots o
 
 <!-- outcome: 3 teach -->
 
-1. **Find the conclusion.** Write it last, under a line, beginning "So,".
-2. **List each reason** above the line, one per numbered line.
-3. **Make every line a full sentence that stands alone.** Replace "it", "they", "this" with what they refer to.
-4. **Turn questions and commands into statements.**
-5. **Keep an "if… then" sentence together** as one line. It is one claim.
-6. **Leave out** background, repetition and asides.
-7. **Read it back:** "1, and 2, so 3." Does it say what the speaker meant?
+1. **Find the conclusion.** Write it last, after "So,".
+2. **List each reason** above it, one per line.
+3. Make every line a **full sentence that stands alone**.
+4. Turn **questions and commands** into statements.
+5. Keep an **"if… then"** sentence as one line.
+6. **Leave out** background and asides.
+7. **Read it back.**
 
 Reading:
 Follow the steps in order. Step 3 matters more than it looks: once a line is separated from its neighbours, a word like "it" no longer points at anything. Step 5 is a common slip. "If it rains, the match is off" is a single claim about what follows from what. Splitting it into "it rains" and "the match is off" turns one claim the speaker made into two claims the speaker did not make.
@@ -837,11 +849,11 @@ Note: Ten minutes, or set as the reading. Our translation compresses a long pass
 
 <!-- outcome: none -->
 
-- An **argument** offers some claims (premises) as reasons for another (the conclusion). No reason, no argument.
-- Find the conclusion first: **what am I being asked to believe or do?** Indicator words help; they are clues, not proof.
-- **Standard form** strips an argument down to numbered premises and a conclusion.
-- A **map** shows how the premises work: separately (their own arrows) or together (one shared arrow). Use the cover test.
-- Judge with **two questions**: are the premises true, and do they support the conclusion?
+- **Argument:** premises offered as reasons for a conclusion. No reason, no argument.
+- **Find the conclusion first:** what am I being asked to believe or do?
+- **Standard form:** numbered premises, a line, the conclusion.
+- **A map** shows whether premises work separately or together.
+- **Two questions:** are the premises true, and do they support the conclusion?
 
 Reading:
 If you remember one thing, remember the order of work: find the conclusion, find the reasons, set them out, and only then judge. Most bad criticism of arguments comes from skipping straight to the last step.
