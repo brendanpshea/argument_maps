@@ -1,5 +1,6 @@
 unit: 1
 entries:
+# ---------------- POPULAR ----------------
 - id: u01-legally-blonde-endorphins
   pattern: 'argument: short chain'
   field: fiction
@@ -93,7 +94,7 @@ entries:
   pattern: 'argument: unstated premise'
   field: fiction
   domain: war and ethics
-  era: recent
+  era: past
   author: Jack B. Sowards and others (screenplay)
   work: 'Star Trek II: The Wrath of Khan (film), Spock to Kirk'
   year: 1982
@@ -122,7 +123,7 @@ entries:
   pattern: 'argument: premises for a doubt'
   field: fiction
   domain: law
-  era: recent
+  era: past
   author: Reginald Rose (screenplay)
   work: 12 Angry Men (film), Juror 8
   year: 1957
@@ -323,7 +324,7 @@ entries:
   pattern: 'counterfeit: explaining a belief away'
   field: fiction
   domain: politics and fantasy
-  era: current
+  era: recent
   author: Michael Goldenberg (screenplay), from J. K. Rowling
   work: Harry Potter and the Order of the Phoenix (film), the Ministry of Magic and Harry
   year: 2007
