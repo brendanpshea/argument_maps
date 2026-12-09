@@ -135,7 +135,7 @@ fallacy is taught beside the good form it imitates.
 | 1. Pull candidates from the argument pool; choose the story, the worked examples, the current case | Main session | A one-page outline for both lectures and the activity |
 | 2. Write lecture A and lecture B, with readings and notes | Main session | `decks/NNa-….md`, `decks/NNb-….md` |
 | 3. Write the activity | Main session | `lessons/uNN-….yaml` |
-| 4. Check: every quotation against its source; slides for overflow; the activity played end to end in a browser | Helper | A list of problems, fixed before merge |
+| 4. Check: every quotation against its source; slides for overflow and shrunken maps (`npm run check:slides`); the activity played end to end in a browser | Helper | A list of problems, fixed before merge |
 | 5. Picture sheet prompt; cut and place the pictures once generated | Main session writes the prompt; instructor generates; script cuts | `decks/images/uNN-prompts.md`, `public/deck-images/uNN/` |
 | 6. Any tool feature the unit needs | Helper, to a written brief | Merged before the unit that needs it |
 

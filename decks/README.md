@@ -20,7 +20,9 @@ into the site and listed at `slides.html`; a deck's address is
   students can refer to them by number. Inside a question, `**bold**`,
   `*italics*` and `` `code` `` work; other Markdown doesn't.
 - A line starting `IMAGE: what it shows | where to get it` holds the place of
-  a picture the deck doesn't have yet: it shows as a dashed box. Replace it
+  a picture the deck doesn't have yet: it shows as a dashed box the size and
+  place of a sticker (top right), so put the line where the sticker's `<img>`
+  will go, straight after the slide's outcome tag. Replace it
   with an ordinary Markdown image when the picture exists, and put a credit
   under it with `<p class="credit">…</p>`.
 
@@ -224,6 +226,14 @@ warning "no outcome tags".
 
 - more than 2 slides in a row without a visual (an argmap, flow chart, passage, image, `IMAGE:` placeholder, table or block quote on the slide itself, not in its `Reading:`); `outcome: none` slides are skipped, neither counted nor breaking the run;
 - more than 40 slides (the generated References slides are not counted).
+
+## Checking that slides fit
+
+`npm run check:slides` opens every lecture deck in a headless browser, shows each
+slide with all its clicks, and reports slides whose content is taller than the
+slide (OVERFLOW), whose map only fits by shrinking below a readable size (SMALL
+MAP), or whose diagram failed to build. Name decks to check only those
+(`npm run check:slides -- 02a`); add `--verbose` to see the size each map is drawn at.
 
 ## Standard form
 

@@ -12,6 +12,8 @@ Note: 75 minutes. Opening 6 · The cover test 12 · Separate and shared arrows 1
 
 <!-- outcome: none -->
 
+IMAGE: sticker: a stable dog asleep on straw | u02 sheet, sleeping-dog.png
+
 A racehorse has vanished. A police inspector asks Sherlock Holmes:
 
 > **Inspector:** "Is there any point to which you would wish to draw my attention?"<br>
@@ -22,8 +24,6 @@ A racehorse has vanished. A police inspector asks Sherlock Holmes:
 <p class="credit">[@doyle-silver-blaze]</p>
 
 Q: What could a dog that did nothing tell a detective? Write down your guess, and why.
-
-IMAGE: sticker: a stable dog asleep on straw | u02 sheet, sleeping-dog.png
 
 Reading:
 Sherlock Holmes is the detective in Arthur Conan Doyle's stories, which first appeared in the 1880s and 1890s. In "Silver Blaze" (1892) the favourite for a big race disappears from a stable on Dartmoor, in the south-west of England, on the night before the stable-boy is found drugged and the trainer, John Straker, is found dead on the moor. The local police inspector, Gregory, has a suspect in custody. Holmes is more interested in something that did not happen.
@@ -259,6 +259,8 @@ Note: The right-hand group shows the shared arrow as lines meeting at a label, s
 
 <!-- outcome: 2 model -->
 
+IMAGE: sticker: a red and black silk cravat | u02 sheet, cravat.png
+
 Inspector Gregory has arrested Fitzroy Simpson, a gambler who was seen at the stable that evening:
 
 ```passage
@@ -266,8 +268,6 @@ Inspector Gregory has arrested Fitzroy Simpson, a gambler who was seen at the st
 ```
 
 <p class="credit">[@doyle-silver-blaze]</p>
-
-IMAGE: sticker: a red and black silk cravat | u02 sheet, cravat.png
 
 Reading:
 Back to "Silver Blaze". On the evening before the crime, a well-dressed stranger, Fitzroy Simpson, came to the stable asking questions about the horses and tried to hand the stable-boy a folded paper. Simpson makes his living by taking bets, and he had bet heavily against the favourite. Inspector Gregory has arrested him, and here he gives Holmes his reasons.
@@ -486,6 +486,8 @@ Note: Checked against Project Gutenberg ebook 834; three cuts are marked. The pa
 
 <!-- outcome: 3 model -->
 
+IMAGE: sticker: a bowl of curry beside a small folded paper packet of powder | u02 sheet, curry.png
+
 ```argmap
 C*: Simpson did not drug the stable-boy: Straker or his wife did
 IC: The curry was no coincidence: it was chosen to hide the opium   @3
@@ -500,8 +502,6 @@ IC + P3 -> C  @4
 <p class="fragment" data-fragment-index="2"><strong>2.</strong> The two basic premises Holmes starts from.</p>
 <p class="fragment" data-fragment-index="3"><strong>3.</strong> What they show together: the <strong>intermediate conclusion</strong>.</p>
 <p class="fragment" data-fragment-index="4"><strong>4.</strong> With the last premise, it reaches the main conclusion. Two steps: a chain.</p>
-
-IMAGE: sticker: a bowl of curry beside a small folded paper packet of powder | u02 sheet, curry.png
 
 Reading:
 Here is the chain built up. The main conclusion goes at the top: Simpson did not drug the boy, Straker or his wife did. The two facts Holmes starts from go at the bottom. Cover test: that opium has a taste shows nothing alone, and neither does the fact that curry hides tastes. Together they show that the curry was the perfect hiding place, too perfect to be chance. That is the intermediate conclusion, and the two premises share its arrow.
@@ -518,6 +518,8 @@ Note: Four clicks. "Straker or his wife" is as far as this chain goes; the dog t
 
 <!-- outcome: 3 model -->
 
+IMAGE: sticker: a calligraphy pen beside a small pot of ink | u02 sheet, calligraphy-pen.png
+
 In 2005 Steve Jobs, who co-founded Apple, told Stanford's graduates about a calligraphy class he sat in on after dropping out of college. Ten years later:
 
 ```passage
@@ -525,8 +527,6 @@ In 2005 Steve Jobs, who co-founded Apple, told Stanford's graduates about a call
 ```
 
 <p class="credit">[@jobs-2005]</p>
-
-IMAGE: sticker: a calligraphy pen beside a small pot of ink | u02 sheet, calligraphy-pen.png
 
 Reading:
 Steve Jobs dropped out of college but stayed on the campus for a while, sitting in on classes that interested him. One was calligraphy, the art of beautiful handwriting, where he learned about different typefaces and the spacing between letters. Ten years later, he said, when Apple was designing the first Macintosh computer, "it all came back" to him.
@@ -661,6 +661,8 @@ Note: Reference in class: go to the worked example and point back at the steps a
 
 <!-- outcome: 4 model -->
 
+IMAGE: sticker: a racehorse with a white blaze on its forehead | u02 sheet, racehorse.png
+
 Holmes reasons about where the missing horse has gone:
 
 ```passage
@@ -668,8 +670,6 @@ Holmes reasons about where the missing horse has gone:
 ```
 
 <p class="credit">[@doyle-silver-blaze]</p>
-
-IMAGE: sticker: a racehorse with a white blaze on its forehead | u02 sheet, racehorse.png
 
 Reading:
 King's Pyland is the stable the horse was taken from. Mapleton is a rival stable two miles away across the moor. A horse is "gregarious": it likes company, and left alone will head for other horses. The "gypsies" are Romani travellers camped on the moor, whom the police suspect; this is the 1890s word.
@@ -718,13 +718,13 @@ Note: Four clicks. The map rewords the questions as statements; P2 says "travell
 
 <!-- outcome: 4 model -->
 
+IMAGE: sticker: an alarm clock ringing beside a yellow school bus | u02 sheet, alarm-clock.png
+
 ```passage
 [c: High schools should start no earlier than 8:30 in the morning.] At puberty [p1: the body clock shifts later], {so} [ic: teenagers can't easily fall asleep before eleven]. [p2: A school that starts at 7:30 has them up by 6:30.] {So} [ic: early starts cost them sleep they need.] And [p3: schools that moved their start later found that their students slept longer].
 ```
 
 The 8:30 limit is the pediatricians' recommendation [@aap-2014].
-
-IMAGE: sticker: an alarm clock ringing beside a yellow school bus | u02 sheet, alarm-clock.png
 
 Reading:
 A current debate. In 2014 the American Academy of Pediatrics, the main professional body for children's doctors in the United States, recommended that middle and high schools start no earlier than 8:30 a.m. In 2019 California became the first state to require later starts by law. Others have argued against: later starts can mean higher bus costs and clash with after-school jobs and sports.
@@ -769,13 +769,13 @@ Note: Compare 1B's closing passage, which also used later school start times; th
 
 <!-- outcome: 4 practice -->
 
+IMAGE: sticker: a glass jar of coins with a pay packet beside it | u02 sheet, wage-jar.png
+
 ```passage marks=off
 The city should raise its minimum wage. Rents here have risen by a third in five years, while the minimum wage has not moved. So a full-time worker on the minimum can no longer afford a one-bedroom flat. Besides, low-paid workers spend almost all of any raise, and they spend it close to home. So a higher minimum wage would bring more money into local shops.
 ```
 
 Q: Map this argument. Find the intermediate conclusions first. Which premises share an arrow, and which reasons are separate?
-
-IMAGE: sticker: a glass jar of coins with a pay packet beside it | u02 sheet, wage-jar.png
 
 Reading:
 Use the order of work: main conclusion, the claims offered directly for it, the cover test, then down a level. Draw your map before turning to the next slide.

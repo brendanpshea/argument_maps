@@ -106,10 +106,10 @@ function countWords(lines: string[]): number {
 function wordsBelowVisual(lines: string[]): number {
   let last = -1;
   lines.forEach((l, i) => {
-    if ((VISUAL_LINE.test(l) && !/class="sticker"/.test(l)) || TABLE_ROW.test(l)) last = i;
+    if ((VISUAL_LINE.test(l) && !/class="sticker"|^IMAGE:/.test(l)) || TABLE_ROW.test(l)) last = i;
   });
   if (last < 0) return 0;
-  return countWords(lines.slice(last + 1).filter((l) => !/^Q:|class="(fragment|credit)"|^<\/?div/.test(l)));
+  return countWords(lines.slice(last + 1).filter((l) => !/^Q:|^IMAGE:|class="(fragment|credit)"|^<\/?div/.test(l)));
 }
 
 const STANDARD_FENCE = /^```standard(?![\w-])[ \t]*\n([\s\S]*?)^```[ \t]*$/gm;

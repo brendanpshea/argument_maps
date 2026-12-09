@@ -12,6 +12,7 @@
     "diagrams": "tsx scripts/export-diagrams.ts",
     "scorm": "tsx scripts/build-scorm.ts",
     "check:decks": "tsx scripts/check-decks.ts",
+    "check:slides": "tsx scripts/check-slides.ts",
     "handouts": "tsx scripts/build-handouts.ts"
   },
   "dependencies": {
