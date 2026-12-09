@@ -161,7 +161,7 @@ fallacy is taught beside the good form it imitates.
 | 2. Write lecture A and lecture B, with readings and notes | Main session | `decks/NNa-….md`, `decks/NNb-….md` |
 | 3. Write the activity | Main session | `lessons/uNN-….yaml` |
 | 4. Check: every quotation against its source; slides for overflow and shrunken maps (`npm run check:slides`); the activity played end to end in a browser | Helper | A list of problems, fixed before merge |
-| 5. Picture sheet prompt; cut and place the pictures once generated | Main session writes the prompt; instructor generates; script cuts | `decks/images/uNN-prompts.md`, `public/deck-images/uNN/` |
+| 5. Picture sheet prompt (a fenced block that can be pasted into an image generator as it stands, plus the 2×2 and single-picture versions; a table of wanted pictures is not enough: see `decks/images/u02-prompts.md`); cut and place the pictures once generated | Main session writes the prompt; instructor generates; script cuts | `decks/images/uNN-prompts.md`, `public/deck-images/uNN/` |
 | 6. Any tool feature the unit needs | Helper, to a written brief | Merged before the unit that needs it |
 
 Tool features still to build, in the order they are needed: a standard-form
