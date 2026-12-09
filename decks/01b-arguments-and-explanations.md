@@ -611,21 +611,40 @@ Note: Compare with the student guesses collected at the start: for each, ask wha
 
 <!-- outcome: 4 model -->
 
-<!-- .slide: class="compact" -->
+```flow dir=right
+phones: Smartphones changed childhood (Haidt)                    @2
+report: Teenagers became more willing to report distress           @3
+fact: After about 2012, teenagers' reports of anxiety and depression rose sharply   [fact]
+phones -> fact : would explain  @2
+report -> fact : would explain  @3
+```
 
-**Explanandum:** after about 2012, teenagers' reports of anxiety and depression rose sharply.
+<p class="credit">[@haidt-2024]; disputed by [@odgers-2024]</p>
 
-| Proposed explanans | Who | If it were right, we would expect… |
-|---|---|---|
-| Smartphones "rewired" childhood | [@haidt-2024] | the rise to be larger among heavier users, and to begin when phones arrived |
-| Teenagers became more willing to report distress | a rival; [@odgers-2024] calls Haidt's claim "not supported by science" | survey answers to rise, but hospital admissions for self-harm **not** to rise |
+<p class="fragment" data-fragment-index="4">One fact, two rival explanations. Which is right?</p>
 
 Reading:
-Here is a live dispute with the same shape as the Vienna case. In 2024 the psychologist Jonathan Haidt argued that once teenagers had smartphones, "childhood was rewired into a form that was more sedentary, solitary, virtual, and incompatible with healthy human development". Separate the two parts. The explanandum is something most researchers accept: reported anxiety and depression among teenagers rose. The explanans is Haidt's account of why. That account is disputed, in public, by other experts.
+Here is a live dispute with the same shape as the Vienna case. Start with the explanandum, which most researchers accept: surveys in several countries show that reports of anxiety and depression among teenagers rose sharply after about 2012.
 
+In 2024 the psychologist Jonathan Haidt offered an explanans: once teenagers had smartphones, "childhood was rewired into a form that was more sedentary, solitary, virtual, and incompatible with healthy human development". That account is disputed, in public, by other experts. The psychologist Candice Odgers replied that the claim "is not supported by science". One rival explanation is that teenagers simply became more willing to report distress.
+
+Note: Three clicks: the fact, then each explanation. Haidt's sentence and Odgers's phrase match published reports of each; neither was checked against the source itself. Returns in unit 9.
+
+---
+
+## Worked example: testing the two rivals
+
+<!-- outcome: 4 model -->
+
+| Proposed explanans | If it were right, we would expect… |
+|---|---|
+| Smartphones changed childhood | the rise to be larger among heavier users, and to begin when phones arrived |
+| Teenagers became more willing to report distress | survey answers to rise, but hospital admissions for self-harm **not** to rise |
+
+Reading:
 Do what Semmelweis did. Take each explanation in turn and ask what you would expect to see if it were the real reason. If the rise were only a matter of being more willing to talk about feelings, you would not expect emergency admissions to rise as well. Whether they did is a factual question you could look up. You do not need to settle the dispute here. The skill is knowing what to ask.
 
-Note: Haidt's sentence and Odgers's phrase match published reports of each; neither was checked against the source itself. Returns in unit 9.
+Note: Ask what else each explanation would lead us to expect, and where one could look it up.
 
 ---
 

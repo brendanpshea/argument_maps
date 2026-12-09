@@ -69,6 +69,9 @@ Rules:
 - **Names in made-up examples** come from that lecture's own sources and examples (1A: Austen,
   Plato, Conan Doyle; 1B: Dickens), never from a stock list of generic names, and each lecture
   uses an even mix of men's and women's names.
+- **One move per slide.** A slide does one thing a teacher can point at: state a fact, show a
+  quotation, compare two things, build one map. If a slide introduces a case AND quotes someone
+  AND gives a reply AND tests it, split it, or reveal it a step at a time.
 - **Slides are not busy.** A slide is its table, map, passage or quotation plus at most one
   sentence under it; everything else goes in the Reading. The deck check warns when the
   commentary under a visual passes about 26 words or a slide passes 120.
