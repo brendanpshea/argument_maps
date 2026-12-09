@@ -1,0 +1,654 @@
+# Unit 3 pool: objections and replies. Quotation marks inside quotations are normalised to single quotes.
+# `checked` is the LOWEST level among the quotes in the entry.
+unit: 3
+entries:
+
+  # ---------------- PHILOSOPHY ----------------
+  - id: "u03-anselm-gaunilo"
+    pattern: full exchange
+    field: philosophy
+    era: past
+    author: "Anselm of Canterbury"
+    work: "Proslogion (c. 1078), with Gaunilo, On Behalf of the Fool, and Anselm, Reply to Gaunilo"
+    year: 1078
+    where: "Cahn, Exploring Philosophy, ch. \"The Ontological Argument\" (Anselm and Gaunilo); many online editions"
+    quote: "For if it exists solely in the mind, it can be thought to exist in reality also, which is greater. … Therefore there is absolutely no doubt that something-than-which-a-greater-cannot-be-thought exists both in the mind and in reality."
+    objection_quote: "If, I say, someone wishes thus to persuade me that this island really exists beyond all doubt, I should either think that he was joking or I should find it hard to decide which of us I ought to judge the bigger fool"
+    reply_quote: "if anyone should discover for me something existing either in reality or in the mind alone—except 'that-than-which-a-greater-cannot-be-thought'—to which the logic of my argument would apply, then I shall find that Lost Island and give it, never more to be lost, to that person."
+    checked: text
+    checked_against: "cahn.txt lines 12127-12131 (Anselm, section 2; the cut is a few lines), 12217-12220 (Gaunilo, section 6), 12236-12239 (Reply to Gaunilo)"
+    context: "Anselm, a monk, argues that God must exist because God is defined as the greatest thinkable being. Gaunilo, a contemporary monk, says the same reasoning would prove that a perfect 'Lost Island' exists; Anselm replies that his reasoning applies only to the greatest possible being."
+    standard_form:
+      - "P1: God is that than which nothing greater can be thought."
+      - "P2: Something that exists both in the mind and in reality is greater than the same thing existing in the mind alone."
+      - "P3: If God existed only in the mind, we could think of something greater (the same being existing in reality), which contradicts P1."
+      - "C: God exists both in the mind and in reality."
+      - "O (objection to the step P1-P3 -> C): The same reasoning would prove that a perfect island, more excellent than all other lands, must exist; that is absurd, so the reasoning is not sound."
+      - "R (reply to O): The reasoning applies only to that than which a greater cannot be thought; nothing else, including the island, fits it."
+    map: "P1 + P2 + P3 -> C; O -x (P1 + P2 + P3 -> C); R -x O"
+    why: "The objection does not say the conclusion is false, only that the same step gives an absurd result elsewhere (a parallel-reasoning objection), and students can ask whether Anselm's reply answers it or just restates his claim."
+    use: lecture example
+    difficulty: 3
+
+  - id: "u03-turing-jefferson"
+    pattern: objection to step
+    field: philosophy
+    era: past
+    author: "Alan Turing"
+    work: "Computing Machinery and Intelligence, Mind 59 (the argument from consciousness)"
+    year: 1950
+    where: "Cahn, Exploring Philosophy (reading 'Computing Machinery and Intelligence'); widely available online"
+    quote: "Not until a machine can write a sonnet or compose a concerto because of thoughts and emotions felt, and not by the chance fall of symbols, could we agree that machine equals brain"
+    objection_quote: "the only way by which one could be sure that a machine thinks is to be the machine and to feel oneself thinking. … Likewise according to this view the only way to know that a man thinks is to be that particular man. It is in fact the solipsist point of view."
+    reply_quote: null
+    checked: text
+    checked_against: "cahn.txt lines 7077-7079 (Jefferson quoted by Turing), 7084-7090 (Turing's objection)"
+    context: "Turing quotes the neurologist Geoffrey Jefferson, who says a machine counts as a brain only if it acts from felt thoughts and emotions. Turing replies in his own paper that the demand, taken strictly, would make it impossible to know that any other person thinks."
+    standard_form:
+      - "P1 (Jefferson): A machine does not equal a brain unless it writes or composes because of thoughts and emotions it feels, and not merely by the chance fall of symbols."
+      - "P2 (Jefferson): We cannot tell, from the outside, whether a machine feels."
+      - "C (Jefferson): No machine counts as thinking just because its output looks like thinking."
+      - "O (Turing, objection to the step from P1 and P2 to C): If you can only be sure that something thinks by being it, then you could not be sure that any other person thinks either; that is the solipsist position, and hardly anyone accepts it."
+    map: "P1 + P2 -> C; O -x (P1 + P2 -> C)"
+    why: "Turing's objection is a 'you prove too much' reply, and students often take it for an attack on Jefferson himself; note also that the standard form here fills in P2, which Jefferson does not state (the brief asks for fidelity, so flag it in class)."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u03-turing-disabilities"
+    pattern: objection to step
+    field: philosophy
+    era: past
+    author: "Alan Turing"
+    work: "Computing Machinery and Intelligence, Mind 59 (arguments from various disabilities)"
+    year: 1950
+    where: "Cahn, Exploring Philosophy; widely available online"
+    quote: "I grant you that you can make machines do all the things you have mentioned but you will never be able to make one to do X."
+    objection_quote: "No support is usually offered for these statements. I believe they are mostly founded on the principle of scientific induction."
+    reply_quote: "The works and customs of mankind do not seem to be very suitable material to which to apply scientific induction. A very large part of space–time must be investigated if reliable results are to be obtained."
+    checked: text
+    checked_against: "cahn.txt lines 7132-7133 (the X argument), 7141-7142 (objection), 7157-7158 (reply, a few sentences later)"
+    context: "Turing imagines critics who say machines will never be kind, funny, original and so on. He objects not to any one example but to the step from the machines people have seen to what machines in general can do."
+    standard_form:
+      - "P1: Every machine we have seen lacks feature X (kindness, humour, originality and so on)."
+      - "C: No machine can ever have feature X."
+      - "O (Turing, objection to the step P1 -> C): This is an induction from the few machines one man has seen; a very large part of space and time would have to be investigated before the generalization could be trusted."
+    map: "P1 -> C; O -x (P1 -> C)"
+    why: "A clean case of an objection to the step rather than to the premise (Turing concedes the machines seen so far lack X) and a preview of the unit on generalizing; students may think he is denying P1."
+    use: your turn
+    difficulty: 2
+
+  - id: "u03-turing-soul"
+    pattern: objection to premise
+    field: philosophy
+    era: past
+    author: "Alan Turing"
+    work: "Computing Machinery and Intelligence, Mind 59 (the theological objection)"
+    year: 1950
+    where: "Widely available online (e.g. Stanford Encyclopedia of Philosophy 'The Turing Test'; not in the Cahn excerpt)"
+    quote: "Thinking is a function of man's immortal soul."
+    objection_quote: null
+    reply_quote: "a serious restriction of the omnipotence of the Almighty"
+    checked: reported
+    checked_against: "Search results summarising Turing's text (Stanford Encyclopedia 'The Turing Test'; Wikipedia 'Computing Machinery and Intelligence'; other secondary pages) give both spans; full paper not opened. The wording 'It appears to me that the argument quoted above implies…' is from memory and not claimed here."
+    context: "The first objection on Turing's list says only beings with a God-given soul can think. Turing's reply is that this limits what God could do (he asks, in the next lines, whether God could not give a soul to an elephant), so the objection assumes something about God's power that its supporters would not accept."
+    standard_form:
+      - "P1: Thinking is a function of man's immortal soul."
+      - "P2: God has given an immortal soul to every man and woman, but not to any other animal or to machines."
+      - "C: No animal or machine can think."
+      - "O (Turing, objection to P2 by way of its implication): P2 implies a serious restriction of the omnipotence of the Almighty; if God wished he could give a soul to an elephant or to a machine."
+    map: "P1 + P2 -> C; O -x P2"
+    why: "Students see how one can object to a premise without rejecting religion, by showing the premise conflicts with something its defenders already accept; check the exact sentence against the paper before it goes on a slide."
+    use: story
+    difficulty: 2
+
+  - id: "u03-singer-anticipates"
+    pattern: anticipated objection
+    field: philosophy
+    era: past
+    author: "Peter Singer"
+    work: "Famine, Affluence, and Morality, Philosophy & Public Affairs 1(3)"
+    year: 1972
+    where: "Cahn, Exploring Philosophy (Part 9); widely anthologised and online"
+    quote: "if it is in our power to prevent something bad from happening, without thereby sacrificing anything of comparable moral importance, we ought, morally, to do it."
+    objection_quote: "People do not ordinarily judge in the way I have suggested they should."
+    reply_quote: "the way people do in fact judge has nothing to do with the validity of my conclusion."
+    checked: text
+    checked_against: "cahn.txt line 18984 (principle), line 19129 (objection), line 19138 (reply)"
+    context: "Singer argues we are morally required to give to famine relief. Before critics can raise it, he states the objection that his view is too far from how people ordinarily judge, and answers that how people do judge is not the question."
+    standard_form:
+      - "P1: If it is in our power to prevent something bad from happening, without thereby sacrificing anything of comparable moral importance, we ought, morally, to do it."
+      - "P2: Giving to famine relief can prevent something bad without sacrificing anything of comparable moral importance."
+      - "C: We ought, morally, to give to famine relief."
+      - "O (anticipated, objection to the conclusion's acceptability): People do not ordinarily judge this way, so the conclusion is too drastic a revision of our moral scheme."
+      - "R (reply to O): How people do in fact judge has nothing to do with the validity of the conclusion, which follows from the principle."
+    map: "P1 + P2 -> C; O -x C; R -x O"
+    why: "Singer both raises and answers the objection himself; students must decide whether the reply works (it is a reply about validity, not about whether P1 is true) and note that O does not attack P1 or P2 at all."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u03-timmerman-singer"
+    pattern: objection to premise
+    field: philosophy
+    era: past
+    author: "Travis Timmerman"
+    work: "Sometimes There Is Nothing Wrong with Letting a Child Drown, Analysis 75"
+    year: 2015
+    where: "Cahn, Exploring Philosophy (reading 'A Reply to Singer'); journal article"
+    quote: "If it is in your power to prevent something bad from happening, without sacrificing anything nearly as important, it is wrong not to do so."
+    objection_quote: "It may be quite clear that one has a moral obligation to sacrifice $200 worth of new clothing a single time to prevent a child from drowning. It is much less clear that one is morally obligated to spend one's entire life making repeated $200 sacrifices to constantly prevent children from drowning."
+    reply_quote: null
+    checked: text
+    checked_against: "cahn.txt line 19283 (premise 2 as Timmerman lays out Singer's argument), lines 19311-19314 (objection; Timmerman's two sentences are adjacent)"
+    context: "Timmerman, writing 43 years after Singer, grants the argument is valid and says anyone who finds the conclusion too demanding must say which premise they reject. He names premise two and says the one-off drowning child case does not support it for repeated sacrifices."
+    standard_form:
+      - "P1 (Singer, as stated by Timmerman): Suffering and death from lack of food, shelter and medical care are bad."
+      - "P2: If it is in your power to prevent something bad from happening, without sacrificing anything nearly as important, it is wrong not to do so."
+      - "P3: By donating to aid agencies, you can prevent suffering and death without sacrificing anything nearly as important."
+      - "C: If you do not donate to aid agencies, you are doing something wrong."
+      - "O (Timmerman, objection to P2): The drowning child case supports P2 only for a one-off sacrifice; it is much less clear that we are obligated to make repeated sacrifices for the whole of our lives."
+    map: "P1 + P2 + P3 -> C; O -x P2"
+    why: "Models how to object properly (name the premise, say why) in contrast with just saying the conclusion is too demanding; pair with u03-singer-anticipates to compare an objection to the principle with Singer's own reply to a different objection."
+    use: your turn
+    difficulty: 2
+
+  - id: "u03-mill-infallibility"
+    pattern: anticipated objection
+    field: philosophy
+    era: past
+    author: "John Stuart Mill"
+    work: "On Liberty, ch. 2 ('Of the Liberty of Thought and Discussion')"
+    year: 1859
+    where: "Cahn, Exploring Philosophy (Part 10); public domain, many online editions"
+    quote: "ages are no more infallible than individuals—every age having held many opinions which subsequent ages have deemed not only false but absurd"
+    objection_quote: "An objection which applies to all conduct can be no valid objection to any conduct in particular."
+    reply_quote: "There is the greatest difference between presuming an opinion to be true because, with every opportunity for contesting it, it has not been refuted, and assuming its truth for the purpose of not permitting its refutation."
+    checked: text
+    checked_against: "cahn.txt line 22309 (argument, runs to 22310), line 22320 (objection), lines 22342-22344 (reply)"
+    context: "Mill argues that silencing an opinion assumes we are infallible. He then writes out, at length, the objection a defender of censorship would make (we must act on our best judgment) and answers it with 'I answer, that it is assuming very much more.'"
+    standard_form:
+      - "P1: Every age has held opinions that later ages found false."
+      - "P2: Forbidding an opinion from being heard assumes that we cannot be wrong about it."
+      - "C: We should not forbid the expression of opinions we think false."
+      - "O (anticipated, objection to P2): Acting on our judgment does not assume infallibility; an objection that applies to all conduct is no valid objection to any conduct in particular."
+      - "R (reply to O): There is a great difference between presuming an opinion true because it has survived every chance of refutation, and assuming its truth in order to prevent its refutation."
+    map: "P1 + P2 -> C; O -x P2; R -x O"
+    why: "The best short model of an author stating the strongest objection to his own view in his own words and then answering it; students should notice that the reply distinguishes two things the objection runs together."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u03-warren-thomson"
+    pattern: concession
+    field: philosophy
+    era: past
+    author: "Judith Jarvis Thomson (argument); Mary Anne Warren (objection)"
+    work: "A Defense of Abortion (Thomson, 1971); On the Moral and Legal Status of Abortion (Warren, 1973)"
+    year: 1973
+    where: "Cahn, Exploring Philosophy (Part 9, both readings)"
+    quote: "All persons have a right to life, and violinists are persons. Granted you have a right to decide what happens in and to your body, but a person's right to life outweighs your right to decide what happens in and to your body."
+    objection_quote: "This argument shows that the violinist analogy provides a persuasive defense of a woman's right to choose abortion only in cases where she is in no way morally responsible for her own pregnancy."
+    reply_quote: "A supporter of the violinist analogy might reply that it is absurd to suggest that forgetting her pill one day might be sufficient to morally oblige a woman to complete … an unwanted pregnancy. And indeed it is absurd to suggest this."
+    checked: text
+    checked_against: "cahn.txt lines 16656-16658 (spoken by the hospital director in Thomson's story, quoted as the argument Thomson shows to be outrageous), line 17316 (Warren's objection), lines 17323-17331 (the concession; the cut marks a page header at line 17326)"
+    context: "Thomson says that, even if a fetus has a right to life, you may unplug yourself from a violinist who has been connected to you against your will. Warren, who also supports abortion rights, objects that the analogy works only where pregnancy is not the woman's responsibility, then concedes a point her objector might make."
+    standard_form:
+      - "P1 (Thomson's analogy): If you were kidnapped and plugged into a violinist, you would be permitted to unplug yourself even though he has a right to life."
+      - "P2: Pregnancy from rape is relevantly like the violinist case."
+      - "C: Even if a fetus has a right to life, a woman may refuse to keep it alive in such a case."
+      - "O (Warren, objection to the step, via a relevant difference): In most pregnancies the woman bears some responsibility for her situation, unlike the kidnapped person, so the analogy supports abortion only where she is in no way responsible."
+      - "Concession (Warren): It would be absurd to say that forgetting her pill one day obliges her to continue the pregnancy; but once we assume the fetus has a strong right to life, we cannot avoid taking that suggestion seriously."
+    map: "P1 + P2 -> C; O -x (P1 + P2 -> C); Concession: the opponent's reply is granted, and Warren moves to a different argument"
+    why: "A rare case of an objection from a friend of the conclusion, showing that objecting to an argument is not the same as arguing for the opposite conclusion; the standard form paraphrases Thomson's story, so check P1 against Thomson's own text before using."
+    use: lecture example
+    difficulty: 3
+
+  - id: "u03-nagel-lucretius"
+    pattern: objection to premise
+    field: philosophy
+    era: past
+    author: "Thomas Nagel (objection); Lucretius, as reported by Shelly Kagan (argument)"
+    work: "Death (Nagel, 1970); Death (Kagan, Yale University Press, 2012)"
+    year: 2012
+    where: "Cahn, Exploring Philosophy (Part 11, readings by Nagel and by Kagan on Lucretius)"
+    quote: "Nobody is upset about the fact that there was an eternity of nonexistence before they were born. In which case, he concludes, it doesn't make any sense to be upset about the eternity of nonexistence after you die."
+    objection_quote: "It is true that both the time before a man's birth and the time after his death are times when he does not exist. But the time after his death is time of which his death deprives him."
+    reply_quote: null
+    checked: text
+    checked_against: "cahn.txt lines 26859-26861 (Kagan's report of Lucretius), lines 26729-26731 (Nagel)"
+    context: "Lucretius argued that fearing death is irrational, because we do not mind the endless time before our birth. Nagel replies that the two periods are not alike, because only after death is there a life we have lost. (Kagan gives Lucretius's argument; Nagel's text is earlier than Kagan's.)"
+    standard_form:
+      - "P1 (Lucretius): We are not upset about the eternity of nonexistence before we were born."
+      - "P2 (Lucretius): The eternity after death is just like the eternity before birth."
+      - "C (Lucretius): It makes no sense to be upset about the eternity of nonexistence after we die."
+      - "O (Nagel, objection to P2): The two periods differ: after his death a man is deprived of time he would otherwise have lived; before his birth there is no such lost life."
+    map: "P1 + P2 -> C; O -x P2"
+    why: "The objection accepts that both periods are nonexistence and still denies the similarity, which students find hard to put into words; Lucretius's argument is told by Kagan, not quoted from Lucretius, so credit it that way."
+    use: your turn
+    difficulty: 2
+
+  - id: "u03-searle-systems"
+    pattern: full exchange
+    field: philosophy
+    era: past
+    author: "John Searle"
+    work: "Minds, Brains, and Programs, Behavioral and Brain Sciences 3 (1980); the argument as restated in Scientific American (1990), reprinted in Cahn"
+    year: 1980
+    where: "Searle 1990 in Cahn, Exploring Philosophy (Part 4); 1980 paper online; objection and reply summarised in the Internet Encyclopedia of Philosophy 'Chinese Room Argument'"
+    quote: "Like a computer, I manipulate symbols, but I attach no meaning to the symbols."
+    objection_quote: "he is merely part of a whole system, and the system does understand the story"
+    reply_quote: "let the individual internalize all of these elements of the system"
+    checked: reported
+    checked_against: "Argument: cahn.txt line 7299 (text). Objection and reply wording: search-result summaries of the Internet Encyclopedia of Philosophy 'Chinese Room Argument' and of Searle 1980 p. 420, not read in full; the objection is the 'systems reply' that Searle quotes; the full-sentence form of the reply should be checked in the 1980 paper."
+    context: "Searle imagines himself in a room following English rules to answer questions in Chinese he does not understand. The 'systems reply' says the person is only one part of a whole system, and the whole system (person, rules, baskets) may understand. Searle answers by imagining the person memorising all of it."
+    standard_form:
+      - "P1: In the room I manipulate Chinese symbols by rules and attach no meaning to them."
+      - "P2: A computer running a program does only what I do in the room."
+      - "C: A computer running a program does not thereby understand."
+      - "O (systems reply, objection to the step P1 -> P2 -> C): The person is only part of a larger system; it is the whole system that understands, not the person."
+      - "R (Searle, reply to O): Let the person internalise all the elements of the system; he still understands nothing, and there is nothing in the system that is not in him."
+    map: "P1 + P2 -> C; O -x (P1 + P2 -> C); R -x O"
+    why: "The central 'can a chatbot understand?' exchange: the objection and the reply each pick a different place the argument could fail, and students may find the reply convincing or question-begging; use with the chatbot-understanding current case."
+    use: story
+    difficulty: 3
+
+  # ---------------- OTHER FIELDS IN THE PAST ----------------
+  - id: "u03-plessy-harlan"
+    pattern: full exchange
+    field: law
+    era: past
+    author: "Justice Henry Billings Brown (majority); Justice John Marshall Harlan (dissent)"
+    work: "Plessy v. Ferguson, 163 U.S. 537"
+    year: 1896
+    where: "Library of Congress / Cornell Legal Information Institute / archives.gov 'Milestone Documents'"
+    quote: "We consider the underlying fallacy of the plaintiff's argument to consist in the assumption that the enforced separation of the two races stamps the colored race with a badge of inferiority."
+    objection_quote: "Our Constitution is color-blind, and neither knows nor tolerates classes among citizens."
+    reply_quote: null
+    checked: memory
+    checked_against: "none for the exact sentences. Search results (Britannica, teachingamericanhistory.org, archives.gov, Tulane) confirm that 'badge of inferiority' is in the majority and 'color-blind … neither knows nor tolerates classes among citizens' is in the dissent; exact wording must be checked against the opinion text before use."
+    context: "Plessy challenged a Louisiana law requiring separate railway cars. The majority said separation does not itself imply inferiority; Harlan, alone in dissent, said the law was aimed at keeping Black passengers away and the Constitution does not allow classes of citizens."
+    standard_form:
+      - "P1 (majority): The law requires equal but separate accommodations."
+      - "P2 (majority): Separation implies inferiority only if the colored race chooses to put that construction on it."
+      - "C (majority): The law does not violate the Constitution."
+      - "O (Harlan, objection to the conclusion; he rejects P2 and rests on the Constitution): The Constitution is color-blind and knows no classes among citizens, so the law cannot stand."
+    map: "P1 + P2 -> C; O -x C"
+    why: "Shows a court dissent as an objection, and the majority's reasoning as an answer to the plaintiff's earlier objection; students must separate 'the law is unjust' from 'the argument for the law fails'."
+    use: lecture example
+    difficulty: 3
+
+  - id: "u03-galileo-tower"
+    pattern: objection to premise
+    field: science
+    era: past
+    author: "Galileo Galilei"
+    work: "Dialogue Concerning the Two Chief World Systems (Day Two)"
+    year: 1632
+    where: "Drake translation; extract on the MacTutor History of Mathematics site (St Andrews), 'Galileo's Dialogue'"
+    quote: null
+    objection_quote: "You see then that, merely observing the falling stone to glide along the tower, you cannot certainly affirm that it describes a line which is straight and perpendicular unless you first suppose that the Earth stands still."
+    reply_quote: null
+    checked: reported
+    checked_against: "MacTutor (St Andrews) extract of the 1632 Dialogue, as shown in a search-result summary; the full page not opened, and the English may differ slightly in the Drake translation. Simplicio's argument is paraphrased (quote is null)."
+    context: "Simplicio, the defender of the old view, argues that if the Earth moved, a stone dropped from a tower would land far from its foot, but we see it land at the foot. Galileo's spokesman Salviati says that this observation proves the Earth is still only if you already assume it is still."
+    standard_form:
+      - "P1 (Simplicio): A stone dropped from a tower falls straight down along the tower and lands at its foot."
+      - "P2 (Simplicio): If the Earth moved, the tower would be carried away while the stone fell, and the stone would not land at the foot."
+      - "C (Simplicio): The Earth does not move."
+      - "O (Salviati, objection to P1): You cannot be sure the stone moves along a straight, perpendicular line unless you first assume the Earth stands still; on a moving Earth the stone and the tower share the motion."
+    map: "P1 + P2 -> C; O -x P1"
+    why: "A famous objection to a premise on the ground that it assumes what is in dispute; the full Salviati reply (the ship's mast) is the natural follow-up and should be fetched from the Drake translation."
+    use: story
+    difficulty: 2
+
+  - id: "u03-darwin-eye"
+    pattern: anticipated objection
+    field: science
+    era: past
+    author: "Charles Darwin"
+    work: "On the Origin of Species, ch. 6, 'Organs of extreme perfection and complication'"
+    year: 1859
+    where: "Darwin Online (darwin-online.org.uk); public domain"
+    quote: "To suppose that the eye, with all its inimitable contrivances … could have been formed by natural selection, seems, I freely confess, absurd in the highest possible degree."
+    objection_quote: null
+    reply_quote: "the difficulty of believing that a perfect and complex eye could be formed by natural selection, though insuperable by our imagination, should not be considered as subversive of the theory."
+    checked: memory
+    checked_against: "The first sentence (1859 wording) is quoted in search results from Darwin Online variorum pages and Talk.Origins (later editions drop 'possible'); the reply sentence is from memory and is the less certain part. Check both against Darwin Online before use."
+    context: "Darwin raises the strongest objection to his own theory himself: how could a complex organ like the eye arise by gradual steps? He then argues that, if intermediate stages exist and are useful, the difficulty is only one for our imagination."
+    standard_form:
+      - "P1 (objection, raised by Darwin): The eye is so complex that it could not have been formed by natural selection."
+      - "P2 (Darwin's reply): If a series of intermediate eyes, each useful to its owner, can be shown to exist, then each step could have been selected."
+      - "P3 (Darwin's reply): Such a series exists across living animals."
+      - "C (Darwin): The difficulty in imagining the eye's origin by natural selection is not a real objection to the theory."
+    map: "P1 -x theory; P2 + P3 -> C; C -x P1"
+    why: "A model of anticipating an objection and conceding that it looks absurd before answering; the sentence is often quoted without the reply, which makes it a good lesson about quoting."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u03-brutus-antony"
+    pattern: objection to premise
+    field: fiction
+    era: past
+    author: "William Shakespeare"
+    work: "Julius Caesar, Act 3, Scene 2 (funeral speeches of Brutus and Mark Antony)"
+    year: 1599
+    where: "Any edition; Folger Shakespeare Library / MIT Shakespeare online"
+    quote: "As he was valiant, I honour him; but, as he was ambitious, I slew him."
+    objection_quote: "You all did see that on the Lupercal / I thrice presented him a kingly crown, / Which he did thrice refuse: was this ambition?"
+    reply_quote: null
+    checked: reported
+    checked_against: "Wording as shown in search-result snippets from several Shakespeare pages (SparkNotes, william-shakespeare.info, The New Criterion); punctuation differs slightly between editions. Not read in a full text."
+    context: "Brutus tells the Roman crowd he killed Caesar because Caesar was ambitious. Antony, speaking next, does not say that killing him was wrong; he asks whether the crowd's own memory fits the claim that Caesar was ambitious."
+    standard_form:
+      - "P1 (Brutus): Caesar was ambitious."
+      - "P2 (Brutus): Someone who is ambitious in that way threatens Rome's freedom and may justly be killed."
+      - "C (Brutus): Killing Caesar was justified."
+      - "O (Antony, objection to P1): You saw me offer him a crown three times and he refused it three times; was that ambition?"
+    map: "P1 + P2 -> C; O -x P1"
+    why: "A clear case of an objection that targets a factual premise by pointing to evidence, with no argument for 'the opposite conclusion'; students enjoy spotting that Antony also uses rhetoric ('an honourable man') that is not an objection."
+    use: check yourself
+    difficulty: 1
+
+  - id: "u03-douglass-prove"
+    pattern: anticipated objection
+    field: history
+    era: past
+    author: "Frederick Douglass"
+    work: "What to the Slave Is the Fourth of July? Speech at Rochester, New York, 5 July 1852"
+    year: 1852
+    where: "Teaching American History; Library of Congress; Foner ed. 1999, pp. 188-206"
+    quote: "Must I undertake to prove that the slave is a man?"
+    objection_quote: "At a time like this, scorching irony, not convincing argument, is needed."
+    reply_quote: null
+    checked: memory
+    checked_against: "none for these exact sentences; searches confirmed the speech and the line 'This Fourth of July is yours, not mine' but returned neither span above. Check both against the full text before use."
+    context: "Douglass anticipates that his audience expects him to argue point by point against slavery. He says the point is already admitted by the law and by the audience's own behaviour, so argument would insult them, and instead he answers with irony."
+    standard_form:
+      - "P1 (anticipated demand): To oppose slavery one must first argue that the slave is a man."
+      - "O (Douglass, objection to P1): Everyone already admits that the slave is a man; the laws treat him as one, so there is nothing to prove."
+      - "C (Douglass): What is needed is not argument but exposure of the contradiction in celebrating liberty while holding slaves."
+    map: "P1 -> demand for argument; O -x P1"
+    why: "An unusual case where the speaker declines to argue and says why; students must decide whether a refusal to answer an objection counts as an answer. The exact wording is unchecked."
+    use: activity
+    difficulty: 3
+
+  - id: "u03-rice-davies"
+    pattern: reply
+    field: law
+    era: past
+    author: "Mandy Rice-Davies"
+    work: "Testimony at the trial of Stephen Ward, Old Bailey, 1963"
+    year: 1963
+    where: "Contemporary press reports; Oxford Dictionary of Quotations (entry since 1979)"
+    quote: null
+    objection_quote: null
+    reply_quote: "Well he would, wouldn't he?"
+    checked: reported
+    checked_against: "Search-result summaries (Wikipedia 'Well he would, wouldn't he?'; Irish Times; Channel 4 News) agree on this wording, with variants noted ('He would, wouldn't he?'); no transcript seen."
+    context: "The defence counsel told Rice-Davies that Lord Astor denied having had an affair with her or having met her. She replied with the line above, which drew laughter and became a proverb."
+    standard_form:
+      - "P1 (Astor's denial, as put to her): Lord Astor says he did not have an affair with Mandy Rice-Davies."
+      - "C (the implied objection to her story): Her story is false."
+      - "R (Rice-Davies's reply, objection to P1's weight as evidence): Astor had every reason to deny it whether or not it was true, so his denial is not a reason to believe he is telling the truth."
+    map: "P1 -> C; R -x (P1 -> C)"
+    why: "A reply that points to a source's interest; compare it with a fallacious ad hominem (attacking someone's motives is only a good reply when the motive makes the testimony less reliable); the standard form fills in the reasoning she leaves unsaid."
+    use: your turn
+    difficulty: 2
+
+  - id: "u03-pistorius-cas"
+    pattern: full exchange
+    field: sport
+    era: past
+    author: "Court of Arbitration for Sport panel (decision); IAAF (argument)"
+    work: "Pistorius v. IAAF, CAS 2008/A/1480"
+    year: 2008
+    where: "CAS jurisprudence database (jurisprudence.tas-cas.org); award dated 16 May 2008"
+    quote: null
+    objection_quote: "not persuaded that there was sufficient evidence of any metabolic advantage in favor of a double-amputee using the Cheetah Flex-Foot"
+    reply_quote: null
+    checked: memory
+    checked_against: "The objection wording appears inside quotation marks in a search-result summary of the award; the award itself was not opened. Treat as unchecked until read in CAS 2008/A/1480. The IAAF argument is paraphrased."
+    context: "The IAAF barred the double-amputee sprinter Oscar Pistorius from able-bodied races, citing a study (the Cologne report) that said his carbon blades gave him an advantage. A CAS panel overturned the ban, saying the study did not show that the blades gave him an overall advantage."
+    standard_form:
+      - "P1 (IAAF): A study of Pistorius's running found he used less energy than able-bodied runners at the same speed."
+      - "P2 (IAAF): Using less energy is an advantage over other runners."
+      - "C (IAAF): The blades give him an unfair advantage, so he cannot compete."
+      - "O (CAS panel, objection to P1/P2 together): The evidence did not show an overall metabolic advantage, since the study did not measure the whole race, and so the ban was not justified."
+    map: "P1 + P2 -> C; O -x (P1 + P2 -> C)"
+    why: "The panel did not say the blades give no advantage; it said the advantage was not shown, which students find hard to tell from rejecting the claim. The IAAF premises are a simplification and must be checked against the award."
+    use: activity
+    difficulty: 3
+
+  - id: "u03-cornfield-fisher"
+    pattern: reply
+    field: medicine
+    era: past
+    author: "Jerome Cornfield and colleagues (reply); R. A. Fisher (objection)"
+    work: "Smoking and lung cancer: recent evidence and a discussion of some questions, Journal of the National Cancer Institute 22 (Cornfield et al.)"
+    year: 1959
+    where: "Reprinted in International Journal of Epidemiology 38(5), 2009; Fisher's objection in Fisher, 'Cigarettes, Cancer, and Statistics' (1958, Centennial Review) and 'Smoking: The Cancer Controversy' (1959)"
+    quote: null
+    objection_quote: null
+    reply_quote: null
+    checked: memory
+    checked_against: "none: paraphrase only. Search results confirm the exchange and that Cornfield's argument is that a hidden cause of both smoking and cancer would have to be at least about nine times as common among smokers as non-smokers to explain the observed risk, but I could not obtain exact wording to quote. A quotable sentence should be taken from the 2009 IJE reprint."
+    context: "Fisher, the leading statistician, objected that smoking and lung cancer might both be caused by something else, such as genetic make-up. Cornfield replied that such a hidden factor would have to be very strongly linked with smoking (about nine times more common among smokers) to explain the size of the effect, and no such factor had been suggested."
+    standard_form:
+      - "P1 (Doll, Hill and others): Smokers are many times more likely than non-smokers to get lung cancer."
+      - "C (Doll, Hill and others): Smoking causes lung cancer."
+      - "O (Fisher, objection to the step P1 -> C): The link may come from a common cause, such as a genetic factor, that makes people both smoke and get lung cancer."
+      - "R (Cornfield, reply to O): To explain a nine-fold risk, such a factor would have to be at least nine times more common among smokers than non-smokers; no such factor has been found or suggested."
+    map: "P1 -> C; O -x (P1 -> C); R -x O"
+    why: "A reply that turns an unfalsifiable-sounding objection into a testable claim; best used in the unit on cause, with a quotable sentence sourced from the reprint. Treat as a lead rather than a finished entry."
+    use: lecture example
+    difficulty: 3
+
+  - id: "u03-mlda-reply"
+    pattern: reply
+    field: politics
+    era: past
+    author: "A. Wagenaar and T. Toomey (reply); an unnamed objector as stated in Salmon's exercise"
+    work: "Effects of Minimum Drinking Age Laws, as quoted in Salmon, Introduction to Logic and Critical Thinking (6th ed.), Chapter 5 exercise 7"
+    year: 2002
+    where: "Salmon 6th ed., exercise set in the chapter on causes (Mill's methods); original: Wagenaar and Toomey, Journal of Studies on Alcohol, Supplement 14 (2002)"
+    quote: "Strong support for the law came from those who believed that raising the minimum legal drinking age (MLDA) to 21 would greatly reduce alcohol-related traffic deaths."
+    objection_quote: "Nineteen- and twenty-year olds are drinking anyway. If we legalize it, at least they'll be drinking in supervised settings, such as a bar or nightclub, rather than in cars or at unsupervised parties."
+    reply_quote: "Data show bars and nightclubs are not safe, controlled locations."
+    checked: text
+    checked_against: "salmon.txt lines 8837-8838 (argument), lines 8856-8857 (objection, labelled 'Issue' in the text), line 8859 (reply, labelled 'Reply')"
+    context: "Salmon presents a debate about whether the legal drinking age should be lowered to 19. One side says a higher age saves lives; the objection says young people drink anyway and it is safer if they do it in supervised places; the reply gives data against the 'supervised' premise."
+    standard_form:
+      - "P1: Raising the minimum legal drinking age to 21 reduces alcohol-related traffic deaths among the young."
+      - "C: The minimum drinking age should remain 21."
+      - "O (objection to the step, via an alternative): Nineteen- and twenty-year-olds drink anyway; if drinking were legal they would at least drink in supervised settings such as bars."
+      - "R (reply to O, objection to O's assumption that bars are supervised): Data show bars and nightclubs are not safe, controlled locations."
+    map: "P1 -> C; O -x (P1 -> C); R -x O"
+    why: "A good short example of a reply that attacks one premise hidden in the objection ('bars are supervised'), with evidence; the objection is stated as 'Issue' by Salmon, not by a named person, so credit it that way."
+    use: lecture example
+    difficulty: 1
+
+  # ---------------- CURRENT ISSUES (about the last five years) ----------------
+  - id: "u03-sffa-harvard"
+    pattern: full exchange
+    field: law
+    era: current
+    author: "Chief Justice John Roberts (majority); Justice Sonia Sotomayor (dissent)"
+    work: "Students for Fair Admissions v. President and Fellows of Harvard College, 600 U.S. 181"
+    year: 2023
+    where: "Supreme Court slip opinion (supremecourt.gov); Cornell LII; Justia"
+    quote: "Eliminating racial discrimination means eliminating all of it."
+    objection_quote: "has helped equalize educational opportunities for all students of every race and background"
+    reply_quote: null
+    checked: reported
+    checked_against: "Roberts line reported by ABA Journal, Chronicle of Higher Education, Education Week via search results; Sotomayor's phrase and 'rolls back decades of precedent and momentous progress' appear in the same search summaries. Wording from the slip opinion not checked."
+    context: "The Court held 6-3 that the race-conscious admissions programs of Harvard and the University of North Carolina violate the Equal Protection Clause. Justice Sotomayor, dissenting, said that the limited use of race by colleges had helped equalize opportunity."
+    standard_form:
+      - "P1 (Roberts): The core purpose of the Equal Protection Clause is to do away with all governmentally imposed discrimination based on race."
+      - "P2 (Roberts): The admissions programs treat applicants differently according to race."
+      - "C (Roberts): The programs are unconstitutional."
+      - "O (Sotomayor, objection to the step P1 + P2 -> C): The limited use of race has helped equalize educational opportunities and improve diversity; the majority's reading rolls back decades of precedent and progress."
+    map: "P1 + P2 -> C; O -x (P1 + P2 -> C)"
+    why: "A recent majority and dissent answering each other in quotable words; students should ask whether Sotomayor's phrase objects to the majority's reading (P1) or only reports consequences, which may not touch the legal argument."
+    use: your turn
+    difficulty: 3
+
+  - id: "u03-lemoine-google"
+    pattern: full exchange
+    field: technology
+    era: current
+    author: "Blake Lemoine (claim); Google spokesperson Brian Gabriel (reply)"
+    work: "Statements reported after Lemoine's suspension from Google, June 2022 (Washington Post, 11 June 2022; Engadget; Tom's Hardware; T3)"
+    year: 2022
+    where: "Washington Post 'The Google engineer who thinks the company's AI has come to life' (11 June 2022); Tom's Hardware, Engadget, T3 coverage"
+    quote: null
+    objection_quote: "He was told that there was no evidence that LaMDA was sentient (and lots of evidence against it)."
+    reply_quote: null
+    checked: reported
+    checked_against: "Wording as reported in Tom's Hardware, Engadget and T3 (via search results), attributed to Google spokesperson Brian Gabriel; Washington Post original not opened. Lemoine's argument is paraphrased (quote is null): he said his conversations with LaMDA convinced him it was a person."
+    context: "A Google engineer said the company's chatbot LaMDA was sentient. Google responded that its ethicists and technologists had reviewed the claim and that the evidence did not support it. He was placed on leave for breaching confidentiality, and later dismissed."
+    standard_form:
+      - "P1 (Lemoine): LaMDA talks about its feelings and fears, and it does so in a way that seems like a person."
+      - "C (Lemoine): LaMDA is sentient."
+      - "O (Google, objection to the step P1 -> C): There is no evidence that LaMDA is sentient, and much evidence against it; its fluent output comes from imitating patterns in text."
+    map: "P1 -> C; O -x (P1 -> C)"
+    why: "Shows the difference between 'the evidence does not support the claim' and 'the claim is false'; Google's reply is also a bare assertion of evidence, so students can ask whether it is a reply or a restatement."
+    use: your turn
+    difficulty: 2
+
+  - id: "u03-odgers-haidt"
+    pattern: full exchange
+    field: education
+    era: current
+    author: "Jonathan Haidt (claim); Candice Odgers (objection)"
+    work: "The Anxious Generation (Haidt, 2024); review by Odgers in Nature, 'The great rewiring: is social media really behind an epidemic of teenage mental illness?' (29 March 2024)"
+    year: 2024
+    where: "Nature (nature.com); coverage in Platformer, Fortune, Columbia Journalism Review"
+    quote: null
+    objection_quote: "not supported by science"
+    reply_quote: null
+    checked: reported
+    checked_against: "The short span 'not supported by science' appears in coverage (Platformer, Sherwood News) of Odgers's review; the full sentence and the review's wording were not seen. Haidt's argument and his rebuttal are paraphrased because no exact wording was confirmed."
+    context: "Haidt argues that smartphones and social media have damaged teenage mental health. Odgers, a psychologist, reviewed the book in Nature and said that its central claim is not supported by the research. Haidt published a rebuttal."
+    standard_form:
+      - "P1 (Haidt): Teen mental health got worse in the 2010s, as smartphones and social media spread."
+      - "P2 (Haidt): No other change explains the decline as well."
+      - "C (Haidt): Smartphones and social media are a main cause of the decline."
+      - "O (Odgers, objection to the step P1 + P2 -> C, and to the evidence for it): Most of the research is correlational and shows small or mixed associations, so the causal claim is not supported by science."
+    map: "P1 + P2 -> C; O -x (P1 + P2 -> C)"
+    why: "An objection that targets how strong the step is ('the evidence supports less than you say') rather than any premise being false; students often take it for 'Haidt is wrong'. Its quoted span is short; look up the full sentence before use."
+    use: your turn
+    difficulty: 3
+
+  - id: "u03-bender-altman"
+    pattern: counterfeit
+    field: technology
+    era: current
+    author: "Emily M. Bender et al. (argument); Sam Altman (reply)"
+    work: "On the Dangers of Stochastic Parrots, FAccT '21 (2021); Altman's tweet, 4 December 2022"
+    year: 2022
+    where: "ACM FAccT 2021 proceedings, pp. 616-617; Altman's tweet as reported in Quote Investigator and a languagehat.com post"
+    quote: "an LM is a system for haphazardly stitching together sequences of linguistic forms it has observed in its vast training data"
+    objection_quote: "i am a stochastic parrot, and so r u"
+    reply_quote: null
+    checked: reported
+    checked_against: "Bender et al. sentence as given by Quote Investigator (via search results); the tweet wording as reported in search results (languagehat.com blog and Wikipedia mirrors, which differ on the day: 4 December 2022 is the blog's date). Paper and original tweet not opened."
+    context: "Bender and co-authors argue that large language models only stitch together text they have seen, without meaning. A few days after ChatGPT launched, OpenAI's CEO answered with a joke that people are the same. Bender did not find it funny. Filed as a counterfeit because the joke dodges the argument, though whether it is an objection to the step is arguable."
+    standard_form:
+      - "P1 (Bender et al.): A language model is a system for stitching together sequences of linguistic forms it has observed, without reference to meaning."
+      - "C (Bender et al.): A language model does not understand language."
+      - "O? (Altman, as the joke is meant): People are also stochastic parrots, so P1 would also show that people do not understand."
+    map: "P1 -> C; O? -x (P1 -> C)  [if the joke is read as an objection; as a joke it does not say what is wrong]"
+    why: "Students can decide whether this counts as an objection (a 'you prove too much' point) or as a counterfeit (a joke that skips the work of saying how people differ from models), and what would turn it into a real objection."
+    use: activity
+    difficulty: 3
+
+  - id: "u03-fli-dair"
+    pattern: objection to premise
+    field: technology
+    era: current
+    author: "Future of Life Institute (letter); Emily Bender, Timnit Gebru, Angelina McMillan-Major, Margaret Mitchell (reply)"
+    work: "Pause Giant AI Experiments: An Open Letter (22 March 2023); DAIR Institute, Statement from the listed authors of Stochastic Parrots on the 'AI pause' letter (31 March 2023)"
+    year: 2023
+    where: "futureoflife.org/open-letter/pause-giant-ai-experiments; dair-institute.org; TechCrunch, 31 March 2023"
+    quote: "Should we risk loss of control of our civilization?"
+    objection_quote: "fearmongering and AI hype"
+    reply_quote: null
+    checked: reported
+    checked_against: "The letter's question as quoted in news reports; the phrase 'fearmongering and AI hype' as quoted by TechCrunch and Reuters via search results. The authors' full statement was not read, so the standard form below is a paraphrase of what the coverage reports."
+    context: "An open letter signed by technologists asks for a six-month pause on training the most powerful AI systems because of risks to society. Researchers whose work it cited replied that it focuses on imagined future dangers and ignores harms happening now."
+    standard_form:
+      - "P1 (letter): Powerful AI systems could cause serious risks to society, including loss of control of our civilization."
+      - "C (letter): Training of the most powerful systems should be paused for at least six months."
+      - "O (DAIR authors, objection to P1's focus and to the step): The letter spends its attention on imaginary future 'powerful digital minds' and ignores harms from AI that are real now, such as exploitation of workers and concentration of power; this is fearmongering and AI hype."
+    map: "P1 -> C; O -x (P1 -> C)"
+    why: "The objection is aimed at what the argument leaves out, not at anything false in it; students may find it hard to say whether this objects to a premise, to the step, or to the choice of topic."
+    use: your turn
+    difficulty: 3
+
+  # ---------------- COUNTERFEITS ----------------
+  - id: "u03-alvarez-clemens"
+    pattern: counterfeit
+    field: science
+    era: past
+    author: "Luis Alvarez (reply); William Clemens (objection)"
+    work: "M. W. Browne, report in The New York Times, 19 January 1988, as quoted in Salmon, Introduction to Logic and Critical Thinking (6th ed.), Chapter 4"
+    year: 1988
+    where: "Salmon 6th ed., ch. 4 'Fallacious Appeals to Authority and Arguments against the Person'"
+    quote: "the impact of a large comet 65 million years ago was responsible for the extinction of the dinosaurs."
+    objection_quote: "That the dinosaurs nevertheless survived such conditions, Dr. Clemens contends, undermines the comet theory because a cometary impact would not have blocked sunlight for nearly as long as the polar winter."
+    reply_quote: "Dr. Alvarez responds by saying that he considers Dr. Clemens inept at interpreting sedimentary rock strata and that his criticisms can be dismissed on grounds of general incompetence"
+    checked: text
+    checked_against: "salmon.txt lines 6132-6133 (argument), lines 6183-6185 (objection), lines 6186-6187 (reply; Browne's report as reproduced by Salmon)"
+    context: "The physicist Luis Alvarez and his son proposed that a comet impact killed the dinosaurs. The paleontologist William Clemens objected that dinosaur fossils in Alaska survived months of polar darkness, which a comet's dust cloud would not have exceeded. Alvarez, in reply, attacked Clemens's competence."
+    standard_form:
+      - "P1 (Alvarez): A layer of iridium in rock around the world is evidence of a large comet impact 65 million years ago."
+      - "C (Alvarez): The comet impact caused the dinosaurs' extinction."
+      - "O (Clemens, objection to the step P1 -> C): Dinosaurs lived through months of polar darkness each year, longer than a comet's dust cloud would block the sun, so darkness cannot be what killed them."
+      - "R? (Alvarez, counterfeit): Clemens is inept at interpreting rock strata, so his criticisms can be dismissed."
+    map: "P1 -> C; O -x (P1 -> C); R? does not engage O"
+    why: "The reply says nothing about the dinosaurs or the darkness; it only attacks the objector, so the objection stands unanswered; students should say what a real reply would have had to address."
+    use: lecture example
+    difficulty: 1
+
+  - id: "u03-alvarez-jastrow"
+    pattern: counterfeit
+    field: science
+    era: past
+    author: "Robert Jastrow (reply); Luis Alvarez (objection)"
+    work: "M. W. Browne, report in The New York Times, 19 January 1988, as quoted in Salmon, Introduction to Logic and Critical Thinking (6th ed.), Chapter 4"
+    year: 1988
+    where: "Salmon 6th ed., ch. 4"
+    quote: "Jastrow, of course, has gotten into the defense of Star Wars, which for me personally indicates he's not a very good scientist."
+    objection_quote: null
+    reply_quote: "Dr. Jastrow noted that Dr. Alvarez had personally flown on the nuclear raid that destroyed Hiroshima"
+    checked: text
+    checked_against: "salmon.txt lines 6161-6163 (Alvarez), lines 6166-6168 (Jastrow's rejoinder, reported by Browne)"
+    context: "Robert Jastrow said the comet idea was wrong. Alvarez answered by saying that Jastrow's work on the Star Wars missile defence showed he was not a good scientist; Jastrow replied by pointing to Alvarez's own role in wartime weapons work."
+    standard_form:
+      - "O (Jastrow, objection): The comet hypothesis is wrong; a catastrophe had no discernible impact on the history of life."
+      - "R? (Alvarez, counterfeit): Jastrow defends Star Wars, so he is not a good scientist, and his objection can be set aside."
+      - "R?? (Jastrow, counterfeit): Alvarez himself flew on the Hiroshima raid, so he has no standing to criticise."
+    map: "O -x comet hypothesis; R? does not engage O; R?? does not engage R? (it says 'you too')"
+    why: "Two counterfeits in a row (attack on the objector, then 'you too'); neither says anything about the dinosaurs, which is the best way for students to see that a reply must engage with the objection."
+    use: your turn
+    difficulty: 1
+
+  - id: "u03-pirate-alexander"
+    pattern: counterfeit
+    field: history
+    era: past
+    author: "St. Augustine (reporting a pirate's reply to Alexander the Great)"
+    work: "The City of God, as quoted in Salmon, Introduction to Logic and Critical Thinking (6th ed.), exercise on ad hominem arguments"
+    year: 426
+    where: "Augustine, De civitate Dei 4.4; Salmon 6th ed., ch. 4 exercises"
+    quote: null
+    objection_quote: "what he meant by keeping hostile possession of the sea"
+    reply_quote: "[The same as] what thou meanest by seizing the whole earth; but because I do it with a petty ship, I am called a robber, whilst thou who dost it with a great fleet are styled emperor."
+    checked: text
+    checked_against: "salmon.txt lines 6382-6386 (Salmon's retelling and the quoted reply); the objection is Salmon's wording of Alexander's question, not a quotation of Alexander"
+    context: "A captured pirate is asked by Alexander what he means by keeping hostile possession of the sea. He answers that he does the same thing as Alexander does, only on a smaller scale. It is a memorable reply, but it does not show that piracy is acceptable."
+    standard_form:
+      - "O (Alexander, implied): Keeping hostile possession of the sea is wrong; you are a robber."
+      - "R? (pirate, counterfeit, 'you too'): You do the same on a larger scale, and are called an emperor."
+    map: "O -x piracy; R? does not engage O"
+    why: "Shows that 'you too' can be true and still not an answer; students can point out that it is a good objection to Alexander's consistency, but still leaves the original charge standing."
+    use: check yourself
+    difficulty: 1
