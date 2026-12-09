@@ -292,24 +292,45 @@ Note: Holmes: conclusion first, then "for… for…". The second "for" supports 
 
 ---
 
-## Real arguments: ethics and politics
+## Real arguments: a court and a campaigner
 
 <!-- .slide: class="compact" -->
 
-> If I am walking past a shallow pond and see a child drowning in it, I ought to wade in and pull the child out. This will mean getting my clothes muddy, but this is insignificant, while the death of the child would presumably be a very bad thing.
+> We conclude that, in the field of public education, the doctrine of "separate but equal" has no place. Separate educational facilities are inherently unequal.
 
-<p class="credit">Peter Singer, "Famine, Affluence, and Morality" (1972)</p>
+<p class="credit">US Supreme Court, <em>Brown v. Board of Education</em> (1954), opinion by Chief Justice Earl Warren</p>
 
-> If the opinion is right, they are deprived of the opportunity of exchanging error for truth; if wrong, they lose, what is almost as great a benefit, the clearer perception and livelier impression of truth produced by its collision with error.
+> Injustice anywhere is a threat to justice everywhere. We are caught in an inescapable network of mutuality, tied in a single garment of destiny. Whatever affects one directly, affects all indirectly.
 
-<p class="credit">John Stuart Mill, <em>On Liberty</em> (1859), on why silencing an opinion harms everyone</p>
+<p class="credit">Martin Luther King Jr., "Letter from Birmingham Jail" (1963)</p>
 
-Q: Neither passage has a "so" or a "therefore". What is each author's conclusion?
+Q: Neither passage says "because" or "therefore". In each, which sentence is the conclusion and which gives the reason?
 
 Reading:
-These two have no signal words, so use the question: what am I being asked to believe or do? Singer's conclusion is his first sentence: he ought to wade in and save the child. His reasons are that muddy clothes hardly matter and a child's death matters a great deal. Mill's conclusion is not in the quoted sentence at all; it came just before it: silencing an opinion robs everyone. He gives one reason for the case where the silenced opinion is true and another for the case where it is false.
+Arguments are the working language of courts and of political movements. Neither passage has a signal word for its reason, so use the question: what am I being asked to accept? In the court's ruling the first sentence is the conclusion, and it even says "we conclude": "separate but equal" has no place in schools. The second sentence is the reason. King's conclusion is also his first sentence. The reason follows: we are all bound together, so what harms one person reaches everyone.
 
-Note: Reference. In class, do one of the two. Singer's pond comes back in unit 8 (analogy) and unit 12; Mill's two-case structure is a dilemma, unit 5.
+Note: Reference; in class, do one. Both put the conclusion first and the reason after, with nothing but a full stop between. King was answering clergymen who called him an outside agitator; the sentence explains why Birmingham was his business. Check both quotations before class.
+
+---
+
+## Real arguments: today's debates
+
+<!-- .slide: class="compact" -->
+
+> It is time to require a surgeon general's warning label on social media platforms, stating that social media is associated with significant mental health harms for adolescents. … Evidence from tobacco studies show that warning labels can increase awareness and change behavior.
+
+<p class="credit">Vivek Murthy, US Surgeon General, <em>The New York Times</em>, 17 June 2024</p>
+
+> Mitigating the risk of extinction from AI should be a global priority alongside other societal-scale risks such as pandemics and nuclear war.
+
+<p class="credit">Statement on AI Risk, Center for AI Safety, 30 May 2023, signed by several hundred AI researchers and company heads</p>
+
+Q: One of these gives a reason for its claim. The other gives none. Which is which?
+
+Reading:
+Two statements from current debates. The Surgeon General gives a conclusion (require a warning label) and a reason (labels worked for tobacco), so the first is an argument. Whether it is a good one is a separate matter: is social media enough like cigarettes? The second is one sentence long, and that sentence is a claim with no premise. It is not an argument, however important it is and however expert the people who signed it. Whether expert signatures can stand in for reasons is a real question, and we take it up in unit 7.
+
+Note: Students often say the AI statement is an argument "because experts signed it". Good: that is an argument someone could build around it ("these experts say so, therefore…"), and the statement itself doesn't make it. The Murthy quotation joins two sentences from the article with an ellipsis; check it against the original before class.
 
 ---
 
@@ -613,14 +634,16 @@ Note: Five minutes, individually then in pairs. Standard form: (1) While we exis
 
 No premise. A claim with volume.
 
-**Saying it again.**
-
-"It's wrong. It's just wrong. It's always been wrong."
+**Saying it again.** "It's wrong. It's just wrong. It's always been wrong."
 
 One claim, three times.
 
+**"Everyone knows."** "It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife."
+
+<p class="credit">Jane Austen, <em>Pride and Prejudice</em> (1813). She was joking.</p>
+
 Reading:
-A counterfeit looks like the real thing and isn't. These two are the most common. The first states a view forcefully. The second states it more than once. In both cases, look for a premise and you will find none.
+A counterfeit looks like the real thing and isn't. These three are the most common. The first states a view forcefully. The second states it more than once. The third says that everybody already agrees. Jane Austen opens her novel with it as a joke: the only people who "universally acknowledge" this truth are mothers with unmarried daughters. In all three cases, look for a premise and you will find none.
 
 Note: This is Ana from the opener. Ask: what would she have to add to turn it into an argument? Any reason at all.
 

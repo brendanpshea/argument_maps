@@ -319,8 +319,8 @@ Note: Run the changed version aloud. The Mia pair two slides on does the same th
 
 ## Explanations come in kinds
 
-- **Cause:** "The bridge collapsed because a cable snapped."
-- **Purpose:** "She's saving money because she wants to study abroad."
+- **Cause:** "The growth of the power of Athens, and the alarm which this inspired in Lacedaemon, made war inevitable." (Thucydides, on the war Socrates fought in)
+- **Purpose:** Asked in 1923 why he wanted to climb Everest, George Mallory said: "Because it's there."
 - **Function:** "Hearts beat to move blood around the body."
 - **Rule:** "You were fined because parking here is forbidden."
 
@@ -329,7 +329,7 @@ All of them answer "why?" about something already accepted.
 Q: Give a *purpose* explanation and a *cause* explanation of the same fact: you are in this class.
 
 Reading:
-Not every explanation names a physical cause. We also explain what people do by what they want, explain parts of living things by what they are for, and explain outcomes by rules. What the kinds have in common is the starting point: a fact that isn't in dispute.
+Not every explanation names a physical cause. Thucydides, an Athenian general turned historian, explains a war by what brought it about (Lacedaemon is Sparta). The mountaineer George Mallory explains a plan by what he wanted. We also explain what people do by what they want, explain parts of living things by what they are for, and explain outcomes by rules. What the kinds have in common is the starting point: a fact that isn't in dispute.
 
 Note: Purpose: "to get the credit". Cause: "the registrar put me here", "my alarm went off". The contrast gets a laugh and makes the point.
 
@@ -370,9 +370,9 @@ Note: Explanation; argument; argument. The Mia pair is useful because it is the 
 
 <!-- .slide: class="compact" -->
 
-> The growth of the power of Athens, and the alarm which this inspired in Lacedaemon, made war inevitable.
+> I've missed more than 9,000 shots in my career. I've lost almost 300 games. Twenty-six times I've been trusted to take the game-winning shot and missed. I've failed over and over and over again in my life. And that is why I succeed.
 
-<p class="credit">Thucydides, <em>History of the Peloponnesian War</em> 1.23, translated by Richard Crawley (1874)</p>
+<p class="credit">Michael Jordan, in a Nike television advertisement (1997)</p>
 
 > We choose to go to the Moon in this decade and do the other things, not because they are easy, but because they are hard.
 
@@ -385,9 +385,9 @@ Note: Explanation; argument; argument. The Mia pair is useful because it is the 
 Q: Argument or explanation? For each explanation, say what kind: cause, purpose, function or rule.
 
 Reading:
-Three real sentences. Thucydides, an Athenian general writing about a war he fought in, takes the war as a known fact and says what caused it: a cause explanation. (Lacedaemon is Sparta.) Kennedy takes the decision to go to the Moon as known and gives the reason behind the choice: a purpose explanation. Holmes is doing something different. He does not know where the stranger has been; he works it out from the man's dark face. That is an argument. Turn it round and you get an explanation: "His face is dark because he has just come from the tropics."
+Three real passages. Michael Jordan takes his success as a known fact, which in 1997 it certainly was, and says what produced it: a cause explanation, and a surprising one. Kennedy takes the decision to go to the Moon as known and gives the reason behind the choice: a purpose explanation. Holmes is doing something different. He does not know where the stranger has been; he works it out from the man's dark face. That is an argument. Turn it round and you get an explanation: "His face is dark because he has just come from the tropics."
 
-Note: Explanation (cause); explanation (purpose); argument. The Holmes reversal is the wet-street opener again. Check the quotations before class. The war Thucydides explains began in 431 BCE; Socrates fought in it.
+Note: Explanation (cause); explanation (purpose); argument. The Holmes reversal is the wet-street opener again. Check the quotations before class. Ask whether Jordan's explanation is the right one: plenty of players miss 9,000 shots and never succeed. That is the "rivals" question, coming up.
 
 ---
 
@@ -487,20 +487,26 @@ Note: Keep it brief; this is a signpost to unit 10.
 
 ## Your turn: a current case
 
-> Surveys in several countries show that reports of anxiety and depression among teenagers rose sharply after about 2012. One prominent explanation is that this is when most teenagers got smartphones with social media, which replaced time with friends and cut into sleep.
+<!-- .slide: class="compact" -->
+
+Surveys in several countries show that reports of anxiety and depression among teenagers rose sharply after about 2012. In 2024 the psychologist Jonathan Haidt offered an explanation: once teenagers had smartphones,
+
+> childhood was rewired into a form that was more sedentary, solitary, virtual, and incompatible with healthy human development.
+
+<p class="credit">Jonathan Haidt, <em>The Anxious Generation</em> (2024)</p>
 
 Q: What is the fact being explained? What is the explanation? Is anyone arguing here, or only explaining?
 
 Reading:
-Here is a live debate with the same shape as the Vienna case. Separate the two parts of the passage. One part is the fact that most researchers accept. The other part is an account of why it happened, and that account is disputed.
+Here is a live debate with the same shape as the Vienna case. Separate the two parts. One part is the fact that most researchers accept: reported anxiety and depression among teenagers rose. The other part is Haidt's account of why it happened: phones changed what childhood is like, with more sitting, more time alone and more time on screens. That account is disputed, as the next slide shows.
 
-Note: Three minutes individually, then pairs. Fact: reported anxiety and depression rose after about 2012. Explanation: smartphones and social media, by way of less time with friends and less sleep. Check current research before class; this literature moves quickly.
+Note: Three minutes individually, then pairs. Fact: reported anxiety and depression rose after about 2012. Explanation: the "phone-based childhood". Check current research before class; this literature moves quickly. Check the quotation against the book.
 
 ---
 
 ## Rivals
 
-Other explanations that researchers have put forward:
+Reviewing Haidt's book in the journal *Nature*, the psychologist Candice Odgers wrote that its central claim "is not supported by science". Other explanations that researchers have put forward:
 
 - Teenagers became more willing to **report** distress; the surveys changed, not the feelings.
 - School and exam **pressure** increased.
@@ -509,9 +515,9 @@ Other explanations that researchers have put forward:
 Q: Choose one rival. If it were the right explanation and the smartphone one were wrong, what would you expect to find?
 
 Reading:
-Do what Semmelweis did. Take one explanation at a time and ask what you would expect to see if it were the real reason. If the rise were only a matter of being more willing to talk about feelings, for example, would you expect hospital admissions to rise as well? You don't need to settle the question. Practise asking it.
+Experts disagree here, in public, about which explanation is right, just as the doctors of Vienna did. Do what Semmelweis did. Take one explanation at a time and ask what you would expect to see if it were the real reason. If the rise were only a matter of being more willing to talk about feelings, for example, would you expect hospital admissions to rise as well? You don't need to settle the question. Practise asking it.
 
-Note: No verdict from the front. The skill is generating the check, not knowing the literature. Good students notice that several explanations could each be partly right.
+Note: Odgers, Nature, 29 March 2024; check the wording before quoting. No verdict from the front. The skill is generating the check, not knowing the literature. Good students notice that several explanations could each be partly right.
 
 ---
 
