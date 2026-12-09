@@ -1,0 +1,134 @@
+/* A lecture as a chapter (chapter.html): one readable column, the course site's colours.
+   Nothing here depends on colour alone, text is at least 4.5:1 on its background, and the
+   page reflows to a phone and prints cleanly. */
+:root {
+  --ch-bg: #fbf6ec; --ch-surface: #fffdf8; --ch-panel: #f6efe0; --ch-line: #e4d8bf; --ch-ink: #1c2a48; --ch-text: #1f2328;
+  --ch-muted: #4f5a6e; --ch-terracotta: #a8462a; --ch-teal: #1d6b68; --ch-ochre: #d9a441; --ch-link: #1d5fa8;
+  --ch-serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, ui-serif, serif;
+  --ch-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--ch-bg); color: var(--ch-text); font: 1.0625rem/1.65 var(--ch-sans); -webkit-text-size-adjust: 100%; }
+.chapter { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 3rem; }
+.chapter a { color: var(--ch-link); text-underline-offset: 0.15em; }
+.chapter :focus-visible { outline: 3px solid var(--ch-link); outline-offset: 3px; border-radius: 3px; }
+.chapter main:focus { outline: none; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.ch-skip { position: absolute; left: -999px; top: 0; background: var(--ch-ink); color: #fff; padding: 0.6rem 1rem; z-index: 10; }
+.ch-skip:focus { left: 0; }
+
+/* ---- Header ---- */
+.ch-header { border-left: 10px solid var(--ch-ochre); padding: 0.25rem 0 0.25rem 1.25rem; margin-bottom: 2rem; }
+.ch-course { margin: 0 0 0.8rem; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+.chapter .ch-course a { color: var(--ch-terracotta); text-decoration: none; }
+.chapter .ch-course a:hover { text-decoration: underline; }
+.chapter h1 { margin: 0; font: 600 clamp(2rem, 1.4rem + 3vw, 2.9rem)/1.12 var(--ch-serif); color: var(--ch-ink); letter-spacing: -0.01em; text-wrap: balance; }
+.ch-lecture { display: block; margin-bottom: 0.4rem; font: 700 0.85rem var(--ch-sans); letter-spacing: 0.1em; text-transform: uppercase; color: var(--ch-teal); }
+.ch-subtitle p { margin: 0.5rem 0 0; font-size: 1.15rem; color: var(--ch-muted); }
+.ch-byline { margin: 1rem 0 0; font-weight: 600; color: var(--ch-ink); }
+.ch-links { margin: 0.3rem 0 0; font-size: 0.95rem; }
+
+/* ---- Contents ---- */
+.ch-toc { background: var(--ch-surface); border: 1px solid var(--ch-line); border-radius: 10px; padding: 1rem 1.25rem 1.1rem; margin-bottom: 2.5rem; }
+.chapter .ch-toc h2 { margin: 0 0 0.5rem; padding: 0; border: 0; font: 700 0.85rem var(--ch-sans); letter-spacing: 0.1em; text-transform: uppercase; color: var(--ch-muted); }
+.ch-toc ol { margin: 0; padding: 0; list-style: none; }
+.ch-toc > ol > li { margin: 0.5rem 0 0; font-weight: 600; }
+.ch-toc > ol > li > ol { margin: 0.15rem 0 0; padding-left: 1rem; border-left: 2px solid var(--ch-line); font-weight: 400; font-size: 0.95rem; }
+.ch-toc li li { margin: 0.1rem 0; }
+.chapter .ch-toc a { text-decoration: none; display: inline-block; padding: 0.1rem 0; }
+.chapter .ch-toc a:hover { text-decoration: underline; }
+
+/* ---- Sections ---- */
+.chapter h2 { margin: 3rem 0 0.5rem; padding-top: 1rem; border-top: 3px solid var(--ch-ink); font: 600 1.7rem/1.2 var(--ch-serif); color: var(--ch-ink); text-wrap: balance; }
+.chapter h3 { margin: 2.25rem 0 0.75rem; font: 600 1.3rem/1.25 var(--ch-serif); color: var(--ch-terracotta); text-wrap: balance; }
+.chapter p { margin: 0 0 0.9rem; }
+.chapter ul, .chapter ol { margin: 0 0 0.9rem; padding-left: 1.5rem; }
+.chapter li { margin: 0.2rem 0; }
+.chapter img { max-width: 100%; height: auto; }
+
+/* What the slide shows: a panel, so it reads as the exhibit the text is about. */
+.ch-shown { background: var(--ch-surface); border: 1px solid var(--ch-line); border-radius: 10px; padding: 1rem 1.1rem 0.4rem; margin: 0 0 1.1rem; overflow: hidden; }
+.ch-shown > :last-child { margin-bottom: 0.7rem; }
+.ch-reading { font: 1.09rem/1.7 var(--ch-serif); }
+.ch-reading > :last-child { margin-bottom: 0; }
+.chapter blockquote { margin: 0 0 0.9rem; padding: 0.5rem 1rem; border-left: 6px solid #8a8f98; background: #fbf9f4; border-radius: 6px; }
+.chapter blockquote p:last-child { margin-bottom: 0; }
+.chapter .credit, .chapter img + em { display: block; font-size: 0.85rem; color: var(--ch-muted); margin-top: -0.4rem; }
+.chapter img.sticker { float: right; width: 6.5rem; max-height: 7.5rem; object-fit: contain; margin: 0 0 0.5rem 1rem; }
+.ch-part { clear: both; }
+
+/* A question for the reader, and the answers behind it. */
+.chapter p.question { background: #eef4fb; border-left: 6px solid var(--ch-link); border-radius: 6px; padding: 0.6rem 0.9rem; }
+.chapter p.question strong:first-child { color: #17498a; margin-right: 0.2em; }
+.chapter details { margin: 0 0 1rem; }
+.chapter summary { cursor: pointer; font: 600 0.95rem var(--ch-sans); color: var(--ch-link); padding: 0.45rem 0; min-height: 1.5rem; }
+.ch-answers { border: 1px dashed #8a8f98; border-radius: 8px; padding: 0.2rem 1rem; }
+.ch-answers[open] { padding-bottom: 0.9rem; }
+
+/* ---- Tables ---- */
+.ch-table { overflow-x: auto; margin: 0 0 0.9rem; }
+.chapter table { border-collapse: collapse; width: 100%; font-size: 0.97rem; }
+.chapter th, .chapter td { text-align: left; vertical-align: top; padding: 0.45rem 0.7rem; border-bottom: 1px solid var(--ch-line); }
+.chapter thead th { border-bottom: 2px solid var(--ch-ink); font-weight: 700; color: var(--ch-ink); }
+
+/* ---- Diagrams ---- */
+.chapter figure.argmap { margin: 0.4rem 0 0.9rem; }
+.chapter figure.argmap svg { display: block; margin: 0 auto; max-width: 100%; height: auto; }
+.ch-describe summary { font-weight: 400; font-size: 0.9rem; }
+.ch-describe p { font-size: 0.95rem; color: var(--ch-muted); margin: 0 0 0.3rem; }
+.chapter .argmap-error { color: #a32020; border: 2px solid #a32020; border-radius: 8px; padding: 0.5rem 1rem; }
+
+/* On a phone a wide map keeps a readable size and scrolls sideways inside its own box. */
+@media (max-width: 40rem) {
+  .chapter figure.argmap { overflow-x: auto; }
+  .chapter figure.argmap svg { max-width: none; width: max(100%, calc(var(--w) * 0.85px)); margin: 0; }
+}
+
+/* ---- Standard form ---- */
+.chapter .standard-form { width: fit-content; max-width: 100%; box-sizing: border-box; margin: 0 0 0.9rem; padding: 0.5rem 1.2rem 0.5rem 0.6rem; background: #fbf9f4; border-left: 6px solid #b7791f; border-radius: 6px; font-family: var(--ch-sans); font-size: 1rem; }
+.chapter .standard-form ol { margin: 0 0 0 1.4rem; padding: 0; }
+.chapter .standard-form li.standard-so { border-top: 2px solid #3d434b; margin-top: 0.35rem; padding-top: 0.3rem; }
+.chapter .standard-form li.standard-so:not(.standard-conclusion) { border-bottom: 1px dashed #8a8f98; margin-bottom: 0.35rem; padding-bottom: 0.3rem; }
+.chapter .standard-form li.standard-conclusion { font-weight: 700; }
+.chapter .standard-form li.standard-unstated { color: #4a3a75; }
+.chapter .standard-tag { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; vertical-align: 0.1em; margin-right: 0.4em; color: #5b4290; border: 1.5px dashed #5b4290; border-radius: 4px; padding: 0 0.3em; }
+.chapter .standard-from { font-size: 0.85rem; font-weight: 400; color: #5a5f67; margin-left: 0.5em; white-space: nowrap; }
+.chapter .standard-pair { display: flex; flex-wrap: wrap; gap: 0.9rem; align-items: stretch; }
+.chapter .standard-pair .standard-form { flex: 1 1 15rem; }
+
+/* ---- Marked passages: every mark is on. Tag text, underline style and weight differ, not only colour. ---- */
+.chapter .passage { margin: 0 0 0.9rem; padding: 0.5rem 1rem; line-height: 1.85; background: #fbf9f4; border-left: 6px solid #8a8f98; border-radius: 6px; font-family: var(--ch-sans); }
+.chapter .passage p { margin: 0.3rem 0; }
+.chapter .passage .mark { border-radius: 4px; }
+.chapter .passage .mark-tag { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; vertical-align: 0.15em; margin-right: 0.3em; white-space: nowrap; }
+.chapter .passage .mark-c { font-weight: 700; background: #fdf0d0; text-decoration: underline solid #b7791f 3px; text-underline-offset: 0.2em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.chapter .passage .mark-c > .mark-tag { color: #7a4d00; }
+.chapter .passage .mark-p { background: #e8f3e8; text-decoration: underline dashed #2f7d32 3px; text-underline-offset: 0.2em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.chapter .passage .mark-p > .mark-tag { color: #1e5c22; }
+.chapter .passage .mark-i { border: 2px solid #3d434b; border-radius: 0.6em; padding: 0 0.4em; margin: 0 0.1em; font-style: italic; }
+.chapter .passage .mark-ic { font-weight: 600; background: #dff1f1; text-decoration: underline double #0f6b6b 3px; text-underline-offset: 0.2em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.chapter .passage .mark-ic > .mark-tag { color: #0b5252; }
+.chapter .passage .mark-x { color: #5a5f67; font-style: italic; }
+.chapter .passage .mark-x > .mark-tag { font-style: normal; }
+
+/* ---- References, footer ---- */
+.chapter .references p { padding-left: 2em; text-indent: -2em; font-size: 0.95rem; margin: 0 0 0.5rem; overflow-wrap: anywhere; }
+cite.ref { font-style: normal; }
+/* In running text a citation reads (Author Year). */
+.ch-reading :not(.credit) > cite.ref::before { content: '('; }
+.ch-reading :not(.credit) > cite.ref::after { content: ')'; }
+.ch-footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--ch-line); font-size: 0.9rem; color: var(--ch-muted); }
+
+/* ---- Paper and PDF: white page, answers and descriptions open, nothing split awkwardly ---- */
+@page { size: Letter; margin: 0.75in; }
+@media print {
+  body { background: #fff; font-size: 10.5pt; }
+  .chapter { max-width: none; padding: 0; }
+  .ch-skip, .ch-links { display: none; }
+  .ch-shown, .ch-toc { background: #fff; }
+  .chapter h2 { break-after: avoid; }
+  .chapter h3 { break-after: avoid; }
+  .ch-shown, .chapter figure, .chapter table, .chapter .passage, .chapter .standard-form, .chapter p.question { break-inside: avoid; }
+  .chapter a { color: inherit; text-decoration: none; }
+}

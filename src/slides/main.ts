@@ -53,8 +53,8 @@ if (!deck) {
           <h4 class="cs-part-title">${escapeHtml(title)}</h4>
           <p class="cs-actions">
             <a class="cs-button" href="${links.slides}">Present<span class="visually-hidden"> ${name}</span></a>
-            <a class="cs-link" href="${links.handout.replace('&', '&amp;')}">Handout<span class="visually-hidden"> for ${name}</span></a>
-            <a class="cs-link" href="${links.pdf}">PDF<span class="visually-hidden"> handout for ${name}</span></a>
+            <a class="cs-link" href="${links.chapter}">Chapter<span class="visually-hidden"> for ${name}</span></a>
+            <a class="cs-link" href="${links.pdf}">PDF<span class="visually-hidden"> of the chapter for ${name}</span></a>
           </p>
         </div>`;
     };
@@ -74,7 +74,7 @@ if (!deck) {
           <div class="cs-masthead-text">
             <p class="cs-back"><a href="./">← ${escapeHtml(course.title)}</a></p>
             <h1 id="page-title">Slide decks</h1>
-            <p class="cs-lede">The lecture slides, unit by unit. Each deck has a printable handout with the students' reading under every slide.</p>
+            <p class="cs-lede">The lecture slides, unit by unit. Each lecture is also a chapter: one accessible page with everything on the slides and the students' reading.</p>
           </div>
         </header>
         <main class="cs-main">
@@ -104,7 +104,7 @@ if (!deck) {
           ${group('other-decks', 'Other decks', decks.filter((d) => !listed.has(d.id)).map((d) => d.id))}
           <div class="cs-hint">
             <p>Press <kbd>S</kbd> during a presentation for speaker notes, <kbd>F</kbd> for full screen, and <kbd>Esc</kbd> for an overview.</p>
-            <p>The handout is one slide per page with the students' reading under it (the PDF is built when the site is deployed).
+            <p>The chapter is one page with everything the slides show and the students' reading; its PDF is built when the site is deployed.
             To save the slides themselves as PDF, add <code>&amp;print-pdf</code> to the address and print.</p>
           </div>
         </main>

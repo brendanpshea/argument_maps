@@ -1,5 +1,5 @@
 /**
- * Saves each deck's handout (slides.html?deck=<id>&handout) as dist/handouts/<id>.pdf,
+ * Saves each lecture's chapter (chapter.html?deck=<id>&print) as dist/handouts/<id>.pdf,
  * US Letter, using headless Chromium via Playwright. Run after `vite build`:
  *
  *   npx tsx scripts/build-handouts.ts
@@ -63,9 +63,9 @@ try {
     try {
       const errors: string[] = [];
       page.on('pageerror', (e: Error) => errors.push(e.message));
-      await page.goto(`http://127.0.0.1:${port}/slides.html?deck=${encodeURIComponent(id)}&handout`);
-      // main.ts sets this once the slides are laid out and web fonts have loaded.
-      await page.waitForFunction('window.handoutReady === true', undefined, { timeout: 30000 });
+      await page.goto(`http://127.0.0.1:${port}/chapter.html?deck=${encodeURIComponent(id)}&print`);
+      // src/chapter/main.ts sets this once the chapter is built and web fonts have loaded.
+      await page.waitForFunction('window.chapterReady === true', undefined, { timeout: 30000 });
       if (errors.length) throw new Error(errors.join('; '));
       const file = join(outDir, `${id}.pdf`);
       await page.pdf({ path: file, format: 'Letter', printBackground: true, preferCSSPageSize: true });

@@ -90,11 +90,11 @@ function BuiltUnit({ unit, findLesson, store }: { unit: Unit; findLesson: (id: s
                   <a className="cs-button" href={links.slides}>
                     Slides<span className="visually-hidden"> for {label}</span>
                   </a>
-                  <a className="cs-link" href={links.handout}>
-                    Handout<span className="visually-hidden"> for {label}</span>
+                  <a className="cs-link" href={links.chapter}>
+                    Chapter<span className="visually-hidden"> for {label}</span>
                   </a>
                   <a className="cs-link" href={links.pdf}>
-                    PDF<span className="visually-hidden"> handout for {label}</span>
+                    PDF<span className="visually-hidden"> of the chapter for {label}</span>
                   </a>
                 </p>
               ) : (
@@ -223,11 +223,11 @@ export function SamplesPage({ findLesson, store }: PageProps) {
                       <a className="cs-button" href={links.slides}>
                         Slides<span className="visually-hidden"> for {title}</span>
                       </a>
-                      <a className="cs-link" href={links.handout}>
-                        Handout<span className="visually-hidden"> for {title}</span>
+                      <a className="cs-link" href={links.chapter}>
+                        Chapter<span className="visually-hidden"> for {title}</span>
                       </a>
                       <a className="cs-link" href={links.pdf}>
-                        PDF<span className="visually-hidden"> handout for {title}</span>
+                        PDF<span className="visually-hidden"> of the chapter for {title}</span>
                       </a>
                     </p>
                   </li>

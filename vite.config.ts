@@ -32,8 +32,8 @@ export default defineConfig({
       }
     : {
         chunkSizeWarningLimit: 1000,
-        // Two pages: the practice app and the slide decks.
-        rollupOptions: { input: { main: 'index.html', slides: 'slides.html' } },
+        // Three pages: the practice app, the slide decks, and a lecture as a chapter.
+        rollupOptions: { input: { main: 'index.html', slides: 'slides.html', chapter: 'chapter.html' } },
       },
   test: {
     environment: 'node',

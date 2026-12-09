@@ -359,3 +359,25 @@ heading as a subtitle, the author and licence below, and up to three of the deck
 sticker pictures on the right. The course name, author and licence come from
 `course/course.yaml` (`title`, `author`, `license`, `licenseUrl`); the site's masthead
 and footer show the same.
+
+## The chapter page
+
+Every deck is also a chapter: `chapter.html?deck=<id>`, linked as "Chapter" on the course
+site. It is one plain HTML page (no reveal.js) that reads top to bottom:
+
+- everything each slide shows, with every click already made, in a panel;
+- the slide's `Reading:` as the main text under it (teacher `Note:`s are left out);
+- slides grouped into sections by their outcome tags: an Introduction, one section per
+  outcome (titled with the outcome), "Putting it together", Review, References;
+- a contents list, a skip link, real heading levels, tables with column headers, and a
+  "This diagram in words" description under every map and flow chart;
+- on a `Try it` or `Check yourself` slide the reading holds the answers, so it stays shut
+  behind "Show the answers and discussion" until the reader opens it (on paper it is open);
+- on a phone a wide map scrolls sideways in its own box.
+
+The PDF linked beside it is this page printed (`npm run handouts`, run when the site is
+deployed). The older one-slide-per-page handout still exists at `slides.html?deck=<id>&handout`
+but is no longer linked.
+
+Because the reading becomes the chapter's text, write it to stand on its own: say "the
+passage above" or name the example, and do not rely on the reader having sat in the lecture.

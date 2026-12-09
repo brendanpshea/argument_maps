@@ -10,6 +10,8 @@ export const deckTitle = (id: string): string => data.deckTitles[id] ?? id;
 /** The pages for a deck, relative to either page of the site (index.html and slides.html sit side by side). */
 export const deckLinks = (id: string) => ({
   slides: `slides.html?deck=${encodeURIComponent(id)}`,
+  /** The lecture as a chapter: one accessible page with everything on the slides and the reading. */
+  chapter: `chapter.html?deck=${encodeURIComponent(id)}`,
   handout: `slides.html?deck=${encodeURIComponent(id)}&handout`,
   pdf: `handouts/${encodeURIComponent(id)}.pdf`,
 });
