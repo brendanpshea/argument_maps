@@ -119,40 +119,51 @@ describe('parts: the u01 activity', () => {
   const l = u01();
   const taskList = (i: number) => l.steps.slice(l.parts[i].start, l.parts[i].end).map((s) => s.task);
 
-  it('has four parts with their own settings', () => {
+  it('has ten parts with their own settings', () => {
     expect(l.parts.map((p) => [p.title, p.kind, p.claimMode, p.rewording])).toEqual([
+      ['Key terms', 'argument', 'marked', 'free'],
       ['Warm-up', 'argument', 'marked', 'free'],
-      ['A four-day school week', 'argument', 'marked', 'none'],
-      ['Why onions make you cry', 'explanation', 'marked', 'none'],
-      ['On your own', 'argument', 'highlight', 'none'],
+      ['Your first map, step by step', 'argument', 'marked', 'none'],
+      ['Map 1: A fountain for the park', 'argument', 'marked', 'none'],
+      ['Map 2: Should museums charge?', 'argument', 'marked', 'none'],
+      ["Map 3: A tax on what's left", 'argument', 'marked', 'none'],
+      ['Map 4: Dogs on the beach', 'argument', 'tap', 'none'],
+      ['Explanation 1: The Thursday queue', 'explanation', 'marked', 'none'],
+      ['Explanation 2: A late flight', 'explanation', 'tap', 'none'],
+      ['On your own: A charge to drive into town', 'argument', 'tap', 'none'],
     ]);
     expect(taskList(0)).toEqual(['quiz', 'quiz']);
-    expect(taskList(1)).toEqual(['conclusion', 'structure', 'quiz']);
-    expect(taskList(2)).toEqual(['conclusion', 'structure']);
-    expect(taskList(3)).toEqual(['conclusion', 'structure', 'quiz']);
+    expect(taskList(1)).toEqual(['quiz']);
+    expect(taskList(2)).toEqual(['structure', 'quiz']);
+    expect(taskList(3)).toEqual(['conclusion', 'structure']);
+    expect(taskList(4)).toEqual(['conclusion', 'structure', 'quiz']);
+    expect(taskList(7)).toEqual(['conclusion', 'structure']);
+    expect(taskList(8)).toEqual(['conclusion', 'structure', 'quiz']);
+    expect(taskList(9)).toEqual(['conclusion', 'structure', 'quiz']);
   });
 
   it('numbers claims from 1 in each part and keeps answers within parts', () => {
-    expect(l.claims.w1.number).toBe(1);
-    expect(l.claims.n1.number).toBe(1);
-    expect(l.claims.a1.number).toBe(1);
-    expect(l.steps[3].answers[0].conclusion).toBe('w2');
-    expect(l.steps[6].answers[0].conclusion).toBe('n2');
-    expect(l.steps[8].answers[0].conclusion).toBe('a2');
+    expect(l.claims.k1.number).toBe(1);
+    expect(l.claims.f1.number).toBe(1);
+    expect(l.claims.q1.number).toBe(1);
+    expect(l.steps[3].answers[0].conclusion).toBe('kc');
+    expect(l.steps[6].answers[0].conclusion).toBe('fc');
+    expect(l.steps[15].answers[0].conclusion).toBe('q2');
+    expect(l.steps[20].answers[0].conclusion).toBe('g1');
   });
 
   it('words feedback after the kind of the step\'s part', () => {
-    const explanation = gradeStep(l, 5, emptyMap()).items.map((i) => i.message).join(' ');
-    const argument = gradeStep(l, 2, emptyMap()).items.map((i) => i.message).join(' ');
+    const explanation = gradeStep(l, 14, emptyMap()).items.map((i) => i.message).join(' ');
+    const argument = gradeStep(l, 5, emptyMap()).items.map((i) => i.message).join(' ');
     expect(explanation).toMatch(/explanandum/);
     expect(argument).toMatch(/main conclusion/);
     expect(argument).not.toMatch(/explanandum/);
   });
 
   it('draws diagrams from any part, defaulting to the last map step', () => {
-    expect(diagramFromLesson(l).diagram?.conclusion).toBe('a2');
-    expect(diagramFromLesson(l, 7).diagram).toMatchObject({ kind: 'explanation', conclusion: 'n2' });
-    expect(diagramFromLesson(l, 4).diagram).toMatchObject({ kind: 'argument', conclusion: 'w2' });
+    expect(diagramFromLesson(l).diagram?.conclusion).toBe('g1');
+    expect(diagramFromLesson(l, 16).diagram).toMatchObject({ kind: 'explanation', conclusion: 'q2' });
+    expect(diagramFromLesson(l, 7).diagram).toMatchObject({ kind: 'argument', conclusion: 'fc' });
   });
 });
 
@@ -170,7 +181,7 @@ describe('parts: saved progress', () => {
   };
 
   it('round-trips a lesson in the middle of a part, across part boundaries', () => {
-    for (const last of [2, 4, 5, 7]) {
+    for (const last of [4, 6, 9, 15]) {
       const p = progressAt(last);
       const back = decodeProgress(l, encodeProgress(l, p))!;
       expect(back.maps.map((m) => m.nodes.map((n) => n.text))).toEqual(p.maps.map((m) => m.nodes.map((n) => n.text)));
@@ -179,23 +190,24 @@ describe('parts: saved progress', () => {
   });
 
   it('does not copy a map across a part boundary when the previous map is identical', () => {
-    // An empty map at the start of part 2 after an empty quiz map at the end of part 1 is the "same as before" shortcut:
+    // An empty quiz map at the start of part 2 after an empty quiz map at the end of part 1 is the "same as before" shortcut:
     // the decoded maps must still be right either way.
-    const p = progressAt(3, 3);
+    const p = progressAt(4, 4);
     const back = decodeProgress(l, encodeProgress(l, p))!;
-    expect(back.maps[0].nodes).toEqual([]);
     expect(back.maps[1].nodes).toEqual([]);
-    expect(back.maps[2].nodes.length).toBeGreaterThan(0);
+    expect(back.maps[2].nodes).toEqual([]);
     expect(back.maps[3].nodes.length).toBeGreaterThan(0);
+    expect(back.maps[4].nodes.length).toBeGreaterThan(0);
   });
 
-  it('with a full 10-step lesson stays well under the suspend target', () => {
-    const data = encodeProgress(l, { ...progressAt(9), stepIndex: 9, completed: true });
+  it('with the full 22-step lesson stays well under the suspend target', () => {
+    const data = encodeProgress(l, { ...progressAt(21), stepIndex: 21, completed: true });
     expect(data.length).toBeLessThan(SUSPEND_TARGET / 2);
   });
 
   it('degrades to the current map only, restoring it for the current part and leaving earlier parts empty', () => {
-    const base = progressAt(8, 8);
+    const k = 20; // a map step in the middle of the last part
+    const base = progressAt(k, k);
     const bloat = (n: number): LessonProgress => ({
       ...base,
       maps: base.maps.map((m, i) => ({ ...m, nodes: m.nodes.map((node) => ({ ...node, text: node.text + ` ${'word '.repeat(n)}${i}` })) })),
@@ -203,9 +215,9 @@ describe('parts: saved progress', () => {
     const data = encodeProgress(l, bloat(60));
     expect(JSON.parse(data)[1] & 2).toBe(2); // current map only
     const back = decodeProgress(l, data)!;
-    const part = partOf(l, 8);
-    expect(back.maps).toHaveLength(9);
+    const part = partOf(l, k);
+    expect(back.maps).toHaveLength(k + 1);
     for (let i = 0; i < part.start; i++) expect(back.maps[i].nodes).toEqual([]);
-    for (let i = part.start; i <= 8; i++) expect(back.maps[i].nodes.map((n) => n.text)).toEqual(bloat(60).maps[8].nodes.map((n) => n.text));
+    for (let i = part.start; i <= k; i++) expect(back.maps[i].nodes.map((n) => n.text)).toEqual(bloat(60).maps[k].nodes.map((n) => n.text));
   });
 });

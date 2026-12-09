@@ -154,10 +154,30 @@ parts:
     expect([...referencedImages(parsed)].sort()).toEqual(['a.png', 'b.png', 'c.png', 'd.png', 'e.png']);
   });
 
-  it('is used by u01 part 3', () => {
-    const l = compileLesson(readFileSync(join(lessonsDir, 'u01-arguments-and-explanations.yaml'), 'utf8'), 'u01', { images: lessonImageFiles });
-    expect(l.parts[2].image).toEqual({ src: 'onion.png', alt: 'A cut onion with a teardrop beside it', size: 'small' });
-    expect(l.steps[5].image?.src).toBe('onion.png');
+  it('compiles a real picture as a part picture, inherited by that part\'s steps only', () => {
+    // No lesson shows onion.png since Activity 1 was rewritten; compile it in a small lesson with the real file list.
+    const l = compileLesson(
+      `id: pictured
+title: Pictured
+parts:
+  - steps:
+      - task: quiz
+        instructions: q
+        questions: [{ prompt: p, options: [{ text: a, correct: true }, { text: b }] }]
+  - image: { src: onion.png, alt: A cut onion with a teardrop beside it }
+    kind: explanation
+    steps:
+      - task: conclusion
+        instructions: c
+        passage: "{{n2|Your eyes water}} because {{n3|the onion gives off a gas}}."
+      - instructions: s
+        answer: { explanandum: n2, relations: [{ type: explains, from: [n3], to: n2 }] }
+`,
+      'pictured',
+      { images: lessonImageFiles },
+    );
+    expect(l.parts[1].image).toEqual({ src: 'onion.png', alt: 'A cut onion with a teardrop beside it', size: 'small' });
+    expect(l.steps[2].image?.src).toBe('onion.png');
     expect(l.steps[0].image).toBeUndefined();
   });
 });

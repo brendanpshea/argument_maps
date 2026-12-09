@@ -89,11 +89,11 @@ describe('generous grading', () => {
 
   it('keeps a typical activity at or above about 80% for a student who finishes without revealing', () => {
     const floors = Object.fromEntries(['u01-arguments-and-explanations.yaml', 'u02-structure.yaml'].map((f) => [f, scoreFloor(load(f))]));
-    expect(floors['u01-arguments-and-explanations.yaml']).toBe(84);
-    // u01: 6 mapping steps at 1 and 4 quiz steps at 0.6; u02: 12 mapping steps at 1 and 10 quiz steps at 0.6.
+    expect(floors['u01-arguments-and-explanations.yaml']).toBe(87);
+    // u01: 15 mapping steps at 1 and 7 quiz steps at 0.6; u02: 12 mapping steps at 1 and 10 quiz steps at 0.6.
     expect(floors['u02-structure.yaml']).toBe(82);
     // Revealing every mapping step as well: the lowest a finishing student can go.
-    expect(scoreFloor(load('u01-arguments-and-explanations.yaml'), 1000, true)).toBe(54);
+    expect(scoreFloor(load('u01-arguments-and-explanations.yaml'), 1000, true)).toBe(53);
     expect(scoreFloor(load('u02-structure.yaml'), 1000, true)).toBe(55);
     for (const f of lessonFiles) expect(scoreFloor(load(f)), f).toBeGreaterThanOrEqual(80);
   });

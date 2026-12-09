@@ -125,7 +125,7 @@ describe('quiz steps in a lesson', () => {
 
   it('diagrams skip quiz steps', () => {
     const lesson = sample();
-    expect(diagramFromLesson(lesson).diagram?.conclusion).toBe('a2');
+    expect(diagramFromLesson(lesson).diagram?.conclusion).toBe('g1');
     expect(diagramFromLesson(lesson, 1).error).toMatch(/quiz step/);
     expect(diagramFromLesson(compileLesson(quizLesson(quizStep(oneQ)))).error).toMatch(/no mapping step/);
   });
@@ -473,10 +473,13 @@ describe('quiz suspend_data', () => {
 describe('sample lesson (u01)', () => {
   it('has quiz steps with a classify block and a select-all question, and a poll at the end', () => {
     const lesson = sample();
-    expect(lesson.steps.map((s) => s.task)).toEqual(['quiz', 'quiz', 'conclusion', 'structure', 'quiz', 'conclusion', 'structure', 'conclusion', 'structure', 'quiz']);
-    expect(lesson.steps[0].questions.filter((x) => x.group !== undefined)).toHaveLength(7);
-    expect(lesson.steps[1].questions.filter((x) => x.select === 'all')).toHaveLength(1);
-    expect(lesson.steps[9].questions.filter((x) => x.poll)).toHaveLength(1);
+    expect(lesson.steps.map((s) => s.task)).toEqual([
+      'quiz', 'quiz', 'quiz', 'structure', 'quiz', 'conclusion', 'structure', 'conclusion', 'structure', 'quiz', 'conclusion',
+      'structure', 'conclusion', 'structure', 'conclusion', 'structure', 'conclusion', 'structure', 'quiz', 'conclusion', 'structure', 'quiz',
+    ]);
+    expect(lesson.steps[2].questions.filter((x) => x.group !== undefined)).toHaveLength(8);
+    expect(lesson.steps[1].questions.filter((x) => x.select === 'all')).toHaveLength(3);
+    expect(lesson.steps[21].questions.filter((x) => x.poll)).toHaveLength(1);
   });
 
   it('every quiz step is passed by picking the correct options', () => {

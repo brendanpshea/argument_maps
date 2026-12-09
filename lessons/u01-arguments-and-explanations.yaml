@@ -1,191 +1,662 @@
 id: u01-arguments-and-explanations
 title: "Activity 1: Arguments and explanations"
 description: >-
-  Sort passages into arguments, explanations and neither; then map two
-  arguments and an explanation. Goes with lectures 1A and 1B. About 30 minutes.
+  Match the key terms; sort passages into arguments, explanations and neither;
+  build your first map with a guide; then map four arguments and two
+  explanations on your own, finishing with a letter about a current issue.
+  Goes with lectures 1A and 1B. About 1½ hours.
+
+# Sources of the passages (see course/pool/u01.yaml):
+#   Warm-up: u01-12-angry-men-i-could-kill-you and u01-harry-potter-love-mark
+#     (real quotations, checked: page); u01-cw-self-checkout-louder (course-written,
+#     last sentence cut); the other five items are written for this activity.
+#   Tutorial (the parcel) and Map 1 (the fountain): written for this activity.
+#   Map 2: u01-cw-museum-free-entry. Map 3: u01-cw-inheritance-tax-twice.
+#   Map 4: u01-cw-dogs-beach-winter. Explanation 1: u01-cw-food-bank-queues.
+#   Explanation 2: u01-cw-flight-delay-email. On your own:
+#   u01-cw-congestion-charge-trades. Last questions: u01-cw-return-to-office.
+#   The course-written pool passages are adapted so that each map adds one
+#   difficulty at a time and has no chains or summing-up sentences (PLAN:
+#   "Teach it before you use it"): a stated conclusion with "because" (Map 2),
+#   three flat reasons (Maps 3 and on your own), a purpose-plus-fact pair in
+#   place of the pool's chain (Map 4), and "the reason is" / "that is why" in
+#   the explanations. Ladder: tutorial (conclusion last, "so", one separate
+#   reason and one linked pair) -> Map 1 adds a background sentence -> Map 2
+#   conclusion before its reasons -> Map 3 no indicator words -> Map 4 tap
+#   mode -> explanations -> on your own (all of these, no tips).
+#   Names follow the lectures' sources: Austen, Conan Doyle, Dickens.
 
 parts:
-  # ------------------------------------------------------------------
+  # ==================================================================
+  # 1. Vocabulary
+  # ==================================================================
+  - title: Key terms
+    steps:
+      - task: quiz
+        title: Match the key terms
+        instructions: >-
+          These are the words lectures 1A and 1B use. Choose a meaning for each
+          term. Some meanings are not used. If you are unsure, look at the
+          "Review: key terms" slide at the end of each lecture.
+        questions:
+          - match:
+              prompt: "Lecture 1A: arguments. Match each term to its meaning."
+              pairs:
+                - term: Claim
+                  meaning: A sentence that is true or false.
+                  hint: Can a question or an order be one of these?
+                - term: Argument
+                  meaning: One or more premises offered as reasons for a conclusion.
+                  hint: Which meaning has more than one part, with reasons in it?
+                - term: Premise
+                  meaning: A reason given for the conclusion.
+                  hint: Is it the thing being supported, or the thing doing the supporting?
+                - term: Conclusion
+                  meaning: The claim you are being asked to accept.
+                  hint: Is it the thing being supported, or the thing doing the supporting?
+                - term: Indicator word
+                  meaning: A word that often marks a premise or a conclusion.
+                  hint: Think of "because", "since", "so" and "therefore". What do they have in common?
+                - term: Standard form
+                  meaning: An argument written as numbered premises, a line, and the conclusion.
+                  hint: This one is a way of setting an argument out on the page.
+                - term: Principle of charity
+                  meaning: >-
+                    Choosing the reading of an argument that makes it as strong and
+                    sensible as the text allows, in words the author would accept.
+                  hint: In this course, "charity" is not about being kind. What is it about?
+                - term: Argument map
+                  meaning: A diagram with a box for each claim and an arrow from each reason to what it supports.
+                  hint: This one is a picture, not a list.
+              extra:
+                - A quarrel between two people who are angry with each other.
+                - A claim that everyone already agrees with.
+              hint: Look at what each term does in an argument.
+              explain: >-
+                "Argument" in this course means a case made with reasons, not a
+                quarrel. And a premise doesn't have to be something everyone
+                agrees with; it only has to be offered as a reason.
+
+          - match:
+              prompt: "Lecture 1B: explanations. Match each term to its meaning."
+              pairs:
+                - term: Explanation
+                  meaning: An account of why an accepted fact is so.
+                  hint: Does it try to convince you of something, or tell you why?
+                - term: Explanandum
+                  meaning: The fact being explained.
+                  hint: Is it doing the explaining, or being explained?
+                - term: Explanans
+                  meaning: The claim or claims that do the explaining.
+                  hint: Is it doing the explaining, or being explained?
+                - term: Doubt test
+                  meaning: Asking whether the main claim is treated as doubtful or as already known.
+                  hint: This test sorts arguments from explanations. What does it ask about the main claim?
+                - term: Cover test
+                  meaning: Covering the other premises to see whether a premise is still a reason by itself.
+                  hint: This test decides how many arrows a map needs. What do you cover?
+              extra:
+                - A reason offered to convince you that a doubtful claim is true.
+                - A word such as "so" or "therefore".
+              hint: Say each term aloud and think of the "glass broke because it fell" example.
+              explain: >-
+                "The glass broke because it fell": the explanandum is that the
+                glass broke, and the explanans is that it fell. Nobody needs
+                convincing that the glass broke.
+
+      - task: quiz
+        title: Which of these are true?
+        instructions: >-
+          Three questions with several right answers each. Tick every statement
+          that is true, and leave the others.
+        questions:
+          - prompt: Which of the following are true about conclusions and indicator words?
+            select: all
+            hint: Ask what a conclusion does, not where it sits or which words come with it.
+            options:
+              - text: The conclusion is the claim the speaker wants you to accept.
+                correct: true
+              - text: The conclusion can come first, last or in the middle of a passage.
+                correct: true
+              - text: Indicator words are clues, not proof. "Since" can mark a time instead of a reason.
+                correct: true
+              - text: The conclusion is always the last sentence.
+                why: >-
+                  Holmes said, "He has just come from the tropics, for his face
+                  is dark." Where is his conclusion?
+              - text: Every argument contains a word such as "so" or "therefore".
+                why: >-
+                  King's letter from Birmingham Jail had no indicator words. Was
+                  it still an argument?
+            explain: >-
+              Find the conclusion by asking what you are being asked to believe
+              or do. Its position and its signal words are only clues.
+
+          - prompt: Which of the following are true about explanations?
+            select: all
+            hint: Use the doubt test. What does the speaker treat as already known?
+            options:
+              - text: An explanation says why something already accepted is so.
+                correct: true
+              - text: The explanandum is the fact being explained, and the explanans is what explains it.
+                correct: true
+              - text: The same sentence can be an argument for one listener and an explanation for another.
+                correct: true
+              - text: If a passage uses the word "because", it must be an argument.
+                why: >-
+                  "The glass broke because it fell." Is anyone trying to
+                  convince you that the glass broke?
+              - text: Calling something an explanation means it is the correct explanation.
+                why: >-
+                  The doctors in Vienna offered four explanations of the deaths.
+                  Could they all be right?
+            explain: >-
+              The asteroid sentence in lecture 1B was an explanation for a
+              ten-year-old and the start of an argument for the scientists of
+              1980. What decides is which claim the listener doubts.
+
+          - prompt: Which of the following are true about the principle of charity?
+            select: all
+            hint: Look at the exact words of the principle on the key-terms slide in lecture 1A.
+            options:
+              - text: It applies when you restate or fill in someone's argument.
+                correct: true
+              - text: It asks for the strongest, most sensible reading that the text allows.
+                correct: true
+              - text: Knocking down a weak version of an argument tells you little about whether its conclusion is true.
+                correct: true
+              - text: It means being kind to the author and agreeing with them.
+                why: Lecture 1A said "charity" here is not about being nice. What is it a rule for?
+              - text: It lets you add any premise that would make the argument better.
+                why: >-
+                  The reading has to be one the text allows, in words the
+                  author would accept. Would the author accept any premise at
+                  all?
+            explain: >-
+              Charity is a rule for finding out. If you refute a version the
+              author never held, the real argument is still standing.
+
+  # ==================================================================
+  # 2. Warm-up
+  # ==================================================================
   - title: Warm-up
     steps:
       - task: quiz
         title: What is each passage doing?
         instructions: >-
           An argument gives reasons to believe or do something. An explanation
-          says why something we already accept is so. Plenty of passages do
-          neither. Sort these seven.
+          says why something already accepted is so. Plenty of passages do
+          neither. For each passage, find the main claim and use the doubt test:
+          is that claim treated as doubtful, or as already known?
         questions:
           - classify:
               prompt: Argument, explanation, or neither?
               categories: [Argument, Explanation, Neither]
               items:
-                - text: The city council voted on Tuesday to keep the library open until nine on weekdays.
-                  answer: Neither
-                  hint: Is the speaker giving you a reason for anything, or telling you why something happened? Or only telling you that it happened?
-                  explain: A report. It says what happened and gives no reason and no cause.
-                - text: You should back up your files tonight. That laptop is six years old, and the repair shop said its drive is failing.
+                - text: >-
+                    In the film 12 Angry Men (1957, screenplay by Reginald Rose),
+                    a jury is deciding whether a teenage boy killed his father. A
+                    witness heard the boy shout "I'm going to kill you". Juror 8
+                    says: "This phrase, how many times has each of us used it?
+                    Probably hundreds. 'I could kill you for that, darling.' 'If
+                    you do that once more, junior, I'm going to kill you.' … We
+                    say it every day. It doesn't mean we're going to kill
+                    someone."
                   answer: Argument
-                  hint: Ask what the speaker wants you to do, and whether the other sentences are there to convince you.
-                  explain: The speaker wants you to back up your files, and gives two reasons.
-                - text: The bus was late because a water main burst on Fifth Street.
-                  answer: Explanation
-                  hint: Is the speaker trying to convince you that the bus was late, or taking that as known?
-                  explain: Nobody needs convincing that the bus was late. The speaker is saying what caused it.
-                - text: Honestly, pineapple on pizza is a crime, and everybody with taste knows it.
-                  answer: Neither
-                  hint: Look for a premise. Is any reason given for the opinion?
-                  explain: An opinion stated with force. "Everybody knows it" is not a reason.
-                - text: That must be Priya's bike, since it has the dented yellow mudguard.
+                  hint: >-
+                    Do the other jurors already accept what Juror 8 is getting
+                    at? What does he want them to think about the shout?
+                  explain: >-
+                    Juror 8 is trying to convince the other jurors that the shout
+                    proves little. Everyday examples are his reasons.
+                - text: >-
+                    Lydia, peering into the oven: "The cake isn't ready yet. The
+                    skewer still comes out wet from the middle, and it has only
+                    had twenty minutes of the forty the recipe says."
                   answer: Argument
-                  hint: Which claim does the speaker treat as something you can see for yourself, and which as something to be worked out?
-                  explain: The speaker works out whose bike it is from a clue. The mudguard is the evidence.
-                - text: Bread rises because yeast gives off gas as it feeds on the sugar in the dough.
+                  hint: Can Lydia see whether the cake is done, or is she working it out from clues?
+                  explain: Lydia works out that the cake isn't ready. The skewer and the timer are her evidence.
+                - text: >-
+                    Harry has just watched Professor Quirrell's skin burn wherever
+                    Harry touched him. Dumbledore tells him: "Harry, do you know
+                    why Professor Quirrell couldn't bear to have you touch him? …
+                    It was because of your mother. She sacrificed herself for you,
+                    and that kind of act leaves a mark." (Harry Potter and the
+                    Philosopher's Stone, film, 2001; screenplay by Steve Kloves
+                    from J. K. Rowling.)
                   answer: Explanation
-                  hint: Does anybody doubt that bread rises?
-                  explain: Everyone accepts that bread rises. The speaker says why.
-                - text: If the bridge closes, the drive to the hospital will take twenty minutes longer.
+                  hint: Does Harry need convincing that Quirrell couldn't bear his touch? He saw it.
+                  explain: >-
+                    Harry saw what happened. Dumbledore says why it happened:
+                    "do you know why…", "because of your mother".
+                - text: >-
+                    Bob, to the landlord: "The paint on the back wall is peeling
+                    because it went on while the plaster underneath was still
+                    damp, so it never stuck properly."
+                  answer: Explanation
+                  hint: Is the landlord in any doubt that the paint is peeling?
+                  explain: Both of them can see the peeling paint. Bob says what caused it.
+                - text: >-
+                    Your self-checkouts are a disaster. Honestly, they are just not
+                    fit for purpose. I have never seen anything so useless in my
+                    life.
                   answer: Neither
-                  hint: Does the speaker say that the bridge is closing? Does the speaker say what should be done about it?
-                  explain: An "if" sentence by itself. It doesn't say the bridge will close, and it draws no conclusion.
+                  hint: Look for a reason. Is anything offered in support of the complaint?
+                  explain: >-
+                    The same complaint three times, each time louder. Saying it
+                    again gives no reason, so there is no argument.
+                - text: If cocoa prices keep rising, chocolate bars will keep getting smaller.
+                  answer: Neither
+                  hint: Does the speaker say that cocoa prices are rising? Is a conclusion drawn?
+                  explain: >-
+                    A single "if" sentence. It says what would follow from what,
+                    but offers no reason for anything.
+                - text: >-
+                    The milk went off in two days. The reason is that the fridge
+                    door doesn't seal any more, so the fridge never gets properly
+                    cold.
+                  answer: Explanation
+                  hint: Is the speaker trying to prove the milk went off, or taking that as known?
+                  explain: >-
+                    The sour milk is the accepted fact. "The reason is" and "so"
+                    introduce its causes here, not reasons to believe it.
+                - text: >-
+                    Irene must have walked the dog already, since the lead is wet
+                    and hanging by the door.
+                  answer: Argument
+                  hint: Did the speaker see Irene go out, or are they working it out?
+                  explain: >-
+                    "Must have" is a sign of working something out. The wet lead
+                    is the evidence, and the walk is the conclusion.
+
+  # ==================================================================
+  # 3. Tutorial: a guided first map
+  # ==================================================================
+  - title: Your first map, step by step
+    claimMode: marked
+    rewording: none
+    steps:
+      - title: Build your first map
+        instructions: >-
+          Belinda finds a parcel on the doorstep and says this to her brother.
+          You will build a map of her argument one move at a time. Follow the
+          box: each move ticks itself off when you have done it.
+        passage: |
+          Look at this. {{k1|The parcel on the step has a Scottish postmark}},
+          and {{k2|Aunt Fan is the only person we know in Scotland}}. {{k3|The address
+          is in her spiky handwriting, too.}} So {{kc|the parcel must be from Aunt
+          Fan}}.
+        coach:
+          - say: >-
+              Every map starts with the conclusion: the claim Belinda wants her
+              brother to accept. The word "so" points to it: **the parcel must be
+              from Aunt Fan**. Put it on the map.
+            until: { claim: kc }
+          - say: Mark it as the main conclusion. It sits at the top of the map.
+            until: { conclusion: kc }
+          - say: >-
+              Now a reason that works on its own: **the address is in her spiky
+              handwriting**. Put it on the map.
+            until: { claim: k3 }
+          - say: >-
+              Connect it to the conclusion with a support arrow. The arrow means
+              "is a reason for": her handwriting is a reason to think the parcel
+              is from her.
+            until: { relation: { type: support, from: [k3], to: kc } }
+          - say: >-
+              Two more claims are reasons, but only as a team. Put both on the
+              map: **the parcel on the step has a Scottish postmark** and **Aunt Fan is the only
+              person we know in Scotland**.
+            until: [{ claim: k1 }, { claim: k2 }]
+          - say: >-
+              Cover test: neither is a reason without the other (a postmark alone
+              says nothing about Aunt Fan). So they share one arrow. Join them
+              into one reason for the conclusion.
+            until: { relation: { type: support, from: [k1, k2], to: kc } }
+          - say: >-
+              That is the whole argument. Read each arrow aloud as "…, so the
+              parcel must be from Aunt Fan". Then check your map.
+            until: checked
+        answer:
+          conclusion: kc
+          relations:
+            - { type: support, from: [k3], to: kc }
+            - { type: support, from: [k1, k2], to: kc }
+        mistakes:
+          - relation: { type: support, from: [k1], to: kc }
+            message: Cover the claim about Scotland. Does a Scottish postmark, by itself, point to Aunt Fan?
+          - relation: { type: support, from: [k2], to: kc }
+            message: Cover the postmark. Does knowing where Aunt Fan lives tell you anything about this parcel?
+          - relation: { type: support, from: [k1, k2, k3], to: kc }
+            message: >-
+              Cover the two claims about Scotland. Is the handwriting still a
+              reason by itself? If so, it needs its own arrow.
 
       - task: quiz
-        title: Claims, conclusions and signal words
-        instructions: Four quick questions on the parts of an argument.
+        title: Look at your map
+        instructions: Two questions about the map you have just built.
         questions:
-          - prompt: Which of these are claims? Choose every one that is.
+          - prompt: >-
+              Suppose Belinda's brother points out that Aunt Fan moved to Wales
+              last year. What happens to Belinda's argument?
+            hint: Look at your map. Which arrow depends on where Aunt Fan lives, and which does not?
+            options:
+              - text: The shared arrow fails, but the handwriting is still a reason.
+                correct: true
+              - text: The whole argument fails, because every premise depends on where Aunt Fan lives.
+                why: Cover the claims about Scotland. Is the handwriting still some reason?
+              - text: Nothing changes, because the parcel still has a Scottish postmark.
+                why: If she lives in Wales, what does a Scottish postmark tell you about her?
+            explain: >-
+              This is what a map shows that a list hides. Knock out one part of a
+              shared arrow and that whole reason fails. A separate arrow is
+              untouched.
+          - prompt: Which of the following are true about the map you built?
             select: all
-            hint: A claim is a sentence that is true or false, whether or not anyone knows which.
+            hint: Think about what each arrow means, and why one sentence was left off.
             options:
-              - text: The exam is on Friday.
+              - text: The arrow from the handwriting means it is a reason for the conclusion by itself.
                 correct: true
-              - text: Is the exam on Friday?
-                why: Can a question be true or false?
-              - text: There is life on one of Jupiter's moons.
+              - text: The postmark and the claim about Scotland share one arrow because neither is a reason without the other.
                 correct: true
-              - text: Study for the exam!
-                why: Can an order be true or false?
-              - text: Nobody should have to pay for tap water.
-                correct: true
+              - text: The handwriting would need to share an arrow with the postmark to count as a reason.
+                why: Cover everything except the handwriting. Is it still some reason to think the parcel is from her?
+              - text: The conclusion went at the top because it was the last sentence in the passage.
+                why: If Belinda had said it first, where would it go on the map?
             explain: >-
-              A claim says that something is so. It doesn't need to be known,
-              and it doesn't need to be a matter of fact as opposed to value.
-              Questions and orders aren't claims.
+              The conclusion always goes at the top, wherever it sits in the
+              passage. Two arrows into it mean two separate reasons.
 
-          - prompt: What is the conclusion of this argument?
-            passage: Since the forecast says frost tonight, we should bring the tomato plants in. They won't survive a freeze.
-            options:
-              - text: We should bring the tomato plants in.
-                correct: true
-              - text: The forecast says frost tonight.
-                why: Is the speaker trying to convince you of that, or using it to convince you of something else?
-              - text: The tomato plants won't survive a freeze.
-                why: The conclusion can sit in the middle. What does the speaker want you to do?
-            explain: The conclusion is in the middle, with a premise on each side.
-
-          - prompt: Which word in this sentence signals that a conclusion is coming?
-            passage: I've worked here since March, so I know where everything is kept.
-            shuffle: false
-            options:
-              - text: since
-                why: Try replacing it with "because". Does the sentence still say the same thing?
-              - text: so
-                correct: true
-              - text: Neither of them
-                why: One of the two is about time. What is the other doing?
-            explain: Here "since" is about time. "So" introduces what the speaker concludes.
-
-          - prompt: Which claim does the speaker treat as already known?
-            passage: Her car is outside, so she must be home.
-            options:
-              - text: Her car is outside.
-                correct: true
-              - text: She is home.
-                why: Notice the word "must". Would you say that about something you could see for yourself?
-            explain: >-
-              The speaker can see the car and works out the rest, so this is
-              an argument. "She's home because her shift was cancelled" would
-              be an explanation: there, her being home is what is already known.
-
-  # ------------------------------------------------------------------
-  - title: A four-day school week
+  # ==================================================================
+  # 4. Argument maps, rising in difficulty
+  # ==================================================================
+  - title: "Map 1: A fountain for the park"
     claimMode: marked
     rewording: none
     steps:
       - task: conclusion
         title: Find the main conclusion
         instructions: >-
-          A parent is speaking at a school board meeting. Which claim is the
-          speaker trying to get the board to accept? Click it.
+          George writes to his local council. Ask the first question from
+          lecture 1A: what is George asking the council to believe or do? Click
+          that claim, then press Check. Tip: one indicator word points straight
+          at it.
         passage: |
-          {{w1|Hundreds of American school districts have moved to a four-day week.}}
-          {{w2|Our district should do the same.}}
-          {{w3|Districts that made the change have found it much easier to hire and keep teachers.}}
-          {{w4|Students miss fewer classes when medical appointments can be booked on the free day.}}
-          {{w5|And the buildings cost less to run when they are closed for an extra day.}}
+          {{f1|Victoria Park has had no drinking fountain since the old one by
+          the bandstand was taken out years ago.}} {{f2|A fountain would cut the
+          number of plastic bottles that overflow the park bins every summer
+          weekend.}} {{f3|A fountain would also give children and older people
+          a free drink on the hottest days, when they need one most.}} So {{fc|the
+          council should put a drinking fountain back in the park}}.
         conclusionHints:
-          w1: Is the speaker asking the board to believe that, or setting the scene?
+          f1: Is George trying to convince the council of that, or telling them how things stand now?
+          f2: That is one of George's reasons. What is it a reason for? Look for the word "so".
+          f3: That is one of George's reasons. What is it a reason for? Look for the word "so".
 
       - title: Map the argument
         instructions: >-
-          Add the claims that belong in the argument and draw an arrow from
-          each reason to what it supports. Not every sentence in a passage has
-          to be part of the argument.
+          Your conclusion is already on the map. Now ask the second question:
+          what reasons does George give? Add each reason, draw an arrow from it
+          to the conclusion, and use the cover test to decide whether reasons
+          share an arrow. Leave off any sentence that only sets the scene.
         answer:
-          conclusion: w2
+          conclusion: fc
           relations:
-            - { type: support, from: [w3], to: w2 }
-            - { type: support, from: [w4], to: w2 }
-            - { type: support, from: [w5], to: w2 }
+            - { type: support, from: [f2], to: fc }
+            - { type: support, from: [f3], to: fc }
+        strongHint: >-
+          George gives two reasons, and each is a reason with the other covered,
+          so the map has two arrows. One sentence only describes the park as it
+          is now: does it give the council any reason to act?
         mistakes:
-          - relation: { type: support, from: [w1], to: w2 }
+          - relation: { type: support, from: [f2, f3], to: fc }
             message: >-
-              Does the fact that other districts have done it give a reason to
-              think it is a good idea? Or does it only tell you the topic?
-          - relation: { type: support, from: [w3, w4, w5], to: w2 }
+              Cover one of these with your thumb. Is the other still a reason to
+              put a fountain in? If so, each needs its own arrow.
+          - relation: { type: support, from: [f1], to: fc }
+            message: >-
+              Does the history of the old fountain give a reason to put one back,
+              or does it only tell the council what the park is like now?
+          - relation: { type: support, from: [f1, f2], to: fc }
+            message: Cover the history of the old fountain. Is the point about bottles still a reason by itself?
+          - relation: { type: support, from: [f1, f3], to: fc }
+            message: Cover the history of the old fountain. Is the point about hot days still a reason by itself?
+          - relation: { type: support, from: [f3], to: f2 }
+            message: Is the point about hot days a reason to think the bottles will be cut? Or is it a reason for something else?
+          - relation: { type: support, from: [f2], to: f3 }
+            message: Is the point about bottles a reason to think people need a drink on hot days? Or is it a reason for something else?
+
+  # ------------------------------------------------------------------
+  - title: "Map 2: Should museums charge?"
+    claimMode: marked
+    rewording: none
+    steps:
+      - task: conclusion
+        title: Find the main conclusion
+        instructions: >-
+          Jane wrote this paragraph in an essay for her first-year course. One
+          thing is new: this time the conclusion comes before the reasons. Which
+          claim is Jane trying to get her reader to accept? Click it, then press
+          Check. Tip: "because" usually comes just before a reason, so the
+          conclusion is often just before "because".
+        passage: |
+          {{m1|Some people say national museums should start charging for entry
+          to make ends meet.}} I disagree. {{mc|National museums should stay
+          free}}, because {{m2|a school group that would have to pay for forty
+          tickets simply won't come}}. {{m3|A free museum is somewhere you can
+          walk into for twenty minutes and come back next week, which is how a
+          lot of people fall in love with art in the first place.}} And
+          {{m4|the objects in national museums were mostly paid for by the public
+          already}}.
+        conclusionHints:
+          m1: Does Jane agree with that? Look at the words that come straight after it.
+          m2: '"Because" comes just before that claim. What does that make it?'
+          m3: That is one of Jane's reasons. What is it a reason for?
+          m4: That is one of Jane's reasons. What is it a reason for?
+
+      - title: Map the argument
+        instructions: >-
+          Add Jane's reasons and draw an arrow from each to what it supports. Use
+          the cover test on every reason. Not every sentence has to go on the
+          map.
+        answer:
+          conclusion: mc
+          relations:
+            - { type: support, from: [m2], to: mc }
+            - { type: support, from: [m3], to: mc }
+            - { type: support, from: [m4], to: mc }
+        mistakes:
+          - relation: { type: support, from: [m1], to: mc }
+            message: >-
+              Is the first sentence a reason for keeping museums free? Look at
+              what Jane says straight after it.
+          - relation: { type: support, from: [m2, m3, m4], to: mc }
             message: >-
               Cover one of these reasons with your thumb. Do the others still
               count for something? If so, each needs its own arrow.
-          - relation: { type: support, from: [w3, w4], to: w2 }
+          - relation: { type: support, from: [m2, m3], to: mc }
             message: Would either of these still be a reason if the other were deleted? If so, give each its own arrow.
-          - relation: { type: support, from: [w4, w5], to: w2 }
+          - relation: { type: support, from: [m3, m4], to: mc }
             message: Would either of these still be a reason if the other were deleted? If so, give each its own arrow.
-          - relation: { type: support, from: [w3, w5], to: w2 }
+          - relation: { type: support, from: [m2, m4], to: mc }
             message: Would either of these still be a reason if the other were deleted? If so, give each its own arrow.
+          - relation: { type: support, from: [m2], to: m3 }
+            message: Is the point about school groups a reason to believe the point about dropping in for twenty minutes? Or are they two separate points?
 
       - task: quiz
         title: Look at your map
-        instructions: Two questions about the argument you have just mapped.
+        instructions: Two questions about Jane's argument.
         questions:
-          - prompt: The first sentence of the passage is not part of the argument. What is it doing?
+          - prompt: Jane's first sentence is not on the map. What is it doing in her paragraph?
+            hint: Read the words that come straight after the first sentence.
             options:
-              - text: It reports a fact that sets the scene.
+              - text: It sets out the view she is about to argue against.
                 correct: true
-              - text: It is the main conclusion.
-                why: Is the speaker trying to convince the board that other districts have changed?
-              - text: It explains why the district should change.
-                why: An explanation says why an accepted fact is so. Is "our district should change" an accepted fact here?
-              - text: It is an unstated premise.
-                why: It is stated, in the first sentence.
+              - text: It gives a reason for keeping museums free.
+                why: Would someone who wants museums to stay free offer that as their reason?
+              - text: It is her main conclusion.
+                why: She says "I disagree" straight after it. Can she be arguing for it?
+              - text: It explains why museums are short of money.
+                why: Does it say why museums are short of money, or what some people want to do about it?
             explain: >-
-              Passages usually contain more than the argument. Background of
-              this kind tells you what the topic is.
-          - prompt: A board member replies, "You only want this because you'd like long weekends." What has the board member done?
+              Writers often start with the view they oppose. It tells you what the
+              argument is about, but it is not part of the argument.
+          - prompt: Which of these is the best standard form of Jane's argument?
+            hint: >-
+              Check each one against the steps in lecture 1A: premises above,
+              the conclusion last after "So,", every line a full sentence, and
+              background left out.
             options:
-              - text: Explained why the parent holds the view, without touching the parent's reasons.
+              - text: >-
+                  1. Charging would stop school groups from visiting. 2. Free
+                  entry lets people drop in briefly and come back, which is how
+                  many come to love art. 3. The public has already paid for most
+                  of the objects. So, national museums should stay free.
                 correct: true
-              - text: Shown that one of the three premises is false.
-                why: Which premise? Look at each one in turn.
-              - text: Given an argument that a four-day week is bad for students.
-                why: Does the reply mention students, or the four-day week, at all?
-              - text: Restated the parent's conclusion.
-                why: Compare the reply with the conclusion on your map.
+              - text: >-
+                  1. Some people say national museums should charge for entry. 2.
+                  Charging would stop school groups from visiting. 3. The public
+                  has already paid for most of the objects. So, national museums
+                  should stay free.
+                why: Is the first line one of Jane's reasons? And has a reason gone missing?
+              - text: >-
+                  1. National museums should stay free. 2. Charging would stop
+                  school groups from visiting. So, the public has already paid for
+                  most of the objects.
+                why: Which claim is Jane trying to get you to accept? Where should it go?
+              - text: >-
+                  1. A school group won't come. 2. You can walk in for twenty minutes.
+                  3. They were paid for already. So, I disagree.
+                why: >-
+                  Read each line on its own. Do "they" and "I disagree" make sense
+                  without the passage? (Step 3: every line a full sentence that
+                  stands alone.)
             explain: >-
-              Saying why someone believes a thing is different from showing
-              that it is false. The three reasons are still on the table.
+              Standard form leaves out the opposing view, writes each reason as a
+              sentence that stands alone, and puts the conclusion last.
 
   # ------------------------------------------------------------------
-  - title: Why onions make you cry
-    image: { src: onion.png, alt: A cut onion with a teardrop beside it }
+  - title: "Map 3: A tax on what's left"
+    claimMode: marked
+    rewording: none
+    steps:
+      - task: conclusion
+        title: Find the main conclusion
+        instructions: >-
+          John wrote this letter to a personal-finance magazine about plans to
+          raise inheritance tax (a tax on what people leave to their family when
+          they die). One thing is new: no indicator word marks the conclusion or
+          the reasons. Ask the two questions from lecture 1A. Which claim is John
+          asking readers to accept? Click it, then press Check.
+        passage: |
+          {{h1|My father ran a hardware shop for forty years.}} {{h2|Everything my
+          father left us came from money he had already paid income tax on.}} {{h3|The
+          inheritance tax bill arrives at the very moment a family is
+          grieving.}} {{h4|And the tax punishes exactly what we should want
+          people to do: work, save and leave something for their children.}}
+          {{h5|Inheritance tax should not be raised.}}
+        conclusionHints:
+          h1: Is John trying to convince you of that, or telling you whose story this is?
+          h2: >-
+            Try the "because" check from lecture 1A: put "because" in front of
+            it and read it after each other claim. Which claim does it make
+            sense after?
+          h3: That is one of John's reasons. What is it a reason for?
+          h4: That is one of John's reasons. What is it a reason for?
+
+      - title: Map the argument
+        instructions: >-
+          Add John's reasons and draw an arrow from each to what it supports.
+          With no indicator words, use the "because" check: a claim is a reason
+          for the conclusion if "conclusion, because claim" reads naturally. Then
+          use the cover test on each reason.
+        answer:
+          conclusion: h5
+          relations:
+            - { type: support, from: [h2], to: h5 }
+            - { type: support, from: [h3], to: h5 }
+            - { type: support, from: [h4], to: h5 }
+        strongHint: >-
+          John gives three reasons, and each is still a reason against raising the
+          tax with the other two covered, so the map has three arrows. One
+          sentence only says whose story this is.
+        mistakes:
+          - relation: { type: support, from: [h1], to: h5 }
+            message: Is the hardware shop a reason against raising the tax, or the setting for John's story?
+          - relation: { type: support, from: [h2, h3, h4], to: h5 }
+            message: >-
+              Cover one of these reasons. Do the others still count against
+              raising the tax? If so, each needs its own arrow.
+          - relation: { type: support, from: [h2, h3], to: h5 }
+            message: Would either of these still be a reason if the other were deleted? If so, give each its own arrow.
+          - relation: { type: support, from: [h3, h4], to: h5 }
+            message: Would either of these still be a reason if the other were deleted? If so, give each its own arrow.
+          - relation: { type: support, from: [h2, h4], to: h5 }
+            message: Would either of these still be a reason if the other were deleted? If so, give each its own arrow.
+          - relation: { type: support, from: [h1, h2], to: h5 }
+            message: Cover the hardware shop. Is the point about tax already paid still a reason by itself?
+
+  # ------------------------------------------------------------------
+  - title: "Map 4: Dogs on the beach"
+    claimMode: tap
+    rewording: none
+    steps:
+      - task: conclusion
+        title: Find the main conclusion
+        instructions: >-
+          One thing is new: the claims are not marked, so you pick them out
+          yourself. Tap a sentence to choose it. William posted this on his
+          council's website, where people can comment on a plan. Tap the
+          sentence that states his main conclusion, then press Check.
+        passage: |
+          {{d1|The summer ban on dogs exists to protect the families who use the
+          main beach.}} {{d2|From November to March there are almost no families
+          on the beach.}} {{d3|Dog walkers are also the only people who pick up
+          litter there in winter.}} So {{d4|dogs should be allowed back on the
+          main beach from November until Easter}}.
+        conclusionHints:
+          d1: That is a reason. What is it a reason for? Look for the word "so".
+          d2: That is a reason. What is it a reason for? Look for the word "so".
+          d3: That is a reason. What is it a reason for? Look for the word "so".
+
+      - title: Map the argument
+        instructions: >-
+          Tap the claims that belong in the argument to put them on the map, and
+          connect each reason to the conclusion. Use the cover test: two of
+          William's claims only work as a team, like the postmark and Scotland in
+          your first map.
+        answer:
+          conclusion: d4
+          relations:
+            - { type: support, from: [d1, d2], to: d4 }
+            - { type: support, from: [d3], to: d4 }
+        strongHint: >-
+          The map has two arrows. One reason stands alone. The other reason is
+          made of two claims that mean nothing without each other: one says what
+          the ban is for, and one says that this is missing in winter.
+        mistakes:
+          - relation: { type: support, from: [d1], to: d4 }
+            message: >-
+              Cover the claim about winter. Does the purpose of the summer ban,
+              by itself, show that dogs should be allowed back in winter?
+          - relation: { type: support, from: [d2], to: d4 }
+            message: >-
+              Cover the claim about what the ban is for. Do empty winter beaches,
+              by themselves, say anything about the ban? Which claim does this
+              one need?
+          - relation: { type: support, from: [d1, d2, d3], to: d4 }
+            message: >-
+              Cover the two claims about families. Is the point about litter
+              still a reason by itself? If so, it needs its own arrow.
+          - relation: { type: support, from: [d2, d3], to: d4 }
+            message: Does the litter claim need the point about families to count as a reason? Try covering each in turn.
+          - relation: { type: support, from: [d1, d3], to: d4 }
+            message: Does the litter claim need the point about the summer ban to count as a reason? Try covering each in turn.
+
+  # ==================================================================
+  # 5. Explanation maps
+  # ==================================================================
+  - title: "Explanation 1: The Thursday queue"
     kind: explanation
     claimMode: marked
     rewording: none
@@ -193,105 +664,283 @@ parts:
       - task: conclusion
         title: Find what is being explained
         instructions: >-
-          This passage explains something. Which claim is the fact that
-          everyone already accepts, and that the passage sets out to explain?
-          Click it.
+          Now an explanation. Charles volunteers at a food bank and is speaking
+          at a community meeting. Which claim is the fact that everyone already
+          accepts, the one Charles sets out to explain? That is the explanandum.
+          Click it, then press Check.
         passage: |
-          {{n1|Onions have been grown for at least five thousand years.}}
-          As every cook knows, {{n2|cutting an onion makes your eyes water.}}
-          {{n3|The knife breaks open the onion's cells, and their contents mix to form a gas.}}
-          {{n4|When that gas reaches your eyes, it stings them, and they make tears to wash it away.}}
-          {{n5|Some cooks chill their onions before cutting them.}}
+          {{q1|We opened in a church hall in 2011.}} People ask me why {{q2|the
+          queue outside on Thursdays now goes round the corner}}. The reason is
+          that {{q3|most of the new faces are people in work whose rent and
+          energy bills have gone up while their pay hasn't}}. {{q4|When the money
+          runs out in the last week of the month, food is the one bill that can
+          be cut}}, and that is why they end up here.
         conclusionHints:
-          n1: Does the rest of the passage tell you why onions have been grown for so long?
-          n5: Does the rest of the passage tell you why cooks do this?
+          q1: Does the rest of what Charles says tell you why the food bank opened in 2011?
+          q3: That is part of the answer to a "why" question. What is the question?
+          q4: That is part of the answer to a "why" question. What is the question?
 
       - title: Map the explanation
         instructions: >-
-          Add the claims that do the explaining and connect them to the fact
-          they explain. Leave out anything that doesn't help to answer "why?".
+          Add the claims that do the explaining (the explanans) and draw an
+          "explains" arrow from them to the explanandum. Use the cover test: does
+          each claim still explain the fact with the other covered? Leave off
+          anything that doesn't help answer "why?".
         answer:
-          explanandum: n2
+          explanandum: q2
           relations:
-            - { type: explains, from: [n3, n4], to: n2, grouping: either }
+            - { type: explains, from: [q3, q4], to: q2, grouping: either }
         mistakes:
-          - relation: { type: explains, from: [n1], to: n2 }
-            message: Does the age of onion farming tell you why your eyes water?
-          - relation: { type: explains, from: [n5], to: n2 }
-            message: Is chilling the onion a cause of the tears, or something people do about them?
-          - relation: { type: explains, from: [n2], to: n5 }
-            message: That may well be true, but what is this passage setting out to explain?
+          - relation: { type: explains, from: [q1], to: q2 }
+            message: Does the year the food bank opened tell you why the queue is longer now?
+          - relation: { type: explains, from: [q2], to: q3 }
+            message: >-
+              Which way does the explaining go? Does a long queue push up
+              people's rent, or is it the other way round?
+          - relation: { type: explains, from: [q4], to: q3 }
+            message: Does running out of money at the end of the month explain why rents went up?
+          - relation: { type: explains, from: [q3], to: q4 }
+            message: >-
+              Is the claim about the end of the month something that rising rent
+              causes, or a general point about which bill gets cut? Try pointing
+              both at the fact Charles is explaining.
 
   # ------------------------------------------------------------------
-  - title: On your own
-    claimMode: highlight
+  - title: "Explanation 2: A late flight"
+    kind: explanation
+    claimMode: tap
+    rewording: none
+    steps:
+      - task: conclusion
+        title: Find what is being explained
+        instructions: >-
+          An airline sent this email to its passengers. Tap the sentence that
+          states the fact the email explains, then press Check.
+        passage: |
+          {{l1|Your flight to Lisbon this evening left three hours late}}, and we
+          are sorry for the trouble this caused. This happened because {{l2|the
+          aircraft due to fly your route was held at its previous airport by a
+          thunderstorm}}. {{l3|Once the aircraft arrived, it needed a routine safety
+          check before it could fly again.}} {{l4|Because the delay was caused by
+          weather, compensation does not apply}}, but you can claim the cost of a
+          meal.
+        conclusionHints:
+          l4: >-
+            That one does more than say why. Is the airline telling you what
+            happened, or what follows for your money? Find the fact the rest of
+            the email accounts for.
+          l2: That is part of the answer to "why?". What is the question?
+          l3: That is part of the answer to "why?". What is the question?
+
+      - title: Map the explanation
+        instructions: >-
+          Tap the claims that explain the delay and draw an "explains" arrow from
+          each to what it explains. Use the cover test. The email also does
+          something besides explaining: leave that part off this map.
+        answer:
+          explanandum: l1
+          relations:
+            - { type: explains, from: [l2, l3], to: l1, grouping: either }
+        strongHint: >-
+          Two claims each account for part of the three hours, so two arrows
+          (or one shared arrow) is right. One sentence draws a conclusion about
+          money from the delay. It is an argument, not part of this explanation.
+        mistakes:
+          - relation: { type: explains, from: [l4], to: l1 }
+            message: >-
+              Does that sentence say why the flight was late, or what follows
+              from the lateness for your money?
+          - relation: { type: explains, from: [l2], to: l3 }
+            message: Did the thunderstorm cause the safety check? Read that sentence again. What kind of check was it?
+          - relation: { type: explains, from: [l1], to: l4 }
+            message: >-
+              That may be how the airline reasons, but it is an argument about
+              money, not part of the explanation. What does this map set out to
+              explain?
+
+      - task: quiz
+        title: Two jobs in one email
+        instructions: >-
+          Three questions about the airline's email. The first uses the two
+          questions that test any explanation (lecture 1B): is the fact really a
+          fact, and is this the right explanation?
+        questions:
+          - prompt: >-
+              A passenger checks and finds that no thunderstorm was reported at
+              the previous airport that day. Which of the two questions does this
+              bear on?
+            hint: Is there any doubt that the flight was late? What is now in doubt?
+            options:
+              - text: Is this the right explanation?
+                correct: true
+              - text: Is the fact really a fact?
+                why: Every passenger on board knows the flight was three hours late. Is that what the check calls into doubt?
+              - text: Neither. It has nothing to do with the explanation.
+                why: The thunderstorm is half of the airline's explanans. What happens to an explanation if that part is false?
+            explain: >-
+              The explanandum is not in doubt. The explanans is, so the passenger
+              should ask whether something else explains the delay.
+          - prompt: >-
+              The last sentence says: "Because the delay was caused by weather,
+              compensation does not apply." What is that sentence doing?
+            hint: >-
+              Use the doubt test on "compensation does not apply". Would a
+              passenger who wanted money accept it straight away?
+            options:
+              - text: Arguing that compensation does not apply, with the cause of the delay as a premise.
+                correct: true
+              - text: Explaining why the flight was late.
+                why: The flight's lateness is explained earlier. What new claim does this sentence add?
+              - text: Explaining why the airline is sorry.
+                why: Does the sentence mention being sorry at all?
+            explain: >-
+              The word "because" appears twice in the email, doing different
+              jobs. The first explains the delay. The second introduces a reason
+              for a claim a passenger may well doubt, so it is an argument.
+          - prompt: Which of the following are true about the map you drew for the email?
+            select: all
+            hint: Think about what the top box holds, and why each claim is or isn't on the map.
+            options:
+              - text: The top box holds a fact that nobody on the flight doubts.
+                correct: true
+              - text: The claim about compensation stays off, because it is argued for and explains nothing about the delay.
+                correct: true
+              - text: The thunderstorm and the safety check are on the map because the airline is trying to prove the flight was late.
+                why: Do passengers need proof that their own flight was late?
+              - text: The safety check is on the map because the thunderstorm caused it.
+                why: The email calls it a routine check. Would it have been needed anyway?
+            explain: >-
+              An explanation map has the accepted fact at the top and the
+              explaining claims below it. Here each one accounts for part of the
+              three hours.
+
+  # ==================================================================
+  # 6. On your own
+  # ==================================================================
+  - title: "On your own: A charge to drive into town"
+    claimMode: tap
     rewording: none
     steps:
       - task: conclusion
         title: Find the main conclusion
         instructions: >-
-          This time the claims are not marked. Read the letter, then select
-          the words that state its main conclusion and add them as a claim.
+          Edward, a plumber, wrote this to a city councillor about a plan to
+          charge drivers to enter the city centre at busy times. You are on your
+          own now: no tips. Tap the sentence that states his main conclusion,
+          then press Check.
         passage: |
-          {{a1|Some schools have banned AI chatbots outright.}}
-          {{a2|Schools should teach students to use chatbots well instead of banning them.}}
-          {{a3|Students will meet these tools in almost every job they go on to.}}
-          {{a4|Checking a chatbot's answers is good practice in careful thinking.}}
-          {{a5|And a ban is close to impossible to enforce once homework leaves the building.}}
+          I'm writing to you about the plan for a peak-time charge to drive into
+          the city centre. {{g1|The charge would be a mistake.}} {{g2|Plumbers
+          like me, electricians and carers would pay the charge every working
+          day, with no way to avoid it.}} {{g3|Most
+          people with office jobs who could take the train already do.}} And {{g4|when tradespeople pay more to get to a job, the customer
+          pays more for the job.}}
         conclusionHints:
-          a1: Is the writer arguing that schools have done this, or reacting to it?
+          g2: That is one of Edward's reasons. What is the whole letter for?
+          g3: That is one of Edward's reasons. What is it a reason for?
+          g4: That is one of Edward's reasons. What is it a reason for?
 
       - title: Map the argument
         instructions: >-
-          Select each claim that belongs in the argument, add it to your map,
-          and connect each reason to what it supports.
+          Map Edward's argument. Tap each claim that belongs, connect each reason
+          to what it supports, and use the cover test. Leave off anything that
+          gives no reason.
         answer:
-          conclusion: a2
+          conclusion: g1
           relations:
-            - { type: support, from: [a3], to: a2 }
-            - { type: support, from: [a4], to: a2 }
-            - { type: support, from: [a5], to: a2 }
+            - { type: support, from: [g2], to: g1 }
+            - { type: support, from: [g3], to: g1 }
+            - { type: support, from: [g4], to: g1 }
+        strongHint: >-
+          Edward gives three reasons. Cover each in turn: does each still count
+          against the charge with the others covered? The opening sentence only
+          says what the letter is about.
         mistakes:
-          - relation: { type: support, from: [a1], to: a2 }
-            message: Does the fact that some schools have banned chatbots give a reason to teach them instead?
-          - relation: { type: support, from: [a3, a4, a5], to: a2 }
-            message: Cover one of these reasons. Do the others still count for something? If so, each needs its own arrow.
-          - relation: { type: support, from: [a3, a4], to: a2 }
+          - relation: { type: support, from: [g2, g3, g4], to: g1 }
+            message: >-
+              Cover one of these reasons. Do the others still count against the
+              charge? If so, each needs its own arrow.
+          - relation: { type: support, from: [g2, g3], to: g1 }
             message: Would either of these still be a reason if the other were deleted? If so, give each its own arrow.
-          - relation: { type: support, from: [a4, a5], to: a2 }
+          - relation: { type: support, from: [g2, g4], to: g1 }
             message: Would either of these still be a reason if the other were deleted? If so, give each its own arrow.
-          - relation: { type: support, from: [a3, a5], to: a2 }
+          - relation: { type: support, from: [g3, g4], to: g1 }
             message: Would either of these still be a reason if the other were deleted? If so, give each its own arrow.
+          - relation: { type: support, from: [g1], to: g2 }
+            message: Which way does the reason run? Is the charge being a mistake a reason to believe tradespeople can't use the bus?
 
       - task: quiz
         title: Last questions
-        instructions: One more question, and then tell us how it went.
+        instructions: Two more questions, and then tell us how this activity went.
         questions:
           - prompt: >-
-              Ana says: "Phone bans are stupid and everyone knows it." Which
-              of these, added to what she said, would turn it into an argument?
+              Which restatement of Edward's argument is the most charitable: the
+              strongest, most sensible reading his words allow, in words he
+              would accept?
+            hint: >-
+              Read each one back to Edward in your head. Would he say, "Yes,
+              that's my argument"?
             options:
-              - text: Students need their phones to reach their parents in an emergency.
+              - text: >-
+                  Tradespeople and carers have to drive and can't avoid the charge;
+                  people who could switch to the train mostly have; and the extra
+                  cost is passed on to customers. So the city should not bring in
+                  the peak-time charge.
                 correct: true
-              - text: They are really, really stupid.
-                why: Does saying it again give anyone a reason to agree?
-              - text: Only someone who has never met a teenager would want one.
-                why: Is that about phone bans, or about the people who support them?
-              - text: My school brought one in last year.
-                why: That reports what happened. Does it say whether the ban is good or bad?
+              - text: Edward doesn't want to pay the charge himself, so nobody should have to pay to drive anywhere.
+                why: >-
+                  Did Edward argue about driving anywhere, or about one charge?
+                  And is "he doesn't want to pay" the reason he gave?
+              - text: Some people would pay more, so the charge is a mistake.
+                why: >-
+                  Every charge makes someone pay more. Which of Edward's points
+                  has this version dropped?
+              - text: Charges on drivers are always unfair, so the city should scrap its parking fees too.
+                why: Did Edward say anything about parking fees, or about every charge?
             explain: >-
-              It needn't be a good reason, or one you accept. It has to be a
-              reason: a claim offered in support of the conclusion.
+              The charitable version keeps all three of Edward's reasons and his
+              actual conclusion. If you want to disagree with him, this is the
+              version you have to answer.
+
+          - prompt: >-
+              A manager emails her staff: "From next month everyone will be in the
+              office Tuesday to Thursday. I know this isn't popular. The reason is
+              simple: since we went fully remote, new starters have taken twice as
+              long to get up to speed, because they can't overhear how the rest of
+              us handle tricky clients." Charlotte replies to the whole team:
+              "She's only doing this because the bosses want to keep an eye on
+              us." What has Charlotte done?
+            hint: >-
+              Does Charlotte's reply say anything about new starters? What is it
+              about?
+            options:
+              - text: Offered a rival explanation of the decision, without showing that the manager's reason is false.
+                correct: true
+              - text: Shown that new starters don't really learn more slowly.
+                why: Does Charlotte's reply mention new starters at all?
+              - text: Given an argument that everyone should keep working from home.
+                why: Does Charlotte say what should happen? Look for a conclusion.
+              - text: Restated the manager's reason in her own words.
+                why: Compare the two. Is "keeping an eye on us" the reason the manager gave?
+            explain: >-
+              Saying why someone holds a view or made a decision does not show
+              the view is false. The manager's reason about new starters is still
+              on the table, and Charlotte would need evidence to answer it.
+
           - prompt: Which part of this activity did you find hardest? (Not graded.)
             poll: true
             shuffle: false
             options:
+              - text: Matching the key terms
+                why: Keep the key-terms slides from lectures 1A and 1B beside you for the next activity.
               - text: Telling arguments from explanations
-                why: Go back to the "doubt test" in lecture 1B and try it on the passages you missed.
+                why: Go back to the doubt test in lecture 1B and try it on the passages you missed.
               - text: Finding the conclusion
                 why: Ask what the speaker wants you to believe or do. Position in the passage tells you nothing.
               - text: Deciding which sentences belong on the map
                 why: A sentence belongs if it is the conclusion or a reason for it. Background stays off.
+              - text: Deciding whether reasons share an arrow
+                why: Use the cover test, and read each arrow aloud as "…, so …".
               - text: Using the mapping tool
-                why: The practice lessons on the course site are ungraded. Try one or two to get used to the tool.
+                why: The guided map in this activity can be done again at any time. Try it once more to get used to the tool.
               - text: None of it was hard
