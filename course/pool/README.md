@@ -10,8 +10,13 @@ This file is also the brief for whoever fills a pool file.
 
 ## What a good candidate is
 
-- **Short.** The quotation is at most 60 words. Cut with `…` inside a quotation;
-  never join text across a cut without marking it.
+- **Usually short.** Most quotations should be under about 60 words, because
+  most will sit on a slide. That is a default, not a limit. Where the skill
+  needs room (a longer passage to map, an exchange of objection and reply, a
+  capstone argument), collect a longer passage and add `length: long` with a
+  word count. Long passages from works still in copyright are kept to what
+  the teaching point needs, and the entry says so. Cut with `…` inside a
+  quotation; never join text across a cut without marking it.
 - **Real.** Somebody said or wrote it, and the entry says where. Made-up examples
   are written by the main session, not collected here.
 - **Usable cold.** The audience is late high school and first-year college, many
@@ -99,7 +104,7 @@ Rules for these entries:
   work: An Enquiry Concerning Human Understanding, section 10
   year: 1748
   where: Project Gutenberg ebook 9662; also Cahn, ch. …   # how a reader finds it
-  quote: "…"                     # the words themselves, at most 60 words; null only for `paraphrase: true`
+  quote: "…"                     # the words themselves, usually under 60 words; null only for `paraphrase: true`
   paraphrase: false              # true when the reasoning is well documented but no short wording could be confirmed
   checked: page                  # see below
   checked_against: "https://www.gutenberg.org/cache/epub/9662/pg9662.txt, paragraph beginning 'A wise man…'"
