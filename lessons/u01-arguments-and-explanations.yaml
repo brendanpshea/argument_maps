@@ -35,19 +35,19 @@ parts:
       - task: quiz
         title: Match the key terms
         instructions: >-
-          These are the words lectures 1A and 1B use. Choose a meaning for each
-          term. Some meanings are not used. If you are unsure, look at the
+          These are the words lectures 1A and 1B use. Choose the term for each
+          meaning. Some terms are not used. If you are unsure, look at the
           "Review: key terms" slide at the end of each lecture.
         questions:
           - match:
-              prompt: "Lecture 1A: arguments. Match each term to its meaning."
+              prompt: "Key words from lecture 1A: arguments"
               pairs:
                 - term: Claim
                   meaning: A sentence that is true or false.
                   hint: Can a question or an order be one of these?
                 - term: Argument
                   meaning: One or more premises offered as reasons for a conclusion.
-                  hint: Which meaning has more than one part, with reasons in it?
+                  hint: This has more than one part, with reasons in it. Which term names the whole thing?
                 - term: Premise
                   meaning: A reason given for the conclusion.
                   hint: Is it the thing being supported, or the thing doing the supporting?
@@ -69,8 +69,8 @@ parts:
                   meaning: A diagram with a box for each claim and an arrow from each reason to what it supports.
                   hint: This one is a picture, not a list.
               extra:
-                - A quarrel between two people who are angry with each other.
-                - A claim that everyone already agrees with.
+                - Quarrel
+                - Fact
               hint: Look at what each term does in an argument.
               explain: >-
                 "Argument" in this course means a case made with reasons, not a
@@ -78,7 +78,7 @@ parts:
                 agrees with; it only has to be offered as a reason.
 
           - match:
-              prompt: "Lecture 1B: explanations. Match each term to its meaning."
+              prompt: "Key words from lecture 1B: explanations"
               pairs:
                 - term: Explanation
                   meaning: An account of why an accepted fact is so.
@@ -96,8 +96,8 @@ parts:
                   meaning: Covering the other premises to see whether a premise is still a reason by itself.
                   hint: This test decides how many arrows a map needs. What do you cover?
               extra:
-                - A reason offered to convince you that a doubtful claim is true.
-                - A word such as "so" or "therefore".
+                - Premise
+                - Indicator word
               hint: Say each term aloud and think of the "glass broke because it fell" example.
               explain: >-
                 "The glass broke because it fell": the explanandum is that the

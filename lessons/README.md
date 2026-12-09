@@ -416,11 +416,12 @@ an item work as on any question.
 
 ### Matching questions
 
-A `match` block matches terms to meanings, for vocabulary:
+A `match` block is for vocabulary. The student sees each meaning once, with a
+drop-down beside it, and picks the term:
 
 ```yaml
       - match:
-          prompt: Match each term to its meaning.
+          prompt: Key words from lecture 1A
           pairs:
             - { term: Premise, meaning: A claim offered as a reason for another claim. }
             - { term: Conclusion, meaning: The claim the reasons are offered for. }
@@ -428,21 +429,26 @@ A `match` block matches terms to meanings, for vocabulary:
               meaning: The fact that an explanation explains.
               hint: Is it doing the explaining, or being explained?   # optional, per pair
               explain: ...                                             # optional, per pair, shown once right
-          extra:                       # optional distractor meanings
-            - A word such as "because" or "so".
+          extra:                       # optional distractor terms
+            - Indicator word
           hint: Go back to the key-terms slide.   # optional; for a wrong pair without its own hint
           explain: ...                 # optional; shown under the block once every pair is right
 ```
 
-What students see: the prompt, "Choose a meaning for each term. Each meaning
-can be used only once" (plus "and some are not used at all" when there are
-`extra` meanings), the meanings listed in full with letters A, B, C…, and under
-them each term with a dropdown (a native select, which works with touch,
-keyboard and screen readers) listing the same lettered meanings. The list shows
-"✓ used for Premise" beside each meaning in use, and the dropdowns say "(used
-for Premise)". Choosing a meaning that another term has moves it to this term.
-**Check answers** marks each pair right (✓, locked; its meaning can't be taken
-by another term) or wrong (✗ with the pair's `hint`, else the block's `hint`,
+A **term is a word or a short phrase** (at most 28 characters), because it has
+to fit a drop-down on a phone: "Linked premises", not "Premises that work
+together". If the lecture's name for something is a whole clause, it is not a
+good matching item; ask about it with a "which are true" question instead.
+`extra` holds terms that fit none of the meanings.
+
+What students see: the prompt, "Choose the term for each meaning. Each term is
+used at most once" (plus "and some are not used at all" when there are `extra`
+terms), then one row per meaning with a drop-down (a native select, which works
+with touch, keyboard and screen readers) listing the block's terms in
+alphabetical order. Nothing is printed twice. The meanings appear in a fixed
+shuffled order. Choosing a term that another row has moves it to this row.
+**Check answers** marks each pair right (✓, locked; its term can't be taken
+by another row) or wrong (✗ with the pair's `hint`, else the block's `hint`,
 else "Not quite. Look again."). The right meaning of a wrong pair is never
 shown, so don't put it in a hint.
 

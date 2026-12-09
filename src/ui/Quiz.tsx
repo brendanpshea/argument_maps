@@ -12,23 +12,22 @@ interface Props {
   /** Author mode's model answer: marks the correct options. */
   showModel?: boolean;
   onPick: (question: number, option: number) => void;
-  /** A `match` pair: choose meaning `option` for this term (-1 clears it). */
+  /** A `match` pair: choose term `option` for this definition (-1 clears it). */
   onMatch: (question: number, option: number) => void;
 }
 
-const LETTERS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
 
 /**
- * A `match` block: each term has a native select listing the block's meanings (letters A, B, …, the
- * same shuffled order for every term). Above, the meanings are listed in full with the term each is
- * used for, so it is plain that each meaning goes with one term. Right pairs lock.
+ * A `match` block: each row shows a definition, and a native select beside it lists the block's
+ * terms (alphabetical, the same list on every row). Nothing is printed twice: the terms appear only
+ * in the selects. A term goes with one definition, so choosing it again moves it. Right pairs lock.
  */
 function MatchGroup({ block, props }: { block: number[]; props: Props }) {
   const { questions, state, verdicts, showModel, stepIndex } = props;
   const first = questions[block[0]];
-  const meanings = first.options;
+  const terms = first.options;
   const usedBy = (o: number) => block.find((i) => state.picks[i][0] === o);
-  const extras = meanings.length > block.length;
+  const extras = terms.length > block.length;
   const allRight = block.every((i) => state.right[i]);
   return (
     <div className="quiz-group match-group" role="group" aria-labelledby={`match-${stepIndex}-${block[0]}`}>
@@ -36,25 +35,9 @@ function MatchGroup({ block, props }: { block: number[]; props: Props }) {
         {first.prompt}
       </h3>
       <p className="quiz-select-note">
-        Choose a meaning for each term. Each meaning can be used only once{extras ? ', and some are not used at all' : ''}.
+        Choose the term for each meaning. Each term is used at most once{extras ? ', and some are not used at all' : ''}.
       </p>
-      <ul className="match-bank" aria-label="Meanings">
-        {meanings.map((m, o) => {
-          const by = usedBy(o);
-          return (
-            <li key={o} className={by !== undefined ? 'is-used' : ''}>
-              <span className="match-letter">{LETTERS[o]}</span>
-              <span className="match-text">{m.text}</span>
-              {by !== undefined && (
-                <span className="match-used">
-                  <span aria-hidden="true">✓ </span>used for {questions[by].term}
-                </span>
-              )}
-            </li>
-          );
-        })}
-      </ul>
-      <div className="match-rows">
+      <ol className="match-rows">
         {block.map((i) => {
           const q = questions[i];
           const right = state.right[i];
@@ -62,24 +45,24 @@ function MatchGroup({ block, props }: { block: number[]; props: Props }) {
           const id = `match-${stepIndex}-${i}`;
           const value = state.picks[i][0] ?? -1;
           return (
-            <div key={i} className={`match-row${right ? ' is-right' : verdict ? ' is-wrong' : ''}`}>
-              <label htmlFor={id} className="match-term">
-                {q.term}
-              </label>
-              <select id={id} value={value} disabled={right || !!showModel} onChange={(e) => props.onMatch(i, Number(e.target.value))}>
-                <option value={-1}>Choose a meaning…</option>
-                {meanings.map((m, o) => {
+            <li key={i} className={`match-row${right ? ' is-right' : verdict ? ' is-wrong' : ''}`}>
+              <select id={id} aria-label="Term" aria-describedby={`${id}-meaning`} value={value} disabled={right || !!showModel} onChange={(e) => props.onMatch(i, Number(e.target.value))}>
+                <option value={-1}>Choose a term…</option>
+                {terms.map((t, o) => {
                   const by = usedBy(o);
                   const other = by !== undefined && by !== i;
                   return (
                     <option key={o} value={o} disabled={other && state.right[by!]}>
-                      {LETTERS[o]}. {m.text}
-                      {other ? ` (used for ${questions[by!].term})` : ''}
+                      {t.text}
+                      {other ? ' (in use)' : ''}
                     </option>
                   );
                 })}
               </select>
-              {showModel && <span className="quiz-key"> ✓ {LETTERS[q.options.findIndex((o) => o.correct)]}</span>}
+              <p className="match-meaning" id={`${id}-meaning`}>
+                {q.definition}
+              </p>
+              {showModel && <span className="quiz-key"> ✓ {q.options.find((o) => o.correct)?.text}</span>}
               <div className="quiz-feedback" aria-live="polite">
                 {right && (
                   <>
@@ -101,10 +84,10 @@ function MatchGroup({ block, props }: { block: number[]; props: Props }) {
                   </>
                 )}
               </div>
-            </div>
+            </li>
           );
         })}
-      </div>
+      </ol>
       {allRight && first.groupExplain && <p className="quiz-explain">{first.groupExplain}</p>}
     </div>
   );
@@ -192,7 +175,7 @@ export function Quiz(props: Props) {
   return (
     <div className="quiz">
       {blocks.map((block) =>
-        questions[block[0]].term !== undefined ? (
+        questions[block[0]].definition !== undefined ? (
           <MatchGroup key={block[0]} block={block} props={props} />
         ) : questions[block[0]].group !== undefined ? (
           <div key={block[0]} className="quiz-group">

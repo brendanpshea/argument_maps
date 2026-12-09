@@ -16,19 +16,19 @@ parts:
       - task: quiz
         title: Match the words
         instructions: >-
-          These are the key words from lectures 2A and 2B. Match each one to
-          its meaning. Two of the meanings are not used.
+          These are the key words from lectures 2A and 2B. Choose the term for
+          each meaning. Two of the terms are not used.
         questions:
           - match:
-              prompt: Match each term to its meaning.
+              prompt: Key words
               pairs:
                 - term: Cover test
                   meaning: Hide the other premises and ask whether this one is still any reason for the conclusion.
-                  hint: Which meaning describes something you do to a premise, one at a time?
-                - term: Premises that work separately
+                  hint: This is something you do to a premise, one at a time. Which term names a check you carry out?
+                - term: Separate reasons
                   meaning: Premises that each give some reason on their own. Each gets its own arrow.
                   hint: Does each premise count on its own here, or only with the others?
-                - term: Premises that work together
+                - term: Linked premises
                   meaning: Premises that are no reason without each other. They share one arrow.
                   hint: Does each premise count on its own here, or only with the others?
                 - term: Intermediate conclusion
@@ -45,14 +45,15 @@ parts:
                   hint: Is it a claim you add, or the space a claim has to fill?
                 - term: Straw man
                   meaning: Pinning on a speaker a claim they would reject, so that it is easier to attack.
-                  hint: Which meaning is about treating a speaker unfairly?
+                  hint: This is a way of treating a speaker unfairly. Which term names it?
               extra:
-                - "The claim the whole argument is for: it is supported, and it supports nothing."
-                - A premise offered with no reason given for it.
+                - Main conclusion
+                - Basic premise
               hint: Go back to the key-terms slides at the end of lectures 2A and 2B.
               explain: >-
-                The two meanings left over are the main conclusion and a basic
-                premise. You will use both words below as well.
+                Two terms were left over. The main conclusion is the claim the
+                whole argument is for. A basic premise is one offered with no
+                reason given for it. You will use both words below as well.
 
       - task: quiz
         title: Arrows and conclusions

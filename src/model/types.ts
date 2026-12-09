@@ -134,8 +134,8 @@ export interface Question {
   explain?: string;
   /** Questions expanded from one `classify` or `match` block share a group number (and the prompt). */
   group?: number;
-  /** A pair from a `match` block: the term whose meaning is chosen (the options are the block's meanings). */
-  term?: string;
+  /** A pair from a `match` block: the definition shown, for which the student chooses a term (the options are the block's terms). */
+  definition?: string;
   /** A `match` block's closing note, on each of its questions; shown once every pair is right. */
   groupExplain?: string;
   /** A picture the question is about, shown between the prompt and the options. */

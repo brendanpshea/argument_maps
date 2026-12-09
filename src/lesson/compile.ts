@@ -37,7 +37,9 @@ const issueList = (e: z.ZodError) => e.issues.map((i) => `${i.path.join('.') || 
 
 /** Limits on a `match` block, so it fits a phone screen (and the saved picks stay small). */
 export const MATCH_MAX_PAIRS = 8;
-export const MATCH_MAX_MEANINGS = 12;
+export const MATCH_MAX_TERMS = 12;
+/** A term is a word or a short phrase: it has to fit a drop-down on a phone. */
+export const MATCH_MAX_TERM_LENGTH = 28;
 
 export const IMAGE_EXTENSIONS = ['png', 'jpg', 'jpeg', 'webp', 'svg', 'gif'];
 
@@ -404,21 +406,26 @@ function compileQuestions(
       const parsed = quizMatchSchema.safeParse(entry);
       if (!parsed.success) return fail(`${label} (match): ${issueList(parsed.error)}`);
       const m = parsed.data.match;
-      const terms = m.pairs.map((p) => p.term.trim());
-      const meanings = [...m.pairs.map((p) => p.meaning.trim()), ...(m.extra ?? []).map((e) => e.trim())];
+      const meanings = m.pairs.map((p) => p.meaning.trim());
+      const terms = [...m.pairs.map((p) => p.term.trim()), ...(m.extra ?? []).map((e) => e.trim())];
       if (m.pairs.length < 2) fail(`${label} (match) needs at least 2 pairs`);
       if (m.pairs.length > MATCH_MAX_PAIRS) fail(`${label} (match) has ${m.pairs.length} pairs; split it into blocks of at most ${MATCH_MAX_PAIRS}`);
-      if (meanings.length > MATCH_MAX_MEANINGS) fail(`${label} (match) has ${meanings.length} meanings; use at most ${MATCH_MAX_MEANINGS}, extras included`);
+      if (terms.length > MATCH_MAX_TERMS) fail(`${label} (match) has ${terms.length} terms; use at most ${MATCH_MAX_TERMS}, extras included`);
       if (terms.some((t) => !t) || meanings.some((t) => !t)) fail(`${label} (match) has an empty term or meaning`);
-      if (new Set(terms).size !== terms.length) fail(`${label} (match) lists the same term twice`);
-      if (new Set(meanings).size !== meanings.length) fail(`${label} (match) lists the same meaning twice (extras included)`);
-      // One shuffled list of meanings for the whole block, so every term offers the same list in the same order.
-      const order = stableShuffle(meanings, (t) => `${meanings.indexOf(t)}:${t}`, `${seed}:${k}`);
-      m.pairs.forEach((p, j) => {
+      if (terms.some((t) => t.length > MATCH_MAX_TERM_LENGTH)) fail(`${label} (match): a term is a word or short phrase (at most ${MATCH_MAX_TERM_LENGTH} characters); "${terms.find((t) => t.length > MATCH_MAX_TERM_LENGTH)}" is too long`);
+      const lower = terms.map((t) => t.toLowerCase());
+      if (new Set(lower).size !== lower.length) fail(`${label} (match) lists the same term twice (extras included)`);
+      if (new Set(meanings).size !== meanings.length) fail(`${label} (match) lists the same meaning twice`);
+      // One list of terms for the whole block, in alphabetical order, so every definition offers the same list.
+      const order = [...terms].sort((x, y) => x.localeCompare(y, 'en', { sensitivity: 'base' }));
+      // The definitions are shuffled, so their order gives nothing away (the terms are in alphabetical order).
+      const rows = stableShuffle(m.pairs.map((_, j) => j), (j) => `${j}:${meanings[j]}`, `${seed}:${k}`);
+      rows.forEach((j) => {
+        const p = m.pairs[j];
         out.push({
           prompt: m.prompt,
-          term: terms[j],
-          options: order.map((t) => ({ text: t, correct: t === meanings[j] })),
+          definition: meanings[j],
+          options: order.map((t) => ({ text: t, correct: t === terms[j] })),
           select: 'one',
           poll: false,
           hint: p.hint ?? m.hint,

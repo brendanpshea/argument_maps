@@ -92,14 +92,14 @@ export function pickOption(q: Question, picks: number[], option: number): number
 }
 
 /**
- * A `match` pair: the term at `question` gets meaning `option` (-1 clears it). A meaning goes with one
- * term at a time, so another unlocked term of the same block that had it loses it. A meaning held by a
- * pair that is already right (locked) can't be taken. Returns the new state and the questions changed.
+ * A `match` pair: the definition at `question` gets term `option` (-1 clears it). A term goes with one
+ * definition at a time, so another unlocked definition of the same block that had it loses it. A term
+ * held by a pair that is already right (locked) can't be taken. Returns the new state and the questions changed.
  */
 export function pickMatch(questions: Question[], state: QuizState, question: number, option: number): { state: QuizState; changed: number[] } {
   const q = questions[question];
-  if (state.right[question] || q.term === undefined) return { state, changed: [] };
-  const sameBlock = (i: number) => i !== question && questions[i].group === q.group && questions[i].term !== undefined;
+  if (state.right[question] || q.definition === undefined) return { state, changed: [] };
+  const sameBlock = (i: number) => i !== question && questions[i].group === q.group && questions[i].definition !== undefined;
   if (option >= 0 && questions.some((_, i) => sameBlock(i) && state.right[i] && state.picks[i][0] === option)) return { state, changed: [] };
   const next = structuredClone(state);
   next.picks[question] = option >= 0 && option < q.options.length ? [option] : [];

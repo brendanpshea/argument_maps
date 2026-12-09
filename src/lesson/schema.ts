@@ -165,14 +165,14 @@ export const quizClassifySchema = z
   })
   .strict();
 
-/** Vocabulary matching: each term gets one meaning from a shuffled list (the pairs' meanings plus any `extra`). */
+/** Vocabulary matching: each meaning is shown, and the student picks its term from a list (the pairs' terms plus any `extra`). */
 export const quizMatchSchema = z
   .object({
     match: z
       .object({
         prompt: z.string(),
         pairs: z.array(z.object({ term: text, meaning: text, hint: z.string().optional(), explain: z.string().optional() }).strict()),
-        /** Meanings that belong to no term (distractors). */
+        /** Terms that fit none of the meanings (distractors). */
         extra: z.array(text).optional(),
         /** Shown for a wrong pair that has no `hint` of its own. */
         hint: z.string().optional(),

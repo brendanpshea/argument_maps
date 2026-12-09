@@ -270,7 +270,7 @@ const match = `      - match:
             - { term: Premise, meaning: A reason. }
             - { term: Conclusion, meaning: What the reasons are for., hint: Which one is argued for? }
             - { term: Explanandum, meaning: What is explained. }
-          extra: [A signal word.]
+          extra: [Indicator word]
           hint: Look at the key-terms slide.
           explain: Well done.`;
 
@@ -278,16 +278,19 @@ describe('match blocks', () => {
   const lesson = compileLesson(matchLesson(match));
   const qs = lesson.steps[0].questions;
 
-  it('become one single-choice question per pair, sharing one shuffled list of meanings', () => {
-    expect(qs.map((q) => q.term)).toEqual(['Premise', 'Conclusion', 'Explanandum']);
+  it('become one single-choice question per pair: a definition, with one alphabetical list of terms', () => {
+    expect([...qs.map((q) => q.definition)].sort()).toEqual(['A reason.', 'What is explained.', 'What the reasons are for.']);
     expect(new Set(qs.map((q) => q.group)).size).toBe(1);
     expect(qs.every((q) => q.select === 'one' && q.options.length === 4)).toBe(true);
-    expect(qs[1].options.map((o) => o.text)).toEqual(qs[0].options.map((o) => o.text));
-    expect(qs.map((q) => q.options.find((o) => o.correct)!.text)).toEqual(['A reason.', 'What the reasons are for.', 'What is explained.']);
+    expect(qs[1].options.map((o) => o.text)).toEqual(['Conclusion', 'Explanandum', 'Indicator word', 'Premise']);
+    expect(qs[0].options.map((o) => o.text)).toEqual(qs[1].options.map((o) => o.text));
+    const termFor = Object.fromEntries(qs.map((q) => [q.definition, q.options.find((o) => o.correct)!.text]));
+    expect(termFor).toEqual({ 'A reason.': 'Premise', 'What the reasons are for.': 'Conclusion', 'What is explained.': 'Explanandum' });
     // Deterministic: the same order every time.
-    expect(compileLesson(matchLesson(match)).steps[0].questions[0].options).toEqual(qs[0].options);
-    expect(qs[1].hint).toBe('Which one is argued for?');
-    expect(qs[0].hint).toBe('Look at the key-terms slide.');
+    expect(compileLesson(matchLesson(match)).steps[0].questions.map((q) => q.definition)).toEqual(qs.map((q) => q.definition));
+    const byDef = (d: string) => qs.find((q) => q.definition === d)!;
+    expect(byDef('What the reasons are for.').hint).toBe('Which one is argued for?');
+    expect(byDef('A reason.').hint).toBe('Look at the key-terms slide.');
     expect(qs[0].groupExplain).toBe('Well done.');
   });
 
@@ -296,13 +299,14 @@ describe('match blocks', () => {
     bad('      - match: { prompt: P, pairs: [{ term: A, meaning: a }] }', /needs at least 2 pairs/);
     bad('      - match: { prompt: P, pairs: [{ term: A, meaning: a }, { term: A, meaning: b }] }', /same term twice/);
     bad('      - match: { prompt: P, pairs: [{ term: A, meaning: a }, { term: B, meaning: a }] }', /same meaning twice/);
-    bad('      - match: { prompt: P, pairs: [{ term: A, meaning: a }, { term: B, meaning: b }], extra: [a] }', /same meaning twice/);
+    bad('      - match: { prompt: P, pairs: [{ term: A, meaning: a }, { term: B, meaning: b }], extra: [a] }', /same term twice/);
     bad('      - match: { prompt: P, pairs: [{ term: A, meaning: a }, { term: B, meaning: b }], typo: 1 }', /question 1 \(match\)/);
+    bad('      - match: { prompt: P, pairs: [{ term: Premises that work separately from each other, meaning: a }, { term: B, meaning: b }] }', /word or short phrase/);
     const many = Array.from({ length: 9 }, (_, i) => `{ term: T${i}, meaning: m${i} }`).join(', ');
     bad(`      - match: { prompt: P, pairs: [${many}] }`, /at most 8/);
   });
 
-  it('each meaning goes with one term: choosing it again moves it, but never off a right pair', () => {
+  it('each term goes with one meaning: choosing it again moves it, but never off a right pair', () => {
     const correct = (i: number) => qs[i].options.findIndex((o) => o.correct);
     let s = emptyQuizState(qs);
     s = pickMatch(qs, s, 0, correct(1)).state;
@@ -311,27 +315,27 @@ describe('match blocks', () => {
     expect(moved.state.picks[0]).toEqual([]);
     s = moved.state;
     s = pickMatch(qs, s, 0, correct(0)).state;
-    s = pickMatch(qs, s, 2, correct(0)).state; // wrong: takes Premise's meaning
+    s = pickMatch(qs, s, 2, correct(0)).state; // wrong: takes the first row's term
     expect(s.picks[0]).toEqual([]);
     s = pickMatch(qs, s, 0, correct(0)).state;
     s = pickMatch(qs, s, 2, correct(2)).state;
     const checked = checkQuiz(qs, s);
     expect(quizPassed(checked.state)).toBe(true);
-    // A right pair is locked, and its meaning can't be taken.
+    // A right pair is locked, and its term can't be taken.
     const locked = { ...checked.state, right: [true, false, false] };
     expect(pickMatch(qs, locked, 1, correct(0)).changed).toEqual([]);
     expect(pickMatch(qs, locked, 0, correct(1)).changed).toEqual([]);
     expect(pickMatch(qs, locked, 1, -1).state.picks[1]).toEqual([]);
   });
 
-  it('marks pairs right or wrong without naming the right meaning, and scores per pair', () => {
+  it('marks pairs right or wrong without naming the right term, and scores per pair', () => {
     const correct = (i: number) => qs[i].options.findIndex((o) => o.correct);
-    const extra = qs[0].options.findIndex((o) => o.text === 'A signal word.');
+    const extra = qs[0].options.findIndex((o) => o.text === 'Indicator word');
     let s = emptyQuizState(qs);
     s.picks = [[correct(0)], [extra], [correct(2)]];
     const first = checkQuiz(qs, s);
     expect(first.state.right).toEqual([true, false, true]);
-    expect(first.verdicts[1]!.messages).toEqual(['Which one is argued for?']);
+    expect(first.verdicts[1]!.messages).toEqual([qs[1].hint]);
     for (const v of first.verdicts) for (const o of qs[1].options.filter((x) => x.correct)) expect((v?.messages ?? []).join(' ')).not.toContain(o.text);
     const second = checkQuiz(qs, { ...first.state, picks: [[correct(0)], [correct(1)], [correct(2)]] });
     expect(quizPassed(second.state)).toBe(true);
@@ -367,7 +371,7 @@ describe('sample-coached lesson', () => {
   it('uses all three features', () => {
     expect(lesson.steps.some((s) => s.coach.length)).toBe(true);
     expect(lesson.parts.some((p) => p.claimMode === 'tap' && p.kind === 'explanation')).toBe(true);
-    expect(lesson.steps[0].questions.some((q) => q.term)).toBe(true);
+    expect(lesson.steps[0].questions.some((q) => q.definition)).toBe(true);
     expect(lesson.steps[0].questions.some((q) => q.select === 'all')).toBe(true);
   });
 });

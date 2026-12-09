@@ -14,7 +14,7 @@ parts:
         instructions: Two warm-up questions on the words used for the parts of an argument.
         questions:
           - match:
-              prompt: Match each term to its meaning.
+              prompt: Key words
               pairs:
                 - term: Premise
                   meaning: A claim offered as a reason for another claim.
@@ -24,7 +24,7 @@ parts:
                   meaning: The fact that an explanation explains.
                   hint: Is it the thing doing the explaining, or the thing being explained?
               extra:
-                - A word such as "because" or "so".
+                - Indicator word
               hint: Think about what each one does in a passage.
               explain: Signal words such as "because" and "so" help you find premises and conclusions, but they are not claims themselves.
 
