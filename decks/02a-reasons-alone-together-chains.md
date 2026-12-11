@@ -4,7 +4,7 @@
 
 Unit 2: Structure
 
-Note: 75 minutes. Opening 6 · The cover test 12 · Separate and shared arrows 14 · Chains 14 · Mixed arguments 14 · Putting it together 10 · Review 5. The deck doubles as the textbook chapter, so it is longer than you will show: slides marked "Reference" in their notes can be left for the reading. Each block teaches one outcome in the same order: the idea, worked examples, then a question the student answers alone. Sherlock Holmes's case "Silver Blaze" is the story thread (the dog, the case against Simpson, the curry chain and the closing map); it is not the topic. The other voices are Susan B. Anthony, Bertrand Russell, Lewis Carroll, John Stuart Mill, the film Moneyball, Steve Jobs, Frederick Douglass and Epicurus, with course-written passages on paying plasma donors, a tax on candy and a four-day week. Unstated premises are lecture 2B: wherever an argument here needs a premise its author left out, the deck writes it in and says so.
+Note: 75 minutes. Opening 6 · The cover test on harder cases 12 · Separate and shared arrows 14 · Chains 14 · Mixed arguments 14 · Putting it together 10 · Review 5. The deck doubles as the textbook chapter, so it is longer than you will show: slides marked "Reference" in their notes can be left for the reading. Each block teaches one outcome in the same order: the idea, worked examples, then a question the student answers alone. Sherlock Holmes's case "Silver Blaze" is the story thread (the dog, the case against Simpson, the curry chain and the closing map); it is not the topic. The other voices are Susan B. Anthony, Lewis Carroll, John Stuart Mill, the film Moneyball, Steve Jobs, Frederick Douglass and Epicurus, with course-written passages on paying plasma donors, a tax on candy and a four-day week, and short everyday ones (a taqueria, a used car, a choir, a puppy) for the cover test. Unstated premises are lecture 2B: wherever an argument here needs a premise its author left out, the deck writes it in and says so.
 
 ---
 
@@ -51,7 +51,7 @@ A doctor's diagnosis, a court case, a news story and a friend's advice usually r
 
 The same knowledge tells you where to push when you disagree with someone. If their reasons work together, you only need to knock out one of them. If they work separately, you will have to deal with each.
 
-Note: One minute. Last lecture introduced separate and shared arrows briefly; this lecture teaches them in full and adds chains.
+Note: One minute. Last lecture taught separate and shared arrows and the cover test on two-premise arguments; this lecture takes the test to harder cases, shows what a false premise does to each shape, and adds chains.
 
 ---
 
@@ -60,66 +60,68 @@ Note: One minute. Last lecture introduced separate and shared arrows briefly; th
 <!-- outcomes -->
 <!-- outcome: none -->
 
-By the end of this lecture you can:
+By the end you can:
 
-1. **Use** the cover test to decide whether premises work separately or together.
+1. **Use** the cover test on harder cases: three or more premises, and weak reasons.
 2. **Map** separate reasons and shared reasons, and **say** what happens to each when a premise is false.
 3. **Spot** an intermediate conclusion and **map** a chain of reasoning.
 4. **Map** an argument that mixes separate reasons, shared reasons and chains.
 
 Reading:
-These four outcomes are what the lecture is for. Each gets its own section, in this order. In every section you first see the idea, then examples worked for you, and only then a question to try alone. The "Check yourself" slide at the end has one question for each outcome. The next lecture, 2B, is about premises an arguer leaves unsaid.
+These four outcomes are what the lecture is for. The first builds on the cover test from lecture 1A; the other three are new. Each gets its own section, in this order. In every section you first see the idea, then examples worked for you, and only then a question to try alone. The "Check yourself" slide at the end has one question for each outcome. The next lecture, 2B, is about premises an arguer leaves unsaid.
 
 Note: Thirty seconds.
 
 ---
 
-## Two ways reasons can work
+## From last lecture: the cover test
 
 <!-- outcome: 1 teach -->
 
-| | Work **separately** | Work **together** |
-|---|---|---|
-| Each premise on its own | is still a reason | is not a reason without the others |
-| On a map | one arrow each | one shared arrow |
-| Like | witnesses who each saw something | the two halves of a torn ticket |
+<div style="display: flex; gap: 1em; align-items: flex-start;">
+<div style="flex: 1; min-width: 0;">
 
-The **cover test** tells you which.
-
-Reading:
-Last lecture you met two kinds of map. In one, each premise had its own arrow. In the other, two premises were joined and shared a single arrow. This lecture is about telling them apart and about why it matters.
-
-Premises *work separately* when each one, on its own, gives some reason to accept the conclusion. Think of witnesses who each saw something: each one's story counts for something, even if the others are never heard. Premises *work together* when none of them is a reason without the others. Think of the two halves of a torn ticket: neither half gets you in.
-
-Other books call separate premises *convergent* and premises that work together *linked*. We will use the plain words, but you may meet the others.
-
-Note: Board: two maps from 1A side by side, the flu shot (separate) and Elizabeth's vote (together).
-
----
-
-## The cover test, step by step
-
-<!-- outcome: 1 teach -->
-
-```flow dir=right
-pick: Choose one premise
-cover: Cover all the others
-q: Is it still a reason for the conclusion?   [question]
-own: It gets its own arrow    [key]
-share: It shares an arrow with the premises it needs   [key]
-pick -> cover -> q
-q -> own : yes
-q -> share : no
+```passage
+[c: We should get lunch at the taqueria.] [p1: It's cheap], and [p2: it's close].
 ```
 
-Do this for every premise in turn.
+```argmap
+C*: We should get lunch at the taqueria
+P1: It's cheap
+P2: It's close
+P1 -> C
+P2 -> C
+```
+
+</div>
+<div style="flex: 1; min-width: 0;">
+
+```passage
+[c: The taqueria is closed today.] [p1: It's closed every Sunday], and [p2: today is Sunday].
+```
+
+```argmap
+C*: The taqueria is closed today
+P1: It's closed every Sunday
+P2: Today is Sunday
+P1 + P2 -> C
+```
+
+</div>
+</div>
+
+Still any reason with the others covered? Its own arrow. If not, a shared one.
 
 Reading:
-The cover test is a procedure. Take one premise. Cover the others, with your hand or in your head. Then ask: does this premise, alone, still give me any reason to believe the conclusion? Read it aloud with "so" in the middle: "Premise, so conclusion." If that makes some sense, the premise works separately and gets its own arrow. If it makes no sense until you uncover another premise, the two work together and share an arrow.
+You met the cover test in lecture 1A, with the flu shot and Elizabeth's vote. Here it is again on two short arguments about the same taqueria.
 
-Two cautions. First, the test asks whether a premise is *any* reason alone, not whether it is a *strong* one. Two weak reasons that each point the same way still work separately, even though the case is much better with both. Second, do the test for every premise. An argument can have one premise that works alone and two others that only work as a pair.
+On the left, cover "it's close": "it's cheap, so we should get lunch there" still makes sense. Cover "it's cheap": "it's close, so we should get lunch there" makes sense too. Each premise is a reason alone, so each gets its own arrow. On the right, cover "today is Sunday": a place that closes on Sundays tells you nothing about today. Cover the other premise: that today is Sunday tells you nothing about the taqueria. Neither is a reason without the other, so they share one arrow.
 
-Note: Two clicks' worth of talk, no fragments. Students should say "premise, so conclusion" aloud for the examples that follow.
+Other books call premises with their own arrows *convergent* and premises that share an arrow *linked*. This course uses the plain words.
+
+The rest of this section takes the test to two kinds of argument that lecture 1A did not reach: arguments with three or more premises, and arguments whose reasons are weak.
+
+Note: One minute: this is review, not new teaching. Both arguments are written for the course. Ask for the read-aloud check on one arrow of each map ("…, so …").
 
 ---
 
@@ -127,94 +129,138 @@ Note: Two clicks' worth of talk, no fragments. Students should say "premise, so 
 
 <!-- outcome: 1 model -->
 
-In 1872, when New York's law let only men vote, Susan B. Anthony voted in the US election and was arrested. Before her trial she argued that she had broken no law. Her key step, in plain words:
+In 1872 Susan B. Anthony voted in the US election and was arrested. Her defense, in plain words:
 
 ```passage
 [p1@1: The Constitution says that all persons born or naturalized in the United States are citizens.] [p2@1: Women are persons.] {So}@1 [c@1: women are citizens.]
 ```
 
-<p class="fragment" data-fragment-index="2"><strong>1.</strong> Cover P2. Does P1 alone say anything about women? No.</p>
-<p class="fragment" data-fragment-index="3"><strong>2.</strong> Cover P1. Does "women are persons" alone make anyone a citizen? No. They work <strong>together</strong>.</p>
-
-Reading:
-Susan B. Anthony spent most of her life campaigning for women's right to vote in the United States. In November 1872 she and other women in Rochester, New York, voted in the presidential election, and she was arrested for it. While she waited for her trial in 1873 she gave a speech across her county called "Is It a Crime for a U.S. Citizen to Vote?" The Fourteenth Amendment to the Constitution, added in 1868, says that all persons born or naturalized in the United States are citizens. Anthony's case rested on that, plus one more claim. In her own words: "The only question left to be settled now is: Are women persons? And I hardly believe any of our opponents will have the hardihood to say they are not. Being persons, then, women are citizens" [@anthony-1873]. ("Hardihood" means nerve.)
-
-The passage on the slide is her step in plain words, with both premises stated. Apply the cover test. Cover the second premise: a rule about "all persons" tells you nothing about women until you know that women are persons. Cover the first: being a person does not make anyone a citizen without a rule that says persons born here are citizens. Neither premise is a reason alone, so they share one arrow. This is a rule plus a case, the commonest pair that works together. (She was convicted all the same. Women in every state won the vote in 1920.)
-
-Note: Three clicks. The slide passage is written for the course from Anthony's argument; it is not a quotation. Her words in the Reading are checked against Wikisource, "On Women's Rights to Vote" (https://en.wikisource.org/w/index.php?title=On_Women%27s_Rights_to_Vote&action=raw), the last paragraph. That text is an abridged version with no scan behind it, and in it the sentence before her question cites dictionary definitions of "citizen", not the Fourteenth Amendment. Fuller printed versions of the speech quote the amendment, but no fuller text was opened, so the amendment premise on the slide is stated as the amendment's content, not as her words. The arrest and the speech title are checked against Wikipedia, "Susan B. Anthony".
-
----
-
-## Worked example: Russell on two laws
-
-<!-- outcome: 1 model -->
-
-In 1928 the philosopher Bertrand Russell made fun of the English blasphemy laws:
-
-```passage
-[p1@1: In England under the blasphemy laws it is illegal to express disbelief in the Christian religion.] [p2@1: It is also illegal to teach what Christ taught on the subject of non-resistance.] {Therefore}@1, [c@1: whoever wishes to avoid being a criminal must profess to agree with Christ's teachings but must avoid saying what that teaching was.]
+```argmap
+C*: Women are citizens
+P1: The Constitution says that all persons born or naturalized in the United States are citizens   @2
+P2: Women are persons   @3
+P1 + P2 -> C  @4
 ```
 
-<p class="credit">[@russell-1928]</p>
-
-<p class="fragment" data-fragment-index="2"><strong>1.</strong> Cover P2. Does P1 alone show you must not say what the teaching was? No.</p>
-<p class="fragment" data-fragment-index="3"><strong>2.</strong> Cover P1. Does P2 alone show you must claim to agree? No. They work <strong>together</strong>.</p>
+<p class="fragment" data-fragment-index="4">Cover either premise: the other says nothing about women as citizens. <strong>One shared arrow.</strong></p>
 
 Reading:
-Bertrand Russell was a British philosopher who liked to show that a rule had absurd results. Here he takes two laws and puts them side by side. "Non-resistance" is the teaching that you should not fight back against someone who harms you ("turn the other cheek").
+Susan B. Anthony spent most of her life campaigning for women's right to vote in the United States. In November 1872, when New York's law let only men vote, she and other women in Rochester, New York, voted in the presidential election, and she was arrested for it. While she waited for her trial in 1873 she gave a speech across her county called "Is It a Crime for a U.S. Citizen to Vote?" The Fourteenth Amendment to the Constitution, added in 1868, says that all persons born or naturalized in the United States are citizens. Anthony's case rested on that, plus one more claim. In her own words: "The only question left to be settled now is: Are women persons? And I hardly believe any of our opponents will have the hardihood to say they are not. Being persons, then, women are citizens" [@anthony-1873]. ("Hardihood" means nerve.)
 
-Cover the second premise. The first law tells you that you must not express disbelief, so you had better seem to agree. It says nothing about keeping quiet on what the teaching was. Cover the first premise instead. The second law tells you not to teach what Christ taught, and says nothing about having to claim agreement. Each premise gives you only half of the conclusion. The joke only works when the two laws are combined, so they share one arrow.
+The passage on the slide is her step in plain words, with both premises stated. The map is built the usual way: the conclusion at the top, then one box for each premise, then the cover test. Cover the second premise: a rule about "all persons" tells you nothing about women until you know that women are persons. Cover the first: being a person does not make anyone a citizen without a rule that says persons born here are citizens. Neither premise is a reason alone, so they share one arrow. This is a rule plus a case, the commonest pair that works together, just like Elizabeth's vote in lecture 1A and the taqueria on the last slide. (She was convicted all the same. Women in every state won the vote in 1920.)
 
-Note: Three clicks. Checked against the quotation printed in Salmon, Introduction to Logic and Critical Thinking (exercise set 1.2), which cites Skeptical Essays; the first edition itself was not opened.
+Note: Four clicks: the marks, then the map box by box. The slide passage is written for the course from Anthony's argument; it is not a quotation. Her words in the Reading are checked against Wikisource, "On Women's Rights to Vote" (https://en.wikisource.org/w/index.php?title=On_Women%27s_Rights_to_Vote&action=raw), the last paragraph. That text is an abridged version with no scan behind it, and in it the sentence before her question cites dictionary definitions of "citizen", not the Fourteenth Amendment. Fuller printed versions of the speech quote the amendment, but no fuller text was opened, so the amendment premise on the slide is stated as the amendment's content, not as her words. The arrest and the speech title are checked against Wikipedia, "Susan B. Anthony".
 
 ---
 
-## Worked example: four quick verdicts
+## Harder case: a weak reason is still a reason
 
+<!-- outcome: 1 teach -->
 <!-- outcome: 1 model -->
 
-| Argument | Cover test | Verdict |
-|---|---|---|
-| "Ned must be on guard tonight: one lad always sits up with the horses, and it is Ned's turn." | Either half alone says nothing about Ned tonight | **Together** |
-| "Edith is honest: she refused the stranger's money, and she told Ned at once." | Each alone is some reason | **Separately** |
-| "Irene took the early train or the late one, and she wasn't on the late one. So she took the early one." | Either alone: nothing follows | **Together** |
-| "Silas's horse may win: it is fast, and the favorite is lame." | Each alone is a weak reason, but a reason | **Separately** |
+Ned is looking at a used car:
 
-A rule plus a case, or an either-or plus ruling one out, work together.
+```passage
+[c@1: This car is probably a good buy.] [p1@1: It has had only one owner], and [p2@1: the tires look almost new].
+```
+
+```argmap
+C*: This car is probably a good buy
+P1: It has had only one owner   @2
+P2: The tires look almost new   @3
+P1 -> C  @4
+P2 -> C  @4
+```
+
+<p class="fragment" data-fragment-index="4">Neither is enough alone, but each is <em>some</em> reason. <strong>Two arrows.</strong></p>
 
 Reading:
-Four short arguments, using names from "Silver Blaze" and the other Holmes stories. Try the cover test on each before you read the verdict.
+Here is a trap. Neither of Ned's reasons is much to go on. One careful owner is a good sign, but that owner may have driven the car hard. New-looking tires are a good sign, but a seller may have put them on just to sell it. So it is tempting to say "neither premise works alone, so they must work together", and draw one shared arrow.
 
-The first is a general rule (one lad always sits up) plus a particular fact (it is Ned's turn). Rules and cases are the most common pair that works together: the rule says nothing about Ned, and "it's Ned's turn" means nothing without the rule. The third is an either-or plus a fact that rules one option out, which is another pair that only works together.
+That mixes up two questions. The cover test does not ask whether a premise is *enough* on its own. It asks whether it is *any* reason at all. Cover the tires: "it has had only one owner, so it is probably a good buy" makes some sense. Cover the owner: "the tires look almost new, so it is probably a good buy" makes some sense too. Each is a weak reason, but each is a reason, so each gets its own arrow.
 
-The second and fourth work separately. The fourth is the one to notice. "It is fast" is not much of a reason alone, and neither is "the favorite is lame", but each is *some* reason. The cover test asks whether a premise is a reason at all, not whether it is enough. Two weak separate reasons make a better case than one, and they still get an arrow each.
+Compare the taqueria that closes on Sundays. There, with one premise covered, the other gave no reason at all. Here, with one covered, the other gives a little. Two weak separate reasons make a better case than one, and they still get an arrow each. If one turned out false, the other would still count for something.
 
-Note: The names are from "Silver Blaze" (Ned Hunter, Edith Baxter, Silas Brown) and "A Scandal in Bohemia" (Irene Adler). The four sentences are written for the course.
+Note: Four clicks: the marks, the two boxes, then both arrows. Written for the course; Ned Hunter is a stable lad in "Silver Blaze". Students who say "neither is enough alone" are right; ask them whether either is any reason at all.
 
 ---
 
-## Try it: separate or together?
+## Harder case: three premises, tested one at a time
+
+<!-- outcome: 1 teach -->
+<!-- outcome: 1 model -->
+
+```passage
+[c@1: Edith shouldn't join the choir this fall.] [p1@1: She's already taking two night classes.] And [p2@1: the choir rehearses on Thursday nights], and [p3@1: Edith works every Thursday night].
+```
+
+```argmap
+C*: Edith shouldn't join the choir this fall
+P1: She's already taking two night classes   @2
+P2: The choir rehearses on Thursday nights   @3
+P3: Edith works every Thursday night   @3
+P1 -> C  @2
+P2 + P3 -> C  @4
+```
+
+<p class="fragment" data-fragment-index="2"><strong>1.</strong> Cover P2 and P3: P1 is still a reason. Its own arrow.</p>
+<p class="fragment" data-fragment-index="4"><strong>2.</strong> P2 alone, or P3 alone: no reason. <strong>One shared arrow.</strong></p>
+
+Reading:
+With three or more premises, the test has to be done for each premise in turn, because the answer can differ from one premise to the next.
+
+Start with "she's already taking two night classes". Cover the other two: "she's already taking two night classes, so she shouldn't join the choir" makes sense. She is busy, and a choir takes more evenings. So that premise gets its own arrow.
+
+Now "the choir rehearses on Thursday nights". Cover the rest: by itself it says nothing about Edith. Then "Edith works every Thursday night": by itself it says nothing about the choir. Uncover both, and together they are a reason: she could not come to rehearsals. So those two share one arrow.
+
+The finished map has two arrows into the conclusion, one from a single premise and one from a pair. If Edith changed her shift, the shared arrow would fail, and the night classes would still be a reason. An argument can have any mix of the two shapes, so never stop after testing the first premise.
+
+Note: Four clicks: the marks, P1 with its arrow, the other two boxes, the shared arrow. Written for the course; Edith Baxter is the maid in "Silver Blaze". Students should do the test aloud premise by premise.
+
+---
+
+## Try it: three premises
 
 <!-- outcome: 1 practice -->
 
-Q: "Nobody climbed in to drug the stable-boy: the door was locked all night, and the window is too small for a man to get through." Separate or together?
+Helen wants to adopt a puppy from the animal shelter. Her friend writes:
 
-Q: In a comic poem of 1876, a ship's captain lands his crew on an island and says: "Just the place for a Snark! I have said it thrice: What I tell you three times is true." Separate or together?
+```passage marks=off
+You shouldn't try to adopt that puppy. Your lease doesn't allow pets. Besides, the shelter only gives puppies to homes with a fenced yard, and your yard has no fence.
+```
 
-Q: "Irene should take the job in Chicago: it pays more, and her sister lives there." Separate or together?
-
-<p class="credit">[@carroll-1876, Fit the First]</p>
+Q: Use the cover test on each premise in turn, then map the argument. How many arrows point at the conclusion?
 
 Reading:
-Use the cover test on each before reading on.
+Test each of the three premises before you draw anything: cover the other two and ask whether this one is still any reason to think Helen shouldn't try to adopt the puppy. Then draw your map, and check it by reading each arrow aloud as "…, so …". The answer is on the next slide.
 
-(1) Together. Cover the window: a locked door does not show nobody climbed in, because they might have come through the window. Cover the door: a small window does not show it either, because they might have used the door. Only the two together close off both ways in. (This is a real detail from "Silver Blaze".)
+Note: Three minutes. Written for the course; Helen Stoner is the client in Holmes's "The Speckled Band". Same form as the choir example: one premise alone, two that work only as a pair.
 
-(2) Together. The captain, the Bellman in Lewis Carroll's *The Hunting of the Snark*, gives two premises: he has said it three times, and what he says three times is true. Cover either, and nothing follows. Notice that saying the same thing three times is not three reasons. It is one claim, repeated, plus a rule about repetition, and the rule is false.
+---
 
-(3) Separately. Better pay is some reason to take the job even if her sister lived elsewhere, and having her sister nearby is some reason even if the pay were the same.
+## One way to map it
 
-Note: Reference if short of time. The Snark lines are checked against Project Gutenberg ebook 13 (verse line breaks run together). The first item paraphrases the story: Holmes learns that the boy locked the door and that the window was too small for a man.
+<!-- outcome: 1 model -->
+
+```argmap
+C*: Helen shouldn't try to adopt that puppy
+P1: Helen's lease doesn't allow pets
+P2: The shelter only gives puppies to homes with a fenced yard
+P3: Helen's yard has no fence
+P1 -> C
+P2 + P3 -> C
+```
+
+Two arrows: the lease alone, and the shelter's rule with the yard.
+
+Reading:
+Cover the other two and ask about the lease: "your lease doesn't allow pets, so you shouldn't try to adopt that puppy" makes sense on its own. So the lease gets its own arrow. The word "besides" is a hint: it often marks a separate reason.
+
+Now the shelter's rule. Alone, a rule about fenced yards says nothing about Helen. Her unfenced yard, alone, says nothing about adopting. Together they show that the shelter would turn her down, so they share one arrow.
+
+If Helen put up a fence, the shared arrow would fail, and the lease would still be a reason. If her landlord changed the lease, the lease's arrow would go, and the shelter's rule would still be a reason.
+
+Note: If a student joined all three premises on one arrow, ask them to cover P2 and P3 and read P1's arrow aloud.
 
 ---
 
@@ -363,16 +409,16 @@ John Stuart Mill, 1859, on why no opinion should be silenced:
 
 > First, if any opinion is compelled to silence, that opinion may, for aught we can certainly know, be true. … Secondly, though the silenced opinion be an error, it may, and very commonly does, contain a portion of truth
 
-<p class="credit">[@mill-1859, ch. 2]</p>
+<p class="credit">[@mill-1859, ch. 2]; [@carroll-1876, Fit the First]</p>
 
 Q: Map Mill's two reasons. If the second turned out to be false, what would be left of his case?
 
-Q: Map the Snark captain's argument from earlier ("I have said it thrice: What I tell you three times is true"). If his rule is false, what is left?
+Q: In a comic poem of 1876, a ship's captain lands his crew on an island and says: "Just the place for a Snark! I have said it thrice: What I tell you three times is true." Map his argument. If his rule is false, what is left?
 
 Reading:
-Draw both maps before turning to the next slide. "For aught we can certainly know" is old-fashioned English for "for all we know for sure". Mill's conclusion comes just before this passage: freedom of opinion, and of expressing it, is necessary.
+Draw both maps before turning to the next slide. "For aught we can certainly know" is old-fashioned English for "for all we know for sure". Mill's conclusion comes just before this passage: freedom of opinion, and of expressing it, is necessary. The captain is the Bellman in Lewis Carroll's *The Hunting of the Snark*; a Snark is an imaginary creature the crew is hunting.
 
-Note: Three or four minutes. Mill is checked against the text of On Liberty printed in Cahn, Exploring Philosophy, ch. 2 ("four distinct grounds"); two cuts marked. Mill gives two more grounds after these; leaving them out does not change the answer.
+Note: Three or four minutes. Mill is checked against the text of On Liberty printed in Cahn, Exploring Philosophy, ch. 2 ("four distinct grounds"); two cuts marked. Mill gives two more grounds after these; leaving them out does not change the answer. The Snark lines are checked against Project Gutenberg ebook 13 (verse line breaks run together).
 
 ---
 
@@ -393,7 +439,7 @@ Two arrows: if the second reason fails, the first still stands.
 Reading:
 Mill numbers his reasons himself ("First … Secondly …"), which is often a sign that they work separately, and the cover test agrees. Cover the second: that a silenced opinion might be true is a reason not to silence it, whatever else is the case. Cover the first: that even a false opinion carries some truth is a reason too. So each has its own arrow, and if one of them turned out false the other would still stand. Mill had four reasons, so he could afford to lose some.
 
-The Snark captain's map is the opposite. "I have said it three times" and "what I tell you three times is true" share one arrow to "this is just the place for a Snark". The rule is false, so the shared arrow fails, and nothing is left. Saying it a fourth time would not help.
+The Snark captain's map is the opposite. "I have said it three times" and "what I tell you three times is true" share one arrow to "this is just the place for a Snark". Saying the same thing three times is not three reasons: it is one claim, repeated, plus a rule about repetition. The rule is false, so the shared arrow fails, and nothing is left. Saying it a fourth time would not help.
 
 Note: If a student drew one shared arrow for Mill, ask them to cover P2 and read P1's arrow aloud.
 
@@ -952,7 +998,7 @@ Note: If students drew A and B on one shared arrow, ask: with the dog covered, i
 
 <!-- outcome: none -->
 
-- **Cover test:** a reason alone gets its own arrow; otherwise, a shared arrow.
+- **Cover test,** premise by premise: even a weak reason alone gets its own arrow.
 - A failed **separate** reason leaves the others standing. A failed **shared** premise takes the whole arrow.
 - An **intermediate conclusion** is argued for, then used as a premise: a **chain**, as strong as its weakest link.
 - Shape unclear? **Charity:** map the stronger reading.
@@ -973,7 +1019,7 @@ Note: One minute.
 
 | Term | Meaning |
 |---|---|
-| **Cover test** | Cover the other premises and ask whether this one is still a reason for the conclusion. |
+| **Cover test** | Cover the other premises and ask whether this one is still any reason, even a weak one, for the conclusion. Do it for each premise in turn. |
 | **Premises that work separately** | Each is a reason alone; one arrow each. Also called *convergent*. |
 | **Premises that work together** | None is a reason without the others; one shared arrow. Also called *linked*. |
 | **Main conclusion** | The claim the whole argument is for: supported, and supports nothing. |
@@ -995,7 +1041,7 @@ Note: Reference.
 
 <!-- .slide: class="compact" -->
 
-Q: "Irene will miss the train: it leaves at nine, and she never gets anywhere before ten." Do the premises work separately or together?
+Q: "Irene should take the bus to the concert. Parking near the hall costs $25. Besides, students ride the city buses free, and Irene is a student." Use the cover test on each premise. Which get their own arrow, and which share one?
 
 Q: "The museum should open on Mondays: tourists come every day of the week, and local schools can only visit on Mondays." Map it. If the second premise is false, what is left?
 
@@ -1004,6 +1050,6 @@ Q: "Ned left the stable door unlocked, so anyone could have walked in. So the po
 Q: "Silas should sell the horse. It is lame, so it will never race again. And he needs the money." Map it, and name each shape you used.
 
 Reading:
-Answers. (1) Together. That the train leaves at nine says nothing about Irene without the claim about when she arrives, and that claim says nothing about this train without the time it leaves. (2) Separately, so two arrows. If schools can visit on other days after all, the second arrow goes, and the tourists are still a reason to open on Mondays. (3) "Anyone could have walked in": it is supported by the unlocked door and supports the conclusion that the police can't rule anyone out. (4) Main conclusion: Silas should sell the horse. Two separate reasons: it will never race again, and he needs the money. The first is an intermediate conclusion, supported by "it is lame", so the left branch is a chain.
+Answers. (1) The parking price gets its own arrow: "parking near the hall costs $25, so Irene should take the bus" makes sense alone. The other two share one arrow: a rule about students says nothing about Irene until you know she is a student, and being a student says nothing about buses without the rule. (2) Separately, so two arrows. If schools can visit on other days after all, the second arrow goes, and the tourists are still a reason to open on Mondays. (3) "Anyone could have walked in": it is supported by the unlocked door and supports the conclusion that the police can't rule anyone out. (4) Main conclusion: Silas should sell the horse. Two separate reasons: it will never race again, and he needs the money. The first is an intermediate conclusion, supported by "it is lame", so the left branch is a chain.
 
-Note: Five minutes at the end of class, or leave for the reading. One question per outcome, in order.
+Note: Five minutes at the end of class, or leave for the reading. One question per outcome, in order. All four are written for the course. The names are from the Holmes stories: Irene Adler ("A Scandal in Bohemia"), Ned Hunter and Silas Brown ("Silver Blaze").
