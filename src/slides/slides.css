@@ -140,3 +140,22 @@ cite.ref { font-style: normal; }
 .reveal .title-slide .ts-pictures img:nth-child(3) { left: 6%; bottom: 0; transform: rotate(-4deg); }
 .handout .reveal .slides > section.title-slide { left: 4%; right: 4%; width: 92%; }
 .reveal .argmap-split.passage-first { grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); }
+
+/* A phone held upright: point readers to the chapter page (see phoneNote in main.ts). */
+.phone-note { display: none; }
+@media (max-width: 600px) and (orientation: portrait) {
+  .phone-note {
+    display: flex; align-items: flex-start; gap: 0.5rem;
+    position: fixed; left: 0.5rem; right: 0.5rem; top: 0.5rem; z-index: 40;
+    padding: 0.6rem 0.75rem; border-radius: 8px;
+    background: #1f2937; color: #fff; font: 1rem/1.4 system-ui, sans-serif;
+    box-shadow: 0 2px 10px rgb(0 0 0 / 0.3);
+  }
+  .phone-note p { margin: 0; flex: 1; }
+  .phone-note a { color: #fff; font-weight: 600; text-decoration: underline; }
+  .phone-note button {
+    flex: none; min-width: 2.75rem; min-height: 2.75rem; margin: -0.4rem -0.5rem -0.4rem 0;
+    border: 0; background: none; color: #fff; font-size: 1.5rem; line-height: 1; cursor: pointer;
+  }
+}
+@media print { .phone-note { display: none !important; } }

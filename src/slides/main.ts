@@ -174,6 +174,23 @@ if (!deck) {
    * The title slide (the one with the deck's `# Heading`): the course name above the title, the
    * author and licence below it, and up to three of the deck's own pictures beside it.
    */
+  /**
+   * Slides are drawn for a wide screen. Held upright, a phone shows them too small to read, so say
+   * so once and offer the chapter page, which is the same lecture laid out for a narrow screen.
+   */
+  const phoneNote = () => {
+    if (!deckId || sessionStorage.getItem('slides-phone-note') === 'closed') return;
+    const note = document.createElement('div');
+    note.className = 'phone-note';
+    note.setAttribute('role', 'note');
+    note.innerHTML = `<p>Slides are small on a phone. <a href="chapter.html?deck=${encodeURIComponent(deckId)}">Read this lecture as a chapter</a>, or turn your phone sideways.</p><button type="button" aria-label="Close this note">×</button>`;
+    note.querySelector('button')?.addEventListener('click', () => {
+      sessionStorage.setItem('slides-phone-note', 'closed');
+      note.remove();
+    });
+    document.body.append(note);
+  };
+
   const dressTitleSlide = () => {
     const h1 = document.querySelector('.reveal .slides > section h1');
     const slide = h1?.closest('section');
@@ -248,6 +265,9 @@ if (!deck) {
   void Reveal.initialize(handout
     ? { embedded: true, hash: false, controls: false, progress: false, keyboard: false, touch: false, transition: 'none', width: 1280, height: 800, margin: 0.06, plugins: [Markdown] }
     : { hash: true, slideNumber: 'c/t', plugins: [Markdown, Notes], width: 1280, height: 800, margin: 0.06,
+    // Keep slides as slides on a phone. reveal's scrolling view shrinks each slide to a strip too
+    // small to read; phone readers are pointed to the chapter page instead (phoneNote, below).
+    scrollActivationWidth: 0,
     // No sliding between slides for people who ask their system for less motion.
     transition: reduceMotion ? 'none' : 'slide',
     backgroundTransition: reduceMotion ? 'none' : 'fade',
@@ -256,6 +276,7 @@ if (!deck) {
   }).then(() => {
     dressTitleSlide();
     if (handout) return showHandout();
+    phoneNote();
     readingsToNotes();
     // reveal.js puts its arrows in an <aside>, a landmark nested inside the page; they're just controls.
     const controls = document.querySelector('.reveal .controls');
