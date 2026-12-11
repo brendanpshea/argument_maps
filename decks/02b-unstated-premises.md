@@ -452,39 +452,49 @@ Note: Five clicks: the marks, the stated boxes, the first arrow, the dashed box,
 
 ---
 
-## Building a map: two premises and a gap
+## Building a map: Sojourner Truth, 1851
 
 <!-- outcome: 3 model -->
 
 <!-- .slide: class="compact" -->
 
+Sojourner Truth, born into slavery in New York, at a women's rights meeting in Ohio. Her conclusion is put in plain words.
+
 ```passage
-[p1: Jemima's blood pressure is high], and [p2: both her parents had strokes]. {So} [c: she should take her blood-pressure pills].
+[p1: I have as much muscle as any man], and [p2: I can do as much work as any man]. {So} [c: I should have the same rights as any man].
 ```
 
 ```argmap
-C*: Jemima should take her blood-pressure pills                     @2
-P1: Jemima's blood pressure is high                                     @2
-P2: Both her parents had strokes                                        @2
-U (unstated): People with high blood pressure whose parents had strokes should take such pills   @3
+C*: Sojourner Truth should have the same rights as any man                     @2
+P1: She has as much muscle as any man                                     @2
+P2: She can do as much work as any man                                        @2
+U (unstated): Someone as strong and hard-working as any man should have the rights any man has   @3
 P1 + P2 + U -> C   @4
 ```
 
 Reading:
-Jemima's son is trying to persuade her to take the blood-pressure pills her doctor has prescribed. He gives two facts. Then a *should*: the second sign of a gap.
+In 1851 a women's rights convention met in Akron, Ohio. A common reason then given for keeping the vote and other rights from women was that women were the weaker sex. Sojourner Truth, who had been enslaved until she was about thirty and had done farm work all that time, asked to say a few words. A newspaper editor who was there, Marius Robinson, printed what she said a few weeks later:
 
-His unstated premise needs both facts, because that is what he is thinking: high blood pressure matters more in someone whose family has a history of strokes. So the two stated premises and the dashed box share one arrow. Use the cover test. Cover the dashed box, and the two facts say nothing about pills. Cover either fact, and the dashed box no longer applies to Jemima as it is worded. All three work together.
+> I have as much muscle as any man, and can do as much work as any man. I have plowed and reaped and husked and chopped and mowed, and can any man do more than that?
+
+<p class="credit">[@truth-1851]</p>
+
+She gives two facts about herself. What she wants is rights: "You need not be afraid to give us our rights," she says a little later. That is a *should*, the second sign of a gap, and nothing she states joins strength and work to rights.
+
+The unstated premise needs both facts, because it answers that common reason: someone as strong and as hard-working as any man should have the rights any man has. So the two stated premises and the dashed box share one arrow. Use the cover test. Cover the dashed box, and the two facts say nothing about rights. Cover either fact, and the dashed box no longer applies to her as it is worded. All three work together.
+
+Is that the charitable choice? People who refused women rights had made weakness their reason. She takes their own standard and shows that she meets it. So the premise is one that both she and they could accept.
 
 In standard form, the unstated line goes in with the others:
 
 ```standard
-Jemima's blood pressure is high.
-Both her parents had strokes.
-(unstated) People with high blood pressure whose parents had strokes should take such pills.
-So, Jemima should take her blood-pressure pills.
+Sojourner Truth has as much muscle as any man.
+She can do as much work as any man.
+(unstated) Someone as strong and hard-working as any man should have the rights any man has.
+So, Sojourner Truth should have the same rights as any man.
 ```
 
-Note: Four clicks: the marks, the stated boxes, the dashed box, the arrow. Written for the course; it is not medical advice. Two stated premises and one unstated premise on a shared arrow: the form of the Try-it that follows.
+Note: Four clicks: the marks, the stated boxes, the dashed box, the arrow. The slide's passage is a plain-words version with her conclusion stated; the quotation in the reading is checked against Wikisource's text of Robinson's report (Anti-Slavery Bugle, 1851), which has no page scan behind it. Do not use the better-known "Ain't I a Woman?" wording: it comes from Frances Gage's 1863 version, written twelve years later in a Southern dialect Truth, a New Yorker, did not speak. Two stated premises and one unstated premise on a shared arrow: the form of the Try-it that follows.
 
 ---
 

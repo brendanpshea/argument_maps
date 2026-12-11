@@ -69,7 +69,7 @@ topics:
   - { id: tomato-plants,   unit: 2, home: 02b, match: [tomato] }
   - { id: piano-tuning,    unit: 2, home: 02b, match: [piano] }
   - { id: x-ray-machine,   unit: 2, home: 02b, match: [X-ray] }
-  - { id: blood-pressure,  unit: 2, home: 02b, match: [blood pressure, blood-pressure] }
+  - { id: sojourner-truth, unit: 2, home: 02b, also: [12], match: [Sojourner Truth] }
   - { id: passport,        unit: 2, home: 02b, match: [passport] }
   - { id: laptop-backup,   unit: 2, home: 02b, match: [laptop, backups?\b] }
   - { id: pharmacist-prescribing, unit: 2, home: 02b, match: [pharmacist] }

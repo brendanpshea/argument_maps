@@ -197,7 +197,7 @@ Row 3, left to right:
 | 4 | `twain.png` | spare / for 3A: "Little Bessie"; no longer used in 2B |
 | 5 | `pizza-dough.png` | 2B · Worked example: a new subject |
 | 6 | `pharmacy.png` | 2B · Worked example: should pharmacists prescribe? |
-| 7 | `blood-pressure.png` | spare: 2B · Building a map: two premises and a gap (left off because the slide is full) |
+| 7 | `blood-pressure.png` | spare: 2B · no slide uses it now (the blood-pressure example was replaced by Sojourner Truth) |
 | 8 | `julian.png` | spare / for 3A: the replies to the Lisbon argument (Julian of Norwich); no longer used in 2B |
 | 9 | `laptop-storm.png` | 2B · Try it: find it, then test it |
 
