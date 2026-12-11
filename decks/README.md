@@ -91,7 +91,16 @@ O -x C
 | | Claims with objections are marked automatically from the diagram's structure: **? CHALLENGED** (an amber pill and border) while an objection to it stands unanswered, and **✓ ANSWERED** once every objection to it has been rebutted. With `@n`, the mark changes on the click where the objection or rebuttal appears. This records the state of the debate; it doesn't say who is right. |
 | `# …` or `// …` | A comment. |
 
-### Diagrams from lessons
+#### How a map slide is laid out
+
+You don't choose a layout. When the text on a slide would squeeze its map, the slide tries two
+arrangements and keeps whichever draws the map largest: **stacked** (the map at full width, the
+steps beneath it in two columns of small text; a passage stays above the map) or **side by side**
+(the map takes two thirds of the width, or sits to the right of its passage). Wide, shallow maps
+usually stack; tall ones go side by side. A sticker or picture placeholder is hidden on these
+slides, because the map needs the room. So: keep step lines short, and the map gets the space.
+
+## Diagrams from lessons
 
 Show a lesson's model map instead of writing it out:
 

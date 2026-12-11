@@ -127,7 +127,8 @@ if (!deck) {
     if (!svgs.length) return;
     const fit = () => {
       for (const svg of svgs) svg.style.maxHeight = '';
-      const spare = SLIDE_HEIGHT - (slide as HTMLElement).offsetHeight;
+      // A few pixels in hand, so rounding never leaves a slide a hair too tall.
+      const spare = SLIDE_HEIGHT - 6 - (slide as HTMLElement).offsetHeight;
       // Share the spare (or missing) height among the slide's diagrams.
       const sizes = svgs.map((svg) => svg.clientHeight);
       svgs.forEach((svg, i) => (svg.style.maxHeight = `${Math.max(160, sizes[i] + spare / svgs.length)}px`));
@@ -135,24 +136,61 @@ if (!deck) {
     };
     const { spare, natural } = fit();
     const figure = svgs[0].closest('figure')!;
-    const split = svgs.length === 1 && !slide.querySelector('.argmap-split') && spare < -natural / 4;
-    if (!split || !figure.parentElement) return;
-    // Side by side: the diagram on the left, everything after the heading on the right.
+    void natural;
+    const squeezed = svgs.length === 1 && !slide.querySelector('.argmap-split, .argmap-stack') && spare < 0;
+    if (!squeezed || !figure.parentElement) return;
+    // The text is squeezing the map. The map is what the slide is for, so try two layouts that
+    // give it more room and keep whichever draws it largest (or leave the slide alone if neither helps):
+    //   side by side: the map takes two thirds of the width, the text a narrow column beside it;
+    //   stacked: the map takes the full width, the text sits beneath it, small, in two columns.
+    // A wide, shallow map does better stacked; a tall one does better side by side.
     const container = figure.parentElement === slide ? figure : figure.parentElement;
-    const wrap = document.createElement('div');
-    wrap.className = 'argmap-split';
-    const text = document.createElement('div');
-    text.className = 'argmap-split-text';
     const rest = [...slide.children].filter((el) => el !== container && !/^H[1-3]$/.test(el.tagName) && !el.matches('aside.notes'));
+    const isPassage = (el: Element) => el.matches('.passage, blockquote, .credit') || !!el.querySelector('.passage');
+    const shown = () => {
+      const svg = svgs[0];
+      const box = svg.viewBox.baseVal;
+      return Math.min(svg.clientWidth / box.width, svg.clientHeight / box.height);
+    };
+    const plain = shown();
+    const order = [...slide.children];
+    const home = { parent: figure.parentElement, next: figure.nextSibling };
+    const wrap = document.createElement('div');
+    const text = document.createElement('div');
     container.replaceWith(wrap);
-    wrap.append(figure, text);
-    text.append(...rest);
-    // A passage the map was drawn from reads first: passage on the left, its map on the right.
-    if (text.querySelector('.passage')) {
-      wrap.classList.add('passage-first');
-      wrap.prepend(text);
-    }
-    fit();
+    const lay = (kind: 'split' | 'stack') => {
+      wrap.className = kind === 'split' ? 'argmap-split' : 'argmap-stack';
+      text.className = kind === 'split' ? 'argmap-split-text' : 'argmap-stack-text';
+      text.append(...rest);
+      wrap.replaceChildren(figure, text);
+      if (kind === 'split') {
+        // A passage the map was drawn from reads first: passage on the left, its map on the right.
+        if (text.querySelector('.passage')) {
+          wrap.classList.add('passage-first');
+          wrap.prepend(text);
+        }
+      } else {
+        // Stacked: the passage stays above its map at full width; only the commentary goes below.
+        const before = rest.filter(isPassage);
+        if (before.length) {
+          const top = document.createElement('div');
+          top.className = 'argmap-stack-passage';
+          top.append(...before);
+          wrap.prepend(top);
+        }
+      }
+      fit();
+      return shown();
+    };
+    const split = lay('split');
+    const stack = lay('stack');
+    if (Math.max(split, stack) < plain * 1.08) {
+      // Neither helps: put everything back where it was.
+      home.parent.insertBefore(figure, home.next);
+      wrap.remove();
+      slide.append(...order);
+      fit();
+    } else if (split > stack * 1.05) lay('split');
   };
 
   // The whole deck goes through reveal.js's Markdown plugin: --- separates slides, Note: starts speaker notes.
