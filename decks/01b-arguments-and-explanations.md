@@ -131,12 +131,14 @@ Two people look out of the same window in the morning.
 | | What they say | Main claim | Treated as | So it is |
 |---|---|---|---|---|
 | **Belle**, who heard the rain in the night | "The street is wet because it rained last night." | The street is wet | known: both can see it | an **explanation** |
-| **Fred**, who slept through it | "It rained last night, because the street is wet." | It rained last night | doubtful: he didn't see it | an **argument** |
+| **Fred**, who slept through it | "It must have rained last night, because the street is wet." | It rained last night | doubtful: he didn't see it | an **argument** |
 
 Same two facts. Opposite jobs.
 
 Reading:
 Belle and Fred use the same two facts and the same word, "because". Apply the doubt test to each.
+
+Notice Fred's "must have". People say "must" when they are working something out, not reporting what they saw. It is a good sign that an argument is under way.
 
 Belle's sentence is about the wet street. She and her listener can both see it, so she is not trying to convince anyone that it is wet. She is saying what made it wet: an explanation. Fred's sentence is about the rain. He did not see or hear it, so he is working it out from what he can see. The wet street is his evidence, and the rain is his conclusion: an argument.
 
@@ -150,16 +152,18 @@ Note: Ask which claim each speaker would defend if challenged. Belle would not d
 
 | | As an argument | As an explanation |
 |---|---|---|
-| **because** | "She's home, because her car is outside." | "She's home because her shift was cancelled." |
-| **so** | "The lights are off, so nobody's in." | "The power failed, so the lights went off." |
+| **because** | "She must be home, because her car is outside." | "She's home because her shift was cancelled." |
+| **so** | "The lights are off, so nobody can be in." | "The power failed, so the lights went off." |
 | **since** | "Since he's limping, he must be hurt." | "He's limping since he twisted his ankle." |
 
-The words won't tell you which job is being done. The doubt test will.
+"Because", "so" and "since" won't tell you which job is being done. The doubt test will.
 
 Reading:
-Every indicator word from last lecture can also introduce an explanation. Read across each row. "She's home, because her car is outside": the speaker has not seen her, and the car is the clue. "She's home because her shift was cancelled": the speaker knows she is home and is telling you how that came about.
+Every indicator word from last lecture can also introduce an explanation. Read across each row. "She must be home, because her car is outside": the speaker has not seen her, and the car is the clue. "She's home because her shift was cancelled": the speaker knows she is home and is telling you how that came about.
 
-So you cannot sort a passage by its words. You have to ask what the sentence is being used for, which is what the doubt test does.
+The "must" and "can" in the left-hand column are a clue: words like these show the speaker working something out. But speakers often leave them off, and "She's home, because her car is outside" is still an argument.
+
+So you cannot sort a passage by its joining words. You have to ask what the sentence is being used for, which is what the doubt test does.
 
 Note: Ask students to say each pair aloud; the stress falls differently, and the argument versions often take a comma before "because".
 
