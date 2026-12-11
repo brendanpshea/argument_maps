@@ -9,6 +9,8 @@
 #
 # Rules
 # - One world per unit, and a world is used in one unit only (course/topics.yaml enforces it).
+#   A "world" may be a family of related works (the Marvel films, fictional dystopias): `includes`
+#   lists the members. Passages may draw on any of them, each named and set up when first used.
 # - Give two or three sentences of set-up the first time, for a student who has never seen it.
 #   No argument may depend on plot knowledge the set-up does not give.
 # - Works in copyright are described, never quoted, and no pictures of their characters are
@@ -18,23 +20,33 @@
 #
 # status: proposed = suggested here, not yet agreed with the course author; agreed; in use.
 worlds:
-  - { unit: 3,  id: star-trek,      status: proposed, quote: false,
-      why: 'Objections and replies: crew debates in the briefing room, and whether an android is a person (ties to the unit''s chatbot theme).' }
-  - { unit: 4,  id: wonderland,     status: proposed, quote: true,
-      why: 'Guarantee and likelihood: Carroll''s characters reason validly from absurd premises, so validity and truth come apart. Public domain.' }
-  - { unit: 5,  id: avatar-the-last-airbender, status: proposed, quote: false,
-      why: 'If, only if, either-or: a world with clear rules (who can bend which element) gives clean necessary and sufficient conditions.' }
-  - { unit: 6,  id: pokemon,        status: proposed, quote: false,
-      why: 'Generalizing: trainers generalize from the creatures they happen to have met; samples and populations are easy to picture.' }
-  - { unit: 7,  id: spider-verse,   status: proposed, quote: false,
-      why: 'Whom to trust: a newspaper that calls the hero a menace, eyewitnesses, experts with interests.' }
-  - { unit: 8,  id: zootopia,       status: proposed, quote: false,
-      why: 'Analogy: the whole film argues by likeness between its animals and real groups; good and bad comparisons abound.' }
-  - { unit: 9,  id: jurassic-park,  status: proposed, quote: false,
-      why: 'Cause: what made the park fail? Many candidate causes, confounders, and "it worked in testing".' }
-  - { unit: 10, id: scooby-doo,     status: proposed, quote: false,
-      why: 'The best explanation: every episode sets a ghost against a person in a mask and asks what each would lead you to expect.' }
-  - { unit: 11, id: hunger-games,   status: proposed, quote: false,
-      why: 'Chance and choice: a lottery with unequal numbers of entries, and decisions under risk.' }
-  - { unit: 12, id: wakanda,        status: proposed, quote: false,
-      why: 'Moral arguments: should a hidden, wealthy country share what it has? Two serious sides.' }
+  - { unit: 3,  id: space-crews,    status: proposed, quote: false,
+      includes: [Star Trek, Star Wars, The Martian, Dune],
+      why: 'Objections and replies: crews and councils arguing over what to do, and whether an android or a droid is a person (ties to the unit''s chatbot theme).' }
+  - { unit: 4,  id: classic-fantasy, status: proposed, quote: true,
+      includes: [Alice in Wonderland, Through the Looking-Glass, The Wizard of Oz, Peter Pan],
+      why: 'Guarantee and likelihood: characters reason validly from absurd premises, so validity and truth come apart. The books are public domain and may be quoted (the films are not).' }
+  - { unit: 5,  id: worlds-with-rules, status: proposed, quote: false,
+      includes: ['Avatar: The Last Airbender', 'Percy Jackson', 'Encanto', 'Frozen'],
+      why: 'If, only if, either-or: magic with clear rules (who can do what, and on what condition) gives clean necessary and sufficient conditions.' }
+  - { unit: 6,  id: game-worlds,    status: proposed, quote: false,
+      includes: [Pokémon, Minecraft, Animal Crossing, Mario Kart],
+      why: 'Generalizing: players generalize from the creatures, villagers and tracks they happen to have met; samples and populations are easy to picture.' }
+  - { unit: 7,  id: marvel,         status: proposed, quote: false,
+      includes: [Spider-Man and the Spider-Verse, The Avengers, Ms. Marvel, X-Men],
+      why: 'Whom to trust: a newspaper that calls the hero a menace, eyewitnesses, experts with interests, and governments deciding whose word to take about people with powers.' }
+  - { unit: 8,  id: animal-fables,  status: proposed, quote: false,
+      includes: [Zootopia, Animal Farm, Aesop's fables, The Lion King],
+      why: 'Analogy: animal stories argue by likeness between their animals and real people or groups; good and bad comparisons abound. Aesop is public domain.' }
+  - { unit: 9,  id: science-gone-wrong, status: proposed, quote: false,
+      includes: [Jurassic Park, Frankenstein, Stranger Things, The Last of Us],
+      why: 'Cause: what made it go wrong? Many candidate causes, confounders, and "it worked in testing". Frankenstein is public domain.' }
+  - { unit: 10, id: screen-mysteries, status: proposed, quote: false,
+      includes: [Scooby-Doo, Knives Out, Only Murders in the Building, Wednesday],
+      why: 'The best explanation: rival accounts of the same clues (a ghost, or a person in a mask?) and what each would lead you to expect. Public-domain detectives are quoted in the lecture itself.' }
+  - { unit: 11, id: dystopias,      status: proposed, quote: false,
+      includes: [The Hunger Games, Squid Game, Divergent, The Giver, Nineteen Eighty-Four],
+      why: 'Chance and choice: lotteries with unequal numbers of entries, games with stated odds, and decisions under risk.' }
+  - { unit: 12, id: hidden-societies, status: proposed, quote: false,
+      includes: [Wakanda (Black Panther), Themyscira (Wonder Woman), Barbie Land, The Good Place],
+      why: 'Moral arguments: what does a sheltered or wealthy society owe outsiders, and what makes a life good? Two serious sides each time.' }

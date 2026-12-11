@@ -75,17 +75,17 @@ topics:
   - { id: marathon-knee,   unit: 2, home: 02b, match: [marathon, swollen knee] }
   - { id: house-prices,    unit: 2, home: 02b, match: [house prices] }
   - { id: hay-and-cows,    unit: 2, home: 02b, match: [hay crop] }
-  # --- fictional worlds for practice sets (see course/worlds.yaml)
-  - { id: world-star-trek,   unit: 3,  match: [Star Trek, Starfleet, Enterprise crew, Spock] }
-  - { id: world-wonderland,  unit: 4,  match: [Wonderland, Mad Hatter, Cheshire, Looking-Glass] }
-  - { id: world-avatar,      unit: 5,  match: [airbender, firebender, waterbender, earthbender] }
-  - { id: world-pokemon,     unit: 6,  match: ['Pok[eé]mon'] }
-  - { id: world-spider-verse, unit: 7, match: [Spider-Man, Spider-Verse, Daily Bugle] }
-  - { id: world-zootopia,    unit: 8,  match: [Zootopia] }
-  - { id: world-jurassic-park, unit: 9, match: [Jurassic] }
-  - { id: world-scooby-doo,  unit: 10, match: [Scooby] }
-  - { id: world-hunger-games, unit: 11, match: [Hunger Games, Panem, Katniss] }
-  - { id: world-wakanda,     unit: 12, match: [Wakanda] }
+  # --- fictional worlds for practice sets (see course/worlds.yaml); each is a family of works
+  - { id: world-space-crews, unit: 3,  match: [Star Trek, Starfleet, Spock, Star Wars, Jedi, The Martian, Arrakis] }
+  - { id: world-classic-fantasy, unit: 4, match: [Wonderland, Mad Hatter, Cheshire, Looking-Glass, Land of Oz, Emerald City, Neverland] }
+  - { id: world-rules,       unit: 5,  match: [airbender, firebender, waterbender, earthbender, Percy Jackson, Encanto, Arendelle] }
+  - { id: world-games,       unit: 6,  match: ['Pok[eé]mon', Minecraft, Animal Crossing, Mario Kart] }
+  - { id: world-marvel,      unit: 7,  match: [Spider-Man, Spider-Verse, Daily Bugle, Avengers, Ms\. Marvel, X-Men] }
+  - { id: world-animal-fables, unit: 8, match: [Zootopia, Animal Farm, Aesop, Lion King] }
+  - { id: world-science-gone-wrong, unit: 9, match: [Jurassic, Frankenstein, Stranger Things, Last of Us] }
+  - { id: world-screen-mysteries, unit: 10, match: [Scooby, Knives Out, Only Murders, Benoit Blanc] }
+  - { id: world-dystopias,   unit: 11, match: [Hunger Games, Panem, Katniss, Squid Game, Divergent, The Giver, Big Brother] }
+  - { id: world-hidden-societies, unit: 12, match: [Wakanda, Themyscira, Barbie Land, The Good Place] }
 
 # Stock examples that every textbook (and every language model) reaches for. Never use these.
 tired:
