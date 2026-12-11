@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && vite build && npm run diagrams && npm run scorm && tsx scripts/check-decks.ts --report-only",
+    "build": "tsc --noEmit && vite build && npm run diagrams && npm run scorm && tsx scripts/check-decks.ts --report-only && tsx scripts/check-repeats.ts --report-only",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",

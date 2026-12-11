@@ -250,6 +250,7 @@ current issue, are left out) plus the finished decks and activities;
 | assisted-dying | health and medicine | – | u02, u12 |
 | asteroid-defence | space | – | u11 |
 | bank-fraud-alerts | economics and personal finance | – | u11 |
+| blood-pressure | health and medicine | – | u02 |
 | bottle-deposit-schemes | environment | – | u02 |
 | breakfast-clubs | education (school) | – | u09 |
 | breast-screening | – | u11 | – |
@@ -258,6 +259,7 @@ current issue, are left out) plus the finished decks and activities;
 | bus-punctuality | transport | – | u10 |
 | business-red-tape | work and business | – | u07 |
 | buying-used-cars | consumer choices | – | u04 |
+| cameras-in-court | law and courts | – | u02 |
 | campus-food-prices | education (college) | – | u06 |
 | campus-free-speech | – | u12 | – |
 | can-ai-understand | – | u03 | – |
@@ -297,6 +299,7 @@ current issue, are left out) plus the finished decks and activities;
 | electric-cars | energy and climate | – | u06, u09 |
 | empty-homes-tax | housing | – | u08 |
 | energy-drinks-for-children | public health | – | u05 |
+| equipment-replacement | work and business | – | u02 |
 | esports-in-schools | internet and gaming | – | u08 |
 | exam-grading | education (school) | – | u10 |
 | extended-warranties | consumer choices | – | u11 |
@@ -359,7 +362,7 @@ current issue, are left out) plus the finished decks and activities;
 | meat-eating | animals | – | u02, u12 |
 | meat-free-school-days | agriculture and food | – | u03 |
 | medicine-risk-headlines | health and medicine | – | u11 |
-| minimum-wage | – | u02, deck 2 | – |
+| minimum-wage | – | u02, deck 1 | – |
 | mining-for-battery-metals | environment | – | u12 |
 | moon-landing-hoax | – | u10 | – |
 | moving-out-of-cities | housing | – | u06 |
@@ -376,13 +379,17 @@ current issue, are left out) plus the finished decks and activities;
 | organ-donation-opt-out | health and medicine | – | u03, u04 |
 | parcel-deliveries | consumer choices | – | u07 |
 | parking-enforcement | local government | – | u04 |
+| passport | travel | – | u02 |
 | paying-plasma-donors | health and medicine | – | u02, u08 |
 | pension-age | economics and personal finance | – | u07 |
+| pharmacist-prescribing | health and medicine | – | u02 |
+| pizza-dough | cooking | – | u02 |
 | platform-liability | – | u08 | – |
 | police-access-to-phones | – | u08 | – |
 | primary-homework | education (school) | – | u02 |
 | private-health-scans | health and medicine | – | u11 |
 | private-school-fees-tax | education (school) | – | u08 |
+| problem-of-evil | religion and ethics | deck 2 | u02 |
 | processed-meat-and-cancer | – | u04 | – |
 | product-recalls | work and business | – | u02 |
 | prosthetics-in-sport | – | u03 | – |
@@ -390,12 +397,13 @@ current issue, are left out) plus the finished decks and activities;
 | refugee-resettlement | immigration | – | u03, u12 |
 | religious-dress-at-work | religion and ethics | – | u12 |
 | rent-control | housing | – | u02, u07 |
+| rental-car | travel | – | u02 |
 | rental-repairs | housing | – | u10 |
 | research-replication | – | u04, u06 | – |
 | return-to-office | work and business | – | u01 |
 | rewilding-predators | animals | – | u03 |
 | right-to-disconnect | work and business | – | u03 |
-| school-start-times | – | u02, deck 2 | – |
+| school-start-times | – | u02, deck 1 | – |
 | school-trip-costs | education (school) | – | u05 |
 | school-uniforms | education (school) | – | u08, u09 |
 | seed-oils | health and medicine | – | u07 |

@@ -1,18 +1,20 @@
 # Unit 2 image sheet
 
-One 4×4 sheet of sixteen small illustrations for lectures 2A and 2B and
-Activity 2, drawn on solid magenta so the background can be keyed out and each
+Two sheets: a 4×4 sheet of sixteen small illustrations for lectures 2A and 2B and
+Activity 2 (sheet 1, already cut), and a 3×3 sheet of nine for the rewritten
+lecture 2B (sheet 2, below). Both are drawn on solid magenta so the background can be keyed out and each
 picture dropped on a white slide. The decks show a dashed placeholder box
 wherever one of these pictures will go.
 
 Rules for this sheet (the same as unit 1):
 
-- **Cartoon heads only for people long dead** (Feynman, died 1988; Hume, died
-  1776). No living people. Everything else is an object.
+- **Cartoon heads only for people long dead** (sheet 1: Feynman, died 1988; Hume,
+  died 1776; sheet 2: Voltaire, died 1778; Mark Twain, died 1910; Julian of
+  Norwich, died after 1416). No living people. Everything else is an object.
 - **No text** anywhere: no letters, numbers or labels.
 - **No magenta, pink or purple in the artwork**, or the key will eat it.
 
-## The prompt
+## Sheet 1: the prompt
 
 Paste the whole block into the image generator as it stands. Ask for a square
 image at the largest size offered.
@@ -56,21 +58,21 @@ Cells are numbered left to right, top to bottom. Save each cut-out under
 
 | Cell | File name | Used on |
 |---|---|---|
-| 1 | `sleeping-dog.png` | 2A · An argument to start with; 2B · Too strong, too weak, just right |
+| 1 | `sleeping-dog.png` | 2A · An argument to start with |
 | 2 | `cravat.png` | 2A · The case against Simpson |
 | 3 | `curry.png` | 2A · Building the chain |
 | 4 | `racehorse.png` | spare: 2A Silver Blaze slides; Activity 2 |
 | 5 | `calligraphy-pen.png` | 2A · A calligraphy class and the Mac |
-| 6 | `alarm-clock.png` | 2B · Worked example: the principle of charity |
+| 6 | `alarm-clock.png` | spare (was 2B before the rewrite) |
 | 7 | `wage-jar.png` | spare: Activity 2 |
 | 8 | `chain.png` | spare: 2A chains; Activity 2 |
-| 9 | `feynman.png` | 2B · A glass of ice water |
-| 10 | `ice-water.png` | 2B · Worked example: the ice water |
-| 11 | `shuttle-ice.png` | 2B · Putting it together: the night before |
-| 12 | `hume.png` | 2B · Hume's watch, step by step |
-| 13 | `watch-island.png` | 2B · A watch on an island |
-| 14 | `lit-window.png` | 2B · Try it: is there a gap? |
-| 15 | `rock.png` | 2B · The Bear Patrol |
+| 9 | `feynman.png` | spare (was 2B before the rewrite) |
+| 10 | `ice-water.png` | spare (was 2B before the rewrite) |
+| 11 | `shuttle-ice.png` | 2B · Worked example: "it flew before" |
+| 12 | `hume.png` | spare (was 2B before the rewrite) |
+| 13 | `watch-island.png` | spare; the design argument is unit 8, so not for 2B |
+| 14 | `lit-window.png` | spare (was 2B before the rewrite) |
+| 15 | `rock.png` | 2B · Worked example: Lisa's rock |
 | 16 | `magnifying-glass.png` | spare: Activity 2; unit 2 title slides |
 
 ## If the 4×4 comes out badly
@@ -158,3 +160,56 @@ The illustration: A shaggy brown stable dog curled up fast asleep on a heap of s
 
 Save the sheet as `decks/images/u02-sheet.png` (or the four as
 `u02-sheet-1.png` … `u02-sheet-4.png`) before cutting.
+
+## Sheet 2: lecture 2B (the problem of evil)
+
+Nine pictures for the rewritten lecture 2B. Paste the whole block into the
+image generator as it stands. Ask for a square image at the largest size
+offered. No dead or injured people anywhere: the Lisbon picture is a ruin, not
+a scene of victims.
+
+```
+A 3x3 grid of nine separate sticker-style illustrations on a perfectly flat, solid magenta background (#FF00FF). Three equal rows and three equal columns, each illustration centered in its own cell with a wide empty magenta margin around it, nothing touching or overlapping a neighboring cell. No grid lines, no borders, no frames.
+
+Style for every cell: clean flat cartoon illustration, bold dark-navy outline of even thickness, simple flat colors with one tone of shading, friendly and slightly humorous, like a modern textbook spot illustration. Warm palette of cream, ochre, terracotta, teal and navy. No magenta, pink or purple anywhere in the illustrations. No drop shadows, no glow, no gradients on the background. No text, letters, numbers or labels anywhere.
+
+Row 1, left to right:
+1. The ruined stone front of an eighteenth-century church, its roof fallen in and its tall doorway standing open to the sky, a few fallen columns on the ground and a thin column of gray smoke rising behind it. No people.
+2. A tall swirling whirlwind of sandy dust rising from a dry, rocky plain under a dark stormy sky.
+3. Cartoon head and shoulders of Voltaire, the eighteenth-century French writer, in old age: very thin face, sharp nose, knowing smile, long curled powdered wig, dark coat with a white lace neck-cloth.
+
+Row 2, left to right:
+4. Cartoon head and shoulders of Mark Twain, the American writer, in old age: thick white bushy hair, large white moustache, bushy eyebrows, white suit with a dark string tie.
+5. A plain mixing bowl holding a flat, unrisen lump of pizza dough, with a small round kitchen timer beside it.
+6. A small pharmacy counter with a row of plain unlabeled medicine bottles and a stone mortar and pestle.
+
+Row 3, left to right:
+7. A blood-pressure cuff with its round dial gauge and rubber squeeze bulb, lying coiled.
+8. Cartoon head and shoulders of a medieval Englishwoman of the fourteenth century in a plain dark nun-like habit and white wimple, calm and kind, looking out of a small arched stone window (Julian of Norwich; no real likeness exists, so keep it generic).
+9. A closed laptop computer with a small storm cloud and a lightning bolt hovering just above it.
+```
+
+| Cell | File name | Used on |
+|---|---|---|
+| 1 | `lisbon-ruins.png` | 2B · Lisbon, November 1, 1755 |
+| 2 | `whirlwind.png` | 2B · Worked example: three replies |
+| 3 | `voltaire.png` | 2B · Worked example: a reply with a gap of its own |
+| 4 | `twain.png` | 2B · Try it: find it, then object |
+| 5 | `pizza-dough.png` | 2B · Worked example: a new subject |
+| 6 | `pharmacy.png` | 2B · Worked example: should pharmacists prescribe? |
+| 7 | `blood-pressure.png` | spare: 2B · Building a map: two premises and a gap (left off because the slide is full) |
+| 8 | `julian.png` | spare: 2B · Worked example: three replies (in place of the whirlwind) |
+| 9 | `laptop-storm.png` | spare: 2B · Try it: find it, then object; check yourself |
+
+Cut it with
+
+```
+python3 scripts/slice-sheet.py decks/images/u02-sheet-2.png public/deck-images/u02 3 3 \
+    lisbon-ruins whirlwind voltaire twain pizza-dough pharmacy blood-pressure julian laptop-storm
+```
+
+then replace each `IMAGE:` line in `decks/02b-unstated-premises.md` with
+`<img class="sticker" src="deck-images/u02/NAME.png" alt="…">` and a credit if
+one is needed. To redo a single picture, use the "One picture at a time" prompt
+above with that picture's sentence from this list. Save the sheet as
+`decks/images/u02-sheet-2.png` before cutting.

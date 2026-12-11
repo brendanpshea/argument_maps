@@ -1636,3 +1636,233 @@ entries:
     causes.
   use: practice
   difficulty: 2
+- id: u02-cw-pharmacist-prescribing
+  pattern: chain with separate reason and unstated premises
+  field: medicine
+  domain: health and medicine
+  era: current
+  author: course
+  work: Parent's letter to a local newspaper
+  year: 2026
+  checked: written
+  topic: pharmacist-prescribing
+  stance: for
+  proposition: Pharmacists should be allowed to prescribe medicine for simple infections.
+  contested: false
+  quality: mixed
+  length: long
+  words: 61
+  passage: >-
+    Pharmacists should be allowed to prescribe medicine for simple infections. The family doctors in our
+    town are booked up for weeks, so a child with an ear infection can wait days in pain. A pharmacist will
+    see you the same day, without an appointment. So letting pharmacists prescribe would get sick children
+    treated days sooner. Besides, pharmacists train for years in how medicines work.
+  standard_form:
+  - 'P1: The family doctors in our town are booked up for weeks.'
+  - 'IC1: A child with an ear infection can wait days in pain.'
+  - 'P2: A pharmacist will see you the same day, without an appointment.'
+  - 'IC2: Letting pharmacists prescribe would get sick children treated days sooner.'
+  - 'U1 (unstated): Sick children should not wait days for treatment someone could give sooner.'
+  - 'P3: Pharmacists train for years in how medicines work.'
+  - 'U2 (unstated): Knowing medicines well is enough to decide safely who needs one.'
+  - 'C: Pharmacists should be allowed to prescribe medicine for simple infections.'
+  map: P1 -> IC1; IC1 + P2 -> IC2; IC2 + U1 -> C; P3 + U2 -> C
+  why: >-
+    The worked example for mapping a longer passage in lecture 2B: a chain, a linked pair, a separate
+    reason ("Besides") and a gap on each arrow into the conclusion. The weak spot is U2: knowing medicines
+    is not the same as diagnosing.
+  use: worked example
+  difficulty: 3
+- id: u02-cw-cameras-in-court
+  pattern: chain with separate reason and unstated premises
+  field: law
+  domain: law and courts
+  era: current
+  author: course
+  work: Comment under a newspaper column
+  year: 2026
+  checked: written
+  topic: cameras-in-court
+  stance: for
+  proposition: Criminal trials should be shown on television.
+  contested: true
+  quality: mixed
+  length: long
+  words: 63
+  passage: >-
+    Criminal trials should be shown on television. Few people can take a day off work to sit in a
+    courtroom, so almost nobody ever sees a real trial. Most of what people know about courts comes from
+    TV dramas, which get the law wrong. So most people's picture of justice is fiction. Besides, a judge
+    who knows the public is watching will take more care.
+  standard_form:
+  - 'P1: Few people can take a day off work to sit in a courtroom.'
+  - 'IC1: Almost nobody ever sees a real trial.'
+  - 'P2: Most of what people know about courts comes from TV dramas, which get the law wrong.'
+  - 'IC2: Most people''s picture of justice is fiction.'
+  - 'U1 (unstated): When people''s picture of the courts is fiction, the courts should let them see the
+    real thing.'
+  - 'P3: A judge who knows the public is watching will take more care.'
+  - 'U2 (unstated): Courts should do what makes judges take more care.'
+  - 'C: Criminal trials should be shown on television.'
+  map: P1 -> IC1; IC1 + P2 -> IC2; IC2 + U1 -> C; P3 + U2 -> C
+  why: >-
+    The Try-it for mapping a longer passage in lecture 2B, the same shape as u02-cw-pharmacist-prescribing.
+    An opponent aims at U1, which ignores the cost to witnesses and victims; the lecture's reading gives
+    that side so both are heard.
+  use: practice
+  difficulty: 3
+- id: u02-cw-xray-machine
+  pattern: gap in a chain
+  field: medicine
+  domain: work and business
+  era: current
+  author: course
+  work: Clinic manager's message to the owners
+  year: 2026
+  checked: written
+  topic: equipment-replacement
+  stance: for
+  proposition: The clinic should replace its X-ray machine now.
+  contested: false
+  quality: good
+  passage: >-
+    The makers no longer supply parts for our X-ray machine, and nobody else has any. So if it breaks,
+    nobody can fix it. So we should replace it now.
+  standard_form:
+  - 'P1: The makers no longer supply parts for the machine.'
+  - 'P2: Nobody else has any parts for it.'
+  - 'IC: If the X-ray machine breaks, nobody can fix it.'
+  - 'U (unstated): A clinic should not rely on a machine that nobody could fix if it broke.'
+  - 'C: We should replace the X-ray machine now.'
+  map: P1 + P2 -> IC; IC + U -> C
+  why: >-
+    Lecture 2B's worked example of a gap inside a chain: the first step has none, the second moves from
+    "would" to "should". The speaker is named Kezia in the deck.
+  use: worked example
+  difficulty: 2
+- id: u02-cw-blood-pressure-pills
+  pattern: linked with unstated premise
+  field: medicine
+  domain: health and medicine
+  era: current
+  author: course
+  work: A son talking to his mother
+  year: 2026
+  checked: written
+  topic: blood-pressure
+  stance: for
+  proposition: Jemima should take her blood-pressure pills.
+  contested: false
+  quality: good
+  passage: >-
+    Jemima's blood pressure is high, and both her parents had strokes. So she should take her blood-pressure
+    pills.
+  standard_form:
+  - 'P1: Jemima''s blood pressure is high.'
+  - 'P2: Both her parents had strokes.'
+  - 'U (unstated): People with high blood pressure whose parents had strokes should take such pills.'
+  - 'C: Jemima should take her blood-pressure pills.'
+  map: P1 + P2 + U -> C
+  why: Two stated premises and one unstated premise on one arrow, the model for the 2B Try-it that follows
+    (u02-cw-passport). Not medical advice.
+  use: worked example
+  difficulty: 1
+- id: u02-cw-passport
+  pattern: linked with unstated premise
+  field: other
+  domain: travel
+  era: current
+  author: course
+  work: A colleague explaining an absence
+  year: 2026
+  checked: written
+  topic: passport
+  stance: neutral
+  contested: false
+  quality: mixed
+  passage: >-
+    Berish's passport has run out, and a new one takes six weeks to arrive. So he can't fly to the
+    conference in Lima next week.
+  standard_form:
+  - 'P1: Berish''s passport has run out.'
+  - 'P2: A new passport takes six weeks to arrive.'
+  - 'U (unstated): Berish can''t fly to Lima without a valid passport.'
+  - 'C: Berish can''t fly to the conference in Lima next week.'
+  map: P1 + P2 + U -> C
+  why: The 2B Try-it for adding an unstated premise to a map and standard form. A rushed passport for a fee
+    would undercut P2.
+  use: practice
+  difficulty: 1
+- id: u02-cw-pizza-dough
+  pattern: unstated premise
+  field: other
+  domain: cooking
+  era: current
+  author: course
+  work: A cook talking to herself
+  year: 2026
+  checked: written
+  topic: pizza-dough
+  stance: neutral
+  contested: false
+  quality: good
+  passage: The pizza dough hasn't risen after three hours. So the yeast was dead.
+  standard_form:
+  - 'P: The pizza dough hasn''t risen after three hours.'
+  - 'U (unstated): Dough made with live yeast rises within three hours.'
+  - 'C: The yeast was dead.'
+  map: P + U -> C
+  why: >-
+    Lecture 2B's first worked example, used in three blocks: the first sign of a gap (a new subject), the
+    recipe, and the first map with a dashed box. The premise is doubtful in a cold kitchen.
+  use: worked example
+  difficulty: 1
+- id: u02-cw-rental-car
+  pattern: unstated premise
+  field: economics
+  domain: travel
+  era: current
+  author: course
+  work: A brother planning a vacation with his sister
+  year: 2026
+  checked: written
+  topic: rental-car
+  stance: neutral
+  contested: false
+  quality: good
+  passage: The rental car is $200 cheaper at the airport than downtown. So we should pick it up at the airport.
+  standard_form:
+  - 'P: The rental car is $200 cheaper at the airport than downtown.'
+  - 'U (unstated): Saving $200 is worth the trip out to the airport.'
+  - 'C: We should pick it up at the airport.'
+  map: P + U -> C
+  why: >-
+    Lecture 2B's worked example of the second sign of a gap (is, then should) and of charity: the straw man
+    "always do whatever costs least" against the charitable premise. The figure is illustrative.
+  use: worked example
+  difficulty: 1
+- id: u02-cw-lisbon-plain
+  pattern: unstated premise
+  field: philosophy
+  domain: religion and ethics
+  era: current
+  author: course
+  work: The argument from suffering after the Lisbon earthquake of 1755, in plain words
+  year: 2026
+  checked: written
+  topic: problem-of-evil
+  stance: neutral
+  contested: true
+  quality: good
+  passage: Thousands of innocent people died in Lisbon. So no good and all-powerful God is watching over the world.
+  standard_form:
+  - 'P: Thousands of innocent people died in Lisbon.'
+  - 'U (unstated): A good and all-powerful God would not let thousands of innocent people die like this.'
+  - 'C: No good and all-powerful God is watching over the world.'
+  map: P + U -> C
+  why: >-
+    The story argument of lecture 2B, written for the course in plain words; nobody is quoted. The stated
+    premise is beyond dispute, so every famous reply (Job, Augustine, Julian of Norwich) aims at U. Not a
+    current issue, but kept in this block because the wording is ours.
+  use: worked example
+  difficulty: 2

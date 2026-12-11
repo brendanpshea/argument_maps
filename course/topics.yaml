@@ -16,10 +16,18 @@ topics:
   - { id: sherlock-holmes, unit: 2, home: 02a, also: [1], match: [Holmes, Sherlock, Watson, Silver Blaze, Straker] }
   - { id: feynman-challenger, unit: 2, home: 02b, match: [Feynman, Challenger, O-ring] }
   - { id: problem-of-evil, unit: 2, home: 02b, also: [8], match: [problem of evil, 'all-powerful', theodicy] }
-  - { id: design-argument, unit: 8, match: [Paley, watchmaker, argument from design] }
+  - { id: design-argument, unit: 8, also: [02b], match: [Paley, watchmaker, argument from design] }
   - { id: simpsons-bear-patrol, unit: 2, home: 02b, match: [Bear Patrol, Lisa's rock] }
+  - { id: lisbon-earthquake, unit: 2, home: 02b, match: [Lisbon earthquake, earthquake, Malagrida] }
+  - { id: book-of-job,     unit: 2, home: 02b, match: [Book of Job, whirlwind, Eliphaz] }
+  - { id: voltaire-candide, unit: 2, home: 02b, match: [Voltaire, Candide, Pangloss] }
+  - { id: augustine-free-will, unit: 2, home: 02b, match: [Augustine] }
+  - { id: julian-of-norwich, unit: 2, home: 02b, match: [Julian of Norwich, all shall be well] }
+  - { id: twain-little-bessie, unit: 2, home: 02b, match: [Little Bessie, Mark Twain] }
+  - { id: wiesel-trial-of-god, unit: 2, home: 02b, match: [Wiesel, Trial of God] }
+  - { id: marilyn-adams,   unit: 2, home: 02b, match: [McCord Adams] }
   - { id: michael-jordan,  unit: 1, home: 01b, match: [Michael Jordan] }
-  - { id: dinosaurs-asteroid, unit: 1, home: 01b, match: [dinosaur, asteroid] }
+  - { id: dinosaurs-asteroid, unit: 1, home: 01b, also: [u01], match: [dinosaur, asteroid] }
   - { id: moneyball,       unit: 2, home: 02a, match: [Moneyball, Peter Brand] }
   - { id: susan-b-anthony, unit: 2, home: 02a, match: [Susan B. Anthony] }
   - { id: frederick-douglass, unit: 2, home: 02a, match: [Douglass] }
@@ -29,7 +37,7 @@ topics:
   - { id: school-start-times, unit: 1, home: 01b, match: ['school(s)? (should )?start', 'start(s|ing)? (school|later|no earlier)', body clock] }
   - { id: phones-and-teens, unit: 1, also: [9], match: [phone ban, 'phones? (in|out of) (bed|class)', 'teen(ager)?s? .*phones?'] }
   - { id: social-media-warning, unit: 1, home: 01a, also: [8], match: [Surgeon General, warning label] }
-  - { id: minimum-wage,    unit: 2, home: 02b, match: [minimum wage] }
+  - { id: minimum-wage,    unit: 2, home: 01a, match: [minimum wage] }
   - { id: sugar-tax,       unit: 2, home: 02a, match: [sugar tax, tax on sweets] }
   - { id: tip-screens,     unit: 2, home: u02, match: [tip screen] }
   - { id: kettle-recall,   unit: 2, home: u02, match: [kettle] }
@@ -48,6 +56,25 @@ topics:
   - { id: used-car,        unit: 2, home: 02a, match: [used car] }
   - { id: choir,           unit: 2, home: 02a, match: [choir] }
   - { id: puppy-adoption,  unit: 2, home: 02a, match: [puppy, puppies] }
+  # everyday examples in 2B
+  - { id: pizza-dough,     unit: 2, home: 02b, match: [pizza dough, yeast] }
+  - { id: rental-car,      unit: 2, home: 02b, match: [rental car] }
+  - { id: fitness-test,    unit: 2, home: 02b, match: [fitness test] }
+  - { id: smoke-alarm,     unit: 2, home: 02b, match: [smoke alarm] }
+  - { id: hotel-booking,   unit: 2, home: 02b, match: [hotel] }
+  - { id: birthday-dinner, unit: 2, home: 02b, match: [birthday dinner] }
+  - { id: tomato-plants,   unit: 2, home: 02b, match: [tomato] }
+  - { id: piano-tuning,    unit: 2, home: 02b, match: [piano] }
+  - { id: x-ray-machine,   unit: 2, home: 02b, match: [X-ray] }
+  - { id: blood-pressure,  unit: 2, home: 02b, match: [blood pressure, blood-pressure] }
+  - { id: passport,        unit: 2, home: 02b, match: [passport] }
+  - { id: laptop-backup,   unit: 2, home: 02b, match: [laptop, backups?\b] }
+  - { id: pharmacist-prescribing, unit: 2, home: 02b, match: [pharmacist] }
+  - { id: cameras-in-court, unit: 2, home: 02b, match: ['trials? (should be )?shown on television', 'cameras? in (the )?court'] }
+  - { id: restaurant-line, unit: 2, home: 02b, match: [restaurant] }
+  - { id: marathon-knee,   unit: 2, home: 02b, match: [marathon, swollen knee] }
+  - { id: house-prices,    unit: 2, home: 02b, match: [house prices] }
+  - { id: hay-and-cows,    unit: 2, home: 02b, match: [hay crop] }
 
 # Stock examples that every textbook (and every language model) reaches for. Never use these.
 tired:
