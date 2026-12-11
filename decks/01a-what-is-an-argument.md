@@ -373,16 +373,19 @@ Note: The "insert because" test is worth saying aloud. King's wording is quoted 
 
 <p class="credit">[@plato-apology, 29a, our translation]</p>
 
-<p class="fragment" data-fragment-index="1"><strong>1.</strong> "Because" marks a premise, so the conclusion is what comes before it.</p>
+<p class="fragment" data-fragment-index="1"><strong>1.</strong> "Because" marks a premise. The conclusion comes before it.</p>
 <p class="fragment" data-fragment-index="2"><strong>2.</strong> Two reasons: fearing death treats something as known; and nobody does know it.</p>
-<p class="fragment" data-fragment-index="3"><strong>3.</strong> The last sentence repeats the point as a complaint about other people. It adds no new reason.</p>
+<p class="fragment" data-fragment-index="3"><strong>3.</strong> The last sentence adds no new reason.</p>
+<p class="fragment" data-fragment-index="4"><strong>4.</strong> In plain words: <strong>it is irrational to fear death</strong>.</p>
 
 Reading:
 Now the argument we started with. "Because" tells you a premise is coming, so the conclusion is the clause before it: to fear death is to think you are wise when you are not. Two reasons are given. One is about what fear involves: to fear something is to take yourself to know that it is bad. The other is about what we know: nobody knows whether death is bad, and it might even be good.
 
 The last sentence is marked as an aside. It restates the conclusion as an observation about how people behave. Real passages are full of sentences like this, which belong to the passage and not to the argument. Part of the skill is leaving them out.
 
-Note: Three clicks. Students who disagreed at the start can now say which premise they reject. Most go for the first: is fearing something the same as claiming to know it is bad?
+One more step. Socrates states his conclusion in his own way: to fear death is "to think you are wise when you are not". Ask what he wants the jury to accept, and say it plainly: it is irrational to fear death. ("Irrational" means not backed by good reasons.) He would agree that this is his point, and it is a claim you can argue about directly. When we write the argument out or map it, this plain version is the conclusion we use. Saying a speaker's point clearly, in words they would accept, is part of reading fairly. The next part of the lecture gives that a name.
+
+Note: Four clicks. Before the fourth, ask: "What does he want the jury to believe? Say it in six words." Students who disagreed at the start can now say which premise they reject. Most go for the first: is fearing something the same as claiming to know it is bad?
 
 ---
 
@@ -519,7 +522,7 @@ Knock down a weak version and you have learned nothing about whether the conclus
 Reading:
 Writing someone's argument in standard form means putting it in your own words, and that is the first place you can change it without noticing. You can drop a "probably", turn "some" into "all", or swap a neutral word for a loaded one. The result is easier to attack, and it is no longer their argument.
 
-"Charity" here does not mean being nice. It is a rule for finding out. If you refute a weak version of an argument, the real one is untouched, and you still don't know whether its conclusion is true. So restate the strongest version the text allows. Charity is not the same as fixing a bad argument for its author; lecture 2B says where the line is.
+"Charity" here does not mean being nice. It is a rule for finding out. If you refute a weak version of an argument, the real one is untouched, and you still don't know whether its conclusion is true. So restate the strongest version the text allows. Charity also covers saying clearly what the author left vague or put in a roundabout way. We did that with Socrates: "to think you are wise when you are not" became "it is irrational to fear death". Charity is not the same as fixing a bad argument for its author; lecture 2B says where the line is.
 
 The philosopher Daniel Dennett passes on a rule he credits to the game theorist Anatol Rapoport: before you criticise someone's view, first restate it so clearly and fairly that they would wish they had put it that way themselves [@dennett-2013].
 
@@ -678,23 +681,25 @@ Note: Three clicks. In the activity, students join premises by dragging one onto
 <!-- outcome: 4 model -->
 
 ```argmap
-C*: To fear death is to think you are wise when you are not
+C*: It is irrational to fear death
 P1: To fear death is to think you know that death is bad   @2
 P2: Nobody knows whether death is bad   @3
 P1 + P2 -> C  @4
 ```
 
-<p><strong>1.</strong> Conclusion at the top.</p>
+<p><strong>1.</strong> Conclusion at the top, in plain words.</p>
 <p class="fragment" data-fragment-index="2"><strong>2.</strong> First premise: what fearing involves.</p>
 <p class="fragment" data-fragment-index="3"><strong>3.</strong> Second premise: what we know.</p>
 <p class="fragment" data-fragment-index="4"><strong>4.</strong> Cover test: with either one covered, the other shows nothing. One shared arrow.</p>
 
 Reading:
-Now the argument from the first slide. We already found its parts. The cover test tells us how they fit. Cover the second premise: the claim that fearing death means thinking you know it is bad does not, alone, show there is anything unwise about it. Perhaps we do know. Cover the first premise instead: that nobody knows whether death is bad does not, alone, show anything about fear. The two only work together, so they share an arrow.
+Now the argument from the first slide. We already found its parts. The conclusion at the top is the plain version from earlier, "it is irrational to fear death", and not Socrates' own phrase. That is the principle of charity at work: the map should show what he is asking the jury to accept, as clearly as we can put it.
+
+The cover test tells us how the premises fit. Cover the second premise: the claim that fearing death means thinking you know it is bad does not, alone, show there is anything irrational about it. Perhaps we do know. Cover the first premise instead: that nobody knows whether death is bad does not, alone, show anything about fear. The two only work together, so they share an arrow.
 
 That tells you something useful if you disagree with Socrates. You do not have to reject both premises. Knock out either one and his reason is gone.
 
-Note: Three clicks. The premises are reworded so that each stands alone (standard-form step 3).
+Note: Three clicks. The premises are reworded so that each stands alone (standard-form step 3), and the conclusion is restated plainly (charity).
 
 ---
 
@@ -747,8 +752,8 @@ Note: If a student drew one shared arrow, ask them to cover two boxes and read t
 Finding an argument is one job. **Judging** it is another.
 
 ```flow dir=right
-q1: Are the premises true?                                   [question]
-q2: If they were true, would they support the conclusion?    [question]
+q1: If the premises were true, would they support the conclusion?   [question]
+q2: Are the premises true?                                          [question]
 good: A good argument                                        [key]
 bad1: The argument fails                                     [out]
 bad2: The argument fails                                     [out]
@@ -758,14 +763,16 @@ q2 -> good : yes
 q2 -> bad2 : no
 ```
 
-The two questions are separate. An argument can pass one and fail the other.
+Ask them **in this order**. An argument can pass one and fail the other.
 
 Reading:
-Everything so far has been about finding and setting out an argument. Judging it comes down to two questions. First: are the premises true? Second: if they were true, would they give you good reason to accept the conclusion?
+Everything so far has been about finding and setting out an argument. Judging it comes down to two questions. First: suppose the premises are true. Would they give you good reason to accept the conclusion? Second: are the premises in fact true?
 
-Keep the questions apart. The first is about the world: you may have to look something up. The second is about the connection between premises and conclusion, and you can often answer it without knowing whether the premises are true. A good argument needs a yes to both. Most of this course, from unit 4 on, is about answering the second question well for different kinds of argument.
+Ask about support first, for three reasons. You can answer it from where you sit: it needs no facts, only the argument in front of you. It tells you which facts are worth checking: if the premises would not support the conclusion even if they were true, there is no point looking them up. And it is the fair way to treat a speaker. You grant them their premises for the moment and see how far those premises get them.
 
-Note: Board: "TRUE?" and "SUPPORT?" side by side.
+Keep the questions apart. The first is about the connection between premises and conclusion, and you can answer it without knowing whether the premises are true. The second is about the world: you may have to look something up. A good argument needs a yes to both. Most of this course, from unit 4 on, is about answering the first question well for different kinds of argument.
+
+Note: Board: "1. SUPPORT?" then "2. TRUE?", in that order. Students want to start with "but that's not true"; make them grant the premises first.
 
 ---
 
@@ -775,21 +782,21 @@ Note: Board: "TRUE?" and "SUPPORT?" side by side.
 
 <!-- .slide: class="compact" -->
 
-| Argument | Premises true? | Do they support it? |
+| Argument | 1. Would the premises support it? | 2. Premises true? |
 |---|---|---|
 | "All mammals are warm-blooded. Whales are mammals. So whales are warm-blooded." | **Yes** | **Yes** |
-| "Whales live in the sea. Whales are very large. So whales are fish." | **Yes** | **No**: nothing about size or sea makes a fish |
-| "Everything that lives in the sea is a fish. Whales live in the sea. So whales are fish." | **No**: the first premise is false | **Yes**: if both were true, the conclusion would follow |
+| "Everything that lives in the sea is a fish. Whales live in the sea. So whales are fish." | **Yes**: if both were true, the conclusion would follow | **No**: the first premise is false |
+| "Whales live in the sea. Whales are very large. So whales are fish." | **No**: nothing about size or sea makes a fish | **Yes** |
 | "Whales are fish. So whales are the largest animals alive." | **No** | **No** |
 
 Only the first is a good argument.
 
 Reading:
-Four tiny arguments about whales, one for each combination of answers. The first passes both tests. The second has true premises that have nothing to do with the conclusion. The third is the instructive one: its reasoning is fine, in the sense that if everything in the sea were a fish, whales would be fish. It fails because that premise is false. The fourth fails both ways, even though its conclusion happens to be true: blue whales are the largest animals alive.
+Four tiny arguments about whales, one for each combination of answers. The first passes both tests. The second is the instructive one: its reasoning is fine, in the sense that if everything in the sea were a fish, whales would be fish. You can see that before you check a single fact. It fails only at the second question, because that premise is false. The third has true premises that have nothing to do with the conclusion, so it fails at the first question and there is no need to check them. The fourth fails both ways, even though its conclusion happens to be true: blue whales are the largest animals alive.
 
 Two lessons follow. A bad argument can have a true conclusion, so finding a flaw in an argument does not show that its conclusion is false. And to criticise an argument you must say which question it fails: "that premise is false" or "even if that's true, it doesn't show what you say it shows".
 
-Note: Ask students to cover the right-hand columns and answer each row first.
+Note: Ask students to cover the right-hand columns and answer each row first, support before truth.
 
 ---
 
@@ -803,12 +810,12 @@ P: Warning labels on tobacco increased awareness and changed behaviour
 P -> C
 ```
 
-The premise is true. The place to push is **question 2**: is social media like tobacco in the ways that matter?
+The place to push is **question 1**: is social media like tobacco in the ways that matter? The premise itself is true.
 
 Reading:
-Here is the Surgeon General's argument from earlier, as a map. Take the questions one at a time. The premise is a claim about what studies of cigarette labels found, and that can be checked; the research broadly supports it. So the argument passes the first question.
+Here is the Surgeon General's argument from earlier, as a map. Take the questions in order. First, grant the premise: suppose warning labels did work for tobacco. Does that support the same policy for social media? This is the hard question. That labels worked for tobacco supports the same policy for social media only if the two are alike in the relevant ways: that the harm is as well established, and that people respond to a label on an app as they do to one on a packet. Someone who rejects this argument is most likely rejecting that link.
 
-The second question is harder. That labels worked for tobacco supports the same policy for social media only if the two are alike in the relevant ways: that the harm is as well established, and that people respond to a label on an app as they do to one on a packet. Someone who rejects this argument is most likely rejecting that link, not the premise. Arguments that reason from one case to another like this are arguments from analogy, and unit 8 is about how to test them.
+The second question is easier here. The premise is a claim about what studies of cigarette labels found, and that can be checked; the research broadly supports it. So the argument's weak point is support, not truth. Arguments that reason from one case to another like this are arguments from analogy, and unit 8 is about how to test them.
 
 Note: The point is where the weight falls, not who is right. This argument returns in unit 8.
 
@@ -819,20 +826,22 @@ Note: The point is where the weight falls, not who is right. This argument retur
 <!-- outcome: 5 practice -->
 
 ```argmap
-C*: To fear death is to think you are wise when you are not
+C*: It is irrational to fear death
 P1: To fear death is to think you know that death is bad
 P2: Nobody knows whether death is bad
 P1 + P2 -> C
 ```
 
-Q: Take each premise in turn. Is it true? Then: if both were true, would the conclusion follow?
+Q: First: if both premises were true, would the conclusion follow? Then take each premise in turn. Is it true?
 
 Q: You see a large dog you don't know, off its lead. You don't know whether it is dangerous. Is it a mistake to be wary of it? What does your answer do to premise 1?
 
 Reading:
-Look back at what you wrote at the start, then answer both questions.
+Look back at what you wrote at the start, then answer both questions in order.
 
-Most people find that the argument passes the second question: if both premises were true, the conclusion would follow. The pressure is on the first question, and on premise 1 in particular. The dog suggests that you can sensibly fear something without claiming to know it is bad. It is enough to think it might be. If that is right, premise 1 is false, and because the premises share one arrow, the argument fails.
+Support first. Grant Socrates both premises: to fear death is to think you know it is bad, and nobody knows that. Then everyone who fears death thinks they know something they do not know, and a fear that rests on a mistake like that is irrational. Most people find that the argument passes the first question.
+
+So the pressure is on the second question, and on premise 1 in particular. The dog suggests that you can sensibly fear something without claiming to know it is bad. It is enough to think it might be. If that is right, premise 1 is false, and because the premises share one arrow, the argument fails.
 
 A defender of Socrates has replies. Being wary of the dog is useful because you can keep away from it, and nobody can keep away from death. Decide whether that reply works. You have just made an objection and considered a reply, which is the subject of unit 3.
 
@@ -886,7 +895,7 @@ Note: Ten minutes, or set as the reading. Our translation compresses a long pass
 - **Find the conclusion first:** what am I being asked to believe or do?
 - **Standard form:** premises, a line, the conclusion, restated by the **principle of charity**: the strongest fair reading.
 - **A map** shows whether premises work separately or together.
-- **Two questions:** are the premises true, and do they support the conclusion?
+- **Two questions, in order:** would the premises support the conclusion? Are they true?
 
 Reading:
 If you remember one thing, remember the order of work: find the conclusion, find the reasons, set them out, and only then judge. Most bad criticism of arguments comes from skipping straight to the last step.
@@ -912,7 +921,7 @@ Note: One minute.
 | **Principle of charity** | When you restate or fill in an argument, choose the reading that makes it as strong and sensible as the text allows, in words the author would accept. |
 | **Argument map** | A diagram of an argument: a box for each claim, an arrow from each reason to what it supports. |
 | **Cover test** | Cover the other premises. A premise that is still a reason gets its own arrow; premises that need each other share one. |
-| **The two questions** | Are the premises true? If they were, would they support the conclusion? |
+| **The two questions** | First: if the premises were true, would they support the conclusion? Then: are they true? |
 
 Reading:
 This is your glossary for the lecture. If you can explain each term to someone else and give an example of your own, you have what you need for the unit activity.
@@ -940,6 +949,6 @@ Q: In a map of the library argument, do the two premises get separate arrows or 
 Q: "All birds can fly. Penguins are birds. So penguins can fly." Which of the two questions does this argument fail?
 
 Reading:
-Answers. (1) Not an argument: it is a single "if" claim, with no reason offered for it. (2) The college should keep the library open late; "since" marks the premises. (3) 1. The library is the only free place to study after 6 pm. 2. Half the college's students have nowhere quiet to study at home. So, the college should keep the library open late. (4) (b). Version (a) drops "most", "after midnight" and "probably", and turns "out of bedrooms at night" into "no phones". Version (c) weakens the premise and puts in a conclusion the speaker never drew. Only (b) is one the speaker would accept as their own. (5) Separate arrows is the better answer: each is some reason to open late with the other covered, though they are stronger together. If you argued that they need each other, say why; the cover test sometimes takes judgement. (6) The first. If both premises were true the conclusion would follow, but the first premise is false.
+Answers. (1) Not an argument: it is a single "if" claim, with no reason offered for it. (2) The college should keep the library open late; "since" marks the premises. (3) 1. The library is the only free place to study after 6 pm. 2. Half the college's students have nowhere quiet to study at home. So, the college should keep the library open late. (4) (b). Version (a) drops "most", "after midnight" and "probably", and turns "out of bedrooms at night" into "no phones". Version (c) weakens the premise and puts in a conclusion the speaker never drew. Only (b) is one the speaker would accept as their own. (5) Separate arrows is the better answer: each is some reason to open late with the other covered, though they are stronger together. If you argued that they need each other, say why; the cover test sometimes takes judgement. (6) The second. If both premises were true the conclusion would follow, so it passes the first question. It fails the second: "all birds can fly" is false.
 
 Note: Five minutes at the end of class, or leave for the reading. One question per outcome, in order, with two for outcome 3 (standard form, then charity).

@@ -511,7 +511,7 @@ ask -> obj : no, or not clearly  @4
 Reading:
 Here is why unstated premises matter so much. A speaker states the parts of an argument they expect to be challenged, and checks them. The parts they leave out are the parts they think go without saying. Sometimes they do. But it is just as often the most doubtful claim in the whole argument, and nobody has noticed, because nobody said it.
 
-So when you judge an argument, do not stop at the premises you were given. Supply the unstated one, then ask the first of the two questions from 1A: is it true? If it is not, or if it is not clearly true, that is where an objection should aim. An objection aimed at a stated premise the speaker can defend wastes your effort. An objection aimed at the silent premise often ends the argument.
+So when you judge an argument, do not stop at the premises you were given. Supply the unstated one. That settles the first of the two questions from 1A: with the gap filled, the premises support the conclusion. It leaves the second: is the new premise true? If it is not, or if it is not clearly true, that is where an objection should aim. An objection aimed at a stated premise the speaker can defend wastes your effort. An objection aimed at the silent premise often ends the argument.
 
 Note: Three clicks. In a map, an objection is drawn with `-x` to the claim it attacks; unit 3 is about objections in full.
 

@@ -84,6 +84,12 @@ Rules:
   premises). Every later unit applies it to its own kind of argument at least once (in unit 3, for
   example, objecting to the best version of an argument). Each activity has at least one "which
   reading is most charitable?" question.
+- **Support before truth.** When an argument is judged, ask first whether the premises, if true,
+  would support the conclusion, and only then whether they are true. Slides, readings and
+  activities keep that order (1A names the two questions; unit 4 builds on the first).
+- **A clear conclusion.** In standard form and on a map the conclusion is a plain claim someone
+  could accept or reject ("It is irrational to fear death"), even when the passage puts it in a
+  roundabout way. The passage keeps the author's words; the restatement is charity at work.
 **Readable at sight.** The audience is first-year and late-high-school students with no
 background. A passage on a slide or in an activity must make sense to them on one reading:
 no specialist words, no "it" or "our problem" that points outside the passage, and a stated
