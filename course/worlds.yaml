@@ -1,0 +1,40 @@
+# Fictional worlds for practice sets.
+#
+# Each unit from 3 on draws a series of practice arguments (Try-its, check questions, activity
+# passages) from ONE existing fictional world that students are likely to recognize. The
+# arguments are written for the course and set in that world; each is still a different
+# argument. Why: arguments about a fictional world cannot be the stock textbook examples, the
+# "facts" are fixed by the story so students must ask whether the premises would support the
+# conclusion, and the setting only has to be introduced once.
+#
+# Rules
+# - One world per unit, and a world is used in one unit only (course/topics.yaml enforces it).
+# - Give two or three sentences of set-up the first time, for a student who has never seen it.
+#   No argument may depend on plot knowledge the set-up does not give.
+# - Works in copyright are described, never quoted, and no pictures of their characters are
+#   generated. Public-domain works may be quoted, checked like any other source.
+# - Worked examples that ask "are the premises true?" stay in the real world.
+# - Record under `established` any fact a passage relies on, so later passages agree with it.
+#
+# status: proposed = suggested here, not yet agreed with the course author; agreed; in use.
+worlds:
+  - { unit: 3,  id: star-trek,      status: proposed, quote: false,
+      why: 'Objections and replies: crew debates in the briefing room, and whether an android is a person (ties to the unit''s chatbot theme).' }
+  - { unit: 4,  id: wonderland,     status: proposed, quote: true,
+      why: 'Guarantee and likelihood: Carroll''s characters reason validly from absurd premises, so validity and truth come apart. Public domain.' }
+  - { unit: 5,  id: avatar-the-last-airbender, status: proposed, quote: false,
+      why: 'If, only if, either-or: a world with clear rules (who can bend which element) gives clean necessary and sufficient conditions.' }
+  - { unit: 6,  id: pokemon,        status: proposed, quote: false,
+      why: 'Generalizing: trainers generalize from the creatures they happen to have met; samples and populations are easy to picture.' }
+  - { unit: 7,  id: spider-verse,   status: proposed, quote: false,
+      why: 'Whom to trust: a newspaper that calls the hero a menace, eyewitnesses, experts with interests.' }
+  - { unit: 8,  id: zootopia,       status: proposed, quote: false,
+      why: 'Analogy: the whole film argues by likeness between its animals and real groups; good and bad comparisons abound.' }
+  - { unit: 9,  id: jurassic-park,  status: proposed, quote: false,
+      why: 'Cause: what made the park fail? Many candidate causes, confounders, and "it worked in testing".' }
+  - { unit: 10, id: scooby-doo,     status: proposed, quote: false,
+      why: 'The best explanation: every episode sets a ghost against a person in a mask and asks what each would lead you to expect.' }
+  - { unit: 11, id: hunger-games,   status: proposed, quote: false,
+      why: 'Chance and choice: a lottery with unequal numbers of entries, and decisions under risk.' }
+  - { unit: 12, id: wakanda,        status: proposed, quote: false,
+      why: 'Moral arguments: should a hidden, wealthy country share what it has? Two serious sides.' }

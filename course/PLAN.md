@@ -116,6 +116,11 @@ Rules:
   `npm run check:repeats` compares every question and passage with those in every other file and
   reports pairs that share several distinctive words; it needs no register entry and runs in the
   build.
+- **A fictional world for each practice set.** From unit 3 on, each unit's practice arguments
+  (Try-its, check questions, activity passages) are set in one existing fictional world that
+  students are likely to recognize, listed in `course/worlds.yaml` with the rules for using it:
+  set-up for those who have never seen it, no quotation from works in copyright, one world per
+  unit. Worked examples that test whether premises are true stay in the real world.
 **Readable at sight.** The audience is first-year and late-high-school students with no
 background. A passage on a slide or in an activity must make sense to them on one reading:
 no specialist words, no "it" or "our problem" that points outside the passage, and a stated
