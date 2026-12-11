@@ -2,7 +2,11 @@
  * Is any argument, story or topic used in more than one unit? Reads course/topics.yaml (the
  * register of who owns what) and every numbered deck and unit activity, then reports each topic
  * found in a unit that neither owns it nor is allowed a callback. A topic with a `home` (a file
- * prefix such as 02a or u02) is also a repeat anywhere else inside its own unit. Exits 1 on a problem unless
+ * prefix such as 02a or u02) is also a repeat anywhere else inside its own unit.
+ *
+ * It also compares every practice item (a deck's questions and passages, an activity's passages
+ * and prompts) with those in every other file, and reports pairs that share several distinctive
+ * words: two questions about the same thing. This needs no register entry. Exits 1 on a problem unless
  * `--report-only` is given.
  *
  *   npx tsx scripts/check-repeats.ts [--report-only] [--ledger]
@@ -59,6 +63,63 @@ for (const s of sources) {
     if (n) {
       problems++;
       console.log(`TIRED   ${s.file}: stock example “${t.id}” (${n} line${n > 1 ? 's' : ''})`);
+    }
+  }
+}
+
+// --- Practice items: no two questions or passages in different files should be about the same thing.
+type Item = { file: string; line: number; text: string; words: Set<string> };
+const STOP = new Set(('about above after again against also although always among another because been before being below between both cannot could does doing down during each either else ever every from further have having here hers himself however into itself just least less like many might more most much must neither never none nothing only other others ourselves over same should since some such than that their theirs them themselves then there these they this those through thus under until upon very were what when where which while whom whose will with within without would your yours yourself argument arguments explanation premise premises conclusion reason reasons claim claims unstated passage question answer write draw find which sentence says said tell think true false people person thing things make makes made take takes give gives given going want wants need needs know knows year years time times first second third three four five still back good best better right wrong cover covered test arrow arrows separate shared share step steps intermediate main lecture slide').split(' '));
+const stem = (w: string) => w.replace(/(ies)$/, 'y').replace(/(ing|ed|es|s)$/, '');
+const wordsOf = (t: string) =>
+  new Set(
+    t.toLowerCase().replace(/\{\{\w+\|/g, ' ').replace(/[^a-z' -]/g, ' ').split(/[\s-]+/)
+      .map((w) => w.replace(/^'+|'+$/g, '')).filter((w) => w.length >= 4 && !STOP.has(w)).map(stem),
+  );
+const items: Item[] = [];
+for (const s of sources) {
+  const lines = s.text.split('\n');
+  const push = (line: number, text: string) => {
+    const words = wordsOf(text);
+    if (words.size >= 4) items.push({ file: s.file, line, text: text.replace(/\s+/g, ' ').trim(), words });
+  };
+  for (let i = 0; i < lines.length; i++) {
+    const l = lines[i];
+    if (s.file.endsWith('.md')) {
+      if (/^Q:/.test(l)) push(i + 1, l.slice(2));
+      else if (/^```passage/.test(l)) {
+        let j = i + 1;
+        while (j < lines.length && !/^```/.test(lines[j])) j++;
+        push(i + 1, lines.slice(i + 1, j).join(' ').replace(/\[\w*(@\d+)?:\s*/g, ' ').replace(/[\]{}]|@\d+/g, ' '));
+        i = j;
+      }
+    } else if (/^\s*(passage|prompt):/.test(l)) {
+      const indent = l.search(/\S/);
+      let j = i + 1;
+      while (j < lines.length && (lines[j].trim() === '' || lines[j].search(/\S/) > indent)) j++;
+      push(i + 1, [l.replace(/^\s*\w+:\s*[|>]?-?/, ''), ...lines.slice(i + 1, j)].join(' '));
+      i = j - 1;
+    }
+  }
+}
+const inFiles = new Map<string, Set<string>>();
+for (const it of items) for (const w of it.words) inFiles.set(w, (inFiles.get(w) ?? new Set()).add(it.file));
+const seen = new Set<string>();
+for (let a = 0; a < items.length; a++) {
+  for (let b = a + 1; b < items.length; b++) {
+    const x = items[a];
+    const y = items[b];
+    if (x.file === y.file) continue;
+    const shared = [...x.words].filter((w) => y.words.has(w));
+    const rare = shared.filter((w) => (inFiles.get(w)?.size ?? 0) <= 2);
+    const overlap = shared.length / Math.min(x.words.size, y.words.size);
+    if (rare.length >= 3 || overlap >= 0.6) {
+      const key = `${x.file}|${y.file}|${rare.slice(0, 3).join(',')}`;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      problems++;
+      console.log(`SIMILAR ${x.file}:${x.line} and ${y.file}:${y.line} share: ${(rare.length ? rare : shared).slice(0, 6).join(', ')}`);
+      console.log(`        “${x.text.slice(0, 90)}…”\n        “${y.text.slice(0, 90)}…”`);
     }
   }
 }

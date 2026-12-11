@@ -111,6 +111,11 @@ Rules:
   1986"), and course-written passages are set in American places unless the story needs
   otherwise. Quoted sources keep their own spelling. Pool passages written before this rule are
   converted when they are used.
+- **Every practice argument is unique.** No Try-it, check question or activity passage is about
+  the same thing as another one anywhere in the course, as in a good textbook's exercise sets.
+  `npm run check:repeats` compares every question and passage with those in every other file and
+  reports pairs that share several distinctive words; it needs no register entry and runs in the
+  build.
 **Readable at sight.** The audience is first-year and late-high-school students with no
 background. A passage on a slide or in an activity must make sense to them on one reading:
 no specialist words, no "it" or "our problem" that points outside the passage, and a stated

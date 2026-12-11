@@ -383,9 +383,8 @@ parts:
           at it.
         passage: |
           {{f1|Lincoln Park has had no drinking fountain since the old one by
-          the bandstand was taken out years ago.}} {{f2|A fountain would cut the
-          number of plastic bottles that overflow the park trash cans every summer
-          weekend.}} {{f3|A fountain would also give children and older people
+          the bandstand was taken out years ago.}} {{f2|A fountain would save families the three dollars a bottle that the
+          park snack stand charges for water.}} {{f3|A fountain would also give children and older people
           a free drink on the hottest days, when they need one most.}} So {{fc|the
           city council should put a drinking fountain back in the park}}.
         conclusionHints:
@@ -418,13 +417,13 @@ parts:
               Does the history of the old fountain give a reason to put one back,
               or does it only tell the city council what the park is like now?
           - relation: { type: support, from: [f1, f2], to: fc }
-            message: Cover the history of the old fountain. Is the point about bottles still a reason by itself?
+            message: Cover the history of the old fountain. Is the point about the cost of water still a reason by itself?
           - relation: { type: support, from: [f1, f3], to: fc }
             message: Cover the history of the old fountain. Is the point about hot days still a reason by itself?
           - relation: { type: support, from: [f3], to: f2 }
-            message: Is the point about hot days a reason to think the bottles will be cut? Or is it a reason for something else?
+            message: Is the point about hot days a reason to think families will save money? Or is it a reason for something else?
           - relation: { type: support, from: [f2], to: f3 }
-            message: Is the point about bottles a reason to think people need a drink on hot days? Or is it a reason for something else?
+            message: Is the point about the cost of water a reason to think people need a drink on hot days? Or is it a reason for something else?
 
   # ------------------------------------------------------------------
   - title: "Map 2: Should museums charge?"
