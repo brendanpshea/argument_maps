@@ -18,35 +18,35 @@
 # - Worked examples that ask "are the premises true?" stay in the real world.
 # - Record under `established` any fact a passage relies on, so later passages agree with it.
 #
-# status: proposed = suggested here, not yet agreed with the course author; agreed; in use.
+# status: agreed = suggested here, not yet agreed with the course author; agreed; in use.
 worlds:
-  - { unit: 3,  id: space-crews,    status: proposed, quote: false,
+  - { unit: 3,  id: space-crews,    status: agreed, quote: false,
       includes: [Star Trek, Star Wars, The Martian, Dune],
       why: 'Objections and replies: crews and councils arguing over what to do, and whether an android or a droid is a person (ties to the unit''s chatbot theme).' }
-  - { unit: 4,  id: classic-fantasy, status: proposed, quote: true,
+  - { unit: 4,  id: classic-fantasy, status: agreed, quote: true,
       includes: [Alice in Wonderland, Through the Looking-Glass, The Wizard of Oz, Peter Pan],
       why: 'Guarantee and likelihood: characters reason validly from absurd premises, so validity and truth come apart. The books are public domain and may be quoted (the films are not).' }
-  - { unit: 5,  id: worlds-with-rules, status: proposed, quote: false,
+  - { unit: 5,  id: worlds-with-rules, status: agreed, quote: false,
       includes: ['Avatar: The Last Airbender', 'Percy Jackson', 'Encanto', 'Frozen'],
       why: 'If, only if, either-or: magic with clear rules (who can do what, and on what condition) gives clean necessary and sufficient conditions.' }
-  - { unit: 6,  id: game-worlds,    status: proposed, quote: false,
+  - { unit: 6,  id: game-worlds,    status: agreed, quote: false,
       includes: [Pokémon, Minecraft, Animal Crossing, Mario Kart],
       why: 'Generalizing: players generalize from the creatures, villagers and tracks they happen to have met; samples and populations are easy to picture.' }
-  - { unit: 7,  id: marvel,         status: proposed, quote: false,
+  - { unit: 7,  id: marvel,         status: agreed, quote: false,
       includes: [Spider-Man and the Spider-Verse, The Avengers, Ms. Marvel, X-Men],
       why: 'Whom to trust: a newspaper that calls the hero a menace, eyewitnesses, experts with interests, and governments deciding whose word to take about people with powers.' }
-  - { unit: 8,  id: animal-fables,  status: proposed, quote: false,
+  - { unit: 8,  id: animal-fables,  status: agreed, quote: false,
       includes: [Zootopia, Animal Farm, Aesop's fables, The Lion King],
       why: 'Analogy: animal stories argue by likeness between their animals and real people or groups; good and bad comparisons abound. Aesop is public domain.' }
-  - { unit: 9,  id: science-gone-wrong, status: proposed, quote: false,
+  - { unit: 9,  id: science-gone-wrong, status: agreed, quote: false,
       includes: [Jurassic Park, Frankenstein, Stranger Things, The Last of Us],
       why: 'Cause: what made it go wrong? Many candidate causes, confounders, and "it worked in testing". Frankenstein is public domain.' }
-  - { unit: 10, id: screen-mysteries, status: proposed, quote: false,
+  - { unit: 10, id: screen-mysteries, status: agreed, quote: false,
       includes: [Scooby-Doo, Knives Out, Only Murders in the Building, Wednesday],
       why: 'The best explanation: rival accounts of the same clues (a ghost, or a person in a mask?) and what each would lead you to expect. Public-domain detectives are quoted in the lecture itself.' }
-  - { unit: 11, id: dystopias,      status: proposed, quote: false,
+  - { unit: 11, id: dystopias,      status: agreed, quote: false,
       includes: [The Hunger Games, Squid Game, Divergent, The Giver, Nineteen Eighty-Four],
       why: 'Chance and choice: lotteries with unequal numbers of entries, games with stated odds, and decisions under risk.' }
-  - { unit: 12, id: hidden-societies, status: proposed, quote: false,
+  - { unit: 12, id: hidden-societies, status: agreed, quote: false,
       includes: [Wakanda (Black Panther), Themyscira (Wonder Woman), Barbie Land, The Good Place],
       why: 'Moral arguments: what does a sheltered or wealthy society owe outsiders, and what makes a life good? Two serious sides each time.' }
