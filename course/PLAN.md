@@ -106,6 +106,11 @@ Rules:
   give the writer the whole list as what is already taken; every new example's topic is added to
   the register in the same change. Writers draw on pool entries not yet used and on fields the
   ledger shows are thin. Left alone, language models return to the same few examples.
+- **American English.** Everything written for the course uses American spelling, vocabulary,
+  money and dates ("recognize", "color", "math", "apartment", dollars and cents, "January 28,
+  1986"), and course-written passages are set in American places unless the story needs
+  otherwise. Quoted sources keep their own spelling. Pool passages written before this rule are
+  converted when they are used.
 **Readable at sight.** The audience is first-year and late-high-school students with no
 background. A passage on a slide or in an activity must make sense to them on one reading:
 no specialist words, no "it" or "our problem" that points outside the passage, and a stated
