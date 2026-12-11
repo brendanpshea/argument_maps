@@ -99,6 +99,13 @@ Rules:
   Brooke, Lady Molly, Violet Strange, Father Brown, early Poirot and Marple, as well as Holmes);
   modern ones (Precious Ramotswe, Benoit Blanc, Veronica Mars, Columbo) are described, not quoted.
   Vary everyday props too: work, sport, cooking, money and travel, not only exams and phones.
+- **The topic register.** `course/topics.yaml` records which lecture or activity owns each story,
+  source and current-issue topic, and lists stock examples never to use. `npm run check:repeats`
+  fails when a topic turns up anywhere else, including in the same unit's other lecture or its
+  activity. Before a lecture or activity is written, run `npm run check:repeats -- --ledger` and
+  give the writer the whole list as what is already taken; every new example's topic is added to
+  the register in the same change. Writers draw on pool entries not yet used and on fields the
+  ledger shows are thin. Left alone, language models return to the same few examples.
 **Readable at sight.** The audience is first-year and late-high-school students with no
 background. A passage on a slide or in an activity must make sense to them on one reading:
 no specialist words, no "it" or "our problem" that points outside the passage, and a stated
@@ -179,13 +186,13 @@ argument pool (below).
 | # | Unit | Lecture A | Lecture B | Story | Current cases | New procedure | Tool work needed |
 |---|---|---|---|---|---|---|---|
 | 1 | Arguments and explanations | What is an argument? | Arguments and explanations | Socrates' trial; Semmelweis | Phone bans; teen mental health | Standard form; drawing a map; the doubt test | Done |
-| 2 | Structure | Reasons that work alone, together, and in chains | Unstated premises | Sherlock Holmes and the dog that did nothing; Feynman and the O-ring | School start times; minimum wage | The cover test in full; finding the missing premise | A step type for standard form |
+| 2 | Structure | Reasons that work alone, together, and in chains | Unstated premises | Sherlock Holmes and the dog that did nothing (2A); the problem of evil (2B) | Sugar tax; paid plasma; minimum wage | The cover test in full; finding the missing premise | A step type for standard form |
 | 3 | Objections and replies | Objecting to a premise or to the step | Replies, and when a debate is settled | Turing's 1950 list of objections to thinking machines | Can a chatbot understand? | Where does the objection land? | None (objections and rebuttals exist) |
 | 4 | Guarantee and likelihood | Deductive and inductive | Validity by counterexample | Black swans; Russell's chicken | "Every study shows…" | Imagine the premises true: could the conclusion be false? | None (evaluate steps exist) |
 | 5 | If, only if, either-or | Conditionals; necessary and sufficient | Dilemmas and false dilemmas | Euthyphro | "If you have nothing to hide…"; "with us or against us" | Naming the pattern | Pattern-naming question |
 | 6 | Generalizing | From sample to population | Polls, anecdotes and hasty generalization | The 1936 *Literary Digest* poll | Online reviews; who gets studied in psychology | Three questions for a sample | Icon-array graphic |
 | 7 | Whom to trust | Authority and testimony | Consensus; attacking the person | Hume on miracles; Linus Pauling and vitamin C | Scientific consensus; influencers; the AI statement from unit 1 | Five questions for a source | None |
-| 8 | Analogy | How arguments from analogy work | Testing an analogy | Paley's watch; Thomson's violinist | Is social media like tobacco? Precedent in court | Listing likenesses and relevant differences | Side-by-side comparison layout |
+| 8 | Analogy | How arguments from analogy work | Testing an analogy | Paley's watch (may point back briefly to the problem of evil in 2B: the same strategy from the other side); Thomson's violinist | Is social media like tobacco? Precedent in court | Listing likenesses and relevant differences | Side-by-side comparison layout |
 | 9 | Cause | Correlation and cause | Confounders and experiments | John Snow and the Broad Street pump; smoking and cancer | Phones and teenagers again; diet headlines | Four rivals to "A causes B" | Simple chart graphic |
 | 10 | The best explanation | Rival explanations | Testing a hypothesis | Semmelweis again; Clever Hans; Neptune and Vulcan | Conspiracy theories; UFO reports | What would each rival lead you to expect? | Rival-explanations map |
 | 11 | Chance and choice | Thinking in frequencies | Decisions under uncertainty | Monte Carlo 1913; the Sally Clark case; Pascal's wager | Medical test results; insurance; lotteries | Draw it as 100 people | Icon arrays; quiz-only activity |

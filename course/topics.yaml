@@ -1,0 +1,54 @@
+# The topic register: who owns what, so the same argument is not met again and again.
+#
+# Every story, source and current-issue topic belongs to ONE unit, and usually to one lecture or
+# activity in it: `home:` is the start of that file's name (02a, 02b, u02). `also:` lists units
+# (numbers) or files (prefixes) that may point back to it briefly, in a slide or so. `npm run check:repeats` reads
+# the decks and activities and fails when a topic turns up in a unit that neither owns it nor is
+# listed under `also`. `npm run check:repeats -- --ledger` prints what every lecture and activity
+# already uses; hand that list to whoever writes the next one.
+#
+# When you add an example on a new subject, add a line here. `match` is a list of words or
+# phrases (case-insensitive; regular expressions allowed) that identify the topic.
+topics:
+  # --- stories and sources
+  - { id: socrates,        unit: 1, home: 01a, match: [Socrates, hemlock] }
+  - { id: semmelweis,      unit: 1, home: 01b, also: [10], match: [Semmelweis, childbed] }
+  - { id: sherlock-holmes, unit: 2, home: 02a, also: [1], match: [Holmes, Sherlock, Watson, Silver Blaze, Straker] }
+  - { id: feynman-challenger, unit: 2, home: 02b, match: [Feynman, Challenger, O-ring] }
+  - { id: problem-of-evil, unit: 2, home: 02b, also: [8], match: [problem of evil, 'all-powerful', theodicy] }
+  - { id: design-argument, unit: 8, match: [Paley, watchmaker, argument from design] }
+  - { id: simpsons-bear-patrol, unit: 2, home: 02b, match: [Bear Patrol, Lisa's rock] }
+  - { id: michael-jordan,  unit: 1, home: 01b, match: [Michael Jordan] }
+  - { id: dinosaurs-asteroid, unit: 1, home: 01b, match: [dinosaur, asteroid] }
+  - { id: moneyball,       unit: 2, home: 02a, match: [Moneyball, Peter Brand] }
+  - { id: susan-b-anthony, unit: 2, home: 02a, match: [Susan B. Anthony] }
+  - { id: frederick-douglass, unit: 2, home: 02a, match: [Douglass] }
+  - { id: epicurus-death,  unit: 2, home: 02a, match: [Epicurus] }
+  - { id: steve-jobs,      unit: 2, home: 02a, match: [Steve Jobs, calligraphy] }
+  # --- current issues
+  - { id: school-start-times, unit: 1, home: 01b, match: ['school(s)? (should )?start', 'start(s|ing)? (school|later|no earlier)', body clock] }
+  - { id: phones-and-teens, unit: 1, also: [9], match: [phone ban, 'phones? (in|out of) (bed|class)', 'teen(ager)?s? .*phones?'] }
+  - { id: social-media-warning, unit: 1, home: 01a, also: [8], match: [Surgeon General, warning label] }
+  - { id: minimum-wage,    unit: 2, home: 02b, match: [minimum wage] }
+  - { id: sugar-tax,       unit: 2, home: 02a, match: [sugar tax, tax on sweets] }
+  - { id: tip-screens,     unit: 2, home: u02, match: [tip screen] }
+  - { id: kettle-recall,   unit: 2, home: u02, match: [kettle] }
+  - { id: paid-plasma,     unit: 2, home: 02a, match: [plasma] }
+  - { id: e-bikes,         unit: 2, home: u02, match: [e-bike] }
+  - { id: rent-control,    unit: 2, home: u02, match: [rent control, cap on rents] }
+  - { id: free-school-meals, unit: 2, home: u02, match: [free lunch, school meals] }
+  - { id: bottle-deposits, unit: 2, home: u02, match: [bottle deposit, deposit on bottles, litter-pick] }
+  - { id: inheritance-tax, unit: 1, home: u01, match: [inheritance tax] }
+  - { id: congestion-charge, unit: 1, match: [congestion charge, peak-time charge] }
+  - { id: bus-lane,        unit: 1, home: 01b, match: [bus lane] }
+  - { id: moon-landings,   unit: 1, home: 01b, match: [Moon landing] }
+
+# Stock examples that every textbook (and every language model) reaches for. Never use these.
+tired:
+  - { id: trolley-problem, match: [trolley] }
+  - { id: socrates-is-mortal, match: ['Socrates is (a man|mortal)', 'all men are mortal'] }
+  - { id: ice-cream-drowning, match: ['ice cream .*(drown|shark)'] }
+  - { id: storks-and-babies, match: [storks?] }
+  - { id: no-true-scotsman, match: [true Scotsman] }
+  - { id: pirates-global-warming, match: ['pirates? .*(warming|climate)'] }
+  - { id: stock-names, match: ['\bMaya\b', '\bAlice and Bob\b', '\bJohn Doe\b'] }

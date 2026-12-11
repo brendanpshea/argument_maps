@@ -13,6 +13,7 @@
     "scorm": "tsx scripts/build-scorm.ts",
     "check:decks": "tsx scripts/check-decks.ts",
     "check:slides": "tsx scripts/check-slides.ts",
+    "check:repeats": "tsx scripts/check-repeats.ts",
     "handouts": "tsx scripts/build-handouts.ts"
   },
   "dependencies": {
