@@ -90,6 +90,15 @@ Rules:
 - **A clear conclusion.** In standard form and on a map the conclusion is a plain claim someone
   could accept or reject ("It is irrational to fear death"), even when the passage puts it in a
   roundabout way. The passage keeps the author's words; the restatement is charity at work.
+- **A mix of voices.** No lecture's named sources should all be long-dead white men. At the outline
+  stage, list the named voices (authors, speakers, characters) and check the mix of women and men,
+  backgrounds and eras. Top up the pool where it is thin.
+- **Variety across lectures.** A story thread (Socrates, Semmelweis, "Silver Blaze", the ice water)
+  belongs to one lecture and takes no more than about a third of its slides. A current-issue topic
+  appears in one unit only. One detective per unit: public-domain detectives may be quoted (Loveday
+  Brooke, Lady Molly, Violet Strange, Father Brown, early Poirot and Marple, as well as Holmes);
+  modern ones (Precious Ramotswe, Benoit Blanc, Veronica Mars, Columbo) are described, not quoted.
+  Vary everyday props too: work, sport, cooking, money and travel, not only exams and phones.
 **Readable at sight.** The audience is first-year and late-high-school students with no
 background. A passage on a slide or in an activity must make sense to them on one reading:
 no specialist words, no "it" or "our problem" that points outside the passage, and a stated
