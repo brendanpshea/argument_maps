@@ -44,6 +44,10 @@ topics:
   - { id: congestion-charge, unit: 1, match: [congestion charge, peak-time charge] }
   - { id: bus-lane,        unit: 1, home: 01b, match: [bus lane] }
   - { id: moon-landings,   unit: 1, home: 01b, match: [Moon landing] }
+  - { id: taqueria,        unit: 2, home: 02a, match: [taqueria] }
+  - { id: used-car,        unit: 2, home: 02a, match: [used car] }
+  - { id: choir,           unit: 2, home: 02a, match: [choir] }
+  - { id: puppy-adoption,  unit: 2, home: 02a, match: [puppy, puppies] }
 
 # Stock examples that every textbook (and every language model) reaches for. Never use these.
 tired:
