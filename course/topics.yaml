@@ -34,6 +34,8 @@ topics:
   - { id: tip-screens,     unit: 2, home: u02, match: [tip screen] }
   - { id: kettle-recall,   unit: 2, home: u02, match: [kettle] }
   - { id: paid-plasma,     unit: 2, home: 02a, match: [plasma] }
+  - { id: four-day-week, unit: 2, home: 02a, match: [four-day week] }
+  - { id: swimming-pool, unit: 2, home: u02, match: [swimming pool] }
   - { id: e-bikes,         unit: 2, home: u02, match: [e-bike] }
   - { id: rent-control,    unit: 2, home: u02, match: [rent control, cap on rents] }
   - { id: free-school-meals, unit: 2, home: u02, match: [free lunch, school meals] }

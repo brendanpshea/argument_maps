@@ -4,7 +4,7 @@
 
 Unit 2: Structure
 
-Note: 75 minutes. Opening 6 · The cover test 12 · Separate and shared arrows 14 · Chains 14 · Mixed arguments 14 · Putting it together 10 · Review 5. The deck doubles as the textbook chapter, so it is longer than you will show: slides marked "Reference" in their notes can be left for the reading. Each block teaches one outcome in the same order: the idea, worked examples, then a question the student answers alone. Sherlock Holmes's case "Silver Blaze" supplies examples all the way through; it is not the topic. Unstated premises are lecture 2B: wherever an argument here needs a premise its author left out, the deck writes it in and says so.
+Note: 75 minutes. Opening 6 · The cover test 12 · Separate and shared arrows 14 · Chains 14 · Mixed arguments 14 · Putting it together 10 · Review 5. The deck doubles as the textbook chapter, so it is longer than you will show: slides marked "Reference" in their notes can be left for the reading. Each block teaches one outcome in the same order: the idea, worked examples, then a question the student answers alone. Sherlock Holmes's case "Silver Blaze" is the story thread (the dog, the case against Simpson, the curry chain and the closing map); it is not the topic. The other voices are Susan B. Anthony, Bertrand Russell, Lewis Carroll, John Stuart Mill, the film Moneyball, Steve Jobs, Frederick Douglass and Epicurus, with course-written passages on paying plasma donors, a tax on sweets and a four-day week. Unstated premises are lecture 2B: wherever an argument here needs a premise its author left out, the deck writes it in and says so.
 
 ---
 
@@ -123,28 +123,25 @@ Note: Two clicks' worth of talk, no fragments. Students should say "premise, so 
 
 ---
 
-## Worked example: Holmes spots a doctor
+## Worked example: Susan B. Anthony on citizens
 
 <!-- outcome: 1 model -->
 
-Holmes tells Watson how he knew Watson was a working doctor again:
+In 1872, when New York's law let only men vote, Susan B. Anthony voted in the US election and was arrested. Before her trial she argued that she had broken no law. Her key step, in plain words:
 
 ```passage
-… if [p1@1: a gentleman walks into my rooms smelling of iodoform], [p2@2: with a black mark of nitrate of silver upon his right forefinger], and [p3@3: a bulge on the right side of his top-hat to show where he has secreted his stethoscope], I must be dull, indeed, if I do not pronounce [c@1: him to be an active member of the medical profession].
+[p1@1: The Constitution says that all persons born or naturalised in the United States are citizens.] [p2@1: Women are persons.] {So}@1 [c@1: women are citizens.]
 ```
 
-<p class="credit">[@doyle-bohemia]</p>
-
-<p class="fragment" data-fragment-index="1"><strong>1.</strong> Cover the stain and the hat. Is the smell still a reason? Yes.</p>
-<p class="fragment" data-fragment-index="2"><strong>2.</strong> The stain alone? Yes.</p>
-<p class="fragment" data-fragment-index="3"><strong>3.</strong> And the bulge in the hat? Yes. All three work <strong>separately</strong>.</p>
+<p class="fragment" data-fragment-index="2"><strong>1.</strong> Cover P2. Does P1 alone say anything about women? No.</p>
+<p class="fragment" data-fragment-index="3"><strong>2.</strong> Cover P1. Does "women are persons" alone make anyone a citizen? No. They work <strong>together</strong>.</p>
 
 Reading:
-This comes from "A Scandal in Bohemia" (1891). Watson, Holmes's friend and the narrator of the stories, is a doctor. Holmes has not seen him for some time and tells him at once that he is back in practice. Iodoform was an antiseptic with a strong smell, used by doctors. Silver nitrate was used to treat wounds and left black stains on the skin.
+Susan B. Anthony spent most of her life campaigning for women's right to vote in the United States. In November 1872 she and other women in Rochester, New York, voted in the presidential election, and she was arrested for it. While she waited for her trial in 1873 she gave a speech across her county called "Is It a Crime for a U.S. Citizen to Vote?" The Fourteenth Amendment to the Constitution, added in 1868, says that all persons born or naturalised in the United States are citizens. Anthony's case rested on that, plus one more claim. In her own words: "The only question left to be settled now is: Are women persons? And I hardly believe any of our opponents will have the hardihood to say they are not. Being persons, then, women are citizens" [@anthony-1873]. ("Hardihood" means nerve.)
 
-Apply the cover test to each clue. A man who smells of a doctor's antiseptic is, for that reason alone, more likely to be a doctor. So is a man with a silver-nitrate stain on his finger, and so is a man with a stethoscope in his hat. None of the clues needs the others to count for something, so each would get its own arrow. Together they make a strong case, but that is a different question from whether each is a reason alone.
+The passage on the slide is her step in plain words, with both premises stated. Apply the cover test. Cover the second premise: a rule about "all persons" tells you nothing about women until you know that women are persons. Cover the first: being a person does not make anyone a citizen without a rule that says persons born here are citizens. Neither premise is a reason alone, so they share one arrow. This is a rule plus a case, the commonest pair that works together. (She was convicted all the same. Women in every state won the vote in 1920.)
 
-Note: Three clicks. Checked against the Project Gutenberg text of The Adventures of Sherlock Holmes (ebook 1661); Salmon's textbook prints a slightly different wording ("a bulge in the side of his top hat"), so quote from Gutenberg.
+Note: Three clicks. The slide passage is written for the course from Anthony's argument; it is not a quotation. Her words in the Reading are checked against Wikisource, "On Women's Rights to Vote" (https://en.wikisource.org/w/index.php?title=On_Women%27s_Rights_to_Vote&action=raw), the last paragraph. That text is an abridged version with no scan behind it, and in it the sentence before her question cites dictionary definitions of "citizen", not the Fourteenth Amendment. Fuller printed versions of the speech quote the amendment, but no fuller text was opened, so the amendment premise on the slide is stated as the amendment's content, not as her words. The arrest and the speech title are checked against Wikipedia, "Susan B. Anthony".
 
 ---
 
@@ -352,7 +349,7 @@ P1 + P2 -> C  @4
 Reading:
 Cover P2. "Simpson has no wound" alone tells you nothing about whether he attacked Straker: most people have no wound, attackers included. Cover P1. "Straker cut one of his attackers" alone tells you nothing about Simpson. Only together do they clear him, so they share one arrow.
 
-Then Watson has an idea. Straker also had a long, clean cut on his thigh. Perhaps, Watson suggests, Straker cut *himself* with his own knife as he fell. If so, the blood on the knife is Straker's, and P2 is false. Holmes agrees at once: "It is more than possible; it is probable. In that case one of the main points in favour of the accused disappears." Notice the word *disappears*. One premise in doubt, and the whole reason is gone, because P1 can do nothing without it. Compare the last map, where losing the cravat cost Gregory one arrow out of four.
+Then Holmes's friend Dr Watson, who tells the stories, has an idea. Straker also had a long, clean cut on his thigh. Perhaps, Watson suggests, Straker cut *himself* with his own knife as he fell. If so, the blood on the knife is Straker's, and P2 is false. Holmes agrees at once: "It is more than possible; it is probable. In that case one of the main points in favour of the accused disappears." Notice the word *disappears*. One premise in doubt, and the whole reason is gone, because P1 can do nothing without it. Compare the last map, where losing the cravat cost Gregory one arrow out of four.
 
 Note: Four clicks. Holmes's reply is checked against Project Gutenberg ebook 834.
 
@@ -447,7 +444,7 @@ The word "and" doesn't tell you how these reasons fit. You could read Silas's ad
 
 The text also allows the reading on the right: a swollen leg is a reason to rest a horse on any ground, and hard ground is some risk to any horse. On that reading, rain removes one arrow and leaves the other. This is where the principle of charity from unit 1 comes in. When the text does not settle the structure, choose the reading that makes the argument as strong as the text allows. Here that is two arrows.
 
-Note: Written for the course; Silas Brown is the Mapleton trainer in "Silver Blaze". The cover test on P2 is a judgement call, which is the point: charity breaks the tie.
+Note: Written for the course; Silas Brown is the trainer at the rival stable, Mapleton, in "Silver Blaze". The cover test on P2 is a judgement call, which is the point: charity breaks the tie.
 
 ---
 
@@ -455,27 +452,52 @@ Note: Written for the course; Silas Brown is the Mapleton trainer in "Silver Bla
 
 <!-- outcome: 3 teach -->
 
-```argmap
-C*: He has just come from the tropics
-P1: His face is dark
-IC: Dark is not the natural colour of his skin
-P2: His wrists are pale
-P2 -> IC
-P1 + IC -> C
+In the film *Moneyball* (2011), a baseball team has little money and has lost its best players. A young analyst, Peter Brand, tells the team's general manager how to think about hiring. His case, roughly:
+
+```passage
+[p1: The team's goal shouldn't be to buy players; it should be to buy wins.] [p2: To win, you need runs.] {So} [ic: the money should go on whatever produces runs.] [p3: Players who often get on base produce runs.] {So} [c: the team should hire players who often get on base.]
 ```
 
-<p class="credit">[@doyle-scarlet, ch. 2]</p>
-
-The middle claim is an **intermediate conclusion**: the conclusion of one step and a premise of the next.
+The middle claim is argued for, then used as a reason: an **intermediate conclusion**.
 
 Reading:
-You met this argument in the last unit. Holmes meets a stranger and says that he has just come from the tropics, because his face is dark and that is not his natural colour. Then he gives a reason for the second premise: the man's wrists, which the sun has not reached, are pale.
+*Moneyball* is based on a true story about the Oakland Athletics, an American baseball team. In baseball a team scores a "run" each time a player gets all the way round the bases, and the team with more runs wins. A player "gets on base" by hitting the ball or by being given a free walk to first base. Rich teams paid huge sums for star players who looked impressive. Brand argued that a poor team should ignore looks and buy what actually produces runs, and the plot turns on the team hiring cheap players who got on base often. His own words, as the speech begins: "Your goal shouldn't be to buy players, your goal should be to buy wins. And in order to buy wins, you need to buy runs" [@moneyball-2011]. The passage on the slide is his case in plain words.
 
-So one of Holmes's premises has a premise of its own. A claim like that is an *intermediate conclusion*: it is the conclusion of one step (pale wrists, so the dark face is not natural) and a premise in the next (dark face that isn't natural, so he has been in the tropics). An argument built of steps like this is a *chain of reasoning*. The claim at the very top is the *main conclusion*. Premises at the bottom, with nothing offered for them, are *basic premises*.
+Look at the claim in the middle: the money should go on whatever produces runs. It is the conclusion of one step (the goal is wins, and wins need runs, so the money should go on runs) and a premise in the next (the money should go on runs, and players who get on base produce runs, so hire them). A claim like that is an *intermediate conclusion*. An argument built of steps like this is a *chain of reasoning*. The claim at the very top is the *main conclusion*. Premises at the bottom, with nothing offered for them, are *basic premises*.
 
 A chain is only as strong as its links. If the intermediate conclusion fails, everything above it loses that support.
 
-Note: The intermediate conclusion sits in the middle of the map, with an arrow coming in and an arrow going out. Point at both.
+Note: One click shows the marks. The slide passage is written for the course: Brand's argument in plain words, not in quotation marks. His two sentences in the Reading are checked only against a web page: Wikiquote, "Moneyball (film)", section "Peter Brand", the speech beginning "There is an epidemic failure within the game"; the film was not watched. That the team went after players who get on base often is from Wikipedia's plot summary of the film. The map is on the next slide.
+
+---
+
+## Mapping the chain: buy runs
+
+<!-- outcome: 3 teach -->
+
+```argmap
+C*: The team should hire players who often get on base
+IC: The money should go on whatever produces runs   @3
+P1: The team's goal should be to buy wins, not players   @2
+P2: To win, you need runs   @2
+P3: Players who often get on base produce runs   @4
+P1 + P2 -> IC  @3
+IC + P3 -> C  @4
+```
+
+<p><strong>1.</strong> The main conclusion at the top.</p>
+<p class="fragment" data-fragment-index="2"><strong>2.</strong> The two basic premises Brand starts from.</p>
+<p class="fragment" data-fragment-index="3"><strong>3.</strong> What they show together: the <strong>intermediate conclusion</strong>, an arrow in and an arrow out.</p>
+<p class="fragment" data-fragment-index="4"><strong>4.</strong> With one more premise, it reaches the main conclusion. Two steps: a <strong>chain</strong>.</p>
+
+Reading:
+Here is Brand's chain as a map. The main conclusion goes at the top. The two basic premises go at the bottom. Cover test: "the goal is to buy wins" says nothing about runs, and "to win you need runs" says nothing about where the money should go. Together they show that the money should go on runs, so they share one arrow into the intermediate conclusion.
+
+The intermediate conclusion then becomes a premise. With "players who often get on base produce runs" it gives the main conclusion, and again the two only work together. The box in the middle is the one to notice. It has an arrow coming in from below and an arrow going out above. That is what an intermediate conclusion looks like on a map.
+
+If the middle claim failed (if, say, stopping the other team from scoring mattered just as much), the step above it would lose its support too.
+
+Note: Four clicks. The intermediate conclusion sits in the middle of the map, with an arrow coming in and an arrow going out. Point at both.
 
 ---
 
@@ -504,7 +526,7 @@ q3 -> x : no
 Reading:
 Here is a way to sort every claim in an argument. First: is anything in the passage offered as a reason for it? Second: is it offered as a reason for something else? A claim that gets support and gives support is an intermediate conclusion. A claim that gets support and gives none is the main conclusion. A claim that gives support and gets none is a basic premise. A claim that does neither is not part of the argument at all: background, an aside, or a repetition.
 
-Indicator words help. A conclusion word ("so", "therefore", "which means") that appears before the end of a passage often marks an intermediate conclusion. So does a passage with two conclusion words. A premise word with another premise word after it, like Holmes's "for … for …" in the last unit, is another sign.
+Indicator words help. A conclusion word ("so", "therefore", "which means") that appears before the end of a passage often marks an intermediate conclusion. So does a passage with two conclusion words, like the two "so"s in Brand's case on the last slides: the first marks the intermediate conclusion and the second the main one. A premise word with another premise word after it ("because … because …") is another sign.
 
 Note: Reference in class; work from the examples. The flow chart is the same two questions asked in order.
 
@@ -640,24 +662,26 @@ Note: One list, two "So," lines. Ask which line is both a conclusion and a premi
 
 <!-- .slide: class="compact" -->
 
-Q: Holmes on the missing horse: "He has always … been a prime favourite with the racing public, and has never yet disappointed them, so that even at those odds enormous sums of money have been laid upon him. It is obvious, therefore, that there were many people who had the strongest interest in preventing Silver Blaze from being there at the fall of the flag next Tuesday." Which claim is the intermediate conclusion? Which words told you?
-
 Q: "The last train leaves at ten, so Edith will have to leave before the speeches. So someone should tell her tomorrow what was said." Map it.
+
+Q: In 1852 Frederick Douglass, who had escaped from slavery, argued roughly this: Virginia's laws name seventy-two crimes that carry the death penalty if a black man commits them. So those laws treat the slave as someone who knows right from wrong and must answer for what he does. So the slaveholders themselves admit that the slave is a man. Find the intermediate conclusion.
 
 Q: The Greek philosopher Epicurus, about 300 BCE: "For all good and evil consists in sensation, but death is deprivation of sensation. And therefore a right understanding that death is nothing to us makes the mortality of life enjoyable". Find the intermediate conclusion.
 
-<p class="credit">[@doyle-silver-blaze]; [@epicurus-menoeceus, 124]</p>
+<p class="credit">[@douglass-1852]; [@epicurus-menoeceus, 124]</p>
 
 Reading:
 Try all three before reading on.
 
-(1) The intermediate conclusion is that enormous sums of money have been bet on the horse. It is supported by the first part (he has always been a favourite and never disappointed his backers), and it supports the main conclusion (many people had a strong interest in stopping him from running). Two conclusion words gave it away: "so that" marks the intermediate conclusion and "therefore" the main one. "The fall of the flag" is the start of the race.
+(1) A chain of two steps. Basic premise: the last train leaves at ten. Intermediate conclusion: Edith will have to leave before the speeches. Main conclusion: someone should tell her tomorrow what was said. Each "so" marks one step.
 
-(2) A chain of two steps. Basic premise: the last train leaves at ten. Intermediate conclusion: Edith will have to leave before the speeches. Main conclusion: someone should tell her tomorrow what was said. Each "so" marks one step.
+(2) Frederick Douglass escaped from slavery as a young man and became one of the best-known speakers against it in the United States. On 5 July 1852 he gave a speech in Rochester, New York, for the Fourth of July, the national holiday that celebrates American freedom. He asked his audience why he should have to prove that the slave is a man, and answered that the slaveholders' own laws admit it. The intermediate conclusion is the middle claim: the laws treat the slave as someone who knows right from wrong and answers for what he does. It is supported by the death-penalty laws, and it supports the main conclusion that the slaveholders admit the slave is a man. As in the Edith question, each "so" marks one step. ("A man" here means a human person.)
+
+The passage in the question is his reasoning in plain words. Here are his own words, with cuts marked: "There are seventy-two crimes in the State of Virginia, which, if committed by a black man, (no matter how ignorant he be,) subject him to the punishment of death … What is this but the acknowledgement that the slave is a moral, intellectual and responsible being. The manhood of the slave is conceded" [@douglass-1852]. "What is this but…" is a question that works as a statement: this is nothing other than an admission. "Conceded" means admitted. Douglass then gives a second reason, separate from the first: "It is admitted in the fact that Southern statute books are covered with enactments forbidding, under severe fines and penalties, the teaching of the slave to read or to write." No one passes laws against teaching animals to read.
 
 (3) The intermediate conclusion is "death is nothing to us". Epicurus argues for it with two premises that work together: all good and evil is in what we feel, and death is the end of feeling. Then he uses it: understanding that death is nothing to us makes our short lives enjoyable. Notice that the intermediate conclusion appears inside the sentence that draws the main one.
 
-Note: Reference if short of time. Holmes is checked against Project Gutenberg ebook 834 (one cut, "however,"). Epicurus is in Cyril Bailey's translation as printed in Cahn, Exploring Philosophy, Part 13; checked against that text.
+Note: Reference if short of time. The Douglass question is written for the course from his argument and is not a quotation. His words in the Reading are checked against Wikisource, "What to the Slave Is the Fourth of July?" (proofread from the 1852 pamphlet; https://en.wikisource.org/w/index.php?title=What_to_the_Slave_Is_the_Fourth_of_July%3F&action=render), the paragraph beginning "But I fancy I hear some one of my audience say". One cut, marked: "; while only two of the same crimes will subject a white man to the like punishment.—". The sentence "What is this but … responsible being." ends with a full stop in that text, and the "statute books" sentence comes straight after "The manhood of the slave is conceded." Epicurus is in Cyril Bailey's translation as printed in Cahn, Exploring Philosophy, Part 13; checked against that text.
 
 ---
 
@@ -702,85 +726,74 @@ Here is the order of work for any argument with more than one level. Start at th
 
 Last, check the whole map by reading every arrow aloud as "…, so …". An arrow that sounds wrong when read aloud is wrong.
 
-Note: Reference in class: go to the worked example and point back at the steps as each is used.
+Note: Reference in class: go to the plasma worked example and point back at the steps as each is used.
 
 ---
 
-## Worked example: where is the horse?
+## Worked example: should plasma donors be paid?
 
 <!-- outcome: 4 model -->
 
-<img class="sticker" src="deck-images/u02/racehorse.png" alt="A racehorse with a white blaze on its forehead">
-
-Holmes reasons about where the missing horse has gone:
+Plasma is the liquid part of blood, and medicines are made from it. Donors give it at a clinic after answering health questions. Helen, who volunteers for a blood service, writes:
 
 ```passage
-[p1: The horse is a very gregarious creature. If left to himself his instincts would have been either to return to King's Pyland or go over to Mapleton.] … [ic: And why should gypsies kidnap him?] [p2: These people always clear out when they hear of trouble] … [p3: They could not hope to sell such a horse.] … [ic: He must have gone to King's Pyland or to Mapleton.] [p4: He is not at King's Pyland.] {Therefore} [c: he is at Mapleton].
+[c: Donors should not be paid for plasma.] [p1: Payment most attracts people who badly need money], and [p2: some of them will hide a health risk on the questionnaire so as not to be turned away]. {So} [ic: paid donors are more likely to give dishonest answers]. And [p3: the safety of the supply depends on honest answers].
 ```
 
-<p class="credit">[@doyle-silver-blaze]</p>
-
 Reading:
-King's Pyland is the stable the horse was taken from. Mapleton is a rival stable two miles away across the moor. A horse is "gregarious": it likes company, and left alone will head for other horses. The "gypsies" are Romani travellers camped on the moor, whom the police suspect; this is the 1890s word.
+Before giving plasma, a donor answers questions about recent illnesses and risks, and anyone whose answers suggest their plasma might carry an infection is turned away. In some countries plasma donors are paid; in others they give it for free. People disagree about which is better. Those on the other side argue that payment brings in far more plasma, and that every donation is tested anyway. You do not need to settle who is right to map Helen's argument.
 
-Find the main conclusion first: "therefore" marks it. He is at Mapleton. Two claims are marked as intermediate conclusions. "He must have gone to King's Pyland or to Mapleton" is supported by what Holmes says before it and supports the conclusion. "Why should gypsies kidnap him?" is a question that means "gypsies did not take him", and Holmes gives two reasons for it. The next slide builds the map in the order of work.
+Find the main conclusion first. Helen puts it at the start: donors should not be paid for plasma. One claim is marked as an intermediate conclusion: "paid donors are more likely to give dishonest answers". The word "so" in front of it tells you it is drawn from what comes before, and it is also one of Helen's reasons. The last sentence gives a further premise. Try the order of work on the passage before you look at the next slide.
 
-Note: Checked against Project Gutenberg ebook 834; four cuts are marked, including Holmes's remarks about the horse running wild on the moor, which add a further branch. The story's word "gypsies" is kept in the quotation; the reading glosses it.
+Note: Written for the course; nobody is quoted. Helen is from Holmes's "The Speckled Band" (Helen Stoner). Every box on the next slide's map is a claim stated in the passage.
 
 ---
 
-## Building the map: where is the horse?
+## Building the map: plasma donors
 
 <!-- outcome: 4 model -->
 
 ```argmap
-C*: He is at Mapleton
-IC1: He went to King's Pyland or to Mapleton   @2
-P4: He is not at King's Pyland   @2
-P1: Left to himself, a horse goes home or to the nearest other horses   @3
-IC2: Nobody stole him   @3
-P2: The travellers on the moor clear out when there is trouble   @4
-P3: Nobody could sell so famous a horse   @4
-IC1 + P4 -> C  @2
-P1 + IC2 -> IC1  @3
-P2 -> IC2  @4
-P3 -> IC2  @4
+C*: Donors should not be paid for plasma
+IC: Paid donors are more likely to give dishonest answers   @2
+P3: The safety of the supply depends on honest answers   @2
+P1: Payment most attracts people who badly need money   @3
+P2: Some of them will hide a health risk so as not to be turned away   @3
+IC + P3 -> C  @2
+P1 + P2 -> IC  @3
 ```
 
 <p><strong>1.</strong> The main conclusion.</p>
-<p class="fragment" data-fragment-index="2"><strong>2.</strong> Directly under it: an either-or plus ruling one out. <strong>Shared arrow.</strong></p>
-<p class="fragment" data-fragment-index="3"><strong>3.</strong> One level down: what supports the either-or? Two premises, <strong>shared</strong>.</p>
-<p class="fragment" data-fragment-index="4"><strong>4.</strong> One more level: two reasons nobody stole him, <strong>separate</strong>.</p>
+<p class="fragment" data-fragment-index="2"><strong>2.</strong> Directly under it: dishonest answers, and why they matter. <strong>Shared arrow.</strong></p>
+<p class="fragment" data-fragment-index="3"><strong>3.</strong> One level down: why more dishonest answers? Two premises, <strong>shared</strong>. A <strong>chain</strong>.</p>
 
 Reading:
-Follow the order of work. Step 1: the main conclusion, he is at Mapleton. Step 2: what is offered directly for it? He went either to King's Pyland or to Mapleton, and he is not at King's Pyland. Cover test: an either-or plus ruling one out, so they share one arrow.
+Follow the order of work. Step 1: the main conclusion, donors should not be paid for plasma. Step 2: what is offered directly for it? That paid donors are more likely to give dishonest answers, and that the safety of the supply depends on honest answers. Cover test: dishonest answers would be no great reason against payment if nothing depended on them, and the need for honest answers says nothing about payment unless payment makes answers less honest. Together they make the case, so they share one arrow.
 
-Is anything offered for those premises? Yes, for the first. Go down a level. That the horse went to one of the two stables rests on two claims that work together: a horse on its own heads for home or other horses, and nobody stole him. Either alone is not enough: if he was stolen, his instincts don't matter, and if he wasn't, you still need to know where a loose horse goes.
+Is anything offered for those premises? Yes, for the first: the word "so" tells you. Go down a level. That payment most attracts people who badly need money, and that some of them will hide a health risk so as not to be turned away, only show that paid donors answer less honestly when taken together. Needing money is no reason to lie unless the lie keeps the money coming, and the temptation to hide a risk says nothing about paid donors unless payment draws in the people who feel it. So they share an arrow too. Nothing is offered for the bottom premises, so the map is done.
 
-Down one more level: why think nobody stole him? Two reasons, and each counts alone: the travellers leave when there is trouble, and no one could sell such a famous horse. Separate arrows. Read the map from the bottom and you have all three shapes: separate arrows, shared arrows, and a chain three steps long. (He was at Mapleton: the rival trainer had hidden him.)
+Read it from the bottom and you have a chain of two steps, each with a shared arrow. If P2 turned out to be false (if people in need answered as honestly as anyone), the intermediate conclusion would lose its support, and the top arrow would fail with it.
 
-Note: Four clicks. The map rewords the questions as statements; P2 says "travellers" where the story says "gypsies".
+Note: Three clicks. If students give P3 its own arrow, ask them to cover the intermediate conclusion and read P3's arrow aloud: "the supply depends on honest answers, so donors should not be paid." Without the claim that payment makes answers less honest, it is no reason at all. Opponents' best reply (every donation is tested) attacks the top arrow, not the chain below it.
 
 ---
 
-## Worked example: when should school start?
+## Worked example: a tax on sweets
 
 <!-- outcome: 4 model -->
 
-<img class="sticker" src="deck-images/u02/alarm-clock.png" alt="An alarm clock ringing beside a yellow school bus">
+The government already taxes sugary drinks. A shopkeeper writes to a local paper about a plan to tax sweets and snacks too:
 
 ```passage
-[c: High schools should start no earlier than 8:30 in the morning.] At puberty [p1: the body clock shifts later], {so} [ic: teenagers can't easily fall asleep before eleven]. [p2: A school that starts at 7:30 has them up by 6:30.] {So} [ic: early starts cost them sleep they need.] And [p3: schools that moved their start later found that their students slept longer].
+[c: The tax should not be extended to sweets and snacks.] [p1: People who want a treat will still buy one; they'll just pay more for it.] {So} [ic: the tax won't change what people eat], {which means} [ic: it won't make anyone healthier]. [p2: Low-income families buy treats as often as anyone], and [p3: a few pence more matters far more to them]. {So} [ic: the tax will hit the poorest hardest].
 ```
 
-The 8:30 limit is the pediatricians' recommendation [@aap-2014].
-
 Reading:
-A current debate. In 2014 the American Academy of Pediatrics, the main professional body for children's doctors in the United States, recommended that middle and high schools start no earlier than 8:30 a.m. In 2019 California became the first state to require later starts by law. Others have argued against: later starts can mean higher bus costs and clash with after-school jobs and sports.
+Some countries tax sugary drinks, to make them dearer and so get people to drink less of them. This shopkeeper argues against adding sweets and snacks to the tax. Others argue the opposite: that even a small rise in price makes some people buy less, and that the money raised can pay for health care. You do not need to settle who is right to map the argument.
 
-This passage gives the case for the later start. The conclusion comes first. Two claims are marked as intermediate conclusions: "teenagers can't easily fall asleep before eleven" and "early starts cost them sleep they need". Try the order of work on it before you look at the next slide.
+The conclusion comes first. Three claims are marked as intermediate conclusions. Two of them come one after the other ("so … which means"), and the third comes after a pair of premises near the end. Try the order of work on it before you look at the next slide.
 
-Note: The passage is written for the course; it quotes no one. The AAP recommendation and the California law (2019) are checked against Wikipedia, "Start School Later" (which cites the AAP statement, Pediatrics 134(3), 2014); the AAP statement itself could not be opened. The claim that schools that started later found more sleep is from memory of a 2018 Seattle study (Dunster et al., Science Advances); check before quoting a figure.
+Note: Written for the course; nobody is quoted, and the shopkeeper is not a real person. Every box on the next slide's map is a claim stated in the passage.
 
 ---
 
@@ -789,49 +802,58 @@ Note: The passage is written for the course; it quotes no one. The AAP recommend
 <!-- outcome: 4 model -->
 
 ```argmap
-C*: High schools should start no earlier than 8:30
-IC2: Early starts cost teenagers sleep they need
-IC1: Teenagers can't easily fall asleep before eleven
-P1: At puberty the body clock shifts later
-P2: A 7:30 start has them up by 6:30
-P3: Schools that started later found their students slept longer
-P1 -> IC1
-IC1 + P2 -> IC2
-IC2 -> C
-P3 -> C
+C*: The tax should not be extended to sweets and snacks
+IC2: The tax won't make anyone healthier   @2
+IC3: The tax will hit the poorest hardest   @2
+IC1: The tax won't change what people eat   @3
+P2: Low-income families buy treats as often as anyone   @4
+P3: A few pence more matters far more to them   @4
+P1: People who want a treat will still buy one   @3
+IC2 -> C  @2
+IC3 -> C  @2
+IC1 -> IC2  @3
+P1 -> IC1  @3
+P2 + P3 -> IC3  @4
 ```
 
-A chain on the left, a separate reason on the right, and a shared arrow in the middle.
+<p><strong>1.</strong> The main conclusion.</p>
+<p class="fragment" data-fragment-index="2"><strong>2.</strong> Two reasons, each a reason alone: <strong>separate</strong>.</p>
+<p class="fragment" data-fragment-index="3"><strong>3.</strong> Down one side: a <strong>chain</strong>.</p>
+<p class="fragment" data-fragment-index="4"><strong>4.</strong> Down the other: <strong>shared</strong>.</p>
 
 Reading:
-Top level: two things are offered directly for the conclusion. That early starts cost teenagers sleep they need is one. That schools which started later found their students slept longer is the other. Cover test: each is some reason alone, so each gets its own arrow.
+Top level: two things are offered directly for the conclusion. That the tax won't make anyone healthier is one. That it will hit the poorest hardest is the other. Cover test: each is some reason alone, so each gets its own arrow.
 
-Down a level, on the left: why think early starts cost sleep? Because teenagers can't fall asleep early, and a 7:30 start gets them up at 6:30. Neither alone shows lost sleep, so they share an arrow. Down one more: why can't they fall asleep early? Because the body clock shifts at puberty. That makes a chain of three steps.
+Down a level on one side: why think the tax won't make anyone healthier? Because it won't change what people eat. And why think that? Because people who want a treat will still buy one. That is a chain of three steps, each with a single arrow.
 
-The shapes tell you where the debate is. Someone who doubts the body-clock science attacks the bottom of the chain, and the whole left branch goes with it. P3 would still stand.
+Down a level on the other side: why think the tax will hit the poorest hardest? Because low-income families buy treats as often as anyone, and a few pence matters more to them. Neither alone is enough: if they bought no treats, the price would not touch them, and if a few pence meant nothing to them, buying treats would not hurt. So they share an arrow.
 
-Note: Compare 1B's closing passage, which also used later school start times; this is the argument, not the explanation.
+The shapes tell you where the debate is. The weakest point is P1, at the bottom of the chain. It rests on one shopkeeper's impression of the people who come into one shop. If some people do buy fewer sweets when the price goes up, P1 is false, and the whole chain above it goes. The other branch would still stand.
+
+Note: Four clicks. All three shapes are here: separate arrows at the top, a chain on one side, a shared arrow on the other. The letter's last line in the pool version ("A tax that hits the poorest hardest and doesn't change behaviour is just a tax") is left out: it joins the two reasons in one rhetorical sentence, and the cover test gives them separate arrows.
 
 ---
 
-## Try it: a minimum wage
+## Try it: a four-day week
 
 <!-- outcome: 4 practice -->
 
-<img class="sticker" src="deck-images/u02/wage-jar.png" alt="A glass jar of coins with a pay packet beside it">
+Gregory manages a small design firm. He writes to its owners:
 
 ```passage marks=off
-The city should raise its minimum wage. Rents here have risen by a third in five years, while the minimum wage has not moved. So a full-time worker on the minimum can no longer afford a one-bedroom flat. Besides, low-paid workers spend almost all of any raise, and they spend it close to home. So a higher minimum wage would bring more money into local shops.
+We should move to a four-day week. Most of our mistakes happen on Thursdays and Fridays, when people are tired. A three-day weekend would give everyone time to rest. So a four-day week would cut our mistakes. Besides, two of our best designers left last year for firms that already work four days a week.
 ```
 
-Q: Map this argument. Find the intermediate conclusions first. Which premises share an arrow, and which reasons are separate?
+Q: Map this argument. Which premises share an arrow, and which reason stands alone?
+
+Q: Suppose the two designers had really left for higher pay. What would be left of Gregory's case?
 
 Reading:
 Use the order of work: main conclusion, the claims offered directly for it, the cover test, then down a level. Draw your map before turning to the next slide.
 
-This passage gives one side of a real debate. Opponents argue that a higher minimum wage can lead some employers to cut jobs or hours. You do not need to settle who is right to map the argument, and mapping it is the first step to judging it.
+Some companies have tried letting staff work four days a week for the same pay. This message gives one side. Others argue that some work cannot be squeezed into four days, and that customers expect someone to answer on Fridays. You do not need to settle who is right to map the argument, and mapping it is the first step to judging it.
 
-Note: Four minutes. Written for the course; the figures are illustrative and not a claim about any real city.
+Note: Four minutes. Written for the course; nobody is quoted. Gregory is the police inspector's name in "Silver Blaze". Same form as the sugar-tax worked example: a separate reason beside a chain whose first step is a shared arrow.
 
 ---
 
@@ -840,29 +862,26 @@ Note: Four minutes. Written for the course; the figures are illustrative and not
 <!-- outcome: 4 model -->
 
 ```argmap
-C*: The city should raise its minimum wage
-IC1: A full-time minimum-wage worker can't afford a one-bedroom flat
-IC2: A higher minimum wage would bring more money into local shops
-P1: Rents have risen by a third in five years
-P2: The minimum wage has not moved
-P3: Low-paid workers spend almost all of any raise
-P4: They spend it close to home
-P1 + P2 -> IC1
-P3 + P4 -> IC2
-IC1 -> C
-IC2 -> C
+C*: We should move to a four-day week
+IC: A four-day week would cut our mistakes
+P3: Two of our best designers left for firms that already work four days a week
+P1: Most of our mistakes happen on Thursdays and Fridays, when people are tired
+P2: A three-day weekend would give everyone time to rest
+P1 + P2 -> IC
+IC -> C
+P3 -> C
 ```
 
-Two separate reasons, each at the end of a chain whose first step is a shared arrow.
+A chain whose first step is a shared arrow, and a separate reason beside it.
 
 Reading:
-Each "so" marks an intermediate conclusion, and each one is offered directly for the main conclusion. Cover test at the top: the workers' rent problem is a reason to raise the wage even if shops gained nothing, and the boost to shops is a reason even if rents had not risen. Two separate arrows.
+Start at the top. The main conclusion is that the firm should move to a four-day week. Two things are offered directly for it: a four-day week would cut mistakes, and two of the best designers left for firms that already work four days. Cover test: fewer mistakes is a reason even if no one had ever left, and losing designers to four-day firms is a reason even if mistakes stayed the same. So each gets its own arrow. "Besides" is a hint: it often marks a separate reason.
 
-Down a level. Rents rising and wages standing still only show that workers can't afford a flat when taken together, so they share an arrow. The same goes for "they spend almost all of it" and "they spend it close to home": either alone does not show local shops gain.
+Down a level: why would a four-day week cut mistakes? Because most mistakes happen late in the week when people are tired, and a three-day weekend gives time to rest. Neither alone is enough. Tiredness late in the week says nothing about a four-day week without the rest it gives, and rest says nothing about mistakes unless tiredness causes them. So they share an arrow, and "a four-day week would cut our mistakes" is an intermediate conclusion.
 
-Now you can see where an opponent would push. The claim that a higher minimum wage costs jobs attacks neither branch directly. It is a reason against the conclusion, and how to add that to a map is unit 3.
+Now the second question. If the designers really left for higher pay, P3 would give no reason for a four-day week, and its arrow would go. The chain on the other side would be untouched, so Gregory would still have a case, just a weaker one.
 
-Note: If a student made "Besides" the start of a new argument, good: "besides" often marks a separate reason.
+Note: If a student put P3 on the shared arrow with the others, ask them to cover P1 and P2 and read P3's arrow aloud: "two designers left for four-day firms, so we should move to a four-day week." It makes sense on its own.
 
 ---
 

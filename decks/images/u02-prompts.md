@@ -59,10 +59,10 @@ Cells are numbered left to right, top to bottom. Save each cut-out under
 | 1 | `sleeping-dog.png` | 2A · An argument to start with; 2B · Too strong, too weak, just right |
 | 2 | `cravat.png` | 2A · The case against Simpson |
 | 3 | `curry.png` | 2A · Building the chain |
-| 4 | `racehorse.png` | 2A · Where is the horse? |
+| 4 | `racehorse.png` | spare: 2A Silver Blaze slides; Activity 2 |
 | 5 | `calligraphy-pen.png` | 2A · A calligraphy class and the Mac |
-| 6 | `alarm-clock.png` | 2A · When should school start?; 2B · Be fair to the speaker |
-| 7 | `wage-jar.png` | 2A · Try it: a minimum wage |
+| 6 | `alarm-clock.png` | 2B · Worked example: the principle of charity |
+| 7 | `wage-jar.png` | spare: Activity 2 |
 | 8 | `chain.png` | spare: 2A chains; Activity 2 |
 | 9 | `feynman.png` | 2B · A glass of ice water |
 | 10 | `ice-water.png` | 2B · Worked example: the ice water |

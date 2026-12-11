@@ -1603,3 +1603,36 @@ entries:
     worry.
   use: practice
   difficulty: 2
+- id: u02-cw-four-day-week
+  pattern: linked and convergent
+  field: economics
+  domain: work and business
+  era: current
+  author: course
+  work: Design-firm manager's message to the owners
+  year: 2026
+  checked: written
+  topic: four-day-week
+  stance: for
+  proposition: The firm should move to a four-day working week.
+  contested: false
+  quality: mixed
+  passage: >-
+    We should move to a four-day week. Most of our mistakes happen on Thursdays and Fridays, when people
+    are tired. A three-day weekend would give everyone time to rest. So a four-day week would cut our
+    mistakes. Besides, two of our best designers left last year for firms that already work four days a
+    week.
+  standard_form:
+  - 'P1: Most of our mistakes happen on Thursdays and Fridays, when people are tired.'
+  - 'P2: A three-day weekend would give everyone time to rest.'
+  - 'IC: A four-day week would cut our mistakes.'
+  - 'P3: Two of our best designers left last year for firms that already work four days a week.'
+  - 'C: We should move to a four-day week.'
+  map: P1 + P2 -> IC; IC -> C; P3 -> C
+  why: >-
+    A mixed argument in five boxes: a linked pair gives an intermediate conclusion, and a separate reason
+    ("Besides") stands beside it, so knocking out P3 leaves the chain standing. Used as the Try-it in
+    lecture 2A, where the speaker is named Gregory. The weak spot is P3: two departures may have had other
+    causes.
+  use: practice
+  difficulty: 2

@@ -317,7 +317,7 @@ current issue, are left out) plus the finished decks and activities;
 | food-price-rises | economics and personal finance | – | u10 |
 | football-concussions | – | u06 | – |
 | fossil-fuel-divestment | energy and climate | – | u12 |
-| four-day-week | – | deck 1 | – |
+| four-day-week | work and business | deck 1 (a four-day school week, since removed from Activity 1) | u02 |
 | free-school-meals | education (school) | – | u02, u03 |
 | frequent-flyer-levy | energy and climate | – | u03 |
 | gambling-advertising | sport | – | u08 |
