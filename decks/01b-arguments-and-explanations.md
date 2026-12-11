@@ -236,7 +236,7 @@ The sentence is the same. What changed is which claim the audience **doubts**.
 Reading:
 The same sentence can do either job, depending on who is speaking to whom. Both audiences accept that the dinosaurs died out. The difference is the asteroid. The ten-year-old takes it on trust, so for her the sentence simply says why. The scientists of 1980 did not believe there had been an impact, so the geologist could not just assert it. He had to give them reasons, and we look at those reasons later in the lecture.
 
-Note: The geologist is Walter Alvarez, with his father Luis; their argument is on a later slide.
+Note: The geologist is Walter Alvarez, with his father Luis. Their evidence was a layer of clay rich in iridium, a metal common in asteroids, found worldwide in rocks of that age [@alvarez-1980].
 
 ---
 
@@ -738,32 +738,6 @@ Note: Three clicks. If there is time, ask why a good argument might fail with th
 
 ---
 
-## Worked example: the asteroid
-
-<!-- outcome: 5 model -->
-
-In 1980 two scientists argued for an asteroid impact that almost nobody then believed in:
-
-```argmap
-C*: An asteroid struck the Earth when the dinosaurs died out
-P1: A layer of iridium-rich clay lies in rocks of that age all over the world
-P2: Iridium is rare in the Earth's crust and common in asteroids
-P1 + P2 -> C
-```
-
-<p class="credit">[@alvarez-1980]</p>
-
-The **explanans** for the extinction was doubted, so it became the **conclusion** of an argument.
-
-Reading:
-Here is the geologist's argument from earlier. To the ten-year-old, the asteroid was simply the explanation of why the dinosaurs died out. To the scientists of 1980 it was a doubtful claim, so the Alvarez team argued for it: a layer of clay laid down at just the right time, found worldwide, full of a metal that mostly arrives from space. The two premises share an arrow, because the clay layer shows nothing about asteroids unless you know where iridium comes from.
-
-Ten years later the crater was identified, buried under the coast of Mexico. Notice what the argument does and does not show. It supports the claim that an asteroid struck. Whether the impact is what killed the dinosaurs is a further question, about whether this is the right explanation.
-
-Note: Reference if short of time.
-
----
-
 ## Worked example: both in one passage
 
 <!-- outcome: 5 model -->
@@ -785,23 +759,53 @@ Note: Three clicks.
 
 ---
 
-## Worked example: explaining a belief is not refuting it
+## Explaining a belief is not refuting it
+
+<!-- outcome: 5 teach -->
+
+At a council meeting, to someone who wants a new bus lane:
+
+> You only support the bus lane because you don't drive.
+
+<p class="fragment" data-fragment-index="1"><strong>What it does.</strong> It <strong>explains</strong> why the person holds the belief.</p>
+<p class="fragment" data-fragment-index="2"><strong>What it does not do.</strong> It gives no reason to think the bus lane is a bad idea.</p>
+<p class="fragment" data-fragment-index="3"><strong>What it can fairly ask.</strong> "What other reasons do you have?"</p>
+
+Reading:
+This is the confusion of explanation with argument that you will meet most often. Someone says why you hold a belief (your upbringing, your interests, your mood) and treats that as if it showed the belief to be false. It does not. An explanation of a belief has the belief as its explanandum. Whether the belief is true is a separate question, and it needs an argument. Here that would be an argument about the bus lane: what it costs, how many people it would move, what it does to traffic.
+
+People come to true beliefs for poor reasons all the time. Sigmund Freud, who in 1927 explained religious belief as a wish for a protecting father [@freud-1927, ch. 6], was careful about this: a girl may wish for a prince to come, he wrote, and now and then one does.
+
+Still, an explanation like this is not worthless. Suppose it is right, and this person would support the bus lane whether or not it was a good idea. Then the bare fact that they support it tells you little. So the fair response is a question, not a verdict: what other reasons are there? If they have good ones, the explanation of how they came to care does not touch them.
+
+Note: Three clicks. Philosophers call the mistake the genetic fallacy; don't require the name. It returns in unit 7 with attacks on the person. The Freud passage is from memory.
+
+---
+
+## Worked example: when an explanation does weaken a belief
 
 <!-- outcome: 5 model -->
 
-| Said to a believer | What it does | What it does not do |
-|---|---|---|
-| "You only believe in God because you were raised that way." | **Explains** why the person holds the belief | **Argue** that the belief is false |
-| A miser to his dead partner's ghost: "There's more of gravy than of grave about you." | **Explains** the sight as indigestion | **Show** there is no ghost |
+Late at night, in an old house:
 
-<p class="credit">[@dickens-1843, stave 1]</p>
+> **Sister:** Someone is in the attic. I heard footsteps.
+>
+> **Brother:** Old houses creak as they cool down at night. That is what you heard.
+
+He is explaining her **evidence**, not her. It is a **rival explanation** of the sounds.
+
+Q: Has he shown that the attic is empty? What would she need to find out to settle it?
 
 Reading:
-This is the confusion of explanation with argument that you will meet most often. Someone says why you hold a belief (your upbringing, your interests, your mood) and treats that as if it showed the belief to be false. It does not. An explanation of a belief has the belief as its explanandum. Whether the belief is true is a separate question, and it needs an argument.
+Compare this with the bus lane. There, the speaker explained the believer: why that person would hold the view. Here the brother explains the evidence: the sounds his sister is relying on. That is a different move, and it has more force.
 
-People come to true beliefs for bad reasons all the time. In Dickens's *A Christmas Carol*, Scrooge's account of why a man might see things is perfectly reasonable, and the ghost is real anyway. Sigmund Freud, who in 1927 explained religious belief as a wish for a protecting father [@freud-1927, ch. 6], was careful about this: a girl may wish for a prince to come, he wrote, and now and then one does. What such an explanation can fairly do is raise a question: if you would believe this whether or not it were true, what other reasons do you have?
+Her belief is itself an explanation. She heard sounds, and "someone is in the attic" is her account of them. Her brother offers a rival account of the same sounds. This is the second question for any explanation, from earlier in the lecture: is this the right one? If cooling timbers explain the sounds just as well, then the sounds are no longer much of a reason to think someone is up there. And they were her only reason.
 
-Note: Philosophers call this the genetic fallacy; don't require the name. It returns in unit 7 with attacks on the person. Scrooge's line is checked against the Project Gutenberg text; the Freud passage is from memory.
+Has he shown the attic is empty? No. He has taken away her reason, which is not the same as showing her belief is false. To settle it, do what Semmelweis did and ask what each explanation would lead you to expect. Creaks from cooling wood come at random, from all over the roof. Footsteps come in a steady rhythm and move across the ceiling. Listen again, or go and look.
+
+So the rule has three parts. Explaining a belief never shows that it is false. Explaining the believer leaves any other reasons untouched. Explaining the evidence can remove a reason, and then the question is what reasons are left.
+
+Note: Take answers to the question before showing the reading. Students tend to say either "he proved nothing" or "he proved she's wrong"; the point is the ground between.
 
 ---
 
@@ -815,14 +819,18 @@ Q: "You only think the exam was unfair because you failed it." What has the spea
 
 Q: A friend says the Moon landings were faked. You reply, "People believe that because they distrust the government." Have you given a reason to think the landings were real? What would?
 
+Q: Your phone says it is 30 degrees outside. A friend says, "It says that because it is still showing yesterday's forecast." Should you now doubt that it is 30 degrees? How does this differ from the exam case?
+
 Reading:
-Answer all three before reading on.
+Answer all four before reading on.
 
 (1) The closure of the bridge is explained (explanans: the river has flooded). That you need to leave early is argued for, with the closure as its premise. The speaker is finally trying to get you to leave early.
 
 (2) Nothing. The speaker has offered an account of why you believe it. The exam may still have been unfair, and showing that it was fair would take an argument about the exam.
 
 (3) No. You have explained why some people hold the belief, which leaves open whether it is true. A reason would be evidence about the landings themselves: for example, the reflectors left on the Moon's surface, which observatories still bounce lasers off today.
+
+(4) Yes, you should doubt it. In the exam case the speaker explained the believer, and that showed nothing about the exam. Here your friend explains your evidence: the number on the phone was your only reason, and if it is yesterday's number it is no reason at all. It still does not show that it is not 30 degrees. It may be. You now need another reason, such as stepping outside.
 
 Note: Five minutes.
 
@@ -855,7 +863,7 @@ Note: Ten minutes, or set as the reading. The passage is written for the course;
 - **Doubt test:** is the main claim treated as doubtful or as known? If unclear, read with **charity**.
 - **Explanandum:** the fact. **Explanans:** what explains it.
 - **Two questions:** is the fact real, and is this the right explanation?
-- Explaining a belief does not show it is false.
+- Explaining a belief never shows it false. Explaining its **evidence** can remove a reason.
 
 Reading:
 If you remember one thing, remember the doubt test. The rest of the list follows from asking what a passage is trying to do.
@@ -879,7 +887,7 @@ Note: One minute.
 | **Evidence** | A fact offered as a reason to believe something you can't observe directly. |
 | **Rival explanation** | A different explanans for the same explanandum. |
 | **Circular explanation** | One whose explanans repeats the explanandum in other words. |
-| **Explaining a belief away** | Saying why someone holds a belief, as if that showed the belief is false. |
+| **Explaining a belief away** | Treating an account of why someone holds a belief as proof that the belief is false. |
 
 Reading:
 This is your glossary for the lecture. The first four terms are the ones the unit activity uses. The last four come back later in the course, when we test explanations and sources properly.
