@@ -1,5 +1,5 @@
-# Unit 6 pool: generalizing (sample to population). Quotation marks inside quotations are normalised to single quotes;
-# curly apostrophes in the book texts are normalised to straight ones.
+# Unit 6 pool: generalizing (sample to population). Quotation marks inside quotations are normalized to single quotes;
+# curly apostrophes in the book texts are normalized to straight ones.
 unit: 6
 entries:
 
@@ -87,7 +87,7 @@ entries:
     checked_against: "salmon.txt lines 7302-7304 (page break 150 interrupts shortly before)"
     context: "Salmon says a sample is biased when it lacks the variety of the population. Business executives tend to vote alike, so a poll of only them says little about the whole country."
     standard_form:
-      - "P1: A very large group of voters, all business executives, favours candidate X."
+      - "P1: A very large group of voters, all business executives, favors candidate X."
       - "P2 (unstated): Business executives vote differently from the rest of the electorate."
       - "C: Candidate X will win the national election."
     reconstructed: false
@@ -131,10 +131,10 @@ entries:
     paraphrase: false
     checked: text
     checked_against: "salmon.txt line 9147"
-    context: "Medical researchers often study people who are already in hospital because they are easy to find. Salmon says hospital patients differ from everyone else, so findings from them may not carry over."
+    context: "Medical researchers often study people who are already in the hospital because they are easy to find. Salmon says hospital patients differ from everyone else, so findings from them may not carry over."
     standard_form:
       - "P1: A study finds a pattern among hospital patients."
-      - "P2: People in hospital are not typical of the general public (they differ in income, location and health)."
+      - "P2: People in the hospital are not typical of the general public (they differ in income, location and health)."
       - "C (cautious): The pattern may not hold for the population at large."
     reconstructed: false
     map: "P2 -x (P1 -> general claim)"
@@ -154,7 +154,7 @@ entries:
     paraphrase: false
     checked: text
     checked_against: "salmon.txt lines 7349-7351"
-    context: "Salmon explains that a single story can feel more convincing than numbers. A story that adds colour to good statistics is fine; one that overrides them is not."
+    context: "Salmon explains that a single story can feel more convincing than numbers. A story that adds color to good statistics is fine; one that overrides them is not."
     standard_form:
       - "P1: I know of one vivid case where X happened."
       - "P2 (unstated): A memorable case is a reliable sign of how things usually go."
@@ -202,7 +202,7 @@ entries:
     paraphrase: false
     checked: text
     checked_against: "salmon.txt lines 7865-7868 (cut marked by an ellipsis)"
-    context: "A real news organisation polled 1,000 adults just before a budget fight. The exercise asks whether the conclusion that between 49.9 and 56.1 percent agree follows."
+    context: "A real news organization polled 1,000 adults just before a budget fight. The exercise asks whether the conclusion that between 49.9 and 56.1 percent agree follows."
     standard_form:
       - "P1: In a poll of 1,000 adults, 53 percent said Medicare is fine or needs only minor changes."
       - "P2: The poll's margin of error is plus or minus 3.1 points."
@@ -251,7 +251,7 @@ entries:
     paraphrase: false
     checked: text
     checked_against: "salmon.txt lines 9223-9226 (apostrophe normalised)"
-    context: "A news programme reports a phone survey of 1,000 retired professional football players about brain disease. It compares them with the general public."
+    context: "A news program reports a phone survey of 1,000 retired professional football players about brain disease. It compares them with the general public."
     standard_form:
       - "P1: In a survey of 1,000 retired players, those under 50 were 19 times more likely to report memory diseases than the general public."
       - "P2 (unstated): The 1,000 players answered honestly and are typical of retired players."
@@ -368,7 +368,7 @@ entries:
     paraphrase: false
     checked: page
     checked_against: "https://en.wikiquote.org/wiki/12_Angry_Men_(1957_film) (raw wikitext downloaded; Juror #10 section, line 34). Wikiquote gives the film as the source."
-    context: "Twelve jurors are deciding whether a teenager from a poor neighbourhood killed his father. Juror 10 argues that the boy should not be believed, because of the kind of people he grew up among."
+    context: "Twelve jurors are deciding whether a teenager from a poor neighborhood killed his father. Juror 10 argues that the boy should not be believed, because of the kind of people he grew up among."
     standard_form:
       - "P1: I have lived among these people all my life and I have known some who lied."
       - "P2 (unstated): The ones I noticed are typical of everyone from that background."
@@ -395,7 +395,7 @@ entries:
     standard_form:
       - "P1: I do not yet have enough observations."
       - "P2: Forming a theory early leads one to twist facts to fit it."
-      - "C: I should not theorise until I have data."
+      - "C: I should not theorize until I have data."
     reconstructed: false
     map: "P1 + P2 -> C"
     why: "A famous fictional statement of 'wait for the evidence', fitting the idea that you should not generalize before you have enough cases; note it comes from the character, who often breaks it."
@@ -438,7 +438,7 @@ entries:
     paraphrase: false
     checked: page
     checked_against: "https://en.wikiquote.org/wiki/Daniel_Kahneman (raw wikitext downloaded; line 17). Source named there: replicationindex.com comment 14 Feb 2017, quoted by Retraction Watch. Original comment itself not opened."
-    context: "Kahneman, a Nobel-winning psychologist, wrote a best-selling book that leaned on studies of 'priming' (how small cues are said to change behaviour). Later many of those results failed to repeat, and here he admits he trusted studies that were too small."
+    context: "Kahneman, a Nobel-winning psychologist, wrote a best-selling book that leaned on studies of 'priming' (how small cues are said to change behavior). Later many of those results failed to repeat, and here he admits he trusted studies that were too small."
     standard_form:
       - "P1: Many studies, published in reputable journals, found the same effect."
       - "P2 (unstated by him here): Agreement among many studies is strong evidence."
@@ -464,7 +464,7 @@ entries:
     checked_against: "https://en.wikipedia.org/wiki/The_Literary_Digest and https://en.wikipedia.org/wiki/1936_United_States_presidential_election (both opened, wikitext). Both say the issue of 31 Oct 1936 announced Landon with 57.08% of the popular vote and 370 electoral votes, from 10 million questionnaires mailed and 2.38 million returned. The magazine's own wording was not opened, so this stays summary."
     context: "The Literary Digest was a popular magazine that had picked the winner of every presidential election since 1916 by mailing postcards to readers and others. In 1936 it said that Alf Landon would beat President Franklin Roosevelt; Roosevelt won in a landslide."
     standard_form:
-      - "P1: About 2.38 million people who returned questionnaires favoured Landon (57.08 percent)."
+      - "P1: About 2.38 million people who returned questionnaires favored Landon (57.08 percent)."
       - "P2 (unstated): The people who returned postcards are like the voters as a whole."
       - "C: Landon will win the election."
     reconstructed: false
@@ -474,7 +474,7 @@ entries:
     difficulty: 2
     figures:
       - "10 million questionnaires mailed, 2.38 million returned (Wikipedia 'The Literary Digest'; same in Wikipedia '1936 United States presidential election', citing Freedman, Pisani and Purves, Statistics, 4th ed.)"
-      - "Predicted Landon 57.08 percent and 370 electoral votes, announced in the 31 October 1936 issue (both Wikipedia articles; first cites The Pittsburgh Press, 2 Nov 1936)"
+      - "Predicted Landon 57.08 percent and 370 electoral votes, announced in the October 31, 1936 issue (both Wikipedia articles; first cites The Pittsburgh Press, 2 Nov 1936)"
       - "Actual: Roosevelt 60.8 percent of ALL votes (Landon 36.56, Lemke 1.96), 523 of 531 electoral votes, every state but Maine and Vermont (Wikipedia '1936 United States presidential election'). The Digest article's 24.92-point margin and Gallup comparison of 62.5 percent use Roosevelt's share of the two-party vote (27,752,648 of about 44.4 million for the two), so compare like with like."
       - "Margin error: 39.08 points (Wikipedia 'The Literary Digest')"
       - "Causes: sampling frame (readers, car and telephone owners) and non-response; Squire (1988) found both mattered, Bryson (1976) stressed volunteer response (Wikipedia, both)"
@@ -493,7 +493,7 @@ entries:
     checked_against: "https://en.wikipedia.org/wiki/The_Literary_Digest and https://en.wikipedia.org/wiki/1936_United_States_presidential_election (opened). Both give Gallup's sample as 50,000 (the second calls it a quota sample); the first gives his final forecast as 55.7 percent for Roosevelt, from Gallup's own 1972 book. The earlier doubt about the sample size is resolved; the claim of a separate forecast of the Digest's number from about 3,000 interviews was NOT found and has been dropped."
     context: "George Gallup, a young pollster, interviewed a far smaller group than the Digest but chose the people to match the country's makeup (by region, age, income, and so on). He forecast that Roosevelt would win (55.7 percent in his final poll)."
     standard_form:
-      - "P1: A smaller sample, chosen to match the population on key features, favoured Roosevelt."
+      - "P1: A smaller sample, chosen to match the population on key features, favored Roosevelt."
       - "P2 (unstated): Matching the population on those features makes the sample representative."
       - "C: Roosevelt will win."
     reconstructed: false
@@ -519,7 +519,7 @@ entries:
     checked_against: "https://en.wikipedia.org/wiki/Dewey_Defeats_Truman and https://en.wikipedia.org/wiki/1948_United_States_presidential_election (opened). The first confirms the headline, the early press deadline (printers' strike and a new typesetting method), that polls and conventional wisdom were almost unanimous for Dewey, and about 150,000 copies printed before the headline was changed. The second gives the polling table and Roper's September stop. Wikipedia does not analyse why the polls failed; Mosteller's report was not opened, so the cause stays unconfirmed."
     context: "In 1948 almost every pollster and newspaper said that Thomas Dewey would beat President Harry Truman. A paper went to press early with the wrong headline, and Truman won."
     standard_form:
-      - "P1: Polls showed Dewey ahead (Gallup, 15-25 Oct: Dewey 49.5, Truman 44.5), and Roper stopped polling after 9 September until the last week."
+      - "P1: Polls showed Dewey ahead (Gallup, 15-25 Oct: Dewey 49.5, Truman 44.5), and Roper stopped polling after September 9 until the last week."
       - "P2 (unstated): Opinion had not shifted since the polls were taken, and the interviewed people matched the voters."
       - "C: Dewey will win."
     reconstructed: false
@@ -530,7 +530,7 @@ entries:
     figures:
       - "Actual result 2 Nov 1948: Truman 49.55 percent, Dewey 45.07, Thurmond 2.41, Wallace 2.37; electoral vote 303-189-39 (Wikipedia '1948 United States presidential election'; '...Dewey Defeats Truman')"
       - "Last Gallup poll before the vote, 15-25 October: Dewey 49.5, Truman 44.5 (Wikipedia '1948 United States presidential election', polling table, citing Gallup 1983)"
-      - "Roper announced on 9 September that Dewey was 'almost as good as elected' and stopped polling until the week before the election (same article, citing Manchester)"
+      - "Roper announced on September 9 that Dewey was 'almost as good as elected' and stopped polling until the week before the election (same article, citing Manchester)"
       - "About 150,000 copies of the Tribune printed with the wrong headline (Wikipedia 'Dewey Defeats Truman')"
 
   - id: "u06-wald-bombers"
@@ -692,14 +692,14 @@ entries:
     paraphrase: false
     checked: page
     checked_against: "https://en.wikiquote.org/wiki/Ratatouille (via Wikiquote; Django's speech at the rat-catcher shop: 'This is the way things are. You can't change nature.'; Remy's answer 'Change is nature, Dad')"
-    context: "Remy is a rat who loves to cook. His father Django, who leads their rat colony, takes him to a rat-catcher's shop window full of dead rats to show him what humans do. Remy refuses to accept that this is all there is."
+    context: "Remy is a rat who loves to cook. His father Django, who leads their rat colony, takes him to a rat-catcher's store window full of dead rats to show him what humans do. Remy refuses to accept that this is all there is."
     standard_form:
-      - "P1: The rat-catcher's shop displays dead rats and rat traps."
-      - "P2 (unstated): What humans do to rats at this shop is what all humans do to all rats."
+      - "P1: The rat-catcher's store displays dead rats and rat traps."
+      - "P2 (unstated): What humans do to rats at this store is what all humans do to all rats."
       - "C: Humans are the enemy and rats must keep away from them."
     reconstructed: false
     map: "P1 + P2 -> C; P3 -x P2"
-    why: "What the shop shows is a selected sample: a place that exists to kill rats. Django generalises from it to all humans, and the film later shows a human who helps Remy (Linguini; from memory of the plot). Useful for asking where a piece of evidence comes from before asking what it shows; a bad argument with an understandable cause."
+    why: "What the store shows is a selected sample: a place that exists to kill rats. Django generalizes from it to all humans, and the film later shows a human who helps Remy (Linguini; from memory of the plot). Useful for asking where a piece of evidence comes from before asking what it shows; a bad argument with an understandable cause."
     use: lecture example
     difficulty: 1
 
@@ -724,7 +724,7 @@ entries:
       - "C: Buy players on the numbers and not on the scouts' impressions."
     reconstructed: true
     map: "P1 + P2 + P3 -> C"
-    why: "A lively case of a good argument for large, systematic samples over vivid impressions (anecdote against data), with the opposing view stated fairly by the scout, whose long experience is itself a kind of sample. The film is a dramatisation, so the claim about real baseball should not be taken from it."
+    why: "A lively case of a good argument for large, systematic samples over vivid impressions (anecdote against data), with the opposing view stated fairly by the scout, whose long experience is itself a kind of sample. The film is a dramatization, so the claim about real baseball should not be taken from it."
     use: lecture example
     difficulty: 2
 
@@ -765,7 +765,7 @@ entries:
     checked: written
     topic: campus-food-prices
     stance: for
-    proposition: The college should subsidise a cheap hot meal in the canteen.
+    proposition: The college should subsidize a cheap hot meal in the canteen.
     contested: false
     quality: good
     figures:
@@ -780,7 +780,7 @@ entries:
     - 'P2: Just over half of them had skipped a meal in the last week to save money, across different groups.'
     - 'P3 (unstated): A random sample with a high response rate is likely to represent the whole student body.'
     - 'IC: About half of all students have recently skipped a meal to save money.'
-    - 'C: The college should subsidise a cheap hot meal.'
+    - 'C: The college should subsidize a cheap hot meal.'
     map: P1 + P2 + P3 -> IC; IC -> C
     why: >-
       A model generalization: random selection, a high response rate, and a check across subgroups. Students
@@ -798,12 +798,12 @@ entries:
     checked: written
     topic: low-traffic-neighbourhoods
     stance: against
-    proposition: The council should keep the low-traffic scheme that closes side streets to through traffic.
+    proposition: The city council should keep the low-traffic scheme that closes side streets to through traffic.
     contested: true
     quality: flawed
     passage: >-
-      The council's own online consultation proves it: the great majority of people who responded want the
-      road closures removed. The council can't ignore its own residents. Rip the planters out.
+      The city council's own online consultation proves it: the great majority of people who responded want the
+      road closures removed. The city council can't ignore its own residents. Rip the planters out.
     standard_form:
     - 'P1: Most people who answered the online consultation want the closures removed.'
     - 'P2 (unstated): The people who answered are representative of residents.'
@@ -834,7 +834,7 @@ entries:
     - 'P1: My cousin''s electric car battery failed within two years.'
     - 'C: Electric cars in general are not built to last.'
     map: P1 -> C (weak)
-    why: One vivid case generalised to all electric cars; the unit's questions (how many? how chosen? how
+    why: One vivid case generalized to all electric cars; the unit's questions (how many? how chosen? how
       varied?) show it at once. Pair with u09-cw-ev-chargers-petrol on the other side.
     use: practice
     difficulty: 1
@@ -869,7 +869,7 @@ entries:
     domain: agriculture and food
     era: current
     author: course
-    work: Press release from a market organiser
+    work: Press release from a market organizer
     year: 2026
     checked: written
     topic: local-food-buying
@@ -992,7 +992,7 @@ entries:
       works in the people who were in it. If the people in it don't look like the people who'll take it, we
       are guessing. Trials should have to recruit the patients who will actually use the drug.
     standard_form:
-    - 'P1: Many trials mostly enrol younger adults without other illnesses.'
+    - 'P1: Many trials mostly enroll younger adults without other illnesses.'
     - 'P2: Many of the patients who take these drugs are elderly and on several medicines.'
     - 'P3: A trial''s results apply reliably only to people like those in it.'
     - 'C: Trials should be required to include the kinds of patient who will use the drug.'
@@ -1018,16 +1018,16 @@ entries:
     figures:
     - Illustrative only, invented for the exercise; introduce with "Suppose…".
     passage: >-
-      CHIARA: Suppose we email a random sample of 500 students and 300 reply. If 60 per cent of those say they'd
-      use the library after midnight, can we say 60 per cent of all students would?
+      CHIARA: Suppose we email a random sample of 500 students and 300 reply. If 60 percent of those say they'd
+      use the library after midnight, can we say 60 percent of all students would?
 
       DMITRI: Not exactly 60. With 300 replies we'd say somewhere around 55 to 65. But careful: the ones who
       reply to library emails may be the ones who use the library most. I'd chase the non-replies before I
       trusted it.
     standard_form:
     - 'P1: A random sample of 500 got 300 replies.'
-    - 'P2: 60 per cent of those who replied would use the library after midnight.'
-    - 'C (cautious): Somewhere around 55 to 65 per cent of all students would, if those who replied are like those who did not.'
+    - 'P2: 60 percent of those who replied would use the library after midnight.'
+    - 'C (cautious): Somewhere around 55 to 65 percent of all students would, if those who replied are like those who did not.'
     map: P1 + P2 -> C
     why: Shows both a margin of error and non-response bias in plain words, without a formula; the numbers
       are a supposition from the start.
@@ -1100,7 +1100,7 @@ entries:
     length: long
     words: 161
     passage: >-
-      The company behind my son's favourite game says players love its loot boxes, the paid packs that
+      The company behind my son's favorite game says players love its loot boxes, the paid packs that
       give you a random item. Its evidence is a poll on its own forum, where most voters said the boxes
       made the game more exciting.
 
@@ -1160,27 +1160,27 @@ entries:
     domain: transport
     era: current
     author: course
-    work: Shopkeeper's submission to a council consultation
+    work: Shopkeeper's submission to a city council consultation
     year: 2026
     checked: written
     topic: cycle-lanes
     stance: against
-    proposition: The council should make the trial cycle lane on the high road permanent.
+    proposition: The city council should make the trial cycle lane on the high road permanent.
     contested: true
     quality: good
     passage: >-
-      The council says the trial cycle lane is a success because its count found hundreds of cyclists using
-      it. The count was done for one week, in June, during the school holidays, in a heatwave. That tells you
+      The city council says the trial cycle lane is a success because its count found hundreds of cyclists using
+      it. The count was done for one week, in June, during the school vacations, in a heatwave. That tells you
       how many people cycle in the best week of the year, not in November when it's dark at five and raining.
       Before taking away forty parking spaces for good, count again in winter, on school days.
     standard_form:
-    - 'P1: The council''s count covered one hot holiday week in June.'
-    - 'P2: Cycling is much more common in such weeks than in winter or term time.'
+    - 'P1: The city council''s count covered one hot vacation week in June.'
+    - 'P2: Cycling is much more common in such weeks than in winter or during the school year.'
     - 'IC: The count does not represent typical use of the lane.'
     - 'C: The lane should not be made permanent until it is counted in other seasons.'
     map: P1 + P2 -> IC; IC -> C
     why: >-
       A good argument about a sample chosen at the wrong time; it attacks the evidence for the lane rather than
-      the lane itself, and its conclusion is suitably modest. The council's count is a sample of weeks, not of people.
+      the lane itself, and its conclusion is suitably modest. The city council's count is a sample of weeks, not of people.
     use: practice
     difficulty: 2

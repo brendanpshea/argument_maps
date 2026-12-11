@@ -83,10 +83,10 @@ O -x C
 | `ID (unstated): text` | An unstated premise: tagged "unstated" and drawn with a dashed border. |
 | `A -> B` | A supports B. |
 | `A + B -> C` | A and B together (linked) support C. |
-| `A -x B` | A objects to B. An objection to an objection is labelled *rebuts* automatically. |
+| `A -x B` | A objects to B. An objection to an objection is labeled *rebuts* automatically. |
 | `A => B` | A explains B. Using `=>` makes the diagram an explanation (the conclusion becomes the **explanandum**). |
 | `… [deductive, valid]` | An evaluation badge on a link: `deductive`/`inductive` and `valid`/`invalid`/`strong`/`weak`. |
-| | Evaluated links are styled so nothing depends on colour alone. The **type** shows in the line and badge: deductive links are solid with a filled arrowhead and a square-cornered "∴ deductive" badge; inductive links are dashed with an open arrowhead and a rounded "≈ inductive" badge. The **verdict** becomes the link's label ("✓ VALID", "✓ STRONG", "✗ INVALID", "✗ WEAK"), and failed links (invalid or weak) are grey and broken by a circled ✗. Diagrams with evaluated links get a key along the bottom. |
+| | Evaluated links are styled so nothing depends on color alone. The **type** shows in the line and badge: deductive links are solid with a filled arrowhead and a square-cornered "∴ deductive" badge; inductive links are dashed with an open arrowhead and a rounded "≈ inductive" badge. The **verdict** becomes the link's label ("✓ VALID", "✓ STRONG", "✗ INVALID", "✗ WEAK"), and failed links (invalid or weak) are gray and broken by a circled ✗. Diagrams with evaluated links get a key along the bottom. |
 | `… @2` | Appear on the 2nd click (on a claim or a link). Links appear no earlier than their claims. |
 | | Claims with objections are marked automatically from the diagram's structure: **? CHALLENGED** (an amber pill and border) while an objection to it stands unanswered, and **✓ ANSWERED** once every objection to it has been rebutted. With `@n`, the mark changes on the click where the objection or rebuttal appears. This records the state of the debate; it doesn't say who is right. |
 | `# …` or `// …` | A comment. |
@@ -139,20 +139,20 @@ group Rivals: air crowd hands
 | `a, b, c -> d` | A fan: three separate arrows. Also `a -> b, c`. |
 | `… @2` | Appears on the 2nd click (nodes and edges), as in `argmap`. An edge appears no earlier than both its nodes; a group box appears with its earliest member. |
 | `row: a b c` | Put these nodes on the same rank (side by side when `dir=down`, stacked when `dir=right`). |
-| `group Title: a b c` | Draw a light rounded box titled "Title" around these nodes. A node can be in one group. Members should be neighbours in the layout, or the box will cover whatever sits between them. |
+| `group Title: a b c` | Draw a light rounded box titled "Title" around these nodes. A node can be in one group. Members should be neighbors in the layout, or the box will cover whatever sits between them. |
 | `# …` or `// …` | A comment, on a line of its own. (A `#` later in a line is just text.) |
 
 **Options** on the fence line: `dir=down` (default), `right`, `up` or `left`
 set the direction the chart flows. Unknown options and values are errors.
 
-**Styles** (nothing depends on colour alone):
+**Styles** (nothing depends on color alone):
 
 | Style | Look |
 |---|---|
-| (none) | White box, grey border, rounded corners. |
+| (none) | White box, gray border, rounded corners. |
 | `fact` | Heavy dark border, very light fill. |
 | `key` | The highlighted one: purple border, tinted fill, bold text. |
-| `out` | Ruled out: grey dashed border, grey text, and a circled ✗ on the corner. |
+| `out` | Ruled out: gray dashed border, gray text, and a circled ✗ on the corner. |
 | `question` | A decision: a hexagon with pointed left and right ends, amber border. |
 | `plain` | Text only, no box. |
 
@@ -208,7 +208,7 @@ fences are ignored.
 ````
 
 `npm run check:decks` prints, for each deck, a table with the number of slides
-that teach, model, practise and check each outcome, then the problems below with
+that teach, model, practice and check each outcome, then the problems below with
 the slide number and heading, and exits 1 if any deck has an error.
 `npm run build` runs it at the end as a report only (`--report-only` always exits
 0), so the build does not fail on it yet. `npm test` does not require it of the
@@ -220,7 +220,7 @@ warning "no outcome tags".
 - an outcome with no `teach` slide, fewer than 2 `model` slides, no `practice` slide, or no `check` slide;
 - an outcome whose first `practice` slide comes before its second `model` slide;
 - a tag naming an outcome number the list does not have, a tag that cannot be read, or a slide with no tag at all;
-- a `Q:` question that assumes other people are present (*partner*, *neighbour*, *person next to you*, *in pairs*, *with a pair*, *your group*, *in groups*, *as a class*, *with a classmate*, *turn to*). Online students answer alone, so write the question so that it works for one person.
+- a `Q:` question that assumes other people are present (*partner*, *neighbor*, *person next to you*, *in pairs*, *with a pair*, *your group*, *in groups*, *as a class*, *with a classmate*, *turn to*). Online students answer alone, so write the question so that it works for one person.
 
 **Warnings:**
 
@@ -288,10 +288,10 @@ A second paragraph, with **bold** and *italics* if you need them.
 | `[x: …]` | not part of the argument: faded, tag ASIDE |
 | anything else | plain text. A `[` that is not followed by a mark name and a colon is plain text too. |
 | `[ic: …]` | an intermediate conclusion: a claim that is argued for and then used as a premise. On a map, a claim with an arrow in and an arrow out is tagged INTERMEDIATE CONCLUSION automatically. |
-| `[c@2: …]`, `{because}@2` | the mark switches on at click 2 (the same numbers as `@2` in diagrams, so a passage and a map can be revealed together). The **text is always visible**; only the colour, underline and tag change. Without `@n` the mark switches on at the first click, so students always read the passage plain before they see its structure. |
+| `[c@2: …]`, `{because}@2` | the mark switches on at click 2 (the same numbers as `@2` in diagrams, so a passage and a map can be revealed together). The **text is always visible**; only the color, underline and tag change. Without `@n` the mark switches on at the first click, so students always read the passage plain before they see its structure. |
 
-The colours are the diagram palette (amber conclusion, green support), so the
-passage and the map beside it agree. Nothing depends on colour alone: the tag,
+The colors are the diagram palette (amber conclusion, green support), so the
+passage and the map beside it agree. Nothing depends on color alone: the tag,
 the underline style and the weight differ, and the tags are real text that
 screen readers read. In the handout and in `&print-pdf` every mark is on.
 
@@ -355,8 +355,8 @@ error in it.
 
 The slide with the deck's `# Heading` is dressed automatically: the course name above
 the title, "Lecture 2A" split off a heading written `# 2A · Title`, the line under the
-heading as a subtitle, the author and licence below, and up to three of the deck's own
-sticker pictures on the right. The course name, author and licence come from
+heading as a subtitle, the author and license below, and up to three of the deck's own
+sticker pictures on the right. The course name, author and license come from
 `course/course.yaml` (`title`, `author`, `license`, `licenseUrl`); the site's masthead
 and footer show the same.
 

@@ -92,7 +92,7 @@ entries:
   paraphrase: false
   checked: text
   checked_against: cahn.txt lines 27693-27694 (spelling "judgement" as in Cahn)
-  context: Epictetus claims that what upsets us is our judgements of events, not the events themselves;
+  context: Epictetus claims that what upsets us is our judgments of events, not the events themselves;
     death is his example.
   standard_form:
   - 'P1: If death were dreadful, Socrates would have thought it dreadful.'
@@ -439,7 +439,7 @@ entries:
     it.
   context: Anthony defends herself after being arrested for voting in the 1872 election.
   standard_form:
-  - 'P1 (unstated here): All persons born or naturalised in the United States are citizens.'
+  - 'P1 (unstated here): All persons born or naturalized in the United States are citizens.'
   - 'P2: Women are persons (she doubts any opponent will deny it).'
   - 'C: Women are citizens.'
   reconstructed: false
@@ -606,7 +606,7 @@ entries:
   checked: page
   checked_against: Supreme Court of the United States, slip opinion (https://www.supremecourt.gov/opinions/21pdf/19-1392_6j37.pdf),
     opinion of the Court (Alito), part VI; text extracted with pdftotext; the three sentences are consecutive.
-  context: The majority overrules Roe v. Wade, the 1973 decision that recognised a constitutional right
+  context: The majority overrules Roe v. Wade, the 1973 decision that recognized a constitutional right
     to abortion.
   standard_form:
   - 'P1: The reasoning of Roe was exceptionally weak.'
@@ -776,7 +776,7 @@ entries:
   checked: text
   checked_against: salmon.txt lines 2052-2055 (Salmon's text uses curly apostrophes; the study itself
     is not cited by name in the passage). Year is the textbook's edition year, not the date of the discussion.
-  context: A student argues in favour of nuclear power; her partner replies that nuclear is not the only
+  context: A student argues in favor of nuclear power; her partner replies that nuclear is not the only
     alternative to fossil fuels.
   standard_form:
   - 'P1: We are eventually going to use up all our fossil fuels.'
@@ -1079,7 +1079,7 @@ entries:
   map: P1 + P2 + P3 -> C
   why: Two true facts look like they establish the conclusion, but all the work is done by the unstated
     P3, which is false in general; Lisa shows it by giving a rock, kept for tigers, the same argument.
-    One to criticise, and a quick way to teach students to say the missing premise out loud.
+    One to criticize, and a quick way to teach students to say the missing premise out loud.
   use: counterfeit
   difficulty: 1
 - id: u02-spock-needs-of-many
@@ -1139,7 +1139,7 @@ entries:
   - 'C: Obi-Wan is my enemy.'
   reconstructed: false
   map: P1 + P2 -> C
-  why: One to criticise. The stated premise is not in question; the argument depends on a false either-or
+  why: One to criticize. The stated premise is not in question; the argument depends on a false either-or
     P2 (Obi-Wan can oppose Anakin without being his enemy). Obi-Wan's reply is a one-line objection to P2,
     though it is itself a sweeping claim, which makes a lively classroom question.
   use: your turn
@@ -1187,18 +1187,18 @@ entries:
   checked: written
   topic: congestion-charging
   stance: for
-  proposition: The city should charge drivers to enter the centre at peak times.
+  proposition: The city should charge drivers to enter the center at peak times.
   contested: true
   quality: good
   passage: >-
     I'm a delivery driver, so you might expect me to be against this. I'm not. A peak-time charge would
     clear enough traffic that I could do my round in less time, which is worth more to me than the fee.
-    It would also pay for the buses the council keeps saying it can't afford. And frankly, the air on
+    It would also pay for the buses the city council keeps saying it can't afford. And frankly, the air on
     the ring road at eight in the morning is something nobody should have to breathe.
   standard_form:
   - 'P1: A charge would cut traffic enough to save drivers who need to be there more than it costs them.'
   - 'P2: The money raised would pay for better buses.'
-  - 'P3: The air in the centre at rush hour is unhealthy, and less traffic would improve it.'
+  - 'P3: The air in the center at rush hour is unhealthy, and less traffic would improve it.'
   - 'C: The city should bring in a peak-time charge.'
   map: P1 -> C; P2 -> C; P3 -> C
   why: Three independent reasons, each of which would still count if the others were removed; the opening
@@ -1216,18 +1216,18 @@ entries:
   checked: written
   topic: tipping-prompts
   stance: against
-  proposition: Shops and cafés should prompt customers to tip on the card screen.
+  proposition: Stores and cafés should prompt customers to tip on the card screen.
   contested: false
   quality: good
   passage: >-
     The tip screen at the coffee counter isn't a harmless option. It's turned round to face you while
     the person who served you watches, so saying no feels rude. That means people tip out of
-    embarrassment rather than gratitude, and once most people tip, the shop can quietly hold down wages
+    embarrassment rather than gratitude, and once most people tip, the store can quietly hold down wages
     and let customers top them up. I'd rather pay a higher price and know the staff are paid properly.
   standard_form:
   - 'P1: The screen is shown while the server watches, so refusing feels rude.'
   - 'IC1: People tip out of embarrassment rather than gratitude.'
-  - 'IC2: Once most people tip, the shop can hold down wages.'
+  - 'IC2: Once most people tip, the store can hold down wages.'
   - 'C: Cafés should drop tip prompts and pay staff properly through prices.'
   map: P1 -> IC1; IC1 -> IC2; IC2 -> C
   why: A chain in which each claim is the reason for the next; students can test it by asking which link
@@ -1249,8 +1249,8 @@ entries:
   contested: true
   quality: good
   passage: >-
-    I own two flats, that's all. If rents are capped below what my mortgage and repairs go up by, I'll
-    sell, and the people who buy will most likely live in them themselves. That's two fewer flats for
+    I own two apartments, that's all. If rents are capped below what my mortgage and repairs go up by, I'll
+    sell, and the people who buy will most likely live in them themselves. That's two fewer apartments for
     rent. Multiply me by every small landlord in the city and a cap makes renting harder to find, not
     easier.
   standard_form:
@@ -1398,7 +1398,7 @@ entries:
   contested: false
   quality: good
   passage: >-
-    You have kept £300 of my deposit for "redecoration". The marks on the living-room wall are where my
+    You have kept $300 of my deposit for "redecoration". The marks on the living-room wall are where my
     sofa touched it for three years. That's ordinary wear and tear, so I'm asking for the full deposit
     back.
   standard_form:
@@ -1428,7 +1428,7 @@ entries:
   passage: >-
     Taxing sweets won't make anyone thinner. My customers who want a treat will still buy one; they'll just
     pay more for it. That means the tax mainly takes money from families on low incomes, who spend a bigger
-    share of their budget on food. A tax that hits the poorest hardest and doesn't change behaviour is
+    share of their budget on food. A tax that hits the poorest hardest and doesn't change behavior is
     just a tax.
   standard_form:
   - 'P1: People who want a treat will still buy it at a higher price.'
@@ -1487,20 +1487,20 @@ entries:
   words: 190
   passage: >-
     Imagine finishing school and spending a year not in a classroom and not stacking shelves, but working
-    in a care home, on a flood-defence crew or in a library in a town you have never visited. I want to
+    in a care home, on a flood-defense crew or in a library in a town you have never visited. I want to
     argue that every 18-year-old should do exactly that, paid, for a year.
 
-    First, our care homes and councils are short of hands, and young people have hands. A year of service
+    First, our care homes and city councils are short of hands, and young people have hands. A year of service
     would fill real gaps, not invented ones. Second, most of us grow up meeting only people like us. If
     everyone serves, and teams are mixed on purpose, the girl from the farm works beside the boy from the
     estate, and both learn the country is bigger than their street. Third, many of us leave school with
     no idea what we want to do. A year of real work, with a wage, is a better way to find out than a
-    degree started by default and dropped after a term.
+    degree started by default and dropped after a semester.
 
     Yes, it would cost money. But we already pay for gaps in care and for courses nobody finishes. I'd
     rather pay for a year that fills one and prevents the other.
   standard_form:
-  - 'P1: Care homes and councils are short of workers, and service would fill real gaps.'
+  - 'P1: Care homes and city councils are short of workers, and service would fill real gaps.'
   - 'P2: Mixed teams would bring together young people who would otherwise never meet.'
   - 'P3: A year of paid work helps people decide what to do next better than a default degree.'
   - 'P4: We already pay for unfilled care gaps and abandoned courses.'

@@ -1,4 +1,4 @@
-# Unit 5 pool: if, only if, either-or. Quotation marks inside quotations are normalised to single quotes.
+# Unit 5 pool: if, only if, either-or. Quotation marks inside quotations are normalized to single quotes.
 # `checked` is the LOWEST level among the quotes in the entry. Wikiquote pages were fetched as raw wikitext on 2026-12-09.
 unit: 5
 entries:
@@ -67,7 +67,7 @@ entries:
     checked: page
     checked_against: "https://www.gutenberg.org/cache/epub/4583/pg4583.txt, downloaded; paragraph beginning 'EPICURUS's old questions are yet unanswered' (c. line 2448)"
     context: >
-      In Hume's dialogue three characters argue about God. Philo, the sceptic, asks why a God who is all-powerful and all-good allows evil, and says this is a very old question, associated with the Greek thinker Epicurus.
+      In Hume's dialogue three characters argue about God. Philo, the skeptic, asks why a God who is all-powerful and all-good allows evil, and says this is a very old question, associated with the Greek thinker Epicurus.
     standard_form:
       - "P1: Either God is unable to prevent evil, or is unwilling, or is both able and willing."
       - "P2: If God is unable, God is not all-powerful."
@@ -98,7 +98,7 @@ entries:
     standard_form:
       - "P1: Either you know what you are looking for, or you do not."
       - "P2: If you know it, you have no need to enquire."
-      - "P3: If you do not know it, you cannot enquire, since you would not recognise it if you found it."
+      - "P3: If you do not know it, you cannot enquire, since you would not recognize it if you found it."
       - "C: You cannot enquire into anything."
     reconstructed: true
     map: "P1 + P2 + P3 -> C"
@@ -174,7 +174,7 @@ entries:
       - "C (unstated): Christ has risen."
     reconstructed: false
     map: "P1 + P2 -> C"
-    why: "Modus tollens with both the second premise and the conclusion left unstated, and the second premise (the faith is not in vain) is exactly what a sceptic would deny."
+    why: "Modus tollens with both the second premise and the conclusion left unstated, and the second premise (the faith is not in vain) is exactly what a skeptic would deny."
     use: exercise
     difficulty: 2
 
@@ -365,10 +365,10 @@ entries:
     checked: page
     checked_against: "https://en.wikiquote.org/w/index.php?title=Dwight_D._Eisenhower&action=raw, downloaded; entry 'You have broader considerations that might follow what you would call the falling domino principle', line 131"
     context: >
-      A reporter asked the American president why Indochina (today Vietnam, Laos and Cambodia) mattered to the United States. Eisenhower answered that if one country fell to communism, its neighbours would follow, one after another.
+      A reporter asked the American president why Indochina (today Vietnam, Laos and Cambodia) mattered to the United States. Eisenhower answered that if one country fell to communism, its neighbors would follow, one after another.
     standard_form:
-      - "P1: If Indochina falls to communism, its neighbours will fall too."
-      - "P2: If those neighbours fall, more will follow."
+      - "P1: If Indochina falls to communism, its neighbors will fall too."
+      - "P2: If those neighbors fall, more will follow."
       - "P3 (unstated): We should prevent the whole chain from beginning."
       - "C (unstated): We should resist communism in Indochina."
     reconstructed: true
@@ -390,14 +390,14 @@ entries:
     checked: page
     checked_against: "https://en.wikiquote.org/w/index.php?title=Johnnie_Cochran&action=raw, downloaded; 1990s section, line 8"
     context: >
-      A defence lawyer told the jury in a murder trial about a bloody glove that was found, and that the accused had tried on in court and appeared unable to put on. The rhyme became famous as a summing-up of the defence.
+      A defense lawyer told the jury in a murder trial about a bloody glove that was found, and that the accused had tried on in court and appeared unable to put on. The rhyme became famous as a summing-up of the defense.
     standard_form:
       - "P1: If the glove fits the accused, then he is probably the person who wore it at the scene."
       - "P2 (unstated): The glove did not fit."
       - "C: The jury should not conclude he wore it, so should acquit."
     reconstructed: true
     map: "P1 + P2 -> C"
-    why: "Rhyming slogans make conditionals memorable and also hide the unstated premises: that a glove that fit would be strong proof, and that the glove really did not fit. Use it to practise supplying the missing premise."
+    why: "Rhyming slogans make conditionals memorable and also hide the unstated premises: that a glove that fit would be strong proof, and that the glove really did not fit. Use it to practice supplying the missing premise."
     use: exercise
     difficulty: 2
 
@@ -463,7 +463,7 @@ entries:
     checked: page
     checked_against: "https://en.wikiquote.org/w/index.php?title=George_W._Bush&action=raw, downloaded; line 345. Wikiquote's version has no comma after 'us'; the White House transcript is believed to have one, not opened. A later press-conference variant (6 Nov 2001) is on line 364: 'You are either with us or you are against us in the fight against terror.'"
     context: >
-      Nine days after the attacks of 11 September 2001, the American president addressed Congress and the nation. He was speaking to all other governments, telling them which side they must take in the response to the attacks.
+      Nine days after the attacks of September 11, 2001, the American president addressed Congress and the nation. He was speaking to all other governments, telling them which side they must take in the response to the attacks.
     standard_form:
       - "P1: Either a nation actively helps the U.S. against terrorism, or it is on the side of the terrorists."
       - "P2 (unstated): No nation can be neutral, critical of U.S. methods, or supportive of the goal but not the means."
@@ -511,7 +511,7 @@ entries:
     checked: page
     checked_against: "https://www.presidency.ucsb.edu/documents/remarks-american-university-1, downloaded; paragraph beginning 'So let's not mince words.' (the transcript reads 'between agreement diplomacy or', apparently a transcription slip for 'between diplomacy or'; copied as printed). The paragraph before it gives his reason that no third option exists: 'Sanctions alone are not going to force Iran to completely dismantle all vestiges of its nuclear infrastructure'. Critics' side: Council on Foreign Relations article 'Obama's False Dichotomy on the Iran Nuclear Deal' (web search only, not opened)."
     context: >
-      The American president was defending a deal in which Iran agreed to limits on its nuclear programme in return for the end of some sanctions. Some in Congress opposed the deal; he said rejecting it would leave only war.
+      The American president was defending a deal in which Iran agreed to limits on its nuclear program in return for the end of some sanctions. Some in Congress opposed the deal; he said rejecting it would leave only war.
     standard_form:
       - "P1: Either the U.S. accepts this deal (diplomacy), or it ends up with some form of war with Iran."
       - "P2: Sanctions alone will not make Iran give up its whole nuclear infrastructure, and neither Iran's government nor its people would accept a total surrender of sovereignty, so a 'better deal' is not on offer."
@@ -535,10 +535,10 @@ entries:
     checked: page
     checked_against: "https://www.presidency.ucsb.edu/documents/remarks-the-situation-afghanistan, downloaded; paragraph beginning 'U.S. forces had already drawn down' (the same speech repeats the point two paragraphs later: 'only the cold reality of either following through on the agreement to withdraw our forces or escalating the conflict')."
     context: >
-      The American president spoke just after the Taliban took control of Kabul. His predecessor had agreed to withdraw U.S. troops by 1 May 2021, and he was explaining why he did not change course.
+      The American president spoke just after the Taliban took control of Kabul. His predecessor had agreed to withdraw U.S. troops by May 1, 2021, and he was explaining why he did not change course.
     standard_form:
       - "P1: Either the U.S. follows through on the withdrawal agreement or it goes back to fighting the Taliban."
-      - "P2: There was no cease-fire, and no agreement protecting U.S. forces, after 1 May."
+      - "P2: There was no cease-fire, and no agreement protecting U.S. forces, after May 1."
       - "P3 (unstated): There was no third option, such as a small force staying on or a delayed, slower withdrawal."
       - "C: Withdrawing was the right decision."
     reconstructed: true
@@ -644,7 +644,7 @@ entries:
       - "Obi-Wan: Treating every question as a choice between two absolutes is itself a mistake, so P1 is false."
     reconstructed: true
     map: "P2 -x P1"
-    why: "The film's own statement of 'with us or against us', and a one-line reply that denies the either-or. Odd twist for discussion: Obi-Wan's reply ('only a Sith deals in absolutes') is itself an absolute, which makes a good test of when a claim about 'always' or 'never' is fair. A false dilemma to criticise; pairs with the Bush entry."
+    why: "The film's own statement of 'with us or against us', and a one-line reply that denies the either-or. Odd twist for discussion: Obi-Wan's reply ('only a Sith deals in absolutes') is itself an absolute, which makes a good test of when a claim about 'always' or 'never' is fair. A false dilemma to criticize; pairs with the Bush entry."
     use: counterfeit
     difficulty: 1
 
@@ -670,7 +670,7 @@ entries:
       - "C: The verdict must be not guilty."
     reconstructed: false
     map: "P1 + P3 -> C"
-    why: "The legal standard written as two clean conditionals, with 'reasonable doubt' as a sufficient condition for acquittal; the film then shows how hard it is to establish P3. A good argument form, whose hard part is the factual premise. Use to practise modus ponens and to ask which side has to prove what."
+    why: "The legal standard written as two clean conditionals, with 'reasonable doubt' as a sufficient condition for acquittal; the film then shows how hard it is to establish P3. A good argument form, whose hard part is the factual premise. Use to practice modus ponens and to ask which side has to prove what."
     use: lecture example
     difficulty: 1
 
@@ -696,7 +696,7 @@ entries:
       - "Result: Neither boat presses it, so a third option, refusing to play, existed and the prediction fails."
     reconstructed: true
     map: "P1 + P2 -> C"
-    why: "A villain's dilemma in the trolley-problem mould, where the 'you must pick one' is a claim made by the person who has the power to make it true. The film shows both crews finding the third option (neither presses). Good for asking who sets the options, and whether a threat can be called a dilemma at all."
+    why: "A villain's dilemma in the trolley-problem mold, where the 'you must pick one' is a claim made by the person who has the power to make it true. The film shows both crews finding the third option (neither presses). Good for asking who sets the options, and whether a threat can be called a dilemma at all."
     use: activity
     difficulty: 2
 
@@ -799,7 +799,7 @@ entries:
       - "C: She weighs as much as a duck, so she is a witch."
     reconstructed: true
     map: "P1 + P2 + P3 -> C"
-    why: "A chain of conditionals where some steps are fine ('if wood, then burns') and one is the converse ('burns, so wood'), which is exactly the check students need to make step by step. The result is bad logic made to look like a method. Use as a counterfeit to practise finding the flipped conditional; check the exact lines against the film before quoting."
+    why: "A chain of conditionals where some steps are fine ('if wood, then burns') and one is the converse ('burns, so wood'), which is exactly the check students need to make step by step. The result is bad logic made to look like a method. Use as a counterfeit to practice finding the flipped conditional; check the exact lines against the film before quoting."
     use: counterfeit
     difficulty: 2
 
@@ -847,7 +847,7 @@ entries:
     passage: >-
       We agreed: if the grant covers at least half the cost of a heat pump, we'll replace the boiler this
       summer rather than wait for it to break. The installer has just confirmed that the grant covers
-      sixty per cent. So it's decided.
+      sixty percent. So it's decided.
     standard_form:
     - 'P1: If the grant covers at least half the cost, we will replace the boiler this summer.'
     - 'P2: The grant covers more than half the cost.'
@@ -864,7 +864,7 @@ entries:
     domain: transport
     era: current
     author: course
-    work: Traveller's message to an airline's chat service
+    work: Traveler's message to an airline's chat service
     year: 2026
     checked: written
     topic: lost-luggage
@@ -890,7 +890,7 @@ entries:
     domain: economics and personal finance
     era: current
     author: course
-    work: Neighbour's message on a community app
+    work: Neighbor's message on a community app
     year: 2026
     checked: written
     topic: household-water-bills
@@ -957,7 +957,7 @@ entries:
     - 'C: I can drive alone.'
     map: P1 + P2 -> C (invalid; treats a necessary condition as sufficient)
     why: '"Not unless" states a necessary condition; the teenager treats it as sufficient. The practical
-      test and a licence are also needed. Short enough for a check question.'
+      test and a license are also needed. Short enough for a check question.'
     use: check
     difficulty: 1
   - id: u05-cw-vote-at-sixteen-threshold
@@ -981,7 +981,7 @@ entries:
       enough to decide who runs the country. Keep the age at eighteen.
     standard_form:
     - 'P1: Sixteen-year-olds are rightly not allowed to sign loans, buy alcohol or serve on juries.'
-    - 'P2: Those rules rest on the judgement that they are not ready to be held to adult decisions.'
+    - 'P2: Those rules rest on the judgment that they are not ready to be held to adult decisions.'
     - 'P3: If someone is not ready for adult decisions about themselves, they are not ready to vote.'
     - 'C: The voting age should stay at eighteen.'
     map: P1 + P2 -> IC (sixteen-year-olds are not ready for adult decisions); IC + P3 -> C
@@ -995,7 +995,7 @@ entries:
     domain: local government
     era: current
     author: course
-    work: Council finance officer's report to councillors
+    work: City Council finance officer's report to councilors
     year: 2026
     checked: written
     topic: leisure-centre-closure
@@ -1003,18 +1003,18 @@ entries:
     contested: true
     quality: mixed
     passage: >-
-      The council must balance its budget by law. There are two ways to close this year's gap: raise council
-      tax by the maximum allowed, or close the Westside leisure centre. If we raise the tax, every household
-      pays more in a hard year. If we close the centre, the swimming lessons and the over-sixties classes go.
-      Either way, residents lose something, and councillors need to choose which loss is smaller.
+      The city council must balance its budget by law. There are two ways to close this year's gap: raise property
+      tax by the maximum allowed, or close the Westside leisure center. If we raise the tax, every household
+      pays more in a hard year. If we close the center, the swimming lessons and the over-sixties classes go.
+      Either way, residents lose something, and councilors need to choose which loss is smaller.
     standard_form:
-    - 'P1: Either we raise council tax to the maximum or we close the leisure centre.'
+    - 'P1: Either we raise property tax to the maximum or we close the leisure center.'
     - 'P2: If we raise the tax, every household pays more.'
-    - 'P3: If we close the centre, its services are lost.'
-    - 'C: Either every household pays more or the centre''s services are lost.'
+    - 'P3: If we close the center, its services are lost.'
+    - 'C: Either every household pays more or the center''s services are lost.'
     map: P1 + P2 + P3 -> C
     why: A constructive dilemma that is valid; whether it is a true or false dilemma depends on P1 (could
-      hours be cut, or the centre handed to a trust?). Good for asking how you would check an either-or.
+      hours be cut, or the center handed to a trust?). Good for asking how you would check an either-or.
     use: worked example
     difficulty: 2
   - id: u05-cw-green-belt-false-dilemma
@@ -1023,12 +1023,12 @@ entries:
     domain: housing
     era: current
     author: course
-    work: Councillor's post on social media
+    work: Councilor's post on social media
     year: 2026
     checked: written
     topic: green-belt-building
     stance: for
-    proposition: The council should allow housing on the green belt around the town.
+    proposition: The city council should allow housing on the green belt around the town.
     contested: true
     quality: flawed
     passage: >-
@@ -1040,7 +1040,7 @@ entries:
     - 'C: We should build on the green belt.'
     map: P1 + P2 -> C
     why: >-
-      A false dilemma for building: it leaves out brownfield sites, empty shops above high streets,
+      A false dilemma for building: it leaves out brownfield sites, empty stores above high streets,
       denser building in town, and other options. Pair with u05-cw-high-street-parking, the same move from
       the other side of a planning argument.
     use: practice
@@ -1051,12 +1051,12 @@ entries:
     domain: local government
     era: current
     author: course
-    work: Shop owner speaking to a local TV reporter
+    work: Store owner speaking to a local TV reporter
     year: 2026
     checked: written
     topic: town-centre-parking
     stance: against
-    proposition: The council should start charging for parking in the town centre.
+    proposition: The city council should start charging for parking in the town center.
     contested: true
     quality: flawed
     passage: >-
@@ -1077,7 +1077,7 @@ entries:
     domain: public health
     era: current
     author: course
-    work: Pupil's speech to a school council
+    work: Student's speech to a school council
     year: 2026
     checked: written
     topic: energy-drinks-for-children
@@ -1086,12 +1086,12 @@ entries:
     contested: false
     quality: flawed
     passage: >-
-      If we let them ban energy drinks today, it'll be fizzy drinks next term, then crisps, then they'll be
+      If we let them ban energy drinks today, it'll be soft drinks next semester, then chips, then they'll be
       searching our lunchboxes. Where does it stop? We have to draw the line here.
     standard_form:
-    - 'P1: If energy drinks are banned, fizzy drinks will be next.'
-    - 'P2: If fizzy drinks are banned, crisps will be next.'
-    - 'P3: If crisps are banned, lunchboxes will be searched.'
+    - 'P1: If energy drinks are banned, soft drinks will be next.'
+    - 'P2: If soft drinks are banned, chips will be next.'
+    - 'P3: If chips are banned, lunchboxes will be searched.'
     - 'C: Energy drinks should not be banned.'
     map: P1 + P2 + P3 -> C
     why: A chain of conditionals with no reason given for any link; compare with u05-cw-ticket-surge-pricing,
@@ -1113,13 +1113,13 @@ entries:
     contested: false
     quality: good
     passage: >-
-      If prices rise with demand while you're in the online queue, then the price you see at the front
-      depends on how many other people are queuing, which you can't know. If you can't know the price until
+      If prices rise with demand while you're in the online line, then the price you see at the front
+      depends on how many other people are waiting in line, which you can't know. If you can't know the price until
       the last second, you can't plan what you can afford. And if fans can't plan, the people who get
       tickets are the ones who can pay whatever appears, not the ones who care most. That's why I want
       demand pricing banned for concerts.
     standard_form:
-    - 'P1: If prices rise with demand during the sale, the price depends on a queue you cannot see.'
+    - 'P1: If prices rise with demand during the sale, the price depends on a line you cannot see.'
     - 'P2: If you cannot know the price until the last second, you cannot plan what you can afford.'
     - 'P3: If fans cannot plan, tickets go to those who can pay anything, not those who care most.'
     - 'P4 (unstated): Tickets should not go only to those who can pay anything.'
@@ -1140,20 +1140,20 @@ entries:
     checked: written
     topic: gig-worker-status
     stance: for
-    proposition: Delivery-app riders should count as employees, with holiday pay.
+    proposition: Delivery-app riders should count as employees, with vacation pay.
     contested: true
     quality: good
     passage: >-
       Either our riders are self-employed or they are employees. If they were truly self-employed, they
       would set their own prices, as a plumber does. They don't; the app sets every fare and can cut it
       overnight. So they are not self-employed, and the company owes them what employees are owed,
-      including holiday pay.
+      including vacation pay.
     standard_form:
     - 'P1: Either the riders are self-employed or they are employees.'
     - 'P2: If they were self-employed, they would set their own prices.'
     - 'P3: They do not set their own prices.'
     - 'IC: They are not self-employed (modus tollens).'
-    - 'C: They are employees, owed holiday pay (disjunctive syllogism).'
+    - 'C: They are employees, owed vacation pay (disjunctive syllogism).'
     map: P2 + P3 -> IC; P1 + IC -> C
     why: Two valid forms in a row; the debate turns on P1 (is there a third category?) and P2 (is price-setting
       the test?). Pair with u08-cw-riders-like-cabbies on the other side.
@@ -1180,7 +1180,7 @@ entries:
     - 'P2: Twenty-three families have paid.'
     - 'C: The trip will definitely go ahead.'
     map: P1 + P2 -> C (invalid; "only if" gives a necessary condition)
-    why: '"Only if" makes the deposits necessary, not enough; the trip could still be cancelled for other
+    why: '"Only if" makes the deposits necessary, not enough; the trip could still be canceled for other
       reasons. A natural slip that most students make too.'
     use: practice
     difficulty: 2
@@ -1235,7 +1235,7 @@ entries:
 
       The real choice is this. If we let five ships a day dock, the old town fills with eight thousand people
       for six hours, the people who stay for a week stop coming because they can't get down the street, and
-      those of us who live here move out because every shop has turned into a souvenir shop. If we cap it at
+      those of us who live here move out because every store has turned into a souvenir store. If we cap it at
       one ship a day, we lose some of the cruise money, but we keep the visitors who stay and spend, and we
       keep the town. Either we cap the ships or we stop being a town people live in. I'd rather lose a bit of
       money than lose that.

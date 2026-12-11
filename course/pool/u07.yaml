@@ -1,4 +1,4 @@
-# Unit 7 pool: whom to trust. Quotation marks inside quotations are normalised to single quotes.
+# Unit 7 pool: whom to trust. Quotation marks inside quotations are normalized to single quotes.
 # `checked` is the LOWEST level among the quotes in the entry.
 # Film lines are taken from Wikiquote pages (counted as `page`); Wikiquote transcribes film dialogue without a published script, so check against the film before a slide quotes it.
 unit: 7
@@ -25,7 +25,7 @@ entries:
       - "C: We should not believe a miracle report unless it would be more surprising for the witness to be wrong than for the event to have happened."
     reconstructed: true
     map: "P1 + P2 + P3 -> C"
-    why: "The cleanest statement of 'weigh the report against how likely the thing is'; the maxim works the same for a rumour about a celebrity or a miracle. The reasoning is also disputed (does it beg the question against miracles?), which is useful for Lecture A."
+    why: "The cleanest statement of 'weigh the report against how likely the thing is'; the maxim works the same for a rumor about a celebrity or a miracle. The reasoning is also disputed (does it beg the question against miracles?), which is useful for Lecture A."
     use: story
     difficulty: 3
 
@@ -159,7 +159,7 @@ entries:
     context: "A textbook passage asks how we could ever know that someone is an authority. Its answer: you check their track record independently, as with a plumber whose pipes either leak or do not."
     standard_form:
       - "P1: A plumber's authority is established by the quality of his work, which can be checked independently of what he says."
-      - "P2: Once we know on independent grounds that his judgement is reliable, we have reason to rely on it in future."
+      - "P2: Once we know on independent grounds that his judgment is reliable, we have reason to rely on it in future."
       - "C: A claim to authority is justified only where independent checks of the person's record exist."
     reconstructed: false
     map: "P1 + P2 -> C"
@@ -208,7 +208,7 @@ entries:
     standard_form:
       - "P1: Older, distinguished people can be wrong."
       - "P2: Progress comes from younger people finding what elders got wrong."
-      - "C: Be sceptical of authority and think for yourself."
+      - "C: Be skeptical of authority and think for yourself."
     reconstructed: true
     map: "P1 + P2 -> C"
     why: "Instructively messy: the advice is half right (do not defer on fame alone) and half wrong (nobody can check everything themselves; unit 7 is about when relying on others is reasonable). Pairs well with the Taleb entry."
@@ -251,7 +251,7 @@ entries:
     paraphrase: false
     checked: text
     checked_against: "salmon.txt lines 6155-6156 (curly apostrophes normalised)"
-    context: "Luis Alvarez, a Nobel-winning physicist, and his son Walter, a geologist, argued that a huge comet or asteroid wiped out the dinosaurs. When the astronomer Robert Jastrow criticised the idea, Alvarez replied that no member of the National Academy of Sciences agreed with him."
+    context: "Luis Alvarez, a Nobel-winning physicist, and his son Walter, a geologist, argued that a huge comet or asteroid wiped out the dinosaurs. When the astronomer Robert Jastrow criticized the idea, Alvarez replied that no member of the National Academy of Sciences agreed with him."
     standard_form:
       - "P1: No member of the National Academy of Sciences agrees with Jastrow."
       - "P2 (unstated): The Academy's members are authorities on what killed the dinosaurs."
@@ -274,9 +274,9 @@ entries:
     paraphrase: false
     checked: text
     checked_against: "salmon.txt lines 6161-6162 (curly apostrophe normalised)"
-    context: "In the same dispute, Alvarez rejected Jastrow's view of the dinosaurs by pointing to Jastrow's support for 'Star Wars', a 1980s U.S. missile-defence programme. The argument is about the man's politics, not the fossils."
+    context: "In the same dispute, Alvarez rejected Jastrow's view of the dinosaurs by pointing to Jastrow's support for 'Star Wars', a 1980s U.S. missile-defense program. The argument is about the man's politics, not the fossils."
     standard_form:
-      - "P1: Jastrow supports the Star Wars missile-defence programme."
+      - "P1: Jastrow supports the Star Wars missile-defense program."
       - "P2 (unstated): Anyone who supports Star Wars is not a good scientist."
       - "C: Jastrow's view on the extinction of the dinosaurs is wrong."
     reconstructed: false
@@ -488,7 +488,7 @@ entries:
     paraphrase: false
     checked: page
     checked_against: "wq_My_Cousin_Vinny.txt (Wikiquote 'My Cousin Vinny', raw), line 292"
-    context: "The defence calls Mona Lisa Vito as an expert on cars. The prosecutor asks a hard question about a 1955 Chevrolet to show she is no expert; her answer shows the question was a trick and that she does know the subject, so the judge accepts her."
+    context: "The defense calls Mona Lisa Vito as an expert on cars. The prosecutor asks a hard question about a 1955 Chevrolet to show she is no expert; her answer shows the question was a trick and that she does know the subject, so the judge accepts her."
     standard_form:
       - "P1: An expert on cars can answer detailed questions about engines correctly."
       - "P2: The witness spots the false assumption in the question and gives the correct answer for the right year."
@@ -593,7 +593,7 @@ entries:
       - "O: Some signers run companies that profit from AI (an interested source); other AI experts disagree, so there is no consensus on the risk."
     reconstructed: true
     map: "P1 + P2 -> C; O -x P2"
-    why: "A live case where expertise is relevant but experts are divided and some sources have interests; a good test of the five-questions procedure. Two sides exist: add a quotation from a sceptical expert."
+    why: "A live case where expertise is relevant but experts are divided and some sources have interests; a good test of the five-questions procedure. Two sides exist: add a quotation from a skeptical expert."
     use: activity
     difficulty: 3
 
@@ -692,7 +692,7 @@ entries:
       - "C: What I told you was true, from a certain point of view."
     reconstructed: true
     map: "P1 + P2 + P3 -> C"
-    why: "A case for the unit on trusting a source: even a source you trust and who is mostly honest can mislead by saying something literally defensible that you will read wrongly, so ask not only 'is this person honest?' but 'what would I have to believe for this to be true as stated?' The defence (P3) is weak: what matters for testimony is what the speaker expected the listener to understand."
+    why: "A case for the unit on trusting a source: even a source you trust and who is mostly honest can mislead by saying something literally defensible that you will read wrongly, so ask not only 'is this person honest?' but 'what would I have to believe for this to be true as stated?' The defense (P3) is weak: what matters for testimony is what the speaker expected the listener to understand."
     use: lecture example
     difficulty: 2
 
@@ -709,11 +709,11 @@ entries:
     paraphrase: false
     checked: page
     checked_against: "wq_Harry_Potter_and_the_Chamber_of_Secrets_film.txt (Wikiquote), lines 540-542 ('Books can be misleading' and the quoted reply); Wikipedia plot: 'Harry and Ron find Lockhart preparing to flee and realize he is a fraud'"
-    context: "Gilderoy Lockhart is a celebrity author who has become the new Defence Against the Dark Arts teacher at Hogwarts, the wizard school. The students had believed his bestselling books about defeating monsters. When a girl is taken by a monster, Harry and Ron find him packing to run and he admits his books were misleading."
+    context: "Gilderoy Lockhart is a celebrity author who has become the new Defense Against the Dark Arts teacher at Hogwarts, the wizard school. The students had believed his bestselling books about defeating monsters. When a girl is taken by a monster, Harry and Ron find him packing to run and he admits his books were misleading."
     standard_form:
       - "P1: Lockhart is famous and his bestselling books say he defeated many monsters."
       - "P2 (unstated): A famous author with a bestseller is an authority on the subject he writes about."
-      - "C: Lockhart is qualified to teach defence against the dark arts and to fight the monster."
+      - "C: Lockhart is qualified to teach defense against the dark arts and to fight the monster."
       - "O: He says himself the books were misleading; he took credit for other wizards' work and was running away."
     reconstructed: true
     map: "P1 + P2 -> C; O -x P2"
@@ -729,7 +729,7 @@ entries:
     domain: local government
     era: current
     author: course
-    work: Council leader answering residents at a public meeting
+    work: City Council leader answering residents at a public meeting
     year: 2026
     checked: written
     topic: bridge-closures
@@ -739,7 +739,7 @@ entries:
     quality: good
     passage: >-
       I know the closure is a nightmare for the school run. I'm not an engineer and neither are most of us
-      here. But the council's structural engineer, who inspects bridges for a living and has nothing to
+      here. But the city council's structural engineer, who inspects bridges for a living and has nothing to
       gain from a closure, has examined the cracks in the supports twice and says it is not safe for heavy
       traffic. An outside firm we brought in for a second opinion agreed. On that advice, the bridge stays
       shut.
@@ -747,12 +747,12 @@ entries:
     - 'P1: A qualified structural engineer, with no stake in the outcome, judges the bridge unsafe.'
     - 'P2: An independent firm agreed.'
     - 'P3 (unstated): When qualified, disinterested experts agree on a question in their field, we should
-      act on their judgement.'
+      act on their judgment.'
     - 'C: The bridge should stay closed.'
     map: P1 + P3 -> C; P2 + P3 -> C
     why: >-
       Passes the unit's five questions: right field, no interest, examined the thing itself, second opinion
-      agrees, and the claim is a judgement experts can make. A model to set beside the counterfeits.
+      agrees, and the claim is a judgment experts can make. A model to set beside the counterfeits.
     use: worked example
     difficulty: 1
   - id: u07-cw-footballer-crypto-ad
@@ -766,7 +766,7 @@ entries:
     checked: written
     topic: cryptocurrency-investing
     stance: for
-    proposition: Buying the coin advertised by a famous footballer is a good investment.
+    proposition: Buying the coin advertised by a famous soccer player is a good investment.
     contested: false
     quality: flawed
     passage: >-
@@ -774,12 +774,12 @@ entries:
       final? He wouldn't put his name to it if it was a scam. He's earned millions; he obviously knows how
       to handle money.
     standard_form:
-    - 'P1: A famous footballer appears in the advert for the coin.'
+    - 'P1: A famous soccer player appears in the advert for the coin.'
     - 'P2: He would not endorse a scam.'
     - 'P3: He is rich, so he knows about money.'
     - 'C: The coin is a good investment.'
     map: P1 + P2 + P3 -> C
-    why: Expertise at football is not expertise in finance, he was paid to appear (an interested source), and
+    why: Expertise at soccer is not expertise in finance, he was paid to appear (an interested source), and
       earning money is not the same as judging investments. Several of the five questions fail at once.
     use: worked example
     difficulty: 1
@@ -798,10 +798,10 @@ entries:
     contested: true
     quality: good
     passage: >-
-      The leaflet the shop gave my son says a study found that sweet flavours don't attract teenagers. I
+      The leaflet the store gave my son says a study found that sweet flavours don't attract teenagers. I
       looked at the small print: the study was paid for by a company that sells flavoured vapes. That
       doesn't prove it's wrong. But it means I want to see what independent researchers found before I
-      believe it, and in the meantime I'll trust my own eyes: the bright packets in that shop are not aimed
+      believe it, and in the meantime I'll trust my own eyes: the bright packets in that store are not aimed
       at forty-year-olds.
     standard_form:
     - 'P1: The study was funded by a company that profits from flavoured vapes.'
@@ -890,7 +890,7 @@ entries:
     contested: true
     quality: flawed
     passage: >-
-      The minister wants us all to give up gas boilers and petrol cars to hit net zero, and she flew to three
+      The minister wants us all to give up gas boilers and gas cars to hit net zero, and she flew to three
       summits last month. When the people preaching it don't live it, why should anyone else? Scrap the
       target.
     standard_form:
@@ -942,18 +942,18 @@ entries:
     contested: false
     quality: good
     passage: >-
-      Your driver says the parcel was "placed carefully" on my step. My neighbour, Grace, was washing her car
+      Your driver says the parcel was "placed carefully" on my step. My neighbor, Grace, was washing her car
       across the road and saw him throw it over the gate from the van. She has nothing to gain either way;
       she barely knows me. And my doorbell camera shows the box landing on its corner. The lamp inside is in
       pieces. I'd like a refund.
     standard_form:
     - 'P1: The driver says the parcel was placed carefully.'
-    - 'P2: An uninvolved neighbour who saw it says it was thrown.'
+    - 'P2: An uninvolved neighbor who saw it says it was thrown.'
     - 'P3: The camera footage shows it landing on its corner.'
     - 'C: The parcel was thrown, and the damage is the company''s responsibility.'
     map: P2 -> C; P3 -> C; P1 -x C
     why: >-
-      Weighing testimony: the driver has an interest, the neighbour does not, and an independent record
+      Weighing testimony: the driver has an interest, the neighbor does not, and an independent record
       confirms her. Students can rank the three sources and say why.
     use: practice
     difficulty: 1
@@ -963,7 +963,7 @@ entries:
     domain: technology and AI
     era: current
     author: course
-    work: Exchange between two city councillors
+    work: Exchange between two city councilors
     year: 2026
     checked: written
     topic: driverless-taxis
@@ -972,10 +972,10 @@ entries:
     contested: true
     quality: mixed
     passage: >-
-      FIRST COUNCILLOR: The company's safety report says their driverless cars have fewer crashes per mile
+      FIRST COUNCILOR: The company's safety report says their driverless cars have fewer crashes per mile
       than human drivers in the cities where they run. That's good enough for me; let them in.
 
-      SECOND COUNCILLOR: It's their report about their product. I'm not saying it's false. I'm saying we
+      SECOND COUNCILOR: It's their report about their product. I'm not saying it's false. I'm saying we
       should ask for the raw crash records and have our own transport engineers compare like with like:
       city streets with city streets, night with night.
     standard_form:
@@ -986,7 +986,7 @@ entries:
     map: P1 -> C; O -x P1
     why: >-
       Shows the right response to an interested source with real data: not dismissal but independent
-      checking. The second councillor avoids the ad hominem that u07-cw-rent-caps-landlords commits.
+      checking. The second councilor avoids the ad hominem that u07-cw-rent-caps-landlords commits.
     use: worked example
     difficulty: 2
   - id: u07-cw-fasting-experts-disagree
@@ -1024,7 +1024,7 @@ entries:
     domain: transport
     era: current
     author: course
-    work: Opposition councillor's statement
+    work: Opposition councilor's statement
     year: 2026
     checked: written
     topic: bus-franchising
@@ -1044,7 +1044,7 @@ entries:
     map: P1 + P2 -> C
     why: >-
       A relevant conflict of interest used correctly: the conclusion is about how much to rely on his
-      judgement, not that his recommendation is false. Students compare it with the counterfeit in
+      judgment, not that his recommendation is false. Students compare it with the counterfeit in
       u07-cw-rent-caps-landlords.
     use: practice
     difficulty: 2
@@ -1095,7 +1095,7 @@ entries:
     length: long
     words: 205
     passage: >-
-      Last month my brother Kenji had chest pains after football. Between us we consulted three sources in
+      Last month my brother Kenji had chest pains after soccer. Between us we consulted three sources in
       an hour, and they disagreed.
 
       The first was a chatbot on his phone. It was quick and kind, and said it was probably a pulled muscle.
@@ -1107,7 +1107,7 @@ entries:
 
       The third was the out-of-hours nurse on the phone line. She asked questions none of the others asked:
       did the pain spread to his arm, was he short of breath, does heart trouble run in the family. Then she
-      told him to go to A&E to be safe.
+      told him to go to emergency room to be safe.
 
       In the end it was a pulled muscle. But that doesn't mean the chatbot was the better source. The nurse
       was trained in exactly this, had a duty to him, and checked for the dangerous possibilities first. Being

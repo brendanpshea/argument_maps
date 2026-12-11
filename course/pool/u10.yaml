@@ -1,5 +1,5 @@
 # Unit 10 pool: the best explanation (rival explanations; testing by prediction; ad hoc rescue; unfalsifiable).
-# Quotation marks inside quotations are normalised to single quotes. `checked` is the LOWEST level among the quotes in the entry.
+# Quotation marks inside quotations are normalized to single quotes. `checked` is the LOWEST level among the quotes in the entry.
 # Wikiquote pages were fetched into the scratchpad (dl/u10/wq_*.txt); Gutenberg texts likewise (dl/u10/pg*.txt).
 unit: 10
 entries:
@@ -42,7 +42,7 @@ entries:
     paraphrase: false
     checked: page
     checked_against: "https://www.gutenberg.org/cache/epub/2097/pg2097.txt, Chapter VI, paragraph beginning 'You will not apply my precept'; downloaded and grepped (line 1516). Wikiquote's Sherlock Holmes page lists this wording plus looser variants ('excluded', 'all which is impossible') from other stories; this is the Sign of the Four wording."
-    context: "Holmes and Watson are examining a locked room in which a man has been killed. Holmes has ruled out the door, window and chimney and concludes the killer must have come some other way, however unlikely. The maxim is much quoted, and also criticised: it only works if you have listed every possibility, and what you call 'impossible' may just be what you have not thought of."
+    context: "Holmes and Watson are examining a locked room in which a man has been killed. Holmes has ruled out the door, window and chimney and concludes the killer must have come some other way, however unlikely. The maxim is much quoted, and also criticized: it only works if you have listed every possibility, and what you call 'impossible' may just be what you have not thought of."
     standard_form:
       - "P1: The killer entered the room by the door, the window, the chimney, or some other way."
       - "P2: He did not come through the door, the window or the chimney, and could not have been hidden in the room."
@@ -89,7 +89,7 @@ entries:
     paraphrase: false
     checked: page
     checked_against: "https://en.wikiquote.org/w/index.php?title=12_Angry_Men_%281957_film%29&action=raw (via Wikiquote; fetched; juror #8 speech about 'I think this is what happened'); the asterisks around 'assumed' (emphasis) are dropped."
-    context: "Twelve jurors are deciding whether a teenager killed his father. An elderly neighbour swore he saw the boy running down the stairs just after the murder. Juror 8, the only one so far voting 'not guilty', offers a different story that fits the same facts: the old man did not see the boy at all."
+    context: "Twelve jurors are deciding whether a teenager killed his father. An elderly neighbor swore he saw the boy running down the stairs just after the murder. Juror 8, the only one so far voting 'not guilty', offers a different story that fits the same facts: the old man did not see the boy at all."
     standard_form:
       - "P1: The old man says he saw the boy leave, which fits the boy being the killer."
       - "P2: The old man had heard the fight earlier and then heard noises from across the street, so he was already expecting the boy."
@@ -114,7 +114,7 @@ entries:
     paraphrase: false
     checked: text
     checked_against: "cahn.txt lines 3041-3044 (page breaks and publisher notices fall elsewhere in the passage)"
-    context: "In 1840s Vienna, far more women died of childbed fever in one maternity ward than in the neighbouring one. Semmelweis, a young doctor, went through the proposed explanations one by one. One said that the sight of a priest ringing a bell on his way to a dying patient frightened the women and made them ill."
+    context: "In 1840s Vienna, far more women died of childbed fever in one maternity ward than in the neighboring one. Semmelweis, a young doctor, went through the proposed explanations one by one. One said that the sight of a priest ringing a bell on his way to a dying patient frightened the women and made them ill."
     standard_form:
       - "P1: If the priest's frightening visit caused the fever deaths, then stopping the bell and the visible route should lower the deaths."
       - "P2: The priest came by the quiet route, and the deaths in the First Division did not decrease."
@@ -234,7 +234,7 @@ entries:
     paraphrase: true
     checked: page
     checked_against: "https://en.wikipedia.org/wiki/Eddington_experiment (fetched; facts only, no quotation): the Newtonian value, which Einstein's 1911 paper also gave, was 0.83 arcseconds at the sun's edge; Einstein's 1915 general-relativity value was 1.75. (An earlier version of this entry said 0.87, a figure from the 1920 paper that was not checked; 0.83 is the figure on the article.) The article also says the main Sobral telescope's blurred plates, whose values were closer to the Newtonian figure, were discarded; that doubts about biased analysis arose in the 1970s; and that Kennefick defends the result because the clearer Sobral plates came out slightly above Einstein's prediction. The 1920 paper itself was not opened."
-    context: "Two theories of gravity predicted different amounts of bending of starlight passing near the sun, and a solar eclipse is the only time the stars near the sun can be photographed. Teams led by Eddington in 1919 measured the bending; the results favoured Einstein. A later debate asks whether the analysis was biased towards Einstein."
+    context: "Two theories of gravity predicted different amounts of bending of starlight passing near the sun, and a solar eclipse is the only time the stars near the sun can be photographed. Teams led by Eddington in 1919 measured the bending; the results favored Einstein. A later debate asks whether the analysis was biased toward Einstein."
     standard_form:
       - "P1: If Newton's theory of gravity is the right one, starlight passing the sun is bent by about 0.83 arcseconds (the figure on Wikipedia; the 1920 paper may use a slightly different one)."
       - "P2: If Einstein's theory is right, it is bent by about 1.75 arcseconds."
@@ -332,7 +332,7 @@ entries:
     standard_form:
       - "P1: The measurement says neutrinos arrived slightly earlier than light could have."
       - "P2 (unstated): Many experiments over a century agree that nothing goes faster than light."
-      - "P3: A loose fibre-optic cable in the timing system shifted the timing by 73 nanoseconds, the same order as the apparent early arrival (about 60)."
+      - "P3: A loose fiber-optic cable in the timing system shifted the timing by 73 nanoseconds, the same order as the apparent early arrival (about 60)."
       - "C: An instrument error is a better explanation than new physics, until a repeat measurement shows otherwise."
     reconstructed: true
     map: "P1 + P2 -> RIVAL(new physics less likely); P3 -> RIVAL(error); RIVAL(error) -> C"
@@ -403,7 +403,7 @@ entries:
     standard_form:
       - "P1: Everything we remember, and every record we have, would look exactly the same if the world began five minutes ago."
       - "P2: A hypothesis that predicts the same things as its rival cannot be tested against that rival."
-      - "C: The five-minute hypothesis cannot be refuted by any observation, so evidence cannot favour the ordinary view over it; a reason to prefer the ordinary view must come from elsewhere (for example, simplicity)."
+      - "C: The five-minute hypothesis cannot be refuted by any observation, so evidence cannot favor the ordinary view over it; a reason to prefer the ordinary view must come from elsewhere (for example, simplicity)."
     reconstructed: true
     map: "P1 + P2 -> C"
     why: "A rival that fits all evidence by construction. Students must work out why we still reject it (it explains nothing extra, and adds a created-in-place history); good for the lesson that fitting the facts is not enough."
@@ -448,12 +448,12 @@ entries:
     checked_against: "https://en.wikiquote.org/w/index.php?title=Karl_Popper&action=raw (via Wikiquote; fetched; entry following the 'Adler' paragraph, lines 228-230 of the downloaded page; the page attributes it to 'Conjectures and Refutations')"
     context: "Popper, a philosopher of science, describes how in 1919 he looked at the psychological theories of Freud and Adler and compared them with Einstein's theory, which could have been refuted by the eclipse results. His point: a theory that explains every possible case, including opposite ones, has no way of failing."
     standard_form:
-      - "P1: Freudian and Adlerian theory can interpret any human behaviour, even opposite behaviours (pushing a child into water, or saving the child)."
+      - "P1: Freudian and Adlerian theory can interpret any human behavior, even opposite behaviors (pushing a child into water, or saving the child)."
       - "P2: A theory that can account for every possible observation forbids nothing."
       - "C: Their constant confirmation is a weakness, not a strength; they cannot be tested."
     reconstructed: true
     map: "P1 + P2 -> C"
-    why: "The key idea behind testing by prediction: a good explanation must risk being wrong. Contested (many psychologists think Popper's judgement of Freud is unfair); say so in class. Counterfeit-adjacent: the apparent strength is the flaw."
+    why: "The key idea behind testing by prediction: a good explanation must risk being wrong. Contested (many psychologists think Popper's judgment of Freud is unfair); say so in class. Counterfeit-adjacent: the apparent strength is the flaw."
     use: counterfeit
     difficulty: 2
 
@@ -476,7 +476,7 @@ entries:
       - "C: No observation can decide between a recent creation 'with history' and a true long history; therefore the rival cannot be refuted by evidence (but also adds nothing)."
     reconstructed: true
     map: "P1 + P2 -> C"
-    why: "A rescue so complete that nothing could count against it. Gosse's book was criticised by scientists and by other believers alike. A mirror of Russell's five-minute world, nearly a century earlier."
+    why: "A rescue so complete that nothing could count against it. Gosse's book was criticized by scientists and by other believers alike. A mirror of Russell's five-minute world, nearly a century earlier."
     use: counterfeit
     difficulty: 2
 
@@ -493,7 +493,7 @@ entries:
     paraphrase: false
     checked: text
     checked_against: "salmon.txt lines 12921-12924 (the cut skips the parenthetical '(See Galileo's own argument…)'); the definition of ad hoc reasoning is lines 12917-12920."
-    context: "When a prediction fails, a scientist can either drop the hypothesis or blame an extra assumption (the instrument, the sample). Salmon says blaming an extra assumption only to save a favourite idea is ad hoc, but the line is not always clear. Galileo's opponents refused to trust his telescope."
+    context: "When a prediction fails, a scientist can either drop the hypothesis or blame an extra assumption (the instrument, the sample). Salmon says blaming an extra assumption only to save a favorite idea is ad hoc, but the line is not always clear. Galileo's opponents refused to trust his telescope."
     standard_form:
       - "P1: If H and the auxiliary assumptions A1...An are true, then prediction P follows."
       - "P2: P is false."
@@ -563,14 +563,14 @@ entries:
     paraphrase: true
     checked: summary
     checked_against: "Web search results only (The Debrief, Metabunk, San Diego Union-Tribune, Cybernews): West says the 'Go Fast' video's apparent speed is parallax from the jet's own motion, the 'Tic Tac' shape comes from glare on the camera lens, and the 2004 Nimitz object may have been a weather balloon whose range was overestimated; others (e.g. retired admiral Tim Gallaudet, pilot reports) dispute parts of this. No page opened; wording not confirmed. The Wikipedia article https://en.wikipedia.org/wiki/Pentagon_UFO_videos (fetched) confirms the setting (videos published by the New York Times and Washington Post 2017-18; Navy confirmed them as genuine) and lists parallax, instrument artefacts, drones and misidentification among the proposed ordinary explanations, but does not attribute the specific claims to West, so that attribution stays unconfirmed."
-    context: "Between 2017 and 2020 the US Navy confirmed as real a set of infrared videos showing unidentified objects. Rival explanations: a secret aircraft, foreign technology, something extraordinary, or ordinary things (balloons, glare, motion of the camera) that look odd on video. The sceptic West offers ordinary explanations; some witnesses disagree."
+    context: "Between 2017 and 2020 the US Navy confirmed as real a set of infrared videos showing unidentified objects. Rival explanations: a secret aircraft, foreign technology, something extraordinary, or ordinary things (balloons, glare, motion of the camera) that look odd on video. The skeptic West offers ordinary explanations; some witnesses disagree."
     standard_form:
       - "P1: The videos show an object that appears to move very fast and has an odd shape."
       - "P2: The apparent speed can be produced by the camera's own motion (parallax) and the odd shape by glare."
       - "C: Ordinary explanations account for what is on the video, so the extraordinary explanation is not needed unless other evidence supports it."
     reconstructed: true
     map: "P1 + P2 -> C"
-    why: "A current, two-sided case: each rival predicts different things about the full data (radar, range, other witnesses). Use for the rival-explanations map; check that the sceptic's claims are described as claims, not facts."
+    why: "A current, two-sided case: each rival predicts different things about the full data (radar, range, other witnesses). Use for the rival-explanations map; check that the skeptic's claims are described as claims, not facts."
     use: activity
     difficulty: 2
 
@@ -664,7 +664,7 @@ entries:
       - "C: The report names five kinds of explanation but endorses none, and calls for more and better data."
     reconstructed: true
     map: "P1 + P2 + P3 -> C"
-    why: "An official example of withholding judgement between rivals when the evidence does not discriminate: listing the rivals is progress, picking one would not be. Good contrast with the Navy videos entry, where a sceptic does pick. Wording of the report is not confirmed; show students the PDF before use."
+    why: "An official example of withholding judgment between rivals when the evidence does not discriminate: listing the rivals is progress, picking one would not be. Good contrast with the Navy videos entry, where a skeptic does pick. Wording of the report is not confirmed; show students the PDF before use."
     use: activity
     difficulty: 2
 
@@ -766,7 +766,7 @@ entries:
       - "C: Neither rival has yet been shown to be the better explanation until the evidence separates them."
     reconstructed: true
     map: "P1 -> E1; P2 -> E2; P3 -> C"
-    why: "Two investigators with different standards of what is plausible look at the same facts: the sceptic prefers explanations that use only causes we already know, the believer prefers the one that explains the oddest facts. Both are partly right; students can decide which facts each rival has to leave unexplained. Not a verdict on the paranormal."
+    why: "Two investigators with different standards of what is plausible look at the same facts: the skeptic prefers explanations that use only causes we already know, the believer prefers the one that explains the oddest facts. Both are partly right; students can decide which facts each rival has to leave unexplained. Not a verdict on the paranormal."
     use: activity
     difficulty: 2
 
@@ -791,7 +791,7 @@ entries:
       - "Lisa's reply: by that reasoning a rock would also keep tigers away, since there are no tigers around either."
     reconstructed: true
     map: "P1 + P2 -> C"
-    why: "Homer treats a fact that fits his explanation as if it were evidence for it, without asking how likely it is that bears would be absent anyway (a single bear that was tranquilised). A clear counterfeit for the lesson that evidence must favour one rival over another; Lisa's rock supplies the test."
+    why: "Homer treats a fact that fits his explanation as if it were evidence for it, without asking how likely it is that bears would be absent anyway (a single bear that was tranquilized). A clear counterfeit for the lesson that evidence must favor one rival over another; Lisa's rock supplies the test."
     use: counterfeit
     difficulty: 1
 
@@ -894,15 +894,15 @@ entries:
     quality: good
     passage: >-
       You keep blaming the roadworks on the high street for the number 9 being late. But the roadworks stop
-      at the weekend and the bus is just as late on Saturdays. And the number 12 goes through the same
-      roadworks and is on time. Something else is going on, and I'd guess it's the new timetable, which cut
+      on the weekend and the bus is just as late on Saturdays. And the number 12 goes through the same
+      roadworks and is on time. Something else is going on, and I'd guess it's the new schedule, which cut
       five minutes from the route.
     standard_form:
     - 'Hypothesis: The roadworks make the 9 late.'
     - 'Prediction 1: It would be on time when there are no roadworks. Observed: late on Saturdays too.'
     - 'Prediction 2: Other buses through the roadworks would also be late. Observed: the 12 is on time.'
-    - 'C: The roadworks are not the explanation; the shortened timetable is a better candidate.'
-    map: (late on Saturdays) -x H; (12 on time) -x H; Timetable => E
+    - 'C: The roadworks are not the explanation; the shortened schedule is a better candidate.'
+    map: (late on Saturdays) -x H; (12 on time) -x H; Schedule => E
     why: Two failed predictions knock out the official explanation; the commuter then offers a rival that
       would explain both facts, which is the whole unit in miniature.
     use: practice
@@ -932,7 +932,7 @@ entries:
     - 'Rescue 2: No improvement shows extra toxins needing a longer plan.'
     map: (felt worse) -x H; Rescue 1 -x (felt worse -x H); Rescue 2 -x (no improvement -x H)
     why: Every possible result is turned into support, so the claim can never fail a test; a textbook ad hoc
-      rescue, in a voice students will recognise.
+      rescue, in a voice students will recognize.
     use: worked example
     difficulty: 1
   - id: u10-cw-exam-board-bias
@@ -957,7 +957,7 @@ entries:
     - 'Bad results count as evidence for it; good results are explained away; denials are expected.'
     map: H => (bad results); H + (brilliance) => (good results); H => (denial)
     why: No possible result could count against the hypothesis, which is the sign of an unfalsifiable
-      explanation. Ask students what evidence would test it (anonymised re-marking).
+      explanation. Ask students what evidence would test it (anonymized re-marking).
     use: practice
     difficulty: 2
   - id: u10-cw-burst-pipe
@@ -975,12 +975,12 @@ entries:
     quality: mixed
     passage: >-
       The plumber says the pipe in the loft split because the water in it froze. That happened in the week you
-      were away at Christmas, when we had the hard frost. The neighbours, whose heating was on, had no problem.
+      were away at Christmas, when we had the hard frost. The neighbors, whose heating was on, had no problem.
       The obvious explanation is that the heating was switched off while you were away, so I'll be taking the
       repair from your deposit.
     standard_form:
     - 'E: The loft pipe froze and split while the tenant was away during a hard frost.'
-    - 'P1: Neighbours with heating on had no burst pipes.'
+    - 'P1: Neighbors with heating on had no burst pipes.'
     - 'H1: The tenant switched the heating off.'
     - 'C: H1 is the best explanation (so the tenant should pay).'
     map: H1 => E; P1 -> H1
@@ -996,7 +996,7 @@ entries:
     domain: policing
     era: current
     author: course
-    work: Exchange at a neighbourhood police meeting
+    work: Exchange at a neighborhood police meeting
     year: 2026
     checked: written
     topic: neighbourhood-policing
@@ -1066,13 +1066,13 @@ entries:
       You've been exhausted for two months. That could be several things. Low iron would fit, since you've said
       your periods are heavy; if so, the blood test will show it and you'll pick up within weeks of taking
       tablets. An underactive thyroid would fit too, and the same blood test checks for that. Or it could be
-      the night shifts; if so, you should feel better on your two weeks of holiday. Let's do the blood test now
-      and see how you feel after the holiday before we go further.
+      the night shifts; if so, you should feel better on your two weeks of vacation. Let's do the blood test now
+      and see how you feel after the vacation before we go further.
     standard_form:
     - 'E: The patient has been exhausted for two months.'
     - 'H1: Low iron. Predicts a low iron result and quick improvement with tablets.'
     - 'H2: Underactive thyroid. Predicts an abnormal thyroid result.'
-    - 'H3: Night shifts. Predicts improvement on holiday.'
+    - 'H3: Night shifts. Predicts improvement on vacation.'
     - 'C: Test the predictions before deciding.'
     map: H1 => E; H2 => E; H3 => E
     why: Diagnostic reasoning laid out as rivals with predictions; the rivals are not exclusive (two could
@@ -1096,19 +1096,19 @@ entries:
       Good news, maybe. The test cells with the new coating are lasting far longer than the plain ones, much
       more than we predicted. Before we get excited, I can think of three other explanations. The coated cells
       were all on the bottom shelf of the test rig, which runs cooler, and cooler cells last longer anyway.
-      The coated batch came from a newer delivery of raw material. Or I've made a labelling slip. If the
+      The coated batch came from a newer delivery of raw material. Or I've made a labeling slip. If the
       coating is really doing it, coated cells should still win when we swap the shelves round and use the
       same delivery for both. I'll set that up this week.
     standard_form:
     - 'E: The coated cells are lasting much longer than the plain ones.'
-    - 'H1: The coating works. H2: The coated cells ran cooler. H3: A different batch of material. H4: A labelling
+    - 'H1: The coating works. H2: The coated cells ran cooler. H3: A different batch of material. H4: A labeling
       error.'
     - 'Test: Swap shelf positions and use one batch for both groups; only H1 predicts the coated cells still win.'
     - 'C: Run the test before claiming the coating works.'
     map: H1 => E; H2 => E; H3 => E; H4 => E
     why: >-
       Research practice as everyday rival-testing: a welcome result is treated with the most suspicion, and the
-      test is designed so that only the favoured explanation predicts the outcome. Links with units 9
+      test is designed so that only the favored explanation predicts the outcome. Links with units 9
       (confounders) and 4 (a single result is not a guarantee).
     use: practice
     difficulty: 3
@@ -1123,13 +1123,13 @@ entries:
     checked: written
     topic: fifteen-minute-cities
     stance: against
-    proposition: The city should plan neighbourhoods so that shops, schools and services are within a short walk.
+    proposition: The city should plan neighborhoods so that stores, schools and services are within a short walk.
     contested: true
     quality: flawed
     passage: >-
-      They say "15-minute neighbourhoods" are just about putting shops near homes. That's the cover story.
-      The real plan is to fence us into zones and fine us for leaving. The fact that nobody in the council
-      will admit it shows how well organised they are. When the fences come, remember who told you.
+      They say "15-minute neighborhoods" are just about putting stores near homes. That's the cover story.
+      The real plan is to fence us into zones and fine us for leaving. The fact that nobody in the city council
+      will admit it shows how well organized they are. When the fences come, remember who told you.
     standard_form:
     - 'Hypothesis: The plan is a secret scheme to confine residents.'
     - 'Evidence offered: Officials deny it.'
@@ -1146,7 +1146,7 @@ entries:
     domain: family life
     era: current
     author: course
-    work: Secretary's report to a youth football club committee
+    work: Secretary's report to a youth soccer club committee
     year: 2026
     checked: written
     topic: volunteer-club-finances
@@ -1154,15 +1154,15 @@ entries:
     contested: false
     quality: good
     passage: >-
-      The cash box is short by about £200 compared with the takings sheet. Before anyone points fingers: I've
+      The cash box is short by about $200 compared with the takings sheet. Before anyone points fingers: I've
       checked whether money went to the bank twice; it didn't. Two people counted the tea-bar cash, so a single
       counting slip is unlikely. But the minibus fuel was paid in cash on the 14th, and the receipt was never
-      entered. It was for £198. I think we've found it.
+      entered. It was for $198. I think we've found it.
     standard_form:
-    - 'E: The cash box is about £200 short.'
+    - 'E: The cash box is about $200 short.'
     - 'H1 (double banking) ruled out by bank records.'
     - 'H2 (counting error) made unlikely by double counting.'
-    - 'H3 (an unrecorded payment) fits: a £198 fuel payment with an unentered receipt.'
+    - 'H3 (an unrecorded payment) fits: a $198 fuel payment with an unentered receipt.'
     - 'C: The unrecorded fuel payment explains the shortfall.'
     map: (bank records) -x H1; (double count) -x H2; H3 => E
     why: A satisfying everyday elimination that ends with a rival that predicts the exact amount; the opening
@@ -1193,7 +1193,7 @@ entries:
     - 'H1 predicts he cannot explain it and has no drafts; H2 predicts he can, and his class work improves.'
     - 'C: Test the predictions before deciding.'
     map: H1 => E; H2 => E
-    why: Rival explanations with fair, cheap tests; a teacher modelling restraint. Links with u03-cw-ai-detector,
+    why: Rival explanations with fair, cheap tests; a teacher modeling restraint. Links with u03-cw-ai-detector,
       where the detector's flag is a different kind of evidence.
     use: practice
     difficulty: 1
@@ -1271,7 +1271,7 @@ entries:
     domain: law and courts
     era: current
     author: course
-    work: Defence barrister's letter to a legal newspaper
+    work: Defense barrister's letter to a legal newspaper
     year: 2026
     checked: written
     topic: jury-trials
@@ -1287,7 +1287,7 @@ entries:
       rooms and lawyers are missing. Fix those first.
     standard_form:
     - 'E: There is a long backlog of criminal trials.'
-    - 'H1: Jury trials take too long. H2: Too few judges, courtrooms and defence lawyers.'
+    - 'H1: Jury trials take too long. H2: Too few judges, courtrooms and defense lawyers.'
     - 'P1: H1 predicts delays where juries are slow; H2 predicts delays where staff and rooms are missing.'
     - 'P2: Delays are observed where judges, rooms and lawyers are missing.'
     - 'C: H2 is the better explanation, so scrapping juries is the wrong fix.'

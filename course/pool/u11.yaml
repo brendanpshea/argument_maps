@@ -1,4 +1,4 @@
-# Unit 11 pool: chance and choice. Quotation marks inside quotations normalised to single quotes.
+# Unit 11 pool: chance and choice. Quotation marks inside quotations normalized to single quotes.
 # `checked` is the LOWEST level among the quotes in the entry. Figures marked (arithmetic) were worked out here, not quoted.
 unit: 11
 entries:
@@ -17,7 +17,7 @@ entries:
     checked: page
     checked_against: "https://www.gutenberg.org/cache/epub/18269/pg18269.txt, lines 3775-3779 (paragraph beginning 'Yes; you must wager. It is not optional.'); Cahn gives a different translation of the same passage at cahn.txt line 13208"
     context: >
-      Pascal, a French mathematician who helped found probability theory, imagines a sceptic who says reason cannot settle whether God exists. He argues that you must still bet one way or the other, and that the bet should be decided by what you stand to gain or lose rather than by proof.
+      Pascal, a French mathematician who helped found probability theory, imagines a skeptic who says reason cannot settle whether God exists. He argues that you must still bet one way or the other, and that the bet should be decided by what you stand to gain or lose rather than by proof.
     standard_form:
       - "P1: Reason cannot settle whether God exists, so it is like a coin toss."
       - "P2 (unstated): You must bet on one side, since refusing to choose is itself a way of living."
@@ -122,7 +122,7 @@ entries:
     context: >
       Smith, the Scottish economist, is explaining why people over-value their chance of winning. He points out that whoever runs a lottery must pay out less in prizes than they take in from tickets.
     standard_form:
-      - "P1: The organiser of a lottery has to make a profit."
+      - "P1: The organizer of a lottery has to make a profit."
       - "P2: So the total of all prizes is less than the total paid for all tickets."
       - "P3: Anyone who bought every ticket would therefore lose money."
       - "C: A typical ticket is worth less than its price."
@@ -152,7 +152,7 @@ entries:
       - "C: People tend to under-value the chance of loss and so under-insure."
     reconstructed: true
     map: "P1 + P2 -> C"
-    why: "Shows both halves of Lecture B at once: insurance is a bet whose price reflects frequencies, and people judge it by how likely the loss feels rather than how big. Contested: Smith's claim about under-insurance is a generalisation about human nature."
+    why: "Shows both halves of Lecture B at once: insurance is a bet whose price reflects frequencies, and people judge it by how likely the loss feels rather than how big. Contested: Smith's claim about under-insurance is a generalization about human nature."
     use: exercise
     difficulty: 2
 
@@ -328,7 +328,7 @@ entries:
     checked: summary
     checked_against: "https://en.wikipedia.org/wiki/Sally_Clark (section on the statistical evidence): says the RSS statement of October 2001 noted 'no statistical basis' for the '1 in 73 million' figure, and gives 1 in 8,543 for a single cot death. The RSS statement (rss.org.uk) and the judgment (bailii.org) cannot be reached from this environment, so the quotation stays at summary. The BMJ news article https://pmc.ncbi.nlm.nih.gov/articles/PMC1120949/ (Trevor Jackson, BMJ 2001;323:347) was opened and confirms that Meadow told the jury the chance was 'one in 73 million', that Meadow later said the figure came from a government report, and that a BMJ editorial put the odds for a second cot death in the same family at far less than that (1 in 8500). An earlier note about a quotation from the appeal judges ('tantamount to...') was not found on any opened page and has been dropped."
     context: >
-      Sally Clark, an English solicitor, was convicted in 1999 of murdering her two baby sons, who died suddenly a year or more apart. A paediatrician told the jury that the chance of two such cot deaths in a family like hers was 1 in 73 million. Statisticians said that number was wrongly calculated and wrongly used, and she was freed on a second appeal in 2003.
+      Sally Clark, an English solicitor, was convicted in 1999 of murdering her two baby sons, who died suddenly a year or more apart. A pediatrician told the jury that the chance of two such cot deaths in a family like hers was 1 in 73 million. Statisticians said that number was wrongly calculated and wrongly used, and she was freed on a second appeal in 2003.
     standard_form:
       - "P1: One cot death in a family like hers has chance about 1 in 8,543."
       - "P2 (unstated, false): A second cot death is independent of the first, so the chances can be multiplied: 8,543 x 8,543 is about 73 million."
@@ -413,7 +413,7 @@ entries:
     checked: summary
     checked_against: "Web search results: Schneier assumes 1 in 100 false positives (99% accuracy) and 1 in 1,000 false negatives, and argues that even at 99.9999% accuracy such a system still chases about 2,750 false alarms per day; he names this the 'base rate fallacy'. Exact wording not opened."
     context: >
-      Schneier, a security expert, argues that a computer system hunting for terrorists among millions of ordinary travellers would flag almost only innocent people, because real terrorists are so rare. He compares it with credit-card fraud, which is common enough for the same method to work.
+      Schneier, a security expert, argues that a computer system hunting for terrorists among millions of ordinary travelers would flag almost only innocent people, because real terrorists are so rare. He compares it with credit-card fraud, which is common enough for the same method to work.
     standard_form:
       - "P1: Real plots are extremely rare among the millions of people screened."
       - "P2: Any test, even a very accurate one, wrongly flags some innocent people."
@@ -421,7 +421,7 @@ entries:
       - "C: A flag from such a system should not be taken as a sign of a plot."
     reconstructed: true
     map: "P1 + P2 -> P3; P3 -> C"
-    why: "The same arithmetic as the mammogram, applied to a policy question. Make it whole numbers: 10,000,000 travellers, 10 plotters, 1% false alarms = about 100,000 innocent flags for each 10 real ones."
+    why: "The same arithmetic as the mammogram, applied to a policy question. Make it whole numbers: 10,000,000 travelers, 10 plotters, 1% false alarms = about 100,000 innocent flags for each 10 real ones."
     figures:
       - "1 in 100 false-positive rate; 1 in 1,000 false-negative rate; about 2,750 false alarms a day even at 99.9999% accuracy (Schneier, per search results)."
     use: lecture example
@@ -476,10 +476,10 @@ entries:
       - "C: Bet on red."
     reconstructed: true
     map: "P1 + P2 -> C"
-    why: "The gambler's fallacy named after a place. Students should be told the loss figures are legend: a good chance to practise asking 'who says so?'."
+    why: "The gambler's fallacy named after a place. Students should be told the loss figures are legend: a good chance to practice asking 'who says so?'."
     figures:
-      - "26 blacks in a row, 18 August 1913 (Wikipedia 'Gambler's fallacy', citing BBC Future 2015)."
-      - "1 in 68.4 million for 26 of one colour in a row on a single-zero wheel (Wikipedia, 2 x (18/37)^26); about 1 in 137 million for black alone (arithmetic). Earlier retold figures of 1 in 66.6 million / 67 million are not reliable."
+      - "26 blacks in a row, August 18, 1913 (Wikipedia 'Gambler's fallacy', citing BBC Future 2015)."
+      - "1 in 68.4 million for 26 of one color in a row on a single-zero wheel (Wikipedia, 2 x (18/37)^26); about 1 in 137 million for black alone (arithmetic). Earlier retold figures of 1 in 66.6 million / 67 million are not reliable."
       - "The wheel has no memory: each spin has the same chance of black, 18 in 37 on a European wheel (our statement of the standard layout)."
     use: story
     difficulty: 1
@@ -681,12 +681,12 @@ entries:
     checked: page
     checked_against: "https://en.wikipedia.org/wiki/Rain_Man, plot summary: Charlie and Raymond return to Caesars Palace and 'devise a plan to win the needed money by playing blackjack and counting cards with Raymond's abilities'; Charlie wins $86,000. The explanation of why counting works (the remaining cards change the odds) is our own gloss on the plot, not the film's dialogue."
     context: >
-      Charlie, a salesman in debt, travels with his older brother Raymond, who has autism and can do huge calculations in his head. In a Las Vegas casino Charlie has Raymond keep track of the cards in blackjack so that he can bet more when the cards left in the deck favour the player.
+      Charlie, a salesman in debt, travels with his older brother Raymond, who has autism and can do huge calculations in his head. In a Las Vegas casino Charlie has Raymond keep track of the cards in blackjack so that he can bet more when the cards left in the deck favor the player.
     standard_form:
       - "P1: In blackjack, cards that have been dealt are not put back before the next hand, so the cards left change from hand to hand."
       - "P2: When a deck has had many low cards dealt, more high cards remain, which helps the player."
       - "P3: Raymond can keep an exact count of what has been dealt."
-      - "C: By betting big only when the count favours him, Charlie can expect to win over many hands."
+      - "C: By betting big only when the count favors him, Charlie can expect to win over many hands."
     reconstructed: true
     map: "P1 + P2 + P3 -> C"
     why: "A good argument that marks the limit of the gambler's fallacy: roulette has no memory, but a deck of cards does, so past results DO change the next chance. Students can sort 'independent' from 'dependent' draws using a deck drawn as 52 cards. Good argument; the plan is a bet on a small edge repeated many times, not a certainty."
@@ -707,7 +707,7 @@ entries:
     checked: memory
     checked_against: "https://en.wikipedia.org/wiki/21_(2008_film), plot summary: at MIT 'Professor Micky Rosa challenges Ben with the Monty Hall problem, which he solves'. That Ben's answer is to switch, with the reasoning below, is from memory of the scene and matches the standard solution (see the Monty Hall entry); the film's exact wording was not checked."
     context: >
-      A maths professor, Micky Rosa, tests a student, Ben, with the Monty Hall puzzle: you pick one of three doors, the host opens another that hides a goat, and you may switch. Ben answers it correctly, which wins him a place on a team that counts cards at blackjack.
+      A math professor, Micky Rosa, tests a student, Ben, with the Monty Hall puzzle: you pick one of three doors, the host opens another that hides a goat, and you may switch. Ben answers it correctly, which wins him a place on a team that counts cards at blackjack.
     standard_form:
       - "P1: My first pick is right with chance 1 in 3, so the car is behind one of the other two doors with chance 2 in 3."
       - "P2: The host knows where the car is and always opens a goat door among the two I did not pick."
@@ -789,7 +789,7 @@ entries:
     - Illustrative only, invented for the exercise; the passage says "suppose".
     passage: >-
       Suppose the camera is very good: it flags a wanted person correctly 99 times in 100, and wrongly flags an
-      innocent person only once in every 1,000 faces. Now point it at a crowd of 50,000 football fans with, say,
+      innocent person only once in every 1,000 faces. Now point it at a crowd of 50,000 soccer fans with, say,
       five wanted people among them. It will probably catch all five. It will also flag about fifty innocent
       fans. So when the alarm goes off, it's ten times more likely to be pointing at an innocent person than a
       wanted one. That's who gets stopped.
@@ -846,10 +846,10 @@ entries:
     figures:
     - Illustrative only; the sister says "say".
     passage: >-
-      Don't buy the warranty. Think about it from the shop's side: they only sell it because, on average, they
-      pay out less than they take in. Say it's £90 and a repair costs £150; for it to be worth it to you, the
-      machine would need more than a 3 in 5 chance of breaking in those years, and if that were true, the shop
-      wouldn't sell it at that price. Put the £90 aside instead. If it breaks, you can afford the repair.
+      Don't buy the warranty. Think about it from the store's side: they only sell it because, on average, they
+      pay out less than they take in. Say it's $90 and a repair costs $150; for it to be worth it to you, the
+      machine would need more than a 3 in 5 chance of breaking in those years, and if that were true, the store
+      wouldn't sell it at that price. Put the $90 aside instead. If it breaks, you can afford the repair.
     standard_form:
     - 'P1: The seller profits from warranties on average, so the expected payout is below the price.'
     - 'P2: You can afford a repair if one is needed.'
@@ -878,7 +878,7 @@ entries:
     passage: >-
       I've seen the headline: "Common medicine doubles risk of rare side effect." Doubles sounds terrifying. But
       suppose the side effect normally happens to 1 person in 10,000. Doubling it means 2 in 10,000. Picture a
-      football stadium: instead of one person in a section of 10,000 seats, it's two. Meanwhile the medicine
+      soccer stadium: instead of one person in a section of 10,000 seats, it's two. Meanwhile the medicine
       is treating your blood pressure, which is a much bigger risk. Stopping it would be the dangerous choice.
     standard_form:
     - 'P1: "Doubles" can mean a change from a tiny risk to a slightly less tiny one (say 1 to 2 in 10,000).'
@@ -998,14 +998,14 @@ entries:
     contested: false
     quality: flawed
     passage: >-
-      Twenty quid for a chance at a house worth half a million? That's the best deal going. Even if the odds
+      Twenty bucks for a chance at a house worth half a million? That's the best deal going. Even if the odds
       aren't great, the prize is so big it has to be worth it. I've bought ten.
     standard_form:
-    - 'P1: A ticket costs £20 and the prize is worth £500,000.'
+    - 'P1: A ticket costs $20 and the prize is worth $500,000.'
     - 'P2 (unstated): A big enough prize makes any ticket worth buying.'
     - 'C: Buying tickets is a good deal.'
     map: P1 + P2 -> C
-    why: The buyer weighs the prize but not the number of tickets sold; if the organiser sells far more than
+    why: The buyer weighs the prize but not the number of tickets sold; if the organizer sells far more than
       25,000 tickets, the expected value is below the price. Pair with u11-cw-extended-warranty (the seller
       always expects to profit).
     use: practice
@@ -1048,7 +1048,7 @@ entries:
     domain: transport
     era: current
     author: course
-    work: Traveller thinking aloud on a booking site's forum
+    work: Traveler thinking aloud on a booking site's forum
     year: 2026
     checked: written
     topic: flight-connections
@@ -1057,14 +1057,14 @@ entries:
     contested: false
     quality: good
     passage: >-
-      The cheap ticket saves me £80, but it only gives me 45 minutes to change planes. Most days that's
+      The cheap ticket saves me $80, but it only gives me 45 minutes to change planes. Most days that's
       probably fine. But I'm going to my brother's wedding, and the next flight is the following morning,
       which means missing it. If this were a weekend away I'd take the gamble. For this trip, a missed
-      connection costs far more than £80, so I'm paying for the longer stopover.
+      connection costs far more than $80, so I'm paying for the longer stopover.
     standard_form:
     - 'P1: The cheap ticket probably works out, but carries a real chance of a missed connection.'
     - 'P2: For this trip, missing the connection means missing the wedding.'
-    - 'P3: The saving is only £80.'
+    - 'P3: The saving is only $80.'
     - 'C: Book the longer stopover for this trip.'
     map: P1 + P2 + P3 -> C
     why: The same odds lead to different choices for different stakes, which the speaker says outright ("If
@@ -1115,7 +1115,7 @@ entries:
     contested: false
     quality: mixed
     passage: >-
-      People laugh at asteroid defence as something from a film. But big impacts do happen; there are craters
+      People laugh at asteroid defense as something from a film. But big impacts do happen; there are craters
       to prove it. The chance in any one lifetime is small, and the cost of tracking and testing deflection is
       tiny next to a single big impact on a city. We insure houses against much likelier but much smaller
       disasters. It would be strange not to insure the planet.
@@ -1123,7 +1123,7 @@ entries:
     - 'P1: Large impacts happen, though rarely.'
     - 'P2: The cost of tracking and deflection is small compared with the damage of one impact.'
     - 'P3: We insure against likelier but smaller disasters.'
-    - 'C: Governments should fund asteroid defence.'
+    - 'C: Governments should fund asteroid defense.'
     map: P1 + P2 -> C; P3 -> C
     why: A reasonable expected-value case with an analogy to insurance; students can ask the hard question
       (how small can a chance get before we stop paying?), which links back to Pascal's wager.

@@ -5,7 +5,7 @@ built and is the model for the rest. This file records what the model is, what
 each remaining unit covers, and how a unit gets made.
 
 Audience: first-year students and late high-schoolers, many of them wary of
-anything that looks like maths. No formal logic beyond unit 5.
+anything that looks like math. No formal logic beyond unit 5.
 
 ## What a lecture deck contains
 
@@ -63,7 +63,7 @@ Rules:
   note says against what. Translations of Plato and other ancient texts are
   our own, in plain modern English, with the standard passage numbers.
 - **One look for each thing.** Standard form is always a `standard` block; a passage to be
-  analysed is always a `passage` block, read as plain text first with its structure on a click.
+  analyzed is always a `passage` block, read as plain text first with its structure on a click.
   Don't hand-format either. A worked example shows the passage and the result, not a commentary
   on the slide: the commentary goes in the Reading.
 - **Names in made-up examples** come from that lecture's own sources and examples (1A: Austen,
@@ -126,7 +126,7 @@ background. A passage on a slide or in an activity must make sense to them on on
 no specialist words, no "it" or "our problem" that points outside the passage, and a stated
 conclusion unless leaving it out is the thing being taught. When a famous real quotation
 fails this (Feynman's "no resilience in this particular material" did), tell the story in
-plain words, give the argument in a plain-words passage written for the course and labelled
+plain words, give the argument in a plain-words passage written for the course and labeled
 as ours, and put the quotation in the Reading with its hard words explained. A popular-culture
 example gets its set-up on the slide, in a sentence or two, before the passage.
 

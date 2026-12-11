@@ -20,9 +20,9 @@ Paste the whole block into the image generator as it stands. Ask for a square
 image at the largest size offered.
 
 ```
-A 4x4 grid of sixteen separate sticker-style illustrations on a perfectly flat, solid magenta background (#FF00FF). Four equal rows and four equal columns, each illustration centred in its own cell with a wide empty magenta margin around it, nothing touching or overlapping a neighbouring cell. No grid lines, no borders, no frames.
+A 4x4 grid of sixteen separate sticker-style illustrations on a perfectly flat, solid magenta background (#FF00FF). Four equal rows and four equal columns, each illustration centered in its own cell with a wide empty magenta margin around it, nothing touching or overlapping a neighboring cell. No grid lines, no borders, no frames.
 
-Style for every cell: clean flat cartoon illustration, bold dark-navy outline of even thickness, simple flat colours with one tone of shading, friendly and slightly humorous, like a modern textbook spot illustration. Warm palette of cream, ochre, terracotta, teal and navy. No magenta, pink or purple anywhere in the illustrations. No drop shadows, no glow, no gradients on the background. No text, letters, numbers or labels anywhere.
+Style for every cell: clean flat cartoon illustration, bold dark-navy outline of even thickness, simple flat colors with one tone of shading, friendly and slightly humorous, like a modern textbook spot illustration. Warm palette of cream, ochre, terracotta, teal and navy. No magenta, pink or purple anywhere in the illustrations. No drop shadows, no glow, no gradients on the background. No text, letters, numbers or labels anywhere.
 
 Row 1, left to right:
 1. A shaggy brown stable dog curled up fast asleep on a heap of straw, eyes shut, perfectly calm.
@@ -37,7 +37,7 @@ Row 2, left to right:
 8. A short length of heavy iron chain with one link in the middle cracked and about to break.
 
 Row 3, left to right:
-9. Cartoon head and shoulders of Richard Feynman, the twentieth-century American physicist, in his sixties: thick wavy grey hair, broad grin, open-necked shirt under a jacket.
+9. Cartoon head and shoulders of Richard Feynman, the twentieth-century American physicist, in his sixties: thick wavy gray hair, broad grin, open-necked shirt under a jacket.
 10. A plain drinking glass of water with ice cubes, and a small metal C-clamp squeezing a short strip of black rubber that dips into the water.
 11. A space shuttle standing on its launch pad beside a tall steel tower hung with long icicles, under a pale dawn sky, with no flags, logos or markings.
 12. Cartoon head and shoulders of David Hume, the eighteenth-century Scottish philosopher: plump kindly face, white powdered wig, dark coat with a white neck-cloth.
@@ -45,7 +45,7 @@ Row 3, left to right:
 Row 4, left to right:
 13. A brass pocket watch lying open on the sand of a tiny desert island with a single palm tree and a ring of blue sea around it.
 14. A small house at night with dark navy walls and a single warmly lit yellow window.
-15. One plain, rounded grey rock sitting on a small patch of green grass.
+15. One plain, rounded gray rock sitting on a small patch of green grass.
 16. A detective's magnifying glass with a wooden handle lying across a single muddy boot print.
 ```
 
@@ -77,16 +77,16 @@ Cells are numbered left to right, top to bottom. Save each cut-out under
 
 ## If the 4×4 comes out badly
 
-Image generators often lose count on sixteen cells, merge neighbours, or drift
+Image generators often lose count on sixteen cells, merge neighbors, or drift
 off the grid. If that happens, use the four 2×2 prompts below instead, one
 image each. Each block is complete: paste it as it stands.
 
 ### Sheet 1 of 4 (cells 1–4)
 
 ```
-A 2x2 grid of four separate sticker-style illustrations on a perfectly flat, solid magenta background (#FF00FF). Two equal rows and two equal columns, each illustration centred in its own cell with a wide empty magenta margin around it, nothing touching or overlapping a neighbouring cell. No grid lines, no borders, no frames.
+A 2x2 grid of four separate sticker-style illustrations on a perfectly flat, solid magenta background (#FF00FF). Two equal rows and two equal columns, each illustration centered in its own cell with a wide empty magenta margin around it, nothing touching or overlapping a neighboring cell. No grid lines, no borders, no frames.
 
-Style for every cell: clean flat cartoon illustration, bold dark-navy outline of even thickness, simple flat colours with one tone of shading, friendly and slightly humorous, like a modern textbook spot illustration. Warm palette of cream, ochre, terracotta, teal and navy. No magenta, pink or purple anywhere in the illustrations. No drop shadows, no glow, no gradients on the background. No text, letters, numbers or labels anywhere.
+Style for every cell: clean flat cartoon illustration, bold dark-navy outline of even thickness, simple flat colors with one tone of shading, friendly and slightly humorous, like a modern textbook spot illustration. Warm palette of cream, ochre, terracotta, teal and navy. No magenta, pink or purple anywhere in the illustrations. No drop shadows, no glow, no gradients on the background. No text, letters, numbers or labels anywhere.
 
 Row 1, left to right:
 1. A shaggy brown stable dog curled up fast asleep on a heap of straw, eyes shut, perfectly calm.
@@ -100,9 +100,9 @@ Row 2, left to right:
 ### Sheet 2 of 4 (cells 5–8)
 
 ```
-A 2x2 grid of four separate sticker-style illustrations on a perfectly flat, solid magenta background (#FF00FF). Two equal rows and two equal columns, each illustration centred in its own cell with a wide empty magenta margin around it, nothing touching or overlapping a neighbouring cell. No grid lines, no borders, no frames.
+A 2x2 grid of four separate sticker-style illustrations on a perfectly flat, solid magenta background (#FF00FF). Two equal rows and two equal columns, each illustration centered in its own cell with a wide empty magenta margin around it, nothing touching or overlapping a neighboring cell. No grid lines, no borders, no frames.
 
-Style for every cell: clean flat cartoon illustration, bold dark-navy outline of even thickness, simple flat colours with one tone of shading, friendly and slightly humorous, like a modern textbook spot illustration. Warm palette of cream, ochre, terracotta, teal and navy. No magenta, pink or purple anywhere in the illustrations. No drop shadows, no glow, no gradients on the background. No text, letters, numbers or labels anywhere.
+Style for every cell: clean flat cartoon illustration, bold dark-navy outline of even thickness, simple flat colors with one tone of shading, friendly and slightly humorous, like a modern textbook spot illustration. Warm palette of cream, ochre, terracotta, teal and navy. No magenta, pink or purple anywhere in the illustrations. No drop shadows, no glow, no gradients on the background. No text, letters, numbers or labels anywhere.
 
 Row 1, left to right:
 5. A broad-nibbed calligraphy pen resting beside a small round pot of navy ink, with a single elegant ink swirl on a cream card (an abstract flourish, not a letter).
@@ -116,12 +116,12 @@ Row 2, left to right:
 ### Sheet 3 of 4 (cells 9–12)
 
 ```
-A 2x2 grid of four separate sticker-style illustrations on a perfectly flat, solid magenta background (#FF00FF). Two equal rows and two equal columns, each illustration centred in its own cell with a wide empty magenta margin around it, nothing touching or overlapping a neighbouring cell. No grid lines, no borders, no frames.
+A 2x2 grid of four separate sticker-style illustrations on a perfectly flat, solid magenta background (#FF00FF). Two equal rows and two equal columns, each illustration centered in its own cell with a wide empty magenta margin around it, nothing touching or overlapping a neighboring cell. No grid lines, no borders, no frames.
 
-Style for every cell: clean flat cartoon illustration, bold dark-navy outline of even thickness, simple flat colours with one tone of shading, friendly and slightly humorous, like a modern textbook spot illustration. Warm palette of cream, ochre, terracotta, teal and navy. No magenta, pink or purple anywhere in the illustrations. No drop shadows, no glow, no gradients on the background. No text, letters, numbers or labels anywhere.
+Style for every cell: clean flat cartoon illustration, bold dark-navy outline of even thickness, simple flat colors with one tone of shading, friendly and slightly humorous, like a modern textbook spot illustration. Warm palette of cream, ochre, terracotta, teal and navy. No magenta, pink or purple anywhere in the illustrations. No drop shadows, no glow, no gradients on the background. No text, letters, numbers or labels anywhere.
 
 Row 1, left to right:
-9. Cartoon head and shoulders of Richard Feynman, the twentieth-century American physicist, in his sixties: thick wavy grey hair, broad grin, open-necked shirt under a jacket.
+9. Cartoon head and shoulders of Richard Feynman, the twentieth-century American physicist, in his sixties: thick wavy gray hair, broad grin, open-necked shirt under a jacket.
 10. A plain drinking glass of water with ice cubes, and a small metal C-clamp squeezing a short strip of black rubber that dips into the water.
 
 Row 2, left to right:
@@ -132,16 +132,16 @@ Row 2, left to right:
 ### Sheet 4 of 4 (cells 13–16)
 
 ```
-A 2x2 grid of four separate sticker-style illustrations on a perfectly flat, solid magenta background (#FF00FF). Two equal rows and two equal columns, each illustration centred in its own cell with a wide empty magenta margin around it, nothing touching or overlapping a neighbouring cell. No grid lines, no borders, no frames.
+A 2x2 grid of four separate sticker-style illustrations on a perfectly flat, solid magenta background (#FF00FF). Two equal rows and two equal columns, each illustration centered in its own cell with a wide empty magenta margin around it, nothing touching or overlapping a neighboring cell. No grid lines, no borders, no frames.
 
-Style for every cell: clean flat cartoon illustration, bold dark-navy outline of even thickness, simple flat colours with one tone of shading, friendly and slightly humorous, like a modern textbook spot illustration. Warm palette of cream, ochre, terracotta, teal and navy. No magenta, pink or purple anywhere in the illustrations. No drop shadows, no glow, no gradients on the background. No text, letters, numbers or labels anywhere.
+Style for every cell: clean flat cartoon illustration, bold dark-navy outline of even thickness, simple flat colors with one tone of shading, friendly and slightly humorous, like a modern textbook spot illustration. Warm palette of cream, ochre, terracotta, teal and navy. No magenta, pink or purple anywhere in the illustrations. No drop shadows, no glow, no gradients on the background. No text, letters, numbers or labels anywhere.
 
 Row 1, left to right:
 13. A brass pocket watch lying open on the sand of a tiny desert island with a single palm tree and a ring of blue sea around it.
 14. A small house at night with dark navy walls and a single warmly lit yellow window.
 
 Row 2, left to right:
-15. One plain, rounded grey rock sitting on a small patch of green grass.
+15. One plain, rounded gray rock sitting on a small patch of green grass.
 16. A detective's magnifying glass with a wooden handle lying across a single muddy boot print.
 ```
 
@@ -151,9 +151,9 @@ To redo a single picture, paste this and put that picture's sentence from the
 list above in place of the last line:
 
 ```
-One single sticker-style illustration, centred, on a perfectly flat, solid magenta background (#FF00FF), with a wide empty magenta margin all round. No border, no frame.
+One single sticker-style illustration, centered, on a perfectly flat, solid magenta background (#FF00FF), with a wide empty magenta margin all round. No border, no frame.
 
-Style: clean flat cartoon illustration, bold dark-navy outline of even thickness, simple flat colours with one tone of shading, friendly and slightly humorous, like a modern textbook spot illustration. Warm palette of cream, ochre, terracotta, teal and navy. No magenta, pink or purple anywhere in the illustrations. No drop shadows, no glow, no gradients on the background. No text, letters, numbers or labels anywhere.
+Style: clean flat cartoon illustration, bold dark-navy outline of even thickness, simple flat colors with one tone of shading, friendly and slightly humorous, like a modern textbook spot illustration. Warm palette of cream, ochre, terracotta, teal and navy. No magenta, pink or purple anywhere in the illustrations. No drop shadows, no glow, no gradients on the background. No text, letters, numbers or labels anywhere.
 
 The illustration: A shaggy brown stable dog curled up fast asleep on a heap of straw, eyes shut, perfectly calm.
 ```

@@ -16,18 +16,18 @@ Rules for this sheet:
 Paste the whole block. Ask for a square image at the largest size offered.
 
 ```
-A 4x4 grid of sixteen separate sticker-style illustrations on a perfectly flat, solid magenta background (#FF00FF). Four equal rows and four equal columns, each illustration centred in its own cell with a wide empty magenta margin around it, nothing touching or overlapping a neighbouring cell. No grid lines, no borders, no frames.
+A 4x4 grid of sixteen separate sticker-style illustrations on a perfectly flat, solid magenta background (#FF00FF). Four equal rows and four equal columns, each illustration centered in its own cell with a wide empty magenta margin around it, nothing touching or overlapping a neighboring cell. No grid lines, no borders, no frames.
 
-Style for every cell: clean flat cartoon illustration, bold dark-navy outline of even thickness, simple flat colours with one tone of shading, friendly and slightly humorous, like a modern textbook spot illustration. Warm palette of cream, ochre, terracotta, teal and navy. No magenta, pink or purple anywhere in the illustrations. No drop shadows, no glow, no gradients on the background. No text, letters, numbers or labels anywhere.
+Style for every cell: clean flat cartoon illustration, bold dark-navy outline of even thickness, simple flat colors with one tone of shading, friendly and slightly humorous, like a modern textbook spot illustration. Warm palette of cream, ochre, terracotta, teal and navy. No magenta, pink or purple anywhere in the illustrations. No drop shadows, no glow, no gradients on the background. No text, letters, numbers or labels anywhere.
 
 Row 1, left to right:
-1. Cartoon head and shoulders of Socrates, the ancient Greek philosopher: bald, snub nose, bushy grey beard, amused raised eyebrow, plain cream tunic.
+1. Cartoon head and shoulders of Socrates, the ancient Greek philosopher: bald, snub nose, bushy gray beard, amused raised eyebrow, plain cream tunic.
 2. A plain ancient Greek clay drinking cup, dark liquid inside, seen from the side.
-3. Two small bronze discs, each with a short axle through the centre: one axle solid, the other a hollow tube. Ancient Athenian jurors' ballots.
+3. Two small bronze discs, each with a short axle through the center: one axle solid, the other a hollow tube. Ancient Athenian jurors' ballots.
 4. A megaphone with bold sound lines coming out of it.
 
 Row 2, left to right:
-5. A smartphone tucked halfway into a grey fabric pouch with a small round lock on the flap.
+5. A smartphone tucked halfway into a gray fabric pouch with a small round lock on the flap.
 6. An open umbrella with a few raindrops falling on it.
 7. A drinking glass shattered on the floor, pieces scattered, a small puddle.
 8. A rolled papyrus scroll lying beside a small pile of silver coins.
@@ -70,7 +70,7 @@ Cells are numbered left to right, top to bottom.
 
 ## If the 4×4 comes out badly
 
-Image generators often lose count on sixteen cells, merge neighbours, or drift
+Image generators often lose count on sixteen cells, merge neighbors, or drift
 off the grid. If that happens:
 
 - **Split into four 2×2 sheets.** Keep the first two paragraphs, change "4x4
@@ -78,7 +78,7 @@ off the grid. If that happens:
   columns" to "Two equal rows and two equal columns", and paste one row's four
   items.
 - **Re-roll one picture.** Keep the style paragraph, replace the first
-  paragraph with "One single illustration, centred, on a perfectly flat, solid
+  paragraph with "One single illustration, centered, on a perfectly flat, solid
   magenta background (#FF00FF)", and paste that item's sentence.
 
 Save the sheet as `decks/images/u01-sheet.png`. Cutting it into the sixteen

@@ -1,4 +1,4 @@
-# Unit 12 pool: moral arguments. Quotation marks inside quotations are normalised in the checker only; text shown as in source.
+# Unit 12 pool: moral arguments. Quotation marks inside quotations are normalized in the checker only; text shown as in source.
 # `checked` is the LOWEST level among the quotes in the entry.
 unit: 12
 entries:
@@ -291,7 +291,7 @@ entries:
   - "C: One may urge people to disobey segregation laws."
   reconstructed: true
   map: P1 + P2 + P3 -> C
-  why: "The capstone text: a long argument where principle, definition and fact are visible in turn. The quotation here covers only P1; P2's reasons are a few lines later. Letter is still under copyright: quote and cite only, and check against the authorised edition."
+  why: "The capstone text: a long argument where principle, definition and fact are visible in turn. The quotation here covers only P1; P2's reasons are a few lines later. Letter is still under copyright: quote and cite only, and check against the authorized edition."
   use: story
   difficulty: 3
 - id: u12-king-moderate
@@ -329,7 +329,7 @@ entries:
   paraphrase: false
   checked: page
   checked_against: "https://en.wikisource.org/wiki/Page:What_to_the_Slave_Is_the_Fourth_of_July.pdf/17 and /18 (Wikisource transcription of the 1852 pamphlet; downloaded file pages.txt lines 6-7). Quotation is word for word; the passage continues with the Virginia figures and the laws against teaching slaves to read."
-  context: Douglass, who escaped slavery, was invited to speak on 5 July 1852. He tells his white audience they already treat enslaved people as moral agents (laws punish them for crimes), so denying their humanity is inconsistent.
+  context: Douglass, who escaped slavery, was invited to speak on July 5, 1852. He tells his white audience they already treat enslaved people as moral agents (laws punish them for crimes), so denying their humanity is inconsistent.
   standard_form:
   - "P1: Slaveholders make laws that punish enslaved people for disobedience and crimes (Douglass cites seventy-two capital crimes in Virginia for a black man, two for a white man)."
   - "P2: Slave states also forbid by law the teaching of slaves to read or write; no such laws exist for beasts of the field."
@@ -445,7 +445,7 @@ entries:
   standard_form:
   - "P1: Valjean stole bread, which was a wrongful act (he concedes this)."
   - "P2: He might have got the bread by asking or by waiting."
-  - "P3 (what follows in the text): Nineteen years in prison is out of proportion to the offence."
+  - "P3 (what follows in the text): Nineteen years in prison is out of proportion to the offense."
   - "C (what follows in the text): The punishment, not only the theft, was unjust."
   reconstructed: true
   map: P1 + P2 -> concession; P3 -> C
@@ -495,7 +495,7 @@ entries:
   - "C (unstated): Peter must not use his strength to beat up Flash, even if Flash deserved it."
   reconstructed: true
   map: P1 + P2 + P3 -> C
-  why: The unstated value principle ('with great power comes great responsibility') is a clean line students recognise. Note that the unstated bridge 'power carries responsibility' is itself a value claim open to question.
+  why: The unstated value principle ('with great power comes great responsibility') is a clean line students recognize. Note that the unstated bridge 'power carries responsibility' is itself a value claim open to question.
   use: lecture example
   difficulty: 1
 - id: u12-kavanaugh-ncaa
@@ -512,7 +512,7 @@ entries:
   checked_against: "https://www.supremecourt.gov/opinions/20pdf/20-512_gfbh.pdf (pdftotext; line-end hyphen rejoined); downloaded file lines [1664]"
   context: The Supreme Court ruled that the NCAA could not restrict some education-related benefits for college athletes. In a separate opinion, Justice Kavanaugh went further and compared the NCAA's rules about unpaid athletes with practices that would be illegal elsewhere.
   standard_form:
-  - "P1: Agreeing to cap workers' pay is illegal in restaurants, law firms, hospitals and news organisations."
+  - "P1: Agreeing to cap workers' pay is illegal in restaurants, law firms, hospitals and news organizations."
   - "P2: The NCAA's rules cap athletes' pay, and the reasons it gives (tradition, 'amateurism') are like the reasons rejected in those cases."
   - "P3 (unstated): Like cases should be treated alike."
   - "C: The NCAA's model deserves the same scrutiny and may be illegal."
@@ -588,7 +588,7 @@ entries:
   - "C: Half of all life must be ended; this is mercy."
   reconstructed: true
   map: P1 + P2 + P3 -> C
-  why: "An argument to criticise. Students can attack the factual premise (P2: growth need not outrun resources; the film itself shows his own planet's story only from his side) and the value premise (P3: randomness makes it fair, not just). A clean case of an unstated value premise doing the real work, with a villain who sounds reasonable."
+  why: "An argument to criticize. Students can attack the factual premise (P2: growth need not outrun resources; the film itself shows his own planet's story only from his side) and the value premise (P3: randomness makes it fair, not just). A clean case of an unstated value premise doing the real work, with a villain who sounds reasonable."
   use: exercise
   difficulty: 2
 - id: u12-darkknight-ferries
@@ -611,7 +611,7 @@ entries:
   - "C (the Joker's, shown by the setup): Everyone is as ruthless as he is."
   reconstructed: true
   map: P1 + P2 -> C
-  why: "An argument to criticise: a single staged test is offered as a proof about human nature, and the film's outcome refutes it. Useful for testing a general principle against a case and asking whether one case can ever prove a rule."
+  why: "An argument to criticize: a single staged test is offered as a proof about human nature, and the film's outcome refutes it. Useful for testing a general principle against a case and asking whether one case can ever prove a rule."
   use: exercise
   difficulty: 2
 - id: u12-trek-needs
@@ -631,7 +631,7 @@ entries:
   standard_form:
   - "P1 (stated): The needs of the many outweigh the needs of the few."
   - "P2 (unstated): Logic alone, without any value premise, settles which needs matter more."
-  - "C (implicit): In a case of conflict, the greater number should be favoured."
+  - "C (implicit): In a case of conflict, the greater number should be favored."
   reconstructed: true
   map: P1 + P2 -> C
   why: "A nice test of is and ought: Spock says 'logic dictates' the principle, but counting heads is a logical step only after a value premise (that the numbers decide) is accepted. Pair with Thomson's trolley cases and Mill; good for the question 'where did the value premise come from?'"
@@ -654,7 +654,7 @@ entries:
   standard_form:
   - "P1 (stated): The scientists asked whether they could bring dinosaurs back, and did not ask whether they should."
   - "P2 (unstated): That something can be done does not settle whether it ought to be done."
-  - "C (implicit): The park needed a moral and safety judgement, and it never had one."
+  - "C (implicit): The park needed a moral and safety judgment, and it never had one."
   reconstructed: true
   map: P1 + P2 -> C
   why: "A short, familiar statement of the is/ought gap in action (what we can do is a fact; whether we should needs a value premise). The charge itself is fair, but the film does not say what the value premise should be, which leaves students to supply it."
@@ -682,7 +682,7 @@ entries:
   - "C: One should be slow to judge that someone deserves death; Bilbo's pity was right."
   reconstructed: true
   map: P2 + P3 + P4 -> C; C -x P1
-  why: "A good argument with a value premise made explicit (mercy over judgement) and a fact premise (we cannot see all ends). Students can ask whether the argument proves too much (would it forbid all punishment?) and whether P4 is the real support, since the film's later plot vindicates him."
+  why: "A good argument with a value premise made explicit (mercy over judgment) and a fact premise (we cannot see all ends). Students can ask whether the argument proves too much (would it forbid all punishment?) and whether P4 is the real support, since the film's later plot vindicates him."
   use: lecture example
   difficulty: 2
 - id: u12-hp-choices
@@ -706,7 +706,7 @@ entries:
   - "C (implicit): Having Voldemort's abilities does not make Harry like Voldemort."
   reconstructed: true
   map: P2 + P3 -> C; C -x P1
-  why: "A good argument, short enough for a first lecture: a fact (Harry has the ability) is separated from a value judgement (what makes someone good). Students can ask whether choices are really free of upbringing, and notice that the value premise P3 is unstated."
+  why: "A good argument, short enough for a first lecture: a fact (Harry has the ability) is separated from a value judgment (what makes someone good). Students can ask whether choices are really free of upbringing, and notice that the value premise P3 is unstated."
   use: lecture example
   difficulty: 1
 # ---------------- COURSE-WRITTEN (current issues) ----------------
@@ -812,7 +812,7 @@ entries:
   checked: written
   topic: keeping-overpayments
   stance: against
-  proposition: It is fine to keep a refund the shop paid twice by mistake.
+  proposition: It is fine to keep a refund the store paid twice by mistake.
   contested: false
   quality: good
   passage: >-
@@ -897,14 +897,14 @@ entries:
   checked: written
   topic: fifteen-minute-cities
   stance: against
-  proposition: The city should plan neighbourhoods so that shops, schools and services are within a short walk.
+  proposition: The city should plan neighborhoods so that stores, schools and services are within a short walk.
   contested: true
   quality: good
   passage: >-
     I have no objection to a bakery at the end of my road; who would? My objection is to how the plan is
     being done. Roads in our area have been closed and parking removed to "encourage" walking, without a
     vote and with a consultation that ignored the people who answered it. A good aim does not give the
-    council the right to rearrange how people live without asking them. Put the plan to residents properly,
+    city council the right to rearrange how people live without asking them. Put the plan to residents properly,
     ward by ward, and abide by the answer.
   standard_form:
   - 'P1 (fact): Road closures and parking removal were done without a vote, and the consultation was ignored.'
@@ -1001,7 +1001,7 @@ entries:
   - 'P3 (fact): With a same-day referral, the customer can still get the medicine.'
   - 'C: Pharmacists may decline if they refer the customer, and must supply if there is no alternative.'
   map: P1 + P2 + P3 -> C
-  why: Two principles in tension, resolved by a rule that honours both; good for showing that a moral
+  why: Two principles in tension, resolved by a rule that honors both; good for showing that a moral
     argument can weigh principles rather than pick one.
   use: practice
   difficulty: 3
@@ -1020,7 +1020,7 @@ entries:
   contested: true
   quality: good
   passage: >-
-    A nurse pays tax on every pound she earns. Someone whose fortune grows by millions a year from shares and
+    A nurse pays tax on every dollar she earns. Someone whose fortune grows by millions a year from shares and
     property can pay a far smaller share, because gains are taxed lightly and often only when sold. I start
     from a simple principle: people with a similar ability to pay should pay a similar share. By that
     principle the system is unfair, and a small annual tax on fortunes above a very high threshold would make
@@ -1053,12 +1053,12 @@ entries:
   passage: >-
     I've been told my headscarf doesn't fit the "neutral" uniform policy for front-desk staff. I'd ask you
     to think about what a uniform policy is for: that customers can see who works here and that we look
-    tidy and professional. My scarf is in the company colour and does neither of those things any harm.
+    tidy and professional. My scarf is in the company color and does neither of those things any harm.
     A rule should not stop people doing something that harms nobody and matters deeply to them. I'd like
     the policy changed.
   standard_form:
   - 'P1 (fact): The uniform policy exists so staff are identifiable and look professional.'
-  - 'P2 (fact): Her headscarf, in the company colour, does not undermine either aim.'
+  - 'P2 (fact): Her headscarf, in the company color, does not undermine either aim.'
   - 'P3 (principle): A rule should not forbid harmless conduct that matters deeply to a person.'
   - 'C: The policy should allow the headscarf.'
   map: P1 + P2 -> IC (the scarf does not conflict with the policy's purpose); IC + P3 -> C
@@ -1139,7 +1139,7 @@ entries:
     harm, even if selling does not stop the harm.'
   - 'P4 (analogy): We would sell shares in a river-polluting company.'
   - 'C: The university should sell its fossil-fuel shares.'
-  - 'O: The fund''s duty is to maximise returns for scholarships.'
+  - 'O: The fund''s duty is to maximize returns for scholarships.'
   - 'R1: The fund already excludes tobacco and arms, so it accepts limits on returns.'
   - 'R2: It has not been shown that dropping fossil fuels lowers returns.'
   map: P1 + P2 + P3 -> C; P4 -> P3; O -x C; R1 -x O; R2 -x O
@@ -1155,7 +1155,7 @@ entries:
   domain: environment
   era: current
   author: course
-  work: Local councillor's speech to a regional assembly
+  work: Local councilor's speech to a regional assembly
   year: 2026
   checked: written
   topic: mining-for-battery-metals
@@ -1179,8 +1179,8 @@ entries:
     when it closes.
 
     The objection I take most seriously is from the families nearest the site, who did not choose this
-    and will live with the noise and the lorries. They are right that their lives will be worse. So
-    approval should come with conditions: no night working, the lorry route moved off the village roads, and
+    and will live with the noise and the trucks. They are right that their lives will be worse. So
+    approval should come with conditions: no night working, the truck route moved off the village roads, and
     compensation for the homes closest to the pit.
 
     My principle is simple. When a project does real good for many people, and the harm to a few can be

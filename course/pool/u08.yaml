@@ -1,4 +1,4 @@
-# Unit 8 pool: analogy. Quotation marks inside quotations are normalised to single quotes.
+# Unit 8 pool: analogy. Quotation marks inside quotations are normalized to single quotes.
 # `checked` is the LOWEST level among the quotes in the entry.
 # Ordering: philosophy, other fields, then recent/current and popular. Pattern names used:
 # argument from analogy | disanalogy objection | precedent | analogy as illustration only | refutation by parallel case
@@ -338,7 +338,7 @@ entries:
     checked_against: "salmon.txt lines 6643-6647 (Salmon's wording; the sentence reports Mill's point)"
     context: "Some thinkers argued that a king should rule like a father because a family and a state resemble one another. Mill replied that what makes a father's rule work is something most governments lack."
     standard_form:
-      - "P1 (the argument criticised): A family is well governed by a paternalistic parent; a state resembles a family; so a state is best governed paternalistically."
+      - "P1 (the argument criticized): A family is well governed by a paternalistic parent; a state resembles a family; so a state is best governed paternalistically."
       - "P2: A parent's rule works because of affection for the children and superior wisdom and experience."
       - "P3: These qualities are absent in most paternalistic governments."
       - "C: The family is not a good model for the state; the analogy fails."
@@ -363,7 +363,7 @@ entries:
     context: "Two groups read the same crime report, one calling crime 'a wild beast preying on the city' and the other 'a virus affecting the city'. The groups proposed quite different cures. The metaphors were not offered as arguments, yet they steered the conclusions."
     standard_form:
       - "P1: Crime was described as a beast to one group and a virus to the other."
-      - "P2: The beast group favoured punishment; the virus group favoured social reform."
+      - "P2: The beast group favored punishment; the virus group favored social reform."
       - "C: A comparison offered as description can change what readers conclude, without any argument being given."
     reconstructed: true
     map: "P1 + P2 -> C"
@@ -432,11 +432,11 @@ entries:
     paraphrase: false
     checked: page
     checked_against: "https://text.npr.org/nx-s1-5008816 (transcript; Murthy answering why a warning is a solution; wording changed from the op-ed sentence reported by APHA, which could not be opened, to Murthy's spoken words on this page)."
-    context: "The US Surgeon General, the government's top public-health officer, asked Congress to require warning labels on social media, as is done for cigarettes and alcohol. He said social media has 'not been proved safe' for young people and that tobacco's labels showed such warnings can change behaviour."
+    context: "The US Surgeon General, the government's top public-health officer, asked Congress to require warning labels on social media, as is done for cigarettes and alcohol. He said social media has 'not been proved safe' for young people and that tobacco's labels showed such warnings can change behavior."
     standard_form:
-      - "P1: Tobacco warning labels increased awareness and changed behaviour."
+      - "P1: Tobacco warning labels increased awareness and changed behavior."
       - "P2 (unstated): Social media is relevantly like tobacco for the purpose of whether a label would work (a product with possible health harms, used by many people, whose risks users do not fully see)."
-      - "C: Warning labels on social media would also increase awareness and change behaviour."
+      - "C: Warning labels on social media would also increase awareness and change behavior."
     reconstructed: true
     map: "P1 + P2 -> C"
     why: "A current argument from analogy whose key step is the unstated P2: the tobacco-to-social-media comparison is about whether a label would work, not whether social media is as harmful as cigarettes."
@@ -529,7 +529,7 @@ entries:
     checked_against: "https://en.wikiquote.org/w/index.php?title=Star_Trek:_The_Next_Generation&action=raw, section 'The Measure of a Man [2.9]' (Guinan then Picard; the first '...' and the one after 'people' joins two lines; Picard's line is 'You're talking about slavery.')"
     context: "In a space-navy hearing, a scientist wants to take the android officer Data apart to study him, and argues Data is only property. Before the hearing is over, the ship's bartender Guinan tells Captain Picard that if Data can be treated as property, there will be many disposable people like him, and Picard sees that she means slavery."
     standard_form:
-      - "P1: A society that can own, use and discard whole classes of people, with no say, is practising slavery."
+      - "P1: A society that can own, use and discard whole classes of people, with no say, is practicing slavery."
       - "P2: If Data is ruled to be property, many Datas could be built and used the same way."
       - "P3 (unstated): Data is enough like a person (can think, choose, feel) that this counts as owning a person."
       - "C: Ruling that Data is property would be to accept a form of slavery."
@@ -673,7 +673,7 @@ entries:
     paraphrase: false
     checked: page
     checked_against: "https://www.gutenberg.org/cache/epub/244/pg244.txt (downloaded; paragraph beginning 'From a drop of water'; lines are rejoined across line breaks, curly quotes omitted)"
-    context: "Dr. Watson, newly sharing rooms with Holmes, reads an article called 'The Book of Life' that claims a trained observer can read a stranger's job and history at a glance. Watson thinks it rubbish; the article is in fact Holmes's own."
+    context: "Dr. Watson, newly sharing rooms with Holmes, reads an article called 'The Book of Life' that claims a trained observer can read a stranger's job and history at a glance. Watson thinks it trash; the article is in fact Holmes's own."
     standard_form:
       - "P1: A single drop of water has the same nature as the ocean or a great waterfall."
       - "P2: A chain is known from one link."
@@ -681,7 +681,7 @@ entries:
       - "C: A skilled observer can deduce a person's history from small details."
     reconstructed: true
     map: "P1 + P2 + P3 -> C"
-    why: "A weak analogy to criticise. The two comparisons are picked for how well they fit the conclusion, and the key step P3 is not defended: a drop of water is uniform, but one boot does not tell you a person's whole life. Watson's reaction ('far-fetched and exaggerated') is the right instinct."
+    why: "A weak analogy to criticize. The two comparisons are picked for how well they fit the conclusion, and the key step P3 is not defended: a drop of water is uniform, but one boot does not tell you a person's whole life. Watson's reaction ('far-fetched and exaggerated') is the right instinct."
     use: exercise
     difficulty: 2
 
@@ -747,7 +747,7 @@ entries:
     checked: written
     topic: gig-worker-status
     stance: against
-    proposition: Delivery-app riders should count as employees, with holiday pay.
+    proposition: Delivery-app riders should count as employees, with vacation pay.
     contested: true
     quality: mixed
     passage: >-
@@ -810,7 +810,7 @@ entries:
     checked: written
     topic: gambling-advertising
     stance: for
-    proposition: Betting companies should be banned from sponsoring football shirts.
+    proposition: Betting companies should be banned from sponsoring soccer shirts.
     contested: true
     quality: good
     passage: >-
@@ -822,7 +822,7 @@ entries:
     standard_form:
     - 'P1: Tobacco sponsorship in motor racing was banned because it linked a harmful habit with glamour for
       young viewers.'
-    - 'P2: Betting sponsorship on football shirts links a habit that harms some people with sporting success,
+    - 'P2: Betting sponsorship on soccer shirts links a habit that harms some people with sporting success,
       in front of young viewers.'
     - 'C: Betting sponsorship on shirts should be banned too.'
     map: P1 + P2 -> C
@@ -841,16 +841,16 @@ entries:
     checked: written
     topic: school-uniforms
     stance: against
-    proposition: The school may send pupils home for wearing their hair in braids or locs.
+    proposition: The school may send students home for wearing their hair in braids or locs.
     contested: false
     quality: good
     passage: >-
-      Two years ago the governors agreed that a pupil could wear a turban, because it is part of who he is
+      Two years ago the governors agreed that a student could wear a turban, because it is part of who he is
       and does nothing to stop him learning. My daughter's braids are the same: they are how girls in our
       family have worn their hair for generations, and they don't stop her learning either. If the reason
       was good enough then, it is good enough now.
     standard_form:
-    - 'P1: The governors allowed a turban because it is part of the pupil''s identity and does not hinder
+    - 'P1: The governors allowed a turban because it is part of the student''s identity and does not hinder
       learning.'
     - 'P2: Braids are part of the daughter''s family identity and do not hinder learning.'
     - 'P3 (unstated): Like cases should be decided alike.'
@@ -927,7 +927,7 @@ entries:
     domain: public health
     era: current
     author: course
-    work: Food-industry spokesperson on a news programme
+    work: Food-industry spokesperson on a news program
     year: 2026
     checked: written
     topic: junk-food-advertising
@@ -936,7 +936,7 @@ entries:
     contested: true
     quality: mixed
     passage: >-
-      If you ban adverts for crisps because some children eat too many, you'd have to ban car adverts because
+      If you ban adverts for chips because some children eat too many, you'd have to ban car adverts because
       some drivers crash. Nobody thinks that's sensible. People are responsible for how they use a product.
     standard_form:
     - 'Parallel: Banning car adverts because some drivers crash would be absurd.'
@@ -963,7 +963,7 @@ entries:
     contested: true
     quality: good
     passage: >-
-      Octopuses can open jars, learn mazes and recognise individual people. They get bored, and in tanks
+      Octopuses can open jars, learn mazes and recognize individual people. They get bored, and in tanks
       they try to escape. We would never allow dogs to be crammed into bare tanks by the thousand for food,
       because they can suffer and get bored and frightened. Octopuses can too. So we shouldn't farm them.
     standard_form:
@@ -982,12 +982,12 @@ entries:
     domain: housing
     era: current
     author: course
-    work: Councillor's article in a local magazine
+    work: Councilor's article in a local magazine
     year: 2026
     checked: written
     topic: empty-homes-tax
     stance: for
-    proposition: Owners who leave homes empty for over a year should pay extra council tax.
+    proposition: Owners who leave homes empty for over a year should pay extra property tax.
     contested: true
     quality: mixed
     passage: >-
@@ -1086,7 +1086,7 @@ entries:
     - 'C: Bought e-books should be lendable on the same terms.'
     - 'O (disanalogy): Printed books wear out and cannot be copied; files do not wear out.'
     map: P1 + P2 -> C; O -x P2
-    why: Both sides have a point; the publisher's difference is relevant to how long a licence lasts, but less
+    why: Both sides have a point; the publisher's difference is relevant to how long a license lasts, but less
       so to "one reader at a time", which the library already accepts.
     use: practice
     difficulty: 2
@@ -1096,16 +1096,16 @@ entries:
     domain: internet and gaming
     era: current
     author: course
-    work: Pupil's proposal to a school's head of sport
+    work: Student's proposal to a school's head of sport
     year: 2026
     checked: written
     topic: esports-in-schools
     stance: for
-    proposition: The school should recognise an esports team as an official school sport.
+    proposition: The school should recognize an esports team as an official school sport.
     contested: false
     quality: mixed
     passage: >-
-      The school already counts the chess club as a sport for the purposes of team colours and trips. Chess
+      The school already counts the chess club as a sport for the purposes of team colors and trips. Chess
       is played sitting down, against an opponent, and it rewards practice, strategy and keeping calm under
       pressure. So is a team esports match, and an esports team has to work together, which chess players
       don't. If chess counts, esports should count.

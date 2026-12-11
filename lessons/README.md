@@ -339,11 +339,11 @@ label (or the outline view):
 - Each link scores a point for the type and a point for the quality. A wrong
   type earns neither.
 - Links you don't list aren't asked about.
-- Once a student evaluates a link, it shows their judgement without relying
-  on colour: deductive links stay solid (filled arrowhead, square "∴" badge);
+- Once a student evaluates a link, it shows their judgment without relying
+  on color: deductive links stay solid (filled arrowhead, square "∴" badge);
   inductive links turn dashed (open arrowhead, rounded "≈" badge). The label
   becomes the verdict ("✓ VALID", "✗ WEAK"…), and links judged invalid or
-  weak turn grey with a circled ✗ on the line. Unevaluated links stay as
+  weak turn gray with a circled ✗ on the line. Unevaluated links stay as
   they were ("SUPPORTS"), so the style never gives the answer away.
 
 See `butler.yaml` for an example with one link of each kind.
@@ -473,7 +473,7 @@ How students use it:
   names the correct option, so write `why` and `hint` as questions that point
   back at the text, as for `mistakes`.
 - The step is passed, and the next step unlocks, when every question is right.
-- A conclusion, reword, or evaluate step finds its neighbouring structure step
+- A conclusion, reword, or evaluate step finds its neighboring structure step
   by skipping over quiz steps.
 
 Scoring: a quiz step earns credit only once passed. Then it earns the mean, over
@@ -626,7 +626,7 @@ structure, reword (`rewording: choose`) or evaluate step:
   the conclusion was right on the last check and how many links were, plus
   your `mistakes` message if the student drew that link; for a conclusion step,
   how to tell the main conclusion (or explanandum) from the rest; for reword
-  and evaluate steps, what makes a good wording or judgement, and how many were
+  and evaluate steps, what makes a good wording or judgment, and how many were
   right.
 
   ```yaml

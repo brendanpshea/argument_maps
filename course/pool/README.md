@@ -72,7 +72,7 @@ law, science, war and politics, ethics, family, sport, crime, technology …):
   *Harry Potter*, Tolkien, *Star Trek*: a villain's justification, a council
   debating what to do, a mentor's advice, a hero's dilemma.
 
-Many of the best are arguments to criticise; some are good arguments. Say which
+Many of the best are arguments to criticize; some are good arguments. Say which
 in `why`.
 
 Rules for these entries:
@@ -191,7 +191,7 @@ arguments we write ourselves. They represent how people really reason about an
 issue; nobody said them.
 
 - **Never a quotation.** On a slide a course-written passage is never in
-  quotation marks, never attributed to a person, organisation or publication,
+  quotation marks, never attributed to a person, organization or publication,
   and the teacher Note says "Written for the course". The text sits in
   `passage:`, not `quote:`, so it cannot be mistaken for one.
 - **How they are marked.** `author: course` and `checked: written` (a level
@@ -209,7 +209,7 @@ issue; nobody said them.
   `practice`, `activity` or `check`, matching the deck's Model, Practice,
   activity and Check steps.
 - **Numbers.** Either none, or plainly illustrative inside the passage ("suppose
-  a survey of 400…", "say it costs £90"), with a `figures:` line saying so. Never
+  a survey of 400…", "say it costs $90"), with a `figures:` line saying so. Never
   a figure that reads like a real finding, and never a real study, agency,
   company, person or publication.
 - **People.** Mostly unnamed ("my son", "our manager"). Where a name helps, an

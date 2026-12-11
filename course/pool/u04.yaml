@@ -1,4 +1,4 @@
-# Unit 4 pool: guarantee and likelihood. Quotation marks inside quotations are normalised to single quotes.
+# Unit 4 pool: guarantee and likelihood. Quotation marks inside quotations are normalized to single quotes.
 # `checked` is the LOWEST level among the quotes in the entry. 22 real-world entries (brief asks 25; see report) plus 6 popular entries at the end.
 unit: 4
 entries:
@@ -131,7 +131,7 @@ entries:
     paraphrase: false
     checked: page
     checked_against: "mill.txt, lines 11080-11084; typographic apostrophe normalised"
-    context: "Mill asks why 'all swans are white' turned out false when Europeans met black swans, while 'no men have their heads below their shoulders' is still safe. His answer is that colour varies a lot in birds and body plan hardly varies at all, so some inductions are much stronger than others."
+    context: "Mill asks why 'all swans are white' turned out false when Europeans met black swans, while 'no men have their heads below their shoulders' is still safe. His answer is that color varies a lot in birds and body plan hardly varies at all, so some inductions are much stronger than others."
     standard_form:
       - "P1: All swans observed over thousands of years were white."
       - "C1: All swans are white."
@@ -291,9 +291,9 @@ entries:
     paraphrase: false
     checked: page
     checked_against: "PMC9885521 (https://pmc.ncbi.nlm.nih.gov/articles/PMC9885521/, downloaded; Cochrane Database Syst Rev, published 30 Jan 2023, CD006207.pub6), Plain-language/Authors' conclusions text; wording corrected from 'randomised controlled trials' to 'RCTs' to match. The same text confirms P2 (adherence low in many studies; risk of bias mostly high or unclear). NOT verified: the editor's March 2023 reply (cochrane.org could not be opened; known only from web-search summaries), so quote it only after checking that page."
-    context: "A review of trials on masks and similar measures was widely quoted as showing 'masks don't work'. The editor of the publishing organisation replied that the review found the evidence inconclusive, not that masks do nothing."
+    context: "A review of trials on masks and similar measures was widely quoted as showing 'masks don't work'. The editor of the publishing organization replied that the review found the evidence inconclusive, not that masks do nothing."
     standard_form:
-      - "P1: The pooled randomised trials did not show a clear reduction in infection with masks."
+      - "P1: The pooled randomized trials did not show a clear reduction in infection with masks."
       - "P2 (unstated): The trials had low adherence and high risk of bias."
       - "C (as widely reported): Masks do not work. / C (editor): The question cannot be settled from these trials."
     reconstructed: true
@@ -382,7 +382,7 @@ entries:
     paraphrase: false
     checked: page
     checked_against: "PMC6298200 (downloaded), abstract, 'Conclusions' (both sentences, exact). The 'Results' text gives 0% death or major injury in both groups, and says participants were on aircraft at a mean height of 0.6 m, against a mean of 9146 m for people who were screened but not enrolled."
-    context: "Doctors ran a real randomised trial of parachutes, and found that people who jumped with one fared no better than people who jumped without. The twist is that the aircraft were parked on the ground, and the authors say so themselves."
+    context: "Doctors ran a real randomized trial of parachutes, and found that people who jumped with one fared no better than people who jumped without. The twist is that the aircraft were parked on the ground, and the authors say so themselves."
     standard_form:
       - "P1: In this trial, jumpers with parachutes and jumpers without parachutes were equally unharmed."
       - "P2: The jumps were from stationary aircraft about 0.6 metres up."
@@ -390,7 +390,7 @@ entries:
       - "C: The trial gives almost no support for the claim that parachutes do not help in real jumps."
     reconstructed: true
     map: "P1 + P2 + P3 -> C"
-    why: "A published, tongue-in-cheek example of premises that are true and a generalisation that is very weak because the sample differs from the case we care about; the authors themselves flag it. Good for 'strong versus weak' without any statistics."
+    why: "A published, tongue-in-cheek example of premises that are true and a generalization that is very weak because the sample differs from the case we care about; the authors themselves flag it. Good for 'strong versus weak' without any statistics."
     use: lecture example
     difficulty: 1
 
@@ -432,11 +432,11 @@ entries:
     paraphrase: false
     checked: page
     checked_against: "pg1661.txt (https://www.gutenberg.org/cache/epub/1661/pg1661.txt), 'A Scandal in Bohemia', Holmes's reply to Watson; also salmon.txt lines 4603-4605 (Holmes speech, mid-passage; italics not in either text)"
-    context: "Holmes tells his friend Watson that he can see Watson has gone back to practising medicine. Holmes lists three clues: a chemical smell, a stain on a finger, and a bulge in a hat."
+    context: "Holmes tells his friend Watson that he can see Watson has gone back to practicing medicine. Holmes lists three clues: a chemical smell, a stain on a finger, and a bulge in a hat."
     standard_form:
       - "P1: Watson smells of iodoform, has a black mark of nitrate of silver on his finger, and has a stethoscope in his hat."
       - "P2 (unstated): People with these signs are almost always active doctors."
-      - "C: Watson is practising medicine again."
+      - "C: Watson is practicing medicine again."
     reconstructed: false
     map: "P1 + P2 -> C"
     why: "Salmon uses this passage to say that Holmes's 'deductions' are really strong inductive arguments, and that the unstated premise needed to make them valid ('every pair of boots scored by cuts…') is less plausible than the conclusion; a good bridge to the counterexample test."
@@ -684,13 +684,13 @@ entries:
     passage: >-
       The sign on Mill Street says permits are needed "Mon–Fri, 8 a.m.–6 p.m." My ticket was issued at 7:40
       a.m. on a Saturday. Whatever else is true, I did not need a permit at that time, and the ticket should
-      be cancelled.
+      be canceled.
     standard_form:
     - 'P1: On Mill Street a permit is needed only Monday to Friday, 8 a.m. to 6 p.m.'
     - 'P2: The ticket was issued at 7:40 a.m. on a Saturday.'
     - 'IC: No permit was needed at that time.'
-    - 'P3 (unstated): A ticket for not having a permit when none was needed should be cancelled.'
-    - 'C: The ticket should be cancelled.'
+    - 'P3 (unstated): A ticket for not having a permit when none was needed should be canceled.'
+    - 'C: The ticket should be canceled.'
     map: P1 + P2 -> IC; IC + P3 -> C
     why: >-
       A clean everyday deduction: if the sign and the time are as stated, the conclusion cannot be false.
@@ -712,12 +712,12 @@ entries:
     quality: good
     passage: >-
       You can't go on that trip with your current passport, I'm afraid. The country you're visiting
-      requires a passport valid for at least six months after you arrive. You land on 3 June, and your
-      passport runs out on 20 October. That's under five months.
+      requires a passport valid for at least six months after you arrive. You land on June 3, and your
+      passport runs out on October 20. That's under five months.
     standard_form:
     - 'P1: The country requires at least six months'' validity after arrival.'
-    - 'P2: Arrival is 3 June; the passport expires 20 October, less than six months later.'
-    - 'C: The traveller cannot enter with this passport.'
+    - 'P2: Arrival is June 3; the passport expires October 20, less than six months later.'
+    - 'C: The traveler cannot enter with this passport.'
     map: P1 + P2 -> C
     why: Conclusion first, then two premises that guarantee it; students can check that no story makes the
       premises true and the conclusion false (the only way out is a false premise).
@@ -769,7 +769,7 @@ entries:
     standard_form:
     - 'P1: Gales from the west are forecast for Friday.'
     - 'P2: In six winters, the morning ferry has almost never sailed in a westerly gale.'
-    - 'C: The Friday ferry will probably be cancelled.'
+    - 'C: The Friday ferry will probably be canceled.'
     map: P1 + P2 -> C
     why: >-
       A strong inductive argument: the premises make the conclusion likely, not certain (the forecast
@@ -782,7 +782,7 @@ entries:
     domain: environment
     era: current
     author: course
-    work: Neighbourhood gardening group message
+    work: Neighborhood gardening group message
     year: 2026
     checked: written
     topic: hosepipe-bans
@@ -1090,7 +1090,7 @@ entries:
     - 'P1: Voting is a right.'
     - 'P2: A right includes the freedom not to exercise it.'
     - 'IC: People are free not to vote.'
-    - 'P3 (unstated): The law should not penalise people for using a freedom they have a right to.'
+    - 'P3 (unstated): The law should not penalize people for using a freedom they have a right to.'
     - 'C: Voting should not be made compulsory.'
     map: P1 + P2 -> IC; IC + P3 -> C
     why: >-

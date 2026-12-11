@@ -27,7 +27,7 @@ entries:
   reconstructed: false
   map: P1 -> P2 -> P3 + P4 -> C
   why: 'Premises and a conclusion that the speaker never states; a clear chain students can put into standard
-    form. It is also a good argument to criticise: P3 is a generalisation, and the chain is weak at its
+    form. It is also a good argument to criticize: P3 is a generalization, and the chain is weak at its
     last link.'
   use: lecture example
   difficulty: 1
@@ -175,7 +175,7 @@ entries:
   map: 'P1 -> C; Lisa: same pattern -> absurd result -x C'
   why: 'Homer offers an explanation (the patrol is why there are no bears) that is no better supported
     than a rock. Lisa''s reply is a ready-made method: test the pattern on a silly case. A good argument-or-explanation-in-disguise
-    and a bad one to criticise.'
+    and a bad one to criticize.'
   use: counterfeit
   difficulty: 2
 - id: u01-moneyball-last-dog
@@ -288,7 +288,7 @@ entries:
   reconstructed: true
   map: P1 + P2 + P3 -> C
   why: 'A long chain of ''therefores'' whose key premise is backed only by ''as everyone knows'' and which
-    is false. A good one to criticise: the form is valid-looking, but the premises are bluster, and Vizzini
+    is false. A good one to criticize: the form is valid-looking, but the premises are bluster, and Vizzini
     ends dead.'
   use: counterfeit
   difficulty: 2
@@ -345,7 +345,7 @@ entries:
   reconstructed: false
   map: '''Harry wants attention'' => he says it; (nothing about whether it is so)'
   why: 'The Ministry explains why Harry says it rather than whether it is true: a belief explained away.
-    Students see the difference between ''why does he believe it?'' and ''is it so?''. A good one to criticise,
+    Students see the difference between ''why does he believe it?'' and ''is it so?''. A good one to criticize,
     sharpened by the fact that the claim is true in the story.'
   use: counterfeit
   difficulty: 2
@@ -367,16 +367,16 @@ entries:
   contested: false
   quality: good
   passage: >-
-    The council is about to vote on library fines again, so here is my view. Scrap them. The money they
+    The city council is about to vote on library fines again, so here is my view. Scrap them. The money they
     raise is tiny next to the cost of the staff time spent chasing it. And the people who stop coming
-    because they owe a few pounds are exactly the ones a library is for: children, and families who
+    because they owe a few dollars are exactly the ones a library is for: children, and families who
     can't spare the cash. My son stopped borrowing for a whole year over a lost book.
   standard_form:
   - 'P1: Fines raise less money than it costs to collect them.'
   - 'P2: Fines drive away the children and poorer families a library most exists to serve.'
   - 'C: The library should stop charging late fines.'
   map: P1 -> C; P2 -> C
-  why: The conclusion ("Scrap them") comes second, after a lead-in sentence, and the son's story is colour
+  why: The conclusion ("Scrap them") comes second, after a lead-in sentence, and the son's story is color
     rather than a premise; students must find the two reasons and see that each works alone.
   use: worked example
   difficulty: 1
@@ -386,7 +386,7 @@ entries:
   domain: work and business
   era: current
   author: course
-  work: Note taped to a shop door
+  work: Note taped to a store door
   year: 2026
   checked: written
   topic: small-shop-closures
@@ -404,7 +404,7 @@ entries:
   - 'X3: All of it has sold.'
   map: X1 + X2 + X3 => E
   why: >-
-    A clean everyday explanation: nobody doubts the shop is shut, so the note says why, not that it is;
+    A clean everyday explanation: nobody doubts the store is shut, so the note says why, not that it is;
     "so" appears but introduces a cause, not a conclusion. The three explainers only work together.
   use: worked example
   difficulty: 1
@@ -414,7 +414,7 @@ entries:
   domain: transport
   era: current
   author: course
-  work: Speaker at a town-council meeting
+  work: Speaker at a city-council meeting
   year: 2026
   checked: written
   topic: hire-e-scooters
@@ -424,15 +424,15 @@ entries:
   quality: mixed
   passage: >-
     I use a wheelchair, and since these hire scooters arrived I have had to turn back on my own street
-    four times because one was lying across the pavement. The company says riders should park them in the
+    four times because one was lying across the sidewalk. The company says riders should park them in the
     bays. They don't. A scheme that relies on thousands of strangers being tidy, with no one fined when
-    they aren't, will block pavements. I'm asking you not to renew the contract.
+    they aren't, will block sidewalks. I'm asking you not to renew the contract.
   standard_form:
   - 'P1: The scheme relies on riders parking in the bays, with no penalty when they do not.'
   - 'P2: Riders often do not park in the bays.'
-  - 'P3 (unstated): A scheme that regularly blocks pavements for disabled people should not continue.'
-  - 'IC: The scheme will keep blocking pavements.'
-  - 'C: The council should not renew the e-scooter contract.'
+  - 'P3 (unstated): A scheme that regularly blocks sidewalks for disabled people should not continue.'
+  - 'IC: The scheme will keep blocking sidewalks.'
+  - 'C: The city council should not renew the e-scooter contract.'
   map: P1 + P2 -> IC; IC + P3 -> C
   why: The conclusion is the last sentence and is a request; the personal story is evidence for P2. Good
     for asking whether a fix (fines, docking) would remove the reason, which previews objections in unit 3.
@@ -473,12 +473,12 @@ entries:
   domain: sport
   era: current
   author: course
-  work: Football fan's post on a club forum
+  work: Soccer fan's post on a club forum
   year: 2026
   checked: written
   topic: video-referees
   stance: against
-  proposition: Video review of referees' decisions should be kept in football.
+  proposition: Video review of referees' decisions should be kept in soccer.
   contested: false
   quality: mixed
   passage: >-
@@ -510,15 +510,15 @@ entries:
   contested: false
   quality: good
   passage: >-
-    People ask me why the queue outside on Thursdays now goes round the corner. Most of the new faces are
+    People ask me why the line outside on Thursdays now goes round the corner. Most of the new faces are
     in work. Their rent has gone up, their energy bills have gone up, and their pay hasn't. When the
     money runs out in the last week of the month, food is the one bill that can be cut.
   standard_form:
-  - 'E: The Thursday queue at the food bank is much longer than it was.'
+  - 'E: The Thursday line at the food bank is much longer than it was.'
   - 'X1: Many working households have seen rents and energy bills rise faster than pay.'
   - 'X2: When money runs short, food is the bill people can cut.'
   map: X1 + X2 => E
-  why: The speaker treats the longer queue as known to everyone and gives its cause; students tempted to
+  why: The speaker treats the longer line as known to everyone and gives its cause; students tempted to
     call it an argument "for" something political can use the doubt test to see it is an explanation.
   use: worked example
   difficulty: 1
@@ -528,7 +528,7 @@ entries:
   domain: animals
   era: current
   author: course
-  work: Comment on a council consultation page
+  work: Comment on a city council consultation page
   year: 2026
   checked: written
   topic: dogs-on-beaches
@@ -575,7 +575,7 @@ entries:
   - 'As argument: P1: New starters learn much more slowly when everyone is remote. P2: They learn by overhearing
     colleagues. P3 (unstated): Faster learning for new starters is worth the cost to everyone else. C: Staff
     should be in three days a week.'
-  map: X => E (as an explanation of the decision); P1 + P2 + P3 -> C (as a defence of it)
+  map: X => E (as an explanation of the decision); P1 + P2 + P3 -> C (as a defense of it)
   why: The decision is already made, so the manager is explaining it; but staff who doubt it is a good
     decision will hear an argument. Good for the 1B point that context, not wording, decides.
   use: activity
@@ -602,7 +602,7 @@ entries:
   - '(Every other sentence restates that the machines are bad; nothing says what goes wrong.)'
   map: C (no premises; "because these machines simply do not work" restates the complaint)
   why: Looks like an argument ("because") but every sentence repeats one complaint in stronger words. Ask
-    students what one real reason (an unexpected-item error, a queue for an assistant) would add.
+    students what one real reason (an unexpected-item error, a line for an assistant) would add.
   use: practice
   difficulty: 1
 - id: u01-cw-wealth-tax-jealousy
@@ -698,34 +698,34 @@ entries:
   domain: local government
   era: current
   author: course
-  work: Council notice and a resident's letter in reply
+  work: City Council notice and a resident's letter in reply
   year: 2026
   checked: written
   topic: streetlight-switch-off
   stance: against
-  proposition: The council should switch off residential streetlights from midnight to 5 a.m.
+  proposition: The city council should switch off residential streetlights from midnight to 5 a.m.
   contested: true
   quality: mixed
   length: long
   words: 155
   passage: >-
-    [Council notice:] From 1 October, lights on residential streets will be switched off between midnight
+    [City Council notice:] From October 1, lights on residential streets will be switched off between midnight
     and 5 a.m. Energy prices have risen sharply, and these hours account for a large share of the
     lighting bill while very few people are out. Main roads and junctions will stay lit.
 
-    [Resident's letter:] I understand why the council is doing this; I just think it's wrong. "Very few
-    people are out" means very few of the council's staff are out. Nurses, cleaners and bakers walk home
+    [Resident's letter:] I understand why the city council is doing this; I just think it's wrong. "Very few
+    people are out" means very few of the city council's staff are out. Nurses, cleaners and bakers walk home
     at those hours, and a lot of them are women walking alone. If even one of them is attacked on a dark
     street, the savings will look very small. There are cheaper options, such as dimming the lights by
     half, which other towns have tried. Dim them, by all means, and keep the main routes home from the hospital and the bus station fully lit. But please don't switch them off.
   standard_form:
-  - 'Explanation (council): E: Lights will go off from midnight to 5. X1: Energy prices have risen. X2: Those
+  - 'Explanation (city council): E: Lights will go off from midnight to 5. X1: Energy prices have risen. X2: Those
     hours are a large share of the bill. X3: Few people are out then.'
   - 'Argument (resident): P1: Night workers, many of them women alone, walk home at those hours. P2: Darkness
-    puts them at greater risk. P3: Dimming the lights would save money with less risk. C: The council should
+    puts them at greater risk. P3: Dimming the lights would save money with less risk. C: The city council should
     dim the lights rather than switch them off.'
   map: X1 + X2 + X3 => E; P1 + P2 -> IC (switching off is too risky); IC + P3 -> C
-  why: A longer end-of-lecture case. The council explains a decision; the resident accepts the explanation
+  why: A longer end-of-lecture case. The city council explains a decision; the resident accepts the explanation
     ("I understand why") but argues against the decision, and attacks X3 on the way.
   use: activity
   difficulty: 3
@@ -735,12 +735,12 @@ entries:
   domain: transport
   era: current
   author: course
-  work: Plumber's letter to a city councillor
+  work: Plumber's letter to a city councilor
   year: 2026
   checked: written
   topic: congestion-charging
   stance: against
-  proposition: The city should charge drivers to enter the centre at peak times.
+  proposition: The city should charge drivers to enter the center at peak times.
   contested: true
   quality: good
   passage: >-
@@ -776,14 +776,14 @@ entries:
   contested: true
   quality: good
   passage: >-
-    My father ran a hardware shop for forty years and paid income tax on every penny he made. What he saved,
+    My father ran a hardware store for forty years and paid income tax on every penny he made. What he saved,
     he saved from money that had already been taxed. Taxing it again when he dies, at the very moment the
     family is grieving, is a second bite at the same apple. It also punishes exactly what we should want
     people to do, which is work, save and leave something for their children. Raising it is the wrong way to go.
   standard_form:
   - 'P1: Savings left at death were built from income that was already taxed.'
   - 'IC1: Inheritance tax taxes the same money twice.'
-  - 'P2: It penalises working, saving and providing for children, which should be encouraged.'
+  - 'P2: It penalizes working, saving and providing for children, which should be encouraged.'
   - 'C: Inheritance tax should not be raised.'
   map: P1 -> IC1; IC1 -> C; P2 -> C
   why: >-
