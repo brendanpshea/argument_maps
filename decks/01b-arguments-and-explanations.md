@@ -189,32 +189,32 @@ Note: Four clicks. Then say the "will be" version aloud and ask what changed.
 
 ---
 
-## Worked example: two well-known lines
+## Worked example: one player, two jobs
 
 <!-- outcome: 1 model -->
 
 <!-- .slide: class="compact" -->
 
-A basketball player at the height of his fame, in a 1997 advertisement:
+Michael Jordan, the basketball player, in a 1997 advertisement:
 
 > I've missed more than 9,000 shots in my career. I've lost almost 300 games. … I've failed over and over and over again in my life. And that is why I succeed.
 
 <p class="credit">Michael Jordan [@jordan-1997]</p>
 
-A detective, about a stranger he has just met:
+A fan, years later, in a debate that never ends:
 
-> He has just come from the tropics, for his face is dark.
+> Jordan is the greatest player of all time. He reached the finals six times and won all six.
 
-<p class="credit">Sherlock Holmes [@doyle-scarlet, ch. 2]</p>
-
-**Explanation, then argument.** Jordan says why he succeeds. Holmes works out where the man has been.
+**Explanation, then argument.** Nobody doubts that Jordan succeeded. Plenty of people doubt that he is the greatest.
 
 Reading:
-Two well-known lines. Michael Jordan takes his success as a known fact, which in 1997 it certainly was, and says what produced it: an explanation, and a surprising one.
+Two passages about the same man. In the first, Jordan takes his success as a known fact, which in 1997 it certainly was. He is not trying to convince anyone that he succeeded. He says what produced it: an explanation, and a surprising one.
 
-Holmes is doing something different. He has no independent knowledge of where the stranger has been. He reasons from the man's dark face to a conclusion about his travels. That is an argument. Turn it round and you get an explanation: "His face is dark because he has just come from the tropics."
+The fan is doing a different job. "The greatest player of all time" is exactly the kind of claim people dispute: other fans will name LeBron James or Kareem Abdul-Jabbar. So the fan cannot just say it. The second sentence is there to give you a reason to accept the first: an argument. Notice that there is no indicator word. The doubt test still sorts it.
 
-Note: The Jordan line is quoted from memory; check before quoting further. Holmes is checked against the Project Gutenberg text.
+The contrast is the point of the doubt test. The subject is the same, and both passages mention winning and losing. What differs is whether the main claim is already accepted. Where it is, the speaker explains it. Where it is not, the speaker argues for it.
+
+Note: The Jordan line is quoted from memory; check before quoting further. The fan's line is ours. Jordan's Bulls won the NBA finals in 1991–93 and 1996–98. Don't let the room settle who is the greatest; ask only what the fan's second sentence is for.
 
 ---
 
