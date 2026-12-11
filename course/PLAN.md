@@ -99,6 +99,9 @@ Rules:
   Brooke, Lady Molly, Violet Strange, Father Brown, early Poirot and Marple, as well as Holmes);
   modern ones (Precious Ramotswe, Benoit Blanc, Veronica Mars, Columbo) are described, not quoted.
   Vary everyday props too: work, sport, cooking, money and travel, not only exams and phones.
+  A planned return is allowed when a later unit applies a new tool to an argument already mapped
+  (3A maps the replies to 2B's Lisbon argument), limited to one block and recorded in the register
+  with `also:`.
 - **The topic register.** `course/topics.yaml` records which lecture or activity owns each story,
   source and current-issue topic, and lists stock examples never to use. `npm run check:repeats`
   fails when a topic turns up anywhere else, including in the same unit's other lecture or its
@@ -202,7 +205,7 @@ argument pool (below).
 |---|---|---|---|---|---|---|---|
 | 1 | Arguments and explanations | What is an argument? | Arguments and explanations | Socrates' trial; Semmelweis | Phone bans; teen mental health | Standard form; drawing a map; the doubt test | Done |
 | 2 | Structure | Reasons that work alone, together, and in chains | Unstated premises | Sherlock Holmes and the dog that did nothing (2A); the problem of evil (2B) | Sugar tax; paid plasma; minimum wage | The cover test in full; finding the missing premise | A step type for standard form |
-| 3 | Objections and replies | Objecting to a premise or to the step | Replies, and when a debate is settled | Turing's 1950 list of objections to thinking machines | Can a chatbot understand? | Where does the objection land? | None (objections and rebuttals exist) |
+| 3 | Objections and replies | Objecting to a premise or to the step | Replies, and when a debate is settled | 3A's first block reopens the Lisbon argument from 2B to map its replies (parked in `course/pool/u03.yaml`), before Turing; then Turing's 1950 list of objections to thinking machines | Can a chatbot understand? | Where does the objection land? | None (objections and rebuttals exist) |
 | 4 | Guarantee and likelihood | Deductive and inductive | Validity by counterexample | Black swans; Russell's chicken | "Every study shows…" | Imagine the premises true: could the conclusion be false? | None (evaluate steps exist) |
 | 5 | If, only if, either-or | Conditionals; necessary and sufficient | Dilemmas and false dilemmas | Euthyphro | "If you have nothing to hide…"; "with us or against us" | Naming the pattern | Pattern-naming question |
 | 6 | Generalizing | From sample to population | Polls, anecdotes and hasty generalization | The 1936 *Literary Digest* poll | Online reviews; who gets studied in psychology | Three questions for a sample | Icon-array graphic |

@@ -125,6 +125,12 @@ if (!deck) {
   const fitDiagram = (slide: Element) => {
     const svgs = [...slide.querySelectorAll<SVGSVGElement>('figure.argmap svg')];
     if (!svgs.length) return;
+    // Two maps side by side share the width in proportion to their own widths, so both are
+    // drawn at the same scale and the boxes in one are not larger than in the other.
+    for (const pair of slide.querySelectorAll<HTMLElement>('.map-pair')) {
+      const widths = [...pair.children].map((col) => col.querySelector<SVGSVGElement>('figure.argmap svg')?.viewBox.baseVal.width ?? 0);
+      if (widths.every((w) => w > 0)) pair.style.gridTemplateColumns = widths.map((w) => `minmax(0, ${w}fr)`).join(' ');
+    }
     const fit = () => {
       for (const svg of svgs) svg.style.maxHeight = '';
       // A few pixels in hand, so rounding never leaves a slide a hair too tall.

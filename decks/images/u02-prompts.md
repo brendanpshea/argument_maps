@@ -192,14 +192,14 @@ Row 3, left to right:
 | Cell | File name | Used on |
 |---|---|---|
 | 1 | `lisbon-ruins.png` | 2B · Lisbon, November 1, 1755 |
-| 2 | `whirlwind.png` | 2B · Worked example: three replies |
-| 3 | `voltaire.png` | 2B · Worked example: a reply with a gap of its own |
-| 4 | `twain.png` | 2B · Try it: find it, then object |
+| 2 | `whirlwind.png` | spare / for 3A: the replies to the Lisbon argument (the Book of Job); no longer used in 2B |
+| 3 | `voltaire.png` | 2B · Putting it together: a punishment? (also for 3A: Pangloss) |
+| 4 | `twain.png` | spare / for 3A: "Little Bessie"; no longer used in 2B |
 | 5 | `pizza-dough.png` | 2B · Worked example: a new subject |
 | 6 | `pharmacy.png` | 2B · Worked example: should pharmacists prescribe? |
 | 7 | `blood-pressure.png` | spare: 2B · Building a map: two premises and a gap (left off because the slide is full) |
-| 8 | `julian.png` | spare: 2B · Worked example: three replies (in place of the whirlwind) |
-| 9 | `laptop-storm.png` | spare: 2B · Try it: find it, then object; check yourself |
+| 8 | `julian.png` | spare / for 3A: the replies to the Lisbon argument (Julian of Norwich); no longer used in 2B |
+| 9 | `laptop-storm.png` | 2B · Try it: find it, then test it |
 
 Cut it with
 

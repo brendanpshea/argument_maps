@@ -15,17 +15,20 @@ topics:
   - { id: semmelweis,      unit: 1, home: 01b, also: [10], match: [Semmelweis, childbed] }
   - { id: sherlock-holmes, unit: 2, home: 02a, also: [1], match: [Holmes, Sherlock, Watson, Silver Blaze, Straker] }
   - { id: feynman-challenger, unit: 2, home: 02b, match: [Feynman, Challenger, O-ring] }
-  - { id: problem-of-evil, unit: 2, home: 02b, also: [8], match: [problem of evil, 'all-powerful', theodicy] }
+  - { id: problem-of-evil, unit: 2, home: 02b, also: [3, 8], match: [problem of evil, 'all-powerful', theodicy] }
   - { id: design-argument, unit: 8, also: [02b], match: [Paley, watchmaker, argument from design] }
   - { id: simpsons-bear-patrol, unit: 2, home: 02b, match: [Bear Patrol, Lisa's rock] }
-  - { id: lisbon-earthquake, unit: 2, home: 02b, match: [Lisbon earthquake, earthquake, Malagrida] }
-  - { id: book-of-job,     unit: 2, home: 02b, match: [Book of Job, whirlwind, Eliphaz] }
-  - { id: voltaire-candide, unit: 2, home: 02b, match: [Voltaire, Candide, Pangloss] }
-  - { id: augustine-free-will, unit: 2, home: 02b, match: [Augustine] }
-  - { id: julian-of-norwich, unit: 2, home: 02b, match: [Julian of Norwich, all shall be well] }
-  - { id: twain-little-bessie, unit: 2, home: 02b, match: [Little Bessie, Mark Twain] }
-  - { id: wiesel-trial-of-god, unit: 2, home: 02b, match: [Wiesel, Trial of God] }
-  - { id: marilyn-adams,   unit: 2, home: 02b, match: [McCord Adams] }
+  - { id: lisbon-earthquake, unit: 2, home: 02b, also: [3], match: [Lisbon earthquake, earthquake, Malagrida] }
+  - { id: book-of-job,     unit: 2, home: 02b, also: [3], match: [Book of Job] }
+  # replies to the Lisbon argument, moved from 2B to 3A (3A reopens the argument to map them)
+  - { id: job-whirlwind-eliphaz, unit: 3, match: [whirlwind, Eliphaz] }
+  - { id: voltaire-lisbon-poem, unit: 2, home: 02b, also: [3], match: [Voltaire] }
+  - { id: voltaire-candide, unit: 3, match: [Candide, Pangloss] }
+  - { id: augustine-free-will, unit: 3, match: [Augustine] }
+  - { id: julian-of-norwich, unit: 3, match: [Julian of Norwich, all shall be well] }
+  - { id: twain-little-bessie, unit: 3, match: [Little Bessie, Mark Twain] }
+  - { id: wiesel-trial-of-god, unit: 2, home: 02b, also: [3], match: [Wiesel, Trial of God] }
+  - { id: marilyn-adams,   unit: 3, match: [McCord Adams] }
   - { id: michael-jordan,  unit: 1, home: 01b, match: [Michael Jordan] }
   - { id: dinosaurs-asteroid, unit: 1, home: 01b, also: [u01], match: [dinosaur, asteroid] }
   - { id: moneyball,       unit: 2, home: 02a, match: [Moneyball, Peter Brand] }
@@ -75,6 +78,7 @@ topics:
   - { id: marathon-knee,   unit: 2, home: 02b, match: [marathon, swollen knee] }
   - { id: house-prices,    unit: 2, home: 02b, match: [house prices] }
   - { id: hay-and-cows,    unit: 2, home: 02b, match: [hay crop] }
+  - { id: wild-mushrooms,  unit: 2, home: 02b, match: [mushroom] }
   # --- fictional worlds for practice sets (see course/worlds.yaml); each is a family of works
   - { id: world-space-crews, unit: 3,  match: [Star Trek, Starfleet, Spock, Star Wars, Jedi, The Martian, Arrakis] }
   - { id: world-classic-fantasy, unit: 4, match: [Wonderland, Mad Hatter, Cheshire, Looking-Glass, Land of Oz, Emerald City, Neverland] }

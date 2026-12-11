@@ -91,7 +91,12 @@ O -x C
 | | Claims with objections are marked automatically from the diagram's structure: **? CHALLENGED** (an amber pill and border) while an objection to it stands unanswered, and **✓ ANSWERED** once every objection to it has been rebutted. With `@n`, the mark changes on the click where the objection or rebuttal appears. This records the state of the debate; it doesn't say who is right. |
 | `# …` or `// …` | A comment. |
 
-#### How a map slide is laid out
+#### Two maps on one slide
+
+Wrap them in `<div class="map-pair">` with each map (and its passage, if it has one) in its own
+inner `<div>`, leaving a blank line after each opening tag and before each closing tag.
+
+### How a map slide is laid out
 
 You don't choose a layout. When the text on a slide would squeeze its map, the slide tries two
 arrangements and keeps whichever draws the map largest: **stacked** (the map at full width, the

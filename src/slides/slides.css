@@ -169,3 +169,6 @@ cite.ref { font-style: normal; }
 @media print { .phone-note { display: none !important; } }
 /* A single line of commentary under a stacked map is a caption: centered, not half a column. */
 .reveal .argmap-stack-text:has(> :only-child) { columns: 1; text-align: center; font-size: 0.75em; }
+
+/* Two maps (each with its passage, if any) side by side: <div class="map-pair"><div>…</div><div>…</div></div>. */
+.reveal .map-pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1em; align-items: start; }

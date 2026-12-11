@@ -1036,6 +1036,124 @@ entries:
     why: "Beane's reply is a bare assertion, not an argument; students must supply the reasoning behind it (P2) and check whether Howe's later reply (a personal risk) is a counter-argument at all, or the kind of reply that does not meet the point. An argument that looks strong but is not shown; use to practice asking for the missing support."
     use: exercise
     difficulty: 2
+  # ---------------- PARKED FROM 2B: the Lisbon argument, reopened in 3A ----------------
+  # Moved out of lecture 2B (unstated premises) because objections and replies are taught here.
+  # 2B maps the argument with its unstated premise U; 3A's first block reopens it to map the replies.
+  # Quotations, citations and verification notes are carried over from the 2B Notes and Readings as checked there.
+  - id: "u03-lisbon-three-replies"
+    pattern: objection to an unstated premise
+    field: philosophy
+    era: past
+    author: "The Book of Job; Augustine of Hippo; Julian of Norwich"
+    work: "Job 1:19, 38:1, 38:4 (King James Version); Augustine's free-will reply (described); Julian of Norwich, Revelations of Divine Love, ch. 27"
+    year: 1390
+    where: "King James Bible, Project Gutenberg ebook 10 [@kjv-1611]; Julian, Revelations of Divine Love, ed. Grace Warrack (1901), Project Gutenberg ebook 52958 [@julian-revelations]"
+    quote: null
+    objection_quote: "Job: 'Where wast thou when I laid the foundations of the earth? declare, if thou hast understanding' (Job 38:4; God answers 'out of the whirlwind', 38:1; Job's children die when 'a great wind from the wilderness' brings their house down, 1:19). Julian: she 'often wondered why by the great foreseeing wisdom of God the beginning of sin was not letted'; the answer she received: 'It behoved that there should be sin; but all shall be well, and all shall be well, and all manner of thing shall be well' (ch. 27)."
+    reply_quote: null
+    paraphrase: false
+    checked: page
+    checked_against: "Job verses checked against the King James text, Project Gutenberg ebook 10 (Job 1:19, 38:1, 38:4). Augustine's free-will reply is described, not quoted, after Wikipedia, 'Augustinian theodicy' (born in Roman Africa, present-day Algeria; evil as the result of the misuse of free will). Julian's words checked against Grace Warrack's 1901 edition, Project Gutenberg ebook 52958, chapter 27; her dates (about 1343 to after 1416), the Black Death in Norwich and 'the earliest surviving English-language works attributed to a woman' follow Wikipedia, 'Julian of Norwich'. 'It behoved' means 'it had to be'; 'letted' means 'prevented'."
+    context: "After the Lisbon earthquake of 1755 (All Saints' Day, churches full; about 10,000 to 40,000 dead), many argued that thousands of innocent deaths show that no good and all-powerful God watches over the world. Lecture 2B finds the argument's unstated premise; three famous replies from inside religious traditions, from three different worlds (the Hebrew Bible; Roman North Africa about 400; England about 1390), all aim at that premise and none denies the deaths."
+    standard_form:
+      - "P1: Thousands of innocent people died in Lisbon."
+      - "U (unstated): A good and all-powerful God would not let thousands of innocent people die like this."
+      - "C: No good and all-powerful God is watching over the world."
+      - "O1 (the Book of Job, to U): We cannot see God's reasons, so we cannot say there were none."
+      - "O2 (Augustine, to U): Much suffering is the price of a world with free people in it."
+      - "O3 (Julian of Norwich, to U): In the end all shall be well."
+    reconstructed: true
+    map: "P1 + U -> C; O1 -x U; O2 -x U; O3 -x U"
+    why: "3A reopens the 2B Lisbon argument for its first block: students already have its map with the dashed premise, so the only new move is drawing objections, and every reply lands on the unstated premise, not on the stated one (nobody denies the deaths). The slide passage and O1-O3 are course-written plain-words summaries; only Julian's 'all shall be well' is a quotation. Weak spot worth raising: the free-will reply fits suffering people cause, but an earthquake is nobody's choice (Rousseau's 1756 letter to Voltaire answered that the crowded, tall houses were people's choice; mentioned, not quoted, after Wikipedia, '1755 Lisbon earthquake'). Marilyn McCord Adams, a priest and philosopher, argued that the worst sufferings can be answered only if God in the end makes good every life that has been through them [@adams-1999]; described, not quoted, after Wikipedia, 'Marilyn McCord Adams' (horrendous evils; all will in the end be saved and restored); check her book before saying more. Keep the tone respectful: these are serious replies and many students hold them."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u03-lisbon-pangloss"
+    pattern: reply with an unstated premise of its own
+    field: fiction
+    domain: ethics
+    era: past
+    author: "Voltaire"
+    work: "Candide, chapters 1 and 5"
+    year: 1759
+    where: "Project Gutenberg ebook 19942 (the 1918 Boni and Liveright edition, translator not named) [@voltaire-candide]"
+    quote: "all that is is for the best. If there is a volcano at Lisbon it cannot be elsewhere. It is impossible that things should be other than they are; for everything is right"
+    objection_quote: null
+    reply_quote: null
+    paraphrase: false
+    checked: page
+    checked_against: "Project Gutenberg ebook 19942, chapter 5 (the quotation above, said by Pangloss to the Lisbon survivors) and chapter 1 ('all being created for an end, all is necessarily for the best end'). 'Created for an end' means made for a purpose."
+    context: "Voltaire, shaken by the news from Lisbon, published Candide in 1759, a short comic novel mocking the reply that this is the best world there could be. Candide's cheerful tutor Pangloss keeps saying so through one disaster after another; they arrive in Lisbon just as the earthquake strikes, and he consoles the survivors."
+    standard_form:
+      - "P: Everything was made for a purpose."
+      - "U (unstated): Whatever was made for a purpose was made for the best purpose."
+      - "C: Everything is for the best, even this earthquake."
+    reconstructed: true
+    map: "P + U -> C; then, on the Lisbon map, Pangloss's conclusion as an objection to the Lisbon unstated premise"
+    why: "3A reopens the 2B Lisbon argument for its first block; this is a reply whose own gap is the point: U is true only if the world's maker is perfectly good and all-powerful, which is what the Lisbon argument questions, so the reply silently assumes what it was meant to show. Good for 'a reply can have its own weak premise'. The slide passage (P, C) was course-written. Candide is satire: say plainly that it mocks one philosophical reply, not religious belief as a whole, and that the serious replies (u03-lisbon-three-replies) are not Pangloss's."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u03-lisbon-little-bessie"
+    pattern: objection to a reply
+    field: fiction
+    domain: family
+    era: past
+    author: "Mark Twain"
+    work: "Little Bessie, chapter 1"
+    year: 1908
+    where: "Wikisource, 'Little Bessie' (https://en.wikisource.org/w/index.php?title=Little_Bessie&action=raw), chapter 1 [@twain-bessie]"
+    quote: "to discipline us and make us better"
+    objection_quote: "But he died, mamma, and so it couldn't make him good"
+    reply_quote: null
+    paraphrase: false
+    checked: page
+    checked_against: "Wikisource, 'Little Bessie', chapter 1 (no scan behind the page). The mother's lines used: God sends suffering 'to discipline us and make us better', and God gave Billy Norris typhus 'to discipline him and make him good'. Bessie's reply: 'But he died, mamma, and so it couldn't make him good' ('couldn't' is in italics in the text). Written about 1908 and first published in 1972, so it may still be in copyright: quote only these short phrases. The story's later chapters are sharper; do not assign them without reading them first."
+    context: "Bessie, nearly three, asks her mother why a boy she knew, Billy Norris, caught typhus and died. Her mother answers that God sends suffering to make people better, and Bessie answers back with the one fact that defeats it; the mother then gives up that answer and tries another, then another, until she says Bessie will understand when she is grown."
+    standard_form:
+      - "P (mother): Billy caught typhus."
+      - "U (unstated): Every illness God sends is meant to make the sick person better."
+      - "C (mother): God sent it to make him good."
+      - "O (Bessie, to U): But he died, so it couldn't make him good."
+    reconstructed: true
+    map: "P + U -> C; O -x U"
+    why: "3A reopens the 2B Lisbon argument for its first block; this is a reply to a reply (the mother's answer is a version of the 'suffering makes us better' reply), and Bessie's objection lands on its unstated premise, not on the stated one. Twain is mocking easy answers; Bessie's questions are hard ones that serious believers ask too. Note the copyright caution above. A slide question may paraphrase the mother as 'roughly'."
+    use: lecture example
+    difficulty: 2
+
+  - id: "u03-lisbon-punishment-voltaire"
+    pattern: objection to an unstated premise
+    field: history
+    era: past
+    author: "Gabriel Malagrida; Voltaire"
+    work: "Malagrida, pamphlet on the earthquake (1756), in English in Kendrick, The Lisbon Earthquake, p. 137; Voltaire, Poem on the Lisbon Disaster (1756)"
+    year: 1756
+    where: "Kendrick, The Lisbon Earthquake (American edition 1957), p. 137, on archive.org [@kendrick-1957]; Voltaire, 'Poem on the Lisbon Disaster', tr. Joseph McCabe (1912), in Toleration and Other Essays, Project Gutenberg ebook 64858 [@voltaire-lisbon]"
+    quote: "Learn, O Lisbon, that the destroyers of our houses, palaces, churches, and convents, the cause of the death of so many people … are your abominable sins, and not comets, stars, vapours and exhalations, and similar natural phenomena"
+    objection_quote: "What crime, what sin, had those young hearts conceived / That lie, bleeding and torn, on mother's breast? / Did fallen Lisbon deeper drink of vice / Than London, Paris, or sunlit Madrid? / In these men dance; at Lisbon yawns the abyss"
+    reply_quote: null
+    paraphrase: false
+    checked: page
+    checked_against: "Malagrida: Kendrick, The Lisbon Earthquake (1957), p. 137, checked on archive.org (https://archive.org/stream/lisbonearthquake010555mbp/lisbonearthquake010555mbp_djvu.txt); one cut is marked; 'vapours' keeps that book's spelling. Voltaire: McCabe's 1912 translation, Project Gutenberg ebook 64858."
+    context: "After the earthquake many preachers told the survivors that God had punished Lisbon for its sins; the most famous was Gabriel Malagrida, an Italian priest who had been a missionary in Brazil. The same year Voltaire answered in a poem: babies died too, and Lisbon was no more wicked than London, Paris or Madrid."
+    standard_form:
+      - "P (preacher): Lisbon was full of sin."
+      - "UP (unstated): God punishes a sinful city by destroying it."
+      - "CP (preacher): The earthquake was God's punishment on Lisbon."
+      - "V1 (Voltaire): Babies died in Lisbon too."
+      - "V2 (Voltaire): Babies have done nothing wrong."
+      - "UV (unstated): A just punishment falls only on those who have done wrong."
+      - "CV (Voltaire): The earthquake was not a punishment."
+    reconstructed: true
+    map: "P + UP -> CP; V1 + V2 + UV -> CV; UV -x UP"
+    why: "3A reopens the 2B Lisbon argument for its first block. In 2B students map these two arguments separately, each with its own dashed premise, and note that they agree about the deaths and disagree about what neither says aloud; 3A draws the disagreement: Voltaire's unstated premise is an objection to the preacher's (UV -x UP). The slide passages in 2B are course-written plain-words versions; the second premise of Voltaire's turns his question into a plain claim."
+    notes:
+      - "Eliphaz, Job's friend, makes the preacher's argument: 'who ever perished, being innocent? or where were the righteous cut off?' (Job 4:7); at the end God says the friends 'have not spoken of me the thing that is right' (Job 42:7). King James text, Project Gutenberg ebook 10 [@kjv-1611]."
+      - "Luke 13:4-5: of eighteen people killed when a tower fell, 'think ye that they were sinners above all men that dwelt in Jerusalem? I tell you, Nay.' King James text, Project Gutenberg ebook 10. (2B keeps a one-sentence description of this.)"
+      - "Elie Wiesel, a survivor of Auschwitz, The Trial of God (in English 1979) [@wiesel-1979]: set in a village (Shamgorod) in 1649 just after a massacre of its Jewish families; an innkeeper, Berish, whose wife and sons were murdered, insists on putting God on trial; the stranger who defends God, arguing that the suffering came because of the people's own sins, turns out to be the Devil (Sam). Described, not quoted, after Wikipedia, 'The Trial of God' (defender makes the arguments of Job's friends, including that suffering is 'all because of our sins'). Its setting includes rape and murder: do not assign it without reading it first. (2B keeps a one-sentence description.)"
+      - "Point for class: many believers reject the punishment view as firmly as Voltaire did, which leaves them at the dashed premise of the original Lisbon argument, asking whether a good God could have a reason."
+    use: lecture example
+    difficulty: 2
   # ---------------- COURSE-WRITTEN (current issues) ----------------
   # Written for the course, not quotations: never put in quotation marks or attribute to anyone.
   # See "Course-written entries" in README.md. checked: written, author: course.
