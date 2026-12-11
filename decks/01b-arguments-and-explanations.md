@@ -152,14 +152,14 @@ Note: Ask which claim each speaker would defend if challenged. Belle would not d
 
 | | As an argument | As an explanation |
 |---|---|---|
-| **because** | "She must be home, because her car is outside." | "She's home because her shift was cancelled." |
+| **because** | "She must be home, because her car is outside." | "She's home because her shift was canceled." |
 | **so** | "The lights are off, so nobody can be in." | "The power failed, so the lights went off." |
 | **since** | "Since he's limping, he must be hurt." | "He's limping since he twisted his ankle." |
 
 "Because", "so" and "since" won't tell you which job is being done. The doubt test will.
 
 Reading:
-Every indicator word from last lecture can also introduce an explanation. Read across each row. "She must be home, because her car is outside": the speaker has not seen her, and the car is the clue. "She's home because her shift was cancelled": the speaker knows she is home and is telling you how that came about.
+Every indicator word from last lecture can also introduce an explanation. Read across each row. "She must be home, because her car is outside": the speaker has not seen her, and the car is the clue. "She's home because her shift was canceled": the speaker knows she is home and is telling you how that came about.
 
 The "must" and "can" in the left-hand column are a clue: words like these show the speaker working something out. But speakers often leave them off, and "She's home, because her car is outside" is still an argument.
 
@@ -173,17 +173,17 @@ Note: Ask students to say each pair aloud; the stress falls differently, and the
 
 <!-- outcome: 1 model -->
 
-"The match was called off because the pitch was flooded."
+"The game was called off because the field was flooded."
 
-<p class="fragment" data-fragment-index="1"><strong>1. Find the pair.</strong> "The match was called off" and "the pitch was flooded".</p>
-<p class="fragment" data-fragment-index="2"><strong>2. Which is the main claim?</strong> The match was called off.</p>
+<p class="fragment" data-fragment-index="1"><strong>1. Find the pair.</strong> "The game was called off" and "the field was flooded".</p>
+<p class="fragment" data-fragment-index="2"><strong>2. Which is the main claim?</strong> The game was called off.</p>
 <p class="fragment" data-fragment-index="3"><strong>3. Doubt test.</strong> That is taken as known.</p>
 <p class="fragment" data-fragment-index="4"><strong>4. So:</strong> an <strong>explanation</strong>. The flooding says why.</p>
 
 Reading:
 Here is the doubt test set out as a procedure. Step 1: find the two claims that "because", "so" or "since" joins. Step 2: decide which of them the passage is about. Step 3: ask whether the speaker treats that claim as doubtful or as known. Step 4: draw the conclusion.
 
-It takes very little to switch jobs. Change one word: "The match *will be* called off, because the pitch is flooded." A claim about the future cannot be treated as already known, so "the match will be called off" needs reasons, and the flooded pitch is offered as one.
+It takes very little to switch jobs. Change one word: "The game *will be* called off, because the field is flooded." A claim about the future cannot be treated as already known, so "the game will be called off" needs reasons, and the flooded field is offered as one.
 
 Note: Four clicks. Then say the "will be" version aloud and ask what changed.
 
@@ -250,15 +250,15 @@ From a school newsletter:
 
 | Read as | The writer would be… | Makes sense? |
 |---|---|---|
-| an argument | using a bus timetable to prove a fall the registers already show | No |
+| an argument | using a bus schedule to prove a fall the registers already show | No |
 | an explanation | saying why attendance fell | **Yes** |
 
 **Charity:** take the reading that makes best sense of what the author is doing.
 
 Reading:
-Sometimes the doubt test has nothing to go on. You don't know who wrote this, or what the readers already knew. Read as an argument, it has the writer trying to convince you of a fact the club registers already record, using the bus timetable as evidence. That is a strange thing to do. Read as an explanation, it says why the clubs emptied, which is just what a newsletter would want to say.
+Sometimes the doubt test has nothing to go on. You don't know who wrote this, or what the readers already knew. Read as an argument, it has the writer trying to convince you of a fact the club registers already record, using the bus schedule as evidence. That is a strange thing to do. Read as an explanation, it says why the clubs emptied, which is just what a newsletter would want to say.
 
-When a passage could be read either way, use the principle of charity from the last lecture, where it guided how you restate an argument: take the reading that makes the best sense of what the author is doing. Here that is the explanation. If you read it as an argument and then complain that a timetable is poor evidence about attendance, you have criticised something the writer never tried to do.
+When a passage could be read either way, use the principle of charity from the last lecture, where it guided how you restate an argument: take the reading that makes the best sense of what the author is doing. Here that is the explanation. If you read it as an argument and then complain that a schedule is poor evidence about attendance, you have criticized something the writer never tried to do.
 
 Note: Written for the course. Ask what the newsletter would have to say for the argument reading to make sense (for example, if a parent had claimed attendance was steady).
 
@@ -352,7 +352,7 @@ All four answer "why?" about something already accepted.
 Reading:
 Not every explanans names a physical cause. We also explain what people do by what they want, explain parts of living things by what they are for, and explain outcomes by rules. The mountaineer George Mallory, asked by a reporter in 1923 why he wanted to climb the highest mountain on Earth, gave a famous purpose explanation in three words.
 
-What the four kinds share is the starting point: a fact that is not in dispute. You do not need to memorise the kinds. They are here so that you recognise an explanation when its explanans is a wish or a rule and not a cause.
+What the four kinds share is the starting point: a fact that is not in dispute. You do not need to memorize the kinds. They are here so that you recognize an explanation when its explanans is a wish or a rule and not a cause.
 
 Note: Mallory's line is as reported by the New York Times in 1923 and may be the reporter's wording. Reference.
 
@@ -392,7 +392,7 @@ Note: Compare the board list of student guesses from the opening.
 
 Q: "Bees dance when they return to the hive. The dance tells the other bees where the flowers are." Explanandum? Explanans? Which kind?
 
-Q: "The flight was cancelled because of fog at the airport." Explanandum? Explanans?
+Q: "The flight was canceled because of fog at the airport." Explanandum? Explanans?
 
 Q: "Because nobody had told him the meeting had moved, Peter sat alone in the wrong room for half an hour." Explanandum? Explanans?
 
@@ -401,7 +401,7 @@ Answer all three before reading on.
 
 (1) Explanandum: bees dance when they return to the hive. Explanans: the dance tells other bees where the flowers are. It is a function explanation: it says what the dance is for.
 
-(2) Explanandum: the flight was cancelled. Explanans: there was fog at the airport. Note that you have to turn "because of fog" into a full claim, just as in standard form.
+(2) Explanandum: the flight was canceled. Explanans: there was fog at the airport. Note that you have to turn "because of fog" into a full claim, just as in standard form.
 
 (3) Explanandum: Peter sat alone in the wrong room for half an hour. Explanans: nobody had told him the meeting had moved. The explanans comes first in this sentence.
 
@@ -450,7 +450,7 @@ X1 + X2 + X3 => E  @5
 <p class="fragment" data-fragment-index="5"><strong>5.</strong> Cover test: no one of these explains the difference alone. One shared arrow.</p>
 
 Reading:
-In March 1847 a colleague of Semmelweis, Jakob Kolletschka, was cut on the finger by a student's knife during an autopsy. Within days he was dead, with the same symptoms as the mothers. Semmelweis asked what the First Clinic had in common with that accident. The medical students began each day dissecting corpses, then walked to the ward and examined women in labour with hands they had barely rinsed. Midwives did no dissections.
+In March 1847 a colleague of Semmelweis, Jakob Kolletschka, was cut on the finger by a student's knife during an autopsy. Within days he was dead, with the same symptoms as the mothers. Semmelweis asked what the First Clinic had in common with that accident. The medical students began each day dissecting corpses, then walked to the ward and examined women in labor with hands they had barely rinsed. Midwives did no dissections.
 
 Here is his explanation as a map, built one step at a time. The explanandum is at the top. The three claims below are his explanans. Try the cover test: that students handle corpses explains nothing about the death rates unless something is carried from the corpses to the mothers, and neither explains the *difference* between the clinics unless midwives do not do the same. The three only work together, so they share one arrow.
 
@@ -462,12 +462,12 @@ Note: Four clicks. He called the something "cadaverous particles"; germs were tw
 
 <!-- outcome: 3 model -->
 
-"The café on the corner closed. The landlord doubled the rent, and a chain coffee shop opened across the road."
+"The café on the corner closed. The landlord doubled the rent, and a chain coffee shop opened across the street."
 
 ```argmap
 E*: The café on the corner closed
 X1: The landlord doubled the rent   @2
-X2: A chain coffee shop opened across the road   @3
+X2: A chain coffee shop opened across the street   @3
 X1 => E  @2
 X2 => E  @4
 ```
@@ -556,14 +556,14 @@ Note: Board: "REAL?" and "RIGHT?" under "WHY?".
 
 <!-- outcome: 4 model -->
 
-"Why do we only use ten per cent of our brains?"
+"Why do we only use ten percent of our brains?"
 
 "Why does sugar make children hyperactive?"
 
 | "Fact" to be explained | Is it a fact? |
 |---|---|
-| We use only ten per cent of our brains | No. Brain scans show activity throughout the brain. |
-| Sugar makes children hyperactive | No. Controlled studies find no effect of sugar on children's behaviour. |
+| We use only ten percent of our brains | No. Brain scans show activity throughout the brain. |
+| Sugar makes children hyperactive | No. Controlled studies find no effect of sugar on children's behavior. |
 
 **Before you ask why, ask whether.**
 
@@ -684,7 +684,7 @@ Answer all three before reading on.
 
 (2) It adds very little. "Lacks a winning mentality" is close to another way of saying "keeps losing", so the explanation is nearly circular. An explanans that adds something: "its three best players have been injured since October", which you could check.
 
-(3) One possible answer for exam pressure: you would expect the rise to be larger in countries and years with more high-stakes testing, and to ease during school holidays. There is no single right answer. What matters is that you named something you could go and look for.
+(3) One possible answer for exam pressure: you would expect the rise to be larger in countries and years with more high-stakes testing, and to ease during school vacations. There is no single right answer. What matters is that you named something you could go and look for.
 
 Note: Five minutes.
 
@@ -763,7 +763,7 @@ Note: Three clicks.
 
 <!-- outcome: 5 teach -->
 
-At a council meeting, to someone who wants a new bus lane:
+At a city council meeting, to someone who wants a new bus lane:
 
 > You only support the bus lane because you don't drive.
 
@@ -819,7 +819,7 @@ Q: "You only think the exam was unfair because you failed it." What has the spea
 
 Q: A friend says the Moon landings were faked. You reply, "People believe that because they distrust the government." Have you given a reason to think the landings were real? What would?
 
-Q: Your phone says it is 30 degrees outside. A friend says, "It says that because it is still showing yesterday's forecast." Should you now doubt that it is 30 degrees? How does this differ from the exam case?
+Q: Your phone says it is 75 degrees outside. A friend says, "It says that because it is still showing yesterday's forecast." Should you now doubt that it is 75 degrees? How does this differ from the exam case?
 
 Reading:
 Answer all four before reading on.
@@ -830,7 +830,7 @@ Answer all four before reading on.
 
 (3) No. You have explained why some people hold the belief, which leaves open whether it is true. A reason would be evidence about the landings themselves: for example, the reflectors left on the Moon's surface, which observatories still bounce lasers off today.
 
-(4) Yes, you should doubt it. In the exam case the speaker explained the believer, and that showed nothing about the exam. Here your friend explains your evidence: the number on the phone was your only reason, and if it is yesterday's number it is no reason at all. It still does not show that it is not 30 degrees. It may be. You now need another reason, such as stepping outside.
+(4) Yes, you should doubt it. In the exam case the speaker explained the believer, and that showed nothing about the exam. Here your friend explains your evidence: the number on the phone was your only reason, and if it is yesterday's number it is no reason at all. It still does not show that it is not 75 degrees. It may be. You now need another reason, such as stepping outside.
 
 Note: Five minutes.
 
@@ -840,14 +840,14 @@ Note: Five minutes.
 
 <!-- outcome: 1, 2, 3, 4, 5 practice -->
 
-> Teenagers today sleep about an hour less on school nights than teenagers did thirty years ago. The reason is biological: at puberty the body clock shifts later, so teenagers cannot fall asleep early, and school still starts at eight. Schools should therefore start no earlier than half past nine.
+> Teenagers today sleep about an hour less on school nights than teenagers did thirty years ago. The reason is biological: at puberty the body clock shifts later, so teenagers cannot fall asleep early, and school still starts at eight. Schools should therefore start no earlier than 9:30.
 
 Q: Which part of this passage explains, and which part argues? Name the explanandum and the explanans. Draw a map of the explanation. Then ask the two questions of it.
 
 Reading:
 This one uses every skill from the lecture. Work through it before reading on.
 
-The first two sentences explain and the last argues. Explanandum: teenagers sleep about an hour less on school nights than they did thirty years ago. Explanans: at puberty the body clock shifts later; and school still starts at eight. The two share one arrow, since a late body clock costs no sleep unless you also have to get up early. The argument's conclusion is that schools should start no earlier than half past nine, with the explanation as its premise.
+The first two sentences explain and the last argues. Explanandum: teenagers sleep about an hour less on school nights than they did thirty years ago. Explanans: at puberty the body clock shifts later; and school still starts at eight. The two share one arrow, since a late body clock costs no sleep unless you also have to get up early. The argument's conclusion is that schools should start no earlier than 9:30, with the explanation as its premise.
 
 Now the two questions. Is the fact real? It is a claim about a change over thirty years, and you would want to see the surveys. Is this the right explanation? Here is a problem to notice: the body clock at puberty has not changed in thirty years, and schools started early then too. So this explanans may explain why teenagers are short of sleep, but not why they sleep less than they used to. A rival, such as phones in bedrooms, would explain the change. Whether the argument for a later start still stands is something to decide for yourself.
 
@@ -908,11 +908,11 @@ Q: Name the explanandum and the explanans: "The lake froze early this year becau
 
 Q: "The bakery sold out by nine. It was a holiday, and a newspaper had praised its bread the day before." In a map, do the two explaining claims share an arrow or get one each?
 
-Q: "Why are people who are born in winter better at maths?" What should you ask first?
+Q: "Why are people who are born in winter better at math?" What should you ask first?
 
 Q: "The power went out because a tree fell on the line, so the food in the freezer will be spoiled by morning." Which claim is explained, and which is argued for?
 
 Reading:
-Answers. (1) Argument: the speaker works out the cold from the early freeze, which is the evidence. (2) Explanandum: the lake froze early this year. Explanans: November was unusually cold. These are the same two facts as in question 1, doing the other job. (3) One each: a holiday alone, or a rave review alone, would go some way to explaining an early sell-out. (4) Whether it is true. Before you ask why, ask whether. (5) The power cut is explained (a tree fell on the line). That the food will be spoiled is argued for, with the power cut as a premise.
+Answers. (1) Argument: the speaker works out the cold from the early freeze, which is the evidence. (2) Explanandum: the lake froze early this year. Explanans: November was unusually cold. These are the same two facts as in question 1, doing the other job. (3) One each: a holiday alone, or a rave review alone, would go some way to explaining an early sell-out. (4) Whether it is true. Before you ask why, ask whether. (5) The power outage is explained (a tree fell on the line). That the food will be spoiled is argued for, with the power outage as a premise.
 
 Note: Five minutes at the end of class, or leave for the reading. One question per outcome, in order.

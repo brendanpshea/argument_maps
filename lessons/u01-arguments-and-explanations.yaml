@@ -10,7 +10,7 @@ description: >-
 #   Warm-up: u01-12-angry-men-i-could-kill-you and u01-harry-potter-love-mark
 #     (real quotations, checked: page); u01-cw-self-checkout-louder (course-written,
 #     last sentence cut); the other five items are written for this activity.
-#   Tutorial (the parcel) and Map 1 (the fountain): written for this activity.
+#   Tutorial (the package) and Map 1 (the fountain): written for this activity.
 #   Map 2: u01-cw-museum-free-entry. Map 3: u01-cw-inheritance-tax-twice.
 #   Map 4: u01-cw-dogs-beach-winter. Explanation 1: u01-cw-food-bank-queues.
 #   Explanation 2: u01-cw-flight-delay-email. On your own:
@@ -107,7 +107,7 @@ parts:
       - task: quiz
         title: Which of these are true?
         instructions: >-
-          Three questions with several right answers each. Tick every statement
+          Three questions with several right answers each. Select every statement
           that is true, and leave the others.
         questions:
           - prompt: Which of the following are true about conclusions and indicator words?
@@ -252,7 +252,7 @@ parts:
                     A single "if" sentence. It says what would follow from what,
                     but offers no reason for anything.
                 - text: >-
-                    The milk went off in two days. The reason is that the fridge
+                    The milk went bad in two days. The reason is that the fridge
                     door doesn't seal any more, so the fridge never gets properly
                     cold.
                   answer: Explanation
@@ -261,12 +261,12 @@ parts:
                     The sour milk is the accepted fact. "The reason is" and "so"
                     introduce its causes here, not reasons to believe it.
                 - text: >-
-                    Irene must have walked the dog already, since the lead is wet
+                    Irene must have walked the dog already, since the leash is wet
                     and hanging by the door.
                   answer: Argument
                   hint: Did the speaker see Irene go out, or are they working it out?
                   explain: >-
-                    "Must have" is a sign of working something out. The wet lead
+                    "Must have" is a sign of working something out. The wet leash
                     is the evidence, and the walk is the conclusion.
 
   # ==================================================================
@@ -278,18 +278,18 @@ parts:
     steps:
       - title: Build your first map
         instructions: >-
-          Belinda finds a parcel on the doorstep and says this to her brother.
+          Belinda finds a package on the doorstep and says this to her brother.
           You will build a map of her argument one move at a time. Follow the
-          box: each move ticks itself off when you have done it.
+          box: each move checks itself off when you have done it.
         passage: |
-          Look at this. {{k1|The parcel on the step has a Scottish postmark}},
-          and {{k2|Aunt Fan is the only person we know in Scotland}}. {{k3|The address
-          is in her spiky handwriting, too.}} So {{kc|the parcel must be from Aunt
+          Look at this. {{k1|The package on the step has a Vermont postmark}},
+          and {{k2|Aunt Fan is the only person we know in Vermont}}. {{k3|The address
+          is in her spiky handwriting, too.}} So {{kc|the package must be from Aunt
           Fan}}.
         coach:
           - say: >-
               Every map starts with the conclusion: the claim Belinda wants her
-              brother to accept. The word "so" points to it: **the parcel must be
+              brother to accept. The word "so" points to it: **the package must be
               from Aunt Fan**. Put it on the map.
             until: { claim: kc }
           - say: Mark it as the main conclusion. It sits at the top of the map.
@@ -300,13 +300,13 @@ parts:
             until: { claim: k3 }
           - say: >-
               Connect it to the conclusion with a support arrow. The arrow means
-              "is a reason for": her handwriting is a reason to think the parcel
+              "is a reason for": her handwriting is a reason to think the package
               is from her.
             until: { relation: { type: support, from: [k3], to: kc } }
           - say: >-
               Two more claims are reasons, but only as a team. Put both on the
-              map: **the parcel on the step has a Scottish postmark** and **Aunt Fan is the only
-              person we know in Scotland**.
+              map: **the package on the step has a Vermont postmark** and **Aunt Fan is the only
+              person we know in Vermont**.
             until: [{ claim: k1 }, { claim: k2 }]
           - say: >-
               Cover test: neither is a reason without the other (a postmark alone
@@ -315,7 +315,7 @@ parts:
             until: { relation: { type: support, from: [k1, k2], to: kc } }
           - say: >-
               That is the whole argument. Read each arrow aloud as "…, so the
-              parcel must be from Aunt Fan". Then check your map.
+              package must be from Aunt Fan". Then check your map.
             until: checked
         answer:
           conclusion: kc
@@ -324,12 +324,12 @@ parts:
             - { type: support, from: [k1, k2], to: kc }
         mistakes:
           - relation: { type: support, from: [k1], to: kc }
-            message: Cover the claim about Scotland. Does a Scottish postmark, by itself, point to Aunt Fan?
+            message: Cover the claim about Vermont. Does a Vermont postmark, by itself, point to Aunt Fan?
           - relation: { type: support, from: [k2], to: kc }
-            message: Cover the postmark. Does knowing where Aunt Fan lives tell you anything about this parcel?
+            message: Cover the postmark. Does knowing where Aunt Fan lives tell you anything about this package?
           - relation: { type: support, from: [k1, k2, k3], to: kc }
             message: >-
-              Cover the two claims about Scotland. Is the handwriting still a
+              Cover the two claims about Vermont. Is the handwriting still a
               reason by itself? If so, it needs its own arrow.
 
       - task: quiz
@@ -337,16 +337,16 @@ parts:
         instructions: Two questions about the map you have just built.
         questions:
           - prompt: >-
-              Suppose Belinda's brother points out that Aunt Fan moved to Wales
+              Suppose Belinda's brother points out that Aunt Fan moved to Oregon
               last year. What happens to Belinda's argument?
             hint: Look at your map. Which arrow depends on where Aunt Fan lives, and which does not?
             options:
               - text: The shared arrow fails, but the handwriting is still a reason.
                 correct: true
               - text: The whole argument fails, because every premise depends on where Aunt Fan lives.
-                why: Cover the claims about Scotland. Is the handwriting still some reason?
-              - text: Nothing changes, because the parcel still has a Scottish postmark.
-                why: If she lives in Wales, what does a Scottish postmark tell you about her?
+                why: Cover the claims about Vermont. Is the handwriting still some reason?
+              - text: Nothing changes, because the package still has a Vermont postmark.
+                why: If she lives in Oregon, what does a Vermont postmark tell you about her?
             explain: >-
               This is what a map shows that a list hides. Knock out one part of a
               shared arrow and that whole reason fails. A separate arrow is
@@ -357,10 +357,10 @@ parts:
             options:
               - text: The arrow from the handwriting means it is a reason for the conclusion by itself.
                 correct: true
-              - text: The postmark and the claim about Scotland share one arrow because neither is a reason without the other.
+              - text: The postmark and the claim about Vermont share one arrow because neither is a reason without the other.
                 correct: true
               - text: The handwriting would need to share an arrow with the postmark to count as a reason.
-                why: Cover everything except the handwriting. Is it still some reason to think the parcel is from her?
+                why: Cover everything except the handwriting. Is it still some reason to think the package is from her?
               - text: The conclusion went at the top because it was the last sentence in the passage.
                 why: If Belinda had said it first, where would it go on the map?
             explain: >-
@@ -377,19 +377,19 @@ parts:
       - task: conclusion
         title: Find the main conclusion
         instructions: >-
-          George writes to his local council. Ask the first question from
-          lecture 1A: what is George asking the council to believe or do? Click
+          George writes to his local city council. Ask the first question from
+          lecture 1A: what is George asking the city council to believe or do? Click
           that claim, then press Check. Tip: one indicator word points straight
           at it.
         passage: |
-          {{f1|Victoria Park has had no drinking fountain since the old one by
+          {{f1|Lincoln Park has had no drinking fountain since the old one by
           the bandstand was taken out years ago.}} {{f2|A fountain would cut the
-          number of plastic bottles that overflow the park bins every summer
+          number of plastic bottles that overflow the park trash cans every summer
           weekend.}} {{f3|A fountain would also give children and older people
           a free drink on the hottest days, when they need one most.}} So {{fc|the
-          council should put a drinking fountain back in the park}}.
+          city council should put a drinking fountain back in the park}}.
         conclusionHints:
-          f1: Is George trying to convince the council of that, or telling them how things stand now?
+          f1: Is George trying to convince the city council of that, or telling them how things stand now?
           f2: That is one of George's reasons. What is it a reason for? Look for the word "so".
           f3: That is one of George's reasons. What is it a reason for? Look for the word "so".
 
@@ -407,7 +407,7 @@ parts:
         strongHint: >-
           George gives two reasons, and each is a reason with the other covered,
           so the map has two arrows. One sentence only describes the park as it
-          is now: does it give the council any reason to act?
+          is now: does it give the city council any reason to act?
         mistakes:
           - relation: { type: support, from: [f2, f3], to: fc }
             message: >-
@@ -416,7 +416,7 @@ parts:
           - relation: { type: support, from: [f1], to: fc }
             message: >-
               Does the history of the old fountain give a reason to put one back,
-              or does it only tell the council what the park is like now?
+              or does it only tell the city council what the park is like now?
           - relation: { type: support, from: [f1, f2], to: fc }
             message: Cover the history of the old fountain. Is the point about bottles still a reason by itself?
           - relation: { type: support, from: [f1, f3], to: fc }
@@ -549,7 +549,7 @@ parts:
           the reasons. Ask the two questions from lecture 1A. Which claim is John
           asking readers to accept? Click it, then press Check.
         passage: |
-          {{h1|My father ran a hardware shop for forty years.}} {{h2|Everything my
+          {{h1|My father ran a hardware store for forty years.}} {{h2|Everything my
           father left us came from money he had already paid income tax on.}} {{h3|The
           inheritance tax bill arrives at the very moment a family is
           grieving.}} {{h4|And the tax punishes exactly what we should want
@@ -582,7 +582,7 @@ parts:
           sentence only says whose story this is.
         mistakes:
           - relation: { type: support, from: [h1], to: h5 }
-            message: Is the hardware shop a reason against raising the tax, or the setting for John's story?
+            message: Is the hardware store a reason against raising the tax, or the setting for John's story?
           - relation: { type: support, from: [h2, h3, h4], to: h5 }
             message: >-
               Cover one of these reasons. Do the others still count against
@@ -594,7 +594,7 @@ parts:
           - relation: { type: support, from: [h2, h4], to: h5 }
             message: Would either of these still be a reason if the other were deleted? If so, give each its own arrow.
           - relation: { type: support, from: [h1, h2], to: h5 }
-            message: Cover the hardware shop. Is the point about tax already paid still a reason by itself?
+            message: Cover the hardware store. Is the point about tax already paid still a reason by itself?
 
   # ------------------------------------------------------------------
   - title: "Map 4: Dogs on the beach"
@@ -606,7 +606,7 @@ parts:
         instructions: >-
           One thing is new: the claims are not marked, so you pick them out
           yourself. Tap a sentence to choose it. William posted this on his
-          council's website, where people can comment on a plan. Tap the
+          city council's website, where people can comment on a plan. Tap the
           sentence that states his main conclusion, then press Check.
         passage: |
           {{d1|The summer ban on dogs exists to protect the families who use the
@@ -623,7 +623,7 @@ parts:
         instructions: >-
           Tap the claims that belong in the argument to put them on the map, and
           connect each reason to the conclusion. Use the cover test: two of
-          William's claims only work as a team, like the postmark and Scotland in
+          William's claims only work as a team, like the postmark and Vermont in
           your first map.
         answer:
           conclusion: d4
@@ -656,7 +656,7 @@ parts:
   # ==================================================================
   # 5. Explanation maps
   # ==================================================================
-  - title: "Explanation 1: The Thursday queue"
+  - title: "Explanation 1: The Thursday line"
     kind: explanation
     claimMode: marked
     rewording: none
@@ -670,8 +670,8 @@ parts:
           Click it, then press Check.
         passage: |
           {{q1|We opened in a church hall in 2011.}} People ask me why {{q2|the
-          queue outside on Thursdays now goes round the corner}}. The reason is
-          that {{q3|most of the new faces are people in work whose rent and
+          line outside on Thursdays now goes round the corner}}. The reason is
+          that {{q3|most of the new faces are people with jobs whose rent and
           energy bills have gone up while their pay hasn't}}. {{q4|When the money
           runs out in the last week of the month, food is the one bill that can
           be cut}}, and that is why they end up here.
@@ -692,10 +692,10 @@ parts:
             - { type: explains, from: [q3, q4], to: q2, grouping: either }
         mistakes:
           - relation: { type: explains, from: [q1], to: q2 }
-            message: Does the year the food bank opened tell you why the queue is longer now?
+            message: Does the year the food bank opened tell you why the line is longer now?
           - relation: { type: explains, from: [q2], to: q3 }
             message: >-
-              Which way does the explaining go? Does a long queue push up
+              Which way does the explaining go? Does a long line push up
               people's rent, or is it the other way round?
           - relation: { type: explains, from: [q4], to: q3 }
             message: Does running out of money at the end of the month explain why rents went up?
@@ -824,13 +824,13 @@ parts:
       - task: conclusion
         title: Find the main conclusion
         instructions: >-
-          Edward, a plumber, wrote this to a city councillor about a plan to
-          charge drivers to enter the city centre at busy times. You are on your
+          Edward, a plumber, wrote this to a city councilor about a plan to
+          charge drivers to enter the city center at busy times. You are on your
           own now: no tips. Tap the sentence that states his main conclusion,
           then press Check.
         passage: |
           I'm writing to you about the plan for a peak-time charge to drive into
-          the city centre. {{g1|The charge would be a mistake.}} {{g2|Plumbers
+          the city center. {{g1|The charge would be a mistake.}} {{g2|Plumbers
           like me, electricians and carers would pay the charge every working
           day, with no way to avoid it.}} {{g3|Most
           people with office jobs who could take the train already do.}} And {{g4|when tradespeople pay more to get to a job, the customer
@@ -905,26 +905,26 @@ parts:
           - prompt: >-
               A manager emails her staff: "From next month everyone will be in the
               office Tuesday to Thursday. I know this isn't popular. The reason is
-              simple: since we went fully remote, new starters have taken twice as
+              simple: since we went fully remote, new hires have taken twice as
               long to get up to speed, because they can't overhear how the rest of
               us handle tricky clients." Charlotte replies to the whole team:
               "She's only doing this because the bosses want to keep an eye on
               us." What has Charlotte done?
             hint: >-
-              Does Charlotte's reply say anything about new starters? What is it
+              Does Charlotte's reply say anything about new hires? What is it
               about?
             options:
               - text: Offered a rival explanation of the decision, without showing that the manager's reason is false.
                 correct: true
-              - text: Shown that new starters don't really learn more slowly.
-                why: Does Charlotte's reply mention new starters at all?
+              - text: Shown that new hires don't really learn more slowly.
+                why: Does Charlotte's reply mention new hires at all?
               - text: Given an argument that everyone should keep working from home.
                 why: Does Charlotte say what should happen? Look for a conclusion.
               - text: Restated the manager's reason in her own words.
                 why: Compare the two. Is "keeping an eye on us" the reason the manager gave?
             explain: >-
               Saying why someone holds a view or made a decision does not show
-              the view is false. The manager's reason about new starters is still
+              the view is false. The manager's reason about new hires is still
               on the table, and Charlotte would need evidence to answer it.
 
           - prompt: Which part of this activity did you find hardest? (Not graded.)

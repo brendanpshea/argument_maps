@@ -54,7 +54,7 @@ export function strongHint(lesson: Lesson, stepIndex: number, result: GradeResul
     case 'evaluate': {
       const right = items.filter((i) => i.status === 'correct').length;
       const total = items.length;
-      return `First the type. Deductive: the arguer presents the premises as guaranteeing the conclusion ("must", "so it follows"). Inductive: as making it likely ("probably", evidence from cases). Then the quality. Valid: if the premises were true, the conclusion could not be false. Strong: given everything on the map, the conclusion is likely.${total ? ` On your last check, ${right} of ${total} judgements were right.` : ''}`;
+      return `First the type. Deductive: the arguer presents the premises as guaranteeing the conclusion ("must", "so it follows"). Inductive: as making it likely ("probably", evidence from cases). Then the quality. Valid: if the premises were true, the conclusion could not be false. Strong: given everything on the map, the conclusion is likely.${total ? ` On your last check, ${right} of ${total} judgments were right.` : ''}`;
     }
     default:
       return '';

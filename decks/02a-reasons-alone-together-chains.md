@@ -4,7 +4,7 @@
 
 Unit 2: Structure
 
-Note: 75 minutes. Opening 6 · The cover test 12 · Separate and shared arrows 14 · Chains 14 · Mixed arguments 14 · Putting it together 10 · Review 5. The deck doubles as the textbook chapter, so it is longer than you will show: slides marked "Reference" in their notes can be left for the reading. Each block teaches one outcome in the same order: the idea, worked examples, then a question the student answers alone. Sherlock Holmes's case "Silver Blaze" is the story thread (the dog, the case against Simpson, the curry chain and the closing map); it is not the topic. The other voices are Susan B. Anthony, Bertrand Russell, Lewis Carroll, John Stuart Mill, the film Moneyball, Steve Jobs, Frederick Douglass and Epicurus, with course-written passages on paying plasma donors, a tax on sweets and a four-day week. Unstated premises are lecture 2B: wherever an argument here needs a premise its author left out, the deck writes it in and says so.
+Note: 75 minutes. Opening 6 · The cover test 12 · Separate and shared arrows 14 · Chains 14 · Mixed arguments 14 · Putting it together 10 · Review 5. The deck doubles as the textbook chapter, so it is longer than you will show: slides marked "Reference" in their notes can be left for the reading. Each block teaches one outcome in the same order: the idea, worked examples, then a question the student answers alone. Sherlock Holmes's case "Silver Blaze" is the story thread (the dog, the case against Simpson, the curry chain and the closing map); it is not the topic. The other voices are Susan B. Anthony, Bertrand Russell, Lewis Carroll, John Stuart Mill, the film Moneyball, Steve Jobs, Frederick Douglass and Epicurus, with course-written passages on paying plasma donors, a tax on candy and a four-day week. Unstated premises are lecture 2B: wherever an argument here needs a premise its author left out, the deck writes it in and says so.
 
 ---
 
@@ -26,11 +26,11 @@ A racehorse has vanished. A police inspector asks Sherlock Holmes:
 Q: What could a dog that did nothing tell a detective? Write down your guess, and why.
 
 Reading:
-Sherlock Holmes is the detective in Arthur Conan Doyle's stories, which first appeared in the 1880s and 1890s. In "Silver Blaze" (1892) the favourite for a big race disappears from a stable on Dartmoor, in the south-west of England, on the night before the stable-boy is found drugged and the trainer, John Straker, is found dead on the moor. The local police inspector, Gregory, has a suspect in custody. Holmes is more interested in something that did not happen.
+Sherlock Holmes is the detective in Arthur Conan Doyle's stories, which first appeared in the 1880s and 1890s. In "Silver Blaze" (1892) the favorite for a big race disappears from a stable on Dartmoor, in the south-west of England, on the night before the stable-boy is found drugged and the trainer, John Straker, is found dead on the moor. The local police inspector, Gregory, has a suspect in custody. Holmes is more interested in something that did not happen.
 
 Write down what you think the dog's silence could show, and why. Keep what you write. By the end of the lecture you will see how Holmes's answer fits into a larger argument, built from reasons that work alone, reasons that work together, and reasons that lead to other reasons.
 
-Note: Two minutes of writing, then a few guesses. Don't give the answer; it comes in the putting-it-together section. The exchange is checked against the Project Gutenberg text of The Memoirs of Sherlock Holmes (ebook 834), "Silver Blaze"; quotation marks normalised to straight ones, speaker labels added, and "remarked Sherlock Holmes" dropped from the last line.
+Note: Two minutes of writing, then a few guesses. Don't give the answer; it comes in the putting-it-together section. The exchange is checked against the Project Gutenberg text of The Memoirs of Sherlock Holmes (ebook 834), "Silver Blaze"; quotation marks normalized to straight ones, speaker labels added, and "remarked Sherlock Holmes" dropped from the last line.
 
 ---
 
@@ -130,14 +130,14 @@ Note: Two clicks' worth of talk, no fragments. Students should say "premise, so 
 In 1872, when New York's law let only men vote, Susan B. Anthony voted in the US election and was arrested. Before her trial she argued that she had broken no law. Her key step, in plain words:
 
 ```passage
-[p1@1: The Constitution says that all persons born or naturalised in the United States are citizens.] [p2@1: Women are persons.] {So}@1 [c@1: women are citizens.]
+[p1@1: The Constitution says that all persons born or naturalized in the United States are citizens.] [p2@1: Women are persons.] {So}@1 [c@1: women are citizens.]
 ```
 
 <p class="fragment" data-fragment-index="2"><strong>1.</strong> Cover P2. Does P1 alone say anything about women? No.</p>
 <p class="fragment" data-fragment-index="3"><strong>2.</strong> Cover P1. Does "women are persons" alone make anyone a citizen? No. They work <strong>together</strong>.</p>
 
 Reading:
-Susan B. Anthony spent most of her life campaigning for women's right to vote in the United States. In November 1872 she and other women in Rochester, New York, voted in the presidential election, and she was arrested for it. While she waited for her trial in 1873 she gave a speech across her county called "Is It a Crime for a U.S. Citizen to Vote?" The Fourteenth Amendment to the Constitution, added in 1868, says that all persons born or naturalised in the United States are citizens. Anthony's case rested on that, plus one more claim. In her own words: "The only question left to be settled now is: Are women persons? And I hardly believe any of our opponents will have the hardihood to say they are not. Being persons, then, women are citizens" [@anthony-1873]. ("Hardihood" means nerve.)
+Susan B. Anthony spent most of her life campaigning for women's right to vote in the United States. In November 1872 she and other women in Rochester, New York, voted in the presidential election, and she was arrested for it. While she waited for her trial in 1873 she gave a speech across her county called "Is It a Crime for a U.S. Citizen to Vote?" The Fourteenth Amendment to the Constitution, added in 1868, says that all persons born or naturalized in the United States are citizens. Anthony's case rested on that, plus one more claim. In her own words: "The only question left to be settled now is: Are women persons? And I hardly believe any of our opponents will have the hardihood to say they are not. Being persons, then, women are citizens" [@anthony-1873]. ("Hardihood" means nerve.)
 
 The passage on the slide is her step in plain words, with both premises stated. Apply the cover test. Cover the second premise: a rule about "all persons" tells you nothing about women until you know that women are persons. Cover the first: being a person does not make anyone a citizen without a rule that says persons born here are citizens. Neither premise is a reason alone, so they share one arrow. This is a rule plus a case, the commonest pair that works together. (She was convicted all the same. Women in every state won the vote in 1920.)
 
@@ -178,7 +178,7 @@ Note: Three clicks. Checked against the quotation printed in Salmon, Introductio
 | "Ned must be on guard tonight: one lad always sits up with the horses, and it is Ned's turn." | Either half alone says nothing about Ned tonight | **Together** |
 | "Edith is honest: she refused the stranger's money, and she told Ned at once." | Each alone is some reason | **Separately** |
 | "Irene took the early train or the late one, and she wasn't on the late one. So she took the early one." | Either alone: nothing follows | **Together** |
-| "Silas's horse may win: it is fast, and the favourite is lame." | Each alone is a weak reason, but a reason | **Separately** |
+| "Silas's horse may win: it is fast, and the favorite is lame." | Each alone is a weak reason, but a reason | **Separately** |
 
 A rule plus a case, or an either-or plus ruling one out, work together.
 
@@ -187,7 +187,7 @@ Four short arguments, using names from "Silver Blaze" and the other Holmes stori
 
 The first is a general rule (one lad always sits up) plus a particular fact (it is Ned's turn). Rules and cases are the most common pair that works together: the rule says nothing about Ned, and "it's Ned's turn" means nothing without the rule. The third is an either-or plus a fact that rules one option out, which is another pair that only works together.
 
-The second and fourth work separately. The fourth is the one to notice. "It is fast" is not much of a reason alone, and neither is "the favourite is lame", but each is *some* reason. The cover test asks whether a premise is a reason at all, not whether it is enough. Two weak separate reasons make a better case than one, and they still get an arrow each.
+The second and fourth work separately. The fourth is the one to notice. "It is fast" is not much of a reason alone, and neither is "the favorite is lame", but each is *some* reason. The cover test asks whether a premise is a reason at all, not whether it is enough. Two weak separate reasons make a better case than one, and they still get an arrow each.
 
 Note: The names are from "Silver Blaze" (Ned Hunter, Edith Baxter, Silas Brown) and "A Scandal in Bohemia" (Irene Adler). The four sentences are written for the course.
 
@@ -201,7 +201,7 @@ Q: "Nobody climbed in to drug the stable-boy: the door was locked all night, and
 
 Q: In a comic poem of 1876, a ship's captain lands his crew on an island and says: "Just the place for a Snark! I have said it thrice: What I tell you three times is true." Separate or together?
 
-Q: "Irene should take the job in London: it pays more, and her sister lives there." Separate or together?
+Q: "Irene should take the job in Chicago: it pays more, and her sister lives there." Separate or together?
 
 <p class="credit">[@carroll-1876, Fit the First]</p>
 
@@ -267,9 +267,9 @@ Inspector Gregory has arrested Fitzroy Simpson, a gambler who was seen at the st
 <p class="credit">[@doyle-silver-blaze]</p>
 
 Reading:
-Back to "Silver Blaze". On the evening before the crime, a well-dressed stranger, Fitzroy Simpson, came to the stable asking questions about the horses and tried to hand the stable-boy a folded paper. Simpson makes his living by taking bets, and he had bet heavily against the favourite. Inspector Gregory has arrested him, and here he gives Holmes his reasons.
+Back to "Silver Blaze". On the evening before the crime, a well-dressed stranger, Fitzroy Simpson, came to the stable asking questions about the horses and tried to hand the stable-boy a folded paper. Simpson makes his living by taking bets, and he had bet heavily against the favorite. Inspector Gregory has arrested him, and here he gives Holmes his reasons.
 
-Find the conclusion first: Gregory believes Simpson is the man who killed the trainer. Then the reasons. Simpson stood to gain if the favourite disappeared. He was out in the storm that night. He carried a heavy stick, the kind of weapon that could have made the trainer's injuries. His cravat (a kind of necktie) was found in the dead man's hand. The cut leaves out one more reason Gregory gives: Simpson "lies under suspicion" of drugging the stable-boy.
+Find the conclusion first: Gregory believes Simpson is the man who killed the trainer. Then the reasons. Simpson stood to gain if the favorite disappeared. He was out in the storm that night. He carried a heavy stick, the kind of weapon that could have made the trainer's injuries. His cravat (a kind of necktie) was found in the dead man's hand. The cut leaves out one more reason Gregory gives: Simpson "lies under suspicion" of drugging the stable-boy.
 
 Note: Checked against Project Gutenberg ebook 834. The two cuts are marked: "The evidence against him is certainly very strong" and "He lies under suspicion of having poisoned the stable-boy," are left out. The map is on the next slide.
 
@@ -281,7 +281,7 @@ Note: Checked against Project Gutenberg ebook 834. The two cuts are marked: "The
 
 ```argmap
 C*: Fitzroy Simpson killed John Straker
-P1: Simpson stood to gain if the favourite disappeared   @2
+P1: Simpson stood to gain if the favorite disappeared   @2
 P2: Simpson was out in the storm that night   @3
 P3: Simpson carried a heavy stick   @3
 P4: Simpson's cravat was in the dead man's hand   @3
@@ -306,7 +306,7 @@ Note: Four clicks. In the story, Holmes does not knock out Gregory's reasons one
 
 ---
 
-## A point in Simpson's favour
+## A point in Simpson's favor
 
 <!-- outcome: 2 model -->
 
@@ -329,7 +329,7 @@ Note: Checked against Project Gutenberg ebook 834; the quotation begins after "O
 
 ---
 
-## Building a map: a point in Simpson's favour
+## Building a map: a point in Simpson's favor
 
 <!-- outcome: 2 model -->
 
@@ -349,7 +349,7 @@ P1 + P2 -> C  @4
 Reading:
 Cover P2. "Simpson has no wound" alone tells you nothing about whether he attacked Straker: most people have no wound, attackers included. Cover P1. "Straker cut one of his attackers" alone tells you nothing about Simpson. Only together do they clear him, so they share one arrow.
 
-Then Holmes's friend Dr Watson, who tells the stories, has an idea. Straker also had a long, clean cut on his thigh. Perhaps, Watson suggests, Straker cut *himself* with his own knife as he fell. If so, the blood on the knife is Straker's, and P2 is false. Holmes agrees at once: "It is more than possible; it is probable. In that case one of the main points in favour of the accused disappears." Notice the word *disappears*. One premise in doubt, and the whole reason is gone, because P1 can do nothing without it. Compare the last map, where losing the cravat cost Gregory one arrow out of four.
+Then Holmes's friend Dr. Watson, who tells the stories, has an idea. Straker also had a long, clean cut on his thigh. Perhaps, Watson suggests, Straker cut *himself* with his own knife as he fell. If so, the blood on the knife is Straker's, and P2 is false. Holmes agrees at once: "It is more than possible; it is probable. In that case one of the main points in favour of the accused disappears." Notice the word *disappears*. One premise in doubt, and the whole reason is gone, because P1 can do nothing without it. Compare the last map, where losing the cravat cost Gregory one arrow out of four.
 
 Note: Four clicks. Holmes's reply is checked against Project Gutenberg ebook 834.
 
@@ -444,7 +444,7 @@ The word "and" doesn't tell you how these reasons fit. You could read Silas's ad
 
 The text also allows the reading on the right: a swollen leg is a reason to rest a horse on any ground, and hard ground is some risk to any horse. On that reading, rain removes one arrow and leaves the other. This is where the principle of charity from unit 1 comes in. When the text does not settle the structure, choose the reading that makes the argument as strong as the text allows. Here that is two arrows.
 
-Note: Written for the course; Silas Brown is the trainer at the rival stable, Mapleton, in "Silver Blaze". The cover test on P2 is a judgement call, which is the point: charity breaks the tie.
+Note: Written for the course; Silas Brown is the trainer at the rival stable, Mapleton, in "Silver Blaze". The cover test on P2 is a judgment call, which is the point: charity breaks the tie.
 
 ---
 
@@ -455,7 +455,7 @@ Note: Written for the course; Silas Brown is the trainer at the rival stable, Ma
 In the film *Moneyball* (2011), a baseball team has little money and has lost its best players. A young analyst, Peter Brand, tells the team's general manager how to think about hiring. His case, roughly:
 
 ```passage
-[p1: The team's goal shouldn't be to buy players; it should be to buy wins.] [p2: To win, you need runs.] {So} [ic: the money should go on whatever produces runs.] [p3: Players who often get on base produce runs.] {So} [c: the team should hire players who often get on base.]
+[p1: The team's goal shouldn't be to buy players; it should be to buy wins.] [p2: To win, you need runs.] {So} [ic: the money should go toward whatever produces runs.] [p3: Players who often get on base produce runs.] {So} [c: the team should hire players who often get on base.]
 ```
 
 The middle claim is argued for, then used as a reason: an **intermediate conclusion**.
@@ -463,7 +463,7 @@ The middle claim is argued for, then used as a reason: an **intermediate conclus
 Reading:
 *Moneyball* is based on a true story about the Oakland Athletics, an American baseball team. In baseball a team scores a "run" each time a player gets all the way round the bases, and the team with more runs wins. A player "gets on base" by hitting the ball or by being given a free walk to first base. Rich teams paid huge sums for star players who looked impressive. Brand argued that a poor team should ignore looks and buy what actually produces runs, and the plot turns on the team hiring cheap players who got on base often. His own words, as the speech begins: "Your goal shouldn't be to buy players, your goal should be to buy wins. And in order to buy wins, you need to buy runs" [@moneyball-2011]. The passage on the slide is his case in plain words.
 
-Look at the claim in the middle: the money should go on whatever produces runs. It is the conclusion of one step (the goal is wins, and wins need runs, so the money should go on runs) and a premise in the next (the money should go on runs, and players who get on base produce runs, so hire them). A claim like that is an *intermediate conclusion*. An argument built of steps like this is a *chain of reasoning*. The claim at the very top is the *main conclusion*. Premises at the bottom, with nothing offered for them, are *basic premises*.
+Look at the claim in the middle: the money should go toward whatever produces runs. It is the conclusion of one step (the goal is wins, and wins need runs, so the money should go toward runs) and a premise in the next (the money should go toward runs, and players who get on base produce runs, so hire them). A claim like that is an *intermediate conclusion*. An argument built of steps like this is a *chain of reasoning*. The claim at the very top is the *main conclusion*. Premises at the bottom, with nothing offered for them, are *basic premises*.
 
 A chain is only as strong as its links. If the intermediate conclusion fails, everything above it loses that support.
 
@@ -477,7 +477,7 @@ Note: One click shows the marks. The slide passage is written for the course: Br
 
 ```argmap
 C*: The team should hire players who often get on base
-IC: The money should go on whatever produces runs   @3
+IC: The money should go toward whatever produces runs   @3
 P1: The team's goal should be to buy wins, not players   @2
 P2: To win, you need runs   @2
 P3: Players who often get on base produce runs   @4
@@ -675,13 +675,13 @@ Try all three before reading on.
 
 (1) A chain of two steps. Basic premise: the last train leaves at ten. Intermediate conclusion: Edith will have to leave before the speeches. Main conclusion: someone should tell her tomorrow what was said. Each "so" marks one step.
 
-(2) Frederick Douglass escaped from slavery as a young man and became one of the best-known speakers against it in the United States. On 5 July 1852 he gave a speech in Rochester, New York, for the Fourth of July, the national holiday that celebrates American freedom. He asked his audience why he should have to prove that the slave is a man, and answered that the slaveholders' own laws admit it. The intermediate conclusion is the middle claim: the laws treat the slave as someone who knows right from wrong and answers for what he does. It is supported by the death-penalty laws, and it supports the main conclusion that the slaveholders admit the slave is a man. As in the Edith question, each "so" marks one step. ("A man" here means a human person.)
+(2) Frederick Douglass escaped from slavery as a young man and became one of the best-known speakers against it in the United States. On July 5, 1852 he gave a speech in Rochester, New York, for the Fourth of July, the national holiday that celebrates American freedom. He asked his audience why he should have to prove that the slave is a man, and answered that the slaveholders' own laws admit it. The intermediate conclusion is the middle claim: the laws treat the slave as someone who knows right from wrong and answers for what he does. It is supported by the death-penalty laws, and it supports the main conclusion that the slaveholders admit the slave is a man. As in the Edith question, each "so" marks one step. ("A man" here means a human person.)
 
 The passage in the question is his reasoning in plain words. Here are his own words, with cuts marked: "There are seventy-two crimes in the State of Virginia, which, if committed by a black man, (no matter how ignorant he be,) subject him to the punishment of death … What is this but the acknowledgement that the slave is a moral, intellectual and responsible being. The manhood of the slave is conceded" [@douglass-1852]. "What is this but…" is a question that works as a statement: this is nothing other than an admission. "Conceded" means admitted. Douglass then gives a second reason, separate from the first: "It is admitted in the fact that Southern statute books are covered with enactments forbidding, under severe fines and penalties, the teaching of the slave to read or to write." No one passes laws against teaching animals to read.
 
 (3) The intermediate conclusion is "death is nothing to us". Epicurus argues for it with two premises that work together: all good and evil is in what we feel, and death is the end of feeling. Then he uses it: understanding that death is nothing to us makes our short lives enjoyable. Notice that the intermediate conclusion appears inside the sentence that draws the main one.
 
-Note: Reference if short of time. The Douglass question is written for the course from his argument and is not a quotation. His words in the Reading are checked against Wikisource, "What to the Slave Is the Fourth of July?" (proofread from the 1852 pamphlet; https://en.wikisource.org/w/index.php?title=What_to_the_Slave_Is_the_Fourth_of_July%3F&action=render), the paragraph beginning "But I fancy I hear some one of my audience say". One cut, marked: "; while only two of the same crimes will subject a white man to the like punishment.—". The sentence "What is this but … responsible being." ends with a full stop in that text, and the "statute books" sentence comes straight after "The manhood of the slave is conceded." Epicurus is in Cyril Bailey's translation as printed in Cahn, Exploring Philosophy, Part 13; checked against that text.
+Note: Reference if short of time. The Douglass question is written for the course from his argument and is not a quotation. His words in the Reading are checked against Wikisource, "What to the Slave Is the Fourth of July?" (proofread from the 1852 pamphlet; https://en.wikisource.org/w/index.php?title=What_to_the_Slave_Is_the_Fourth_of_July%3F&action=render), the paragraph beginning "But I fancy I hear some one of my audience say". One cut, marked: "; while only two of the same crimes will subject a white man to the like punishment.—". The sentence "What is this but … responsible being." ends with a period in that text, and the "statute books" sentence comes straight after "The manhood of the slave is conceded." Epicurus is in Cyril Bailey's translation as printed in Cahn, Exploring Philosophy, Part 13; checked against that text.
 
 ---
 
@@ -778,18 +778,18 @@ Note: Three clicks. If students give P3 its own arrow, ask them to cover the int
 
 ---
 
-## Worked example: a tax on sweets
+## Worked example: a tax on candy
 
 <!-- outcome: 4 model -->
 
-The government already taxes sugary drinks. A shopkeeper writes to a local paper about a plan to tax sweets and snacks too:
+The government already taxes sugary drinks. A shopkeeper writes to a local paper about a plan to tax candy and snacks too:
 
 ```passage
-[c: The tax should not be extended to sweets and snacks.] [p1: People who want a treat will still buy one; they'll just pay more for it.] {So} [ic: the tax won't change what people eat], {which means} [ic: it won't make anyone healthier]. [p2: Low-income families buy treats as often as anyone], and [p3: a few pence more matters far more to them]. {So} [ic: the tax will hit the poorest hardest].
+[c: The tax should not be extended to candy and snacks.] [p1: People who want a treat will still buy one; they'll just pay more for it.] {So} [ic: the tax won't change what people eat], {which means} [ic: it won't make anyone healthier]. [p2: Low-income families buy treats as often as anyone], and [p3: a few cents more matters far more to them]. {So} [ic: the tax will hit the poorest hardest].
 ```
 
 Reading:
-Some countries tax sugary drinks, to make them dearer and so get people to drink less of them. This shopkeeper argues against adding sweets and snacks to the tax. Others argue the opposite: that even a small rise in price makes some people buy less, and that the money raised can pay for health care. You do not need to settle who is right to map the argument.
+Some countries tax sugary drinks, to make them more expensive and so get people to drink less of them. This shopkeeper argues against adding candy and snacks to the tax. Others argue the opposite: that even a small rise in price makes some people buy less, and that the money raised can pay for health care. You do not need to settle who is right to map the argument.
 
 The conclusion comes first. Three claims are marked as intermediate conclusions. Two of them come one after the other ("so … which means"), and the third comes after a pair of premises near the end. Try the order of work on it before you look at the next slide.
 
@@ -802,12 +802,12 @@ Note: Written for the course; nobody is quoted, and the shopkeeper is not a real
 <!-- outcome: 4 model -->
 
 ```argmap
-C*: The tax should not be extended to sweets and snacks
+C*: The tax should not be extended to candy and snacks
 IC2: The tax won't make anyone healthier   @2
 IC3: The tax will hit the poorest hardest   @2
 IC1: The tax won't change what people eat   @3
 P2: Low-income families buy treats as often as anyone   @4
-P3: A few pence more matters far more to them   @4
+P3: A few cents more matters far more to them   @4
 P1: People who want a treat will still buy one   @3
 IC2 -> C  @2
 IC3 -> C  @2
@@ -826,11 +826,11 @@ Top level: two things are offered directly for the conclusion. That the tax won'
 
 Down a level on one side: why think the tax won't make anyone healthier? Because it won't change what people eat. And why think that? Because people who want a treat will still buy one. That is a chain of three steps, each with a single arrow.
 
-Down a level on the other side: why think the tax will hit the poorest hardest? Because low-income families buy treats as often as anyone, and a few pence matters more to them. Neither alone is enough: if they bought no treats, the price would not touch them, and if a few pence meant nothing to them, buying treats would not hurt. So they share an arrow.
+Down a level on the other side: why think the tax will hit the poorest hardest? Because low-income families buy treats as often as anyone, and a few cents matters more to them. Neither alone is enough: if they bought no treats, the price would not touch them, and if a few cents meant nothing to them, buying treats would not hurt. So they share an arrow.
 
-The shapes tell you where the debate is. The weakest point is P1, at the bottom of the chain. It rests on one shopkeeper's impression of the people who come into one shop. If some people do buy fewer sweets when the price goes up, P1 is false, and the whole chain above it goes. The other branch would still stand.
+The shapes tell you where the debate is. The weakest point is P1, at the bottom of the chain. It rests on one shopkeeper's impression of the people who come into one store. If some people do buy less candy when the price goes up, P1 is false, and the whole chain above it goes. The other branch would still stand.
 
-Note: Four clicks. All three shapes are here: separate arrows at the top, a chain on one side, a shared arrow on the other. The letter's last line in the pool version ("A tax that hits the poorest hardest and doesn't change behaviour is just a tax") is left out: it joins the two reasons in one rhetorical sentence, and the cover test gives them separate arrows.
+Note: Four clicks. All three shapes are here: separate arrows at the top, a chain on one side, a shared arrow on the other. The letter's last line in the pool version ("A tax that hits the poorest hardest and doesn't change behavior is just a tax") is left out: it joins the two reasons in one rhetorical sentence, and the cover test gives them separate arrows.
 
 ---
 
@@ -942,7 +942,7 @@ At the top, two reasons point at Straker. That someone in his house drugged the 
 
 The left branch is the chain you built earlier. The right branch is one shared arrow: "the dog did not bark" means nothing unless dogs bark at strangers, and that general claim says nothing about this night unless the dog stayed quiet.
 
-Now the second question. If the dog had been drugged as well, D1 would no longer show anything, and the right branch would fail as a whole. The left branch would still stand, and Straker would still be the likely suspect. The full story has more: Straker carried a surgeon's knife and had been practising on the stable's sheep, three of which had gone lame. He meant to cut the horse's leg tendon so it would limp in the race. The horse kicked out in the dark and killed him.
+Now the second question. If the dog had been drugged as well, D1 would no longer show anything, and the right branch would fail as a whole. The left branch would still stand, and Straker would still be the likely suspect. The full story has more: Straker carried a surgeon's knife and had been practicing on the stable's sheep, three of which had gone lame. He meant to cut the horse's leg tendon so it would limp in the race. The horse kicked out in the dark and killed him.
 
 Note: If students drew A and B on one shared arrow, ask: with the dog covered, is the curry still any reason to suspect Straker? It is (it points at him or his wife). Either answer that is defended with the cover test is worth credit.
 

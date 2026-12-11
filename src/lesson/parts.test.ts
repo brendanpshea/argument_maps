@@ -128,7 +128,7 @@ describe('parts: the u01 activity', () => {
       ['Map 2: Should museums charge?', 'argument', 'marked', 'none'],
       ["Map 3: A tax on what's left", 'argument', 'marked', 'none'],
       ['Map 4: Dogs on the beach', 'argument', 'tap', 'none'],
-      ['Explanation 1: The Thursday queue', 'explanation', 'marked', 'none'],
+      ['Explanation 1: The Thursday line', 'explanation', 'marked', 'none'],
       ['Explanation 2: A late flight', 'explanation', 'tap', 'none'],
       ['On your own: A charge to drive into town', 'argument', 'tap', 'none'],
     ]);

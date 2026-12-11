@@ -152,7 +152,7 @@ describe('coached steps: progress', () => {
     expect(coachHow(lesson, part, 'structure', step.coach[1].until, empty, false, 'canvas')).toMatch(/^First add it to the map/);
     const two = ops.addNode(one, 'y', lesson.claims.c2.source);
     expect(coachHow(lesson, part, 'structure', step.coach[3].until, two, false, 'canvas')).toMatch(/New links.*Support.*drag from a dot on the edge of the box of \(2\) to the box of \(1\)/);
-    expect(coachHow(lesson, part, 'structure', step.coach[3].until, two, false, 'outline')).toMatch(/tick \(2\), choose “supports”, choose \(1\) as the target, then press “Add link”/);
+    expect(coachHow(lesson, part, 'structure', step.coach[3].until, two, false, 'outline')).toMatch(/select \(2\), choose “supports”, choose \(1\) as the target, then press “Add link”/);
     expect(coachHow(lesson, part, 'structure', step.coach[5].until, two, false, 'canvas')).toMatch(/Check my map/);
     const highlight = { ...part, claimMode: 'highlight' as const };
     expect(coachHow(lesson, highlight, 'structure', step.coach[0].until, empty, false, 'canvas')).toMatch(/Select its words.*Add claim/);

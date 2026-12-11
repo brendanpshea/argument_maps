@@ -140,9 +140,9 @@ parts:
               prompt: Separate reasons, reasons that work together, or a chain?
               categories: [Separate reasons, Reasons that work together, A chain]
               items:
-                - text: Edith should take the flat on Mill Lane. It is ten minutes from her work, and the rent is the lowest she has seen.
+                - text: Edith should take the apartment on Mill Lane. It is ten minutes from her work, and the rent is the lowest she has seen.
                   answer: Separate reasons
-                  hint: Suppose the flat were far from her work. Would the low rent still count for something?
+                  hint: Suppose the apartment were far from her work. Would the low rent still count for something?
                   explain: Being close to work is a reason on its own, and so is the low rent. Two arrows.
                 - text: Every member who has paid this year can vote at the meeting. Silas paid in January. So Silas can vote.
                   answer: Reasons that work together
@@ -152,7 +152,7 @@ parts:
                   answer: A chain
                   hint: Count the "so"s. What does the middle claim do for the last one?
                   explain: '"It closed early" is drawn from the lights and then used as the reason for going to the supermarket. It is an intermediate conclusion.'
-                - text: Either the battery is flat or the car is out of fuel. The tank is half full. So the battery is flat.
+                - text: Either the battery is dead or the car is out of fuel. The tank is half full. So the battery is dead.
                   answer: Reasons that work together
                   hint: Cover the sentence about the tank. Does "battery or fuel" still point at the battery?
                   explain: An either-or plus a fact that rules one option out. Only together do they settle it.
@@ -184,7 +184,7 @@ parts:
         instructions: >-
           Sally is in charge of product safety at a company that makes kitchen
           appliances. She emails the board about the company's new cordless
-          kettle. Follow the steps in the box. Each one ticks itself off when
+          kettle. Follow the steps in the box. Each one checks itself off when
           you have done it.
         passage: |
           {{k0|Our new cordless kettle went on sale in March.}}
@@ -303,10 +303,10 @@ parts:
           accept? Click it, then press Check.
         passage: |
           Right now, free lunches only go to families under an income line.
-          {{m0|I have two children at Hillside Primary myself.}}
-          {{mc|Every child at our primary schools should get a free lunch, whatever their family earns.}}
+          {{m0|I have two children at Hillside Elementary myself.}}
+          {{mc|Every child at our elementary schools should get a free lunch, whatever their family earns.}}
           {{m1|Plenty of families just above the line are struggling too.}}
-          {{m2|Some parents who qualify never fill in the forms.}}
+          {{m2|Some parents who qualify never fill out the forms.}}
           And {{m3|when every child eats the same lunch, nobody is the poor kid with the different tray.}}
         conclusionHints:
           m0: Does Violet need to convince the board of that? Or is she telling them who she is?
@@ -338,7 +338,7 @@ parts:
           - relation: { type: support, from: [m1, m3], to: mc }
             message: Cover the claim about the tray. Do the struggling families just above the line still give a reason on their own?
           - relation: { type: support, from: [m2, m3], to: mc }
-            message: Cover the claim about the tray. Do the parents who never fill in the forms still give a reason on their own?
+            message: Cover the claim about the tray. Do the parents who never fill out the forms still give a reason on their own?
           - relation: { type: support, from: [m0], to: mc }
             message: Is the fact that Violet has children at the school a reason for the board, or is she telling them who she is?
           - relation: { type: support, from: [m1], to: m2 }
@@ -352,15 +352,15 @@ parts:
     steps:
       - title: Map Ned's argument
         instructions: >-
-          Ned runs a village litter-pick. He writes to a regional newspaper
-          about a plan to put a refundable deposit on drinks bottles and cans:
-          you pay a few pence extra and get it back when you return the
+          Ned runs a village litter cleanup. He writes to a regional newspaper
+          about a plan to put a refundable deposit on drink bottles and cans:
+          you pay a few cents extra and get it back when you return the
           empty. Find the main conclusion, add the claims that are reasons
           for it, and draw the arrows. Use the cover test on every reason.
         passage: |
-          {{b0|Every spring our litter-pick fills twenty sacks, mostly with plastic bottles and cans.}}
-          {{bc|A small refundable deposit on drinks bottles and cans would clear most of them out of our hedges.}}
-          {{b1|A deposit of a few pence makes every empty bottle and can worth money.}}
+          {{b0|Every spring our litter cleanup fills twenty bags, mostly with plastic bottles and cans.}}
+          {{bc|A small refundable deposit on drink bottles and cans would clear most of them out of our hedges.}}
+          {{b1|A deposit of a few cents makes every empty bottle and can worth money.}}
           {{b2|People pick up empties that are worth money.}}
         strongHint: >-
           Ned gives two reasons, and neither is any reason without the other.
@@ -373,7 +373,7 @@ parts:
         mistakes:
           - relation: { type: support, from: [b1], to: bc }
             message: >-
-              Cover the claim about what people pick up. Does a few pence on
+              Cover the claim about what people pick up. Does a few cents on
               each bottle, by itself, show the bottles will leave the hedges?
           - relation: { type: support, from: [b2], to: bc }
             message: >-
@@ -385,7 +385,7 @@ parts:
           - relation: { type: support, from: [b2], to: b1 }
             message: Is what people pick up a reason to believe that a deposit makes empties worth money? Or do the two work side by side?
           - relation: { type: support, from: [b0], to: bc }
-            message: Does the number of sacks show that a deposit would work? Or does it tell you what the problem is?
+            message: Does the number of bags show that a deposit would work? Or does it tell you what the problem is?
 
       - task: quiz
         title: When a premise fails
@@ -393,7 +393,7 @@ parts:
         questions:
           - prompt: >-
               Suppose Ned is wrong that people pick up empties worth money: in
-              his village, nobody bothers with a bottle worth a few pence.
+              his village, nobody bothers with a bottle worth a few cents.
               What is left of his case?
             options:
               - text: Nothing. The shared arrow fails, and it was his only reason.
@@ -477,7 +477,7 @@ parts:
         title: Find the main conclusion
         instructions: >-
           From now on the claims are not marked. Tap a sentence to choose it.
-          Donald writes in his football supporters' club newsletter, near the
+          Donald writes in his soccer fan club newsletter, near the
           end of a bad season. Tap the sentence that says what Donald wants,
           then press Check.
         passage: |
@@ -487,7 +487,7 @@ parts:
           {{s2|It's a team that is not fit enough to last ninety minutes.}}
           And {{s3|fitness is the coach's job.}}
           So {{s4|the coach is failing at the part of the job that is costing us points.}}
-          {{s5|With nine games left, a new coach still has time to sort it out before we go down.}}
+          {{s5|With nine games left, a new coach still has time to sort it out before we are relegated.}}
           I've had a season ticket for twenty years.
 
       - title: Map Donald's argument
@@ -541,7 +541,7 @@ parts:
                 correct: true
               - text: If the team turned out to be fit enough after all, every claim above it in the chain would lose that support.
                 correct: true
-              - text: The run of late defeats is a separate reason to sack the coach, with its own arrow to the conclusion.
+              - text: The run of late defeats is a separate reason to fire the coach, with its own arrow to the conclusion.
                 why: What does Donald draw from the results before he gets to the coach?
               - text: Every sentence in the passage belongs on the map.
                 why: What does the season ticket have to do with the coach?
@@ -578,7 +578,7 @@ parts:
     rewording: none
     bank:
       - id: tb1
-        text: A landlord may not keep deposit money to put right ordinary wear and tear.
+        text: A landlord may not keep deposit money to repair ordinary wear and tear.
       - id: tb2
         text: A landlord may never keep any part of a deposit, whatever the damage.
       - id: tb3
@@ -663,13 +663,13 @@ parts:
 
       - title: "Guided map: adding an unstated premise"
         instructions: >-
-          Irene is moving out of a rented flat. The letting agent has kept
+          Irene is moving out of a rented apartment. The property manager has kept
           part of her deposit, the money she paid at the start to cover any
           damage, and she emails them. Her argument has one premise, one
           conclusion and a gap. You will fill the gap from the claim bank.
           Follow the steps in the box.
         passage: |
-          {{d0|You have kept £300 of my deposit to repaint the living room.}}
+          {{d0|You have kept $300 of my deposit to repaint the living room.}}
           {{d1|The only marks on that wall are ordinary wear and tear.}}
           So {{dc|you should return my full deposit.}}
         coach:
@@ -685,7 +685,7 @@ parts:
               Now the gap. Suppose the marks are ordinary wear and tear. Does
               it follow, with nothing more, that she gets her money back? Only
               with a rule about deposits that Irene never states. Add **a
-              landlord may not keep deposit money to put right ordinary wear
+              landlord may not keep deposit money to repair ordinary wear
               and tear** from the claim bank. It closes the gap, and Irene
               would accept it.
             until: { claim: tb1 }
@@ -714,7 +714,7 @@ parts:
           - relation: { type: support, from: [tb1], to: d1 }
             message: Is the rule a reason to think these marks are wear and tear? Or does it work alongside that claim?
           - relation: { type: support, from: [d1, tb2], to: dc }
-            message: Would Irene need a rule that strong? It would let a tenant who wrecked a flat keep the whole deposit. Would she sign up to it?
+            message: Would Irene need a rule that strong? It would let a tenant who wrecked an apartment keep the whole deposit. Would she sign up to it?
           - relation: { type: support, from: [d1, tb3], to: dc }
             message: Suppose that's true. Does it show that this agent must give Irene her money back?
           - relation: { type: support, from: [d1, tb4], to: dc }
@@ -722,7 +722,7 @@ parts:
           - relation: { type: support, from: [d0], to: dc }
             message: Is the money the agent kept a reason for Irene's conclusion, or what she is answering?
 
-  - title: "Unstated premise 1: e-bikes on the footpaths"
+  - title: "Unstated premise 1: e-bikes on the trails"
     claimMode: tap
     rewording: none
     bank:
@@ -738,7 +738,7 @@ parts:
       - title: Map Richard's argument and fill its gap
         instructions: >-
           The owners of a forest are deciding whether to let electric
-          mountain bikes (e-bikes) onto the footpaths. Richard posts on his
+          mountain bikes (e-bikes) onto the trails. Richard posts on his
           walking club's forum. Tap the sentences that belong in his argument
           and draw the arrows. His reasons don't reach his conclusion without
           one more claim. Fill the gap with the most charitable claim from the
@@ -748,7 +748,7 @@ parts:
           I've walked in this forest every Sunday for twenty years.
           {{e1|An e-bike can climb these paths at twenty miles an hour without the rider even breathing hard.}}
           {{e2|The paths are one person wide, with blind bends.}}
-          So {{ec|e-bikes should be kept off the forest footpaths.}}
+          So {{ec|e-bikes should be kept off the forest trails.}}
         strongHint: >-
           Richard's two reasons work together, and they need one claim from
           the bank to reach his conclusion. All three share one arrow. One
@@ -831,23 +831,23 @@ parts:
       - id: rb2
         text: Every landlord in the city would sell up the day a cap came in.
       - id: rb3
-        text: Some other people in the city own flats to rent.
+        text: Some other people in the city own apartments to rent.
       - id: rb4
         text: Landlords' profits matter more than tenants' homes.
     steps:
       - title: Map Allan's argument and fill its gap
         instructions: >-
           A city council is deciding whether to cap how much rents can rise
-          each year. Allan calls in to a local radio phone-in. Tap the
+          each year. Allan calls in to a local radio talk show. Tap the
           sentences that belong in his argument and draw the arrows. One step
           has a gap: the conclusion is about something no premise mentions.
           Fill it with the most charitable claim from the claim bank.
         passage: |
-          I own two flats, that's all.
+          I own two apartments, that's all.
           {{r1|The cap they're proposing is less than my mortgage and repairs go up by each year}},
           so {{r2|I'd have to sell.}}
-          {{r3|The people who buy will most likely live in the flats themselves.}}
-          So {{r4|that's two fewer flats for rent.}}
+          {{r3|The people who buy will most likely live in the apartments themselves.}}
+          So {{r4|that's two fewer apartments for rent.}}
           {{rc|A cap would make a place to rent harder to find in this city, not easier.}}
         strongHint: >-
           The map is a chain of three steps. The first step has one premise.
@@ -862,13 +862,13 @@ parts:
         mistakes:
           - relation: { type: support, from: [r4], to: rc }
             message: >-
-              Allan's premise is about his own two flats. His conclusion is
+              Allan's premise is about his own two apartments. His conclusion is
               about the whole city. What does he need to believe to get from
               one to the other? Look in the claim bank.
           - relation: { type: support, from: [r2], to: r4 }
-            message: Cover the claim about who buys. If Allan sells, does that by itself mean fewer flats for rent?
+            message: Cover the claim about who buys. If Allan sells, does that by itself mean fewer apartments for rent?
           - relation: { type: support, from: [r3], to: r4 }
-            message: Cover the claim that Allan would sell. Do buyers who live in their homes, by themselves, mean fewer flats for rent?
+            message: Cover the claim that Allan would sell. Do buyers who live in their homes, by themselves, mean fewer apartments for rent?
           - relation: { type: support, from: [r1, r3], to: r4 }
             message: What does Allan draw from the size of the cap before he talks about buyers? Look for the first "so".
           - relation: { type: support, from: [r1], to: r4 }
@@ -878,44 +878,44 @@ parts:
           - relation: { type: support, from: [rb1], to: rc }
             message: Cover Allan's own story. Does a claim about other landlords' choices, by itself, show that renting gets harder?
           - relation: { type: support, from: [r4, rb2], to: rc }
-            message: Would Allan need a claim that strong? Would he even believe it? One landlord who keeps his flats makes it false.
+            message: Would Allan need a claim that strong? Would he even believe it? One landlord who keeps his apartments makes it false.
           - relation: { type: support, from: [r4, rb3], to: rc }
-            message: Suppose that's true. Does it say those other owners would sell? Does it get you from two flats to the whole city?
+            message: Suppose that's true. Does it say those other owners would sell? Does it get you from two apartments to the whole city?
           - relation: { type: support, from: [r4, rb4], to: rc }
-            message: Would Allan say that? His argument is about how many flats there will be, not whose interests matter more. That reading is a straw man.
+            message: Would Allan say that? His argument is about how many apartments there will be, not whose interests matter more. That reading is a straw man.
 
       - task: quiz
         title: Charity is not repair
         instructions: Two questions about the premise you added.
         questions:
           - prompt: >-
-              The council finds that, for most small landlords, costs rise
+              The city council finds that, for most small landlords, costs rise
               more slowly than the cap would allow, so few of them would need
               to sell. What does that do to Allan's argument?
             options:
               - text: It fails at the unstated premise, even though that was the most charitable premise to supply.
                 correct: true
-              - text: Nothing, because Allan's own two flats would still be sold.
+              - text: Nothing, because Allan's own two apartments would still be sold.
                 why: That is still true. But does it reach a claim about the whole city without the premise from the bank?
               - text: You should swap in a true premise, such as "Some small landlords would have to sell."
-                why: With that premise, do two flats fewer still add up to renting getting harder across the city? Charity is not repair.
+                why: With that premise, do two apartments fewer still add up to renting getting harder across the city? Charity is not repair.
               - text: It shows you chose the wrong unstated premise.
                 why: Did that premise close the gap, and would Allan accept it? Then it was the right one to supply. Being false is a different problem.
             hint: Charity found the premise. Does it also make the premise true?
             explain: >-
               The premise was fair to Allan: it closes the gap and he would
               accept it. It is also where his argument is weakest. Saying it out
-              loud shows exactly what the council needs to check.
+              loud shows exactly what the city council needs to check.
           - prompt: Which question would best test Allan's unstated premise?
             options:
               - text: How many small landlords face costs that rise faster than the cap?
                 correct: true
               - text: How much does Allan pay on his mortgage?
                 why: That tests Allan's own case. Is his own case the part he left unsaid?
-              - text: Do people who buy flats usually live in them?
+              - text: Do people who buy apartments usually live in them?
                 why: That tests a premise Allan stated. Which premise did you add from the bank?
               - text: Is Allan a good landlord?
-                why: Would the answer change how many flats are for rent?
+                why: Would the answer change how many apartments are for rent?
             hint: The premise you added is about many landlords, drawn from one. What would you need to count?
             explain: An argument from one case to many is only as good as the claim that the case is typical. Count the cases.
 
@@ -929,16 +929,16 @@ parts:
       - task: conclusion
         title: Find the main conclusion
         instructions: >-
-          Mary gives a speech in a school debating competition. Read the whole
+          Mary gives a speech in a school debate competition. Read the whole
           speech first. Then tap the sentence that states its main conclusion,
           and press Check.
         passage: |
           Imagine finishing school and spending a year not in a classroom and not stacking shelves,
-          but working in a care home, on a flood-defence crew or in a library in a town you have
+          but working in a nursing home, on a flood-defense crew or in a library in a town you have
           never visited. Here is my case.
           {{v0|Every 18-year-old should do a paid year of civic service.}}
 
-          First, {{v1|our care homes and councils are short of hands}},
+          First, {{v1|our nursing homes and city councils are short of hands}},
           and {{v2|young people have hands to give}}.
           So {{v3|a year of service would fill real gaps, not invented ones.}}
 
@@ -981,9 +981,9 @@ parts:
           - relation: { type: support, from: [v5], to: v0 }
             message: What does Mary draw from the mixed teams before she reaches her conclusion? Look for "So".
           - relation: { type: support, from: [v8], to: v7 }
-            message: Is a year of work a reason to think school-leavers don't know what they want? Or do the two work side by side?
+            message: Is a year of work a reason to think high school graduates don't know what they want? Or do the two work side by side?
           - relation: { type: support, from: [v3], to: v6 }
-            message: Is filling gaps in care homes a reason to think young people learn about the country? Mary marks them "First" and "Second".
+            message: Is filling gaps in nursing homes a reason to think young people learn about the country? Mary marks them "First" and "Second".
 
       - task: quiz
         title: Last question

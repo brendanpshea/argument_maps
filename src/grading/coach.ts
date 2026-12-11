@@ -108,7 +108,7 @@ export function coachHow(
       const word = cond.type === 'support' ? 'supports' : cond.type === 'explanation' ? 'explains' : 'objects to / rebuts';
       if (view === 'outline') {
         const ticks = cond.from.map(name).join(' and ');
-        return `In the outline, under “Add a link”, tick ${ticks}, choose “${word}”, choose ${name(cond.to)} as the target, then press “Add link”.`;
+        return `In the outline, under “Add a link”, select ${ticks}, choose “${word}”, choose ${name(cond.to)} as the target, then press “Add link”.`;
       }
       const setType = cond.type === 'explanation' ? '' : `Set “New links” (above the map) to ${cond.type === 'support' ? 'Support' : 'Objection'}. Then d`;
       const draw = `${setType || 'D'}rag from a dot on the edge of the box of ${name(cond.from[0])} to the box of ${name(cond.to)}`;

@@ -21,7 +21,7 @@ Athens, 399 BCE. Socrates, aged seventy, is on trial for his life. He tells the 
 Q: Do you agree with him? Write down one sentence saying why, or why not.
 
 Reading:
-We begin with an argument that is about 2,400 years old and still worth arguing with. Socrates was a philosopher in Athens who spent his days asking people for the reasons behind their beliefs. At seventy he was charged with corrupting the young and tried before a jury of 501 citizens. The penalty his accusers wanted was death. In his defence speech he said that fearing death makes no sense, and he gave the reason you see here.
+We begin with an argument that is about 2,400 years old and still worth arguing with. Socrates was a philosopher in Athens who spent his days asking people for the reasons behind their beliefs. At seventy he was charged with corrupting the young and tried before a jury of 501 citizens. The penalty his accusers wanted was death. In his defense speech he said that fearing death makes no sense, and he gave the reason you see here.
 
 Read it twice. Then write down whether you agree and why. Keep what you write: by the end of this lecture you will be able to say exactly which part of his reasoning you accept or reject.
 
@@ -43,7 +43,7 @@ On trial for his life, Socrates gave **reasons**. You are handed reasons all day
 - A friend says you should take the job.
 
 Reading:
-This lecture is not about Socrates. It is about a skill he thought was the centre of a good life: asking what the reasons are for a claim, and whether they are any good. He famously said that a life without that kind of examination is not worth living [@plato-apology, 38a]. You don't need to go that far to see the point. Most of what you believe about health, money, politics and other people came to you as somebody's claim, with or without reasons attached.
+This lecture is not about Socrates. It is about a skill he thought was the center of a good life: asking what the reasons are for a claim, and whether they are any good. He famously said that a life without that kind of examination is not worth living [@plato-apology, 38a]. You don't need to go that far to see the point. Most of what you believe about health, money, politics and other people came to you as somebody's claim, with or without reasons attached.
 
 We will use a few of Socrates' arguments as examples today, alongside arguments from detectives, courts and current debates, because they are short, clear, and open to challenge.
 
@@ -118,18 +118,18 @@ Note: Keep it this simple. Maps are built properly in the fourth block.
 
 | What it is | Example | Argument? |
 |---|---|---|
-| A report | "The council voted 5–4 to close the library." | No |
+| A report | "The city council voted 5–4 to close the library." | No |
 | A description | "The library is small, dark, and smells of carpet." | No |
 | An opinion with no reason | "Closing the library is a disgrace." | No |
 | An "if" sentence | "If the library closes, kids will have nowhere to study." | No |
-| **An argument** | "The council should keep the library open, **because** it is the only quiet place many kids have to study." | **Yes** |
+| **An argument** | "The city council should keep the library open, **because** it is the only quiet place many kids have to study." | **Yes** |
 
 Only the last one offers one claim as a reason for another.
 
 Reading:
 Here is one topic treated five ways. A report says what happened. A description says what something is like. A bare opinion gives a view and no reason for it. An "if" sentence is the tricky one: it does not say the library will close, and it does not say kids will have nowhere to study. It only says that one would follow from the other. That is a single claim, with no reason offered for it.
 
-The last row is different. It makes one claim (the council should keep the library open) and offers another (it is the only quiet place many kids have) as a reason to accept it.
+The last row is different. It makes one claim (the city council should keep the library open) and offers another (it is the only quiet place many kids have) as a reason to accept it.
 
 Note: The conditional is the subtle one. It becomes part of an argument when someone adds "and the library is closing" or "so we shouldn't close it".
 
@@ -174,7 +174,7 @@ In 2024 the US Surgeon General wrote:
 Reading:
 A statement from a debate going on now. Apply the test: is one claim offered as a reason for another? The Surgeon General, the United States' chief public health officer, makes a claim and backs it with evidence about tobacco labels. That is an argument. Whether it is a good one is a separate question, and we come back to it at the end of the lecture.
 
-Note: One click for the verdict. The Murthy sentences are joined with an ellipsis and match reports of his New York Times essay of 17 June 2024; check before quoting further.
+Note: One click for the verdict. The Murthy sentences are joined with an ellipsis and match reports of his New York Times essay of June 17, 2024; check before quoting further.
 
 ---
 
@@ -257,9 +257,9 @@ First, last, or in the middle:
 ```
 
 Reading:
-These three umbrella passages show why position is no guide. The same conclusion comes first, then last, then in the middle. From here on, passages on the slides are marked the same way every time: the conclusion is underlined and labelled, each premise is labelled P1, P2 and so on, and the small boxed words are indicator words, which the next slide explains.
+These three umbrella passages show why position is no guide. The same conclusion comes first, then last, then in the middle. From here on, passages on the slides are marked the same way every time: the conclusion is underlined and labeled, each premise is labeled P1, P2 and so on, and the small boxed words are indicator words, which the next slide explains.
 
-Note: Read the three aloud plain, then click to show the marks. The marking scheme matches the colours of the maps later (conclusion amber, premises green).
+Note: Read the three aloud plain, then click to show the marks. The marking scheme matches the colors of the maps later (conclusion amber, premises green).
 
 ---
 
@@ -302,13 +302,13 @@ Sherlock Holmes meets a stranger and says at once where he has been. He explains
 
 <p class="fragment" data-fragment-index="1"><strong>1.</strong> Spot the indicator words: "for", twice.</p>
 <p class="fragment" data-fragment-index="2"><strong>2.</strong> What are we asked to believe? That the man has come from the tropics.</p>
-<p class="fragment" data-fragment-index="3"><strong>3.</strong> What reasons follow the first "for"? His face is dark, and that isn't his natural colour.</p>
+<p class="fragment" data-fragment-index="3"><strong>3.</strong> What reasons follow the first "for"? His face is dark, and that isn't his natural color.</p>
 <p class="fragment" data-fragment-index="4"><strong>4.</strong> And the second "for" gives the reason for <em>that</em>: his wrists are pale.</p>
 
 Reading:
 Watch the two questions at work on a real passage. The speaker is Sherlock Holmes, the detective in Arthur Conan Doyle's stories, explaining how he knew a man he had just met had been abroad.
 
-Start with the indicator words. "For" appears twice, and "for" usually comes before a premise. So what comes before the first "for" is probably the conclusion: the man has just come from the tropics. The reasons are that his face is dark, and that this is not his natural skin colour. The last clause, after the second "for", is the evidence for that second reason: his wrists, which the sun has not reached, are pale. Reasons can have reasons of their own, and unit 2 is about arguments built like that.
+Start with the indicator words. "For" appears twice, and "for" usually comes before a premise. So what comes before the first "for" is probably the conclusion: the man has just come from the tropics. The reasons are that his face is dark, and that this is not his natural skin color. The last clause, after the second "for", is the evidence for that second reason: his wrists, which the sun has not reached, are pale. Reasons can have reasons of their own, and unit 2 is about arguments built like that.
 
 Note: Four clicks. Checked against the Project Gutenberg text of A Study in Scarlet. If someone asks whether the inference is safe, good: that is outcome 5.
 
@@ -408,7 +408,7 @@ Try all three before reading on.
 
 (1) Conclusion: the Lakers will lose tonight. Premise: their two best players are injured. There is no indicator word; the first sentence is what you are asked to believe.
 
-(2) The speaker, Mr Collins in Jane Austen's *Pride and Prejudice*, never states his conclusion. It is that he should marry. He gives three premises and numbers them himself: a clergyman ought to set an example by marrying; marrying will make him happier; and his patroness has advised it. Notice what is missing from a proposal of marriage: any reason to do with the woman he is proposing to.
+(2) The speaker, Mr. Collins in Jane Austen's *Pride and Prejudice*, never states his conclusion. It is that he should marry. He gives three premises and numbers them himself: a clergyman ought to set an example by marrying; marrying will make him happier; and his patroness has advised it. Notice what is missing from a proposal of marriage: any reason to do with the woman he is proposing to.
 
 (3) Conclusion: children under 16 should not be allowed to open accounts. Premises: no one under 16 can sign a contract; opening an account means agreeing to one. "Since" marks the first premise, and "and" joins the second to it.
 
@@ -452,7 +452,7 @@ Note: "So," before the conclusion is our convention; some books use three dots o
 7. **Read it back.**
 
 Reading:
-Follow the steps in order. Step 3 matters more than it looks: once a line is separated from its neighbours, a word like "it" no longer points at anything. Step 5 is a common slip. "If it rains, the match is off" is a single claim about what follows from what. Splitting it into "it rains" and "the match is off" turns one claim the speaker made into two claims the speaker did not make.
+Follow the steps in order. Step 3 matters more than it looks: once a line is separated from its neighbors, a word like "it" no longer points at anything. Step 5 is a common slip. "If it rains, the game is off" is a single claim about what follows from what. Splitting it into "it rains" and "the game is off" turns one claim the speaker made into two claims the speaker did not make.
 
 Step 7 is your check. If the read-back sounds like a different argument from the one in the passage, go back to step 1.
 
@@ -464,7 +464,7 @@ Note: Reference in class: go straight to the worked examples and point back at t
 
 <!-- outcome: 3 model -->
 
-> Honestly, why are we still paying for cable? We watch it maybe once a month, and it costs more than all our streaming put together. My brother cancelled his years ago.
+> Honestly, why are we still paying for cable? We watch it maybe once a month, and it costs more than all our streaming put together. My brother canceled his years ago.
 
 ```standard
 We watch cable about once a month.
@@ -473,11 +473,11 @@ So, we should stop paying for cable.
 ```
 
 Reading:
-The conclusion was hiding in a question ("why are we still paying for cable?"), so steps 1 and 4 turn it into a statement and put it last. Step 3 replaces "it" with "cable" in both premises. Step 6 leaves out "Honestly" and the brother: his cancelling is an aside, because the speaker does not offer it as a reason.
+The conclusion was hiding in a question ("why are we still paying for cable?"), so steps 1 and 4 turn it into a statement and put it last. Step 3 replaces "it" with "cable" in both premises. Step 6 leaves out "Honestly" and the brother: his canceling is an aside, because the speaker does not offer it as a reason.
 
-Could the brother be a reason? Possibly: "other people manage without it". That is a judgement about what the speaker intends, and standard form makes you decide. Read it back: we watch cable about once a month, and it costs more than all our streaming, so we should stop paying for it.
+Could the brother be a reason? Possibly: "other people manage without it". That is a judgment about what the speaker intends, and standard form makes you decide. Read it back: we watch cable about once a month, and it costs more than all our streaming, so we should stop paying for it.
 
-Note: The judgement call about the brother is the point, not a flaw.
+Note: The judgment call about the brother is the point, not a flaw.
 
 ---
 
@@ -524,7 +524,7 @@ Writing someone's argument in standard form means putting it in your own words, 
 
 "Charity" here does not mean being nice. It is a rule for finding out. If you refute a weak version of an argument, the real one is untouched, and you still don't know whether its conclusion is true. So restate the strongest version the text allows. Charity also covers saying clearly what the author left vague or put in a roundabout way. We did that with Socrates: "to think you are wise when you are not" became "it is irrational to fear death". Charity is not the same as fixing a bad argument for its author; lecture 2B says where the line is.
 
-The philosopher Daniel Dennett passes on a rule he credits to the game theorist Anatol Rapoport: before you criticise someone's view, first restate it so clearly and fairly that they would wish they had put it that way themselves [@dennett-2013].
+The philosopher Daniel Dennett passes on a rule he credits to the game theorist Anatol Rapoport: before you criticize someone's view, first restate it so clearly and fairly that they would wish they had put it that way themselves [@dennett-2013].
 
 Note: Students hear "charity" as "kindness"; head that off. The Dennett rule is paraphrased, not quoted: the book was not checked here, so do not put it in quotation marks. Charity returns in every unit: 1B uses it to sort arguments from explanations, 2A to choose a map, 2B to choose unstated premises.
 
@@ -794,7 +794,7 @@ Only the first is a good argument.
 Reading:
 Four tiny arguments about whales, one for each combination of answers. The first passes both tests. The second is the instructive one: its reasoning is fine, in the sense that if everything in the sea were a fish, whales would be fish. You can see that before you check a single fact. It fails only at the second question, because that premise is false. The third has true premises that have nothing to do with the conclusion, so it fails at the first question and there is no need to check them. The fourth fails both ways, even though its conclusion happens to be true: blue whales are the largest animals alive.
 
-Two lessons follow. A bad argument can have a true conclusion, so finding a flaw in an argument does not show that its conclusion is false. And to criticise an argument you must say which question it fails: "that premise is false" or "even if that's true, it doesn't show what you say it shows".
+Two lessons follow. A bad argument can have a true conclusion, so finding a flaw in an argument does not show that its conclusion is false. And to criticize an argument you must say which question it fails: "that premise is false" or "even if that's true, it doesn't show what you say it shows".
 
 Note: Ask students to cover the right-hand columns and answer each row first, support before truth.
 
@@ -806,14 +806,14 @@ Note: Ask students to cover the right-hand columns and answer each row first, su
 
 ```argmap
 C*: Social media platforms should carry a Surgeon General's warning label
-P: Warning labels on tobacco increased awareness and changed behaviour
+P: Warning labels on tobacco increased awareness and changed behavior
 P -> C
 ```
 
 The place to push is **question 1**: is social media like tobacco in the ways that matter? The premise itself is true.
 
 Reading:
-Here is the Surgeon General's argument from earlier, as a map. Take the questions in order. First, grant the premise: suppose warning labels did work for tobacco. Does that support the same policy for social media? This is the hard question. That labels worked for tobacco supports the same policy for social media only if the two are alike in the relevant ways: that the harm is as well established, and that people respond to a label on an app as they do to one on a packet. Someone who rejects this argument is most likely rejecting that link.
+Here is the Surgeon General's argument from earlier, as a map. Take the questions in order. First, grant the premise: suppose warning labels did work for tobacco. Does that support the same policy for social media? This is the hard question. That labels worked for tobacco supports the same policy for social media only if the two are alike in the relevant ways: that the harm is as well established, and that people respond to a label on an app as they do to one on a pack. Someone who rejects this argument is most likely rejecting that link.
 
 The second question is easier here. The premise is a claim about what studies of cigarette labels found, and that can be checked; the research broadly supports it. So the argument's weak point is support, not truth. Arguments that reason from one case to another like this are arguments from analogy, and unit 8 is about how to test them.
 
@@ -834,7 +834,7 @@ P1 + P2 -> C
 
 Q: First: if both premises were true, would the conclusion follow? Then take each premise in turn. Is it true?
 
-Q: You see a large dog you don't know, off its lead. You don't know whether it is dangerous. Is it a mistake to be wary of it? What does your answer do to premise 1?
+Q: You see a large dog you don't know, off its leash. You don't know whether it is dangerous. Is it a mistake to be wary of it? What does your answer do to premise 1?
 
 Reading:
 Look back at what you wrote at the start, then answer both questions in order.
@@ -936,7 +936,7 @@ Note: Reference.
 
 <!-- .slide: class="compact" -->
 
-Q: Argument or not? "If the minimum wage goes up, some small shops will close."
+Q: Argument or not? "If the minimum wage goes up, some small stores will close."
 
 Q: Find the conclusion: "Since the library is the only free place to study after 6 pm, and half our students have nowhere quiet at home, the college should keep it open late."
 
@@ -949,6 +949,6 @@ Q: In a map of the library argument, do the two premises get separate arrows or 
 Q: "All birds can fly. Penguins are birds. So penguins can fly." Which of the two questions does this argument fail?
 
 Reading:
-Answers. (1) Not an argument: it is a single "if" claim, with no reason offered for it. (2) The college should keep the library open late; "since" marks the premises. (3) 1. The library is the only free place to study after 6 pm. 2. Half the college's students have nowhere quiet to study at home. So, the college should keep the library open late. (4) (b). Version (a) drops "most", "after midnight" and "probably", and turns "out of bedrooms at night" into "no phones". Version (c) weakens the premise and puts in a conclusion the speaker never drew. Only (b) is one the speaker would accept as their own. (5) Separate arrows is the better answer: each is some reason to open late with the other covered, though they are stronger together. If you argued that they need each other, say why; the cover test sometimes takes judgement. (6) The second. If both premises were true the conclusion would follow, so it passes the first question. It fails the second: "all birds can fly" is false.
+Answers. (1) Not an argument: it is a single "if" claim, with no reason offered for it. (2) The college should keep the library open late; "since" marks the premises. (3) 1. The library is the only free place to study after 6 pm. 2. Half the college's students have nowhere quiet to study at home. So, the college should keep the library open late. (4) (b). Version (a) drops "most", "after midnight" and "probably", and turns "out of bedrooms at night" into "no phones". Version (c) weakens the premise and puts in a conclusion the speaker never drew. Only (b) is one the speaker would accept as their own. (5) Separate arrows is the better answer: each is some reason to open late with the other covered, though they are stronger together. If you argued that they need each other, say why; the cover test sometimes takes judgment. (6) The second. If both premises were true the conclusion would follow, so it passes the first question. It fails the second: "all birds can fly" is false.
 
 Note: Five minutes at the end of class, or leave for the reading. One question per outcome, in order, with two for outcome 3 (standard form, then charity).

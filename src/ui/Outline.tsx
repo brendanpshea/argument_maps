@@ -81,7 +81,7 @@ export function Outline({ map, onChange, nameFor, labelFor, tagFor, editFor, loc
   const targetId = onMap(target) ? target : '';
   const add = () => {
     if (!sources.length || !targetId) {
-      setError(`Tick at least one claim above and choose a target first.`);
+      setError(`Select at least one claim above and choose a target first.`);
       return;
     }
     if (sources.includes(targetId)) {

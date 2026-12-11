@@ -48,12 +48,12 @@ parts:
     steps:
       - title: Build your first map
         instructions: >-
-          Follow the guided steps in the box. Each one ticks itself off when
+          Follow the guided steps in the box. Each one checks itself off when
           you have done it.
         passage: |
           Look at the sky this morning. {{c2|The forecast says heavy rain by noon}},
           so {{c1|you should take an umbrella}}. {{c3|Besides, your coat is not waterproof.}}
-          My neighbour says the same thing every single day.
+          My neighbor says the same thing every single day.
         coach:
           - say: >-
               Every map starts with the conclusion: the claim the speaker wants
@@ -100,7 +100,7 @@ parts:
         passage: |
           Why is the kitchen floor wet? {{e|The kitchen floor is wet}} because
           {{x1|the dishwasher leaked overnight}}. {{x2|Its door seal had cracked.}}
-          We bought that dishwasher in a sale six years ago.
+          We bought that dishwasher on sale six years ago.
 
       - title: Map the explanation
         instructions: >-
