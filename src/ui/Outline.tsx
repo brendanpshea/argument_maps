@@ -85,7 +85,7 @@ export function Outline({ map, onChange, nameFor, labelFor, tagFor, editFor, loc
       return;
     }
     if (sources.includes(targetId)) {
-      setError(`A claim can't ${explanation ? 'explain' : 'bear on'} itself: untick ${nameFor(targetId)} or choose another target.`);
+      setError(`A claim can't ${explanation ? 'explain' : 'bear on'} itself: deselect ${nameFor(targetId)} or choose another target.`);
       return;
     }
     const next = ops.addRelation(map, type, sources, targetId);
