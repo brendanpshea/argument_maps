@@ -18,7 +18,9 @@ into the site and listed at `slides.html`; a deck's address is
 - A line starting `Q: ` is a question for the class. Questions are numbered
   through the deck (Q1, Q2, …) and shown as a call-out, so in-class and online
   students can refer to them by number. Inside a question, `**bold**`,
-  `*italics*` and `` `code` `` work; other Markdown doesn't.
+  `*italics*` and `` `code` `` work; other Markdown doesn't. In a dialogue, write
+  each speaker label as `**Name:**` (colon inside the bold): each one starts a
+  new line on the slide. Give speakers a bare name, with no description attached.
 - A line starting `Do: ` gives the shared task for the questions under it
   ("For each exchange, say whether the objection aims at a premise or at the
   step."). Use it on Try-it slides with more than one item, so that each `Q:`

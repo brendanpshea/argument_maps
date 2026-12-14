@@ -393,7 +393,9 @@ export function buildDeck(
       questions.push(q[1].trim());
       slide.questions++;
       // Written as HTML: reveal's `.element` comment would put the class on the last inline element instead.
-      out.push(cite(`<p class="question"><strong>Q${questions.length}.</strong> ${inline(q[1].trim())}</p>`));
+      // In a dialogue each speaker label (`**Name:**`) starts its own line.
+      const text = inline(q[1].trim()).replace(/\s+(<strong>[^<]*:<\/strong>)/g, '<br>$1');
+      out.push(cite(`<p class="question"><strong>Q${questions.length}.</strong> ${text}</p>`));
       continue;
     }
     // `IMAGE: what it shows | where to get it` holds the place of a picture that isn't in the deck yet.

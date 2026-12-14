@@ -129,7 +129,8 @@ Rules:
   set-up the argument needs: the source's name, the speakers' names, and a few words of context
   if the argument cannot be followed without them. No plot summaries and no job titles for their
   own sake.
-  When several items share a task, put it once in a `Do:` line above them, so each `Q:` holds
+  In a dialogue each speaker gets a bare name (`**Rey:**`, not "Rey, who sells scrap parts:") and
+  starts a new line. When several items share a task, put it once in a `Do:` line above them, so each `Q:` holds
   only its own argument and the directions do not blend into the passages.
 - **"That doesn't follow" is met by supplying the premise.** From unit 3 on, an objection to the
   step is never just an arrow at a dashed box. Teach the habit: ask what would have to be true for
