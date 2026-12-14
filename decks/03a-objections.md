@@ -200,7 +200,7 @@ Note: Four clicks: the marks, the stated boxes, the dashed box and arrow, the ob
 Voltaire wrote *Candide* after the 1755 Lisbon earthquake that lecture 2B discussed. Its hero's teacher reasons:
 
 ```passage
-**Pangloss, in our words:** [p: Everything that happens is for the best]. {So} [c: even this earthquake is for the best]. **The Inquisition's officer:** Then there was never a Fall and never a punishment.
+**Pangloss:** [p: Everything that happens is for the best]. {So} [c: even this earthquake is for the best]. **The Inquisition's officer:** Then there was never a Fall and never a punishment.
 ```
 
 ```argmap
@@ -700,7 +700,7 @@ Note: Two clicks. "Ad hominem" is Latin for "to the person"; unit 7B ("attacking
 <!-- outcome: 4 model -->
 
 ```passage
-**The lawyer's point, in our words:** [p: Lord Astor never had an affair with you, or even met you: he says so himself]. {So} [c: your story about him is false].
+**The lawyer:** [p: Lord Astor never had an affair with you, or even met you: he says so himself]. {So} [c: your story about him is false].
 
 **Mandy Rice-Davies:** "Well, he would, wouldn't he?"
 ```

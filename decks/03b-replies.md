@@ -14,10 +14,10 @@ Note: 75 minutes. Opening: the hearing on Data 4 · What a reply can do, with on
 
 <img class="sticker" src="deck-images/u03/robot-witness.png" alt="A boxy, friendly cartoon robot sitting upright in a wooden witness chair, its hands folded in its lap">
 
-*Star Trek: The Next Generation.* A scientist wants to take apart Data, an android officer, to learn how to build more. A hearing must decide whether Data can refuse.
+*Star Trek: The Next Generation.* A scientist, Maddox, wants to take apart Data, an android officer, to learn how to build more. A hearing must decide whether Data can refuse.
 
 ```passage
-**The scientist's side, in our words:** [p1: Data is a machine, designed and built by a man]. [p2: Whatever people make is property, not a person]. {So} [c: Data is property, and he can be taken apart for study].
+**Maddox:** [p1: Data is a machine, designed and built by a man]. [p2: Whatever people make is property, not a person]. {So} [c: Data is property, and he can be taken apart for study].
 ```
 
 Q: How would you answer this argument? Write down your answer, and say which part of the argument it aims at.
@@ -763,7 +763,7 @@ Note: Reference if short of time. Fisher's consultancy follows Wikipedia, "Ronal
 <img class="sticker" src="deck-images/u03/closed-room.png" alt="A small closed wooden booth with a letter slot in its door, a slip of paper with squiggles sliding out">
 
 ```passage
-**Searle's argument, in our words:** [p1: A man who knows no Chinese sits in a closed room with a rulebook. Questions in Chinese come in through a slot. By following the rules, he sends back answers so good that people outside think he understands Chinese. He understands none of it]. [p2: A computer running a program does just what the man does: it follows rules]. {So} [c: running a program is not enough for understanding].
+**Searle's argument:** [p1: A man who knows no Chinese sits in a closed room with a rulebook. Questions in Chinese come in through a slot. By following the rules, he sends back answers so good that people outside think he understands Chinese. He understands none of it]. [p2: A computer running a program does just what the man does: it follows rules]. {So} [c: running a program is not enough for understanding].
 ```
 
 Reading:

@@ -129,6 +129,9 @@ Rules:
   set-up the argument needs: the source's name, the speakers' names, and a few words of context
   if the argument cannot be followed without them. No plot summaries and no job titles for their
   own sake.
+  A paraphrase is introduced the same way as any other speech: a bare speaker label (`**Maddox:**`)
+  or "Searle's argument:", never "in our words" on the slide. Quotation marks are kept for real
+  quotations; the Reading or Note says which passages are paraphrase.
   In a dialogue each speaker gets a bare name (`**Rey:**`, not "Rey, who sells scrap parts:") and
   starts a new line. When several items share a task, put it once in a `Do:` line above them, so each `Q:` holds
   only its own argument and the directions do not blend into the passages.
