@@ -51,6 +51,8 @@ html:has(body:not(.deck-index)) { height: 100%; }
 /* A question for the class (`Q:` in the Markdown): a numbered call-out. */
 .reveal p.question { text-align: left; background: #eef4fb; border-left: 8px solid #1d5fa8; border-radius: 6px; padding: 0.45em 0.7em; margin: 0.5em 0; font-size: 0.9em; }
 .reveal p.question strong:first-child { color: #1d5fa8; margin-right: 0.2em; }
+/* The shared task for a set of questions (`Do:`): set apart from the questions themselves. */
+.reveal p.directions { text-align: left; font-weight: 600; margin: 0.3em 0 0.5em; font-size: 0.95em; }
 /* A picture the deck still needs (`IMAGE:`): a dashed box that says what goes there. */
 /* The size and place of the sticker it stands in for (see img.sticker below), so layout doesn't change when the picture arrives. */
 .reveal .image-wanted { float: right; box-sizing: border-box; width: 22%; min-height: 150px; max-height: 200px; overflow: hidden; margin: 0 0 0.3em 0.8em; border: 3px dashed #8a8f98; border-radius: 10px; color: #3d434b; background: #f7f6f2; padding: 0.6em; font-size: 0.42em; line-height: 1.3; text-align: left; }

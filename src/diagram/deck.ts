@@ -109,7 +109,7 @@ function wordsBelowVisual(lines: string[]): number {
     if ((VISUAL_LINE.test(l) && !/class="sticker"|^IMAGE:/.test(l)) || TABLE_ROW.test(l)) last = i;
   });
   if (last < 0) return 0;
-  return countWords(lines.slice(last + 1).filter((l) => !/^Q:|^IMAGE:|class="(fragment|credit)"|^<\/?div/.test(l)));
+  return countWords(lines.slice(last + 1).filter((l) => !/^Q:|^Do:|^IMAGE:|class="(fragment|credit)"|^<\/?div/.test(l)));
 }
 
 const STANDARD_FENCE = /^```standard(?![\w-])[ \t]*\n([\s\S]*?)^```[ \t]*$/gm;
@@ -379,6 +379,12 @@ export function buildDeck(
       inReading = slideHasReading = true;
       readings++;
       out.push(`<div class="reading">\n\n${cite(reading[1].trim())}`);
+      continue;
+    }
+    // `Do: …` is the shared task for the questions that follow it on the slide.
+    const todo = line.match(/^Do:[ \t]+(.+)$/);
+    if (todo) {
+      out.push(cite(`<p class="directions">${inline(todo[1].trim())}</p>`));
       continue;
     }
     // `Q: …` is a question for the class, numbered through the deck.

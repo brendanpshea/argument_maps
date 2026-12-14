@@ -129,6 +129,14 @@ Rules:
   set-up the argument needs: the source's name, the speakers' names, and a few words of context
   if the argument cannot be followed without them. No plot summaries and no job titles for their
   own sake.
+  When several items share a task, put it once in a `Do:` line above them, so each `Q:` holds
+  only its own argument and the directions do not blend into the passages.
+- **"That doesn't follow" is met by supplying the premise.** From unit 3 on, an objection to the
+  step is never just an arrow at a dashed box. Teach the habit: ask what would have to be true for
+  the conclusion to follow, write that premise in (charitably, as in 2B), and then ask whether it
+  is true. The supplied premise repairs the argument for its author and gives the objector a
+  definite target. Always model a kind of objection before asking students to produce or spot it,
+  and teach objections to stated premises before objections to unstated ones.
 - **A fictional world for each practice set.** From unit 3 on, each unit's practice arguments
   (Try-its, check questions, activity passages) are set in one existing fictional world that
   students are likely to recognize, listed in `course/worlds.yaml` with the rules for using it:
@@ -215,7 +223,7 @@ argument pool (below).
 |---|---|---|---|---|---|---|---|
 | 1 | Arguments and explanations | What is an argument? | Arguments and explanations | Socrates' trial; Semmelweis | Phone bans; teen mental health | Standard form; drawing a map; the doubt test | Done |
 | 2 | Structure | Reasons that work alone, together, and in chains | Unstated premises | Sherlock Holmes and the dog that did nothing (2A); the problem of evil (2B) | Sugar tax; paid plasma; minimum wage | The cover test in full; finding the missing premise | A step type for standard form |
-| 3 | Objections and replies | Objecting to a premise or to the step | Replies, and when a debate is settled | 3A's first block reopens the Lisbon argument from 2B to map its replies (parked in `course/pool/u03.yaml`), before Turing; then Turing's 1950 list of objections to thinking machines | Can a chatbot understand? | Where does the objection land? | None (objections and rebuttals exist) |
+| 3 | Objections and replies | Objecting to a premise or to the step | Replies, and when a debate is settled | 3A goes from objections to stated premises (Lovelace and Turing, 1950) to objections to the step, where the Lisbon argument from 2B returns for one block so its replies can be mapped onto the premise the class supplied | Can a chatbot understand? | Where does the objection land? | None (objections and rebuttals exist) |
 | 4 | Guarantee and likelihood | Deductive and inductive | Validity by counterexample | Black swans; Russell's chicken | "Every study shows…" | Imagine the premises true: could the conclusion be false? | None (evaluate steps exist) |
 | 5 | If, only if, either-or | Conditionals; necessary and sufficient | Dilemmas and false dilemmas | Euthyphro | "If you have nothing to hide…"; "with us or against us" | Naming the pattern | Pattern-naming question |
 | 6 | Generalizing | From sample to population | Polls, anecdotes and hasty generalization | The 1936 *Literary Digest* poll | Online reviews; who gets studied in psychology | Three questions for a sample | Icon-array graphic |

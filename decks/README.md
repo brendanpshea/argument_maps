@@ -19,6 +19,10 @@ into the site and listed at `slides.html`; a deck's address is
   through the deck (Q1, Q2, …) and shown as a call-out, so in-class and online
   students can refer to them by number. Inside a question, `**bold**`,
   `*italics*` and `` `code` `` work; other Markdown doesn't.
+- A line starting `Do: ` gives the shared task for the questions under it
+  ("For each exchange, say whether the objection aims at a premise or at the
+  step."). Use it on Try-it slides with more than one item, so that each `Q:`
+  holds only its own argument and the task doesn't blend into the passages.
 - A line starting `IMAGE: what it shows | where to get it` holds the place of
   a picture the deck doesn't have yet: it shows as a dashed box the size and
   place of a sticker (top right), so put the line where the sticker's `<img>`

@@ -60,6 +60,7 @@ body { margin: 0; background: var(--ch-bg); color: var(--ch-text); font: 1.0625r
 
 /* A question for the reader, and the answers behind it. */
 .chapter p.question { background: #eef4fb; border-left: 6px solid var(--ch-link); border-radius: 6px; padding: 0.6rem 0.9rem; }
+.chapter p.directions { font-weight: 600; }
 .chapter p.question strong:first-child { color: #17498a; margin-right: 0.2em; }
 .chapter details { margin: 0 0 1rem; }
 .chapter summary { cursor: pointer; font: 600 0.95rem var(--ch-sans); color: var(--ch-link); padding: 0.45rem 0; min-height: 1.5rem; }
