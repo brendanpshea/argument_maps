@@ -452,13 +452,34 @@ Note: Five clicks: the marks, the stated boxes, the first arrow, the dashed box,
 
 ---
 
+## Sojourner Truth, 1851
+
+<!-- outcome: none -->
+
+IMAGE: Cartoon of Sojourner Truth in later life, in a white cap, shawl and wire glasses | extra picture sheet, cell 1 (decks/images/extra-prompts.md)
+
+Born into slavery in New York, she worked the fields until she was about thirty. At a women's rights meeting in Ohio she asked to say a few words:
+
+> I have as much muscle as any man, and can do as much work as any man. I have plowed and reaped and husked and chopped and mowed, and can any man do more than that?
+
+<p class="credit">[@truth-1851]</p>
+
+Reading:
+In 1851 a women's rights convention met in Akron, Ohio. A common reason then given for keeping the vote and other rights from women was that women were the weaker sex. Sojourner Truth (about 1797–1883) had been enslaved in New York until she was about thirty and had done farm work all that time. After she gained her freedom she became a traveling preacher and one of the best-known speakers against slavery and for women's rights. At Akron she asked to say a few words, and a newspaper editor who was there, Marius Robinson, printed what she said a few weeks later. The words on the slide are from his report [@truth-1851].
+
+Read them as an argument. What is she asking her listeners to accept, and what does she give them as reasons? The next slide maps it.
+
+Note: Sets up the next slide. Use Robinson's 1851 report, not the better-known "Ain't I a Woman?" wording: that comes from Frances Gage's 1863 version, written twelve years later in a Southern dialect Truth, a New Yorker, did not speak. Quotation checked against Wikisource's text of Robinson's report (Anti-Slavery Bugle, 1851), which has no page scan behind it. Her dates follow Wikipedia, "Sojourner Truth".
+
+---
+
 ## Building a map: Sojourner Truth, 1851
 
 <!-- outcome: 3 model -->
 
 <!-- .slide: class="compact" -->
 
-Sojourner Truth, born into slavery in New York, at a women's rights meeting in Ohio. Her conclusion is put in plain words.
+Her argument, with the conclusion put in plain words:
 
 ```passage
 [p1: I have as much muscle as any man], and [p2: I can do as much work as any man]. {So} [c: I should have the same rights as any man].
@@ -473,13 +494,7 @@ P1 + P2 + U -> C   @4
 ```
 
 Reading:
-In 1851 a women's rights convention met in Akron, Ohio. A common reason then given for keeping the vote and other rights from women was that women were the weaker sex. Sojourner Truth, who had been enslaved until she was about thirty and had done farm work all that time, asked to say a few words. A newspaper editor who was there, Marius Robinson, printed what she said a few weeks later:
-
-> I have as much muscle as any man, and can do as much work as any man. I have plowed and reaped and husked and chopped and mowed, and can any man do more than that?
-
-<p class="credit">[@truth-1851]</p>
-
-She gives two facts about herself. What she wants is rights: "You need not be afraid to give us our rights," she says a little later. That is a *should*, the second sign of a gap, and nothing she states joins strength and work to rights.
+The passage puts her words from the last slide into a plain argument. She gives two facts about herself. What she wants is rights: "You need not be afraid to give us our rights," she says a little later. That is a *should*, the second sign of a gap, and nothing she states joins strength and work to rights.
 
 The unstated premise needs both facts, because it answers that common reason: someone as strong and as hard-working as any man should have the rights any man has. So the two stated premises and the dashed box share one arrow. Use the cover test. Cover the dashed box, and the two facts say nothing about rights. Cover either fact, and the dashed box no longer applies to her as it is worded. All three work together.
 

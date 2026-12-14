@@ -195,6 +195,8 @@ Note: Four clicks. Then say the "will be" version aloud and ask what changed.
 
 <!-- .slide: class="compact" -->
 
+IMAGE: A basketball beside a gold championship trophy | extra picture sheet, cell 9 (decks/images/extra-prompts.md)
+
 Michael Jordan, the basketball player, in a 1997 advertisement:
 
 > I've missed more than 9,000 shots in my career. I've lost almost 300 games. … I've failed over and over and over again in my life. And that is why I succeed.
