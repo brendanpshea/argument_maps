@@ -197,16 +197,12 @@ Note: Three clicks: the marks, the argument, the objection. Both slide passages 
 
 <!-- .slide: class="compact" -->
 
-```passage marks=off
-*Star Trek follows the crew of the starship Enterprise, exploring space centuries from now.* **Scotty, the chief engineer:** The engines were fully repaired this morning, so we can outrun the warship that is chasing us. **Uhura, the communications officer:** The repair log shows the crew replaced only half of the damaged parts.
+Q: *Star Trek.* **Scotty:** "The engines were fully repaired this morning, so we can outrun the warship chasing us." **Uhura:** "The repair log shows only half the damaged parts were replaced." Is Uhura aiming at a premise or at the step? How can you tell?
 
-*In Dune, Paul, a young duke's son, has fled into the desert of the planet Arrakis to live with its people, the Fremen.* **Stilgar, a Fremen chief:** Paul beat Jamis, one of our best fighters, in a fair knife fight. So he is fit to lead us. **Chani, a young Fremen fighter:** Winning one fight shows he can fight, not that he can lead.
-```
-
-Q: For each exchange, is the objection aimed at a premise or at the step? Write down how you can tell.
+Q: *Dune.* **Stilgar:** "Paul beat one of our best fighters in a fair knife fight. So he is fit to lead us." **Chani:** "Winning one fight shows he can fight, not that he can lead." Is Chani aiming at a premise or at the step? How can you tell?
 
 Reading:
-From this unit on, the practice arguments are set in stories about space crews: *Star Trek*, *Star Wars*, *The Martian* and *Dune*. You do not need to have seen any of them. Each item gives you the set-up you need, and the arguments themselves are written for this course, not taken from the films or books. Decide on both before reading on.
+From this unit on, the practice arguments are set in stories about space crews: *Star Trek*, *Star Wars*, *The Martian* and *Dune*. You do not need to have seen any of them. Each item gives you what little set-up it needs, and the arguments themselves are written for this course, not taken from the films or books. Decide on both before reading on.
 
 (1) A premise. Scotty's reason is that the engines were fully repaired. Uhura says that is false: only half the parts were replaced. She does not deny that fully repaired engines could outrun the warship.
 
@@ -388,20 +384,16 @@ Note: Three clicks. Quotations checked against *Mind* 59 on archive.org, pp. 450
 
 <!-- .slide: class="compact" -->
 
-```passage marks=off
-*Star Wars: Rey, a young scavenger on a desert planet, sells parts from wrecked starships to a junk dealer named Unkar.* **Rey:** Unkar pays more for engine parts than any other trader at the outpost, and he pays on the spot. So I should sell this part to him. **Finn:** A trader at the far end of the outpost paid twice Unkar's price for the same kind of part last week.
+Q: *Star Wars.* **Rey**, who sells scrap parts: "Unkar pays more for engine parts than any other trader here, and he pays on the spot. So I should sell this one to him." **Finn:** "A trader down the road paid twice Unkar's price last week." Map Rey's argument and add Finn's objection.
 
-*The Martian: astronaut Mark Watney is stranded alone on Mars, and NASA races to send him food on a probe with no crew.* **Vincent Kapoor, a NASA director:** The probe has passed every safety test, and the launch window closes in two weeks. So we can launch it on schedule. **Mindy Park, a NASA engineer:** It hasn't passed every test. The final inspection was skipped to save time.
-```
-
-Q: Map each argument, then add the objection and aim it at the premise it says is false.
+Q: *The Martian.* NASA is rushing a supply rocket to a stranded astronaut. **Kapoor:** "The rocket has passed every safety test, and the launch window closes in two weeks. So we can launch on schedule." **Park:** "It hasn't passed every test. The final inspection was skipped." Map the argument and add Park's objection.
 
 Reading:
 Both have the form of the worked examples: two stated premises that work together, and an objection that says one of them is false. Draw both maps before reading on.
 
-(1) Conclusion: Rey should sell this part to Unkar. Premises: Unkar pays more for engine parts than any other trader at the outpost; he pays on the spot. They share an arrow (a quick payment matters only if the price is good, and a good price only if she gets it). Finn's objection, "a trader at the far end of the outpost paid twice Unkar's price last week", aims at the first premise. He does not deny that being paid on the spot matters.
+(1) Conclusion: Rey should sell this part to Unkar. Premises: Unkar pays more for engine parts than any other trader here; he pays on the spot. They share an arrow (a quick payment matters only if the price is good, and a good price only if she gets it). Finn's objection, "a trader down the road paid twice Unkar's price last week", aims at the first premise. He does not deny that being paid on the spot matters.
 
-(2) Conclusion: the probe can be launched on schedule. Premises: it has passed every safety test; the launch window closes in two weeks. Mindy's objection, "the final inspection was skipped to save time", aims at the first premise. If a box closes the gap ("a probe that has passed every test and is ready before the window closes can be launched"), she leaves it alone.
+(2) Conclusion: the rocket can be launched on schedule. Premises: it has passed every safety test; the launch window closes in two weeks. Park's objection, "the final inspection was skipped", aims at the first premise. If a box closes the gap ("a rocket that has passed every test and is ready before the window closes can be launched"), she leaves it alone.
 
 Note: Five minutes. Both are written for the course. In the 2015 film the rushed probe does skip its inspections and fails on launch; the exchange here is ours. Same form as the Denver example: stated premises on a shared arrow, objection to one.
 
@@ -549,18 +541,14 @@ Note: Three clicks. Quotation checked against *Mind* 59 on archive.org, p. 451. 
 
 <!-- .slide: class="compact" -->
 
-```passage marks=off
-*Star Trek: Voyager: Captain Kathryn Janeway's starship is stranded on the far side of the galaxy, decades from home.* **Harry Kim, an officer:** The tunnel through space we've found cut ten years off the journey of the last ship that used it. So it will cut ten years off ours. **Janeway:** That ship was a third the size of ours. A tunnel that carried it might tear us apart.
+Q: *Star Trek: Voyager.* **Kim:** "This shortcut through space cut ten years off the last ship's trip home. So it will cut ten years off ours." **Captain Janeway:** "That ship was a third our size. A passage that carried it might tear us apart." Write the dashed box, then map the argument with Janeway's objection.
 
-*The philosopher Frank Jackson imagined Mary, a scientist who has lived her whole life in a black-and-white room.* Mary has learned every physical fact about how people see color. So she knows everything there is to know about seeing red. **Jackson's objection:** When she first walks out and sees a red rose, she learns something new: what seeing red is like.
-```
-
-Q: For each, grant the premise and say how the conclusion could still be false. Write the dashed box, then draw the map with the objection aimed at it.
+Q: Mary is a scientist who has lived her whole life in a black-and-white room. "She has learned every physical fact about how people see color. So she knows all there is to know about seeing red." **Frank Jackson**, a philosopher: "When she first sees a red rose, she learns something new: what red looks like." Write the dashed box, then map it.
 
 Reading:
 Each has one stated premise, one conclusion and an objection to the step, like the worked examples. Do both before reading on.
 
-(1) Janeway grants that the tunnel saved the other ship ten years. Her point is that what worked for a small ship may not work for a large one. The dashed box: "what the tunnel did for the last ship, it will do for ours". Her objection goes there.
+(1) Janeway grants that the shortcut saved the other ship ten years. Her point is that what worked for a small ship may not work for a large one. The dashed box: "what the shortcut did for the last ship, it will do for ours". Her objection goes there.
 
 (2) Jackson grants that Mary knows every physical fact about color vision. His objection says that she still learns something new when she sees red, so she did not know everything. The dashed box: "whoever knows every physical fact about seeing red knows everything there is to know about it". His objection goes there. Jackson used the story in 1982 to argue that the mind is more than the physical facts about the brain [@jackson-1982]. (He later changed his mind; many philosophers still argue about Mary.)
 
@@ -749,13 +737,9 @@ Note: Three clicks. Written for the course; the figures are illustrative, not sa
 
 <!-- .slide: class="compact" -->
 
-```passage marks=off
-*The Martian: young NASA scientist Rich Purnell works out a route that would send Watney's crewmates, already heading home, straight back to Mars to collect him.* **Purnell:** My figures show the crew's ship can swing around Earth and reach Mars again with fuel to spare. So they can go back for Watney. **A manager:** Purnell? He sleeps at his desk and forgets what day it is.
+Q: *The Martian.* **Purnell**, a NASA scientist: "My figures show the ship can swing around Earth and reach Mars again with fuel to spare. So the crew can go back for the stranded astronaut." **A manager:** "Purnell? He sleeps at his desk and forgets what day it is." Does a premise rest on Purnell's word? Real objection or counterfeit?
 
-*Star Wars: Finn, a soldier who has run away from the First Order, the army the heroes are fighting, offers to get Han Solo into one of its bases.* **Finn:** I worked at that base, and I know how to turn off its shields. So I can get us in. **Han Solo:** You worked there cleaning floors.
-```
-
-Q: Each reply is about the person. For each: does any premise depend on taking that person's word? Is the reply a real objection or a counterfeit? If real, which box does it hit?
+Q: *Star Wars.* **Finn**, who has deserted the enemy army: "I worked at that base, and I know how to turn off its shields. So I can get us in." **Han Solo:** "You worked there cleaning floors." Does a premise rest on Finn's word? Real or counterfeit? If real, which box does it hit?
 
 Reading:
 Use the test from the last three slides. Answer both before reading on.
@@ -862,26 +846,22 @@ Note: Four clicks. The cousin's box is drawn unattached on purpose. Some student
 
 <!-- .slide: class="compact" -->
 
-```passage marks=off
-*Star Trek.* **Spock, the science officer:** Every test shows the landing party carries no infection, so they can leave quarantine. **Dr. McCoy:** These tests find only germs we already know, and nothing on that planet is known to us.
+Q: *Star Trek.* **Spock:** "Every test shows the landing party carries no infection, so they can leave quarantine." **Dr. McCoy:** "These tests find only germs we already know, and nothing on that planet is known to us." Premise, step, or nowhere?
 
-*Dune. Lady Jessica belongs to the Bene Gesserit, a secretive sisterhood with plans of its own.* **Jessica:** The Fremen know the deep desert, and there are far more of them than anyone has counted. So the Duke should make them his allies. **An officer:** She's Bene Gesserit. They always have their own plans.
+Q: *Dune.* **Lady Jessica:** "The desert people know the deep desert, and there are far more of them than anyone has counted. So the Duke should make them his allies." **An officer:** "She belongs to a secret sisterhood. They always have their own plans." Premise, step, or nowhere?
 
-*Star Wars.* **Princess Leia:** The droid R2-D2 has saved our lives many times, and he chose to stay with us when he could have left. So he should be treated as crew, not sold. **A trader:** He didn't choose anything. He's a machine following orders.
-```
-
-Q: For each reply, use "Where does the objection land?": premise, step, or nowhere? Map the ones that land.
+Q: *Star Wars.* **Leia:** "This droid has saved our lives many times, and he chose to stay with us when he could have left. So he should be treated as crew, not sold." **A trader:** "He didn't choose anything. He's a machine following orders." Premise, step, or nowhere?
 
 Reading:
 Three arguments from three different stories. Decide on all three before reading on.
 
 (1) The step. McCoy grants that every test came back clean. His point is that the tests could all be clean and the crew still infected, with something the tests cannot detect. The dashed box: "if every test is clean, the crew carries no infection". His objection goes there.
 
-(2) Nowhere: a counterfeit. The officer's reply is about Jessica. Does either premise depend on her word? No: what the Fremen know and how many of them there are can be learned from others, and the Duke's own people have been among them. So her membership in the sisterhood, whatever its plans, leaves the argument untouched. (If she had said "I have seen their numbers myself, and nobody else has", the answer would change.)
+(2) Nowhere: a counterfeit. The officer's reply is about Jessica. Does either premise depend on her word? No: what the desert people know and how many of them there are can be learned from others, and the Duke's own people have been among them. So her membership in the sisterhood, whatever its plans, leaves the argument untouched. (If she had said "I have seen their numbers myself, and nobody else has", the answer would change.)
 
 (3) A premise. The trader denies that R2-D2 chose to stay. Leia's premise says he did. The trader says that what looked like a choice was a machine carrying out orders. Whether that is right is a hard question, but the aim is clear: the arrow goes to "he chose to stay with us".
 
-Note: Six minutes. All three are written for the course and describe, not quote, the stories. Bene Gesserit and the Fremen are set up on the slide; R2-D2 is the small droid of the original *Star Wars* films.
+Note: Six minutes. All three are written for the course and describe, not quote, the stories. In *Dune* the desert people are the Fremen and the sisterhood is the Bene Gesserit; the slide leaves the names out. R2-D2 is the small droid of the original *Star Wars* films.
 
 ---
 
@@ -891,15 +871,13 @@ Note: Six minutes. All three are written for the course and describe, not quote,
 
 <!-- .slide: class="compact" -->
 
-```passage marks=off
-**Descartes:** The mind has no size, shape or place. When I decide to raise my arm, my mind moves it. So something with no size or place can move a body. **Elisabeth of Bohemia:** Whatever moves a body pushes it, and only something with size and place can push. I would sooner grant the mind size and place.
+IMAGE: Cartoon of Elisabeth of Bohemia, a seventeenth-century princess and philosopher, with dark ringlets and a pearl necklace | u03 single picture: elisabeth.png (decks/images/u03-prompts.md)
 
-**Leibniz, 1714:** Enlarge a thinking machine until you can walk inside it like a mill. You would see only parts pushing parts, never a thought. So thought cannot come from parts pushing parts. **An objector:** Walk through a brain enlarged the same way and you would see only cells. Brains still think.
+Q: **Descartes:** "The mind has no size, shape or place. When I decide to raise my arm, my mind moves it. So something with no size or place can move a body." **Elisabeth of Bohemia:** "Only something with size and place can push a body. I would sooner grant the mind size and place." Premise or step?
 
-**A reply to the argument from suffering:** Suffering makes people stronger and kinder, so a good God could have a reason to allow it. **Marilyn McCord Adams:** Some suffering is so terrible that it breaks a person instead.
-```
+Q: **Leibniz:** "Enlarge a thinking machine until you can walk inside it. You would see only parts pushing parts, never a thought. So thought cannot come from parts pushing parts." **An objector:** "Walk through an enlarged brain and you would see only cells. Brains still think." Premise or step? If the step, write the dashed box.
 
-Q: For each objection: is it aimed at a premise or at the step? If at the step, write the dashed box it hits.
+Q: **A reply to the argument from suffering:** "Suffering makes people stronger and kinder, so a good God could have a reason to allow it." **Marilyn McCord Adams:** "Some suffering is so terrible that it breaks a person instead." Premise or step?
 
 Reading:
 Three real debates, in our own plain words: nobody is quoted. Decide on all three before reading on.
@@ -917,6 +895,8 @@ Note: Reference if short of time. Elisabeth is described after Wikipedia, "Elisa
 ## Coming next: answering an objection
 
 <!-- outcome: none -->
+
+<img class="sticker" src="deck-images/u03/balance-scale.png" alt="A brass balance scale with one pan lower than the other">
 
 An objection is a claim with a reason, so it can have a target of its own.
 

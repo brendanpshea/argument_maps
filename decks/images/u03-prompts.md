@@ -88,6 +88,23 @@ Style: clean flat cartoon illustration, bold dark-navy outline of even thickness
 The illustration: An ostrich standing on sand with its head buried in the sand up to its neck, its tail feathers in the air.
 ```
 
+## One more for 3A: Elisabeth of Bohemia
+
+Added after sheet 1 was drawn, so that the unit's portraits are not mostly men. It goes on
+"Try it: objections from philosophers". Paste this as it stands, save the result as
+`public/deck-images/u03/elisabeth.png` (cut out from the magenta the same way as a sheet,
+with `python3 scripts/slice-sheet.py FILE public/deck-images/u03 1 1 elisabeth`), then replace
+the `IMAGE:` line on that slide with
+`<img class="sticker" src="deck-images/u03/elisabeth.png" alt="Cartoon of Elisabeth of Bohemia, a seventeenth-century princess and philosopher">`.
+
+```
+One single sticker-style illustration, centered, on a perfectly flat, solid magenta background (#FF00FF), with a wide empty magenta margin all round. No border, no frame.
+
+Style: clean flat cartoon illustration, bold dark-navy outline of even thickness, simple flat colors with one tone of shading, friendly and slightly humorous, like a modern textbook spot illustration. Warm palette of cream, ochre, terracotta, teal and navy. No magenta, pink or purple anywhere in the illustration. No drop shadows, no glow, no gradients on the background. No text, letters, numbers or labels anywhere.
+
+The illustration: Cartoon head and shoulders of Princess Elisabeth of Bohemia, the seventeenth-century philosopher, as a young woman in her twenties: dark brown hair in loose ringlets at the sides of her face, a thoughtful, slightly amused expression, a single-strand pearl necklace, and a dark teal satin gown with a wide neckline and a white lace collar, in the style of a 1640s Dutch court portrait.
+```
+
 ## Sheet 2: lecture 3B
 
 Lecture 3B is not written yet, so this sheet follows the plan for it (replies; one full

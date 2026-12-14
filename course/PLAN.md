@@ -124,6 +124,11 @@ Rules:
   `npm run check:repeats` compares every question and passage with those in every other file and
   reports pairs that share several distinctive words; it needs no register entry and runs in the
   build.
+- **One question per practice item.** On a Try-it slide each argument is its own `Q:` with its own
+  task, not several arguments in one passage with a shared question at the end. Give only the
+  set-up the argument needs: the source's name, the speakers' names, and a few words of context
+  if the argument cannot be followed without them. No plot summaries and no job titles for their
+  own sake.
 - **A fictional world for each practice set.** From unit 3 on, each unit's practice arguments
   (Try-its, check questions, activity passages) are set in one existing fictional world that
   students are likely to recognize, listed in `course/worlds.yaml` with the rules for using it:
