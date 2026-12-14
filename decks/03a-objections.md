@@ -917,7 +917,7 @@ Note: Six minutes. All three are written for the course and describe, not quote,
 
 <!-- .slide: class="compact" -->
 
-IMAGE: Cartoon of Elisabeth of Bohemia, a seventeenth-century princess and philosopher, with dark ringlets and a pearl necklace | extra picture sheet, cell 6 (decks/images/extra-prompts.md)
+<img class="sticker" src="deck-images/extra/elisabeth.png" alt="Cartoon of Elisabeth of Bohemia, a seventeenth-century princess and philosopher, with dark ringlets and a pearl necklace">
 
 Do: For each exchange, does the objection aim at a premise or at the step? If at the step, supply the missing premise it aims at.
 

@@ -12,7 +12,7 @@ Note: 75 minutes. Opening: the hearing on Data 4 · What a reply can do, with on
 
 <!-- outcome: none -->
 
-<img class="sticker" src="deck-images/u03/robot-witness.png" alt="A boxy, friendly cartoon robot sitting upright in a wooden witness chair, its hands folded in its lap">
+<img class="sticker" src="deck-images/extra/android-witness.png" alt="A cartoon android with a smooth silver face, in a plain blue uniform, sitting upright in a wooden witness chair with its hands folded">
 
 *Star Trek: The Next Generation.* A scientist, Maddox, wants to take apart Data, an android officer, to learn how to build more. A hearing must decide whether Data can refuse.
 
@@ -523,7 +523,7 @@ Note: One minute. "I shall be told, that woman would then lose many of her pecul
 
 <!-- outcome: 1, 3 model -->
 
-IMAGE: Cartoon of Mary Wollstonecraft, an eighteenth-century English writer, with loose auburn curls and a white kerchief | extra picture sheet, cell 5 (decks/images/extra-prompts.md)
+<img class="sticker" src="deck-images/extra/wollstonecraft.png" alt="Cartoon of Mary Wollstonecraft, an eighteenth-century English writer, with loose auburn curls and a white kerchief">
 
 She argued that girls should be raised to be strong and healthy. Then she answered an objection:
 
@@ -1053,7 +1053,7 @@ Note: Five minutes at the end of class, or leave for the reading. Question 1 cov
 
 <!-- outcome: none -->
 
-IMAGE: Close portrait of a modern humanoid android with a small open panel at its temple | extra picture sheet, cell 8 (decks/images/extra-prompts.md)
+<img class="sticker" src="deck-images/extra/android-face.png" alt="Close portrait of a modern humanoid android with a small open panel at its temple">
 
 In the unit activity you will:
 

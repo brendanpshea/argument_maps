@@ -456,7 +456,7 @@ Note: Five clicks: the marks, the stated boxes, the first arrow, the dashed box,
 
 <!-- outcome: none -->
 
-IMAGE: Cartoon of Sojourner Truth in later life, in a white cap, shawl and wire glasses | extra picture sheet, cell 1 (decks/images/extra-prompts.md)
+<img class="sticker" src="deck-images/extra/truth.png" alt="Cartoon of Sojourner Truth in later life, in a white cap, shawl and wire glasses">
 
 Born into slavery in New York, she worked the fields until she was about thirty. At a women's rights meeting in Ohio she asked to say a few words:
 

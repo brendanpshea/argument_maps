@@ -119,7 +119,7 @@ Row 3, left to right:
 
 | Cell | File name | Meant for |
 |---|---|---|
-| 1 | `robot-witness.png` | 3B · The hearing on Data |
+| 1 | `robot-witness.png` | not used: replaced by `extra/android-witness.png` |
 | 2 | `gavel-stars.png` | 3B · The ruling |
 | 3 | `mended-cup.png` | 3B · Worked example: concede and repair |
 | 4 | `fisher.png` | 3B · A settled debate: Fisher's objection |

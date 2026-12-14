@@ -344,7 +344,7 @@ Note: Two clicks. Both passages are written for the course.
 <!-- .slide: class="compact" -->
 <!-- outcome: 2 model -->
 
-IMAGE: Cartoon of Martin Luther King Jr. in a dark suit and narrow tie | extra picture sheet, cell 3 (decks/images/extra-prompts.md)
+<img class="sticker" src="deck-images/extra/king.png" alt="Cartoon of Martin Luther King Jr. in a dark suit and narrow tie">
 
 Martin Luther King Jr., in jail in Birmingham, Alabama, in 1963, answers critics who called him an outsider with no business there:
 

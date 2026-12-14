@@ -129,7 +129,7 @@ Note: One minute: this is review, not new teaching. Both arguments are written f
 
 <!-- outcome: 1 model -->
 
-IMAGE: Cartoon of Susan B. Anthony in later life, gray hair in a bun, wire glasses, a dark dress with a lace collar | extra picture sheet, cell 4 (decks/images/extra-prompts.md)
+<img class="sticker" src="deck-images/extra/anthony.png" alt="Cartoon of Susan B. Anthony in later life, gray hair in a bun, wire glasses, a dark dress with a lace collar">
 
 In 1872 Susan B. Anthony voted in the US election and was arrested. Her defense, in plain words:
 
@@ -710,7 +710,7 @@ Note: One list, two "So," lines. Ask which line is both a conclusion and a premi
 
 <!-- .slide: class="compact" -->
 
-IMAGE: Cartoon of Frederick Douglass in middle age, with a full head of graying hair and a beard, in a dark coat | extra picture sheet, cell 2 (decks/images/extra-prompts.md)
+<img class="sticker" src="deck-images/extra/douglass.png" alt="Cartoon of Frederick Douglass in middle age, with a full head of graying hair and a beard, in a dark coat">
 
 Q: "The last train leaves at ten, so Edith will have to leave before the speeches. So someone should tell her tomorrow what was said." Map it.
 
