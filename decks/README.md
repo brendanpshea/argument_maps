@@ -304,6 +304,8 @@ A second paragraph, with **bold** and *italics* if you need them.
 |---|---|
 | `[c: …]` | the conclusion: bold, solid amber underline, tag CONCLUSION |
 | `[p: …]`, `[p1: …]`, `[p2: …]` | a premise: green, dashed underline, tag PREMISE or P1, P2 … |
+| `[o: …]`, `[o1: …]`, `[o2: …]` | an objection: red, wavy underline, tag OBJECTION or OBJECTION 1, 2 … |
+| `[r: …]`, `[r1: …]` | a reply to an objection: violet, dotted underline, tag REPLY or REPLY 1 … |
 | `{…}` | an indicator word: a small rounded outline box |
 | `[x: …]` | not part of the argument: faded, tag ASIDE |
 | anything else | plain text. A `[` that is not followed by a mark name and a colon is plain text too. |

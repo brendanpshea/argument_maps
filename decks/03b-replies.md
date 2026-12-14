@@ -133,9 +133,9 @@ Note: Three clicks. A template map: the worked examples fill it in. The marks ar
 ```passage
 **Phillipa:** [p1: Riverside Field is free for us on Saturday], [p2: it has lights for an evening practice], and [p3: it's a short walk from the school]. {So} [c: our team should practice there].
 
-**Austin:** A tournament has Riverside booked all day Saturday.
+**Austin:** [o@3: A tournament has Riverside booked all day Saturday.]
 
-**Phillipa:** It moved to Sunday. The parks office posted it this morning.
+**Phillipa:** [r@4: It moved to Sunday. The parks office posted it this morning.]
 ```
 
 ```argmap
@@ -172,9 +172,9 @@ Note: Four clicks: the marks, the argument, the objection, the reply. Written fo
 ```passage
 **Ronald:** [p1: The farmers' market opens at eight every Saturday], and [p2: we'll get there at nine]. {So} [c: it will be open when we arrive].
 
-**Eliza:** This Saturday is the Fourth of July.
+**Eliza:** [o: This Saturday is the Fourth of July.]
 
-**Ronald:** True, but the market opens on every holiday except Christmas. The sign at the gate says so.
+**Ronald:** [r: True, but the market opens on every holiday except Christmas. The sign at the gate says so.]
 ```
 
 <p class="fragment" data-fragment-index="2"><strong>1. Grant the objection.</strong> Yes: this Saturday is a holiday.</p>
@@ -232,9 +232,9 @@ Note: Three clicks: the argument, the objection with its supplied premise, the r
 ```passage
 **Melinda:** [p: I've made my chocolate cake three times, and it always turns out]. {So} [c: I'll bake it for Saturday's party].
 
-**Richard:** Half the guests can't eat wheat.
+**Richard:** [o: Half the guests can't eat wheat.]
 
-**Melinda:** Good point. I'll make it with almond flour instead, and try it out on Thursday.
+**Melinda:** [r: Good point. I'll make it with almond flour instead, and try it out on Thursday.]
 ```
 
 <p class="fragment" data-fragment-index="2">She grants that the objection lands, and changes the plan, not the subject.</p>
@@ -406,7 +406,7 @@ Note: Board: "LAST WORD ≠ WINNING. WHAT STANDS?" This slide prepares outcome 4
 ```passage
 **Fanny:** [p1: The Johnsons' painting job pays $3,000 for two weeks' work], and [p2: they pay promptly]. {So} [c: we should take it].
 
-**Jerome:** They paid their last painter three months late.
+**Jerome:** [o@3: They paid their last painter three months late.]
 
 [x: **Fanny:** Jerome, you're always so negative.]
 ```
@@ -439,7 +439,7 @@ Note: Four clicks. Written for the course; the figures are illustrative. The una
 <!-- outcome: 2 model -->
 
 ```passage
-**Eliza:** That sign is from last year. The new managers close on every holiday.
+**Eliza:** [r@2: That sign is from last year. The new managers close on every holiday.]
 ```
 
 ```argmap
@@ -523,7 +523,7 @@ Note: One minute. "I shall be told, that woman would then lose many of her pecul
 
 <!-- outcome: 1, 3 model -->
 
-IMAGE: Cartoon of Mary Wollstonecraft, an eighteenth-century English writer, with loose auburn curls and a white kerchief | u03 single picture: wollstonecraft.png (decks/images/u03-prompts.md)
+IMAGE: Cartoon of Mary Wollstonecraft, an eighteenth-century English writer, with loose auburn curls and a white kerchief | extra picture sheet, cell 5 (decks/images/extra-prompts.md)
 
 She argued that girls should be raised to be strong and healthy. Then she answered an objection:
 
@@ -846,9 +846,9 @@ Note: Two clicks. Dennett is paraphrased, not quoted. Wikipedia, "Chinese room",
 ```passage
 **Phillipa:** [p: My chatbot explained a joke I didn't get]. {So} [c: it understands jokes].
 
-**Austin:** It's Searle's room. It predicts which words come next, and understands nothing.
+**Austin:** [o: It's Searle's room. It predicts which words come next, and understands nothing.]
 
-**Phillipa:** You could say the same of a brain: it's only cells firing.
+**Phillipa:** [r: You could say the same of a brain: it's only cells firing.]
 ```
 
 Open: each reply so far has met another, and new reasons keep coming.
@@ -902,7 +902,7 @@ Note: Four clicks. Leave this chart up with 3A's "Where does the objection land?
 ```passage
 **Austin:** [p1: The power bill doubled this winter], and [p2: Fanny runs the space heater all night]. {So} [c: she should pay the extra].
 
-**Fanny:** I turn it off at midnight.
+**Fanny:** [o@3: I turn it off at midnight.]
 
 [x: **Austin:** No, you don't.] [x: **Fanny:** Yes, I do.]
 ```
@@ -1052,6 +1052,8 @@ Note: Five minutes at the end of class, or leave for the reading. Question 1 cov
 ## Your activity: Where does the objection land?
 
 <!-- outcome: none -->
+
+IMAGE: Close portrait of a modern humanoid android with a small open panel at its temple | extra picture sheet, cell 8 (decks/images/extra-prompts.md)
 
 In the unit activity you will:
 

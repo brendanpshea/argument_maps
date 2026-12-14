@@ -133,7 +133,7 @@ Note: One click. A template map: the examples that follow fill it in.
 <!-- outcome: 2 model -->
 
 ```passage
-**Monica:** [p1: The gas tank is empty], and [p2: the grill runs only on gas]. {So} [c: we can't grill tonight]. **Julian:** I refilled it on Saturday.
+**Monica:** [p1: The gas tank is empty], and [p2: the grill runs only on gas]. {So} [c: we can't grill tonight]. **Julian:** [o@3: I refilled it on Saturday.]
 ```
 
 ```argmap
@@ -165,7 +165,7 @@ Note: Three clicks: the marks, the argument, the objection. Written for the cour
 ```passage
 **Paquette:** [p1: The Denver job pays $8,000 a year more than yours], and [p2: rent there is about the same as here]. {So} [c: you should take it].
 
-**Cacambo:** Rent isn't the same. A one-bedroom there costs $500 a month more than mine.
+**Cacambo:** [o@4: Rent isn't the same. A one-bedroom there costs $500 a month more than mine.]
 ```
 
 ```argmap
@@ -200,7 +200,7 @@ Note: Four clicks: the marks, the stated boxes, the dashed box and arrow, the ob
 Voltaire wrote *Candide* after the 1755 Lisbon earthquake that lecture 2B discussed. Its hero's teacher reasons:
 
 ```passage
-**Pangloss:** [p: Everything that happens is for the best]. {So} [c: even this earthquake is for the best]. **The Inquisition's officer:** Then there was never a Fall and never a punishment.
+**Pangloss:** [p: Everything that happens is for the best]. {So} [c: even this earthquake is for the best]. **The Inquisition's officer:** [o@3: Then there was never a Fall and never a punishment.]
 ```
 
 ```argmap
@@ -383,7 +383,7 @@ Note: Four clicks. Board: "THAT DOESN'T FOLLOW? → WHAT WOULD MAKE IT FOLLOW? �
 ```passage
 **Annabella:** [p: Martin got the highest score of all four of us on the written driving test]. {So} [c: he'll be the safest driver on our road trip].
 
-**Cunégonde:** A written test shows he knows the rules, not that he follows them behind the wheel.
+**Cunégonde:** [o: A written test shows he knows the rules, not that he follows them behind the wheel.]
 ```
 
 <p class="fragment" data-fragment-index="2"><strong>1. Grant it.</strong> Martin really did get the top score.</p>
@@ -436,7 +436,7 @@ Note: Three clicks: the argument, the dashed box and arrow, the objection with t
 ```passage
 **Charles:** [p: The train is scheduled to take three hours, and the drive takes four]. {So} [c: taking the train will get us to Grandma's sooner].
 
-**Monica:** Her house is forty minutes from the station, and we can't get a ride until the bus at noon.
+**Monica:** [o@4: Her house is forty minutes from the station, and we can't get a ride until the bus at noon.]
 ```
 
 ```argmap
@@ -702,7 +702,7 @@ Note: Two clicks. "Ad hominem" is Latin for "to the person"; unit 7B ("attacking
 ```passage
 **The lawyer:** [p: Lord Astor never had an affair with you, or even met you: he says so himself]. {So} [c: your story about him is false].
 
-**Mandy Rice-Davies:** "Well, he would, wouldn't he?"
+**Mandy Rice-Davies:** [o: "Well, he would, wouldn't he?"]
 ```
 
 <p class="fragment" data-fragment-index="2">An attack on a man's motives. But the premise rests on his word alone.</p>
@@ -750,7 +750,7 @@ Note: Two clicks. Teachers may also draw it with P as "Lord Astor denies it" and
 ```passage
 **The mechanic:** [p1: Your front brake pads are down to two millimeters. I measured them myself]. [p2: Below three millimeters, pads stop poorly in the rain]. {So} [c: you should replace them before your trip].
 
-**Cacambo, to his sister:** Of course he says that. He gets paid for every repair.
+**Cacambo, to his sister:** [o@3: Of course he says that. He gets paid for every repair.]
 ```
 
 ```argmap
@@ -917,7 +917,7 @@ Note: Six minutes. All three are written for the course and describe, not quote,
 
 <!-- .slide: class="compact" -->
 
-IMAGE: Cartoon of Elisabeth of Bohemia, a seventeenth-century princess and philosopher, with dark ringlets and a pearl necklace | u03 single picture: elisabeth.png (decks/images/u03-prompts.md)
+IMAGE: Cartoon of Elisabeth of Bohemia, a seventeenth-century princess and philosopher, with dark ringlets and a pearl necklace | extra picture sheet, cell 6 (decks/images/extra-prompts.md)
 
 Do: For each exchange, does the objection aim at a premise or at the step? If at the step, supply the missing premise it aims at.
 

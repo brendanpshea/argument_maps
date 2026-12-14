@@ -110,6 +110,10 @@ body { margin: 0; background: var(--ch-bg); color: var(--ch-text); font: 1.0625r
 .chapter .passage .mark-i { border: 2px solid #3d434b; border-radius: 0.6em; padding: 0 0.4em; margin: 0 0.1em; font-style: italic; }
 .chapter .passage .mark-ic { font-weight: 600; background: #dff1f1; text-decoration: underline double #0f6b6b 3px; text-underline-offset: 0.2em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 .chapter .passage .mark-ic > .mark-tag { color: #0b5252; }
+.chapter .passage .mark-o { background: #fdeaea; text-decoration: underline wavy #b3261e 2px; text-underline-offset: 0.22em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.chapter .passage .mark-o > .mark-tag { color: #8c1d18; }
+.chapter .passage .mark-r { background: #ece8f7; text-decoration: underline dotted #5b3fa0 3px; text-underline-offset: 0.22em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.chapter .passage .mark-r > .mark-tag { color: #452e80; }
 .chapter .passage .mark-x { color: #5a5f67; font-style: italic; }
 .chapter .passage .mark-x > .mark-tag { font-style: normal; }
 

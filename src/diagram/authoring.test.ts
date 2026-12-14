@@ -202,6 +202,13 @@ describe('deck report', () => {
 // ---- Marked-up passages ----
 
 const passageDeck = (body: string, info = '') => `# T\n\n---\n\n## P\n\n\`\`\`passage${info}\n${body}\n\`\`\`\n`;
+it('marks objections and replies', () => {
+  const { paragraphs, errors } = parsePassage('[p: The tank is empty]. {So} [c: we can\'t grill]. [o: I refilled it]. [r2@3: That was last month].');
+  expect(errors).toEqual([]);
+  const marks = paragraphs[0].flatMap((p) => ('kind' in p ? [`${p.kind}:${p.label}:${p.step}`] : []));
+  expect(marks).toEqual(['premise:premise:1', 'indicator:indicator:1', 'conclusion:conclusion:1', 'objection:objection:1', 'reply:reply 2:3']);
+});
+
 const PASSAGE = '[c: You should take an umbrella], {because} [p1: it\'s going to rain] and [p2: you have a long walk]. [x: My cousin never carries one.]';
 
 describe('passages', () => {

@@ -4,12 +4,12 @@ import { inline } from './text';
  * Marked-up passages: a ```passage block shows a few sentences with the conclusion, premises and
  * indicator words marked, optionally switched on one click at a time (see decks/README.md).
  *
- *   [c: …]  conclusion      [ic: …]  intermediate conclusion      [p: …] [p1: …]  premise      {…}  indicator word      [x: …]  not part of the argument
+ *   [c: …]  conclusion      [ic: …]  intermediate conclusion      [p: …] [p1: …]  premise      {…}  indicator word      [o: …] [o1: …]  objection      [r: …] [r1: …]  reply      [x: …]  not part of the argument
  *   add @n after the mark name (`[c@2: …]`) or after the closing brace (`{because}@2`) to switch the mark on at click n;
  *   without @n the mark switches on at the first click, so the passage is always read plain first.
  */
 
-export type MarkKind = 'conclusion' | 'intermediate' | 'premise' | 'indicator' | 'aside';
+export type MarkKind = 'conclusion' | 'intermediate' | 'premise' | 'objection' | 'reply' | 'indicator' | 'aside';
 
 export type PassagePart =
   | { text: string }
@@ -31,6 +31,12 @@ function markOf(name: string): { kind: MarkKind; label: string; className: strin
   if (name === 'p') return { kind: 'premise', label: 'premise', className: 'mark-p' };
   const p = name.match(/^p(\d+)$/);
   if (p) return { kind: 'premise', label: `P${p[1]}`, className: 'mark-p' };
+  if (name === 'o') return { kind: 'objection', label: 'objection', className: 'mark-o' };
+  const o = name.match(/^o(\d+)$/);
+  if (o) return { kind: 'objection', label: `objection ${o[1]}`, className: 'mark-o' };
+  if (name === 'r') return { kind: 'reply', label: 'reply', className: 'mark-r' };
+  const r = name.match(/^r(\d+)$/);
+  if (r) return { kind: 'reply', label: `reply ${r[1]}`, className: 'mark-r' };
   return undefined;
 }
 
@@ -67,7 +73,7 @@ export function parsePassage(body: string): Passage {
       if (m) {
         const mark = markOf(m[1]);
         if (!mark) {
-          errors.push(`unknown mark "[${m[1]}:" (use c, ic, p, p1, p2, … or x, or {…} for an indicator word)`);
+          errors.push(`unknown mark "[${m[1]}:" (use c, ic, p, p1, p2, …, o, o1, …, r, r1, … or x, or {…} for an indicator word)`);
         }
         const start = i + m[0].length;
         // Find the closing ], allowing plain [ ] pairs inside; marks do not nest.
