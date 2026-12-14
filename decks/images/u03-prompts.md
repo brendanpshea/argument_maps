@@ -56,8 +56,8 @@ first half of the `IMAGE:` line).
 
 | Cell | File name | Used on |
 |---|---|---|
-| 1 | `lovelace.png` | 3A · Turing, 1950: "Can machines think?" |
-| 2 | `turing.png` | 3A · Worked example: "Machines take me by surprise" |
+| 1 | `lovelace.png` | 3A · Lady Lovelace's objection, 1843 |
+| 2 | `turing.png` | 3A · Turing, 1950: "Can machines think?" |
 | 3 | `analytical-engine.png` | 3A · Turing finds the step |
 | 4 | `bitten-coin.png` | 3A · Counterfeit objections |
 | 5 | `moving-box.png` | 3A · Worked example: a job in Denver |

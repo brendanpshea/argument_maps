@@ -68,6 +68,11 @@ html:has(body:not(.deck-index)) { height: 100%; }
 .reveal .slides section ul, .reveal .slides section ol { display: block; text-align: left; }
 .reveal .slides section table { font-size: 0.8em; }
 .reveal blockquote { width: 90%; font-size: 0.9em; text-align: left; padding: 0.3em 0.8em; }
+/* reveal makes a quotation's first and last paragraphs inline-block, which cannot wrap beside a floated
+   picture and so drops below it, leaving a hole. Plain blocks wrap. */
+.reveal blockquote p { display: block; }
+/* A quotation (or passage) after a sticker sits beside the picture instead of running underneath it. */
+.reveal section img.sticker ~ blockquote, .reveal section .image-wanted ~ blockquote { width: auto; overflow: hidden; margin-left: 5%; margin-right: 0; }
 
 /* Deck list: the handout links under each deck. */
 

@@ -301,25 +301,47 @@ Note: Four clicks: the marks, the stated boxes, the dashed box and arrow, the ob
 
 ## Turing, 1950: "Can machines think?"
 
+<!-- outcome: none -->
+
+<img class="sticker" src="deck-images/u03/turing.png" alt="Cartoon of Alan Turing in his late thirties, dark hair parted, in a tweed jacket and tie">
+
+> I propose to consider the question, "Can machines think?"
+
+<p class="credit">[@turing-1950, p. 433]</p>
+
+Alan Turing thought the answer would be yes. Then he listed nine objections to his own view, and one of them was a century old.
+
+Reading:
+So far the objections have been about grills and rent. Now a harder case, and a famous one. In 1950 the English mathematician Alan Turing published a paper that opens: "I propose to consider the question, 'Can machines think?'" Turing had helped break German codes in the Second World War and was building some of the first electronic computers. His paper predicts that machines will one day hold typed conversations well enough to pass for people.
+
+Then he does something unusual, and it is why the paper belongs in this lecture. Instead of only arguing for his view, he sets out the objections against it: "I now proceed to consider opinions opposed to my own" [@turing-1950, p. 443]. He lists nine, gives each its own section, and says where he thinks each one lands. It is a model of how to treat people who disagree with you.
+
+One of the nine did not come from a critic of Turing at all. It came from a woman who had died almost a hundred years earlier, writing about a machine that was never finished. The next slide gives her words.
+
+Note: Reference for the history; it also sets up the next three slides. Turing's quotations in this deck are checked against the scan of *Mind* 59 (October 1950) on archive.org (item MIND--COMPUTING-MACHINERY-AND-INTELLIGENCE, the djvu text read through archive.org/stream): "I propose to consider…" p. 433; "I now proceed to consider opinions opposed to my own" p. 443.
+
+---
+
+## Lady Lovelace's objection, 1843
+
 <!-- outcome: 2 model -->
 
 <img class="sticker" src="deck-images/u03/lovelace.png" alt="Cartoon of Ada Lovelace as a young woman, dark hair gathered over her ears, in a dark dress with a lace collar">
 
-> The Analytical Engine has no pretensions whatever to *originate* any thing. It can do whatever *we know how to order it* to perform.
+Ada Lovelace wrote the first full account of a programmable machine, Charles Babbage's Analytical Engine. She added a warning:
 
-<p class="credit">Ada Lovelace, 1843 [@lovelace-1843, note G]</p>
+> The Analytical Engine has no pretensions whatever to *originate* any thing. It can do whatever *we know how to order it* to perform. It can follow analysis; but it has no power of anticipating any analytical relations or truths.
 
-In 1950 Alan Turing gave this objection a section of its own, under her name.
+<p class="credit">[@lovelace-1843, note G]</p>
 
 Reading:
-In 1950 the English mathematician Alan Turing published a paper that opens: "I propose to consider the question, 'Can machines think?'" Turing had helped break German codes in the Second World War and was building some of the first electronic computers. His paper predicts that machines will one day hold typed conversations well enough to pass for people, and then, unusually, it sets out the objections against him: "I now proceed to consider opinions opposed to my own" [@turing-1950, p. 443]. He lists nine.
+In the 1840s the inventor Charles Babbage designed a mechanical calculating machine, the Analytical Engine: a room-sized machine of brass gear wheels that would take its instructions from punched cards. It was never built. The mathematician Ada Lovelace (1815–1852) wrote the fullest account of it, with long notes of her own, and those notes include what is often called the first published computer program.
 
-One of them comes from a hundred years before any computer was built. In the 1840s the inventor Charles Babbage designed a mechanical calculating machine, the Analytical Engine, and the mathematician Ada Lovelace (1815–1852) wrote the fullest account of it, with notes of her own. Lovelace had no doubt the Engine could do remarkable things, but she warned against "exaggerated ideas" of its powers. The words on the slide are hers [@lovelace-1843, note G]. Turing quotes them as "Lady Lovelace's Objection" [@turing-1950, p. 450].
+Lovelace had no doubt the Engine could do remarkable things. But she warned against "exaggerated ideas" of its powers, and the words on the slide are that warning [@lovelace-1843, note G]. To "follow analysis" is to carry out mathematical steps it has been given. What it cannot do, she says, is *anticipate*: find a truth nobody has told it to look for.
 
-In plain words: a machine can only do what we tell it to do. That is a claim, with a reason behind it about how the Engine works. The next slide asks what it is aimed at.
+A century later Turing quoted her first two sentences and called them "Lady Lovelace's Objection" [@turing-1950, p. 450]. In plain words: a machine can only do what we tell it to do. People say the same about computers today. It is a claim, with a reason behind it about how the Engine works. The next slide asks what it is aimed at.
 
-Note: Reference for the history. Lovelace's sentence is checked against her "Notes by the Translator", Note G, in *Scientific Memoirs* vol. 3 (1843), on Wikisource (Scientific_Memoirs/3/Sketch_of_the_Analytical_Engine_invented_by_Charles_Babbage,_Esq./Notes_by_the_Translator, rendered page), with her italics; "exaggerated ideas" is from the sentence before it. Turing's quotations in this deck are checked against the scan of *Mind* 59 (October 1950) on archive.org (item MIND--COMPUTING-MACHINERY-AND-INTELLIGENCE, the djvu text read through archive.org/stream): "I propose to consider…" p. 433; "I now proceed to consider opinions opposed to my own" p. 443; Lovelace's objection p. 450. Turing quotes her without "whatever" and with "anything" as one word; the slide gives her own wording. It is sixth of the nine objections he lists, each in its own numbered section. Lovelace's dates and her account of the Engine follow Wikipedia, "Ada Lovelace".
-
+Note: Lovelace's sentences are checked against her "Notes by the Translator", Note G, in *Scientific Memoirs* vol. 3 (1843), on Wikisource (Scientific_Memoirs/3/Sketch_of_the_Analytical_Engine_invented_by_Charles_Babbage,_Esq./Notes_by_the_Translator, rendered page), with her italics; "exaggerated ideas" is from the paragraph before. Turing (p. 450) quotes only the first two sentences, without "whatever" and with "anything" as one word; the slide gives her own wording. It is sixth of the nine objections he lists. Lovelace's dates and her account of the Engine follow Wikipedia, "Ada Lovelace".
 ---
 
 ## Building a map: Lovelace's objection
@@ -353,8 +375,6 @@ Note: Three clicks: the marks, the argument, the objection. The passage and boxe
 ## Worked example: "Machines take me by surprise"
 
 <!-- outcome: 2 model -->
-
-<img class="sticker" src="deck-images/u03/turing.png" alt="Cartoon of Alan Turing in his late thirties, dark hair parted, in a tweed jacket and tie">
 
 ```argmap
 C*: A machine cannot think                                @2
@@ -616,7 +636,7 @@ Note: Two clicks. Written for the course. The ASIDE tags on the passage do the w
 
 > "The consequences of machines thinking would be too dreadful. Let us hope and believe that they cannot do so."
 
-<p class="credit">The "Heads in the Sand" objection, as Turing states it [@turing-1950, p. 444]</p>
+<p class="credit">The "Heads in the Sand" objection, as Turing states it: [@turing-1950, p. 444]</p>
 
 A reason to *hope* a conclusion is false is not a reason to *think* it is.
 
