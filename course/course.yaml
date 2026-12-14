@@ -47,6 +47,7 @@ units:
         deck: 03a-objections
       - title: "Replies, and when a debate is settled"
         deck: 03b-replies
+    activity: u03-objections-and-replies
 
   - number: 4
     title: Guarantee and likelihood

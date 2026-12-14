@@ -51,7 +51,7 @@ const VOCAB: Record<LessonKind, Vocab> = {
     pickedPremise: (s) => `${s} is offered as a reason. What is it a reason for?`,
     pickedIntermediate: (s) => `Something supports ${s}, but it in turn supports another claim. Keep going: what is the author's final point?`,
     pickedBackground: (s) => `Does the author argue for ${s}, or is it just setting the scene?`,
-    notPart: (s) => `${s} isn't part of the argument. Does it give a reason for anything, or is it background?`,
+    notPart: (s) => `${s} isn't part of the argument. Does it give a reason for or against anything? If not (it is background, or a reply with no target), it can stay unlinked.`,
     linkWith: 'Link with another premise…',
     linkWithQuestion: (several) => `Which premise works together with ${several ? 'these' : 'this one'}?`,
     split: 'Split into independent reasons',

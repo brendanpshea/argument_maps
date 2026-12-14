@@ -3100,3 +3100,782 @@ entries:
       Lecture 3B, "Check yourself" question 3. Open: O2 stands and is new.
     use: check
     difficulty: 3
+
+  # ---------------- ACTIVITY 3 (lessons/u03-objections-and-replies.yaml) ----------------
+  - id: u03-act-hyperdrive
+    pattern: objection to premise
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Star Wars (The Mandalorian)'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: good
+    passage: >-
+      DIN: My ship's hyperdrive was fixed at the last port, so we can make the jump tonight. PELI: It wasn't
+      fixed. The mechanic there only cleaned it and charged you for a repair.
+    standard_form:
+    - 'P: The hyperdrive was fixed at the last port.'
+    - 'C: We can make the jump tonight.'
+    - 'O: It was only cleaned, and charged as a repair.'
+    map: 'P -> C; O -x P'
+    why: >-
+      Activity 3, warm-up "Where does the objection land?": a stated premise.
+    use: activity
+    difficulty: 1
+  - id: u03-act-spice-loads
+    pattern: objection to step
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Dune'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: good
+    passage: >-
+      GURNEY: Our crews brought full loads of spice back from this field every day this week, so it will stay
+      rich all season. HARAH: A field can be stripped bare in a month. Full loads this week say nothing about
+      the end of the season.
+    standard_form:
+    - 'P: The crews brought full loads back every day this week.'
+    - 'U (unstated): A field that is rich this week stays rich all season.'
+    - 'C: The field will stay rich all season.'
+    - 'O: A field can be stripped bare in a month.'
+    map: 'P + U -> C; O -x U'
+    why: >-
+      Activity 3, warm-up "Where does the objection land?": the step.
+    use: activity
+    difficulty: 1
+  - id: u03-act-rover-range
+    pattern: counterfeit
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in The Martian'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: flawed
+    passage: >-
+      MARTINEZ: The rover's batteries hold enough charge for eighty miles, and the old lander is thirty miles
+      away. So Watney can drive there and back on one charge. LEWIS: You'd say yes to any drive, Martinez. You
+      just love driving.
+    standard_form:
+    - 'P1: The batteries hold enough charge for eighty miles.'
+    - 'P2: The old lander is thirty miles away.'
+    - 'C: Watney can drive there and back on one charge.'
+    - 'X: Martinez just loves driving.'
+    map: 'P1 + P2 -> C; X attaches to nothing'
+    why: >-
+      Activity 3, warm-up "Where does the objection land?": nowhere. An attack on the speaker when no premise
+      rests on his word (the figures are on record).
+    use: activity
+    difficulty: 1
+  - id: u03-act-nebula-lane
+    pattern: objection to premise
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Star Trek (Voyager)'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: good
+    passage: >-
+      TOM: I've flown through this nebula before, and there's a clear lane right through the middle. So we can
+      cross it safely. B'ELANNA: Last month you said you'd flown the Vori belt, too, and you never had.
+    standard_form:
+    - 'P: There is a clear lane through the nebula (Tom''s word: he says he has flown it).'
+    - 'C: We can cross it safely.'
+    - 'O: He claimed to have flown the Vori belt and had not.'
+    map: 'P -> C; O -x P'
+    why: >-
+      Activity 3, warm-up "Where does the objection land?": a stated premise. The attack on the speaker lands
+      because the premise rests on his word alone.
+    use: activity
+    difficulty: 2
+  - id: u03-act-fleet-wait
+    pattern: counterfeit
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Star Wars'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: flawed
+    passage: >-
+      MON MOTHMA: The fleet should wait one more day for the scouts' report before it attacks. HAN: So you
+      want us to sit here forever while the Empire gets stronger?
+    standard_form:
+    - 'C: The fleet should wait one more day for the scouts'' report.'
+    - 'X: (straw man) waiting forever.'
+    map: 'C stated without premises; X attaches to nothing'
+    why: >-
+      Activity 3, warm-up "Where does the objection land?": nowhere. A straw man.
+    use: activity
+    difficulty: 1
+  - id: u03-act-ridge-storm
+    pattern: counterfeit
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Dune'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: flawed
+    passage: >-
+      PAUL: The storm will reach the ridge by nightfall, so we must shelter in the rocks now. ALIA: No, we
+      mustn't.
+    standard_form:
+    - 'P: The storm will reach the ridge by nightfall.'
+    - 'C: We must shelter in the rocks now.'
+    - 'X: No, we mustn''t (bare denial).'
+    map: 'P -> C; X attaches to nothing'
+    why: >-
+      Activity 3, warm-up "Where does the objection land?": nowhere. A bare denial.
+    use: activity
+    difficulty: 1
+  - id: u03-act-rover-moved
+    pattern: objection to step
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in The Martian'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: good
+    passage: >-
+      MINDY: The satellite pictures show the rover has moved since yesterday, so Watney is alive. VENKAT: A
+      dust storm can roll a rover. Moving doesn't mean anyone drove it.
+    standard_form:
+    - 'P: The satellite pictures show the rover has moved since yesterday.'
+    - 'U (unstated): If the rover has moved, someone drove it.'
+    - 'C: Watney is alive.'
+    - 'O: A dust storm can roll a rover.'
+    map: 'P + U -> C; O -x U'
+    why: >-
+      Activity 3, warm-up "Where does the objection land?": the step.
+    use: activity
+    difficulty: 2
+  - id: u03-act-holodeck
+    pattern: objection to premise
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Star Trek (The Next Generation)'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: good
+    passage: >-
+      RIKER: The holodeck is free all evening, and Worf has finished his shift. So we can run the training
+      program tonight. TROI: Worf hasn't finished. Security called him back an hour ago.
+    standard_form:
+    - 'P1: The holodeck is free all evening.'
+    - 'P2: Worf has finished his shift.'
+    - 'C: We can run the training program tonight.'
+    - 'O: Security called Worf back an hour ago.'
+    map: 'P1 + P2 -> C; O -x P2'
+    why: >-
+      Activity 3, warm-up "Where does the objection land?": a stated premise.
+    use: activity
+    difficulty: 1
+  - id: u03-act-canyon
+    pattern: full exchange
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Star Wars (The Mandalorian)'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: good
+    passage: >-
+      BO-KATAN: We should land on the north side of the canyon: the ground is flat there. DIN: The north side
+      is patrolled at dawn. BO-KATAN: Not anymore. The patrols stopped when the outpost was abandoned last
+      month.
+    standard_form:
+    - 'P: The ground on the north side is flat.'
+    - 'C: We should land on the north side of the canyon.'
+    - 'O: The north side is patrolled at dawn.'
+    - 'R: The patrols stopped when the outpost was abandoned last month.'
+    map: 'P -> C; O -x C; R -x O'
+    why: >-
+      Activity 3, warm-up "What does the reply do?": denies the objection.
+    use: activity
+    difficulty: 1
+  - id: u03-act-dune-grass
+    pattern: full exchange
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Dune'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: good
+    passage: >-
+      KYNES: We should plant the new grass on the west side of the dunes: it gets the morning dew. HARAH: The
+      west side gets the hottest afternoon sun. KYNES: True, but this grass was bred for heat. All it needs is
+      the dew to take root.
+    standard_form:
+    - 'P: The west side gets the morning dew.'
+    - 'C: We should plant the new grass on the west side.'
+    - 'O: The west side gets the hottest afternoon sun.'
+    - 'OU (unstated): The grass cannot take that heat.'
+    - 'R: The grass was bred for heat.'
+    map: 'P -> C; O + OU -x C; R -x OU'
+    why: >-
+      Activity 3, warm-up "What does the reply do?": says the objection falls short.
+    use: activity
+    difficulty: 2
+  - id: u03-act-away-team
+    pattern: full exchange
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Star Trek (Voyager)'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: good
+    passage: >-
+      KIM: We can beam the whole away team down at once. TUVOK: Not through this interference. The transporter
+      can only take two at a time. KIM: Fair enough. We'll send them down in pairs.
+    standard_form:
+    - 'C: We can beam the whole away team down at once.'
+    - 'O: Through this interference the transporter can only take two at a time.'
+    - 'Repair: C2 send them down in pairs.'
+    map: 'O -x C. Repair: new plan C2'
+    why: >-
+      Activity 3, warm-up "What does the reply do?": concedes and repairs.
+    use: activity
+    difficulty: 1
+  - id: u03-act-cargo-run
+    pattern: full exchange
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Star Wars'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: flawed
+    passage: >-
+      LANDO: Qi'ra should fly the cargo run: she knows the route. HAN: She wrecked a shuttle on that route
+      last month. LANDO: Han, you just want the job yourself.
+    standard_form:
+    - 'P: Qi''ra knows the route.'
+    - 'C: Qi''ra should fly the cargo run.'
+    - 'O: She wrecked a shuttle on that route last month.'
+    - 'X: Han just wants the job himself.'
+    map: 'P -> C; O -x C; X attaches to nothing'
+    why: >-
+      Activity 3, warm-up "What does the reply do?": nothing, a counterfeit. The wreck is on record, so the
+      attack on Han lands nowhere.
+    use: activity
+    difficulty: 1
+  - id: u03-act-engine-test
+    pattern: full exchange
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in The Martian'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: good
+    passage: >-
+      LEWIS: We'll run the engine test at noon, when the whole crew is awake. BECK: Martinez sleeps at noon
+      after his night shift. LEWIS: Then we'll run it at four, once he's up.
+    standard_form:
+    - 'P: The whole crew is awake at noon.'
+    - 'C: We will run the engine test at noon.'
+    - 'O: Martinez sleeps at noon after his night shift.'
+    - 'Repair: C2 run it at four.'
+    map: 'P -> C; O -x P. Repair: new plan C2'
+    why: >-
+      Activity 3, warm-up "What does the reply do?": concedes and repairs.
+    use: activity
+    difficulty: 1
+  - id: u03-act-trade-route
+    pattern: full exchange
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Dune'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: flawed
+    passage: >-
+      IRULAN: Keep the old trade route: it's the shortest way to the city. GURNEY: Raiders hit two caravans on
+      it this month. IRULAN: So you want us never to travel again?
+    standard_form:
+    - 'P: The old route is the shortest way to the city.'
+    - 'C: We should keep the old trade route.'
+    - 'O: Raiders hit two caravans on it this month.'
+    - 'X: (straw man) never travel again.'
+    map: 'P -> C; O -x C; X attaches to nothing'
+    why: >-
+      Activity 3, warm-up "What does the reply do?": nothing, a counterfeit (straw man).
+    use: activity
+    difficulty: 1
+  - id: u03-act-runabout
+    pattern: full exchange
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Star Trek (Deep Space Nine)'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: good
+    passage: >-
+      DAX: Let's take the runabout through the wormhole tonight: no ships are due. O'BRIEN: A cargo ship is
+      due at midnight. DAX: It cancelled this morning. It's in the docking log.
+    standard_form:
+    - 'P: No ships are due tonight.'
+    - 'C: We should take the runabout through the wormhole tonight.'
+    - 'O: A cargo ship is due at midnight.'
+    - 'R: It cancelled this morning, as the docking log shows.'
+    map: 'P -> C; O -x P; R -x O'
+    why: >-
+      Activity 3, warm-up "What does the reply do?": denies the objection.
+    use: activity
+    difficulty: 1
+  - id: u03-act-briefing
+    pattern: full exchange
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in The Martian'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: good
+    passage: >-
+      VENKAT: Hold the briefing in the big hall: everyone fits. MINDY: The hall's projector is broken. VENKAT:
+      True, but we don't need slides. It's a ten-minute update.
+    standard_form:
+    - 'P: Everyone fits in the big hall.'
+    - 'C: We should hold the briefing there.'
+    - 'O: The hall''s projector is broken.'
+    - 'OU (unstated): This briefing needs a projector.'
+    - 'R: It is a ten-minute update with no slides.'
+    map: 'P -> C; O + OU -x C; R -x OU'
+    why: >-
+      Activity 3, warm-up "What does the reply do?": says the objection falls short.
+    use: activity
+    difficulty: 2
+  - id: u03-act-fuel-pump
+    pattern: objection to premise
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Star Wars (Rebels)'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: good
+    passage: >-
+      HERA: We've been stuck on this moon for two days. The Ghost needs a new fuel pump before it can fly. The
+      only pump on this moon is in Hondo's shop. So we have to buy it from Hondo, whatever he charges. SABINE:
+      Hondo's isn't the only one. Zeb pulled a working pump out of a wreck in the east hangar this morning.
+    standard_form:
+    - 'P1: The Ghost needs a new fuel pump before it can fly.'
+    - 'P2: The only pump on this moon is in Hondo''s shop.'
+    - 'C: We have to buy it from Hondo, whatever he charges.'
+    - 'O: Zeb pulled a working pump out of a wreck this morning.'
+    map: 'P1 + P2 -> C; O -x P2'
+    why: >-
+      Activity 3, guided (coached) first map: one objection to a stated premise on a shared arrow.
+    use: activity
+    difficulty: 1
+  - id: u03-act-dig-storm
+    pattern: objection to premise
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in The Martian'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: good
+    passage: >-
+      VOGEL: We've drilled eleven of the twelve samples already. The dust storm won't reach the dig site for
+      six hours. The drive back to the Hab takes two. And the last core sample takes only an hour to drill. So
+      we have time to finish the dig before we head back. LEWIS: The storm isn't six hours out. A new forecast
+      came in ten minutes ago: it's moving twice as fast, and it will be here in two hours at most.
+    standard_form:
+    - 'P1: The storm will not reach the dig site for six hours.'
+    - 'P2: The drive back takes two hours.'
+    - 'P3: The last sample takes an hour to drill.'
+    - 'C: There is time to finish the dig before heading back.'
+    - 'O: A new forecast puts the storm two hours away at most.'
+    map: 'P1 + P2 + P3 -> C; O -x P1'
+    why: >-
+      Activity 3, Map 1: three premises on one arrow; the student picks the box the objection denies.
+    use: activity
+    difficulty: 2
+  - id: u03-act-nevarro
+    pattern: objection to premise
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Star Wars (The Mandalorian)'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: good
+    passage: >-
+      DIN: The tracker shows the smuggler's ship parked at the spaceport on Nevarro. So the smuggler is on
+      Nevarro. The only card table in the port town is at the cantina, and he never misses a night of cards.
+      So we'll find him at the cantina tonight. FENNEC: He isn't on Nevarro. A pilot I trust flew him off the
+      planet this morning and left his ship sitting in the port.
+    standard_form:
+    - 'P1: The tracker shows his ship parked at the spaceport on Nevarro.'
+    - 'IC: The smuggler is on Nevarro.'
+    - 'P2: The only card table in town is at the cantina.'
+    - 'P3: He never misses a night of cards.'
+    - 'C: We will find him at the cantina tonight.'
+    - 'O: A pilot flew him off the planet this morning.'
+    map: 'P1 -> IC; IC + P2 + P3 -> C; O -x IC'
+    why: >-
+      Activity 3, Map 2: a chain; the objection grants the tracker reading and lands on the intermediate
+      conclusion.
+    use: activity
+    difficulty: 2
+  - id: u03-act-hull-crack
+    pattern: objection to premise
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Star Trek (The Next Generation)'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: good
+    passage: >-
+      GEORDI: We should put in at Starbase 12 for repairs before the survey mission. The main sensors keep
+      drifting out of line, and the logs show it. And on my own inspection yesterday, I found a crack in the
+      hull near the shuttle bay that only a starbase can weld. Nobody else has been out there since. RO: The
+      sensors aren't drifting anymore. The night crew lined them up again, and they've held for ten hours.
+      WORF: Geordi has wanted shore leave at Starbase 12 for months, because his brother lives there.
+    standard_form:
+    - 'P1: The main sensors keep drifting out of line (the logs show it).'
+    - 'P2: There is a crack in the hull that only a starbase can weld (Geordi''s word alone).'
+    - 'C: We should put in at Starbase 12 for repairs.'
+    - 'O1: The sensors were realigned and have held for ten hours.'
+    - 'O2: Geordi has a motive to want to go to Starbase 12.'
+    map: 'P1 -> C; P2 -> C; O1 -x P1; O2 -x P2'
+    why: >-
+      Activity 3, Map 3 (tap): separate reasons; an attack on the speaker that lands only on the premise
+      resting on his word.
+    use: activity
+    difficulty: 2
+  - id: u03-act-water-stamp
+    pattern: objection to step
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Dune'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: good
+    passage: >-
+      HARAH: We need enough water for the whole week. Every jug this seller has is sealed with the Water
+      Master's stamp. So the water in them is clean. MAPES: A stamp can be stolen. Last month a smuggler sold
+      a whole cart of bad water under a stolen stamp.
+    standard_form:
+    - 'P: Every jug this seller has is sealed with the Water Master''s stamp.'
+    - 'U (unstated): A jug sealed with the Water Master''s stamp holds clean water.'
+    - 'C: The water in them is clean.'
+    - 'O: A stamp can be stolen, as it was last month.'
+    map: 'P + U -> C; O -x U'
+    why: >-
+      Activity 3, guided (coached) map for an objection to the step: supply the premise from the bank, then
+      aim at it.
+    use: activity
+    difficulty: 1
+  - id: u03-act-worm-tracks
+    pattern: unstated premise
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Dune'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: good
+    passage: >-
+      GURNEY: The scouts saw fresh sandworm tracks near the eastern ridge this morning. So we should take the
+      western path.
+    standard_form:
+    - 'P: Fresh sandworm tracks were seen near the eastern ridge.'
+    - 'U (unstated): The path farther from fresh sandworm tracks is the safer one to take.'
+    - 'C: We should take the western path.'
+    map: 'P + U -> C'
+    why: >-
+      Activity 3, the "which unstated premise is most charitable?" question; decoys too strong ("never"), too
+      weak, and a remark about the speaker.
+    use: activity
+    difficulty: 1
+  - id: u03-act-solar-panels
+    pattern: objection to step
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in The Martian'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: good
+    passage: >-
+      MARTINEZ: This morning's check found no dust on any of the Hab's solar panels. So the panels are making
+      as much power as they did the day we landed. JOHANSSEN: Clean panels can still lose power. The freezing
+      nights crack the wiring underneath them, and a dust check would never show that.
+    standard_form:
+    - 'P: The morning check found no dust on the panels.'
+    - 'U (unstated): Solar panels with no dust on them make as much power as when new.'
+    - 'C: The panels make as much power as the day we landed.'
+    - 'O: Freezing nights crack the wiring underneath, which a dust check cannot show.'
+    map: 'P + U -> C; O -x U'
+    why: >-
+      Activity 3, objection to the step, on your own: one stated premise, one supplied premise from the bank.
+    use: activity
+    difficulty: 2
+  - id: u03-act-fever-treatment
+    pattern: objection to step
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Star Trek (Deep Space Nine)'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: good
+    passage: >-
+      BASHIR: My new treatment cured all twelve patients I tried it on, and it has no side effects. So we
+      should give it to everyone on the station who has the fever. DAX: All twelve of your patients were
+      Bajoran, and half the people with the fever aren't. ODO: It does have side effects. Two of your patients
+      fainted the next day, and it's in your own notes.
+    standard_form:
+    - 'P1: The treatment cured all twelve patients it was tried on.'
+    - 'U (unstated): A treatment that cured those twelve will cure everyone with the fever.'
+    - 'P2: It has no side effects.'
+    - 'C: We should give it to everyone on the station who has the fever.'
+    - 'O1: All twelve were Bajoran; half the patients are not.'
+    - 'O2: Two patients fainted the next day.'
+    map: 'P1 + U + P2 -> C (or P1 + U -> C; P2 -> C); O1 -x U; O2 -x P2'
+    why: >-
+      Activity 3, both targets in one map (tap): one objection to a stated premise, one to the step. The quiz
+      adds a concede-and-repair question.
+    use: activity
+    difficulty: 3
+  - id: u03-act-spice-raid
+    pattern: counterfeit
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Dune'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: mixed
+    passage: >-
+      GURNEY: I scouted the Harkonnen spice store myself last night, alone, and there were only two guards on
+      the gate. Our fighters can cross the open sand to it in under an hour. So we should raid it tonight.
+      KYNES: Gurney has hated the Harkonnens for twenty years. A man who wants a fight that badly sees weak
+      gates everywhere. ALIA: So you want to fight the whole Harkonnen army out in the open? HARAH: No. We
+      should not.
+    standard_form:
+    - 'P1: Only two guards were on the gate (Gurney''s word alone).'
+    - 'P2: The fighters can cross the sand to it in under an hour.'
+    - 'C: We should raid the spice store tonight.'
+    - 'O: Gurney''s eagerness for a fight is a reason to doubt his report.'
+    - 'X1: (straw man) fight the whole army in the open.'
+    - 'X2: No (bare denial).'
+    map: 'P1 + P2 -> C; O -x P1; X1 and X2 attach to nothing'
+    why: >-
+      Activity 3, counterfeits: two replies get a box and no arrow; the attack on the speaker lands because P1
+      rests on his word. The quiz adds his offer to let Kynes see the gate.
+    use: activity
+    difficulty: 2
+  - id: u03-act-bridge
+    pattern: full exchange
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Star Wars (The Clone Wars)'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: good
+    passage: >-
+      REX: The droid army has pulled back from the bridge. And our scouts found the far bank empty this
+      morning. So we can cross now. AHSOKA: They haven't pulled back. I can see their tanks at the far end of
+      the bridge. REX: Those aren't tanks, Commander. They're burned-out wrecks from yesterday's battle, and
+      the scouts walked right past them.
+    standard_form:
+    - 'P1: The droid army has pulled back from the bridge.'
+    - 'P2: The scouts found the far bank empty this morning.'
+    - 'C: We can cross now.'
+    - 'O: Their tanks are at the far end of the bridge.'
+    - 'R: Those are burned-out wrecks from yesterday''s battle.'
+    map: 'P1 -> C; P2 -> C; O -x P1; R -x O'
+    why: >-
+      Activity 3, Replies 1: a reply that denies the objection, added in a second step; the quiz adds a reply
+      to the reply ("Then why is that one turning its gun toward us?").
+    use: activity
+    difficulty: 2
+  - id: u03-act-new-captain
+    pattern: full exchange
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Dune'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: good
+    passage: >-
+      PAUL: The Harkonnen patrol passes the eastern gap only at noon, and we'll be through the gap by ten. So
+      we'll slip through without meeting it. KYNES: A new captain took over the patrol yesterday. PAUL: True,
+      but the patrol's hours are set by the Baron himself, not by its captain.
+    standard_form:
+    - 'P1: The patrol passes the eastern gap only at noon.'
+    - 'P2: We will be through the gap by ten.'
+    - 'C: We will slip through without meeting it.'
+    - 'O: A new captain took over the patrol yesterday.'
+    - 'OU (unstated): A new captain changes the patrol''s hours.'
+    - 'R: The patrol''s hours are set by the Baron, not by its captain.'
+    map: 'P1 + P2 -> C; O + OU -x P1; R -x OU'
+    why: >-
+      Activity 3, Replies 2 (coached): a reply that says the objection falls short. The quiz adds a reply to
+      the reply (the Baron is off-world).
+    use: activity
+    difficulty: 3
+  - id: u03-act-stranded-trader
+    pattern: full exchange
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Star Trek (The Next Generation)'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: mixed
+    passage: >-
+      TROI: We should let the stranded trader and her family come aboard. Their ship's life support will fail
+      within a day. And when we spoke, I sensed no hostility in any of them. WORF: Their life support is not
+      failing. Our scans show it running at full power. TROI: Our scans read their ship from the outside.
+      Their engineer sent me the readings from inside, and the air is already going bad. RO: Sensing no
+      hostility proves nothing. A trained smuggler can hide her feelings, even from a Betazoid. TROI: That's
+      not true. WORF: So we should open our doors to every ship that asks?
+    standard_form:
+    - 'P1: Their life support will fail within a day.'
+    - 'P2: Troi sensed no hostility in any of them.'
+    - 'U (unstated): Anyone in whom Troi senses no hostility means the crew no harm.'
+    - 'C: We should let the trader and her family aboard.'
+    - 'O1: Our scans show their life support at full power.'
+    - 'R1: The scans read from outside; the inside readings show the air going bad.'
+    - 'O2: A trained smuggler can hide her feelings, even from a Betazoid.'
+    - 'X1: That''s not true (bare denial).'
+    - 'X2: (straw man) open the doors to every ship.'
+    map: 'P1 -> C; P2 + U -> C; O1 -x P1; R1 -x O1; O2 -x U; X1, X2 attach to nothing'
+    why: >-
+      Activity 3, "On your own": a whole exchange with both targets, a reply, and two counterfeits as the last
+      word. Stalled: O2 stands and the latest moves add nothing.
+    use: activity
+    difficulty: 3

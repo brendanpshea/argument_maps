@@ -1,0 +1,1388 @@
+id: u03-objections-and-replies
+title: "Activity 3: Where does the objection land?"
+description: >-
+  Match the key words; sort short exchanges by where each objection lands and
+  what each reply does; build a guided map with an objection; place objections
+  on the premise they deny; supply the premise behind "that doesn't follow";
+  leave counterfeits without an arrow; map replies that deny an objection or
+  show it falls short; then map a whole exchange on your own and say where the
+  debate stands. Goes with lectures 3A and 3B. About an hour and a half.
+
+# Every passage is written for this activity and set in the unit's world, the
+# space-crews family (Star Trek, Star Wars, The Martian, Dune): described, never
+# quoted. Pool entries: course/pool/u03.yaml, ids u03-act-*. Topics registered
+# in course/topics.yaml with home u03.
+#   Warm-up 1 (where it lands): Star Wars x2, Dune x2, The Martian x2, Star Trek x2.
+#   Warm-up 2 (what the reply does): Star Wars x2, Dune x2, The Martian x2, Star Trek x2.
+#   Guided map (Hera's fuel pump): Star Wars Rebels.
+#   Map 1 (the dust storm at the dig): The Martian.
+#   Map 2 (the smuggler on Nevarro): The Mandalorian.
+#   Map 3 (the crack in the hull): Star Trek: The Next Generation.
+#   Guided step map (the water stamp), with the charity question (worm tracks): Dune.
+#   Step 1 (clean solar panels): The Martian.
+#   Step 2 (the fever treatment): Star Trek: Deep Space Nine.
+#   Counterfeits (the raid on the spice store): Dune.
+#   Replies 1, deny it (the bridge): Star Wars: The Clone Wars.
+#   Replies 2, it falls short (the new patrol captain): Dune.
+#   On your own (the stranded trader): Star Trek: The Next Generation.
+# Ladder: one objection to a stated premise (guided) -> three premises on one
+# arrow -> a chain (aim at an intermediate conclusion) -> two separate reasons,
+# tap mode, one objection resting on the speaker's word -> objection to the
+# step with the supplied premise from the bank (guided) -> the same alone ->
+# both targets in one map, tap mode -> counterfeits with no arrow -> a reply
+# that denies -> a reply that says the objection falls short (guided) -> a
+# whole exchange alone, then settled / open / stalled.
+# Concede-and-repair is not drawn as an arrow (3B), so it is practiced in the
+# warm-up sort and in quiz questions, not on a map.
+
+parts:
+  # ------------------------------------------------------------------
+  # 1. Vocabulary
+  # ------------------------------------------------------------------
+  - title: Key words
+    steps:
+      - task: quiz
+        title: Match the words
+        instructions: >-
+          These are the key words from lectures 3A and 3B. Choose the term for
+          each meaning. Two of the terms are not used.
+        questions:
+          - match:
+              prompt: Key words
+              pairs:
+                - term: Target
+                  meaning: The part of an argument an objection doubts. On a map, the box its arrow points at.
+                  hint: Is this a kind of objection, or the thing an objection is aimed at?
+                - term: Objection to a premise
+                  meaning: Says that one of the stated reasons is false.
+                  hint: Does it deny something the speaker said, or grant everything the speaker said?
+                - term: Objection to the step
+                  meaning: Grants the premises and says the conclusion could still be false.
+                  hint: Does it deny something the speaker said, or grant everything the speaker said?
+                - term: Counterfeit objection
+                  meaning: Looks like an objection but has no target, such as a bare "no" or a claim nobody made.
+                  hint: Does this kind of reply land anywhere on the map?
+                - term: Ad hominem
+                  meaning: An attack on the speaker. It lands only when a premise rests on that person's word.
+                  hint: Is it aimed at what was said, or at who said it?
+                - term: Reply
+                  meaning: An objection aimed at an objection. On a map, its arrow reads "rebuts".
+                  hint: What is its arrow aimed at, an argument's premise or another objection?
+                - term: Falls short
+                  meaning: What a reply says when it grants the objection's claim and denies the premise the objection needs.
+                  hint: Does this reply say the objection's claim is false, or that it doesn't reach its target?
+                - term: Concede and repair
+                  meaning: Grant that the objection lands, then change a premise or narrow the conclusion.
+                  hint: Does the arguer fight the objection here, or accept it and fix the argument?
+              extra:
+                - Standing objection
+                - Unstated premise
+              hint: Go back to the key-terms slides at the end of lectures 3A and 3B.
+              explain: >-
+                Two terms were left over. A standing objection is one nobody has
+                answered, so its target is marked challenged. An unstated premise
+                is the claim you supply when an objection says "that doesn't
+                follow". You will use both below.
+
+      - task: quiz
+        title: Targets, counterfeits and marks
+        instructions: >-
+          Three questions about the ideas from lectures 3A and 3B. Each
+          statement may be true or false. Choose every true one.
+        questions:
+          - prompt: Which of the following are true about an objection to the step?
+            select: all
+            options:
+              - text: It grants every premise and says the conclusion could still be false.
+                correct: true
+              - text: To put it on a map, you first supply the premise the step needs, and then aim the objection at that premise.
+                correct: true
+              - text: 'It answers the first of the two questions from lecture 1A: if the premises were true, would they support the conclusion?'
+                correct: true
+              - text: It says that one of the stated premises is false.
+                why: That is the other kind of target. Does someone who says "that doesn't follow" deny anything the speaker said?
+              - text: '"That doesn''t follow" is a complete objection on its own.'
+                why: Does it tell the speaker what is missing? What did lecture 3A say to do next?
+              - text: On a map, its arrow points at the arrow between the premises and the conclusion.
+                why: Can an arrow on the map point at another arrow? What does it point at instead?
+            hint: Think of the four steps in lecture 3A, from "grant every premise" to "aim the objection there".
+            explain: >-
+              "That doesn't follow" is only half an objection. Supplying the
+              missing premise gives it a definite target, and gives the arguer
+              something definite to defend.
+
+          - prompt: Which of the following are true about attacks on the speaker?
+            select: all
+            options:
+              - text: Usually they land nowhere, because the premises are true or false whoever says them.
+                correct: true
+              - text: When a premise rests on the speaker's word alone, a doubt about the speaker is a fair objection to that premise.
+                correct: true
+              - text: Even then, the doubt lands on that one premise, not on the whole argument.
+                correct: true
+              - text: An attack on the speaker always lands on the conclusion.
+                why: Use the test from lecture 3A. What does the attack have to bear on for it to land anywhere?
+              - text: If the speaker has something to gain, the argument must be a bad one.
+                why: Can someone with something to gain still give premises that anyone can check?
+            hint: 'Ask the test question from lecture 3A: does any premise depend on taking this person''s word?'
+            explain: >-
+              A liar can give a good argument, and a saint a bad one. The
+              speaker matters only where the argument asks you to take their
+              word for something.
+
+          - prompt: Which of the following are true about the marks on a map and where a debate stands?
+            select: all
+            options:
+              - text: A box is marked challenged while an objection to it stands unanswered.
+                correct: true
+              - text: A reply that gives no reason gets no arrow, so it changes no marks.
+                correct: true
+              - text: A debate is stalled when an objection still stands and the latest moves add nothing new.
+                correct: true
+              - text: Whoever speaks last has won the debate.
+                why: Does a late reply with no reason in it change any arrow on the map?
+              - text: A box marked answered has been shown to be true.
+                why: The map works out its marks from the arrows alone. Does it know whether a reply is true?
+              - text: Conceding an objection means you have lost the debate.
+                why: In lecture 3B, what did conceding and repairing do to the arguments that used it?
+            hint: The marks record which objections stand. They do not judge who is right.
+            explain: >-
+              What decides a debate is what is left standing, not who spoke
+              last. And conceding a good objection, then repairing the
+              argument, is how arguments get better.
+
+  # ------------------------------------------------------------------
+  # 2. Warm-up
+  # ------------------------------------------------------------------
+  - title: Warm-up
+    steps:
+      - task: quiz
+        title: Where does the objection land?
+        instructions: >-
+          Each exchange is set in one of the unit's stories: Star Trek, Star
+          Wars, The Martian or Dune. You don't need to know them. Use the
+          procedure from lecture 3A. First grant the premises: does the
+          objector say one of them is false, or that the conclusion could
+          still be false even if they are all true? If the reply is about the
+          speaker, ask whether any premise rests on that person's word.
+        questions:
+          - classify:
+              prompt: Where does the objection land?
+              categories: [A stated premise, The step, "Nowhere: a counterfeit"]
+              items:
+                - text: >-
+                    Din: "My ship's hyperdrive was fixed at the last port, so we can
+                    make the jump tonight." Peli: "It wasn't fixed. The mechanic
+                    there only cleaned it and charged you for a repair."
+                  answer: A stated premise
+                  hint: Does Peli grant that the hyperdrive was fixed?
+                  explain: Peli says Din's reason is false. Her arrow goes to "the hyperdrive was fixed".
+                - text: >-
+                    Gurney: "Our crews brought full loads of spice back from this
+                    field every day this week, so it will stay rich all season."
+                    Harah: "A field can be stripped bare in a month. Full loads
+                    this week say nothing about the end of the season."
+                  answer: The step
+                  hint: Does Harah deny that the harvester came back full? Or that it shows what Gurney says?
+                  explain: >-
+                    Harah grants the full loads. The step needs something like
+                    "a field that is rich this week stays rich all season", and
+                    her objection lands there.
+                - text: >-
+                    Martinez: "The rover's batteries hold enough charge for eighty
+                    miles, and the old lander is thirty miles away. So Watney can
+                    drive there and back on one charge." Lewis: "You'd say yes to
+                    any drive, Martinez. You just love driving."
+                  answer: "Nowhere: a counterfeit"
+                  hint: Does either premise rest on taking Martinez's word, or can anyone check the battery and the distance?
+                  explain: >-
+                    Lewis's point is about Martinez. The battery's range and the
+                    distance are on record, so nothing rests on his word, and
+                    the attack lands nowhere.
+                - text: >-
+                    Tom: "I've flown through this nebula before, and there's a
+                    clear lane right through the middle. So we can cross it
+                    safely." B'Elanna: "Last month you said you'd flown the Vori
+                    belt, too, and you never had."
+                  answer: A stated premise
+                  hint: Who is the only source for the clear lane? Use the test from lecture 3A.
+                  explain: >-
+                    The clear lane rests on Tom's word alone: he is the only one
+                    who has been there. So a reason to doubt his word is a fair
+                    objection, and it lands on that premise.
+                - text: >-
+                    Mon Mothma: "The fleet should wait one more day for the scouts'
+                    report before it attacks." Han: "So you want us to sit here
+                    forever while the Empire gets stronger?"
+                  answer: "Nowhere: a counterfeit"
+                  hint: Did Mon Mothma say to wait forever?
+                  explain: Han attacks a plan nobody proposed. A straw man has no box to land on.
+                - text: >-
+                    Paul: "The storm will reach the ridge by nightfall, so we
+                    must shelter in the rocks now." Alia: "No, we mustn't."
+                  answer: "Nowhere: a counterfeit"
+                  hint: Does Alia give any reason?
+                  explain: A bare "no" is the opposite conclusion with nothing under it. It has no target.
+                - text: >-
+                    Mindy: "The satellite pictures show the rover has moved since
+                    yesterday, so Watney is alive." Venkat: "A dust storm can roll
+                    a rover. Moving doesn't mean anyone drove it."
+                  answer: The step
+                  hint: Does Venkat doubt the pictures? Or what they show?
+                  explain: >-
+                    Venkat grants that the rover moved. The step needs "if the
+                    rover moved, someone drove it", and a storm makes that
+                    doubtful.
+                - text: >-
+                    Riker: "The holodeck is free all evening, and Worf has finished
+                    his shift. So we can run the training program tonight."
+                    Troi: "Worf hasn't finished. Security called him back an hour
+                    ago."
+                  answer: A stated premise
+                  hint: Which of Riker's reasons does Troi say is false?
+                  explain: Troi denies that Worf has finished his shift. Her arrow goes to that premise.
+
+      - task: quiz
+        title: What does the reply do?
+        instructions: >-
+          In each exchange someone argues, someone objects, and the first
+          speaker answers. Look only at the last line. Does it deny the
+          objection, grant it and show it falls short, concede and change the
+          plan, or do nothing at all?
+        questions:
+          - classify:
+              prompt: What does the last reply do?
+              categories: [Denies the objection, Says it falls short, Concedes and repairs, "Nothing: a counterfeit"]
+              items:
+                - text: >-
+                    Bo-Katan: "We should land on the north side of the canyon: the
+                    ground is flat there." Din: "The north side is patrolled at
+                    dawn." Bo-Katan: "Not anymore. The patrols stopped when the
+                    outpost was abandoned last month."
+                  answer: Denies the objection
+                  hint: Does Bo-Katan grant that the north side is patrolled?
+                  explain: She says Din's claim is false, and gives a reason he can check.
+                - text: >-
+                    Kynes: "We should plant the new grass on the west side of the
+                    dunes: it gets the morning dew." Harah: "The west side gets
+                    the hottest afternoon sun." Kynes: "True, but this grass was
+                    bred for heat. All it needs is the dew to take root."
+                  answer: Says it falls short
+                  hint: Kynes says "True, but…". What does Harah's objection need for it to count against the plan?
+                  explain: >-
+                    Kynes grants the afternoon sun. Harah's objection needs "the
+                    grass can't take the heat", and that is what Kynes denies.
+                - text: >-
+                    Kim: "We can beam the whole away team down at once." Tuvok:
+                    "Not through this interference. The transporter can only take
+                    two at a time." Kim: "Fair enough. We'll send them down in
+                    pairs."
+                  answer: Concedes and repairs
+                  hint: Does Kim deny Tuvok's point, or accept it and change the plan?
+                  explain: Kim grants that the objection lands and narrows his plan to something it doesn't touch.
+                - text: >-
+                    Lando: "Qi'ra should fly the cargo run: she knows the route."
+                    Han: "She wrecked a shuttle on that route last month." Lando:
+                    "Han, you just want the job yourself."
+                  answer: "Nothing: a counterfeit"
+                  hint: Does Han's objection rest on his word alone, or is the wreck on record?
+                  explain: >-
+                    Lando's reply is about Han, and nothing in Han's objection
+                    depends on trusting him. It gets no arrow, so the objection
+                    still stands.
+                - text: >-
+                    Lewis: "We'll run the engine test at noon, when the whole crew
+                    is awake." Beck: "Martinez sleeps at noon after his night
+                    shift." Lewis: "Then we'll run it at four, once he's up."
+                  answer: Concedes and repairs
+                  hint: Does Lewis say Beck is wrong about Martinez?
+                  explain: She accepts the objection and changes the time, keeping what was good in the plan.
+                - text: >-
+                    Irulan: "Keep the old trade route: it's the shortest way to the
+                    city." Gurney: "Raiders hit two caravans on it this month."
+                    Irulan: "So you want us never to travel again?"
+                  answer: "Nothing: a counterfeit"
+                  hint: Did Gurney say they should never travel again?
+                  explain: Irulan answers a claim Gurney never made, so his objection is left standing.
+                - text: >-
+                    Dax: "Let's take the runabout through the wormhole tonight: no
+                    ships are due." O'Brien: "A cargo ship is due at midnight."
+                    Dax: "It cancelled this morning. It's in the docking log."
+                  answer: Denies the objection
+                  hint: Does Dax grant that a cargo ship is due?
+                  explain: Dax says O'Brien's claim is false, and points to a log anyone can read.
+                - text: >-
+                    Venkat: "Hold the briefing in the big hall: everyone fits."
+                    Mindy: "The hall's projector is broken." Venkat: "True, but
+                    we don't need slides. It's a ten-minute update."
+                  answer: Says it falls short
+                  hint: Venkat grants the broken projector. What would Mindy's objection need for it to count against the hall?
+                  explain: >-
+                    The objection needs "this briefing needs a projector". Venkat
+                    grants the broken projector and denies that.
+
+  # ------------------------------------------------------------------
+  # 3. Guided map: an objection to a stated premise
+  # ------------------------------------------------------------------
+  - title: "Guided map: a fuel pump"
+    claimMode: marked
+    rewording: none
+    steps:
+      - title: Add an objection to a map
+        instructions: >-
+          Hera flies a small ship, the Ghost. Her crew is stuck on a moon, and
+          Hondo runs a parts shop there. Follow the steps in the box. Each one
+          checks itself off when you have done it.
+        passage: |
+          Hera: {{g0|We've been stuck on this moon for two days.}}
+          {{g1|The Ghost needs a new fuel pump before it can fly.}}
+          {{g2|The only pump on this moon is in Hondo's shop.}}
+          So {{gc|we have to buy it from Hondo, whatever he charges.}}
+
+          Sabine: {{go|Hondo's isn't the only one. Zeb pulled a working pump out of a wreck in the east hangar this morning.}}
+        coach:
+          - say: >-
+              Start with what Hera wants the crew to accept: **we have to buy it
+              from Hondo, whatever he charges**. Put it on the map.
+            until: { claim: gc }
+          - say: Mark it as the main conclusion.
+            until: { conclusion: gc }
+          - say: >-
+              Add Hera's two reasons: **the Ghost needs a new fuel pump** and
+              **the only pump on this moon is in Hondo's shop**.
+            until: [{ claim: g1 }, { claim: g2 }]
+          - say: >-
+              Use the cover test. Cover either reason, and the other says
+              nothing about buying from Hondo. So they share **one** arrow.
+              Connect them.
+            until: { relation: { type: support, from: [g1, g2], to: gc } }
+          - say: >-
+              Now Sabine. She doesn't just say "no": she gives a reason. Put her
+              reply on the map as a box of its own.
+            until: { claim: go }
+          - say: >-
+              Where does it land? Sabine doesn't deny that the Ghost needs a
+              pump. She says one of Hera's premises is false: **the only pump
+              on this moon is in Hondo's shop**. Draw an objection arrow from
+              her box to that premise.
+            until: { relation: { type: objection, from: [go], to: g2 } }
+          - say: >-
+              The first sentence is background, so leave it off. Your map has
+              an argument and one objection with a target. Check it.
+            until: checked
+        answer:
+          conclusion: gc
+          relations:
+            - { type: support, from: [g1, g2], to: gc }
+            - { type: objection, from: [go], to: g2 }
+        mistakes:
+          - relation: { type: objection, from: [go], to: gc }
+            message: >-
+              Sabine's reason is about where pumps can be found. Which of Hera's
+              claims says something about that? Aim at the one box her reason
+              says is false.
+          - relation: { type: objection, from: [go], to: g1 }
+            message: Does Sabine deny that the Ghost needs a new pump? Read her reply again.
+          - relation: { type: support, from: [g1], to: gc }
+            message: Cover the claim about Hondo's shop. Does needing a pump, by itself, show that they must buy from Hondo?
+          - relation: { type: support, from: [g2], to: gc }
+            message: Cover the claim about the fuel pump. Does Hondo having the only pump matter if the Ghost doesn't need one?
+          - relation: { type: support, from: [go], to: gc }
+            message: Is Sabine giving a reason for Hera's conclusion, or a reason to doubt part of it?
+          - relation: { type: support, from: [g0], to: gc }
+            message: Is the time they've been stuck a reason to buy from Hondo, or background?
+
+      - task: quiz
+        title: Look at your map
+        instructions: Two questions about the map you have just built.
+        questions:
+          - prompt: Your map now marks one box "challenged". What does that mark tell you?
+            options:
+              - text: An objection to that premise stands, and nobody has answered it yet.
+                correct: true
+              - text: That premise has been shown to be false.
+                why: The map works the mark out from its arrows. Does it know whether Zeb's pump really works?
+              - text: Sabine has won the argument.
+                why: Could Hera still answer her? What would the mark do then?
+              - text: Hera's conclusion is challenged.
+                why: Which box does Sabine's arrow point at?
+            hint: The mark is about which objections stand, not about who is right.
+            explain: >-
+              A challenged box has an objection against it that nobody has
+              answered. If Hera found out that Zeb's pump is broken and said
+              so, the mark would change.
+          - prompt: Suppose Sabine is right. What is left of Hera's case for buying from Hondo?
+            options:
+              - text: Nothing. Her one shared arrow fails, and it was her only reason.
+                correct: true
+              - text: All of it, because the Ghost still needs a pump.
+                why: True, but cover the claim about Hondo's shop. Does needing a pump, by itself, show they must buy from Hondo?
+              - text: Half of it, because one of her two premises still stands.
+                why: Do Hera's premises have an arrow each, or do they share one?
+              - text: The objection only matters if Sabine can prove Zeb's pump works.
+                why: An objection can be well aimed and still mistaken. Is this question about whether it lands, or whether it is true?
+            hint: Find the arrow the objection's target is on. What else is on that arrow?
+            explain: >-
+              Hera's premises share an arrow, so it stands or falls as a whole.
+              The crew still needs a pump, but not necessarily Hondo's.
+
+  # ------------------------------------------------------------------
+  # 4. Objections to a stated premise, on your own
+  # ------------------------------------------------------------------
+  - title: "Map 1: the storm at the dig"
+    claimMode: marked
+    rewording: none
+    steps:
+      - title: Map the argument and its objection
+        instructions: >-
+          On Mars, Vogel and Commander Lewis are drilling rock samples at a dig
+          site, a two-hour drive from the Hab, the crew's base. A dust storm is
+          on its way. Map Vogel's argument, then add Lewis's objection and aim
+          it at the one box it says is false.
+        passage: |
+          Vogel: {{a0|We've drilled eleven of the twelve samples already.}}
+          {{a1|The dust storm won't reach the dig site for six hours.}}
+          {{a2|The drive back to the Hab takes two.}}
+          And {{a3|the last core sample takes only an hour to drill.}}
+          So {{ac|we have time to finish the dig before we head back.}}
+
+          Lewis: {{ao|The storm isn't six hours out. A new forecast came in ten minutes ago: it's moving twice as fast, and it will be here in two hours at most.}}
+        strongHint: >-
+          Vogel's plan works only if all three of his reasons are true, so they
+          share one arrow. Lewis's objection lands on one of them. One sentence
+          is background.
+        answer:
+          conclusion: ac
+          relations:
+            - { type: support, from: [a1, a2, a3], to: ac }
+            - { type: objection, from: [ao], to: a1 }
+        mistakes:
+          - relation: { type: objection, from: [ao], to: ac }
+            message: >-
+              Does Lewis argue straight against finishing the dig, or does she
+              say that one of Vogel's reasons is false? Which reason does a new
+              forecast bear on?
+          - relation: { type: objection, from: [ao], to: a2 }
+            message: Does Lewis say anything about how long the drive takes?
+          - relation: { type: objection, from: [ao], to: a3 }
+            message: Does Lewis say anything about how long the drilling takes?
+          - relation: { type: support, from: [a1], to: ac }
+            message: >-
+              Cover the other two reasons. Does six hours until the storm, by
+              itself, show there is time to finish? It depends on how long the
+              drilling and the drive take.
+          - relation: { type: support, from: [a1, a2], to: ac }
+            message: Cover the drilling time. Do the storm and the drive, without it, show there is time for the last sample?
+          - relation: { type: support, from: [a1, a3], to: ac }
+            message: Cover the drive. Do the storm and the drilling, without it, show there is time to finish and get back?
+          - relation: { type: support, from: [a2, a3], to: ac }
+            message: Cover the storm. Do the drive and the drilling, by themselves, show there is time before anything?
+          - relation: { type: support, from: [a0], to: ac }
+            message: Do the samples already drilled show there is time for the last one? Or is that background?
+
+  - title: "Map 2: a smuggler on Nevarro"
+    claimMode: marked
+    rewording: none
+    steps:
+      - title: Map the chain and its objection
+        instructions: >-
+          Din and Fennec are hunting a smuggler with a price on his head. Map
+          Din's argument. It is a chain, so look for a claim that is argued for
+          and then used as a reason. Then add Fennec's objection and aim it at
+          the box it says is false.
+        passage: |
+          Din: {{n1|The tracker shows the smuggler's ship parked at the spaceport on Nevarro.}}
+          So {{n2|the smuggler is on Nevarro.}}
+          {{n3|The only card table in the port town is at the cantina}},
+          and {{n4|he never misses a night of cards.}}
+          So {{nc|we'll find him at the cantina tonight.}}
+
+          Fennec: {{no|He isn't on Nevarro. A pilot I trust flew him off the planet this morning and left his ship sitting in the port.}}
+        strongHint: >-
+          Din draws one claim from the tracker, then uses it with two more
+          claims, on one shared arrow, for his conclusion. Fennec grants one of
+          Din's claims and denies another.
+        answer:
+          conclusion: nc
+          relations:
+            - { type: support, from: [n1], to: n2 }
+            - { type: support, from: [n2, n3, n4], to: nc }
+            - { type: objection, from: [no], to: n2 }
+        mistakes:
+          - relation: { type: objection, from: [no], to: n1 }
+            message: Does Fennec deny that the ship is parked at the spaceport? Read what she says about the ship.
+          - relation: { type: objection, from: [no], to: nc }
+            message: Fennec's reason is about where the smuggler is. Which box on your map says where he is?
+          - relation: { type: objection, from: [no], to: n3 }
+            message: Does Fennec say anything about the card table?
+          - relation: { type: objection, from: [no], to: n4 }
+            message: Does Fennec say anything about his habits?
+          - relation: { type: support, from: [n1], to: nc }
+            message: Din draws something from the tracker before he reaches the cantina. Look for the first "So".
+          - relation: { type: support, from: [n1, n3, n4], to: nc }
+            message: Din draws something from the tracker before he reaches the cantina. Look for the first "So".
+          - relation: { type: support, from: [n3, n4], to: nc }
+            message: >-
+              Cover the claim that he is on Nevarro. Do the card table and his
+              habits, by themselves, show that you'll find him at that cantina?
+          - relation: { type: support, from: [n2], to: nc }
+            message: Cover the card table and his habits. Does being on Nevarro, by itself, put him in the cantina tonight?
+
+  - title: "Map 3: a crack in the hull"
+    claimMode: tap
+    rewording: none
+    steps:
+      - title: Map the argument and both objections
+        instructions: >-
+          From here on, some claims are not marked: tap a sentence to choose
+          it. On the starship Enterprise, Geordi wants the ship to put in at a
+          starbase for repairs before a long survey mission. Two officers answer
+          him. Map Geordi's argument and add each objection where it lands.
+          One of them is about Geordi himself, so use the test from lecture 3A:
+          does any premise depend on taking his word?
+        passage: |
+          Geordi: {{e0|We should put in at Starbase 12 for repairs before the survey mission.}}
+          {{e1|The main sensors keep drifting out of line, and the logs show it.}}
+          And {{e2|on my own inspection yesterday, I found a crack in the hull near the shuttle bay that only a starbase can weld.}}
+          Nobody else has been out there since.
+
+          Ro: {{eo1|The sensors aren't drifting anymore. The night crew lined them up again, and they've held for ten hours.}}
+
+          Worf: {{eo2|Geordi has wanted shore leave at Starbase 12 for months, because his brother lives there.}}
+        strongHint: >-
+          Geordi gives two reasons, and each counts on its own. Each officer's
+          reply lands on a different one of them. One sentence is background.
+        answer:
+          conclusion: e0
+          relations:
+            - { type: support, from: [e1, e2], to: e0, grouping: either }
+            - { type: objection, from: [eo1], to: e1 }
+            - { type: objection, from: [eo2], to: e2 }
+        mistakes:
+          - relation: { type: objection, from: [eo2], to: e0 }
+            message: >-
+              Use the test from lecture 3A. Does any premise depend on taking
+              Geordi's word? If one does, aim the doubt at that premise, and
+              only that one.
+          - relation: { type: objection, from: [eo2], to: e1 }
+            message: Does the claim about the sensors rest on Geordi's word, or on logs anyone on the ship can read?
+          - relation: { type: objection, from: [eo1], to: e0 }
+            message: Ro's reason is about the sensors. Which of Geordi's claims does it say is false?
+          - relation: { type: objection, from: [eo1], to: e2 }
+            message: Does Ro say anything about the hull?
+          - relation: { type: support, from: [eo2], to: e0 }
+            message: Is Worf giving a reason to put in at the starbase, or a reason to doubt something Geordi said?
+
+  # ------------------------------------------------------------------
+  # 5. Objections to the step: supply the premise
+  # ------------------------------------------------------------------
+  - title: "Guided map: the water stamp"
+    claimMode: marked
+    rewording: none
+    bank:
+      - id: hb1
+        text: A jug sealed with the Water Master's stamp holds clean water.
+      - id: hb2
+        text: Every jug of water on Arrakis is clean.
+      - id: hb3
+        text: Some water sellers are honest.
+      - id: hb4
+        text: Mapes never trusts anyone.
+    steps:
+      - title: "Guided map: an objection to the step"
+        instructions: >-
+          On the desert planet Arrakis, water is so scarce that it is sold by
+          the jug. Harah is buying water for her household, and Mapes is with
+          her. Mapes's objection says, in effect, "that doesn't follow". You
+          will supply the premise the step needs from the claim bank and aim
+          the objection at it. Follow the steps in the box.
+        passage: |
+          Harah: {{h0|We need enough water for the whole week.}}
+          {{hp|Every jug this seller has is sealed with the Water Master's stamp.}}
+          So {{hc|the water in them is clean.}}
+
+          Mapes: {{ho|A stamp can be stolen. Last month a smuggler sold a whole cart of bad water under a stolen stamp.}}
+        coach:
+          - say: >-
+              Start with what Harah concludes: **the water in them is clean**.
+              Put it on the map and mark it as the main conclusion.
+            until: { conclusion: hc }
+          - say: >-
+              Add her premise: **every jug this seller has is sealed with the
+              Water Master's stamp**. Notice that Mapes doesn't doubt it. She
+              grants the stamp.
+            until: { claim: hp }
+          - say: >-
+              Grant the premise and ask: could the water still be bad? Yes, if
+              a stamp doesn't guarantee clean water. So for the conclusion to
+              follow, Harah needs a premise she never says. Add it from the
+              claim bank: **a jug sealed with the Water Master's stamp holds
+              clean water**.
+            until: { claim: hb1 }
+          - say: >-
+              The supplied premise works together with Harah's stated one. Cover
+              either, and the conclusion no longer follows. Give them **one**
+              shared arrow.
+            until: { relation: { type: support, from: [hp, hb1], to: hc } }
+          - say: >-
+              Now Mapes. She grants the stamp and says the water could still be
+              bad. Her reason denies the premise you just supplied. Add her
+              objection and aim it at that dashed box.
+            until: { relation: { type: objection, from: [ho], to: hb1 } }
+          - say: >-
+              The rest of the bank is there to tempt you, and the first sentence
+              is background. Check your map.
+            until: checked
+        answer:
+          conclusion: hc
+          relations:
+            - { type: support, from: [hp, hb1], to: hc }
+            - { type: objection, from: [ho], to: hb1 }
+        mistakes:
+          - relation: { type: objection, from: [ho], to: hp }
+            message: Does Mapes say the jugs have no stamp? What does she grant, and what does she doubt?
+          - relation: { type: objection, from: [ho], to: hc }
+            message: >-
+              Mapes's reason is about what a stamp shows. Is there a box on
+              your map that says what a stamp shows? Aim at the claim her
+              reason says is false.
+          - relation: { type: support, from: [hp], to: hc }
+            message: >-
+              Suppose every jug has the stamp. Does it follow, with nothing
+              more, that the water is clean? What is Harah assuming? Look in the
+              claim bank.
+          - relation: { type: support, from: [hb1], to: hc }
+            message: Cover Harah's premise about this seller's jugs. Does a general rule about stamps, by itself, say anything about these jugs?
+          - relation: { type: support, from: [hp, hb2], to: hc }
+            message: Would Harah accept that? If every jug were clean, why would she check the stamp at all?
+          - relation: { type: support, from: [hp, hb3], to: hc }
+            message: Suppose that's true. Does it show that this seller's water is clean?
+          - relation: { type: support, from: [hp, hb4], to: hc }
+            message: Is that something Harah's argument needs, or a remark about Mapes?
+
+      - task: quiz
+        title: Supplying the premise
+        instructions: Three questions about the premise you supplied, and about charity.
+        questions:
+          - prompt: Why is "Every jug of water on Arrakis is clean" a poor premise to supply for Harah?
+            options:
+              - text: Harah would not accept it. She checks the stamp because not all water is clean, and it claims far more than her argument needs.
+                correct: true
+              - text: It doesn't close the gap.
+                why: Add it to Harah's premise. Does her conclusion now follow?
+              - text: It is too weak.
+                why: Does it claim less than Harah needs, or much more?
+              - text: Harah says it in the passage.
+                why: Read the passage again. Is it there?
+            hint: Use the two tests from lecture 2B. Does it close the gap? Would Harah accept it?
+            explain: >-
+              Charity asks for the premise the speaker would accept that closes
+              the gap. An objection to a premise Harah would never hold would
+              miss her argument altogether.
+          - prompt: Mapes's objection says "no" to which of the two questions from lecture 1A?
+            options:
+              - text: If Harah's premise were true, would it support her conclusion?
+                correct: true
+              - text: Is Harah's premise true?
+                why: Does Mapes say the jugs have no stamp?
+              - text: "Neither: it is a counterfeit."
+                why: Does Mapes give a reason against something in the argument? Where does her arrow point?
+            hint: What does Mapes grant?
+            explain: >-
+              She grants the stamp and doubts what it shows. That is an
+              objection to the step, and the supplied premise is where it lands.
+          - prompt: >-
+              Gurney says this as his band sets out across the desert. The step
+              from the tracks to the western path has a gap. Which unstated
+              premise is the most charitable?
+            passage: |
+              The scouts saw fresh sandworm tracks near the eastern ridge this morning. So we should take the western path.
+            options:
+              - text: The path farther from fresh sandworm tracks is the safer one to take.
+                correct: true
+              - text: Sandworms never go west of the ridge.
+                why: It would close the gap. But does Gurney need a claim that large? Would he stake his band's lives on "never"?
+              - text: Some paths are safer than others.
+                why: Suppose that's true. Does it tell you which path to take?
+              - text: Gurney is afraid of sandworms.
+                why: Is that a premise of Gurney's argument, or a remark about him?
+            hint: Use the two tests. Does it close the gap? Would Gurney accept it? Then pick the smallest claim that passes both.
+            explain: >-
+              The charitable premise says no more than Gurney needs. It is also
+              where an objector would aim: is the path away from the tracks
+              really the safer one?
+
+  - title: "The step 1: clean solar panels"
+    claimMode: marked
+    rewording: none
+    bank:
+      - id: sb1
+        text: Solar panels with no dust on them make as much power as they did when they were new.
+      - id: sb2
+        text: Nothing on Mars can stop a solar panel from working.
+      - id: sb3
+        text: Some solar panels collect dust.
+      - id: sb4
+        text: Johanssen worries too much about the panels.
+    steps:
+      - title: Supply the premise and aim the objection
+        instructions: >-
+          On Mars, the crew's base, the Hab, runs on solar panels. Martinez and
+          Johanssen check them each morning. Map Martinez's argument, fill its
+          gap with the most charitable claim from the claim bank, and aim
+          Johanssen's objection where it lands. Not every claim in the bank is
+          needed.
+        passage: |
+          Martinez: {{sp|This morning's check found no dust on any of the Hab's solar panels.}}
+          So {{sc|the panels are making as much power as they did the day we landed.}}
+
+          Johanssen: {{so|Clean panels can still lose power. The freezing nights crack the wiring underneath them, and a dust check would never show that.}}
+        strongHint: >-
+          One stated premise and one claim from the bank share an arrow.
+          Johanssen doesn't doubt anything Martinez said. Three claims in the
+          bank are not needed.
+        answer:
+          conclusion: sc
+          relations:
+            - { type: support, from: [sp, sb1], to: sc }
+            - { type: objection, from: [so], to: sb1 }
+        mistakes:
+          - relation: { type: objection, from: [so], to: sp }
+            message: Does Johanssen say there is dust on the panels? What does she grant?
+          - relation: { type: objection, from: [so], to: sc }
+            message: >-
+              Johanssen grants that the panels are clean. What would have to be
+              true for clean panels to mean full power? Her objection belongs on
+              that claim.
+          - relation: { type: support, from: [sp], to: sc }
+            message: >-
+              Suppose the panels are clean. Does it follow, with nothing more,
+              that they make full power? What is Martinez assuming? Look in the
+              claim bank.
+          - relation: { type: support, from: [sb1], to: sc }
+            message: Cover what the morning check found. Does a rule about clean panels, by itself, say anything about these panels today?
+          - relation: { type: support, from: [sp, sb2], to: sc }
+            message: Would Martinez need a claim that large? The crew checks the panels every morning. Do they think nothing can go wrong?
+          - relation: { type: support, from: [sp, sb3], to: sc }
+            message: Suppose that's true. Does it get you from clean panels to full power?
+          - relation: { type: support, from: [sp, sb4], to: sc }
+            message: Is that a premise of Martinez's argument, or a remark about Johanssen?
+
+  - title: "The step 2: a new treatment"
+    claimMode: tap
+    rewording: none
+    bank:
+      - id: mb1
+        text: A treatment that cured the twelve patients it was tried on will cure everyone with the fever.
+      - id: mb2
+        text: Every treatment Bashir has ever made has worked.
+      - id: mb3
+        text: Some treatments work for some patients.
+      - id: mb4
+        text: Any treatment is worth trying on a fever.
+    steps:
+      - title: Two objections, two targets
+        instructions: >-
+          A fever is spreading through the space station Deep Space Nine.
+          Bashir, the station's doctor, has a new treatment. Bajorans are one of
+          the many peoples who live on the station. Map Bashir's argument, fill
+          its gap from the claim bank, and add both objections. One denies
+          something Bashir said; the other grants what he said and aims at the
+          step.
+        passage: |
+          Bashir: {{m1|My new treatment cured all twelve patients I tried it on}},
+          and {{m2|it has no side effects.}}
+          So {{mc|we should give it to everyone on the station who has the fever.}}
+
+          Dax: {{mo1|All twelve of your patients were Bajoran, and half the people with the fever aren't.}}
+
+          Odo: {{mo2|It does have side effects. Two of your patients fainted the next day, and it's in your own notes.}}
+        strongHint: >-
+          Bashir's argument needs one claim from the bank. One objection denies
+          a premise Bashir states; the other grants his results and aims at the
+          claim you supply.
+        answer:
+          conclusion: mc
+          relations:
+            - { type: support, from: [m1, mb1, m2], to: mc }
+            - { type: objection, from: [mo1], to: mb1 }
+            - { type: objection, from: [mo2], to: m2 }
+        alternatives:
+          - conclusion: mc
+            relations:
+              - { type: support, from: [m1, mb1], to: mc }
+              - { type: support, from: [m2], to: mc }
+              - { type: objection, from: [mo1], to: mb1 }
+              - { type: objection, from: [mo2], to: m2 }
+        mistakes:
+          - relation: { type: objection, from: [mo1], to: m1 }
+            message: Does Dax deny that the treatment cured all twelve? What does she say about who they were?
+          - relation: { type: objection, from: [mo1], to: mc }
+            message: >-
+              Dax grants the cures. What would have to be true for twelve cures
+              to show anything about everyone with the fever? Aim at that claim.
+          - relation: { type: objection, from: [mo2], to: mc }
+            message: Which of Bashir's claims do Odo's notes say is false?
+          - relation: { type: objection, from: [mo2], to: m1 }
+            message: Does Odo deny that the twelve patients were cured?
+          - relation: { type: objection, from: [mo2], to: mb1 }
+            message: Odo's reason is about fainting. Which of Bashir's claims is about what else the treatment does?
+          - relation: { type: support, from: [m1, m2], to: mc }
+            message: >-
+              Suppose both are true. Does it follow, with nothing more, that the
+              treatment will cure everyone with the fever? What is Bashir
+              assuming? Look in the claim bank.
+          - relation: { type: support, from: [m1], to: mc }
+            message: >-
+              Twelve patients were cured. Does it follow, with nothing more,
+              that everyone will be? What is Bashir assuming? Look in the claim
+              bank.
+          - relation: { type: support, from: [m1, mb2, m2], to: mc }
+            message: Would Bashir need a claim that large? Would anyone believe it of any doctor?
+          - relation: { type: support, from: [m1, mb3, m2], to: mc }
+            message: Suppose that's true. Does it get you from twelve patients to everyone on the station?
+          - relation: { type: support, from: [m1, mb4, m2], to: mc }
+            message: Would Bashir accept that? He takes the trouble to say there are no side effects. Does he think anything is worth trying?
+
+      - task: quiz
+        title: Two targets
+        instructions: Two questions about the map you have just built.
+        questions:
+          - prompt: Which objection answers the question "If Bashir's premises were true, would they support his conclusion?"
+            options:
+              - text: Dax's, because she grants the twelve cures and doubts what they show about everyone else.
+                correct: true
+              - text: Odo's, because he points to Bashir's own notes.
+                why: Does Odo grant that there are no side effects? Which question does denying a premise answer?
+              - text: Both of them.
+                why: Do both objectors grant everything Bashir said?
+              - text: Neither of them.
+                why: Does either objector grant Bashir's premises and say the conclusion could still be false?
+            hint: Which objector grants what Bashir said?
+            explain: >-
+              Dax answers 1A's first question (support), Odo the second
+              (truth). Supplying the premise is what gives Dax's objection a
+              box to land on.
+          - prompt: Suppose Bashir checks his notes and finds that Odo is right. Which reply would be a concede-and-repair move?
+            options:
+              - text: Grant it, and narrow the plan, for example to give the treatment only to the worst cases and watch each of them for fainting.
+                correct: true
+              - text: Point out that the treatment cured all twelve patients.
+                why: Does that answer anything Odo said about fainting?
+              - text: Say that Odo is no doctor.
+                why: Does anything in Odo's objection rest on his word? He is reading Bashir's own notes.
+              - text: Say "No, it doesn't have side effects."
+                why: A bare denial gives no reason. How would that change the marks?
+            hint: Conceding means granting that the objection lands. Repairing means changing the plan so the objection no longer hits it.
+            explain: >-
+              A good objection improves the plan. Treating only the worst cases,
+              and watching them, claims less, and Odo's point no longer counts
+              against it in the same way.
+
+  # ------------------------------------------------------------------
+  # 6. Counterfeits: a box and no arrow
+  # ------------------------------------------------------------------
+  - title: "Counterfeits: a raid on the spice store"
+    claimMode: marked
+    rewording: none
+    steps:
+      - title: Which replies have a target?
+        instructions: >-
+          Gurney leads a band of fighters hiding in the desert of Arrakis. Their
+          enemies, the Harkonnens, store spice, the planet's most valuable crop,
+          nearby. Map Gurney's argument. Then run each reply through "Where does
+          the objection land?". A real objection gets an arrow to its target. A
+          counterfeit has no target, so it gets no arrow: you can put it on the
+          map as a box on its own, or leave it off. Either is fine.
+        passage: |
+          Gurney: {{c1|I scouted the Harkonnen spice store myself last night, alone, and there were only two guards on the gate.}}
+          {{c2|Our fighters can cross the open sand to it in under an hour.}}
+          So {{cc|we should raid it tonight.}}
+
+          Kynes: {{x1|Gurney has hated the Harkonnens for twenty years. A man who wants a fight that badly sees weak gates everywhere.}}
+
+          Alia: {{x2|So you want to fight the whole Harkonnen army out in the open?}}
+
+          Harah: {{x3|No. We should not.}}
+        strongHint: >-
+          Gurney gives two reasons for the raid. Of the three replies, only one
+          has a target on the map; the other two get no arrow at all.
+        answer:
+          conclusion: cc
+          relations:
+            - { type: support, from: [c1, c2], to: cc, grouping: either }
+            - { type: objection, from: [x1], to: c1 }
+        mistakes:
+          - relation: { type: objection, from: [x1], to: cc }
+            message: >-
+              Kynes's point is about Gurney. Use the test from lecture 3A: does
+              any premise depend on taking his word? If one does, aim the doubt
+              there, and only there.
+          - relation: { type: objection, from: [x1], to: c2 }
+            message: Does the time it takes to cross the sand rest on Gurney's word? His fighters cross it all the time.
+          - relation: { type: objection, from: [x2], to: cc }
+            message: Did Gurney propose fighting the whole army in the open? If the claim Alia attacks isn't in the argument, what box could her arrow point at?
+          - relation: { type: objection, from: [x2], to: c1 }
+            message: Did Gurney propose fighting the whole army in the open? If the claim Alia attacks isn't in the argument, what box could her arrow point at?
+          - relation: { type: objection, from: [x2], to: c2 }
+            message: Did Gurney propose fighting the whole army in the open? If the claim Alia attacks isn't in the argument, what box could her arrow point at?
+          - relation: { type: objection, from: [x3], to: cc }
+            message: Does Harah give any reason? A bare "no" is the opposite conclusion with nothing under it, so it gets no arrow.
+          - relation: { type: objection, from: [x3], to: c1 }
+            message: Does Harah give any reason? A bare "no" is the opposite conclusion with nothing under it, so it gets no arrow.
+          - relation: { type: objection, from: [x3], to: c2 }
+            message: Does Harah give any reason? A bare "no" is the opposite conclusion with nothing under it, so it gets no arrow.
+
+      - task: quiz
+        title: Real or counterfeit?
+        instructions: Three questions about the replies to Gurney.
+        questions:
+          - prompt: Kynes and Alia both answer Gurney. Why does Kynes's reply get an arrow and Alia's does not?
+            options:
+              - text: Gurney's report of the guards rests on his word alone, so his eagerness for a fight is a reason to doubt it. Alia attacks a plan nobody proposed.
+                correct: true
+              - text: Kynes is more polite than Alia.
+                why: Does politeness decide where an objection lands?
+              - text: Kynes attacks Gurney, and attacks on the speaker always land.
+                why: When does an attack on the speaker land, according to the test in lecture 3A?
+              - text: Alia's reply is a question, and questions can never be objections.
+                why: '"Isn''t the gate guarded now?" is a question too. Would it have a target?'
+            hint: For each reply, ask where on the map its arrow could point.
+            explain: >-
+              Only one premise rests on Gurney's word: nobody else saw the gate.
+              Kynes's doubt lands there. Alia's arrow would need a box that
+              isn't in the argument.
+          - prompt: Which change would turn Harah's "No. We should not." into a real objection?
+            options:
+              - text: 'Adding a reason against something in the argument, such as "The Harkonnens moved forty soldiers into the store this morning."'
+                correct: true
+              - text: Saying it louder, and more than once.
+                why: Does repeating a bare "no" give anyone a reason?
+              - text: Adding "Everyone here agrees with me."
+                why: Does that give a reason against a premise, or against the step?
+              - text: Adding "Gurney always wants to fight."
+                why: Kynes already made that point. Would Harah's "no" then have a reason of its own?
+            hint: A real objection is a claim with a reason that doubts a premise or the step.
+            explain: >-
+              With a reason about the soldiers, Harah's reply would land on
+              Gurney's report of only two guards: an objection to a premise.
+          - prompt: 'Gurney answers Kynes: "Come with me tonight and see the gate for yourself before we decide." What does that do to Kynes''s objection?'
+            options:
+              - text: It takes away what Kynes's objection depends on. If Kynes sees the gate, the premise no longer rests on Gurney's word.
+                correct: true
+              - text: Nothing. Kynes's objection still stands, however many people see the gate.
+                why: What made Kynes's point land in the first place?
+              - text: It is a counterfeit reply, because it doesn't deny anything.
+                why: Does it give Kynes a way to check the premise? Is that the same as a bare "no"?
+              - text: It proves that there are only two guards.
+                why: Has anyone looked yet?
+            hint: Why did an attack on Gurney land at all?
+            explain: >-
+              A doubt about the speaker lands only where his word does the
+              work. Once others can check the gate, his motive stops mattering.
+
+  # ------------------------------------------------------------------
+  # 7. Replies
+  # ------------------------------------------------------------------
+  - title: "Replies 1: the bridge"
+    claimMode: marked
+    rewording: none
+    steps:
+      - title: Map the argument and the objection
+        instructions: >-
+          During a war, Rex leads a squad of soldiers, and Ahsoka is his
+          commander. Yesterday an army of battle droids held a bridge in front
+          of them. Map Rex's argument and add Ahsoka's objection.
+        passage: |
+          Rex: {{r1|The droid army has pulled back from the bridge.}}
+          And {{r2|our scouts found the far bank empty this morning.}}
+          So {{rc|we can cross now.}}
+
+          Ahsoka: {{ro|They haven't pulled back. I can see their tanks at the far end of the bridge.}}
+        strongHint: >-
+          Rex gives two reasons for crossing. Ahsoka says one of them is false.
+        answer:
+          conclusion: rc
+          relations:
+            - { type: support, from: [r1, r2], to: rc, grouping: either }
+            - { type: objection, from: [ro], to: r1 }
+        mistakes:
+          - relation: { type: objection, from: [ro], to: rc }
+            message: Does Ahsoka give a new reason not to cross, or say that one of Rex's reasons is false? Which one do tanks on the bridge contradict?
+          - relation: { type: objection, from: [ro], to: r2 }
+            message: Does Ahsoka say anything about the far bank or the scouts?
+
+      - title: Add the reply
+        instructions: >-
+          Rex answers Ahsoka. A reply is an objection aimed at an objection. Add
+          it and aim its arrow at the box it says is false. Then look at the
+          challenged and answered marks.
+        passage: |
+          Rex: {{rr|Those aren't tanks, Commander. They're burned-out wrecks from yesterday's battle, and the scouts walked right past them.}}
+        strongHint: >-
+          The map is the same as before, with one new box. Rex's reply grants
+          none of Ahsoka's claim.
+        answer:
+          conclusion: rc
+          relations:
+            - { type: support, from: [r1, r2], to: rc, grouping: either }
+            - { type: objection, from: [ro], to: r1 }
+            - { type: rebuttal, from: [rr], to: ro }
+        mistakes:
+          - relation: { type: support, from: [rr], to: r1 }
+            message: >-
+              Rex's reply does back up his premise, but it does so by answering
+              Ahsoka. Which claim does he say is false? Aim the reply at that
+              box.
+          - relation: { type: objection, from: [rr], to: r1 }
+            message: Is Rex objecting to his own premise? Whose claim does he say is false?
+          - relation: { type: objection, from: [rr], to: rc }
+            message: Is Rex arguing against his own conclusion? Whose claim does he say is false?
+          - relation: { type: support, from: [rr], to: rc }
+            message: Is Rex's reply a new reason to cross, or an answer to Ahsoka? Which box does it say is false?
+
+      - task: quiz
+        title: Read the marks
+        instructions: Two questions about the marks on your map.
+        questions:
+          - prompt: Which of the following are true about your map now?
+            select: all
+            options:
+              - text: Ahsoka's objection is marked challenged.
+                correct: true
+              - text: '"The droid army has pulled back from the bridge" is marked answered.'
+                correct: true
+              - text: Rex's reply denies Ahsoka's objection. It says her claim is false.
+                correct: true
+              - text: The marks show that the droids really have gone.
+                why: The map works the marks out from its arrows. Can it tell whether those really are wrecks?
+              - text: Rex's reply grants what Ahsoka saw and says it falls short.
+                why: Does Rex grant that those are tanks?
+            hint: Follow the arrows from the newest box back to the argument.
+            explain: >-
+              Rex's reply stands against Ahsoka's objection, so her objection is
+              challenged and his premise is answered. Whether those are wrecks
+              is still a question of fact.
+          - prompt: >-
+              Ahsoka answers Rex: "Then why is that one turning its gun toward
+              us?" If you added her reply to the map, aimed at Rex's reply, what
+              would happen to the marks?
+            options:
+              - text: Rex's reply would be challenged, so Ahsoka's objection would stand again, and his premise would be challenged again.
+                correct: true
+              - text: Nothing would change, because Rex had already answered her.
+                why: Does an answer stay an answer once someone objects to it?
+              - text: Only Rex's reply would change. His premise would stay answered.
+                why: If Rex's reply no longer stands, what is left against Ahsoka's objection?
+              - text: Rex's conclusion would be marked challenged.
+                why: Which box does each arrow point at? Does any point at the conclusion?
+            hint: Follow the arrows down from the new box, one at a time.
+            explain: >-
+              One new arrow can flip the marks all the way down. What counts is
+              what is left standing, not who spoke last.
+
+  - title: "Replies 2: the new captain"
+    claimMode: marked
+    rewording: none
+    bank:
+      - id: kb1
+        text: A new captain changes the patrol's hours.
+      - id: kb2
+        text: Every new captain is a fool.
+      - id: kb3
+        text: The patrol has a captain.
+      - id: kb4
+        text: The Harkonnens will never stop patrolling the desert.
+    steps:
+      - title: "Guided map: a reply that says the objection falls short"
+        instructions: >-
+          Paul's band must slip through a narrow pass, the eastern gap, without
+          meeting an enemy Harkonnen patrol. Kynes objects, and Paul replies.
+          His reply says her objection falls short. Follow the steps in the box.
+        passage: |
+          Paul: {{k1|The Harkonnen patrol passes the eastern gap only at noon}},
+          and {{k2|we'll be through the gap by ten.}}
+          So {{kc|we'll slip through without meeting it.}}
+
+          Kynes: {{ko|A new captain took over the patrol yesterday.}}
+
+          Paul: True, but {{kr|the patrol's hours are set by the Baron himself, not by its captain.}}
+        coach:
+          - say: >-
+              Start with Paul's conclusion: **we'll slip through without meeting
+              it**. Put it on the map and mark it as the main conclusion.
+            until: { conclusion: kc }
+          - say: >-
+              Add Paul's two premises and connect them. Neither says anything
+              about meeting the patrol without the other, so they share one
+              arrow.
+            until: { relation: { type: support, from: [k1, k2], to: kc } }
+            how: Add both from the passage, then connect them to the main conclusion with one shared arrow, as in the first guided map.
+          - say: >-
+              Now Kynes: **a new captain took over the patrol yesterday**. Add
+              it. Grant it for a moment. Could the patrol still pass only at
+              noon? Yes, unless a new captain changes the hours.
+            until: { claim: ko }
+          - say: >-
+              So Kynes's objection needs a premise she never says. Add it from
+              the claim bank: **a new captain changes the patrol's hours**.
+            until: { claim: kb1 }
+          - say: >-
+              Only together do her claim and the supplied premise say that the
+              patrol may not pass only at noon. Draw **one** objection arrow
+              from both boxes to **the Harkonnen patrol passes the eastern gap
+              only at noon**.
+            until: { relation: { type: objection, from: [ko, kb1], to: k1 } }
+          - say: >-
+              Paul's reply begins "True, but…": he grants Kynes's claim. What he
+              denies is the premise her objection needs. Add his reply and aim
+              it at the dashed box. Its arrow reads "rebuts".
+            until: { relation: { type: objection, from: [kr], to: kb1 } }
+          - say: >-
+              Look at the marks: the dashed box is challenged, and Paul's premise
+              about noon is answered. Check your map.
+            until: checked
+        answer:
+          conclusion: kc
+          relations:
+            - { type: support, from: [k1, k2], to: kc }
+            - { type: objection, from: [ko, kb1], to: k1 }
+            - { type: rebuttal, from: [kr], to: kb1 }
+        mistakes:
+          - relation: { type: objection, from: [ko], to: k1 }
+            message: >-
+              Suppose a new captain did take over. Does that, by itself, show
+              the patrol will come at a different time? What would have to be
+              true for it to? Look in the claim bank.
+          - relation: { type: objection, from: [kr], to: ko }
+            message: Paul says "True, but…". Does he deny that a new captain took over? Which claim does he say is false?
+          - relation: { type: objection, from: [ko, kb1], to: kc }
+            message: Which of Paul's premises would a change in the patrol's hours make false?
+          - relation: { type: objection, from: [ko, kb1], to: k2 }
+            message: Does a change in the patrol's hours say anything about when Paul's band gets through?
+          - relation: { type: support, from: [kr], to: k1 }
+            message: >-
+              Paul's reply does back up his premise, but it does so by answering
+              Kynes. Which claim of her objection does it say is false? Aim the
+              reply there.
+          - relation: { type: objection, from: [ko, kb2], to: k1 }
+            message: Does Kynes need a claim about the captain's brains? What would a new captain have to change for her objection to land?
+          - relation: { type: objection, from: [ko, kb3], to: k1 }
+            message: Suppose that's true. Does it show the patrol's hours will change?
+          - relation: { type: objection, from: [ko, kb4], to: k1 }
+            message: Suppose that's true. Does it show the patrol may come at a different hour today?
+
+      - task: quiz
+        title: What is left standing?
+        instructions: Two questions about the map you have just built.
+        questions:
+          - prompt: Which of the following are true about your map?
+            select: all
+            options:
+              - text: The dashed box, "a new captain changes the patrol's hours", is marked challenged.
+                correct: true
+              - text: Paul's premise about noon is marked answered.
+                correct: true
+              - text: Nobody has denied that a new captain took over.
+                correct: true
+              - text: Kynes's claim about the new captain has been shown to be false.
+                why: Did Paul deny it? He said "True, but…".
+              - text: Because Paul spoke last, he has won.
+                why: Do the marks depend on who spoke last, or on which objections stand?
+            hint: A reply that says an objection falls short leaves the objection's own claim alone.
+            explain: >-
+              Kynes's claim survives, and her objection fails anyway, because
+              the premise it needs is challenged. That is what "falls short"
+              looks like on a map.
+          - prompt: >-
+              Kynes answers Paul: "The Baron is off-world. While he is away,
+              each captain sets the patrol's hours." What does her answer do?
+            options:
+              - text: It denies Paul's reply, so his reply is challenged, her objection stands again, and the premise about noon is challenged again.
+                correct: true
+              - text: "Nothing: it is a counterfeit, because it gives no reason."
+                why: Does it give a reason? Against which box?
+              - text: It concedes Paul's point and repairs her objection.
+                why: Does Kynes grant what Paul said about the Baron?
+              - text: Nothing changes, because Paul already answered her.
+                why: Does an answer stay an answer once someone objects to it with a reason?
+            hint: Which box would her new arrow point at? Then follow the arrows down.
+            explain: >-
+              Her answer is a reply to a reply, and it denies Paul's claim. The
+              marks flip all the way down, and the debate goes on.
+
+  # ------------------------------------------------------------------
+  # 8. On your own
+  # ------------------------------------------------------------------
+  - title: "On your own: the stranded trader"
+    claimMode: tap
+    rewording: none
+    bank:
+      - id: tb1
+        text: Anyone in whom Troi senses no hostility means the crew no harm.
+      - id: tb2
+        text: Every stranger in space means well.
+      - id: tb3
+        text: Betazoids can sense some feelings.
+      - id: tb4
+        text: Worf distrusts every stranger.
+    steps:
+      - task: conclusion
+        title: Find the main conclusion
+        instructions: >-
+          The Enterprise has found a small ship drifting in space, with a trader
+          and her family on board. Troi is a Betazoid: she can sense other
+          people's feelings. You are on your own now. Read the whole exchange
+          first. Then tap the sentence that states Troi's main conclusion, and
+          press Check.
+        passage: |
+          Troi: {{t0|We should let the stranded trader and her family come aboard.}}
+          {{t1|Their ship's life support will fail within a day.}}
+          And {{t2|when we spoke, I sensed no hostility in any of them.}}
+
+          Worf: {{to1|Their life support is not failing. Our scans show it running at full power.}}
+
+          Troi: {{tr1|Our scans read their ship from the outside. Their engineer sent me the readings from inside, and the air is already going bad.}}
+
+          Ro: {{to2|Sensing no hostility proves nothing. A trained smuggler can hide her feelings, even from a Betazoid.}}
+
+          Troi: {{tx1|That's not true.}}
+
+          Worf: {{tx2|So we should open our doors to every ship that asks?}}
+        conclusionHints:
+          to1: That is Worf's objection. What is Troi trying to get the crew to do?
+          to2: That is Ro's objection. What is Troi trying to get the crew to do?
+          tx2: Is Worf stating a conclusion of his own, or attacking a claim? Go back to Troi's first lines.
+
+      - title: Map the whole exchange
+        instructions: >-
+          Map the whole exchange: Troi's argument with any premise it needs from
+          the claim bank, then each objection and reply where it lands. A
+          counterfeit gets no arrow. Use both procedures from the lectures,
+          "Where does the objection land?" and "What is left standing?".
+        strongHint: >-
+          Troi gives two reasons, and one of them needs a claim from the bank.
+          Two objections land, one on each reason. One reply answers an
+          objection. The last two remarks get no arrows.
+        answer:
+          conclusion: t0
+          relations:
+            - { type: support, from: [t1], to: t0 }
+            - { type: support, from: [t2, tb1], to: t0 }
+            - { type: objection, from: [to1], to: t1 }
+            - { type: rebuttal, from: [tr1], to: to1 }
+            - { type: objection, from: [to2], to: tb1 }
+        alternatives:
+          - conclusion: t0
+            relations:
+              - { type: support, from: [t1, t2, tb1], to: t0 }
+              - { type: objection, from: [to1], to: t1 }
+              - { type: rebuttal, from: [tr1], to: to1 }
+              - { type: objection, from: [to2], to: tb1 }
+        mistakes:
+          - relation: { type: objection, from: [to1], to: t0 }
+            message: Worf's reason is about the life support. Which of Troi's claims does it say is false?
+          - relation: { type: objection, from: [to1], to: t2 }
+            message: Does Worf say anything about what Troi sensed?
+          - relation: { type: support, from: [tr1], to: t1 }
+            message: >-
+              Troi's second speech does back up her premise, but it does so by
+              answering Worf. Which claim does it say is false? Aim it there.
+          - relation: { type: objection, from: [tr1], to: t1 }
+            message: Is Troi objecting to her own premise? Whose claim does she say is false?
+          - relation: { type: objection, from: [to2], to: t2 }
+            message: Does Ro doubt that Troi sensed no hostility? Or what that shows?
+          - relation: { type: objection, from: [to2], to: t0 }
+            message: >-
+              Ro grants what Troi sensed and doubts what it shows. What would
+              have to be true for it to show the family means no harm? Aim at
+              that claim.
+          - relation: { type: objection, from: [tx1], to: to2 }
+            message: Does Troi give any reason this time? A bare denial gets no arrow, however late it comes.
+          - relation: { type: objection, from: [tx2], to: t0 }
+            message: Did Troi say to open the doors to every ship? Which box on the map could Worf's arrow point at?
+          - relation: { type: objection, from: [tx2], to: t1 }
+            message: Did Troi say to open the doors to every ship? Which box on the map could Worf's arrow point at?
+          - relation: { type: objection, from: [tx2], to: t2 }
+            message: Did Troi say to open the doors to every ship? Which box on the map could Worf's arrow point at?
+          - relation: { type: objection, from: [tx2], to: tb1 }
+            message: Did Troi say to open the doors to every ship? Which box on the map could Worf's arrow point at?
+          - relation: { type: support, from: [t2], to: t0 }
+            message: >-
+              Suppose Troi sensed no hostility. Does it follow, with nothing
+              more, that the family means no harm? What is she assuming? Look in
+              the claim bank.
+          - relation: { type: support, from: [t2, tb2], to: t0 }
+            message: Would Troi need a claim that large? Then why would she bother to sense anything at all?
+          - relation: { type: support, from: [t2, tb3], to: t0 }
+            message: Suppose that's true. Does it show that this family means no harm?
+          - relation: { type: support, from: [t2, tb4], to: t0 }
+            message: Is that a premise of Troi's argument, or a remark about Worf?
+
+      - task: quiz
+        title: Where does the debate stand?
+        instructions: Three questions about the debate you have mapped, and then tell us how this activity went.
+        questions:
+          - prompt: Is this debate settled, open or stalled?
+            options:
+              - text: Stalled. Ro's objection still stands, and the last two remarks add no new reason.
+                correct: true
+              - text: Open. Ro's objection still stands, and the latest moves keep adding new reasons.
+                why: Look at the last two remarks. Does either give a new reason?
+              - text: Settled. Troi answered Worf, so nothing is left in dispute.
+                why: Is anything on your map still marked challenged?
+              - text: Settled in Worf's favor, because he spoke last.
+                why: Does Worf's last remark have a target on the map?
+            hint: Read the marks, then look at what the latest moves add.
+            explain: >-
+              An objection stands, and the latest moves (a bare denial and a
+              straw man) change no marks. That is a stalled debate.
+          - prompt: What is left standing? Choose every true statement.
+            select: all
+            options:
+              - text: Troi's reason about the failing life support stands, and Worf's objection to it has been answered.
+                correct: true
+              - text: The premise you supplied, about what Troi's sense shows, is challenged.
+                correct: true
+              - text: Ro's objection stands. Nobody has given a reason against it.
+                correct: true
+              - text: Troi's "That's not true" answered Ro.
+                why: Does a bare denial get an arrow? Does it change any mark?
+              - text: Worf's last remark answered Troi's reply.
+                why: Did Troi say to open the doors to every ship? Where would that arrow point?
+            hint: Follow the arrows from the newest box with an arrow back to Troi's argument.
+            explain: >-
+              Troi still has one reason with nothing standing against it. Her
+              other reason hangs on a supplied premise that Ro has challenged,
+              and nobody has answered her.
+          - prompt: What would move this debate forward?
+            options:
+              - text: New evidence about the supplied premise, such as a security scan of the trader's ship and cargo.
+                correct: true
+              - text: Troi saying "That's not true" again, more firmly.
+                why: Would a bare denial land any better the second time?
+              - text: Worf pointing out that Troi trusts everyone.
+                why: Does Ro's objection rest on Troi's word? Would a remark about Troi touch it?
+              - text: Waiting to see who speaks last.
+                why: Do the marks depend on who speaks last?
+            hint: A stalled debate needs something new that lands.
+            explain: >-
+              What a stalled debate needs is not another round but evidence. A
+              scan that found no weapons would be a reply to Ro that lands.
+          - prompt: Which part of this activity did you find hardest? (Not graded.)
+            poll: true
+            shuffle: false
+            options:
+              - text: Telling an objection to a premise from an objection to the step
+                why: Ask what the objector grants. If they grant every premise, it is the step.
+              - text: Supplying the premise behind "that doesn't follow"
+                why: Ask what would have to be true for the conclusion to follow, then pick the smallest claim the speaker would accept.
+              - text: Deciding when an attack on the speaker lands
+                why: Use the test from lecture 3A. Does any premise depend on taking this person's word?
+              - text: Telling a reply that denies from one that says the objection falls short
+                why: Look for "True, but…". A reply that grants the objection's claim is saying it falls short.
+              - text: Deciding whether a debate is settled, open or stalled
+                why: Read the marks first, then ask what the latest moves add.
+              - text: Using the mapping tool
+                why: Do the guided maps in this activity again. The coach shows each control as you need it.
+              - text: None of it was hard
