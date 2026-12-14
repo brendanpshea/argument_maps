@@ -110,7 +110,6 @@ topics:
   - { id: space-heater-bill, unit: 3, home: 03b, match: [space heater, power bill] }
   # activity 3 (u03): maps and warm-up exchanges, all set in the space-crews world
   - { id: ghost-fuel-pump,    unit: 3, home: u03, match: [fuel pump, Hondo] }
-  - { id: mars-dig-storm,     unit: 3, home: u03, match: [core sample, dig site] }
   - { id: nevarro-smuggler,   unit: 3, home: u03, match: [card table, Nevarro] }
   - { id: starbase-hull-crack, unit: 3, home: u03, match: [Starbase 12, shuttle bay] }
   - { id: water-seller-stamp, unit: 3, home: u03, match: [Water Master] }
@@ -126,7 +125,6 @@ topics:
   - { id: nebula-lane,        unit: 3, home: u03, match: [nebula] }
   - { id: fleet-waits-scouts, unit: 3, home: u03, match: [wait one more day] }
   - { id: ridge-storm-shelter, unit: 3, home: u03, match: [shelter in the rocks] }
-  - { id: rover-moved,        unit: 3, home: u03, match: [satellite pictures] }
   - { id: holodeck-training,  unit: 3, home: u03, match: [holodeck] }
   - { id: canyon-patrols,     unit: 3, home: u03, match: [north side of the canyon] }
   - { id: dune-grass-dew,     unit: 3, home: u03, match: [morning dew] }
@@ -135,8 +133,10 @@ topics:
   - { id: engine-test-noon,   unit: 3, home: u03, match: [engine test] }
   - { id: caravan-trade-route, unit: 3, home: u03, match: [trade route] }
   - { id: wormhole-runabout,  unit: 3, home: u03, match: [runabout] }
-  - { id: briefing-projector, unit: 3, home: u03, match: [projector] }
   - { id: worm-tracks-path,   unit: 3, home: u03, match: [western path] }
+  - { id: suffering-contrast, unit: 3, home: u03, match: [nobody ever suffered] }
+  - { id: divine-hiddenness,  unit: 3, home: u03, match: [honestly looked for him] }
+  - { id: gradual-replacement, unit: 3, home: u03, match: [brain made entirely of chips] }
   # --- fictional worlds for practice sets (see course/worlds.yaml); each is a family of works
   - { id: world-space-crews, unit: 3,  match: [Star Trek, Starfleet, Spock, Star Wars, Jedi, The Martian, Arrakis] }
   - { id: world-classic-fantasy, unit: 4, match: [Wonderland, Mad Hatter, Cheshire, Looking-Glass, Land of Oz, Emerald City, Neverland] }

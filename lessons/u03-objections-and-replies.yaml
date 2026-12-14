@@ -6,34 +6,46 @@ description: >-
   on the premise they deny; supply the premise behind "that doesn't follow";
   leave counterfeits without an arrow; map replies that deny an objection or
   show it falls short; then map a whole exchange on your own and say where the
-  debate stands. Goes with lectures 3A and 3B. About an hour and a half.
+  debate stands. Two of the warm-up exchanges are about God,
+  and one map asks whether a brain made of chips would still have a mind.
+  Goes with lectures 3A and 3B. About an hour and a half.
 
-# Every passage is written for this activity and set in the unit's world, the
+# Most passages are written for this activity and set in the unit's world, the
 # space-crews family (Star Trek, Star Wars, The Martian, Dune): described, never
-# quoted. Pool entries: course/pool/u03.yaml, ids u03-act-*. Topics registered
-# in course/topics.yaml with home u03.
-#   Warm-up 1 (where it lands): Star Wars x2, Dune x2, The Martian x2, Star Trek x2.
-#   Warm-up 2 (what the reply does): Star Wars x2, Dune x2, The Martian x2, Star Trek x2.
+# quoted. Three take up the lectures' philosophical themes in new arguments,
+# written for the course with invented speakers who quote nobody: the contrast
+# argument about suffering (warm-up 1), divine hiddenness (warm-up 2), and
+# gradual replacement of brain cells by chips (Replies 3). Pool entries:
+# course/pool/u03.yaml, ids u03-act-*. Topics registered in course/topics.yaml
+# with home u03.
+#   Warm-up 1 (where it lands): Star Wars x2, Dune x2, The Martian x1, Star Trek x2,
+#     suffering and contrast x1.
+#   Warm-up 2 (what the reply does): Star Wars x2, Dune x2, The Martian x1, Star Trek x2,
+#     divine hiddenness x1.
 #   Guided map (Hera's fuel pump): Star Wars Rebels.
-#   Map 1 (the dust storm at the dig): The Martian.
-#   Map 2 (the smuggler on Nevarro): The Mandalorian.
-#   Map 3 (the crack in the hull): Star Trek: The Next Generation.
+#   Map 1 (the smuggler on Nevarro): The Mandalorian.
+#   Map 2 (the crack in the hull): Star Trek: The Next Generation.
 #   Guided step map (the water stamp), with the charity question (worm tracks): Dune.
 #   Step 1 (clean solar panels): The Martian.
 #   Step 2 (the fever treatment): Star Trek: Deep Space Nine.
 #   Counterfeits (the raid on the spice store): Dune.
 #   Replies 1, deny it (the bridge): Star Wars: The Clone Wars.
 #   Replies 2, it falls short (the new patrol captain): Dune.
+#   Replies 3, deny it, with a supplied premise (a brain made of chips): philosophy of mind.
 #   On your own (the stranded trader): Star Trek: The Next Generation.
-# Ladder: one objection to a stated premise (guided) -> three premises on one
-# arrow -> a chain (aim at an intermediate conclusion) -> two separate reasons,
-# tap mode, one objection resting on the speaker's word -> objection to the
-# step with the supplied premise from the bank (guided) -> the same alone ->
+# Ladder: one objection to a stated premise (guided) -> a chain with three
+# premises on one arrow (aim at an intermediate conclusion) -> two separate
+# reasons, tap mode, one objection resting on the speaker's word -> objection to
+# the step with the supplied premise from the bank (guided) -> the same alone ->
 # both targets in one map, tap mode -> counterfeits with no arrow -> a reply
 # that denies -> a reply that says the objection falls short (guided) -> a
-# whole exchange alone, then settled / open / stalled.
+# chain, a supplied premise, an objection aimed at it and a reply, alone, then
+# a new objection to a step -> a whole exchange alone, then settled / open /
+# stalled.
 # Concede-and-repair is not drawn as an arrow (3B), so it is practiced in the
 # warm-up sort and in quiz questions, not on a map.
+# The dust-storm map (Vogel and Lewis at the dig) was dropped to make room for
+# Replies 3; Map 1 still practices three premises on one arrow.
 
 parts:
   # ------------------------------------------------------------------
@@ -159,8 +171,9 @@ parts:
       - task: quiz
         title: Where does the objection land?
         instructions: >-
-          Each exchange is set in one of the unit's stories: Star Trek, Star
-          Wars, The Martian or Dune. You don't need to know them. Use the
+          Most exchanges are set in one of the unit's stories: Star Trek, Star
+          Wars, The Martian or Dune. You don't need to know them. One takes up
+          lecture 3A's question of why a good God would allow suffering. Use the
           procedure from lecture 3A. First grant the premises: does the
           objector say one of them is false, or that the conclusion could
           still be false even if they are all true? If the reply is about the
@@ -224,15 +237,19 @@ parts:
                   hint: Does Alia give any reason?
                   explain: A bare "no" is the opposite conclusion with nothing under it. It has no target.
                 - text: >-
-                    Mindy: "The satellite pictures show the rover has moved since
-                    yesterday, so Watney is alive." Venkat: "A dust storm can roll
-                    a rover. Moving doesn't mean anyone drove it."
+                    Nadia: "If nobody ever suffered, nobody would know what
+                    happiness is. So the suffering in the world is no reason to
+                    doubt that a good God exists." Sam: "Knowing happiness by
+                    contrast would take a little suffering, a scraped knee now
+                    and then. It doesn't explain famines, or children dying
+                    slowly of disease."
                   answer: The step
-                  hint: Does Venkat doubt the pictures? Or what they show?
+                  hint: Does Sam deny that we know happiness partly by contrast? Or does he doubt how much that explains?
                   explain: >-
-                    Venkat grants that the rover moved. The step needs "if the
-                    rover moved, someone drove it", and a storm makes that
-                    doubtful.
+                    Sam grants the premise, for the sake of argument. The step
+                    needs "contrast explains all the suffering there is", and he
+                    says it explains only a little of it. The debate goes on from
+                    there.
                 - text: >-
                     Riker: "The holodeck is free all evening, and Worf has finished
                     his shift. So we can run the training program tonight."
@@ -246,7 +263,8 @@ parts:
         title: What does the reply do?
         instructions: >-
           In each exchange someone argues, someone objects, and the first
-          speaker answers. Look only at the last line. Does it deny the
+          speaker answers. One exchange is about God; the rest are set in the
+          unit's stories. Look only at the last line. Does it deny the
           objection, grant it and show it falls short, concede and change the
           plan, or do nothing at all?
         questions:
@@ -312,14 +330,20 @@ parts:
                   hint: Does Dax grant that a cargo ship is due?
                   explain: Dax says O'Brien's claim is false, and points to a log anyone can read.
                 - text: >-
-                    Venkat: "Hold the briefing in the big hall: everyone fits."
-                    Mindy: "The hall's projector is broken." Venkat: "True, but
-                    we don't need slides. It's a ten-minute update."
+                    Ruth: "A loving God would make himself plain to anyone who
+                    honestly looked for him. Many people look honestly all their
+                    lives and find nothing. So there is no loving God." Omar: "Love
+                    has to be given freely. God might stay hidden so that people's
+                    love for him is free."
+                    Ruth: "Granted, love has to be free. But knowing someone is
+                    there doesn't force you to love them. Plenty of children know
+                    their parents exist and don't love them."
                   answer: Says it falls short
-                  hint: Venkat grants the broken projector. What would Mindy's objection need for it to count against the hall?
+                  hint: Ruth grants that love has to be free. What else would Omar's objection need, for it to show that God might stay hidden?
                   explain: >-
-                    The objection needs "this briefing needs a projector". Venkat
-                    grants the broken projector and denies that.
+                    Omar's objection needs "if God were plain to see, people could
+                    not freely love him". Ruth grants that love must be free and
+                    denies that. Omar could still answer her.
 
   # ------------------------------------------------------------------
   # 3. Guided map: an objection to a stated premise
@@ -429,58 +453,7 @@ parts:
   # ------------------------------------------------------------------
   # 4. Objections to a stated premise, on your own
   # ------------------------------------------------------------------
-  - title: "Map 1: the storm at the dig"
-    claimMode: marked
-    rewording: none
-    steps:
-      - title: Map the argument and its objection
-        instructions: >-
-          On Mars, Vogel and Commander Lewis are drilling rock samples at a dig
-          site, a two-hour drive from the Hab, the crew's base. A dust storm is
-          on its way. Map Vogel's argument, then add Lewis's objection and aim
-          it at the one box it says is false.
-        passage: |
-          Vogel: {{a0|We've drilled eleven of the twelve samples already.}}
-          {{a1|The dust storm won't reach the dig site for six hours.}}
-          {{a2|The drive back to the Hab takes two.}}
-          And {{a3|the last core sample takes only an hour to drill.}}
-          So {{ac|we have time to finish the dig before we head back.}}
-
-          Lewis: {{ao|The storm isn't six hours out. A new forecast came in ten minutes ago: it's moving twice as fast, and it will be here in two hours at most.}}
-        strongHint: >-
-          Vogel's plan works only if all three of his reasons are true, so they
-          share one arrow. Lewis's objection lands on one of them. One sentence
-          is background.
-        answer:
-          conclusion: ac
-          relations:
-            - { type: support, from: [a1, a2, a3], to: ac }
-            - { type: objection, from: [ao], to: a1 }
-        mistakes:
-          - relation: { type: objection, from: [ao], to: ac }
-            message: >-
-              Does Lewis argue straight against finishing the dig, or does she
-              say that one of Vogel's reasons is false? Which reason does a new
-              forecast bear on?
-          - relation: { type: objection, from: [ao], to: a2 }
-            message: Does Lewis say anything about how long the drive takes?
-          - relation: { type: objection, from: [ao], to: a3 }
-            message: Does Lewis say anything about how long the drilling takes?
-          - relation: { type: support, from: [a1], to: ac }
-            message: >-
-              Cover the other two reasons. Does six hours until the storm, by
-              itself, show there is time to finish? It depends on how long the
-              drilling and the drive take.
-          - relation: { type: support, from: [a1, a2], to: ac }
-            message: Cover the drilling time. Do the storm and the drive, without it, show there is time for the last sample?
-          - relation: { type: support, from: [a1, a3], to: ac }
-            message: Cover the drive. Do the storm and the drilling, without it, show there is time to finish and get back?
-          - relation: { type: support, from: [a2, a3], to: ac }
-            message: Cover the storm. Do the drive and the drilling, by themselves, show there is time before anything?
-          - relation: { type: support, from: [a0], to: ac }
-            message: Do the samples already drilled show there is time for the last one? Or is that background?
-
-  - title: "Map 2: a smuggler on Nevarro"
+  - title: "Map 1: a smuggler on Nevarro"
     claimMode: marked
     rewording: none
     steps:
@@ -528,7 +501,7 @@ parts:
           - relation: { type: support, from: [n2], to: nc }
             message: Cover the card table and his habits. Does being on Nevarro, by itself, put him in the cantina tonight?
 
-  - title: "Map 3: a crack in the hull"
+  - title: "Map 2: a crack in the hull"
     claimMode: tap
     rewording: none
     steps:
@@ -1210,6 +1183,127 @@ parts:
             explain: >-
               Her answer is a reply to a reply, and it denies Paul's claim. The
               marks flip all the way down, and the debate goes on.
+
+  - title: "Replies 3: a brain made of chips"
+    claimMode: marked
+    rewording: none
+    bank:
+      - id: qb1
+        text: If no single swap changes your mind, then all the swaps together don't change it either.
+      - id: qb2
+        text: Anything made of chips has a mind.
+      - id: qb3
+        text: Chips work faster than brain cells.
+      - id: qb4
+        text: Doctors can already make chips this small.
+    steps:
+      - title: Map the argument, the objection and the reply
+        instructions: >-
+          Priya and Leo are arguing about whether a machine could have a mind.
+          Priya imagines doctors swapping a person's brain cells for tiny chips,
+          one at a time. Map her argument and supply, from the claim bank, the
+          premise she leaves unsaid. Then add Leo's objection and Priya's reply,
+          and aim each at the box it says is false.
+        passage: |
+          Priya: {{q1|Each chip takes in and sends out exactly the same signals as the brain cell it replaces.}}
+          So {{q2|swapping one brain cell for a chip makes no difference to your mind.}}
+          Now swap the rest, one at a time, until no brain cells are left.
+          So {{qc|you would still have a mind, with a brain made entirely of chips.}}
+
+          Leo: {{qo|Changes that make no difference one at a time can add up to one that does. Take a grain of sand from a heap and it's still a heap, and the same after the next grain, yet take them all and the heap is gone.}}
+
+          Priya: That isn't so. {{qr|Each grain does make a difference: a little less sand every time. Changes that make no difference at all add up to no difference at all.}}
+        strongHint: >-
+          Priya draws one claim from the signals, then uses it for her
+          conclusion. That last step needs a premise from the bank. Leo grants
+          that one swap makes no difference; which box does his heap of sand
+          say is false? Priya's reply aims at Leo.
+        answer:
+          conclusion: qc
+          relations:
+            - { type: support, from: [q1], to: q2 }
+            - { type: support, from: [q2, qb1], to: qc }
+            - { type: objection, from: [qo], to: qb1 }
+            - { type: rebuttal, from: [qr], to: qo }
+        mistakes:
+          - relation: { type: support, from: [q2], to: qc }
+            message: >-
+              One swap makes no difference. Does that, by itself, show that
+              thousands of swaps make none? What does Priya have to assume?
+              Look in the claim bank.
+          - relation: { type: support, from: [q1], to: qc }
+            message: Priya draws something from the signals before she reaches her conclusion. Look for the first "So".
+          - relation: { type: support, from: [q1, q2], to: qc }
+            message: Priya draws something from the signals before she reaches her conclusion. Look for the first "So".
+          - relation: { type: support, from: [q2, qb2], to: qc }
+            message: >-
+              Would Priya need that much? It claims far more than her argument
+              does, and it is the very thing Leo doubts. Which claim does she
+              need to get from one swap to all of them?
+          - relation: { type: support, from: [q2, qb3], to: qc }
+            message: Suppose that's true. Does it get you from one swap to all of them?
+          - relation: { type: support, from: [q2, qb4], to: qc }
+            message: Priya is imagining a case, not describing today's medicine. Which claim gets her from one swap to all of them?
+          - relation: { type: objection, from: [qo], to: qc }
+            message: >-
+              Does Leo argue straight against the conclusion, or against the
+              move from one swap to all of them? Which box on your map makes
+              that move?
+          - relation: { type: objection, from: [qo], to: q2 }
+            message: Does Leo deny that one swap makes no difference? His heap is still a heap after one grain.
+          - relation: { type: objection, from: [qo], to: q1 }
+            message: Does Leo say anything about signals?
+          - relation: { type: support, from: [qr], to: qb1 }
+            message: >-
+              Priya's reply does defend the premise from the bank, but it does so
+              by answering Leo. Which claim does she say "isn't so"? Aim the
+              reply there.
+          - relation: { type: objection, from: [qr], to: qb1 }
+            message: Does Priya argue against her own premise? Whose claim does she say "isn't so"?
+
+      - task: quiz
+        title: Same signals, same mind?
+        instructions: Two questions about the map you have just built.
+        questions:
+          - prompt: Which of the following are true about your map?
+            select: all
+            options:
+              - text: Leo's objection is marked challenged.
+                correct: true
+              - text: The premise from the bank is marked answered.
+                correct: true
+              - text: Priya's reply denies Leo's objection, rather than granting it and saying it falls short.
+                correct: true
+              - text: The map shows that a brain made of chips would have a mind.
+                why: Does a map show that a conclusion is true, or only how the reasons and objections stand so far? Could Leo answer back?
+              - text: Leo's objection lands on Priya's conclusion.
+                why: Does Leo deny the conclusion outright, or the move from one swap to all of them?
+            hint: Follow the arrows down from Priya's reply. Then ask whether she grants Leo's claim or says it is false.
+            explain: >-
+              Priya says Leo's claim is false, so his objection is challenged and
+              the premise it aimed at is answered. That is where the exchange
+              stands now, not who is right.
+          - prompt: >-
+              Leo answers: "The chip sends out the same signals, granted. But
+              the same signals going out doesn't show the same feeling inside.
+              A swap could dim what you feel without changing a single signal."
+              Where does this new objection land?
+            options:
+              - text: On the step from "the same signals" to "no difference to your mind".
+                correct: true
+              - text: On Priya's premise that each chip sends out the same signals.
+                why: Does Leo deny that the signals are the same? He says "granted".
+              - text: On Priya's reply about the grains of sand.
+                why: Does Leo say anything about sand this time?
+              - text: "Nowhere: it is a counterfeit."
+                why: Does Leo give a reason that bears on one of Priya's boxes?
+            hint: Leo grants one of Priya's claims. Which claim does she draw from it?
+            explain: >-
+              Leo grants the premise and says it doesn't show what Priya draws
+              from it. To map it you would supply a premise like "if the signals
+              are the same, the mind is the same", and aim his objection there.
+              Many people find that premise the heart of the question, and the
+              debate stays open.
 
   # ------------------------------------------------------------------
   # 8. On your own

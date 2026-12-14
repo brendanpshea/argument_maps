@@ -3257,32 +3257,6 @@ entries:
       Activity 3, warm-up "Where does the objection land?": nowhere. A bare denial.
     use: activity
     difficulty: 1
-  - id: u03-act-rover-moved
-    pattern: objection to step
-    field: fiction
-    domain: space
-    era: current
-    author: course
-    work: 'Scene written for the course, set in The Martian'
-    year: 2026
-    checked: written
-    topic: world-space-crews
-    stance: for
-    contested: false
-    quality: good
-    passage: >-
-      MINDY: The satellite pictures show the rover has moved since yesterday, so Watney is alive. VENKAT: A
-      dust storm can roll a rover. Moving doesn't mean anyone drove it.
-    standard_form:
-    - 'P: The satellite pictures show the rover has moved since yesterday.'
-    - 'U (unstated): If the rover has moved, someone drove it.'
-    - 'C: Watney is alive.'
-    - 'O: A dust storm can roll a rover.'
-    map: 'P + U -> C; O -x U'
-    why: >-
-      Activity 3, warm-up "Where does the objection land?": the step.
-    use: activity
-    difficulty: 2
   - id: u03-act-holodeck
     pattern: objection to premise
     field: fiction
@@ -3494,33 +3468,6 @@ entries:
       Activity 3, warm-up "What does the reply do?": denies the objection.
     use: activity
     difficulty: 1
-  - id: u03-act-briefing
-    pattern: full exchange
-    field: fiction
-    domain: space
-    era: current
-    author: course
-    work: 'Scene written for the course, set in The Martian'
-    year: 2026
-    checked: written
-    topic: world-space-crews
-    stance: for
-    contested: false
-    quality: good
-    passage: >-
-      VENKAT: Hold the briefing in the big hall: everyone fits. MINDY: The hall's projector is broken. VENKAT:
-      True, but we don't need slides. It's a ten-minute update.
-    standard_form:
-    - 'P: Everyone fits in the big hall.'
-    - 'C: We should hold the briefing there.'
-    - 'O: The hall''s projector is broken.'
-    - 'OU (unstated): This briefing needs a projector.'
-    - 'R: It is a ten-minute update with no slides.'
-    map: 'P -> C; O + OU -x C; R -x OU'
-    why: >-
-      Activity 3, warm-up "What does the reply do?": says the objection falls short.
-    use: activity
-    difficulty: 2
   - id: u03-act-fuel-pump
     pattern: objection to premise
     field: fiction
@@ -3548,35 +3495,6 @@ entries:
       Activity 3, guided (coached) first map: one objection to a stated premise on a shared arrow.
     use: activity
     difficulty: 1
-  - id: u03-act-dig-storm
-    pattern: objection to premise
-    field: fiction
-    domain: space
-    era: current
-    author: course
-    work: 'Scene written for the course, set in The Martian'
-    year: 2026
-    checked: written
-    topic: world-space-crews
-    stance: for
-    contested: false
-    quality: good
-    passage: >-
-      VOGEL: We've drilled eleven of the twelve samples already. The dust storm won't reach the dig site for
-      six hours. The drive back to the Hab takes two. And the last core sample takes only an hour to drill. So
-      we have time to finish the dig before we head back. LEWIS: The storm isn't six hours out. A new forecast
-      came in ten minutes ago: it's moving twice as fast, and it will be here in two hours at most.
-    standard_form:
-    - 'P1: The storm will not reach the dig site for six hours.'
-    - 'P2: The drive back takes two hours.'
-    - 'P3: The last sample takes an hour to drill.'
-    - 'C: There is time to finish the dig before heading back.'
-    - 'O: A new forecast puts the storm two hours away at most.'
-    map: 'P1 + P2 + P3 -> C; O -x P1'
-    why: >-
-      Activity 3, Map 1: three premises on one arrow; the student picks the box the objection denies.
-    use: activity
-    difficulty: 2
   - id: u03-act-nevarro
     pattern: objection to premise
     field: fiction
@@ -3877,5 +3795,102 @@ entries:
     why: >-
       Activity 3, "On your own": a whole exchange with both targets, a reply, and two counterfeits as the last
       word. Stalled: O2 stands and the latest moves add nothing.
+    use: activity
+    difficulty: 3
+  - id: u03-act-suffering-contrast
+    pattern: objection to step
+    field: philosophy
+    domain: religion
+    era: current
+    author: course
+    work: 'Exchange written for the course, with invented speakers who quote nobody'
+    year: 2026
+    checked: written
+    topic: suffering-contrast
+    stance: for
+    contested: true
+    quality: good
+    passage: >-
+      NADIA: If nobody ever suffered, nobody would know what happiness is. So the suffering in the world is no
+      reason to doubt that a good God exists. SAM: Knowing happiness by contrast would take a little suffering,
+      a scraped knee now and then. It doesn't explain famines, or children dying slowly of disease.
+    standard_form:
+    - 'P: If nobody ever suffered, nobody would know what happiness is.'
+    - 'U (unstated): Knowing happiness by contrast explains all the suffering there is.'
+    - 'C: The suffering in the world is no reason to doubt that a good God exists.'
+    - 'O: Contrast would need only a little suffering, not famines or children dying slowly of disease.'
+    map: 'P + U -> C; O -x U'
+    why: >-
+      Activity 3, warm-up "Where does the objection land?": the step. A new version of the contrast reply to
+      the problem of evil, answered by the objection that it explains some suffering but not this much. No
+      winner is declared.
+    use: activity
+    difficulty: 2
+  - id: u03-act-divine-hiddenness
+    pattern: full exchange
+    field: philosophy
+    domain: religion
+    era: current
+    author: course
+    work: 'Exchange written for the course, with invented speakers who quote nobody'
+    year: 2026
+    checked: written
+    topic: divine-hiddenness
+    stance: against
+    contested: true
+    quality: good
+    passage: >-
+      RUTH: A loving God would make himself plain to anyone who honestly looked for him. Many people look
+      honestly all their lives and find nothing. So there is no loving God. OMAR: Love has to be given freely.
+      God might stay hidden so that people's love for him is free. RUTH: Granted, love has to be free. But
+      knowing someone is there doesn't force you to love them. Plenty of children know their parents exist
+      and don't love them.
+    standard_form:
+    - 'P1: A loving God would make himself plain to anyone who honestly looked for him.'
+    - 'P2: Many people look honestly all their lives and find nothing.'
+    - 'C: There is no loving God.'
+    - 'O: Love has to be given freely.'
+    - 'OU (unstated): If God were plain to see, people could not freely love him.'
+    - 'R: Knowing someone is there does not force you to love them.'
+    map: 'P1 + P2 -> C; O + OU -x P1; R -x OU'
+    why: >-
+      Activity 3, warm-up "What does the reply do?": says the objection falls short. A new two-person version
+      of the argument from divine hiddenness, with a free-love objection and a reply; the objector could still
+      answer.
+    use: activity
+    difficulty: 3
+  - id: u03-act-brain-chips
+    pattern: full exchange
+    field: philosophy
+    domain: AI
+    era: current
+    author: course
+    work: 'Exchange written for the course, with invented speakers who quote nobody'
+    year: 2026
+    checked: written
+    topic: gradual-replacement
+    stance: for
+    contested: true
+    quality: good
+    passage: >-
+      PRIYA: Each chip takes in and sends out exactly the same signals as the brain cell it replaces. So
+      swapping one brain cell for a chip makes no difference to your mind. Now swap the rest, one at a time,
+      until no brain cells are left. So you would still have a mind, with a brain made entirely of chips.
+      LEO: Changes that make no difference one at a time can add up to one that does. Take a grain of sand
+      from a heap and it's still a heap, and the same after the next grain, yet take them all and the heap is
+      gone. PRIYA: That isn't so. Each grain does make a difference: a little less sand every time. Changes
+      that make no difference at all add up to no difference at all.
+    standard_form:
+    - 'P1: Each chip takes in and sends out exactly the same signals as the brain cell it replaces.'
+    - 'P2: Swapping one brain cell for a chip makes no difference to your mind.'
+    - 'U (unstated): If no single swap changes your mind, then all the swaps together don''t change it either.'
+    - 'C: You would still have a mind, with a brain made entirely of chips.'
+    - 'O: Changes that make no difference one at a time can add up to one that does (a heap of sand).'
+    - 'R: Each grain does make a difference; changes that make no difference at all add up to none.'
+    map: 'P1 -> P2; P2 + U -> C; O -x U; R -x O'
+    why: >-
+      Activity 3, Replies 3: a gradual-replacement argument about machine minds, with a supplied premise from
+      the bank, a heap-of-sand objection to it, and a reply that denies the objection. The quiz adds a new
+      objection to the step from same signals to same mind; the debate stays open.
     use: activity
     difficulty: 3
