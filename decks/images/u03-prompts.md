@@ -1,7 +1,7 @@
 # Unit 3 image sheet
 
 Two sheets of small illustrations, one per lecture: a 3×3 sheet of nine for lecture 3A
-(sheet 1, below) and a sheet for lecture 3B (sheet 2, still to be written). Both are drawn
+(sheet 1, below) and a sheet for lecture 3B (sheet 2). Both are drawn
 on solid magenta so the background can be keyed out and each picture dropped on a white
 slide. The decks show a dashed placeholder box wherever one of these pictures will go.
 

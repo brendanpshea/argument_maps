@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { course, deckLinks, deckTitle, isBuilt, type Unit } from '../course/course';
+import { course, deckLinks, deckTitle, isBuilt, isStarted, type Unit } from '../course/course';
 import type { Lesson } from '../model/types';
 import type { ProgressStore } from '../storage/progress';
 import { LessonList, progressText } from './LessonList';
@@ -174,7 +174,7 @@ export function CourseHome({ findLesson, store, notFound }: PageProps) {
           </div>
           <ol className="cs-units">
             {course.units.map((unit) =>
-              isBuilt(unit) ? <BuiltUnit key={unit.number} unit={unit} findLesson={findLesson} store={store} /> : <ComingUnit key={unit.number} unit={unit} />,
+              isStarted(unit) ? <BuiltUnit key={unit.number} unit={unit} findLesson={findLesson} store={store} /> : <ComingUnit key={unit.number} unit={unit} />,
             )}
           </ol>
         </section>

@@ -19,4 +19,4 @@ export const deckLinks = (id: string) => ({
 const courseActivities = new Set(course.units.flatMap((u) => (u.activity ? [u.activity] : [])));
 export const isCourseActivity = (lessonId: string) => courseActivities.has(lessonId);
 
-export { isBuilt, type Course, type Unit, type Lecture } from './schema';
+export { isBuilt, isStarted, type Course, type Unit, type Lecture } from './schema';

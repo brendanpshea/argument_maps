@@ -45,6 +45,9 @@ export type Lecture = z.infer<typeof lectureSchema>;
 /** A unit counts as built once it has its activity and a deck for every lecture. */
 export const isBuilt = (unit: Unit) => !!unit.activity && unit.lectures.every((l) => l.deck);
 
+/** A unit is shown in full, with "Coming" on its missing parts, once any part of it exists. */
+export const isStarted = (unit: Unit) => !!unit.activity || unit.lectures.some((l) => l.deck);
+
 /**
  * Parses a manifest and checks it against what exists: every deck and lesson it names must be
  * there, unit numbers must run 1, 2, 3… in order, and nothing may be listed twice.

@@ -93,6 +93,11 @@ Rules:
 - **A mix of voices.** No lecture's named sources should all be long-dead white men. At the outline
   stage, list the named voices (authors, speakers, characters) and check the mix of women and men,
   backgrounds and eras. Top up the pool where it is thin.
+- **A mix of portraits.** The same goes for the pictures. A cartoon head of a long-dead white man
+  is fine now and then, but they must not be the only portraits. When a picture sheet is planned,
+  count the portraits across the unit: at least half should be women or people who are not white
+  (Sojourner Truth, Ada Lovelace, Julian of Norwich, Elisabeth of Bohemia and the like), and where
+  a man's portrait adds little, draw an object or a scene instead. Only the long dead are drawn.
 - **Variety across lectures.** A story thread (Socrates, Semmelweis, "Silver Blaze", the ice water)
   belongs to one lecture and takes no more than about a third of its slides. A current-issue topic
   appears in one unit only. One detective per unit: public-domain detectives may be quoted (Loveday

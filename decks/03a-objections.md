@@ -274,7 +274,7 @@ Note: Three clicks: the marks, the argument, the objection. Written for the cour
 
 <!-- outcome: 2 model -->
 
-IMAGE: A taped cardboard moving box with a house key on top | u03 picture sheet 1, cell 5 (decks/images/u03-prompts.md)
+<img class="sticker" src="deck-images/u03/moving-box.png" alt="A taped cardboard moving box with a house key on top">
 
 ```passage
 **Paquette:** [p1: The Denver job pays $8,000 a year more than yours], and [p2: rent there is about the same as here]. {So} [c: you should take it].
@@ -307,7 +307,7 @@ Note: Four clicks: the marks, the stated boxes, the dashed box and arrow, the ob
 
 <!-- outcome: 2 model -->
 
-IMAGE: Cartoon of Ada Lovelace as a young woman, dark hair gathered over her ears, in a dark dress with a lace collar | u03 picture sheet 1, cell 1 (decks/images/u03-prompts.md)
+<img class="sticker" src="deck-images/u03/lovelace.png" alt="Cartoon of Ada Lovelace as a young woman, dark hair gathered over her ears, in a dark dress with a lace collar">
 
 > The Analytical Engine has no pretensions whatever to *originate* any thing. It can do whatever *we know how to order it* to perform.
 
@@ -358,7 +358,7 @@ Note: Three clicks: the marks, the argument, the objection. The passage and boxe
 
 <!-- outcome: 2 model -->
 
-IMAGE: Cartoon of Alan Turing in his late thirties, dark hair parted, in a tweed jacket and tie | u03 picture sheet 1, cell 2 (decks/images/u03-prompts.md)
+<img class="sticker" src="deck-images/u03/turing.png" alt="Cartoon of Alan Turing in his late thirties, dark hair parted, in a tweed jacket and tie">
 
 ```argmap
 C*: A machine cannot think                                @2
@@ -436,7 +436,7 @@ Note: Four clicks. Board: "GRANT IT ALL. COULD IT STILL BE FALSE? → DASHED BOX
 
 <!-- outcome: 3 model -->
 
-IMAGE: A small car beside a row of orange traffic cones | u03 picture sheet 1, cell 6 (decks/images/u03-prompts.md)
+<img class="sticker" src="deck-images/u03/traffic-cones.png" alt="A small car beside a row of orange traffic cones">
 
 ```passage
 **Annabella:** [p: Martin got the highest score of all four of us on the written driving test]. {So} [c: he'll be the safest driver on our road trip].
@@ -519,7 +519,7 @@ Note: Four clicks: the marks, the stated boxes, the dashed box and arrow, the ob
 
 <!-- outcome: 3 model -->
 
-IMAGE: A Victorian calculating machine of stacked brass gear wheels with a crank handle | u03 picture sheet 1, cell 3 (decks/images/u03-prompts.md)
+<img class="sticker" src="deck-images/u03/analytical-engine.png" alt="A Victorian calculating machine of stacked brass gear wheels with a crank handle">
 
 ```argmap
 C*: A machine can never take us by surprise                      @1
@@ -572,7 +572,7 @@ Note: Five minutes. The Voyager exchange is written for the course; Voyager is d
 
 <!-- outcome: 4 teach -->
 
-IMAGE: A gold coin with a bite taken out of its edge, showing dull gray metal inside | u03 picture sheet 1, cell 4 (decks/images/u03-prompts.md)
+<img class="sticker" src="deck-images/u03/bitten-coin.png" alt="A gold coin with a bite taken out of its edge, showing dull gray metal inside">
 
 > A **counterfeit objection** looks like an objection but has no target on the map.
 
@@ -599,7 +599,7 @@ Note: Board: the three rows. Unit 7B treats attacks on the person in full; here 
 
 <!-- outcome: 4 model -->
 
-IMAGE: Raised vegetable beds on an empty city lot, with a watering can and seedlings | u03 picture sheet 1, cell 7 (decks/images/u03-prompts.md)
+<img class="sticker" src="deck-images/u03/garden-plot.png" alt="Raised vegetable beds on an empty city lot, with a watering can and seedlings">
 
 ```passage
 **Cunégonde, at a town meeting:** [p1: Thirty families are on the town's waiting list for garden plots], and [p2: the lot on Pine Street has stood empty for six years]. {So} [c: the town should turn it into a community garden].
@@ -624,7 +624,7 @@ Note: Two clicks. Written for the course. The ASIDE tags on the passage do the w
 
 <!-- outcome: 4 model -->
 
-IMAGE: An ostrich with its head buried in sand | u03 picture sheet 1, cell 8 (decks/images/u03-prompts.md)
+<img class="sticker" src="deck-images/u03/ostrich.png" alt="An ostrich with its head buried in sand">
 
 > "The consequences of machines thinking would be too dreadful. Let us hope and believe that they cannot do so."
 
@@ -715,7 +715,7 @@ Note: Two clicks. Teachers may also draw it with P as "Lord Astor denies it" and
 
 <!-- outcome: 4 model -->
 
-IMAGE: A car brake disc and brake pad with a wrench beside them | u03 picture sheet 1, cell 9 (decks/images/u03-prompts.md)
+<img class="sticker" src="deck-images/u03/brake-disc.png" alt="A car brake disc and brake pad with a wrench beside them">
 
 ```passage
 **The mechanic:** [p1: Your front brake pads are down to two millimeters. I measured them myself]. [p2: Below three millimeters, pads stop poorly in the rain]. {So} [c: you should replace them before your trip].

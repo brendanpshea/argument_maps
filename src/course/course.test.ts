@@ -1,7 +1,7 @@
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { deckTitle, loadCourse } from '../../scripts/courseManifestPlugin';
-import { checkCourse, isBuilt } from './schema';
+import { checkCourse, isBuilt, isStarted } from './schema';
 
 const root = join(import.meta.dirname, '..', '..');
 
@@ -20,6 +20,15 @@ describe('course/course.yaml', () => {
 
   it('finds every deck title', () => {
     expect(deckTitles['01a-what-is-an-argument']).toBe('1A · What Is an Argument?');
+  });
+});
+
+describe('isStarted', () => {
+  it('is true once a unit has one deck, before it is built', () => {
+    const unit = { number: 3, title: 'U', summary: 'S', lectures: [{ title: 'A', deck: 'd' }, { title: 'B' }] };
+    expect(isStarted(unit)).toBe(true);
+    expect(isBuilt(unit)).toBe(false);
+    expect(isStarted({ ...unit, lectures: [{ title: 'A' }] })).toBe(false);
   });
 });
 
