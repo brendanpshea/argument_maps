@@ -12,7 +12,7 @@ Note: 75 minutes. Opening 6 · Gaps 10 · Supplying the premise 14 · Putting it
 
 <!-- outcome: none -->
 
-IMAGE: Ruins of a stone church with a fallen roof and smoke rising behind it | u02 picture sheet 2, cell 1 (decks/images/u02-prompts.md)
+<img class="sticker" src="deck-images/u02/lisbon-ruins.png" alt="The ruined stone front of a church, its roof fallen in, with smoke rising behind it">
 
 On a holy day, with the churches full, an earthquake, a tsunami and fires destroyed Lisbon. Across Europe, people drew this argument:
 
@@ -128,7 +128,7 @@ Note: Both signs come back in every worked example in this block. The names in t
 
 <!-- outcome: 1 model -->
 
-IMAGE: A mixing bowl holding a flat, unrisen ball of pizza dough, with a kitchen timer beside it | u02 picture sheet 2, cell 5 (decks/images/u02-prompts.md)
+<img class="sticker" src="deck-images/u02/pizza-dough.png" alt="A mixing bowl holding a flat, unrisen lump of pizza dough, with a kitchen timer beside it">
 
 ```passage
 [p: The pizza dough hasn't risen after three hours]. {So} [c: the yeast was dead].
@@ -692,7 +692,7 @@ Note: Five clicks: the marks, the stated boxes, the dashed box, the arrow, the c
 
 <!-- outcome: 4 practice -->
 
-IMAGE: A closed laptop computer with a small storm cloud and a lightning bolt hovering just above it | u02 picture sheet 2, cell 9 (decks/images/u02-prompts.md)
+<img class="sticker" src="deck-images/u02/laptop-storm.png" alt="A closed laptop computer with a small storm cloud and a lightning bolt just above it">
 
 Q: "This wild mushroom looks just like the ones we buy at the store, so it's safe to eat." Supply the unstated premise. Is it true? Who would doubt it?
 
@@ -735,7 +735,7 @@ Note: Leave this table up while doing the next two examples.
 
 <!-- outcome: 5 model -->
 
-IMAGE: A pharmacy counter with a row of plain medicine bottles and a mortar and pestle | u02 picture sheet 2, cell 6 (decks/images/u02-prompts.md)
+<img class="sticker" src="deck-images/u02/pharmacy.png" alt="A pharmacy counter with a row of medicine bottles and a mortar and pestle">
 
 ```passage
 [c@1: Pharmacists should be allowed to prescribe medicine for simple infections.] [p1@2: The family doctors in our town are booked up for weeks], {so} [ic@2: a child with an ear infection can wait days in pain]. [p3@3: A pharmacist will see you the same day, without an appointment]. {So} [ic@3: letting pharmacists prescribe would get sick children treated days sooner]. {Besides}, [p5@4: pharmacists train for years in how medicines work].
@@ -809,7 +809,7 @@ Note: Ten minutes, or set as the reading. Written for the course; nobody is quot
 
 <!-- outcome: 1, 2, 3, 4, 5 practice -->
 
-IMAGE: Cartoon head and shoulders of Voltaire, the eighteenth-century French writer | u02 picture sheet 2, cell 3 (decks/images/u02-prompts.md)
+<img class="sticker" src="deck-images/u02/voltaire.png" alt="Cartoon of Voltaire in old age, in a long curled wig and a dark coat">
 
 ```passage marks=off
 **A preacher, 1756:** Lisbon was full of sin. So the earthquake was God's punishment on the city.

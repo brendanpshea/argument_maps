@@ -204,7 +204,7 @@ Row 3, left to right:
 Cut it with
 
 ```
-python3 scripts/slice-sheet.py decks/images/u02-sheet-2.png public/deck-images/u02 3 3 \
+python3 scripts/slice-sheet.py decks/images/u02-sheet-2.jpg public/deck-images/u02 3 3 \
     lisbon-ruins whirlwind voltaire twain pizza-dough pharmacy blood-pressure julian laptop-storm
 ```
 
@@ -212,4 +212,4 @@ then replace each `IMAGE:` line in `decks/02b-unstated-premises.md` with
 `<img class="sticker" src="deck-images/u02/NAME.png" alt="…">` and a credit if
 one is needed. To redo a single picture, use the "One picture at a time" prompt
 above with that picture's sentence from this list. Save the sheet as
-`decks/images/u02-sheet-2.png` before cutting.
+`decks/images/u02-sheet-2.jpg` before cutting.
