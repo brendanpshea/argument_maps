@@ -95,6 +95,19 @@ topics:
   - { id: community-garden, unit: 3, home: 03a, match: [community garden, garden plots?, empty lot] }
   - { id: brake-pads,      unit: 3, home: 03a, match: [brake pads?] }
   - { id: food-truck-stadium, unit: 3, home: 03a, match: [food truck, dumplings?] }
+  # lecture 3B: replies, and when a debate is settled
+  - { id: measure-of-a-man, unit: 3, home: 03b, match: [Measure of a Man, Louvois, Maddox, android] }
+  - { id: wollstonecraft,  unit: 3, home: 03b, match: [Wollstonecraft, Rights of Woman] }
+  - { id: smoking-lung-cancer, unit: 3, home: 03b, also: [9], match: [lung cancer, Cornfield, 'R\. A\. Fisher', Ronald Fisher] }
+  - { id: searle-chinese-room, unit: 3, home: 03b, match: [Searle, Chinese room, systems reply, intuition pump] }
+  - { id: anscombe-lewis,  unit: 3, home: 03b, match: [Anscombe, 'C\. S\. Lewis', Socratic Club] }
+  - { id: putnam-pain,     unit: 3, home: 03b, match: [Putnam, octopus, J\. J\. C\. Smart] }
+  # everyday examples in 3B
+  - { id: soccer-field-booking, unit: 3, home: 03b, match: [Riverside Field] }
+  - { id: farmers-market-holiday, unit: 3, home: 03b, match: ["farmers'? market"] }
+  - { id: almond-flour-cake, unit: 3, home: 03b, match: [almond flour, chocolate cake] }
+  - { id: house-painting-job, unit: 3, home: 03b, match: [painting job, Johnsons] }
+  - { id: space-heater-bill, unit: 3, home: 03b, match: [space heater, power bill] }
   # --- fictional worlds for practice sets (see course/worlds.yaml); each is a family of works
   - { id: world-space-crews, unit: 3,  match: [Star Trek, Starfleet, Spock, Star Wars, Jedi, The Martian, Arrakis] }
   - { id: world-classic-fantasy, unit: 4, match: [Wonderland, Mad Hatter, Cheshire, Looking-Glass, Land of Oz, Emerald City, Neverland] }

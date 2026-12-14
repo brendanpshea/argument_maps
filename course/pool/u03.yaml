@@ -1948,7 +1948,9 @@ entries:
     - 'C: We can outrun the warship.'
     - 'O: The log shows only half the damaged parts were replaced.'
     map: P -> C; O -x P
-    why: Lecture 3A, "Try it: what is it aiming at?" (premise), after both kinds have been modeled. Uhura says the premise is false.
+    why: >-
+      Lecture 3A, "Try it: what is it aiming at?" (premise), after both kinds have been modeled. Uhura says the
+      premise is false.
     use: practice
     difficulty: 1
   - id: u03-cw-dune-jamis
@@ -1973,7 +1975,7 @@ entries:
     - 'C: Paul is fit to lead.'
     - 'O: Winning a fight shows he can fight, not that he can lead.'
     map: P + U -> C; O -x U
-    why: Lecture 3A, "Try it: what is it aiming at?" (step). Chani grants the fight and denies the premise Stilgar needs, that winning such a fight shows fitness to lead.
+    why: "Lecture 3A, \"Try it: what is it aiming at?\" (step). Chani grants the fight and denies the premise Stilgar needs, that winning such a fight shows fitness to lead."
     use: practice
     difficulty: 1
   - id: u03-cw-wars-unkar
@@ -2403,3 +2405,698 @@ entries:
       "horrendous evils" is ours. She was a Christian philosopher answering a theodicy, not an atheist.
     use: practice
     difficulty: 2
+  # ---------------- COURSE-WRITTEN FOR LECTURE 3B ----------------
+  - id: u03-cw-riverside-field
+    pattern: full exchange
+    field: popular
+    domain: sport
+    era: current
+    author: course
+    work: 'Dialogue written for the course'
+    year: 2026
+    checked: written
+    topic: soccer-field-booking
+    stance: for
+    contested: false
+    quality: good
+    passage: >-
+      PHILLIPA: Riverside Field is free for us on Saturday, it has lights for an evening practice, and it's a short
+      walk from the school. So our team
+      should practice there. AUSTIN: A tournament has Riverside booked all day Saturday. PHILLIPA: It moved to Sunday.
+      The parks office posted it this morning.
+    standard_form:
+    - 'P1: Riverside Field is free for us on Saturday.'
+    - 'P2: It has lights for an evening practice.'
+    - 'P3: It''s a short walk from the school.'
+    - 'C: Our team should practice there on Saturday.'
+    - 'O: A tournament has Riverside booked all day Saturday.'
+    - 'R: It moved to Sunday, as the parks office posted.'
+    map: 'P1 + P2 + P3 -> C; O -x P1; R -x O'
+    why: >-
+      Lecture 3B, "Worked example: deny it". The reply denies the objection's claim with a checkable reason; P1 ends
+      answered.
+    use: worked example
+    difficulty: 1
+  - id: u03-cw-farmers-market
+    pattern: full exchange
+    field: popular
+    domain: consumer choices
+    era: current
+    author: course
+    work: 'Dialogue written for the course'
+    year: 2026
+    checked: written
+    topic: farmers-market-holiday
+    stance: for
+    contested: false
+    quality: mixed
+    passage: >-
+      RONALD: The farmers' market opens at eight every Saturday, and we'll get there at nine. So it will be open when
+      we arrive. ELIZA: This Saturday is the Fourth of July. RONALD: True, but the market opens on every holiday
+      except Christmas. The sign at the gate says so. ELIZA: That sign is from last year. The new managers close on
+      every holiday.
+    standard_form:
+    - 'P1: The farmers'' market opens at eight every Saturday.'
+    - 'P2: We''ll get there at nine.'
+    - 'C: It will be open when we arrive.'
+    - 'O: This Saturday is the Fourth of July.'
+    - 'OU (unstated): The market doesn''t open on holidays.'
+    - 'R: It opens every holiday but Christmas, says the sign.'
+    - 'E: The sign is out of date: the new managers close on every holiday.'
+    map: 'P1 + P2 -> C; O + OU -x P1; R -x OU; E -x R'
+    why: >-
+      Lecture 3B, "Worked example: it falls short, step by step", "Building a map: it falls short" and "Worked
+      example: replying to a reply". Ronald's reply grants the objection and denies the premise it needs;
+      Eliza's reply to the reply flips the marks back, so P1 ends challenged.
+    use: worked example
+    difficulty: 2
+  - id: u03-cw-almond-cake
+    pattern: objection to step
+    field: popular
+    domain: agriculture and food
+    era: current
+    author: course
+    work: 'Dialogue written for the course'
+    year: 2026
+    checked: written
+    topic: almond-flour-cake
+    stance: for
+    contested: false
+    quality: good
+    passage: >-
+      MELINDA: I've made my chocolate cake three times, and it always turns out. So I'll bake it for Saturday's party.
+      RICHARD: Half the guests can't eat wheat. MELINDA: Good point. I'll make it with almond flour instead, and try
+      it out on Thursday.
+    standard_form:
+    - 'P: Her chocolate cake always turns out.'
+    - 'U (unstated): A cake that turns out well suits the guests.'
+    - 'C: She should bake it for the party.'
+    - 'O: Half the guests can''t eat wheat.'
+    - 'Repaired: P + P2 (almond flour has no wheat) + P3 (she will test it on Thursday) -> C2 (bake an almond-flour version).'
+    map: 'P + U -> C; O -x U. Repair: P + P2 + P3 -> C2'
+    why: >-
+      Lecture 3B, "Worked example: concede and repair" and "Building maps: before and after the repair". The repair
+      changes a premise and is drawn as a new argument, not as a reply.
+    use: worked example
+    difficulty: 1
+  - id: u03-cw-painting-job
+    pattern: counterfeit
+    field: popular
+    domain: work and business
+    era: current
+    author: course
+    work: 'Dialogue written for the course'
+    year: 2026
+    checked: written
+    topic: house-painting-job
+    stance: for
+    contested: false
+    quality: flawed
+    passage: >-
+      FANNY: The Johnsons' painting job pays $3,000 for two weeks' work, and they pay promptly. So we should take it.
+      JEROME: They paid their last painter three months late. FANNY: Jerome, you're always so negative.
+    standard_form:
+    - 'P1: It pays $3,000 for two weeks'' work.'
+    - 'P2: The Johnsons pay promptly.'
+    - 'C: We should take the job.'
+    - 'O: They paid their last painter three months late.'
+    - 'X: Jerome is always so negative.'
+    map: 'P1 + P2 -> C; O -x P2; X attaches to nothing'
+    why: >-
+      Lecture 3B, "Worked example: the last word". The last word is an attack on the speaker that lands nowhere, so P2
+      stays challenged.
+    use: worked example
+    difficulty: 1
+  - id: u03-cw-space-heater
+    pattern: full exchange
+    field: popular
+    domain: housing
+    era: current
+    author: course
+    work: 'Dialogue written for the course'
+    year: 2026
+    checked: written
+    topic: space-heater-bill
+    stance: for
+    contested: true
+    quality: mixed
+    passage: >-
+      AUSTIN: The power bill doubled this winter, and Fanny runs the space heater all night. So she should pay the
+      extra. FANNY: I turn it off at midnight. AUSTIN: No, you don't. FANNY: Yes, I do.
+    standard_form:
+    - 'P1: The power bill doubled this winter.'
+    - 'P2: Fanny runs the space heater all night.'
+    - 'C: She should pay the extra.'
+    - 'O: She turns it off at midnight.'
+    - 'X: "No, you don''t." / "Yes, I do." (bare denials)'
+    map: 'P1 + P2 -> C; O -x P2; the last two moves attach to nothing'
+    why: >-
+      Lecture 3B, "Worked example: going in circles". A stalled debate: P2 stays challenged and the bare denials add
+      no reason.
+    use: worked example
+    difficulty: 1
+  - id: u03-cw-lisbon-reply
+    pattern: full exchange
+    field: philosophy
+    domain: religion and ethics
+    era: current
+    author: course
+    work: 'The free-will reply to the Lisbon argument and the natural-evil answer, in our words'
+    year: 2026
+    checked: written
+    topic: problem-of-evil
+    stance: neutral
+    contested: true
+    quality: good
+    passage: >-
+      Thousands of innocent people died in Lisbon, so no good and all-powerful God is watching over the world. REPLY:
+      Suffering is the price of a world with free creatures in it. ANSWER: No free creature caused the earthquake.
+    standard_form:
+    - 'P: Thousands of innocent people died in Lisbon.'
+    - 'U (unstated): A good and all-powerful God would not let thousands of innocent people die like this.'
+    - 'C: No good and all-powerful God is watching over the world.'
+    - 'O: Suffering is the price of a world with free creatures in it.'
+    - 'OU (unstated): The deaths at Lisbon were part of that price.'
+    - 'R: No free creature caused the earthquake.'
+    map: 'P + U -> C; O + OU -x U; R -x OU'
+    why: >-
+      Lecture 3B, "Lisbon: what the free-will reply needs" and "Lisbon: a reply to the reply". Continues the 2B/3A
+      Lisbon map; the slide notes further replies (Augustine's followers, fixed laws of nature, Adams) and calls the
+      debate open.
+    use: lecture example
+    difficulty: 3
+  - id: u03-cw-data-hearing
+    pattern: full exchange
+    field: fiction
+    domain: technology and ethics
+    era: current
+    author: course
+    work: 'Star Trek: The Next Generation, "The Measure of a Man" (1989), described in our words'
+    year: 2026
+    checked: written
+    topic: measure-of-a-man
+    stance: neutral
+    contested: true
+    quality: good
+    passage: >-
+      THE SCIENTIST'S SIDE: Data is a machine, designed and built by a man. Whatever people make is property, not a
+      person. So Data is property, and he can be taken apart for study. PICARD'S SIDE: Parents make their children,
+      and children are not property. REPAIRED: Whatever people make is property unless it is a person, and Data is not
+      a person: he lacks intelligence, self-awareness or consciousness. OBJECTIONS: He is intelligent and self-aware.
+      No one can test him, or anyone, for consciousness.
+    standard_form:
+    - 'P1: Data is a machine, built by a man.'
+    - 'P2: Whatever people make is property, not a person.'
+    - 'C: Data is property, and he can be taken apart for study.'
+    - 'O1: Parents make their children, and children are not property.'
+    - 'Repair: P2'' whatever people make is property, unless it is a person; P3 Data is not a person.'
+    - 'O2: He is intelligent and self-aware (-x P3).'
+    - 'O3: No one can test him, or anyone, for consciousness (-x P3).'
+    map: 'P1 + P2 -> C; O1 -x P2. Repaired: P1 + P2'' + P3 -> C; O2 -x P3; O3 -x P3'
+    why: >-
+      Lecture 3B, "The hearing on Data" through "The ruling". Episode facts from Wikipedia's plot summary; nothing
+      from the episode is quoted, and the argument is in our words.
+    use: lecture example
+    difficulty: 2
+  - id: u03-cw-wollstonecraft-map
+    pattern: anticipated objection
+    field: philosophy
+    domain: education
+    era: current
+    author: course
+    work: 'Mary Wollstonecraft, A Vindication of the Rights of Woman (1792), ch. 3, mapped in our words'
+    year: 2026
+    checked: written
+    topic: wollstonecraft
+    stance: for
+    contested: false
+    quality: good
+    passage: >-
+      Girls should be raised to be strong and healthy, since women are made for more than pleasing men. It will be
+      said that women are naturally weaker than men. But even if they are, it does not follow that they should labor
+      to become weaker still.
+    standard_form:
+    - 'P: Women are made for more than pleasing men.'
+    - 'U (unstated): Anyone made for more than pleasing needs to be strong and healthy.'
+    - 'C: Girls should be raised to be strong and healthy.'
+    - 'O: Women are naturally weaker than men.'
+    - 'OU (unstated): If girls are weaker by nature, they should be raised to be weaker still.'
+    - 'R: Being weaker by nature is no reason to become weaker still.'
+    map: 'P + U -> C; O + OU -x U; R -x OU'
+    why: >-
+      Lecture 3B, "Mary Wollstonecraft, 1792" and "Building a map: Wollstonecraft". The slide quotes the ch. 3
+      sentence (checked against Project Gutenberg ebook 3420); the map is our reconstruction. She grants the
+      objection's claim and denies the premise it needs.
+    use: lecture example
+    difficulty: 3
+  - id: u03-cw-smoking-map
+    pattern: full exchange
+    field: medicine
+    domain: public health
+    era: current
+    author: course
+    work: 'The smoking and lung cancer debate (Fisher; Cornfield et al. 1959), mapped in our words'
+    year: 2026
+    checked: written
+    topic: smoking-lung-cancer
+    stance: for
+    contested: false
+    quality: good
+    passage: >-
+      Smokers get lung cancer about ten times as often as nonsmokers, so smoking causes lung cancer. OBJECTION: An
+      inherited makeup might lead to both smoking and cancer. OBJECTION: Early illness might lead people to smoke.
+      REPLIES: Such a makeup would have to be ten times as common in smokers, and none was found. Risk rises with each
+      cigarette and falls after quitting.
+    standard_form:
+    - 'P: Smokers get lung cancer about ten times as often as nonsmokers.'
+    - 'U (unstated): Nothing else explains the link.'
+    - 'C: Smoking causes lung cancer.'
+    - 'O1: An inherited makeup might lead to both smoking and cancer.'
+    - 'O2: Early illness might lead people to smoke.'
+    - 'R1: Such a makeup would have to be ten times as common in smokers; none was found.'
+    - 'R2: Risk rises with each cigarette, and falls after quitting.'
+    map: 'P + U -> C; O1 -x U; O2 -x U; R1 -x O1; R2 -x O2'
+    why: >-
+      Lecture 3B, "A settled debate: Fisher's objection", "Settled: the replies" and "What closing it took". Fisher's
+      common-cause words checked at second hand via White (1990); Cornfield's condition via White (1990) and Ding and
+      VanderWeele (2016); the ratio of about ten from Ding and VanderWeele and the 1964 report. The reverse-causation
+      objection is not attributed to anyone on the slide.
+    use: lecture example
+    difficulty: 2
+  - id: u03-cw-chinese-room-map
+    pattern: full exchange
+    field: philosophy
+    domain: technology and AI
+    era: current
+    author: course
+    work: 'John Searle''s Chinese room (1980), the systems reply and Dennett''s answer, in our words'
+    year: 2026
+    checked: written
+    topic: searle-chinese-room
+    stance: neutral
+    contested: true
+    quality: good
+    passage: >-
+      A man who knows no Chinese follows a rulebook in a closed room and sends back answers so good that people
+      outside think he understands Chinese. A computer running a program does just what he does. So running a program
+      is not enough for understanding. SYSTEMS REPLY: He is only one part; the whole system understands. SEARLE: Let
+      him memorize the rulebook: he is the whole system, and still understands nothing. DENNETT'S SIDE: The story
+      hides how vast and fast such a system must be, so the intuition can't be trusted.
+    standard_form:
+    - 'P1: The man follows the rulebook and understands no Chinese.'
+    - 'P2: A computer running a program does just what the man does.'
+    - 'U (unstated): If the one following the rules understands nothing, nothing in the room does.'
+    - 'C: Running a program is not enough for understanding.'
+    - 'O1: He is only one part; the whole system understands.'
+    - 'R1: Let him memorize the rulebook: he is the whole system, and still understands nothing.'
+    - 'R2: The story hides how vast and fast such a system must be, so our sense that nothing there understands can''t be trusted.'
+    map: 'P1 + P2 + U -> C; O1 -x U; R1 -x O1; R2 -x R1'
+    why: >-
+      Lecture 3B, "An open debate: Searle's room" through "\"An intuition pump\"". Paraphrased after Wikipedia,
+      "Chinese room"; neither Searle nor Dennett is quoted on the slides.
+    use: lecture example
+    difficulty: 3
+  - id: u03-cw-chatbot-jokes
+    pattern: full exchange
+    field: technology
+    domain: technology and AI
+    era: current
+    author: course
+    work: 'Dialogue written for the course'
+    year: 2026
+    checked: written
+    topic: searle-chinese-room
+    stance: neutral
+    contested: true
+    quality: mixed
+    passage: >-
+      PHILLIPA: My chatbot explained a joke I didn't get. So it understands jokes. AUSTIN: It's Searle's room. It
+      predicts which words come next, and understands nothing. PHILLIPA: You could say the same of a brain: it's only
+      cells firing.
+    standard_form:
+    - 'P: My chatbot explained a joke I didn''t get.'
+    - 'U (unstated): Whatever can explain a joke understands it.'
+    - 'C: It understands jokes.'
+    - 'O: It only predicts which words come next, and understands nothing.'
+    - 'R: The same could be said of a brain: it''s only cells firing.'
+    map: 'P + U -> C; O -x U; R -x O'
+    why: >-
+      Lecture 3B, "Can a chatbot understand?". An open debate brought up to date; the reply is a parallel case.
+    use: lecture example
+    difficulty: 2
+  - id: u03-cw-martian-course
+    pattern: full exchange
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in The Martian'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: good
+    passage: >-
+      JOHANSSEN: The new course gets us home a month sooner, so let's take it. BECK: It passes too close to the sun
+      for our heat shields. JOHANSSEN: It stays farther out than our last mission did, and the shields held then.
+    standard_form:
+    - 'P: The new course gets us home a month sooner.'
+    - 'U (unstated): The new course is safe to fly.'
+    - 'C: We should take it.'
+    - 'O: It passes too close to the sun for our heat shields.'
+    - 'R: It stays farther out than our last mission did, and the shields held then.'
+    map: 'P + U -> C; O -x U; R -x O'
+    why: >-
+      Lecture 3B, "Try it: what does the reply do?" item 1. The reply denies the objection.
+    use: practice
+    difficulty: 1
+  - id: u03-cw-dune-harvesters
+    pattern: full exchange
+    field: fiction
+    domain: work and business
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Dune'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: good
+    passage: >-
+      LETO: Keep the old crews on the spice harvesters: they know the desert best. THUFIR: Until last month they
+      worked for our enemies. LETO: True, but they were paid to harvest, not to fight, and we pay better.
+    standard_form:
+    - 'P: The old crews know the desert best.'
+    - 'C: We should keep them on the harvesters.'
+    - 'O: Until last month they worked for our enemies.'
+    - 'OU (unstated): Whoever worked for our enemies will work against us.'
+    - 'R: They were paid to harvest, not to fight, and we pay better.'
+    map: 'P -> C; O + OU -x C; R -x OU'
+    why: >-
+      Lecture 3B, "Try it: what does the reply do?" item 2. The reply grants the objection and says it falls short.
+    use: practice
+    difficulty: 2
+  - id: u03-cw-naboo-talks
+    pattern: full exchange
+    field: fiction
+    domain: war and politics
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Star Wars'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: good
+    passage: >-
+      PADMÉ: Hold the peace talks here on Naboo: it's neutral ground, with room for every delegation. BAIL: Two
+      delegations refuse to travel this far. PADMÉ: Then those two join by hologram.
+    standard_form:
+    - 'P1: Naboo is neutral ground.'
+    - 'P2: There is room for every delegation.'
+    - 'C: We should hold the peace talks on Naboo.'
+    - 'O: Two delegations refuse to travel this far.'
+    - 'Repair: C2 hold the talks here, with those two joining by hologram.'
+    map: 'P1 + P2 -> C; O -x C. Repair: P1 + P2 -> C2'
+    why: >-
+      Lecture 3B, "Try it: what does the reply do?" item 3. Concede and repair by narrowing the plan.
+    use: practice
+    difficulty: 2
+  - id: u03-cw-trek-ion-storm
+    pattern: full exchange
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Star Trek'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: good
+    passage: >-
+      SULU: The ion storm ahead is drifting away from us, so we can hold our course. CHEKOV: The sensors show it
+      turning back toward us. SULU: That reading came from the faulty sensor. The two working ones show it drifting
+      away.
+    standard_form:
+    - 'P: The ion storm is drifting away from us.'
+    - 'C: We can hold our course.'
+    - 'O: The sensors show it turning back toward us.'
+    - 'R: That reading came from the faulty sensor; the two working ones show it drifting away.'
+    map: 'P -> C; O -x P; R -x O'
+    why: >-
+      Lecture 3B, "Try it: map the reply, read the marks" item 1. O ends challenged, P answered.
+    use: practice
+    difficulty: 1
+  - id: u03-cw-martian-press
+    pattern: full exchange
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in The Martian'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: flawed
+    passage: >-
+      TEDDY: We should tell the press tonight that the rescue plan is approved: the flight team signed off on it.
+      ANNIE: They signed off on the first half only. The second half is still being checked. TEDDY: Annie, you worry
+      about everything.
+    standard_form:
+    - 'P: The flight team signed off on the rescue plan.'
+    - 'C: We should tell the press tonight that it is approved.'
+    - 'O: They signed off on the first half only.'
+    - 'X: Annie worries about everything.'
+    map: 'P -> C; O -x P; X attaches to nothing'
+    why: >-
+      Lecture 3B, "Try it: map the reply, read the marks" item 2. The last word attacks the speaker; P stays
+      challenged.
+    use: practice
+    difficulty: 1
+  - id: u03-cw-dune-stillsuit
+    pattern: counterfeit
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Dune'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: flawed
+    passage: >-
+      DUNCAN: Your stillsuit is torn at the knee, so it won't keep you alive out in the desert. PAUL: It's fine.
+      DUNCAN: It's torn.
+    standard_form:
+    - 'P: The stillsuit is torn at the knee.'
+    - 'C: It won''t keep him alive out in the desert.'
+    - 'X: "It''s fine" (bare denial, repeated).'
+    map: 'P -> C; the denials attach to nothing'
+    why: >-
+      Lecture 3B, "Try it: where does it stand?" item 1. Stalled: no reason is given against P.
+    use: practice
+    difficulty: 1
+  - id: u03-cw-martian-recycler
+    pattern: full exchange
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in The Martian'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: against
+    contested: false
+    quality: good
+    passage: >-
+      VOGEL: The water recycler has failed, so we must ration water. BECK: It hasn't failed. The tank is full: I
+      checked it by hand twice. VOGEL: You're right. I was reading the spare gauge, and it's broken too.
+    standard_form:
+    - 'P: The water recycler has failed.'
+    - 'C: We must ration water.'
+    - 'O: The tank is full, checked by hand twice.'
+    - 'Vogel concedes, and explains his mistake.'
+    map: 'P -> C; O -x P'
+    why: >-
+      Lecture 3B, "Try it: where does it stand?" item 2. Settled, against the person who started it.
+    use: practice
+    difficulty: 1
+  - id: u03-cw-voyager-doctor
+    pattern: full exchange
+    field: fiction
+    domain: technology and AI
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Star Trek: Voyager'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: neutral
+    contested: true
+    quality: good
+    passage: >-
+      SEVEN: The Doctor is a program, so he cannot truly care about his patients. CHAKOTAY: He has risked his own
+      program to save them, again and again. SEVEN: A program can be written to risk itself. CHAKOTAY: Then how could
+      anyone show they care, except by what they do?
+    standard_form:
+    - 'P: The Doctor is a program.'
+    - 'U (unstated): A program cannot truly care.'
+    - 'C: He cannot truly care about his patients.'
+    - 'O: He has risked his own program to save them again and again.'
+    - 'R: A program can be written to risk itself.'
+    - 'RU (unstated): What someone does shows nothing about caring.'
+    - 'E: Then how could anyone show they care, except by what they do?'
+    map: 'P + U -> C; O -x U; R + RU -x O; E -x RU'
+    why: >-
+      Lecture 3B, "Try it: where does it stand?" item 3. Open: each move adds a new reason.
+    use: practice
+    difficulty: 3
+  - id: u03-cw-anscombe-lewis
+    pattern: full exchange
+    field: philosophy
+    domain: science and research
+    era: current
+    author: course
+    work: 'Elizabeth Anscombe''s criticism (1948) of C. S. Lewis''s Miracles, ch. 3, and his revision (1960), in our words'
+    year: 2026
+    checked: written
+    topic: anscombe-lewis
+    stance: neutral
+    contested: true
+    quality: good
+    passage: >-
+      CLIVE: If my thoughts are only the result of atoms bumping around in my brain, I have no reason to trust them.
+      So if atoms are all there is, I can't trust any of my beliefs. ELIZABETH: Whether reasoning is good depends on
+      its steps, not on what caused it. A sum is right or wrong whatever made you write it down. CLIVE: That's fair.
+      I'll put it differently: how could bumping atoms ever let us see that a step is good?
+    standard_form:
+    - 'P: If all thinking is only the product of blind physical causes, we have no reason to trust it.'
+    - 'C: If everything is physical, we have no reason to believe even that.'
+    - 'O: Whether reasoning is good depends on its steps, not on its cause.'
+    - 'Repair: a new premise, that mere causes could not let us see that a step is good.'
+    map: 'P -> C; O -x P. Repair: P'' -> C'
+    why: >-
+      Lecture 3B, "Try it: exchanges between philosophers" item 1. Described, not quoted; Lewis rewrote the chapter
+      for the 1960 edition. Facts from Wikipedia, "G. E. M. Anscombe" and "Miracles (book)".
+    use: practice
+    difficulty: 3
+  - id: u03-cw-putnam-octopus
+    pattern: full exchange
+    field: philosophy
+    domain: science and research
+    era: current
+    author: course
+    work: 'J. J. C. Smart''s identity theory and Hilary Putnam''s multiple-realizability objection, in our words'
+    year: 2026
+    checked: written
+    topic: putnam-pain
+    stance: neutral
+    contested: true
+    quality: good
+    passage: >-
+      JACK: Pain is one particular kind of nerve firing in the brain. So a creature without that kind of nerve firing
+      cannot feel pain. HILARY: An octopus has a nervous system built very differently from ours, yet it plainly feels
+      pain. JACK: Then pain is one brain state in us and a different one in an octopus.
+    standard_form:
+    - 'P: Pain is one particular kind of nerve firing in the brain.'
+    - 'C: A creature without that kind of nerve firing cannot feel pain.'
+    - 'O: An octopus has very different nerves, yet feels pain.'
+    - 'Repair: narrowed claim, that pain is a brain state, but a different one in each kind of creature.'
+    map: 'P -> C; O -x P. Repair: narrowed P'''
+    why: >-
+      Lecture 3B, "Try it: exchanges between philosophers" item 2. Described, not quoted; facts from Wikipedia,
+      "Multiple realizability" and "Type physicalism". Concede and repair by narrowing.
+    use: practice
+    difficulty: 3
+  - id: u03-cw-rogue-moon
+    pattern: full exchange
+    field: fiction
+    domain: war and politics
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Star Wars'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: good
+    passage: >-
+      CASSIAN: Land behind the moon: their sensors can't see past it. JYN: They built a sensor station there last
+      month. CASSIAN: Our raid destroyed it last week.
+    standard_form:
+    - 'P: Their sensors can''t see past the moon.'
+    - 'C: We should land behind it.'
+    - 'O: They built a sensor station there last month.'
+    - 'R: Our raid destroyed it last week.'
+    map: 'P -> C; O -x P; R -x O'
+    why: >-
+      Lecture 3B, "Check yourself" question 1. The reply denies the objection; O ends challenged, P answered.
+    use: check
+    difficulty: 1
+  - id: u03-cw-martian-tell-crew
+    pattern: full exchange
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in The Martian'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: false
+    quality: good
+    passage: >-
+      MITCH: Tell the crew Watney is alive: they have a right to know. TEDDY: It could distract them in the riskiest
+      part of the flight. MITCH: That ends Friday. We tell them Saturday.
+    standard_form:
+    - 'P: The crew have a right to know.'
+    - 'U (unstated): It is right to tell them now.'
+    - 'C: We should tell them Watney is alive.'
+    - 'O: It could distract them in the riskiest part of the flight.'
+    - 'Repair: C2 tell them Saturday, after that part ends.'
+    map: 'P + U -> C; O -x U. Repair: P -> C2'
+    why: >-
+      Lecture 3B, "Check yourself" question 2. Concede and repair by narrowing the conclusion. Whether to tell the
+      crew is part of the novel and film; the words are ours.
+    use: check
+    difficulty: 3
+  - id: u03-cw-ds9-distress
+    pattern: full exchange
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Star Trek: Deep Space Nine'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    contested: true
+    quality: good
+    passage: >-
+      SISKO: The colony sent a distress call, so we must answer. KIRA: It uses a code retired ten years ago. SISKO:
+      Remote colonies still use old codes. KIRA: Then why does it repeat every eleven seconds, like a recording?
+    standard_form:
+    - 'P: The colony sent a distress call.'
+    - 'C: We must answer it.'
+    - 'O1: It uses a code retired ten years ago.'
+    - 'O1U (unstated): A call in a retired code is not a real call.'
+    - 'R: Remote colonies still use old codes.'
+    - 'O2: It repeats every eleven seconds, like a recording.'
+    map: 'P -> C; O1 + O1U -x P; R -x O1U; O2 -x P'
+    why: >-
+      Lecture 3B, "Check yourself" question 3. Open: O2 stands and is new.
+    use: check
+    difficulty: 3

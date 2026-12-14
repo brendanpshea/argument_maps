@@ -46,6 +46,7 @@ units:
       - title: "Objecting to a premise or to the step"
         deck: 03a-objections
       - title: "Replies, and when a debate is settled"
+        deck: 03b-replies
 
   - number: 4
     title: Guarantee and likelihood

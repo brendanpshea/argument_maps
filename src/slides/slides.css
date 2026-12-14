@@ -3,7 +3,7 @@
 /* Scale diagrams up to fill the slide (at most 1.8x). The slides script then fits each one to its slide's free height. */
 .reveal figure.argmap svg { display: block; margin: 0 auto; height: auto; width: min(100%, calc(var(--w) * 1.8px)); max-height: 540px; }
 .reveal .argmap-download {
-  position: absolute; right: 0; bottom: -1.6em; font-size: 14px; opacity: 0; transition: opacity 0.2s;
+  position: absolute; right: 0; bottom: 0; font-size: 14px; opacity: 0; transition: opacity 0.2s;
   color: #1d5fa8; text-decoration: none; border: 1px solid #d5d3cc; border-radius: 4px; padding: 0 6px; background: #fff;
 }
 .reveal figure.argmap:hover .argmap-download, .reveal .argmap-download:focus-visible { opacity: 1; }

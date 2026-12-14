@@ -107,10 +107,11 @@ The illustration: Cartoon head and shoulders of Princess Elisabeth of Bohemia, t
 
 ## Sheet 2: lecture 3B
 
-Lecture 3B is not written yet, so this sheet follows the plan for it (replies; one full
-exchange about whether an android is a person; a settled debate, smoking and lung cancer;
-an open one, whether a chatbot understands). A cell or two may change once the deck exists.
-No character from a film or television show is drawn: the robot and the courtroom are generic.
+This sheet was drawn from the plan for lecture 3B (replies; one full exchange about whether
+an android is a person; a settled debate, smoking and lung cancer; an open one, whether a
+chatbot understands), before the deck was written. The table below names the slides each
+picture now sits on. No character from a film or television show is drawn: the robot and
+the courtroom are generic.
 
 ```
 A 3x3 grid of nine separate sticker-style illustrations on a perfectly flat, solid magenta background (#FF00FF). Three equal rows and three equal columns, each illustration centered in its own cell with a wide empty magenta margin around it, nothing touching or overlapping a neighboring cell. No grid lines, no borders, no frames.
@@ -135,15 +136,15 @@ Row 3, left to right:
 
 | Cell | File name | Meant for |
 |---|---|---|
-| 1 | `robot-witness.png` | 3B · the full exchange: is the android a person? |
-| 2 | `gavel-stars.png` | 3B · the hearing, set-up slide |
-| 3 | `mended-cup.png` | 3B · conceding and repairing an argument |
-| 4 | `fisher.png` | 3B · the settled debate: Fisher's objection |
-| 5 | `cigarettes.png` | 3B · smoking and lung cancer, opening |
-| 6 | `balance-scale.png` | 3B · when is a debate settled? |
-| 7 | `closed-room.png` | 3B · can a chatbot understand? (Searle's room) |
-| 8 | `chat-phone.png` | 3B · the open debate today |
-| 9 | `umbrella.png` | 3B · anticipated objections |
+| 1 | `robot-witness.png` | 3B · The hearing on Data |
+| 2 | `gavel-stars.png` | 3B · The ruling |
+| 3 | `mended-cup.png` | 3B · Worked example: concede and repair |
+| 4 | `fisher.png` | 3B · A settled debate: Fisher's objection |
+| 5 | `cigarettes.png` | 3B · What closing it took |
+| 6 | `balance-scale.png` | 3A · Coming next: answering an objection; 3B · Try it: where does it stand? |
+| 7 | `closed-room.png` | 3B · An open debate: Searle's room |
+| 8 | `chat-phone.png` | 3B · Can a chatbot understand? |
+| 9 | `umbrella.png` | 3B · Answering before you're asked |
 
 Cut it with
 
@@ -153,3 +154,20 @@ python3 scripts/slice-sheet.py decks/images/u03-sheet-2.jpg public/deck-images/u
 ```
 
 Save the sheet as `decks/images/u03-sheet-2.jpg` before cutting.
+
+## One more for 3B: Mary Wollstonecraft
+
+Added after sheet 2 was drawn, so that the unit's portraits are not mostly men. It goes on
+"Mary Wollstonecraft, 1792". Paste this as it stands, save the result as
+`public/deck-images/u03/wollstonecraft.png` (cut out from the magenta the same way as a sheet,
+with `python3 scripts/slice-sheet.py FILE public/deck-images/u03 1 1 wollstonecraft`), then replace
+the `IMAGE:` line on that slide with
+`<img class="sticker" src="deck-images/u03/wollstonecraft.png" alt="Cartoon of Mary Wollstonecraft, an eighteenth-century English writer, with loose auburn curls and a white kerchief">`.
+
+```
+One single sticker-style illustration, centered, on a perfectly flat, solid magenta background (#FF00FF), with a wide empty magenta margin all round. No border, no frame.
+
+Style: clean flat cartoon illustration, bold dark-navy outline of even thickness, simple flat colors with one tone of shading, friendly and slightly humorous, like a modern textbook spot illustration. Warm palette of cream, ochre, terracotta, teal and navy. No magenta, pink or purple anywhere in the illustration. No drop shadows, no glow, no gradients on the background. No text, letters, numbers or labels anywhere.
+
+The illustration: Cartoon head and shoulders of Mary Wollstonecraft, the English writer, as a woman in her early thirties in about 1790: loose, unpowdered auburn-brown curls falling to her shoulders, a calm, direct, confident gaze, a white muslin kerchief crossed at the neck over a simple dark navy dress, no jewelry, in the style of a late-eighteenth-century English portrait.
+```
