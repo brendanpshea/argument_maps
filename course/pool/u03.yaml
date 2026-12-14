@@ -1038,7 +1038,7 @@ entries:
     difficulty: 2
   # ---------------- PARKED FROM 2B: the Lisbon argument, reopened in 3A ----------------
   # Moved out of lecture 2B (unstated premises) because objections and replies are taught here.
-  # 2B maps the argument with its unstated premise U; 3A's first block reopens it to map the replies.
+  # 2B maps the argument with its unstated premise U; 3A reopens it in its block on objections to the step to map the replies.
   # Quotations, citations and verification notes are carried over from the 2B Notes and Readings as checked there.
   - id: "u03-lisbon-three-replies"
     pattern: objection to an unstated premise
@@ -1064,7 +1064,7 @@ entries:
       - "O3 (Julian of Norwich, to U): In the end all shall be well."
     reconstructed: true
     map: "P1 + U -> C; O1 -x U; O2 -x U; O3 -x U"
-    why: "3A reopens the 2B Lisbon argument for its first block: students already have its map with the dashed premise, so the only new move is drawing objections, and every reply lands on the unstated premise, not on the stated one (nobody denies the deaths). The slide passage and O1-O3 are course-written plain-words summaries; only Julian's 'all shall be well' is a quotation. Weak spot worth raising: the free-will reply fits suffering people cause, but an earthquake is nobody's choice (Rousseau's 1756 letter to Voltaire answered that the crowded, tall houses were people's choice; mentioned, not quoted, after Wikipedia, '1755 Lisbon earthquake'). Marilyn McCord Adams, a priest and philosopher, argued that the worst sufferings can be answered only if God in the end makes good every life that has been through them [@adams-1999]; described, not quoted, after Wikipedia, 'Marilyn McCord Adams' (horrendous evils; all will in the end be saved and restored); check her book before saying more. Keep the tone respectful: these are serious replies and many students hold them."
+    why: "3A reopens the 2B Lisbon argument in its block on objections to the step: students supplied its missing premise in 2B, so the only new move is drawing objections to that supplied premise, and every reply lands on the unstated premise, not on the stated one (nobody denies the deaths). The slide passage and O1-O3 are course-written plain-words summaries; only Julian's 'all shall be well' is a quotation. Weak spot worth raising: the free-will reply fits suffering people cause, but an earthquake is nobody's choice (Rousseau's 1756 letter to Voltaire answered that the crowded, tall houses were people's choice; mentioned, not quoted, after Wikipedia, '1755 Lisbon earthquake'). Marilyn McCord Adams, a priest and philosopher, argued that the worst sufferings can be answered only if God in the end makes good every life that has been through them [@adams-1999]; described, not quoted, after Wikipedia, 'Marilyn McCord Adams' (horrendous evils; all will in the end be saved and restored); check her book before saying more. Keep the tone respectful: these are serious replies and many students hold them."
     use: lecture example
     difficulty: 2
 
@@ -1090,7 +1090,7 @@ entries:
       - "C: Everything is for the best, even this earthquake."
     reconstructed: true
     map: "P + U -> C; then, on the Lisbon map, Pangloss's conclusion as an objection to the Lisbon unstated premise"
-    why: "3A reopens the 2B Lisbon argument for its first block; this is a reply whose own gap is the point: U is true only if the world's maker is perfectly good and all-powerful, which is what the Lisbon argument questions, so the reply silently assumes what it was meant to show. Good for 'a reply can have its own weak premise'. The slide passage (P, C) was course-written. Candide is satire: say plainly that it mocks one philosophical reply, not religious belief as a whole, and that the serious replies (u03-lisbon-three-replies) are not Pangloss's."
+    why: "3A reopens the 2B Lisbon argument in its block on objections to the step; this is a reply whose own gap is the point: U is true only if the world's maker is perfectly good and all-powerful, which is what the Lisbon argument questions, so the reply silently assumes what it was meant to show. Good for 'a reply can have its own weak premise'. The slide passage (P, C) was course-written. Candide is satire: say plainly that it mocks one philosophical reply, not religious belief as a whole, and that the serious replies (u03-lisbon-three-replies) are not Pangloss's."
     use: lecture example
     difficulty: 2
 
@@ -1117,7 +1117,7 @@ entries:
       - "O (Bessie, to U): But he died, so it couldn't make him good."
     reconstructed: true
     map: "P + U -> C; O -x U"
-    why: "3A reopens the 2B Lisbon argument for its first block; this is a reply to a reply (the mother's answer is a version of the 'suffering makes us better' reply), and Bessie's objection lands on its unstated premise, not on the stated one. Twain is mocking easy answers; Bessie's questions are hard ones that serious believers ask too. Note the copyright caution above. A slide question may paraphrase the mother as 'roughly'."
+    why: "3A reopens the 2B Lisbon argument in its block on objections to the step; this is a reply to a reply (the mother's answer is a version of the 'suffering makes us better' reply), and Bessie's objection lands on its unstated premise, not on the stated one. Twain is mocking easy answers; Bessie's questions are hard ones that serious believers ask too. Note the copyright caution above. A slide question may paraphrase the mother as 'roughly'."
     use: lecture example
     difficulty: 2
 
@@ -1146,7 +1146,7 @@ entries:
       - "CV (Voltaire): The earthquake was not a punishment."
     reconstructed: true
     map: "P + UP -> CP; V1 + V2 + UV -> CV; UV -x UP"
-    why: "3A reopens the 2B Lisbon argument for its first block. In 2B students map these two arguments separately, each with its own dashed premise, and note that they agree about the deaths and disagree about what neither says aloud; 3A draws the disagreement: Voltaire's unstated premise is an objection to the preacher's (UV -x UP). The slide passages in 2B are course-written plain-words versions; the second premise of Voltaire's turns his question into a plain claim."
+    why: "3A reopens the 2B Lisbon argument in its block on objections to the step. In 2B students map these two arguments separately, each with its own dashed premise, and note that they agree about the deaths and disagree about what neither says aloud; 3A draws the disagreement: Voltaire's unstated premise is an objection to the preacher's (UV -x UP). The slide passages in 2B are course-written plain-words versions; the second premise of Voltaire's turns his question into a plain claim."
     notes:
       - "Eliphaz, Job's friend, makes the preacher's argument: 'who ever perished, being innocent? or where were the righteous cut off?' (Job 4:7); at the end God says the friends 'have not spoken of me the thing that is right' (Job 42:7). King James text, Project Gutenberg ebook 10 [@kjv-1611]."
       - "Luke 13:4-5: of eighteen people killed when a tower fell, 'think ye that they were sinners above all men that dwelt in Jerusalem? I tell you, Nay.' King James text, Project Gutenberg ebook 10. (2B keeps a one-sentence description of this.)"
@@ -1948,7 +1948,7 @@ entries:
     - 'C: We can outrun the warship.'
     - 'O: The log shows only half the damaged parts were replaced.'
     map: P -> C; O -x P
-    why: Lecture 3A, first "Try it" (premise). Uhura says the premise is false.
+    why: Lecture 3A, "Try it: what is it aiming at?" (premise), after both kinds have been modeled. Uhura says the premise is false.
     use: practice
     difficulty: 1
   - id: u03-cw-dune-jamis
@@ -1973,7 +1973,7 @@ entries:
     - 'C: Paul is fit to lead.'
     - 'O: Winning a fight shows he can fight, not that he can lead.'
     map: P + U -> C; O -x U
-    why: Lecture 3A, first "Try it" (step). Chani grants the fight and denies it shows fitness to lead.
+    why: Lecture 3A, "Try it: what is it aiming at?" (step). Chani grants the fight and denies the premise Stilgar needs, that winning such a fight shows fitness to lead.
     use: practice
     difficulty: 1
   - id: u03-cw-wars-unkar
@@ -2099,8 +2099,8 @@ entries:
     contested: false
     quality: good
     passage: >-
-      FINN: I worked at that base, and I know how to turn off its shields. So I can get us in. HAN SOLO: You
-      worked there cleaning floors.
+      FINN: I worked at that base before I deserted, and I know how to turn off its shields. So I can get us in.
+      HAN SOLO: You worked there cleaning floors.
     standard_form:
     - 'P1: Finn worked at the base.'
     - 'P2: He knows how to turn off its shields.'
@@ -2206,8 +2206,8 @@ entries:
     contested: false
     quality: good
     passage: >-
-      PAUL: No sandworm has come near the camp in three days, so it is safe to cross the open sand tonight.
-      CHANI: Worms come to any steady rhythm on the sand, whatever happened in the last three days.
+      PAUL: No worm has come near camp in three days, so it's safe to cross the sand tonight. CHANI: Worms come
+      to any steady rhythm on the sand.
     standard_form:
     - 'P: No worm has come near the camp in three days.'
     - 'U (unstated): If no worm has come for three days, none will come tonight.'
@@ -2231,8 +2231,7 @@ entries:
     contested: false
     quality: good
     passage: >-
-      POE: The enemy's big gun needs ten minutes to recharge, and our bombers can reach it in eight. So we can hit
-      it before it fires again. ROSE: At the last battle it fired twice in four minutes.
+      POE: Their gun needs ten minutes to recharge. Our bombers reach it in eight. So we hit it first. ROSE: Last battle it fired twice in four minutes.
     standard_form:
     - 'P1: The gun needs ten minutes to recharge.'
     - 'P2: The bombers can reach it in eight.'
@@ -2256,8 +2255,8 @@ entries:
     contested: false
     quality: good
     passage: >-
-      NASA'S CHIEF: Watney has survived on Mars for months on his own, so he can survive the extra months a rescue
-      will take. A NASA SPOKESPERSON: His food runs out before any rescue can arrive.
+      NASA'S CHIEF: Watney has survived on Mars for months, so he can survive a few months more. A SPOKESPERSON:
+      His food runs out first.
     standard_form:
     - 'P: Watney has survived on Mars for months.'
     - 'U (unstated): Someone who has survived this long can survive a few months more.'
@@ -2282,9 +2281,7 @@ entries:
     contested: false
     quality: flawed
     passage: >-
-      AN AMBASSADOR: The treaty lets each side inspect the other's ships, and both sides lose ships to the fighting
-      every year. So we should sign it. AN OFFICER: The ambassador's own family has traded with the Klingons for
-      years.
+      THE AMBASSADOR: The treaty allows inspections, and both sides lose ships every year. So we should sign. AN OFFICER: Your family trades with the Klingons.
     standard_form:
     - 'P1: The treaty lets each side inspect the other''s ships.'
     - 'P2: Both sides lose ships every year.'
@@ -2311,9 +2308,9 @@ entries:
     contested: false
     quality: good
     passage: >-
-      Mary has learned every physical fact about how people see color. So she knows everything there is to know
-      about seeing red. OBJECTION: When she first walks out and sees a red rose, she learns something new: what
-      seeing red is like.
+      MARY: I have lived my whole life in a black-and-white room, but I have learned every physical fact about how
+      people see color. So I know all there is to know about seeing red. FRANK: When you walk out and see a red
+      rose for the first time, you will learn something new: what red looks like.
     standard_form:
     - 'P: Mary knows every physical fact about color vision.'
     - 'U (unstated): Whoever knows every physical fact about seeing red knows everything about it.'
@@ -2322,7 +2319,7 @@ entries:
     map: P + U -> C; O -x U
     why: >-
       Lecture 3A, "Try it: aim at the step". Jackson's thought experiment, described not quoted (after Wikipedia,
-      "Knowledge argument"); the passage is the view he argued against.
+      "Knowledge argument"); written as a dialogue between Mary, who holds the view Jackson argued against, and Frank.
     use: practice
     difficulty: 2
   - id: u03-cw-elisabeth-descartes
@@ -2339,8 +2336,9 @@ entries:
     contested: false
     quality: good
     passage: >-
-      DESCARTES: The mind has no size, shape or place. When I decide to raise my arm, my mind moves it. So something with no size or place can move a body. ELISABETH: Whatever moves a body
-      pushes it, and only something with size and place can push. I would sooner grant the mind size and place.
+      RENÉ: My mind has no size, shape or place. When I decide to raise my arm, my mind moves it. So something
+      with no size or place can move a body. ELISABETH: Only something with size and place can push a body. I
+      would sooner grant that your mind has size and place.
     standard_form:
     - 'P1: The mind has no size, shape or place.'
     - 'P2: The mind moves the body.'
@@ -2365,9 +2363,9 @@ entries:
     contested: false
     quality: good
     passage: >-
-      LEIBNIZ: Enlarge a thinking machine until you can walk inside it like a mill. You would see only parts
-      pushing parts, never a thought. So thought cannot come from parts pushing parts. AN OBJECTOR: Walk through a
-      brain enlarged the same way and you would see only cells. Brains still think.
+      GOTTFRIED: Imagine a thinking machine made so large that you could walk inside it. You would see only parts
+      pushing parts, never a thought. So thought cannot come from parts pushing parts. A STUDENT: Walk through a
+      brain made that large and you would see only cells. Yet brains think.
     standard_form:
     - 'P: Inside the enlarged machine you would see only parts pushing parts, never a thought.'
     - 'U (unstated): If you cannot see a thought among the parts, the parts do not make it.'
@@ -2393,8 +2391,8 @@ entries:
     contested: true
     quality: good
     passage: >-
-      A REPLY TO THE ARGUMENT FROM SUFFERING: Suffering makes people stronger and kinder, so a good God could have
-      a reason to allow it. ADAMS: Some suffering is so terrible that it breaks a person instead.
+      A FRIEND: Suffering makes people stronger and kinder, so a good God could have a reason to allow it.
+      MARILYN: Some suffering is so terrible that it breaks a person instead.
     standard_form:
     - 'P: Suffering makes people stronger and kinder.'
     - 'C: A good God could have a reason to allow it.'
