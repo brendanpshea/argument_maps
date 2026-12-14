@@ -1691,3 +1691,717 @@ entries:
       the exchange turns on a factual premise (P2), which is where a settled answer could be found.
     use: practice
     difficulty: 2
+  # ---------------- COURSE-WRITTEN FOR LECTURE 3A (everyday examples) ----------------
+  # Written for deck 03a-objections. Not quotations: never put in quotation marks or attribute to anyone.
+  - id: u03-cw-grill-tank
+    pattern: objection to premise
+    field: other
+    domain: family life
+    era: current
+    author: course
+    work: Two people planning dinner
+    year: 2026
+    checked: written
+    topic: grill-gas-tank
+    stance: neutral
+    contested: false
+    quality: good
+    passage: "MONICA: The gas tank is empty, and the grill runs only on gas. So we can't grill tonight. JULIAN: I refilled it on Saturday."
+    standard_form:
+    - 'P1: The gas tank is empty.'
+    - 'P2: The grill runs only on gas.'
+    - 'C: We can''t grill tonight.'
+    - 'O: The tank was refilled on Saturday.'
+    map: P1 + P2 -> C; O -x P1
+    why: >-
+      Lecture 3A's first worked example of an objection to a stated premise. The argument has no gap, so the
+      only place left to aim is a premise, and the objection says P1 is false.
+    use: worked example
+    difficulty: 1
+  - id: u03-cw-denver-job
+    pattern: objection to premise
+    field: economics
+    domain: work and business
+    era: current
+    author: course
+    work: A sister advising her brother about a job offer
+    year: 2026
+    checked: written
+    topic: job-offer-move
+    stance: neutral
+    contested: false
+    quality: good
+    passage: >-
+      PAQUETTE: The Denver job pays $8,000 a year more than yours, and rent there is about the same as here. So
+      you should take it. CACAMBO: Rent isn't the same. A one-bedroom there costs $500 a month more than mine.
+    figures: Illustrative, inside the passage; not real prices or pay.
+    standard_form:
+    - 'P1: The Denver job pays $8,000 a year more than his job here.'
+    - 'P2: Rent in Denver is about the same as here.'
+    - 'U (unstated): A job that pays more where living costs the same is the better job to take.'
+    - 'C: Cacambo should take the Denver job.'
+    - 'O: A one-bedroom in Denver costs $500 a month more than his does here.'
+    map: P1 + P2 + U -> C; O -x P2
+    why: >-
+      Lecture 3A: an argument with a dashed box whose objection still lands on a stated premise, so students
+      learn that having a gap does not mean every objection aims at it. The figure is illustrative.
+    use: worked example
+    difficulty: 1
+  - id: u03-cw-written-driving-test
+    pattern: objection to step
+    field: other
+    domain: travel
+    era: current
+    author: course
+    work: Friends planning a road trip
+    year: 2026
+    checked: written
+    topic: written-driving-test
+    stance: neutral
+    contested: false
+    quality: good
+    passage: >-
+      ANNABELLA: Martin got the highest score of all four of us on the written driving test. So he'll be the
+      safest driver on our road trip. CUNÉGONDE: A written test shows he knows the rules, not that he follows
+      them behind the wheel.
+    standard_form:
+    - 'P: Martin got the highest score of the four on the written driving test.'
+    - 'U (unstated): Whoever scores highest on the written test drives most safely.'
+    - 'C: Martin will be the safest driver on the trip.'
+    - 'O: A written test shows he knows the rules, not that he follows them.'
+    map: P + U -> C; O -x U
+    why: >-
+      Lecture 3A's first worked example of an objection to the step: the objector grants the premise and says
+      the conclusion could still be false, so the objection is mapped to the dashed box.
+    use: worked example
+    difficulty: 1
+  - id: u03-cw-train-or-car
+    pattern: objection to step
+    field: other
+    domain: travel
+    era: current
+    author: course
+    work: A brother and sister planning a visit to their grandmother
+    year: 2026
+    checked: written
+    topic: train-or-drive
+    stance: neutral
+    contested: false
+    quality: good
+    passage: >-
+      CHARLES: The train is scheduled to take three hours, and the drive takes four. So taking the train will
+      get us to Grandma's sooner. MONICA: Her house is forty minutes from the station, and we can't get a ride
+      until the bus at noon.
+    standard_form:
+    - 'P: The train takes three hours; the drive takes four.'
+    - 'U (unstated): The trip with the shorter time on the road gets you there sooner.'
+    - 'C: Taking the train will get us to Grandma''s sooner.'
+    - 'O: Her house is forty minutes from the station, with no ride until noon.'
+    map: P + U -> C; O -x U
+    why: >-
+      Lecture 3A: a step objection that brings in a new fact rather than a general principle. Monica does not
+      dispute the timetable; she shows the conclusion could be false even if it is right.
+    use: worked example
+    difficulty: 1
+  - id: u03-cw-community-garden
+    pattern: counterfeit objections
+    field: politics
+    domain: local government
+    era: current
+    author: course
+    work: A town meeting about an empty lot
+    year: 2026
+    checked: written
+    topic: community-garden
+    stance: for
+    proposition: The town should turn the empty lot on Pine Street into a community garden.
+    contested: false
+    quality: good
+    passage: >-
+      CUNÉGONDE: Thirty families are on the town's waiting list for garden plots, and the lot on Pine Street
+      has stood empty for six years. So the town should turn it into a community garden. FIRST NEIGHBOR: No, it
+      shouldn't. SECOND NEIGHBOR: So you want to ban building on every empty lot in town? THIRD NEIGHBOR: You
+      only want it because you'd get a plot.
+    standard_form:
+    - 'P1: Thirty families are on the waiting list for garden plots.'
+    - 'P2: The lot on Pine Street has stood empty for six years.'
+    - 'C: The town should turn it into a community garden.'
+    - 'X1: No, it shouldn''t. (bare denial)'
+    - 'X2: So you want to ban building on every empty lot? (straw man)'
+    - 'X3: You only want it because you''d get a plot. (attack on the speaker)'
+    map: P1 + P2 -> C; X1, X2, X3 attach to nothing
+    why: >-
+      Lecture 3A's worked example of counterfeits: none of the three replies gives a reason against a premise
+      or the step, so none gets a red arrow. A real objection would be, say, that the lot is already sold.
+    use: worked example
+    difficulty: 1
+  - id: u03-cw-brake-pads
+    pattern: ad hominem, fair
+    field: other
+    domain: consumer choices
+    era: current
+    author: course
+    work: A brother and sister at a garage
+    year: 2026
+    checked: written
+    topic: brake-pads
+    stance: neutral
+    contested: false
+    quality: mixed
+    passage: >-
+      THE MECHANIC: Your front brake pads are down to two millimeters. I measured them myself. Below three
+      millimeters, pads stop poorly in the rain. So you should replace them before your trip. CACAMBO, TO HIS
+      SISTER: Of course he says that. He gets paid for every repair.
+    standard_form:
+    - 'P1: Her front brake pads are down to two millimeters (he measured).'
+    - 'P2: Below three millimeters, pads stop poorly in the rain.'
+    - 'C: Paquette should replace her front brake pads before the trip.'
+    - 'O: He gets paid for every repair he talks customers into.'
+    map: P1 + P2 -> C; O -x P1
+    why: >-
+      Lecture 3A's mixed ad hominem case: the mechanic's interest is a fair reason to check P1, which rests on
+      his word, but it does not show P1 false, and it has no bearing on P2. The fix is a second look at the pads.
+      The figures are illustrative, not a safety standard.
+    use: worked example
+    difficulty: 2
+  - id: u03-cw-food-truck
+    pattern: mixed objections
+    field: economics
+    domain: work and business
+    era: current
+    author: course
+    work: Two partners in a food truck, with a cook and a cousin
+    year: 2026
+    checked: written
+    topic: food-truck-stadium
+    stance: for
+    proposition: The food truck should park by the stadium on game days.
+    contested: false
+    quality: good
+    passage: >-
+      ANNABELLA: We should park the food truck by the stadium on game days. Last Saturday we sold 300 dumplings
+      there, and the parking permit costs only $40 a day. CHARLES, HER PARTNER: We sold 300 because it was the
+      opening game. An ordinary game won't bring that crowd. A COOK AT THE NEXT TRUCK: The permit is no longer
+      $40. That was the summer rate; it's $90 now. ANNABELLA'S COUSIN: You just want to watch the games.
+    figures: Illustrative, inside the passage; not real prices or pay.
+    standard_form:
+    - 'P1: Last Saturday the truck sold 300 dumplings there.'
+    - 'P2: The parking permit costs only $40 a day.'
+    - 'U (unstated): Ordinary game days will sell about as well as last Saturday.'
+    - 'C: The truck should park by the stadium on game days.'
+    - 'O1: That was the opening game; an ordinary game won''t bring that crowd.'
+    - 'O2: The permit costs $90 now; $40 was the summer rate.'
+    - 'X: You just want to watch the games.'
+    map: P1 + P2 + U -> C; O1 -x U; O2 -x P2; X attaches to nothing
+    why: >-
+      Lecture 3A's closing exercise: one objection to the step, one to a premise, and one counterfeit, sorted
+      with the "where does the objection land?" procedure. The figures are illustrative.
+    use: worked example
+    difficulty: 2
+  - id: u03-cw-engine-originates
+    pattern: objection to premise
+    field: philosophy
+    domain: technology and AI
+    era: current
+    author: course
+    work: The kind of hopeful argument Ada Lovelace warned against, in our words
+    year: 2026
+    checked: written
+    topic: ada-lovelace
+    stance: neutral
+    contested: false
+    quality: mixed
+    passage: A machine like the Engine can come up with new ideas of its own. Whatever does that is thinking. So it can think.
+    standard_form:
+    - 'P1: A machine like the Engine can come up with new ideas of its own.'
+    - 'P2: Whatever comes up with new ideas of its own is thinking, not merely calculating.'
+    - 'C: A machine like the Engine can think.'
+    - 'O (Lovelace, shortened): It can do only what we know how to order it to perform.'
+    map: P1 + P2 -> C; O -x P1
+    why: >-
+      Lecture 3A: the passage is ours and nobody held it; Lovelace (1843, Note G) was guarding against
+      "exaggerated ideas" of the Engine. Only the objection keeps her words. Pair with u03-turing-lovelace,
+      where Turing answers her.
+    use: worked example
+    difficulty: 2
+  # ---------------- COURSE-WRITTEN FOR LECTURE 3A (space-crews world) ----------------
+  # Scenes written for the course in the worlds of Star Trek, Star Wars, The Martian and Dune. Not quotations:
+  # the characters are the stories', the words and some plot details are ours.
+  - id: u03-cw-trek-engines
+    pattern: objection to premise
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Star Trek'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: neutral
+    contested: false
+    quality: good
+    passage: >-
+      SCOTTY: The engines were fully repaired this morning, so we can outrun the warship that is chasing us.
+      UHURA: The repair log shows the crew replaced only half of the damaged parts.
+    standard_form:
+    - 'P: The engines were fully repaired this morning.'
+    - 'C: We can outrun the warship.'
+    - 'O: The log shows only half the damaged parts were replaced.'
+    map: P -> C; O -x P
+    why: Lecture 3A, first "Try it" (premise). Uhura says the premise is false.
+    use: practice
+    difficulty: 1
+  - id: u03-cw-dune-jamis
+    pattern: objection to step
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Dune'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: neutral
+    contested: false
+    quality: good
+    passage: >-
+      STILGAR: Paul beat Jamis, one of our best fighters, in a fair knife fight. So he is fit to lead us. CHANI:
+      Winning one fight shows he can fight, not that he can lead.
+    standard_form:
+    - 'P: Paul beat Jamis in a fair knife fight.'
+    - 'U (unstated): Whoever can win such a fight is fit to lead.'
+    - 'C: Paul is fit to lead.'
+    - 'O: Winning a fight shows he can fight, not that he can lead.'
+    map: P + U -> C; O -x U
+    why: Lecture 3A, first "Try it" (step). Chani grants the fight and denies it shows fitness to lead.
+    use: practice
+    difficulty: 1
+  - id: u03-cw-wars-unkar
+    pattern: objection to premise
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Star Wars'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: neutral
+    contested: false
+    quality: good
+    passage: >-
+      REY: Unkar pays more for engine parts than any other trader at the outpost, and he pays on the spot. So I
+      should sell this part to him. FINN: A trader at the far end of the outpost paid twice Unkar's price for the
+      same kind of part last week.
+    standard_form:
+    - 'P1: Unkar pays more for engine parts than any other trader.'
+    - 'P2: He pays on the spot.'
+    - 'C: Rey should sell this part to Unkar.'
+    - 'O: Another trader paid twice his price last week.'
+    map: P1 + P2 -> C; O -x P1
+    why: >-
+      Lecture 3A, "Try it: aim at the premise". Finn's counterexample makes P1 false.
+    use: practice
+    difficulty: 1
+  - id: u03-cw-martian-probe
+    pattern: objection to premise
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in The Martian'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: neutral
+    contested: false
+    quality: good
+    passage: >-
+      VINCENT KAPOOR: The probe has passed every safety test, and the launch window closes in two weeks. So we
+      can launch it on schedule. MINDY PARK: It hasn't passed every test. The final inspection was skipped to
+      save time.
+    standard_form:
+    - 'P1: The probe has passed every safety test.'
+    - 'P2: The launch window closes in two weeks.'
+    - 'C: We can launch it on schedule.'
+    - 'O: The final inspection was skipped.'
+    map: P1 + P2 -> C; O -x P1
+    why: >-
+      Lecture 3A, "Try it: aim at the premise". The skipped inspection is loosely after the novel and film, where
+      the rushed probe fails; the wording is ours.
+    use: practice
+    difficulty: 1
+  - id: u03-cw-voyager-tunnel
+    pattern: objection to step
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Star Trek: Voyager'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: neutral
+    contested: false
+    quality: good
+    passage: >-
+      HARRY KIM: The tunnel through space we've found cut ten years off the journey of the last ship that used
+      it. So it will cut ten years off ours. JANEWAY: That ship was a third the size of ours. A tunnel that
+      carried it might tear us apart.
+    standard_form:
+    - 'P: The tunnel cut ten years off the last ship''s journey.'
+    - 'U (unstated): What worked for that ship will work for ours.'
+    - 'C: It will cut ten years off ours.'
+    - 'O: That ship was a third our size.'
+    map: P + U -> C; O -x U
+    why: >-
+      Lecture 3A, "Try it: aim at the step". Janeway grants P and attacks the likeness the step assumes.
+    use: practice
+    difficulty: 1
+  - id: u03-cw-martian-purnell
+    pattern: ad hominem, counterfeit
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in The Martian'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: neutral
+    contested: false
+    quality: flawed
+    passage: >-
+      RICH PURNELL: My figures show the crew's ship can swing around Earth and reach Mars again with fuel to
+      spare. So they can go back for Watney. A MANAGER: Purnell? He sleeps at his desk and forgets what
+      day it is.
+    standard_form:
+    - 'P: The crew''s ship can swing around Earth and reach Mars with fuel to spare.'
+    - 'C: They can go back for Watney.'
+    - 'X: He sleeps at his desk and forgets what day it is.'
+    map: P -> C; X attaches to nothing
+    why: >-
+      Lecture 3A, "Try it: real or counterfeit?". The figures can be checked by anyone, so the remark about
+      Purnell bears on nothing. The manager is ours, not a character from the story.
+    use: practice
+    difficulty: 1
+  - id: u03-cw-wars-finn-shields
+    pattern: ad hominem, fair
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Star Wars'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: neutral
+    contested: false
+    quality: good
+    passage: >-
+      FINN: I worked at that base, and I know how to turn off its shields. So I can get us in. HAN SOLO: You
+      worked there cleaning floors.
+    standard_form:
+    - 'P1: Finn worked at the base.'
+    - 'P2: He knows how to turn off its shields.'
+    - 'C: He can get them in.'
+    - 'O: He only cleaned floors there.'
+    map: P1 + P2 -> C; O -x P2
+    why: >-
+      Lecture 3A, "Try it: real or counterfeit?". A remark about the speaker that is a real objection, because
+      P2 rests on Finn's own word about what he knows. After the film, where Finn worked in sanitation.
+    use: practice
+    difficulty: 2
+  - id: u03-cw-trek-quarantine
+    pattern: objection to step
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Star Trek'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: neutral
+    contested: false
+    quality: good
+    passage: >-
+      SPOCK: Every test shows the landing party carries no infection, so they can leave quarantine. DR. MCCOY:
+      These tests find only germs we already know, and nothing on that planet is known to us.
+    standard_form:
+    - 'P: Every test shows no infection.'
+    - 'U (unstated): If the tests find nothing, there is nothing to find.'
+    - 'C: The landing party can leave quarantine.'
+    - 'O: The tests find only known germs, and the planet''s are unknown.'
+    map: P + U -> C; O -x U
+    why: Lecture 3A, mixed practice (step). McCoy grants the results and denies they show safety.
+    use: practice
+    difficulty: 2
+  - id: u03-cw-dune-fremen-allies
+    pattern: ad hominem, counterfeit
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Dune'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: neutral
+    contested: false
+    quality: flawed
+    passage: >-
+      JESSICA: The Fremen know the deep desert, and there are far more of them than anyone has counted. So the
+      Duke should make them his allies. AN OFFICER: She's Bene Gesserit. They always have their own plans.
+    standard_form:
+    - 'P1: The Fremen know the deep desert.'
+    - 'P2: There are far more of them than anyone has counted.'
+    - 'C: The Duke should make them his allies.'
+    - 'X: She is Bene Gesserit, with plans of her own.'
+    map: P1 + P2 -> C; X attaches to nothing
+    why: >-
+      Lecture 3A, mixed practice (counterfeit). Her motives could be a reason to check a claim that rests on her
+      word, but the officer names no premise and does not say she is wrong.
+    use: practice
+    difficulty: 2
+  - id: u03-cw-wars-droid-crew
+    pattern: objection to premise
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Star Wars'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: neutral
+    contested: false
+    quality: good
+    passage: >-
+      LEIA: The droid R2-D2 has saved our lives many times, and he chose to stay with us when he could have left.
+      So he should be treated as crew, not sold. A TRADER: He didn't choose anything. He's a machine following
+      orders.
+    standard_form:
+    - 'P1: R2-D2 has saved their lives many times.'
+    - 'P2: He chose to stay when he could have left.'
+    - 'C: He should be treated as crew, not sold.'
+    - 'O: He chose nothing; he is a machine following orders.'
+    map: P1 + P2 -> C; O -x P2
+    why: >-
+      Lecture 3A, mixed practice (premise). Echoes Lovelace's objection earlier in the lecture; the trader
+      denies P2, not P1.
+    use: practice
+    difficulty: 2
+  - id: u03-cw-dune-worms
+    pattern: objection to step
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Dune'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: neutral
+    contested: false
+    quality: good
+    passage: >-
+      PAUL: No sandworm has come near the camp in three days, so it is safe to cross the open sand tonight.
+      CHANI: Worms come to any steady rhythm on the sand, whatever happened in the last three days.
+    standard_form:
+    - 'P: No worm has come near the camp in three days.'
+    - 'U (unstated): If no worm has come for three days, none will come tonight.'
+    - 'C: It is safe to cross tonight.'
+    - 'O: Worms come to any steady rhythm, whatever happened before.'
+    map: P + U -> C; O -x U
+    why: Lecture 3A, "Check yourself" question 1 (step).
+    use: check
+    difficulty: 1
+  - id: u03-cw-wars-recharge
+    pattern: objection to premise
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Star Wars'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: neutral
+    contested: false
+    quality: good
+    passage: >-
+      POE: The enemy's big gun needs ten minutes to recharge, and our bombers can reach it in eight. So we can hit
+      it before it fires again. ROSE: At the last battle it fired twice in four minutes.
+    standard_form:
+    - 'P1: The gun needs ten minutes to recharge.'
+    - 'P2: The bombers can reach it in eight.'
+    - 'C: They can hit it before it fires again.'
+    - 'O: At the last battle it fired twice in four minutes.'
+    map: P1 + P2 -> C; O -x P1
+    why: Lecture 3A, "Check yourself" question 2 (premise).
+    use: check
+    difficulty: 1
+  - id: u03-cw-martian-food
+    pattern: objection to step
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in The Martian'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: neutral
+    contested: false
+    quality: good
+    passage: >-
+      NASA'S CHIEF: Watney has survived on Mars for months on his own, so he can survive the extra months a rescue
+      will take. A NASA SPOKESPERSON: His food runs out before any rescue can arrive.
+    standard_form:
+    - 'P: Watney has survived on Mars for months.'
+    - 'U (unstated): Someone who has survived this long can survive a few months more.'
+    - 'C: He can survive until a rescue arrives.'
+    - 'O: His food runs out first.'
+    map: P + U -> C; O -x U
+    why: Lecture 3A, "Check yourself" question 3 (step, with the dashed box written out).
+    use: check
+    difficulty: 2
+  - id: u03-cw-trek-treaty
+    pattern: ad hominem, counterfeit
+    field: fiction
+    domain: space
+    era: current
+    author: course
+    work: 'Scene written for the course, set in Star Trek'
+    year: 2026
+    checked: written
+    topic: world-space-crews
+    stance: for
+    proposition: The Federation should sign the inspection treaty.
+    contested: false
+    quality: flawed
+    passage: >-
+      AN AMBASSADOR: The treaty lets each side inspect the other's ships, and both sides lose ships to the fighting
+      every year. So we should sign it. AN OFFICER: The ambassador's own family has traded with the Klingons for
+      years.
+    standard_form:
+    - 'P1: The treaty lets each side inspect the other''s ships.'
+    - 'P2: Both sides lose ships every year.'
+    - 'C: We should sign it.'
+    - 'X: His family has traded with the Klingons.'
+    map: P1 + P2 -> C; X attaches to nothing
+    why: >-
+      Lecture 3A, "Check yourself" question 4. Neither premise rests on the ambassador's word, so his family's
+      interests bear on nothing in the argument.
+    use: check
+    difficulty: 2
+  # ---------------- COURSE-WRITTEN FOR LECTURE 3A (philosophers, in our words) ----------------
+  - id: u03-cw-jackson-mary
+    pattern: objection to step
+    field: philosophy
+    domain: science and research
+    era: current
+    author: course
+    work: Frank Jackson's knowledge argument (1982), described in our words
+    year: 2026
+    checked: written
+    topic: knowledge-argument-mary
+    stance: neutral
+    contested: false
+    quality: good
+    passage: >-
+      Mary has learned every physical fact about how people see color. So she knows everything there is to know
+      about seeing red. OBJECTION: When she first walks out and sees a red rose, she learns something new: what
+      seeing red is like.
+    standard_form:
+    - 'P: Mary knows every physical fact about color vision.'
+    - 'U (unstated): Whoever knows every physical fact about seeing red knows everything about it.'
+    - 'C: She knows everything there is to know about seeing red.'
+    - 'O: On leaving the room she learns what seeing red is like.'
+    map: P + U -> C; O -x U
+    why: >-
+      Lecture 3A, "Try it: aim at the step". Jackson's thought experiment, described not quoted (after Wikipedia,
+      "Knowledge argument"); the passage is the view he argued against.
+    use: practice
+    difficulty: 2
+  - id: u03-cw-elisabeth-descartes
+    pattern: objection to premise
+    field: philosophy
+    domain: religion and ethics
+    era: current
+    author: course
+    work: Elisabeth of Bohemia's objection to Descartes (letters of 1643), described in our words
+    year: 2026
+    checked: written
+    topic: elisabeth-descartes
+    stance: neutral
+    contested: false
+    quality: good
+    passage: >-
+      DESCARTES: The mind has no size, shape or place. When I decide to raise my arm, my mind moves it. So something with no size or place can move a body. ELISABETH: Whatever moves a body
+      pushes it, and only something with size and place can push. I would sooner grant the mind size and place.
+    standard_form:
+    - 'P1: The mind has no size, shape or place.'
+    - 'P2: The mind moves the body.'
+    - 'O: Whatever moves a body pushes it, and only something with size and place can push.'
+    map: O -x P1 (she keeps P2 and gives up P1)
+    why: >-
+      Lecture 3A, "Try it: objections from philosophers". Described, not quoted; her phrasing in the letters is
+      longer and politer. The objection shows P1 and P2 cannot both stand, and she chooses to drop P1.
+    use: practice
+    difficulty: 3
+  - id: u03-cw-leibniz-mill
+    pattern: objection to step
+    field: philosophy
+    domain: science and research
+    era: current
+    author: course
+    work: Leibniz's mill (Monadology, 1714, section 17), described in our words, with a modern objection
+    year: 2026
+    checked: written
+    topic: leibniz-mill
+    stance: neutral
+    contested: false
+    quality: good
+    passage: >-
+      LEIBNIZ: Enlarge a thinking machine until you can walk inside it like a mill. You would see only parts
+      pushing parts, never a thought. So thought cannot come from parts pushing parts. AN OBJECTOR: Walk through a
+      brain enlarged the same way and you would see only cells. Brains still think.
+    standard_form:
+    - 'P: Inside the enlarged machine you would see only parts pushing parts, never a thought.'
+    - 'U (unstated): If you cannot see a thought among the parts, the parts do not make it.'
+    - 'C: Thought cannot come from parts pushing parts.'
+    - 'O: The same walk through a brain shows only cells, yet brains think.'
+    map: P + U -> C; O -x U
+    why: >-
+      Lecture 3A, "Try it: objections from philosophers". Leibniz wrote of perception; the passage simplifies.
+      The objection is a parallel case that grants the premise.
+    use: practice
+    difficulty: 3
+  - id: u03-cw-adams-horrendous
+    pattern: objection to premise
+    field: philosophy
+    domain: religion and ethics
+    era: current
+    author: course
+    work: Marilyn McCord Adams on horrendous evils (1999), described in our words
+    year: 2026
+    checked: written
+    topic: marilyn-adams
+    stance: neutral
+    contested: true
+    quality: good
+    passage: >-
+      A REPLY TO THE ARGUMENT FROM SUFFERING: Suffering makes people stronger and kinder, so a good God could have
+      a reason to allow it. ADAMS: Some suffering is so terrible that it breaks a person instead.
+    standard_form:
+    - 'P: Suffering makes people stronger and kinder.'
+    - 'C: A good God could have a reason to allow it.'
+    - 'O: Some suffering breaks a person instead.'
+    map: P -> C; O -x P
+    why: >-
+      Lecture 3A, "Try it: objections from philosophers". Adams's point is described, not quoted; the gloss of
+      "horrendous evils" is ours. She was a Christian philosopher answering a theodicy, not an atheist.
+    use: practice
+    difficulty: 2

@@ -44,6 +44,7 @@ units:
     summary: Where an objection lands, how to answer it, and when a debate can count as settled.
     lectures:
       - title: "Objecting to a premise or to the step"
+        deck: 03a-objections
       - title: "Replies, and when a debate is settled"
 
   - number: 4

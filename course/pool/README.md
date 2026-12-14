@@ -252,6 +252,7 @@ current issue, are left out) plus the finished decks and activities;
 | bank-fraud-alerts | economics and personal finance | – | u11 |
 | blood-pressure | health and medicine | – | u02 |
 | bottle-deposit-schemes | environment | – | u02 |
+| brake-pads | consumer choices | – | u03 |
 | breakfast-clubs | education (school) | – | u09 |
 | breast-screening | – | u11 | – |
 | bridge-closures | local government | – | u07 |
@@ -272,6 +273,7 @@ current issue, are left out) plus the finished decks and activities;
 | climate-science-consensus | – | u07 | – |
 | clinical-trial-volunteers | science and research | – | u06 |
 | college-athlete-pay | – | u12 | – |
+| community-garden | local government | – | u03 |
 | compulsory-school-sport | education (school) | – | u09 |
 | compulsory-voting | politics and government | – | u04 |
 | congestion-charging | transport | – | u01, u02 |
@@ -318,6 +320,7 @@ current issue, are left out) plus the finished decks and activities;
 | food-delivery-apps | public health | – | u09 |
 | food-hygiene-ratings | consumer choices | – | u04 |
 | food-price-rises | economics and personal finance | – | u10 |
+| food-truck-stadium | work and business | – | u03 |
 | football-concussions | – | u06 | – |
 | fossil-fuel-divestment | energy and climate | – | u12 |
 | four-day-week | work and business | deck 1 (a four-day school week, since removed from Activity 1) | u02 |
@@ -328,6 +331,7 @@ current issue, are left out) plus the finished decks and activities;
 | gig-worker-status | work and business | – | u05, u08 |
 | giving-to-distant-strangers | – | u02, u03, u12 | – |
 | green-belt-building | housing | – | u05 |
+| grill-gas-tank | family life | – | u03 |
 | herbal-remedies | health and medicine | – | u09 |
 | hire-e-scooters | transport | – | u01 |
 | home-genetic-tests | health and medicine | – | u11 |
@@ -341,6 +345,7 @@ current issue, are left out) plus the finished decks and activities;
 | inheritance-tax | family life | – | u01 |
 | intermittent-fasting | health and medicine | – | u07 |
 | iran-nuclear-deal | – | u05 | – |
+| job-offer-move | work and business | – | u03 |
 | junk-food-advertising | public health | – | u08 |
 | jury-trials | law and courts | – | u03, u10 |
 | keeping-overpayments | consumer choices | – | u12 |
@@ -427,6 +432,7 @@ current issue, are left out) plus the finished decks and activities;
 | tipping-prompts | consumer choices | – | u02 |
 | tourist-taxes | local government | – | u03 |
 | town-centre-parking | local government | – | u05 |
+| train-or-drive | travel | – | u03 |
 | travel-documents | international affairs | – | u04 |
 | treatment-of-detainees | – | u02 | – |
 | trophy-hunting | animals | – | u05, u12 |
@@ -445,6 +451,7 @@ current issue, are left out) plus the finished decks and activities;
 | wealth-tax | economics and personal finance | – | u01, u12 |
 | white-lies | family life | – | u12 |
 | who-psychology-studies | – | u06 | – |
+| written-driving-test | travel | – | u03 |
 | zoos | – | activities | – |
 
 ## When the file is done

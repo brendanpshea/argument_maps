@@ -21,14 +21,22 @@ topics:
   - { id: lisbon-earthquake, unit: 2, home: 02b, also: [3], match: [Lisbon earthquake, earthquake, Malagrida] }
   - { id: book-of-job,     unit: 2, home: 02b, also: [3], match: [Book of Job] }
   # replies to the Lisbon argument, moved from 2B to 3A (3A reopens the argument to map them)
-  - { id: job-whirlwind-eliphaz, unit: 3, match: [whirlwind, Eliphaz] }
+  - { id: job-whirlwind-eliphaz, unit: 3, home: 03a, also: ['03b'], match: [whirlwind, Eliphaz] }
   - { id: voltaire-lisbon-poem, unit: 2, home: 02b, also: [3], match: [Voltaire] }
-  - { id: voltaire-candide, unit: 3, match: [Candide, Pangloss] }
-  - { id: augustine-free-will, unit: 3, match: [Augustine] }
-  - { id: julian-of-norwich, unit: 3, match: [Julian of Norwich, all shall be well] }
+  - { id: voltaire-candide, unit: 3, home: 03a, also: ['03b'], match: [Candide, Pangloss] }
+  - { id: augustine-free-will, unit: 3, home: 03a, also: ['03b'], match: [Augustine] }
+  - { id: julian-of-norwich, unit: 3, home: 03a, also: ['03b'], match: [Julian of Norwich, all shall be well] }
   - { id: twain-little-bessie, unit: 3, match: [Little Bessie, Mark Twain] }
   - { id: wiesel-trial-of-god, unit: 2, home: 02b, also: [3], match: [Wiesel, Trial of God] }
-  - { id: marilyn-adams,   unit: 3, match: [McCord Adams] }
+  - { id: marilyn-adams,   unit: 3, home: 03a, also: ['03b'], match: [McCord Adams] }
+  # lecture 3A: Turing's list of objections, and the voices in its practice sets
+  - { id: turing-1950,     unit: 3, home: 03a, also: ['03b'], match: [Turing, imitation game, Heads in the Sand] }
+  - { id: ada-lovelace,    unit: 3, home: 03a, match: [Lovelace, Analytical Engine, Babbage] }
+  - { id: ad-hominem,      unit: 3, home: 03a, also: [7], match: [ad hominem] }
+  - { id: rice-davies,     unit: 3, home: 03a, also: [7], match: [Rice-Davies, "would, wouldn't he", Lord Astor] }
+  - { id: elisabeth-descartes, unit: 3, home: 03a, match: [Elisabeth of Bohemia, Elisabeth of the Palatinate] }
+  - { id: knowledge-argument-mary, unit: 3, home: 03a, match: [Frank Jackson, black-and-white room] }
+  - { id: leibniz-mill,    unit: 3, home: 03a, match: [Leibniz, Monadology] }
   - { id: michael-jordan,  unit: 1, home: 01b, match: [Michael Jordan] }
   - { id: dinosaurs-asteroid, unit: 1, home: 01b, also: [u01], match: [dinosaur, asteroid] }
   - { id: moneyball,       unit: 2, home: 02a, match: [Moneyball, Peter Brand] }
@@ -79,6 +87,14 @@ topics:
   - { id: house-prices,    unit: 2, home: 02b, match: [house prices] }
   - { id: hay-and-cows,    unit: 2, home: 02b, match: [hay crop] }
   - { id: wild-mushrooms,  unit: 2, home: 02b, match: [mushroom] }
+  # everyday examples in 3A
+  - { id: grill-gas-tank,  unit: 3, home: 03a, match: ['\bgrill', gas tank] }
+  - { id: job-offer-move,  unit: 3, home: 03a, match: [Denver] }
+  - { id: written-driving-test, unit: 3, home: 03a, match: [driving test] }
+  - { id: train-or-drive,  unit: 3, home: 03a, match: ['train or (the )?car', 'scheduled to take'] }
+  - { id: community-garden, unit: 3, home: 03a, match: [community garden, garden plots?, empty lot] }
+  - { id: brake-pads,      unit: 3, home: 03a, match: [brake pads?] }
+  - { id: food-truck-stadium, unit: 3, home: 03a, match: [food truck, dumplings?] }
   # --- fictional worlds for practice sets (see course/worlds.yaml); each is a family of works
   - { id: world-space-crews, unit: 3,  match: [Star Trek, Starfleet, Spock, Star Wars, Jedi, The Martian, Arrakis] }
   - { id: world-classic-fantasy, unit: 4, match: [Wonderland, Mad Hatter, Cheshire, Looking-Glass, Land of Oz, Emerald City, Neverland] }
