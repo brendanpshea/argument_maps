@@ -199,6 +199,10 @@ not a thirty-minute check. About twenty to twenty-five steps in six parts:
 
 Rules:
 
+- **At least one argument from the unit's ideas.** Besides the passages set in the unit's fictional
+  world, every activity has at least one novel argument on the philosophical themes of its two
+  lectures (in unit 3, machine minds and the problem of evil). It must be new: not an argument
+  from the slides. Write it as a plain two-person dialogue and quote nobody.
 - **A passage reads as what it is.** An explanation passage uses causal and
   explanatory words ("because", "that is why", "as a result", "which causes");
   an argument passage sounds like someone trying to convince.
