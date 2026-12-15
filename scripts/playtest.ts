@@ -1,0 +1,729 @@
+/**
+ * Play-testing with agents
+ *
+ * Work through a lesson step in plain text, seeing only what a student
+ * sees, and be graded by the app's real grading code (src/grading/*). The point is to find steps
+ * that are too hard, too easy or ambiguous by having a weak agent stand in for a student.
+ *
+ *   NODE_PATH=/opt/node22/lib/node_modules npx tsx scripts/playtest.ts <command> ...
+ *
+ *   list <lesson-id>                         numbered steps (part, step title, task type); no answers
+ *   show <lesson-id> <n> [--draft '<json>']  everything the student sees on step n, plus the answer format
+ *   answer <lesson-id> <n> '<json>' [--session <name>]
+ *                                            grade with the real grader, print what the student would
+ *                                            see, and log the attempt to <scratch>/playtest/<session>.jsonl
+ *   report <lesson-id> [--sessions a,b,c]    per step and session: tries until correct, first-try score;
+ *                                            first-try pass rate and mean tries; too hard / too easy flags
+ *   selftest <lesson-id>                     feeds each step's model answer (from the YAML) through `answer`
+ *
+ * THE RULE: the play-tester must not open the lesson YAML (or anything in lessons/, decks/, course/).
+ * It has only these commands. `show` prints no answers, hints, `why`, `explain`, `mistakes`,
+ * `strongHint` or YAML comments; the feedback appears only through `answer`, as in the app.
+ *
+ * Claims are named by the numbers a student sees (marked mode: the "(3)" in the passage; tap mode: the
+ * number of the tappable sentence; claim bank: B1, B2, ...), never by the YAML ids, which can give
+ * the structure away (`kc` for the conclusion). Answer formats:
+ *   map step      {"conclusion":"3","claims":["5"],"relations":[{"type":"support","from":["1","2"],"to":"3"}]}
+ *                 type: support | objection | explains; several `from` = premises that work together;
+ *                 `claims` is only for claims on the map that have no link; the answer is the WHOLE map.
+ *   conclusion    {"conclusion":"3"}
+ *   quiz          {"1":2,"2":[1,3],"3":"Straw man"}   keyed by question number; an option number
+ *                 (or its exact text), a list of them for "choose all that apply".
+ *   Not playable in text (none is used in units 1 to 3): highlight claim mode, reword and evaluate steps.
+ */
+import { existsSync, mkdirSync, readdirSync, readFileSync, appendFileSync } from 'node:fs';
+import { join, resolve } from 'node:path';
+import { parse as parseYaml } from 'yaml';
+import { compileLesson } from '../src/lesson/compile';
+import { tapSegments } from '../src/lesson/tapSegments';
+import { gradeStep } from '../src/grading/grade';
+import { checkQuiz, canCheckQuiz, GENERIC_WRONG, gradeQuestion, normalizeQuiz, quizFraction, quizPassed } from '../src/grading/quiz';
+import { coachProgress } from '../src/grading/coach';
+import { strongHint } from '../src/grading/escape';
+import { ESCAPE, ESCAPE_TASKS } from '../src/storage/score';
+import { stableShuffle } from '../src/model/shuffle';
+import { vocab } from '../src/model/vocab';
+import * as ops from '../src/model/ops';
+import { emptyMap, isBank, partIndexOf, partOf, type ArgumentMap, type ClaimSource, type Lesson, type QuizState, type RelationType, type Step } from '../src/model/types';
+
+const ROOT = resolve(import.meta.dirname, '..');
+const SCRATCH = process.env.PLAYTEST_DIR ?? '/tmp/claude-0/s/367444088462/scratchpad/playtest';
+
+// ---------------------------------------------------------------- loading
+
+function loadLesson(id: string): Lesson {
+  const dir = join(ROOT, 'lessons');
+  const images = existsSync(join(dir, 'images')) ? readdirSync(join(dir, 'images')) : [];
+  for (const file of readdirSync(dir).filter((f) => /\.ya?ml$/.test(f)).sort()) {
+    const source = readFileSync(join(dir, file), 'utf8');
+    if ((parseYaml(source) as { id?: string } | null)?.id === id) return compileLesson(source, file, { images });
+  }
+  throw new Error(`No lesson with id "${id}" in lessons/`);
+}
+
+/** The lesson ids that have an activity in course/course.yaml. */
+function unitLessonIds(): string[] {
+  const course = parseYaml(readFileSync(join(ROOT, 'course', 'course.yaml'), 'utf8')) as { units: { activity?: string }[] };
+  return course.units.flatMap((u) => (u.activity ? [u.activity] : []));
+}
+
+// ---------------------------------------------------------------- what a student can pick
+
+interface Item {
+  /** What the student calls it: "3" (a numbered claim or tappable sentence) or "B1" (claim bank). */
+  label: string;
+  text: string;
+  source: ClaimSource;
+  /** For the self-test only (never printed). */
+  claimId?: string;
+}
+
+/** Why a step can't be played in text, if it can't. */
+function unplayable(lesson: Lesson, i: number): string | undefined {
+  const step = lesson.steps[i];
+  if (step.task === 'reword' || step.task === 'evaluate') return `${step.task} steps are not playable in text`;
+  if (step.task !== 'quiz' && partOf(lesson, i).claimMode === 'highlight') return 'highlight claim mode (selecting words with the mouse) is not playable in text';
+  return undefined;
+}
+
+/** The claims in the passage (or tappable sentences) and claim bank the student can use on step `i`. */
+function visibleItems(lesson: Lesson, i: number): { passage: Item[]; bank: Item[] } {
+  const part = partOf(lesson, i);
+  const passage: Item[] = [];
+  if (part.claimMode === 'marked') {
+    for (let seg = part.start; seg <= i; seg++) {
+      Object.values(lesson.claims)
+        .filter((c) => !isBank(c.source) && c.source.segment === seg)
+        .sort((a, b) => (a.source as { start: number }).start - (b.source as { start: number }).start)
+        .forEach((c) => passage.push({ label: String(c.number), text: c.passageText, source: c.source, claimId: c.id }));
+    }
+  } else if (part.claimMode === 'tap') {
+    let n = 0;
+    for (let seg = part.start; seg <= i; seg++) {
+      const text = lesson.steps[seg].passage;
+      const claims = Object.values(lesson.claims).flatMap((c) => (isBank(c.source) || c.source.segment !== seg ? [] : [{ id: c.id, start: c.source.start, end: c.source.end }]));
+      for (const p of tapSegments(text, claims)) {
+        if (p.tappable) passage.push({ label: String(++n), text: text.slice(p.start, p.end).trim(), source: { segment: seg, start: p.start, end: p.end }, claimId: p.claimId });
+      }
+    }
+  }
+  const bank: Item[] = [];
+  if (lesson.steps[i].task === 'structure') {
+    const available = Object.values(lesson.claims).filter((c) => isBank(c.source) && (c.bankStep ?? 0) <= i && partOf(lesson, c.bankStep ?? 0) === part);
+    stableShuffle(available, (c) => c.id, lesson.id).forEach((c, k) => bank.push({ label: `B${k + 1}`, text: c.passageText, source: c.source, claimId: c.id }));
+  }
+  return { passage, bank };
+}
+
+/** The passage as shown: each claim (or tappable sentence) is preceded by its number. */
+function renderPassage(lesson: Lesson, i: number): string {
+  const part = partOf(lesson, i);
+  const out: string[] = [];
+  for (let seg = part.start; seg <= i; seg++) {
+    const text = lesson.steps[seg].passage;
+    if (!text) continue;
+    const isNew = seg === i && lesson.steps.slice(part.start, seg).some((s) => s.passage);
+    let body = text;
+    if (part.claimMode === 'marked' || part.claimMode === 'tap') {
+      const marks = Object.values(lesson.claims).flatMap((c) => (isBank(c.source) || c.source.segment !== seg ? [] : [{ id: c.id, start: c.source.start, end: c.source.end }]));
+      const items = visibleItems(lesson, i).passage;
+      const label = (start: number, end: number) => items.find((it) => !isBank(it.source) && it.source.segment === seg && it.source.start === start && it.source.end === end)?.label;
+      const pieces =
+        part.claimMode === 'marked'
+          ? (() => {
+              const sorted = [...marks].sort((a, b) => a.start - b.start);
+              const parts: { start: number; end: number; tappable: boolean }[] = [];
+              let pos = 0;
+              for (const m of sorted) {
+                if (m.start > pos) parts.push({ start: pos, end: m.start, tappable: false });
+                parts.push({ start: m.start, end: m.end, tappable: true });
+                pos = m.end;
+              }
+              if (pos < text.length) parts.push({ start: pos, end: text.length, tappable: false });
+              return parts;
+            })()
+          : tapSegments(text, marks);
+      body = pieces
+        .map((p) => {
+          const raw = text.slice(p.start, p.end);
+          if (!p.tappable) return raw;
+          // A piece may carry leading or trailing spaces (tap mode trims them): keep them outside the quotes.
+          const lead = raw.length - raw.trimStart().length;
+          const lab = label(p.start + lead, p.start + lead + raw.trim().length) ?? label(p.start, p.end);
+          return `${raw.slice(0, lead)}[${lab}] «${raw.trim()}»${raw.slice(raw.trimEnd().length)}`;
+        })
+        .join('');
+    }
+    out.push(isNew ? `--- New in this step ---\n${body}` : body);
+  }
+  return out.join('\n\n');
+}
+
+// ---------------------------------------------------------------- answers -> maps
+
+type Json = Record<string, unknown>;
+
+const cleanLabel = (v: unknown): string => String(v).trim().replace(/^[[(]|[\])]$/g, '').toUpperCase();
+
+function relationType(t: unknown): RelationType | undefined {
+  const s = String(t).toLowerCase();
+  if (s === 'support' || s === 'supports') return 'support';
+  if (['objection', 'objects', 'objects to', 'rebuttal', 'rebuts', 'object'].includes(s)) return 'objection';
+  if (['explains', 'explanation', 'explain'].includes(s)) return 'explanation';
+  return undefined;
+}
+
+/** Builds the student's map from an answer, or returns what is wrong with it. */
+function buildMap(lesson: Lesson, i: number, raw: unknown): { map: ArgumentMap } | { error: string } {
+  const step = lesson.steps[i];
+  const { passage, bank } = visibleItems(lesson, i);
+  const items = new Map([...passage, ...bank].map((it) => [it.label, it]));
+  const known = [...items.keys()].join(', ');
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return { error: 'The answer must be a JSON object, e.g. {"conclusion":"3","relations":[...]}' };
+  const a = raw as Json;
+  let map = emptyMap();
+  const ids = new Map<string, string>();
+  const add = (v: unknown): string | { error: string } => {
+    const label = cleanLabel(v);
+    const it = items.get(label);
+    if (!it) return { error: `There is no claim "${String(v)}" on this step. The claims you can use: ${known || '(none)'}` };
+    if (!ids.has(label)) {
+      map = ops.addNode(map, it.text, it.source);
+      ids.set(label, map.nodes[map.nodes.length - 1].id);
+    }
+    return ids.get(label)!;
+  };
+  if (step.task === 'conclusion') {
+    if (a.conclusion === undefined) return { error: 'Give the claim you pick as {"conclusion":"<number>"}.' };
+    const id = add(a.conclusion);
+    if (typeof id !== 'string') return id;
+    return { map: { ...map, conclusion: id } };
+  }
+  let conclusion: string | undefined;
+  if (a.conclusion !== undefined && a.conclusion !== null && a.conclusion !== '') {
+    const id = add(a.conclusion);
+    if (typeof id !== 'string') return id;
+    conclusion = id;
+  }
+  for (const c of Array.isArray(a.claims) ? a.claims : []) {
+    const id = add(c);
+    if (typeof id !== 'string') return id;
+  }
+  const relations = a.relations ?? [];
+  if (!Array.isArray(relations)) return { error: '"relations" must be a list of {"type","from","to"} objects.' };
+  for (const [k, r] of relations.entries()) {
+    const rel = r as Json;
+    const type = relationType(rel?.type);
+    if (!type) return { error: `Relation ${k + 1}: "type" must be support, objection or explains.` };
+    const from = Array.isArray(rel.from) ? rel.from : rel.from === undefined ? [] : [rel.from];
+    if (!from.length || rel.to === undefined || Array.isArray(rel.to)) return { error: `Relation ${k + 1}: give "from" (a list of claim numbers) and "to" (one claim number).` };
+    const fromIds: string[] = [];
+    for (const f of from) {
+      const id = add(f);
+      if (typeof id !== 'string') return id;
+      fromIds.push(id);
+    }
+    const to = add(rel.to);
+    if (typeof to !== 'string') return to;
+    map = ops.addRelation(map, type, fromIds, to);
+  }
+  return { map: { ...map, conclusion } };
+}
+
+// ---------------------------------------------------------------- attempt log
+
+interface Attempt {
+  lesson: string;
+  step: number;
+  attempt: number;
+  session: string;
+  answer: unknown;
+  score: number;
+  correct: boolean;
+  earned?: number;
+  possible?: number;
+  state?: QuizState;
+  ts: string;
+}
+
+const logPath = (session: string) => join(SCRATCH, `${session}.jsonl`);
+
+function readAttempts(session: string): Attempt[] {
+  const p = logPath(session);
+  if (!existsSync(p)) return [];
+  return readFileSync(p, 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l) as Attempt);
+}
+
+// ---------------------------------------------------------------- show
+
+const taskName = (lesson: Lesson, i: number) => {
+  const step = lesson.steps[i];
+  const part = partOf(lesson, i);
+  const guided = step.coach.length ? ', guided' : '';
+  switch (step.task) {
+    case 'quiz':
+      return 'quiz';
+    case 'conclusion':
+      return `pick the ${vocab(part.kind).conclusion}${guided}`;
+    case 'structure':
+      return `build a map (${part.claimMode} mode${guided})`;
+    default:
+      return step.task;
+  }
+};
+
+const answerLabelDoc = 'Name claims by the numbers shown: [3] in the passage, B1 in the claim bank.';
+
+function cmdList(id: string): string {
+  const lesson = loadLesson(id);
+  const lines = [`${lesson.title} (${lesson.id}): ${lesson.steps.length} steps`];
+  lesson.steps.forEach((s, i) => {
+    const part = partOf(lesson, i);
+    const bits = [lesson.parts.length > 1 ? `[${part.title ?? `Part ${partIndexOf(lesson, i) + 1}`}]` : '', s.title ?? '(untitled)', `(${taskName(lesson, i)})`];
+    const why = unplayable(lesson, i);
+    lines.push(`${String(i + 1).padStart(3)}. ${bits.filter(Boolean).join(' ')}${why ? `  ** not playable: ${why}` : ''}`);
+  });
+  return lines.join('\n');
+}
+
+const paragraphs = (t: string) => t.split(/\n\n/).join('\n\n');
+
+function quizBlocks(step: Step): number[][] {
+  const blocks: number[][] = [];
+  step.questions.forEach((q, i) => {
+    const last = blocks[blocks.length - 1];
+    if (q.group !== undefined && last && step.questions[last[0]].group === q.group) last.push(i);
+    else blocks.push([i]);
+  });
+  return blocks;
+}
+
+function renderQuiz(step: Step): { text: string; example: Record<string, unknown> } {
+  const out: string[] = [];
+  const example: Record<string, unknown> = {};
+  const alt = (img: { alt: string } | undefined) => (img?.alt ? `[Picture: ${img.alt}]` : '');
+  for (const block of quizBlocks(step)) {
+    const first = step.questions[block[0]];
+    if (first.definition !== undefined) {
+      out.push(`${first.prompt}`, 'Choose the term for each meaning. Each term is used at most once, and some may not be used at all.', 'Terms:');
+      first.options.forEach((o, k) => out.push(`  ${k + 1}) ${o.text}`));
+      block.forEach((i, n) => {
+        out.push(`Q${i + 1}. Meaning: ${step.questions[i].definition}`);
+        example[String(i + 1)] = n + 1;
+      });
+    } else if (first.group !== undefined) {
+      out.push(`${first.prompt}`, 'Choose one category for each item. Categories:');
+      first.options.forEach((o, k) => out.push(`  ${k + 1}) ${o.text}`));
+      block.forEach((i) => {
+        const q = step.questions[i];
+        out.push(`Q${i + 1}. ${q.passage ?? ''}${q.image ? ` ${alt(q.image)}` : ''}`);
+        example[String(i + 1)] = 1;
+      });
+    } else {
+      const q = first;
+      const i = block[0];
+      out.push(`Q${i + 1}. ${q.prompt}${q.select === 'all' ? ' (Choose all that apply.)' : ''}`);
+      if (q.passage) out.push(...q.passage.split(/\n\n/).map((p) => `    ${p}`));
+      if (q.image) out.push(`    ${alt(q.image)}`);
+      q.options.forEach((o, k) => out.push(`  ${k + 1}) ${o.text}`));
+      example[String(i + 1)] = q.select === 'all' ? [1, 2] : 1;
+    }
+    out.push('');
+  }
+  return { text: out.join('\n').trimEnd(), example };
+}
+
+function cmdShow(id: string, n: number, draft?: string): string {
+  const lesson = loadLesson(id);
+  const i = n - 1;
+  if (!Number.isInteger(i) || i < 0 || i >= lesson.steps.length) throw new Error(`${id} has steps 1 to ${lesson.steps.length}`);
+  const step = lesson.steps[i];
+  const part = partOf(lesson, i);
+  const out: string[] = [];
+  out.push(`=== ${lesson.title}: step ${n} of ${lesson.steps.length} ===`);
+  if (lesson.parts.length > 1) out.push(`Part ${partIndexOf(lesson, i) + 1} of ${lesson.parts.length}${part.title ? `: ${part.title}` : ''}`);
+  if (step.title) out.push(`Step: ${step.title}`);
+  out.push(`Task: ${taskName(lesson, i)}`);
+  const why = unplayable(lesson, i);
+  if (why) return [...out, '', `NOT PLAYABLE IN TEXT: ${why}.`].join('\n');
+  if (step.image?.alt) out.push(`[Picture: ${step.image.alt}]`);
+  out.push('', 'INSTRUCTIONS', step.instructions);
+  const passage = step.task === 'quiz' && !lesson.steps.slice(part.start, i + 1).some((s) => s.passage) ? '' : renderPassage(lesson, i);
+  if (passage) {
+    out.push('', 'PASSAGE');
+    out.push(
+      part.claimMode === 'tap'
+        ? 'Each numbered sentence can be added to the map by tapping it. Not every sentence belongs on the map. Unnumbered text is connecting words.'
+        : part.claimMode === 'marked'
+          ? 'Each numbered claim can be added to the map. Unnumbered text is not a claim.'
+          : '',
+    );
+    out.push(paragraphs(passage));
+  }
+  const { bank } = visibleItems(lesson, i);
+  if (bank.length) {
+    out.push('', 'CLAIM BANK', 'Arguments often rely on claims the author never states. Add any the argument needs. Not all of these are needed.');
+    bank.forEach((b) => out.push(`  [${b.label}] ${b.text}`));
+  }
+  if (step.task === 'structure' || step.task === 'conclusion') {
+    if (step.coach.length) {
+      // The app shows one instruction at a time, the first one not yet done on the student's map.
+      let draftMap = emptyMap();
+      if (draft) {
+        const built = buildMap(lesson, i, JSON.parse(draft));
+        if ('error' in built) throw new Error(built.error);
+        draftMap = built.map;
+      }
+      const current = coachProgress(lesson, step, draftMap, false).current;
+      const say = (c: { say: string; how?: string | false }) => `${c.say}${typeof c.how === 'string' ? ` ${c.how}` : ''}`.replace(/\*\*/g, '');
+      out.push('', 'GUIDED STEPS (a box that shows one instruction at a time)');
+      if (current < step.coach.length) out.push(`${draft ? 'With the draft map you gave, the box' : 'The box'} now says (instruction ${current + 1} of ${step.coach.length}): ${say(step.coach[current])}`);
+      else out.push('With the draft map you gave, every instruction is done: check your map.');
+      if (!draft) out.push('The next instruction appears when this one is done on your map. To see it, run show again with --draft \'<your map so far, in the answer format>\'.');
+    }
+    out.push('', 'ANSWER FORMAT', answerLabelDoc);
+    if (step.task === 'conclusion') {
+      out.push(`Pick the claim you think is the ${vocab(part.kind).conclusion}. Answer with one claim:`, '  {"conclusion":"<number>"}', '  (example of the shape only: {"conclusion":"4"})');
+    } else {
+      const V = vocab(part.kind);
+      out.push(
+        `Your answer is the WHOLE map as it stands after this step: mark the ${V.conclusion} ("conclusion"), list every link, and put any claim you want on the map that has no link under "claims".`,
+        'A link has a "type" (support, objection, or explains for explanations), "from" (one claim, or several claims that only work together as one reason) and "to" (one claim).',
+        '  {"conclusion":"<number>","claims":["<number>"],"relations":[{"type":"support","from":["<number>","<number>"],"to":"<number>"}]}',
+        '  (example of the shape only, with made-up numbers: {"conclusion":"9","relations":[{"type":"support","from":["7"],"to":"9"},{"type":"objection","from":["8"],"to":"7"}]})',
+      );
+    }
+  } else {
+    const { text, example } = renderQuiz(step);
+    out.push('', 'QUESTIONS', text);
+    out.push('', 'ANSWER FORMAT', 'Answer every question, by its number: an option number (or the option\'s exact text), or a list of numbers where it says "Choose all that apply".');
+    out.push('Questions you have already got right are locked: you need not answer them again.', `  (example of the shape only: ${JSON.stringify(example).slice(0, 160)})`);
+  }
+  return out.join('\n');
+}
+
+// ---------------------------------------------------------------- answer
+
+const ICON = { correct: '✓', partial: '½', wrong: '✗', missing: '○', note: 'ℹ' } as const;
+
+interface Outcome {
+  text: string;
+  correct: boolean;
+  score: number;
+  earned?: number;
+  possible?: number;
+  state?: QuizState;
+  /** True when the answer could not be checked (nothing is logged, as the app would not check either). */
+  invalid?: boolean;
+}
+
+/** Resolves one pick (a number, or the option's text) to an option index. */
+function optionIndex(options: { text: string }[], v: unknown): number | undefined {
+  if (typeof v === 'number' || (typeof v === 'string' && /^\d+$/.test(v.trim()))) {
+    const k = Number(v) - 1;
+    return k >= 0 && k < options.length ? k : undefined;
+  }
+  const k = options.findIndex((o) => o.text.trim().toLowerCase() === String(v).trim().toLowerCase());
+  return k >= 0 ? k : undefined;
+}
+
+function answerQuiz(lesson: Lesson, i: number, raw: unknown, prior: QuizState | undefined): Outcome {
+  const step = lesson.steps[i];
+  const qs = step.questions;
+  const fail = (text: string): Outcome => ({ text, correct: false, score: 0, invalid: true });
+  let state = normalizeQuiz(qs, prior);
+  const given: Json = Array.isArray(raw) ? Object.fromEntries(raw.map((v, k) => [String(k + 1), v])) : (raw as Json);
+  if (!given || typeof given !== 'object') return fail('The answer must be a JSON object keyed by question number, e.g. {"1":2,"2":[1,3]}');
+  for (const [key, value] of Object.entries(given)) {
+    const k = Number(key) - 1;
+    if (!Number.isInteger(k) || k < 0 || k >= qs.length) return fail(`There is no question "${key}". This step has questions 1 to ${qs.length}.`);
+    if (state.right[k]) continue; // locked
+    const q = qs[k];
+    const vs = Array.isArray(value) ? value : [value];
+    const picks: number[] = [];
+    for (const v of vs) {
+      const o = optionIndex(q.options, v);
+      if (o === undefined) return fail(`Question ${key}: no option "${String(v)}". Options are 1 to ${q.options.length}.`);
+      picks.push(o);
+    }
+    if (q.select === 'one' && picks.length > 1) return fail(`Question ${key}: choose just one option.`);
+    state.picks[k] = [...new Set(picks)].sort((a, b) => a - b);
+  }
+  // A term goes with one meaning at a time (match blocks).
+  for (const k of qs.keys()) {
+    const q = qs[k];
+    if (q.definition === undefined || !state.picks[k].length) continue;
+    const clash = qs.findIndex((o, j) => j !== k && o.group === q.group && o.definition !== undefined && state.picks[j][0] === state.picks[k][0]);
+    if (clash >= 0) return fail(`Questions ${k + 1} and ${clash + 1} both use the term "${q.options[state.picks[k][0]].text}". Each term is used at most once.`);
+  }
+  if (!canCheckQuiz(qs, state)) {
+    const left = qs.flatMap((_, k) => (state.right[k] || state.picks[k].length ? [] : [k + 1]));
+    return fail(`Answer every question to check. Not answered yet: ${left.join(', ')}`);
+  }
+  const { state: next, verdicts } = checkQuiz(qs, state);
+  const lines: string[] = [];
+  const blocks = quizBlocks(step);
+  qs.forEach((q, k) => {
+    const v = verdicts[k];
+    if (state.right[k]) return;
+    if (!v) return;
+    if (v.right) {
+      const messages = q.poll ? gradeQuestion(q, state.picks[k]).messages : [];
+      lines.push(`Q${k + 1} ✓ ${q.poll ? 'Answer recorded.' : 'Correct.'}${messages.length ? ' ' + messages.join(' ') : ''}${q.explain ? ` ${q.explain}` : ''}`);
+    } else {
+      const generic = v.messages[0] === GENERIC_WRONG;
+      lines.push(`Q${k + 1} ✗ ${generic ? GENERIC_WRONG : 'Not quite.'}${v.messages.filter((m) => m !== GENERIC_WRONG).map((m) => ` ${m}`).join('')}`);
+    }
+  });
+  for (const block of blocks) {
+    const first = qs[block[0]];
+    if (first.groupExplain && block.every((k) => next.right[k]) && !block.every((k) => state.right[k])) lines.push(first.groupExplain);
+  }
+  state = next;
+  const right = state.right.filter(Boolean).length;
+  const passed = quizPassed(state);
+  const head = `Result: ${right} of ${qs.length} questions right${passed ? '. All correct: step complete.' : '. Questions marked ✗ need another look; the ones you got right are locked.'}`;
+  return { text: [head, ...lines].join('\n'), correct: passed, score: quizFraction(state), state };
+}
+
+function answerMap(lesson: Lesson, i: number, raw: unknown, misses: number): Outcome {
+  const step = lesson.steps[i];
+  const part = partOf(lesson, i);
+  const built = buildMap(lesson, i, raw);
+  if ('error' in built) return { text: built.error, correct: false, score: 0, invalid: true };
+  const map = built.map;
+  if (step.task === 'conclusion' ? !map.conclusion : !map.nodes.length) return { text: 'Your map is empty. Add claims first.', correct: false, score: 0, invalid: true };
+  const r = gradeStep(lesson, i, map);
+  const pct = r.possible ? Math.round((100 * r.earned) / r.possible) : 0;
+  const correct = r.earned === r.possible;
+  const V = vocab(part.kind);
+  const scored = r.items.filter((it) => it.status !== 'note' && it.status !== 'correct');
+  const notes = r.items.filter((it) => it.status === 'note');
+  const lines = [`Result: ${r.earned} / ${r.possible} points (${pct}%)${correct ? ' CORRECT' : ' NOT fully right yet'}`];
+  if (!scored.length) lines.push(step.task === 'conclusion' ? `Yes, that's the ${V.conclusion}.` : 'Your map is correct.');
+  else scored.forEach((it) => lines.push(`${ICON[it.status]} ${it.message}`));
+  if (notes.length) {
+    lines.push('Also worth a look (no points):');
+    notes.forEach((it) => lines.push(`${ICON.note} ${it.message}`));
+  }
+  if (scored.length) lines.push(step.task === 'conclusion' ? 'Pick another claim and check again.' : 'Revise your map and check again.');
+  // The wording comparison appears once a map with free rewording is right.
+  if (part.rewording === 'free' && !scored.length) {
+    const modelReworded = Object.values(lesson.claims).filter((c) => c.modelText !== c.passageText && map.nodes.some((n) => r.mapping[n.id] === c.id));
+    if (modelReworded.length) {
+      lines.push('Compare your wording with the model wording (wording is not scored):');
+      modelReworded.forEach((c) => lines.push(`  yours: ${map.nodes.find((n) => r.mapping[n.id] === c.id)?.text}  |  model: ${c.modelText}`));
+    }
+  }
+  // Generous grading: a stronger hint after three wrong checks, the map after six.
+  if (!correct && lesson.grading === 'generous' && ESCAPE_TASKS.has(step.task) && misses >= ESCAPE.hintAfter) {
+    lines.push('', `Stuck? You have checked this step ${misses} times. Stronger hint (the app offers it behind a button): ${strongHint(lesson, i, r)}`);
+    if (misses >= ESCAPE.revealAfter) lines.push('The app now also offers "Show me the map and move on", for half credit on this step. (In a play-test: this counts as giving up.)');
+    else lines.push(`After ${ESCAPE.revealAfter} checks the app also lets a student have the map shown, for half credit.`);
+  }
+  if (step.coach.length) {
+    const progress = coachProgress(lesson, step, map, correct);
+    lines.push('', progress.current < step.coach.length ? `Guided box now says: ${step.coach[progress.current].say.replace(/\*\*/g, '')}` : 'Guided box: every instruction is done.');
+  }
+  return { text: lines.join('\n'), correct, score: r.possible ? r.earned / r.possible : 0, earned: r.earned, possible: r.possible };
+}
+
+/** Grades one answer against the lesson's real grader. `log` false: nothing is recorded (self-test). */
+function gradeAnswer(lesson: Lesson, n: number, json: string, session: string, log: boolean, prior: Attempt[] = []): Outcome {
+  const i = n - 1;
+  if (!Number.isInteger(i) || i < 0 || i >= lesson.steps.length) throw new Error(`${lesson.id} has steps 1 to ${lesson.steps.length}`);
+  const why = unplayable(lesson, i);
+  if (why) return { text: `Not playable in text: ${why}.`, correct: false, score: 0, invalid: true };
+  let raw: unknown;
+  try {
+    raw = JSON.parse(json);
+  } catch (e) {
+    return { text: `The answer is not valid JSON (${(e as Error).message}). See "show" for the format.`, correct: false, score: 0, invalid: true };
+  }
+  const mine = prior.filter((a) => a.lesson === lesson.id && a.step === n && a.session === session);
+  const solved = mine.some((a) => a.correct);
+  const step = lesson.steps[i];
+  const out =
+    step.task === 'quiz'
+      ? answerQuiz(lesson, i, raw, [...mine].reverse().find((a) => a.state)?.state)
+      : answerMap(lesson, i, raw, solved ? 0 : mine.filter((a) => !a.correct).length + 1);
+  if (log && !out.invalid) {
+    mkdirSync(SCRATCH, { recursive: true });
+    const line: Attempt = { lesson: lesson.id, step: n, attempt: mine.length + 1, session, answer: raw, score: out.score, correct: out.correct, earned: out.earned, possible: out.possible, state: out.state, ts: new Date().toISOString() };
+    appendFileSync(logPath(session), JSON.stringify(line) + '\n');
+  }
+  return out;
+}
+
+function cmdAnswer(id: string, n: number, json: string, session: string): string {
+  const lesson = loadLesson(id);
+  const prior = readAttempts(session);
+  const mine = prior.filter((a) => a.lesson === id && a.step === n && a.session === session);
+  const out = gradeAnswer(lesson, n, json, session, true, prior);
+  if (out.invalid) return `NOT CHECKED (this is not counted as an attempt)\n${out.text}`;
+  return `${id} step ${n}, attempt ${mine.length + 1} (session ${session})\n${out.text}`;
+}
+
+// ---------------------------------------------------------------- report
+
+function cmdReport(id: string, sessionsArg?: string): string {
+  const lesson = loadLesson(id);
+  const names = sessionsArg
+    ? sessionsArg.split(',').map((s) => s.trim()).filter(Boolean)
+    : existsSync(SCRATCH)
+      ? readdirSync(SCRATCH).filter((f) => f.endsWith('.jsonl')).map((f) => f.replace(/\.jsonl$/, '')).sort()
+      : [];
+  const all = names.map((s) => ({ s, attempts: readAttempts(s).filter((a) => a.lesson === id) }));
+  const out = [`Play-test report: ${lesson.title} (${id})`, `Sessions: ${names.join(', ') || '(none found in ' + SCRATCH + ')'}`, ''];
+  const skipped: string[] = [];
+  const cell = (list: Attempt[]) => {
+    if (!list.length) return '-';
+    const k = list.findIndex((a) => a.correct);
+    return `${k >= 0 ? `${k + 1} tries` : `gave up after ${list.length} (never right)`}, 1st ${Math.round(100 * list[0].score)}%`;
+  };
+  const untried: number[] = [];
+  let tooHard = 0;
+  let tooEasy = 0;
+  lesson.steps.forEach((step, i) => {
+    const n = i + 1;
+    const why = unplayable(lesson, i);
+    if (why) {
+      skipped.push(`${n} (${why})`);
+      return;
+    }
+    const per = all.map(({ s, attempts }) => ({ s, list: attempts.filter((a) => a.step === n).sort((a, b) => a.attempt - b.attempt) }));
+    const tried = per.filter((p) => p.list.length);
+    const firstRight = tried.filter((p) => p.list[0].correct).length;
+    const solvedTries = tried.flatMap((p) => {
+      const k = p.list.findIndex((a) => a.correct);
+      return k >= 0 ? [k + 1] : [];
+    });
+    const mean = solvedTries.length ? (solvedTries.reduce((a, b) => a + b, 0) / solvedTries.length).toFixed(1) : '-';
+    let flag = '';
+    if (tried.length >= 2 && firstRight === 0) {
+      flag = '  <== nobody right first try (too hard or ambiguous?)';
+      tooHard++;
+    } else if (tried.length >= 2 && firstRight === tried.length) {
+      flag = '  <== everybody right first try (too easy?)';
+      tooEasy++;
+    }
+    if (!tried.length) {
+      untried.push(n);
+      return;
+    }
+    out.push(`${String(n).padStart(3)}. ${step.title ?? '(untitled)'} (${taskName(lesson, i)})`);
+    out.push(`     ${per.map((p) => `${p.s}: ${cell(p.list)}`).join(' | ') || '(no sessions)'}`);
+    out.push(`     first-try pass rate: ${tried.length ? `${firstRight}/${tried.length} (${Math.round((100 * firstRight) / tried.length)}%)` : '-'}; mean tries until correct: ${mean}${solvedTries.length < tried.length ? ` (${tried.length - solvedTries.length} gave up)` : ''}${flag}`);
+  });
+  out.push('', `Flagged: ${tooHard} step(s) nobody got right first try, ${tooEasy} step(s) everybody did (flags need at least 2 sessions on the step).`);
+  if (untried.length) out.push(`Not attempted by any listed session: steps ${untried.join(', ')}`);
+  if (skipped.length) out.push(`Skipped, not playable in text: ${skipped.join('; ')}`);
+  return out.join('\n');
+}
+
+// ---------------------------------------------------------------- selftest
+
+/** The model answer of step `i` (answer `k`: 0 is the main one, later ones are `alternatives`) in the playtest format. */
+function modelAnswer(lesson: Lesson, i: number, k: number): string {
+  const step = lesson.steps[i];
+  if (step.task === 'quiz') {
+    const out: Record<string, unknown> = {};
+    step.questions.forEach((q, j) => {
+      const right = q.options.flatMap((o, x) => (o.correct ? [x + 1] : []));
+      out[String(j + 1)] = q.poll ? 1 : q.select === 'all' ? right : right[0];
+    });
+    return JSON.stringify(out);
+  }
+  const { passage, bank } = visibleItems(lesson, i);
+  const label = (claimId: string) => {
+    const canon = (c: string) => lesson.equivalent[c] ?? c;
+    const it = [...passage, ...bank].find((x) => x.claimId === claimId) ?? [...passage, ...bank].find((x) => x.claimId && canon(x.claimId) === canon(claimId));
+    if (!it) throw new Error(`step ${i + 1}: model answer uses a claim the student cannot see: ${claimId}`);
+    return it.label;
+  };
+  const a = step.answers[k];
+  if (step.task === 'conclusion') return JSON.stringify({ conclusion: label(a.conclusion) });
+  return JSON.stringify({
+    conclusion: label(a.conclusion),
+    relations: a.relations.map((r) => ({ type: r.type === 'explanation' ? 'explains' : r.type, from: r.from.map(label), to: label(r.to[0]) })),
+  });
+}
+
+function cmdSelftest(id: string): { text: string; failures: number } {
+  const lesson = loadLesson(id);
+  const lines: string[] = [];
+  let ok = 0;
+  let failures = 0;
+  let skipped = 0;
+  lesson.steps.forEach((step, i) => {
+    if (unplayable(lesson, i)) {
+      skipped++;
+      lines.push(`  step ${i + 1}: skipped (${unplayable(lesson, i)})`);
+      return;
+    }
+    const variants = step.task === 'quiz' ? 1 : step.answers.length;
+    for (let k = 0; k < variants; k++) {
+      const json = modelAnswer(lesson, i, k);
+      const out = gradeAnswer(lesson, i + 1, json, 'selftest', false);
+      const tag = variants > 1 ? ` (answer ${k + 1} of ${variants})` : '';
+      if (out.correct) ok++;
+      else {
+        failures++;
+        lines.push(`  step ${i + 1}${tag} FAILED: ${json}\n${out.text.split('\n').map((l) => '      ' + l).join('\n')}`);
+      }
+    }
+  });
+  return { text: `${id}: ${ok} model answers fully correct, ${failures} failed, ${skipped} steps skipped (${lesson.steps.length} steps)\n${lines.join('\n')}`.trimEnd(), failures };
+}
+
+// ---------------------------------------------------------------- main
+
+function main(argv: string[]): number {
+  const flag = (name: string) => {
+    const k = argv.indexOf(name);
+    if (k < 0) return undefined;
+    const v = argv[k + 1];
+    argv.splice(k, 2);
+    return v;
+  };
+  const session = flag('--session') ?? 'default';
+  const sessions = flag('--sessions');
+  const draft = flag('--draft');
+  const [cmd, id, step, json] = argv;
+  const usage = 'Usage: playtest.ts list <lesson> | show <lesson> <n> [--draft json] | answer <lesson> <n> <json> [--session s] | report <lesson> [--sessions a,b] | selftest <lesson|all>';
+  try {
+    switch (cmd) {
+      case 'list':
+        console.log(cmdList(id));
+        return 0;
+      case 'show':
+        console.log(cmdShow(id, Number(step), draft));
+        return 0;
+      case 'answer':
+        if (json === undefined) throw new Error(usage);
+        console.log(cmdAnswer(id, Number(step), json, session));
+        return 0;
+      case 'report':
+        console.log(cmdReport(id, sessions));
+        return 0;
+      case 'selftest': {
+        const ids = id === 'all' ? unitLessonIds() : [id];
+        let failures = 0;
+        for (const one of ids) {
+          const r = cmdSelftest(one);
+          console.log(r.text);
+          failures += r.failures;
+        }
+        return failures ? 1 : 0;
+      }
+      default:
+        console.error(usage);
+        return 2;
+    }
+  } catch (e) {
+    console.error((e as Error).message);
+    return 2;
+  }
+}
+
+process.exitCode = main(process.argv.slice(2));
