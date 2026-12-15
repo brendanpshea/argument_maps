@@ -609,7 +609,7 @@ Note: Three minutes. Both are written for the course. In the novel and the 2024 
 |---|---|---|
 | A flat denial | "No, it isn't." | Nowhere: it gives no reason. |
 | A claim nobody made | "So you want to ban everything?" | On a box that isn't in the argument. |
-| Attacking the speaker | "You would say that." | Usually nowhere. (Next slides: when it can land.) |
+| Attacking the speaker | "You would say that." | Usually nowhere: ad hominem. (Next slides: when it is fair.) |
 
 Reading:
 Some replies sound like objections and do nothing to the argument. Call them *counterfeit objections*: they have the look of an objection but no target on the map.
@@ -618,7 +618,7 @@ The first is a flat denial. "No, it isn't" is just the opposite conclusion, with
 
 The second attacks a claim nobody made. You met this in 2B as the straw man: pinning on a speaker a claim they would reject, because it is easier to knock down. On a map you can see what has happened: the objection's target is a box that is not in the argument at all. The charitable version of the argument is untouched.
 
-The third attacks the speaker instead of the argument: their character, their motives, their past. This is called *ad hominem*, Latin for "to the person". Usually it lands nowhere, because the premises and the step are the same whoever says them. But not always, and the next slides show the exception.
+The third attacks the speaker instead of the argument: their character, their motives, their past. Usually it lands nowhere, because the premises and the step are the same whoever says them. When it lands nowhere it is a fallacy called *ad hominem*, Latin for "to the person". But not every remark about a speaker is ad hominem, and the next slides show when one is fair.
 
 Note: Board: the three rows. Unit 7B treats attacks on the person in full; here students need the name, the default (it lands nowhere) and the exception (testimony). The straw man is named in 2B; recall it, don't re-teach it.
 
@@ -672,24 +672,26 @@ Note: Reference if short of time. Quotations checked against *Mind* 59 on archiv
 
 ---
 
-## Attacking the speaker: ad hominem
+## Attacking the speaker: when is it ad hominem?
 
 <!-- outcome: 4 teach -->
 
 ```flow dir=right
 q: Does any premise depend on taking this person's word?    [question]
-yes: Aim the doubt at that premise                          [key] @2
-no: It lands nowhere: a counterfeit                         [out] @3
+yes: Fair. Aim the doubt at that premise                    [key] @2
+no: Ad hominem. It lands nowhere                            [out] @3
 q -> yes : yes   @2
 q -> no : no     @3
 ```
 
 Reading:
-An **ad hominem** objection attacks the person instead of the argument: "you would say that", "look who's talking", "you're no expert". Most of the time it is a counterfeit, for the reason you saw at the town meeting. An argument's premises are true or false, and its step strong or weak, whoever says them. A liar can give a good argument; a saint can give a bad one.
+An **ad hominem** is a fallacy: it attacks the person when nothing in the argument depends on that person. "You would say that." "Look who's talking." "You're no expert." It is a counterfeit, for the reason you saw at the town meeting. An argument's premises are true or false, and its step strong or weak, whoever says them. A liar can give a good argument; a saint can give a bad one.
 
-But sometimes a premise *is* the speaker's word. "I saw the other car run the red light." "I measured it myself." "Trust me, I was there." When a premise rests on testimony, the only reason you have to believe it is that this person said so. Then the person's honesty, their interests and their chance to know become evidence about that premise. Doubting them is a fair objection, and it goes on that premise.
+But not every remark about a speaker's character is an ad hominem.
 
-So here is the test, and it is all you need: **does any premise depend on taking this person's word?** If yes, aim the doubt at that premise, and only that one. If no, the attack lands nowhere. Lecture 1B made a related point: explaining why someone believes something does not show it is false, but explaining away their *evidence* can remove a reason. When the evidence is the person's own word, an attack on the person can do exactly that.
+Sometimes a premise *is* the speaker's word. "I saw the other car run the red light." "I measured it myself." "Trust me, I was there." When a premise rests on testimony, the only reason you have to believe it is that this person said so. Then the person's honesty, their interests and their chance to know become evidence about that premise. Doubting them is a fair objection, not an ad hominem, and it goes on that premise.
+
+So here is the test, and it is all you need: **does any premise depend on taking this person's word?** If yes, aim the doubt at that premise, and only that one. If no, the attack lands nowhere, and it is an ad hominem. Lecture 1B made a related point: explaining why someone believes something does not show it is false, but explaining away their *evidence* can remove a reason. When the evidence is the person's own word, an attack on the person can do exactly that.
 
 Note: Two clicks. "Ad hominem" is Latin for "to the person"; unit 7B ("attacking the person") gives the full treatment, with the different kinds. Turing's surprise objection rests on his word ("Machines take me by surprise"), which is why he bothers to say his sloppy habits "do not throw any doubt on my credibility": worth pointing back to.
 
@@ -712,7 +714,7 @@ In June 1963 a political scandal in Britain reached a London courtroom. Mandy Ri
 
 The passage gives the lawyer's point in our words, as an argument: Lord Astor never had an affair with her or even met her, he says so himself, so her story about him is false. Only her answer is quoted.
 
-Is her reply an attack on the person? Yes: it is about Lord Astor's motives. So is it a counterfeit? Before you decide, use the test from the last slide. The next slide maps it.
+Is her reply about the person? Yes: it is about Lord Astor's motives. So is it an ad hominem? Before you decide, use the test from the last slide. The next slide maps it.
 
 Note: Two clicks: the marks, then the caption. Wording checked against Wikiquote, "Mandy Rice-Davies", which cites her memoir *Mandy* (1980, with Shirley Flack), pp. 137–138, and gives June 28, 1963; Wikipedia, "Mandy Rice-Davies", places it at Stephen Ward's committal hearing and has the lawyer (James Burge) pointing out that Astor "denied an affair or even having met her". Keep the background to "a political scandal": the details are not needed.
 
@@ -967,8 +969,8 @@ Note: Thirty seconds. Do not map a reply here.
 - Every **objection** has a **target**. Find it first.
 - An objection to a **premise** says it is false.
 - "That doesn't follow"? **Supply** the missing premise, then ask whether it is true.
-- A **counterfeit** has no target: a bare denial, a straw man, or an attack on the speaker.
-- **Ad hominem** lands only when a premise rests on the speaker's word.
+- A **counterfeit** has no target: a bare denial, a straw man, or an ad hominem.
+- **Ad hominem** is a fallacy: attacking the speaker when no premise rests on the speaker's word. When one does, doubting the speaker is fair.
 
 Reading:
 If you remember one thing, remember to ask of every objection, your own included: *what is it aimed at?* There are only two real targets, a premise or the step, and they match 1A's two questions. When the target is the step, do not stop at "that doesn't follow". Ask what would have to be true for the conclusion to follow, write it in as charitably as you can, and then ask whether *that* is true. The arguer learns what to defend, and the objector gets something definite to aim at. Everything else is a counterfeit, however hard it hits. The Lisbon replies showed how much this matters: for centuries, people answering that argument have aimed at the claim it never said, the one you supplied in 2B.
@@ -985,12 +987,12 @@ Note: One minute.
 
 | Term | Meaning |
 |---|---|
-| **Objection** | A reason to doubt one part of an argument: a premise or the step. |
-| **Target** | The part of the argument an objection doubts. On a map, the box its arrow points at. |
-| **Objection to a premise** | Says a stated premise is false. Answers "are the premises true?" |
-| **Objection to the step** | Grants the premises and says the conclusion could still be false. Supply the unstated premise the step needs, then aim at it. |
-| **Counterfeit objection** | Looks like an objection but has no target: a bare denial, a straw man, an irrelevant attack. |
-| **Ad hominem** | An attack on the person. A counterfeit unless a premise rests on that person's word. |
+| **Objection** | A reason to think one part of an argument is wrong. |
+| **Target** | The part of an argument that an objection is aimed at. On a map, the box its arrow points at. |
+| **Objection to a premise** | Says that one of the speaker's reasons is false. |
+| **Objection to the step** | Says that even if the reasons are true, the conclusion could be false. |
+| **Counterfeit objection** | Sounds like disagreement but gives no reason against any part of the argument. |
+| **Ad hominem** | A fallacy: attacks the speaker when nothing in the argument depends on taking the speaker's word. |
 
 Reading:
 This is your glossary for the lecture, alongside the terms from 2B (gap, unstated premise, the principle of charity, straw man). If you can explain each term and give an example of your own, you are ready for the unit activity.

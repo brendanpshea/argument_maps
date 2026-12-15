@@ -5,7 +5,7 @@ description: >-
   what each reply does; build a guided map with an objection; place objections
   on the premise they deny; supply the premise behind "that doesn't follow";
   leave counterfeits without an arrow; map replies that deny an objection or
-  show it falls short; then map a whole exchange on your own and say where the
+  show it does no harm; then map a whole exchange on your own and say where the
   debate stands. Two of the warm-up exchanges are about God,
   and one map asks whether a brain made of chips would still have a mind.
   Goes with lectures 3A and 3B. About an hour and a half.
@@ -62,39 +62,39 @@ parts:
           - match:
               prompt: Key words
               pairs:
+                - term: Objection
+                  meaning: A reason to think one part of an argument is wrong.
+                  hint: Which word names a reason against an argument, rather than a reason for it?
                 - term: Target
-                  meaning: The part of an argument an objection doubts. On a map, the box its arrow points at.
-                  hint: Is this a kind of objection, or the thing an objection is aimed at?
-                - term: Objection to a premise
-                  meaning: Says that one of the stated reasons is false.
-                  hint: Does it deny something the speaker said, or grant everything the speaker said?
-                - term: Objection to the step
-                  meaning: Grants the premises and says the conclusion could still be false.
-                  hint: Does it deny something the speaker said, or grant everything the speaker said?
+                  meaning: The part of an argument that an objection is aimed at.
+                  hint: On a map, this is the box the red arrow points at.
+                - term: Unstated premise
+                  meaning: A claim the argument needs but the speaker never says.
+                  hint: You supply this one from the claim bank.
                 - term: Counterfeit objection
-                  meaning: Looks like an objection but has no target, such as a bare "no" or a claim nobody made.
-                  hint: Does this kind of reply land anywhere on the map?
+                  meaning: Sounds like disagreement but gives no reason against any part of the argument.
+                  hint: 'Think of a bare "no", or "you would say that".'
                 - term: Ad hominem
-                  meaning: An attack on the speaker. It lands only when a premise rests on that person's word.
-                  hint: Is it aimed at what was said, or at who said it?
+                  meaning: A fallacy. Attacks the speaker when nothing in the argument depends on taking the speaker's word.
+                  hint: The Latin means "to the person".
+                - term: Straw man
+                  meaning: Attacks a weaker claim than the one the speaker made.
+                  hint: It is easy to knock down, because it isn't the real thing.
                 - term: Reply
-                  meaning: An objection aimed at an objection. On a map, its arrow reads "rebuts".
-                  hint: What is its arrow aimed at, an argument's premise or another objection?
-                - term: Falls short
-                  meaning: What a reply says when it grants the objection's claim and denies the premise the objection needs.
-                  hint: Does this reply say the objection's claim is false, or that it doesn't reach its target?
-                - term: Concede and repair
-                  meaning: Grant that the objection lands, then change a premise or narrow the conclusion.
-                  hint: Does the arguer fight the objection here, or accept it and fix the argument?
+                  meaning: A reason to think an objection is wrong.
+                  hint: It comes third, after the argument and the objection.
+                - term: Standing objection
+                  meaning: An objection that nobody has answered yet.
+                  hint: It is still on its feet.
               extra:
-                - Standing objection
-                - Unstated premise
+                - Intermediate conclusion
+                - Indicator word
               hint: Go back to the key-terms slides at the end of lectures 3A and 3B.
               explain: >-
-                Two terms were left over. A standing objection is one nobody has
-                answered, so its target is marked challenged. An unstated premise
-                is the claim you supply when an objection says "that doesn't
-                follow". You will use both below.
+                Two terms were left over, both from earlier units. An
+                intermediate conclusion is a claim that is supported and also
+                supports something else. An indicator word, such as "so" or
+                "because", signals a conclusion or a premise.
 
       - task: quiz
         title: Targets, counterfeits and marks
@@ -128,19 +128,24 @@ parts:
             options:
               - text: Usually they land nowhere, because the premises are true or false whoever says them.
                 correct: true
+              - text: An attack on the speaker that lands nowhere is the fallacy called ad hominem.
+                correct: true
               - text: When a premise rests on the speaker's word alone, a doubt about the speaker is a fair objection to that premise.
                 correct: true
               - text: Even then, the doubt lands on that one premise, not on the whole argument.
                 correct: true
               - text: An attack on the speaker always lands on the conclusion.
                 why: Use the test from lecture 3A. What does the attack have to bear on for it to land anywhere?
+              - text: Every doubt about a speaker's honesty is an ad hominem.
+                why: What if a premise rests on that speaker's word alone? Is doubting them a fallacy then?
               - text: If the speaker has something to gain, the argument must be a bad one.
                 why: Can someone with something to gain still give premises that anyone can check?
             hint: 'Ask the test question from lecture 3A: does any premise depend on taking this person''s word?'
             explain: >-
               A liar can give a good argument, and a saint a bad one. The
               speaker matters only where the argument asks you to take their
-              word for something.
+              word for something. There a doubt about the speaker is fair.
+              Everywhere else it is an ad hominem.
 
           - prompt: Which of the following are true about the marks on a map and where a debate stands?
             select: all
@@ -265,19 +270,19 @@ parts:
           In each exchange someone argues, someone objects, and the first
           speaker answers. One exchange is about God; the rest are set in the
           unit's stories. Look only at the last line. Does it deny the
-          objection, grant it and show it falls short, concede and change the
-          plan, or do nothing at all?
+          objection is false? Say it is true but doesn't hurt the argument?
+          Accept it and change the plan? Or not answer it at all?
         questions:
           - classify:
               prompt: What does the last reply do?
-              categories: [Denies the objection, Says it falls short, Concedes and repairs, "Nothing: a counterfeit"]
+              categories: [Says the objection is false, "Says it is true, but doesn't hurt the argument", Accepts it and changes the plan, Doesn't answer it]
               items:
                 - text: >-
                     Bo-Katan: "We should land on the north side of the canyon: the
                     ground is flat there." Din: "The north side is patrolled at
                     dawn." Bo-Katan: "Not anymore. The patrols stopped when the
                     outpost was abandoned last month."
-                  answer: Denies the objection
+                  answer: Says the objection is false
                   hint: Does Bo-Katan grant that the north side is patrolled?
                   explain: She says Din's claim is false, and gives a reason he can check.
                 - text: >-
@@ -285,7 +290,7 @@ parts:
                     dunes: it gets the morning dew." Harah: "The west side gets
                     the hottest afternoon sun." Kynes: "True, but this grass was
                     bred for heat. All it needs is the dew to take root."
-                  answer: Says it falls short
+                  answer: "Says it is true, but doesn't hurt the argument"
                   hint: Kynes says "True, but…". What does Harah's objection need for it to count against the plan?
                   explain: >-
                     Kynes grants the afternoon sun. Harah's objection needs "the
@@ -295,14 +300,14 @@ parts:
                     "Not through this interference. The transporter can only take
                     two at a time." Kim: "Fair enough. We'll send them down in
                     pairs."
-                  answer: Concedes and repairs
+                  answer: Accepts it and changes the plan
                   hint: Does Kim deny Tuvok's point, or accept it and change the plan?
                   explain: Kim grants that the objection lands and narrows his plan to something it doesn't touch.
                 - text: >-
                     Lando: "Qi'ra should fly the cargo run: she knows the route."
                     Han: "She wrecked a shuttle on that route last month." Lando:
                     "Han, you just want the job yourself."
-                  answer: "Nothing: a counterfeit"
+                  answer: Doesn't answer it
                   hint: Does Han's objection rest on his word alone, or is the wreck on record?
                   explain: >-
                     Lando's reply is about Han, and nothing in Han's objection
@@ -312,21 +317,21 @@ parts:
                     Lewis: "We'll run the engine test at noon, when the whole crew
                     is awake." Beck: "Martinez sleeps at noon after his night
                     shift." Lewis: "Then we'll run it at four, once he's up."
-                  answer: Concedes and repairs
+                  answer: Accepts it and changes the plan
                   hint: Does Lewis say Beck is wrong about Martinez?
                   explain: She accepts the objection and changes the time, keeping what was good in the plan.
                 - text: >-
                     Irulan: "Keep the old trade route: it's the shortest way to the
                     city." Gurney: "Raiders hit two caravans on it this month."
                     Irulan: "So you want us never to travel again?"
-                  answer: "Nothing: a counterfeit"
+                  answer: Doesn't answer it
                   hint: Did Gurney say they should never travel again?
                   explain: Irulan answers a claim Gurney never made, so his objection is left standing.
                 - text: >-
                     Dax: "Let's take the runabout through the wormhole tonight: no
                     ships are due." O'Brien: "A cargo ship is due at midnight."
                     Dax: "It cancelled this morning. It's in the docking log."
-                  answer: Denies the objection
+                  answer: Says the objection is false
                   hint: Does Dax grant that a cargo ship is due?
                   explain: Dax says O'Brien's claim is false, and points to a log anyone can read.
                 - text: >-
@@ -338,7 +343,7 @@ parts:
                     Ruth: "Granted, love has to be free. But knowing someone is
                     there doesn't force you to love them. Plenty of children know
                     their parents exist and don't love them."
-                  answer: Says it falls short
+                  answer: "Says it is true, but doesn't hurt the argument"
                   hint: Ruth grants that love has to be free. What else would Omar's objection need, for it to show that God might stay hidden?
                   explain: >-
                     Omar's objection needs "if God were plain to see, people could
@@ -1029,7 +1034,7 @@ parts:
                 correct: true
               - text: The marks show that the droids really have gone.
                 why: The map works the marks out from its arrows. Can it tell whether those really are wrecks?
-              - text: Rex's reply grants what Ahsoka saw and says it falls short.
+              - text: Rex's reply agrees with what Ahsoka saw and says it doesn't hurt his argument.
                 why: Does Rex grant that those are tanks?
             hint: Follow the arrows from the newest box back to the argument.
             explain: >-
@@ -1067,11 +1072,12 @@ parts:
       - id: kb4
         text: The Harkonnens will never stop patrolling the desert.
     steps:
-      - title: "Guided map: a reply that says the objection falls short"
+      - title: "Guided map: a reply that says \"true, but…\""
         instructions: >-
           Paul's band must slip through a narrow pass, the eastern gap, without
           meeting an enemy Harkonnen patrol. Kynes objects, and Paul replies.
-          His reply says her objection falls short. Follow the steps in the box.
+          He agrees with what she says, and argues that it doesn't hurt his
+          argument. Follow the steps in the box.
         passage: |
           Paul: {{k1|The Harkonnen patrol passes the eastern gap only at noon}},
           and {{k2|we'll be through the gap by ten.}}
@@ -1162,11 +1168,11 @@ parts:
                 why: Did Paul deny it? He said "True, but…".
               - text: Because Paul spoke last, he has won.
                 why: Do the marks depend on who spoke last, or on which objections stand?
-            hint: A reply that says an objection falls short leaves the objection's own claim alone.
+            hint: A "true, but…" reply leaves the objection's own claim alone.
             explain: >-
               Kynes's claim survives, and her objection fails anyway, because
-              the premise it needs is challenged. That is what "falls short"
-              looks like on a map.
+              the premise it needs is challenged. That is what a "true, but…"
+              reply looks like on a map.
           - prompt: >-
               Kynes answers Paul: "The Baron is off-world. While he is away,
               each captain sets the patrol's hours." What does her answer do?
@@ -1272,7 +1278,7 @@ parts:
                 correct: true
               - text: The premise from the bank is marked answered.
                 correct: true
-              - text: Priya's reply denies Leo's objection, rather than granting it and saying it falls short.
+              - text: Priya's reply says Leo's objection is false. She does not agree with it and say "true, but…".
                 correct: true
               - text: The map shows that a brain made of chips would have a mind.
                 why: Does a map show that a conclusion is true, or only how the reasons and objections stand so far? Could Leo answer back?
@@ -1473,8 +1479,8 @@ parts:
                 why: Ask what would have to be true for the conclusion to follow, then pick the smallest claim the speaker would accept.
               - text: Deciding when an attack on the speaker lands
                 why: Use the test from lecture 3A. Does any premise depend on taking this person's word?
-              - text: Telling a reply that denies from one that says the objection falls short
-                why: Look for "True, but…". A reply that grants the objection's claim is saying it falls short.
+              - text: Telling a reply that says the objection is false from one that says "true, but…"
+                why: Look for "True, but…". A reply that agrees with the objection's claim is saying it doesn't hurt the argument.
               - text: Deciding whether a debate is settled, open or stalled
                 why: Read the marks first, then ask what the latest moves add.
               - text: Using the mapping tool

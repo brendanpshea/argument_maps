@@ -1008,14 +1008,13 @@ Note: One minute.
 
 | Term | Meaning |
 |---|---|
-| **Reply** (rebuttal) | An answer to an objection: an objection aimed at an objection. On a map, "rebuts". |
-| **Deny it** | A reply that says the objection's claim is false. |
-| **Falls short** | A reply that grants the objection's claim and denies the premise the objection needs. |
-| **Concede and repair** | Grant that the objection lands, then change a premise or narrow the conclusion. |
+| **Reply** (rebuttal) | A reason to think an objection is wrong. On a map, its arrow reads "rebuts". |
+| **Concede** | Agree that the other person's point is true. |
 | **Anticipated objection** | An objection a writer raises and answers before anyone else can. |
-| **Standing objection** | One that nobody has answered; its target is marked challenged. |
-| **Challenged / answered** | A box with a standing objection / a box whose objections have all been rebutted. |
-| **Settled / open / stalled** | Nothing in dispute / an objection stands and new reasons keep coming / an objection stands and nothing new comes. |
+| **Standing objection** | An objection that nobody has answered yet. Its target is marked challenged. |
+| **Challenged** | Marks a box that has a standing objection. |
+| **Answered** | Marks a box whose objections have all been replied to. |
+| **Settled, open, stalled** | Where a debate stands. Settled: no objection is left standing. Open: one stands, and new reasons keep coming. Stalled: one stands, and nobody has anything new to say. |
 
 Reading:
 This is your glossary for the lecture, alongside the terms from 3A (objection, target, counterfeit, attacking the speaker). If you can explain each term and give an example of your own, you are ready for the unit activity.
