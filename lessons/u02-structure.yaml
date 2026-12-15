@@ -566,8 +566,8 @@ parts:
             hint: She agrees about the late defeats. What does she say they show?
             explain: >-
               She gives a different explanation of the same results, so she
-              aims at the first link in the chain. Donald's "That isn't bad
-              luck" rules out one rival, but not hers. And if that link
+              aims at the first link in the chain. Donald waves away bad luck
+              without giving a reason, and he never considers hers. And if that link
               breaks, everything above it in the chain loses its support.
 
   # ------------------------------------------------------------------
@@ -665,8 +665,9 @@ parts:
         instructions: >-
           Irene is moving out of a rented apartment. The property manager has kept
           part of her deposit, the money she paid at the start to cover any
-          damage, and she emails them. Her argument has one premise, one
-          conclusion and a gap. You will fill the gap from the claim bank.
+          damage, and she emails them. The first sentence only says what
+          happened. After that her argument has one premise, one conclusion
+          and a gap. You will fill the gap from the claim bank.
           Follow the steps in the box.
         passage: |
           {{d0|You have kept $300 of my deposit to repaint the living room.}}
@@ -980,6 +981,8 @@ parts:
             message: What does Mary draw from the shortage of hands before she reaches her conclusion? Look for "So".
           - relation: { type: support, from: [v5], to: v0 }
             message: What does Mary draw from the mixed teams before she reaches her conclusion? Look for "So".
+          - relation: { type: support, from: [v7], to: v8 }
+            message: Is not knowing what you want to do a reason to believe that a year of work beats a college course? Or does Mary need both claims, side by side, to make her third point?
           - relation: { type: support, from: [v8], to: v7 }
             message: Is a year of work a reason to think high school graduates don't know what they want? Or do the two work side by side?
           - relation: { type: support, from: [v3], to: v6 }

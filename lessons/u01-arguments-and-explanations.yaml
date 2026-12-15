@@ -43,7 +43,7 @@ parts:
               prompt: "Key words from lecture 1A: arguments"
               pairs:
                 - term: Claim
-                  meaning: A sentence that is true or false.
+                  meaning: A sentence that says something is so. It may be true or it may be false.
                   hint: Can a question or an order be one of these?
                 - term: Argument
                   meaning: One or more premises offered as reasons for a conclusion.

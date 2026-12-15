@@ -109,7 +109,7 @@ parts:
                 correct: true
               - text: To put it on a map, you first supply the premise the step needs, and then aim the objection at that premise.
                 correct: true
-              - text: 'It answers the first of the two questions from lecture 1A: if the premises were true, would they support the conclusion?'
+              - text: It is about whether the premises support the conclusion, not about whether the premises are true.
                 correct: true
               - text: It says that one of the stated premises is false.
                 why: That is the other kind of target. Does someone who says "that doesn't follow" deny anything the speaker said?
