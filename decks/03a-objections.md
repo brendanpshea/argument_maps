@@ -970,7 +970,7 @@ Note: Thirty seconds. Do not map a reply here.
 - An objection to a **premise** says it is false.
 - "That doesn't follow"? **Supply** the missing premise, then ask whether it is true.
 - A **counterfeit** has no target: a bare denial, a straw man, or an ad hominem.
-- **Ad hominem** is a fallacy: attacking the speaker when no premise rests on the speaker's word. When one does, doubting the speaker is fair.
+- **Ad hominem** is a fallacy: attacking a speaker whose word no premise rests on.
 
 Reading:
 If you remember one thing, remember to ask of every objection, your own included: *what is it aimed at?* There are only two real targets, a premise or the step, and they match 1A's two questions. When the target is the step, do not stop at "that doesn't follow". Ask what would have to be true for the conclusion to follow, write it in as charitably as you can, and then ask whether *that* is true. The arguer learns what to defend, and the objector gets something definite to aim at. Everything else is a counterfeit, however hard it hits. The Lisbon replies showed how much this matters: for centuries, people answering that argument have aimed at the claim it never said, the one you supplied in 2B.
