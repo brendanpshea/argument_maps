@@ -193,7 +193,7 @@ Note: Four minutes. All three are written for the course; facts used are recorde
 A: ferries on the winter timetable | ferry on the winter timetable
 B: ferries from Pier 2 | ferry from Pier 2
 x: the 7:10
-dots: A&B 3, B 2 @2, out 2 @3
+dots: A&B 3 @1, B 2 @2, out 2 @3
 x in: A&B @4
 say: All A are B @5 | x is an A @5
 tidy
@@ -286,7 +286,7 @@ Here is the Pigeon's argument as a picture, with Alice standing in for "little g
 
 Read the marks. "All serpents are creatures that eat eggs": true. "Alice is a creature that eats eggs": true. "So, Alice is a serpent": false. This picture makes both premises true and the conclusion false. That is the story the test asks for, drawn, and it shows that the premises do not guarantee the conclusion. The step is **invalid**: the argument aimed at a guarantee and does not give one.
 
-Notice why. "All serpents eat eggs" says that the serpent circle sits inside the egg-eater circle. It says nothing about who else is in the big circle. Being in the big circle does not put you in the small one. Edith's argument moved from the small circle out to the big one, which is safe. The Pigeon's moves from the big circle in to the small one, which is not. Carroll, who taught logic at Oxford, knew exactly what he was doing: in his logic books he calls arguments of this shape a trick that "looks uncommonly LIKE" good reasoning [@carroll-1886, ch. 1]. You will meet it in newspapers and arguments every week ("all thieves wear gloves, and he wears gloves…").
+Notice why. "All serpents eat eggs" says that the serpent circle sits inside the egg-eater circle. It says nothing about who else is in the big circle. Being in the big circle does not put you in the small one. Edith's argument moved from the small circle out to the big one, which is safe. The Pigeon's moves from the big circle in to the small one, which is not. Carroll, who taught mathematics at Oxford and wrote books on logic, knew exactly what he was doing: there he calls arguments of this shape a trick that "looks uncommonly LIKE" good reasoning [@carroll-1886, ch. 1]. You will meet it in newspapers and arguments every week ("all thieves wear gloves, and he wears gloves…").
 
 Note: One click: the conclusion, with its ✗. Carroll's "looks uncommonly LIKE a Syllogism" is from *The Game of Logic*, ch. 1 sect. 3 "Fallacies", Project Gutenberg ebook 4763 (pool u04-carroll-englishmen-fallacy, checked: page); his word for such pairs is "Fallacious premisses", which we call invalid. The picture gives Alice for "little girls" so the block can use one diamond.
 
@@ -914,7 +914,7 @@ C -x D   @2
 <p class="fragment" data-fragment-index="3">A count defeats "mostly". One clear case defeats "always".</p>
 
 Reading:
-Here is Wells's argument mapped. Her premise is the count, in her words: of the 728 victims, only about a third were even charged with rape. Her conclusion, stated plainly: lynching is not, in the main, a punishment for rape. The step is a **generalization**: from the cases the Tribune recorded to lynching in general. It leans on an unstated premise, in a dashed box: the Tribune's count is accurate, and its cases are like lynchings in general. That premise is about as safe as such a premise gets: the count came from her opponents' side, and nobody had disputed it.
+Here is Wells's argument mapped. Her premise is the count, in her words: of the 728 victims, only about a third were even charged with rape. Her conclusion, stated plainly: lynching is not, in the main, a punishment for rape. The step is a **generalization**: from the cases the Tribune recorded to lynching in general. It leans on an unstated premise, in a dashed box: the Tribune's count is accurate, and its cases are like lynchings in general. That premise is about as safe as such a premise gets: the count came from a leading white-owned newspaper, not from Wells, so her critics could not wave it away as hers.
 
 So the argument is **inductive**, and it is **strong**. Imagine her premises true. Could lynching still be, in the main, a punishment for rape? Only if the Tribune had somehow missed or mislabeled hundreds of cases, all in one direction. That would be very surprising. On the second click her conclusion appears where it belongs: as an objection to the defenders' general claim, which it contradicts.
 
