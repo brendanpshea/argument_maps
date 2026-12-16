@@ -1,5 +1,6 @@
 # Unit 4 pool: guarantee and likelihood. Quotation marks inside quotations are normalized to single quotes.
 # `checked` is the LOWEST level among the quotes in the entry. 22 real-world entries (brief asks 25; see report) plus 6 popular entries at the end.
+# Added later (before the course-written block): Ida B. Wells (5), Carroll logic puzzles (6), Alice (2), Juvenal / black swans (1), Nyaya via Dasgupta (1).
 unit: 4
 entries:
 
@@ -665,6 +666,380 @@ entries:
     why: "A rare popular case of a real deduction: if the clues are true the answer cannot be otherwise, so students can try imagining the premises true and the conclusion false and find it impossible. Hermione's remark that it is a test of logic, not magic, makes the contrast with likelihood explicit."
     use: exercise
     difficulty: 2
+  # ---------------- ADDED: IDA B. WELLS (4A block 5, "A real case") ----------------
+  # Wells: Ida Bell Wells-Barnett (16 July 1862 - 25 March 1931). Born into slavery in Holly Springs, Mississippi;
+  # teacher, then editor of the Memphis Free Speech, kept from Memphis by threats in 1892 after an editorial on lynching;
+  # investigative journalist, a founder of the NAACP; posthumous Pulitzer special citation, 2020.
+  # Source: Wikipedia "Ida B. Wells" (action=raw, downloaded 2026-12-16), lead section and infobox.
+  - id: u04-wells-one-third
+    pattern: inductive strong
+    field: history
+    era: past
+    author: Ida B. Wells
+    bio: "Ida B. Wells (1862-1931), born into slavery in Holly Springs, Mississippi, became a teacher and then a Memphis newspaper editor; after threats drove her from Memphis and her paper was shut down in 1892, she spent the decade documenting lynching from published records. Investigative journalist and a founder of the NAACP. (Wikipedia, 'Ida B. Wells', lead and infobox.)"
+    work: "Southern Horrors: Lynch Law in All Its Phases, ch. 3 'The New Cry'"
+    year: 1892
+    where: "Project Gutenberg ebook 14975, chapter 3 'The New Cry'"
+    quote: "To palliate this record … the South is shielding itself behind the plausible screen of defending the honor of its women. This, too, in the face of the fact that only one-third of the 728 victims to mobs have been charged with rape, to say nothing of those of that one-third who were innocent of the charge."
+    paraphrase: false
+    checked: page
+    checked_against: "pg14975.txt (https://www.gutenberg.org/cache/epub/14975/pg14975.txt), ch. 3 'The New Cry', paragraph beginning 'To palliate this record' (lines 560-566); the cut drops a parenthesis and a clause about 'heinous crimes'; italics on 'one-third' and 'charged' dropped. The 728 figure is the Chicago Tribune's count for the previous eight years, given two paragraphs earlier. Gutenberg's transcriber notes that the reprint's spellings are kept and asks readers to verify before quoting; the figures and wording here match A Red Record's later restatement."
+    context: "In 1892 Ida B. Wells, a Black newspaper editor who had been threatened with lynching and kept out of Memphis, Tennessee, after a mob gathered over her editorial, published this pamphlet on lynching (killings by mobs without any trial). Defenders of lynching said it was how the South punished Black men for assaulting white women. Wells checked that claim against the Chicago Tribune's own count of cases."
+    standard_form:
+      - "P1: The Chicago Tribune counted 728 Black victims of lynching in the past eight years."
+      - "P2: Only about one-third of them were even accused of rape."
+      - "P3 (unstated): If lynching were a response to rape, most victims would at least have been accused of it."
+      - "C: Lynching is not, in the main, a response to rape; the 'defending women' explanation is a screen."
+    reconstructed: false
+    map: "P1 + P2 + P3 -> C"
+    figures:
+      - "728 Black people lynched in the eight years to the start of 1892, as compiled by the Chicago Tribune (Wells, same chapter)."
+      - "About one-third accused of rape, by Wells's reckoning in the quotation."
+    why: "A strong inductive argument built by counting, aimed at a general premise everyone 'knew' ('lynchings punish rape'). The conclusion is not guaranteed (the count could be wrong, and P3 is a general premise in the dashed box), but if the premises are true it would be very surprising for the defenders' claim to hold; note too that she uses the other side's newspaper for her figures."
+    use: lecture example
+    difficulty: 2
+
+  - id: u04-wells-will-lewis
+    pattern: counterexample to a general claim
+    field: history
+    era: past
+    author: Ida B. Wells
+    work: "Southern Horrors: Lynch Law in All Its Phases, ch. 3 'The New Cry'"
+    year: 1892
+    where: "Project Gutenberg ebook 14975, chapter 3 'The New Cry'"
+    quote: "Not fifty of these were for political causes; the rest were for all manner of accusations from that of rape of white women, to the case of the boy Will Lewis who was hanged at Tullahoma, Tenn., last year for being drunk and 'sassy' to white folks."
+    paraphrase: false
+    checked: page
+    checked_against: "pg14975.txt (https://www.gutenberg.org/cache/epub/14975/pg14975.txt), ch. 3, end of the paragraph beginning 'But the sacrifice did not remove the trouble' (lines 550-554); 'these' are the Tribune's 728 victims; inner double quotes changed to single."
+    context: "Wells is answering people who said that lynch mobs in the American South acted only to punish one crime, the assault of white women by Black men. She gives the Chicago Tribune's count of 728 Black people lynched in eight years and then names one case that plainly does not fit."
+    standard_form:
+      - "Claim attacked (stated by lynching's defenders): Every lynching punishes rape."
+      - "P1: Will Lewis was lynched at Tullahoma, Tennessee, for being drunk and 'sassy' to white people."
+      - "P2 (unstated): Being drunk and 'sassy' is not rape, and Lewis was not accused of rape."
+      - "C: Not every lynching punishes rape."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "Shows the asymmetry of lecture 4B inside a real case: against the universal claim 'every lynching punishes rape', one clear case is a counterexample and the refutation is deductive (if P1 and P2 are true, the universal claim must be false). Against the weaker claim 'lynchings are mostly for rape' a single case does nothing, which is why she also counts (u04-wells-one-third)."
+    use: lecture example
+    difficulty: 2
+
+  - id: u04-wells-tribune-source
+    pattern: inductive strong
+    field: history
+    era: past
+    author: Ida B. Wells
+    work: "The Red Record (often cited as A Red Record): Tabulated Statistics and Alleged Causes of Lynching in the United States, ch. 1 'The Case Stated'"
+    year: 1895
+    where: "Project Gutenberg ebook 14977 ('The Red Record'), chapter 1, last paragraph"
+    quote: "Out of their own mouths shall the murderers be condemned. For a number of years the Chicago Tribune, admittedly one of the leading journals of America, has made a specialty of the compilation of statistics touching upon lynching. … In order to be safe from the charge of exaggeration, the incidents hereinafter reported have been confined to those vouched for by the Tribune."
+    paraphrase: false
+    checked: page
+    checked_against: "pg14977.txt (https://www.gutenberg.org/cache/epub/14977/pg14977.txt), ch. 1 'The Case Stated', paragraph beginning 'The purpose of the pages which follow' (lines 430-440); the cut drops one sentence saying the Tribune's data 'up to the present time has not been disputed'; italics on the paper's name dropped."
+    context: "Three years after Southern Horrors, Wells published a longer study of lynching. Before giving any numbers she explains where they come from: not from Black writers, but from a leading white-owned Chicago newspaper that had compiled lynching reports for years."
+    standard_form:
+      - "P1: The Chicago Tribune, a leading paper with no reason to favor Black critics, compiled the lynching figures used here."
+      - "P2: Its figures have not been disputed."
+      - "P3: Only incidents the Tribune vouched for are reported."
+      - "C: The figures can be trusted, and cannot be dismissed as exaggeration."
+    reconstructed: true
+    map: "P1 + P2 + P3 -> C"
+    why: "A short argument for the premises of her counting argument: an inductive argument is only as strong as its evidence, and using the opponents' own sources removes the easiest objection. Good for showing that strength depends on the premises being credible, not only on the shape of the step."
+    use: lecture example
+    difficulty: 1
+
+  - id: u04-wells-red-record-tally
+    pattern: inductive strong
+    field: history
+    era: past
+    author: Ida B. Wells
+    work: "A Red Record, ch. 2 'Lynch-Law Statistics', section 'Record for the Year 1892'"
+    year: 1895
+    where: "Project Gutenberg ebook 14977, chapter 2"
+    quote: "The facts contended for will always appear manifest--that not one-third of the victims lynched were charged with rape, and further that the charges made embraced a range of offenses from murders to misdemeanors."
+    paraphrase: false
+    checked: page
+    checked_against: "pg14977.txt (https://www.gutenberg.org/cache/epub/14977/pg14977.txt), ch. 2, first paragraph under 'RECORD FOR THE YEAR 1892' (lines 689-694). The tables are in the same chapter: 'OFFENSES CHARGED ARE AS FOLLOWS' for 1893 (lines 669-675) and the 1892 list (lines 711-715); the 1894 list is in ch. 9 (lines 3446-3453)."
+    context: "In A Red Record Wells prints the Chicago Tribune's lists of lynchings of Black Americans for 1892, 1893 and 1894, each victim with the accusation the mob gave. Under the tables she states what she says the lists always show."
+    standard_form:
+      - "P1: In the Tribune's records for 1892, 1893 and 1894, the accusations against Black lynching victims range from murder to 'insulting whites', 'race prejudice' and 'no offense'."
+      - "P2: In each year, roughly a third or fewer of the victims were accused of rape or attempted rape."
+      - "C: The claim that lynching is the South's answer to rape is false as a description of what lynch mobs actually do."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    figures:
+      - "1893: rape 39, attempted rape 8, alleged rape 4, suspicion of rape 1, so 52 of a stated total of 159 (33%). The categories as printed add to 150, not 159; on 150 the share is 35%. (Red Record ch. 2, Gutenberg lines 669-675; arithmetic ours.)"
+      - "1892: 160 Black victims; rape 46 and attempted rape 11, so 57 of 160 (36%), or 46 of 160 (29%) counting rape alone. (Ch. 2, lines 707-715.)"
+      - "1894: rape 29, alleged rape 1, attempted rape 11, so 41 of 134 (31%). (Ch. 9, lines 3446-3453.)"
+    why: "The counting argument at its plainest, with the tables to check it against. Honest caveat for the slide: 'not one-third' holds only if attempted rape is left out for 1892 and the printed total is used for 1893, so say 'about a third' and point out that the conclusion does not depend on the exact fraction: on every count, about two-thirds of victims were not even accused of the crime that was supposed to explain lynching. A good case of a strong inductive argument whose premises need careful reading."
+    use: exercise
+    difficulty: 3
+
+  - id: u04-wells-1115
+    pattern: inductive strong
+    field: history
+    era: past
+    author: Ida B. Wells
+    work: "A Red Record, ch. 6 'History of Some Cases of Rape'"
+    year: 1895
+    where: "Project Gutenberg ebook 14977, chapter 6, opening section"
+    quote: "…the situation demands that the facts be given, and they will speak for themselves. Of the 1,115 Negro men, women and children … from January 1, 1882, to January 1, 1894, inclusive, only 348 of that number were charged with rape. Nearly 700 of these persons were lynched for any other reason which could be manufactured by a mob wishing to indulge in a lynching bee."
+    paraphrase: false
+    checked: page
+    checked_against: "pg14977.txt (https://www.gutenberg.org/cache/epub/14977/pg14977.txt), ch. 6, paragraph beginning 'These charges so often reiterated' (lines 2021-2031). The second cut drops four words of graphic description ('hanged, shot and roasted alive'); restore only if the instructor wants them."
+    context: "Wells opens a chapter on cases in which Black men were accused of assaulting white women. Before telling any of the stories, she gives the totals for twelve years of lynching."
+    standard_form:
+      - "P1: From 1882 to 1894, 1,115 Black people were lynched."
+      - "P2: Only 348 of them were even accused of rape."
+      - "P3 (unstated): An explanation that fits less than a third of the cases does not explain the practice."
+      - "C: Lynching cannot be explained or excused as punishment for rape."
+    reconstructed: false
+    map: "P1 + P2 + P3 -> C"
+    figures:
+      - "1,115 lynched, 348 accused of rape: 31% (Red Record ch. 6; arithmetic ours). 1,115 - 348 = 767, so her 'nearly 700' understates her own point."
+    why: "The single cleanest figure for a slide: twelve years, one count, one fraction, and a conclusion that follows strongly but not with a guarantee (P3 is the general premise in the dashed box). Pairs with u04-wells-will-lewis: the count defeats 'mostly', the single case defeats 'always'."
+    use: lecture example
+    difficulty: 1
+
+  # ---------------- ADDED: LEWIS CARROLL'S LOGIC PUZZLES ----------------
+  # Carroll (Charles Lutwidge Dodgson, 1832-1898) taught mathematics at Christ Church, Oxford. Both books treat
+  # 'All x are y' as saying that some x exist; this matters only for his 'Some' conclusions.
+  - id: u04-carroll-senna
+    pattern: deductive valid
+    field: philosophy
+    era: past
+    author: Lewis Carroll
+    work: "The Game of Logic, ch. 2 'Cross Questions', section 7, no. 20; answer in ch. 3 'Crooked Answers', section 7"
+    year: 1886
+    where: "Project Gutenberg ebook 4763"
+    quote: "All medicine is nasty; Senna is a medicine. … i.e. Senna is nasty."
+    paraphrase: false
+    checked: page
+    checked_against: "pg4763.txt (https://www.gutenberg.org/cache/epub/4763/pg4763.txt): premises at ch. 2 section 7, item 20 (line 2088); Carroll's conclusion 'i.e. Senna is nasty.' at ch. 3 section 7, answer 20 (line 3063)."
+    context: "Lewis Carroll, author of Alice in Wonderland, was also an Oxford mathematician who wrote logic games for children. In this exercise he gives two premises and asks what follows; senna was a common, foul-tasting Victorian laxative."
+    standard_form:
+      - "P1: All medicine is nasty."
+      - "P2: Senna is a medicine."
+      - "C: Senna is nasty."
+    reconstructed: false
+    map: "P1 + P2 -> C"
+    why: "Exactly the form 'All A are B; x is an A; so x is a B' (the passport rule's shape), valid in the simple sense. P1 is false (plenty of medicine is not nasty), so the argument is valid but not sound, and the conclusion happens to be true anyway: a compact way to show that validity, true premises and a true conclusion are three different things."
+    use: lecture example
+    difficulty: 1
+
+  - id: u04-carroll-children-sit-still
+    pattern: deductive valid
+    field: philosophy
+    era: past
+    author: Lewis Carroll
+    work: "The Game of Logic, ch. 2 section 7, no. 15; answer in ch. 3 section 7"
+    year: 1886
+    where: "Project Gutenberg ebook 4763"
+    quote: "No children are patient; No impatient person can sit still. … i.e. No children can sit still."
+    paraphrase: false
+    checked: page
+    checked_against: "pg4763.txt (https://www.gutenberg.org/cache/epub/4763/pg4763.txt): premises at ch. 2 section 7, item 15 (lines 2075-2076); conclusion 'i.e. No children can sit still.' at ch. 3 section 7, answer 15 (line 2953)."
+    context: "Another of Carroll's practice pairs from his logic game for children. He chose premises that are plainly exaggerated so that players attend to what follows, not to whether it is true."
+    standard_form:
+      - "P1: No children are patient (that is, all children are impatient)."
+      - "P2: No impatient person can sit still."
+      - "C: No children can sit still."
+    reconstructed: false
+    map: "P1 + P2 -> C"
+    why: "Valid with false premises: if every child were impatient and no impatient person could sit still, no child could sit still. In the simple forms it is a chain 'All A are B; no B are C; so no A are C', valid. Students who know a child who can sit still have a counterexample to a premise, not to the step, which is the distinction block 2 needs."
+    use: exercise
+    difficulty: 2
+
+  - id: u04-carroll-englishmen-fallacy
+    pattern: deductive invalid (counterexample)
+    field: philosophy
+    era: past
+    author: Lewis Carroll
+    work: "The Game of Logic, ch. 1 'New Lamps for Old', section 3 'Fallacies'"
+    year: 1886
+    where: "Project Gutenberg ebook 4763, ch. 1 section 3"
+    quote: "'All soldiers are brave; Some Englishmen are brave. ∴ Some Englishmen are soldiers.' looks uncommonly LIKE a Syllogism, and might easily take in a less experienced Logician. But YOU are not to be caught by such a trick!"
+    paraphrase: false
+    checked: page
+    checked_against: "pg4763.txt (https://www.gutenberg.org/cache/epub/4763/pg4763.txt), ch. 1 section 3 'Fallacies', lines 1346-1354; the Gutenberg text writes the therefore sign as '&there4' (transcriber's note), restored here as ∴; capitals are Carroll's emphasis; inner double quotes changed to single."
+    context: "In the section of his logic game on 'Fallacies', Carroll warns that most arguments in newspapers look like good reasoning but lead to no conclusion at all. This is his first example of a pair of premises that seems to prove something but does not."
+    standard_form:
+      - "P1: All soldiers are brave."
+      - "P2: Some Englishmen are brave."
+      - "C: Some Englishmen are soldiers."
+    reconstructed: false
+    map: "P1 + P2 -> C"
+    why: "The invalid form 'All A are B; x (or some C) is a B; so x is an A', in Carroll's own words and labeled by him as a trick. Counterexample by swap: 'All cats have four legs; some tables have four legs; so some tables are cats.' His verdict, 'Fallacious PREMISSES!', is his term for a pair from which nothing follows; on a slide call it invalid. Parallel in Symbolic Logic (1896), Book 8 ch. 1 section 5, no. 84: 'Some geraniums are red; All these flowers are red.', which his answers mark '[No Concl. …]'."
+    use: lecture example
+    difficulty: 1
+
+  - id: u04-carroll-babies-march
+    pattern: deductive invalid (counterexample)
+    field: philosophy
+    era: past
+    author: Lewis Carroll
+    work: "Symbolic Logic, Part I: Elementary, Book 5 ch. 2 section 3, worked problem (4)"
+    year: 1896
+    where: "Project Gutenberg ebook 28696 (4th edition, 1897), around printed p. 68"
+    quote: "'All soldiers can march; Some babies are not soldiers. Some babies cannot march'. … There is no Conclusion."
+    paraphrase: false
+    checked: page
+    checked_against: "pg28696.txt (https://www.gutenberg.org/cache/epub/28696/pg28696.txt), Book V ch. II section 3 ('to ascertain whether the proposed Conclusion is consequent'), problem (4), lines 4560-4575; the verdict 'There is no Conclusion.' is printed beside his diagram; inner double quotes changed to single."
+    context: "In his textbook Carroll sets out proposed arguments and checks each with a diagram to see whether the conclusion really follows. Here the conclusion is true (babies cannot march), and he still rules that it does not follow."
+    standard_form:
+      - "P1: All soldiers can march."
+      - "P2: Some babies are not soldiers."
+      - "C: Some babies cannot march."
+    reconstructed: false
+    map: "P1 + P2 -> C"
+    why: "A true conclusion from true premises that is still invalid: the tempting step from 'all A are B' and 'these are not A' to 'these are not B' (the outline's 'All A are B; no C are A; so no C are B' in its 'some' version). Swap to show it: 'All soldiers can march; some nurses are not soldiers; so some nurses cannot march.' Carroll's own verdict makes it a good check that students separate 'true' from 'follows'."
+    use: lecture example
+    difficulty: 2
+
+  - id: u04-carroll-crocodiles
+    pattern: deductive valid
+    field: philosophy
+    era: past
+    author: Lewis Carroll
+    work: "Symbolic Logic, Part I, Book 8 ch. 1 section 9 ('Sets of Concrete Propositions, proposed as Premisses for Soriteses'), no. 1; answer in Book 8 ch. 2"
+    year: 1896
+    where: "Project Gutenberg ebook 28696, around printed p. 112; answer under 'Answers to Sec. 9'"
+    quote: "(1) Babies are illogical; (2) Nobody is despised who can manage a crocodile; (3) Illogical persons are despised. … Babies cannot manage crocodiles."
+    paraphrase: false
+    checked: page
+    checked_against: "pg28696.txt (https://www.gutenberg.org/cache/epub/28696/pg28696.txt): premises at Book VIII ch. I section 9, no. 1 (lines 7138-7142); conclusion 'Babies cannot manage crocodiles.' under '_Answers to Sec. 9._', no. 1 (line 9044), and again in the Solutions (line 10984)."
+    context: "Carroll's most famous 'sorites', a chain argument with three premises from which the reader must find the conclusion. The premises are deliberately silly so that only the logic can be judged."
+    standard_form:
+      - "P1: All babies are illogical."
+      - "P2: Illogical persons are despised (P3 in Carroll's order)."
+      - "P3: No one who can manage a crocodile is despised (P2 in Carroll's order)."
+      - "C: No babies can manage crocodiles."
+    reconstructed: false
+    map: "P1 + P2 + P3 -> C"
+    why: "Stretch item: a valid chain once the premises are put in order (babies are illogical, the illogical are despised, the despised cannot manage crocodiles). A true conclusion from at least one doubtful premise ('illogical persons are despised'); students can check validity with the groups-and-dots picture, three circles inside or outside each other."
+    use: exercise
+    difficulty: 3
+
+  - id: u04-carroll-poultry
+    pattern: deductive valid
+    field: philosophy
+    era: past
+    author: Lewis Carroll
+    work: "Symbolic Logic, Part I, Book 8 ch. 1 section 9, no. 5; answer in Book 8 ch. 2"
+    year: 1896
+    where: "Project Gutenberg ebook 28696, around printed p. 112"
+    quote: "(1) No ducks waltz; (2) No officers ever decline to waltz; (3) All my poultry are ducks. … My poultry are not officers."
+    paraphrase: false
+    checked: page
+    checked_against: "pg28696.txt (https://www.gutenberg.org/cache/epub/28696/pg28696.txt): premises at Book VIII ch. I section 9, no. 5 (lines 7181-7185); conclusion 'My poultry are not officers.' under '_Answers to Sec. 9._', no. 5 (line 9052), and in the Solutions (line 11028)."
+    context: "A second three-premise puzzle from the same set in Carroll's textbook. 'Officers' are army officers, who in his day were expected to dance at balls."
+    standard_form:
+      - "P1: All my poultry are ducks."
+      - "P2: No ducks waltz."
+      - "P3: All officers waltz (no officers ever decline to waltz)."
+      - "C: None of my poultry are officers."
+    reconstructed: false
+    map: "P1 + P2 + P3 -> C"
+    why: "Stretch item with a true conclusion nobody needed proved, which makes the point that the exercise is about the link, not the news. Valid: poultry fall inside ducks, ducks lie wholly outside the waltzers, officers lie wholly inside them. The double negative in P2 of the original ('no officers ever decline') is a good reading exercise before any diagram."
+    use: exercise
+    difficulty: 3
+
+  # ---------------- ADDED: ALICE ----------------
+  - id: u04-alice-pigeon-serpent
+    pattern: deductive invalid (counterexample)
+    field: fiction
+    domain: puzzle and logic
+    era: past
+    author: Lewis Carroll
+    work: "Alice's Adventures in Wonderland, ch. 5 'Advice from a Caterpillar'"
+    year: 1865
+    where: "Project Gutenberg ebook 11, chapter 5"
+    quote: "'I have tasted eggs, certainly,' said Alice, who was a very truthful child; 'but little girls eat eggs quite as much as serpents do, you know.' 'I don't believe it,' said the Pigeon; 'but if they do, why then they're a kind of serpent, that's all I can say.'"
+    paraphrase: false
+    checked: page
+    checked_against: "pg11.txt (https://www.gutenberg.org/cache/epub/11/pg11.txt), ch. V, lines 1214-1219; curly quotes and apostrophes straightened, inner quotes given as single quotes; italics on 'have' dropped."
+    context: "Alice has eaten a piece of mushroom and her neck has stretched up above the trees. A pigeon guarding its nest takes her for a serpent, and when Alice admits she eats eggs, the pigeon treats that as proof."
+    standard_form:
+      - "P1 (unstated): All serpents eat eggs."
+      - "P2: Little girls eat eggs."
+      - "C: Little girls are a kind of serpent."
+    reconstructed: false
+    map: "P1 + P2 -> C"
+    why: "The invalid form 'All A are B; x is a B; so x is an A' (the outline's 'all thieves wear gloves') in a scene students may know, with the absurd conclusion doing the counterexample's work for us. Pairs with u04-carroll-englishmen-fallacy, the same mistake in Carroll's logic book."
+    use: lecture example
+    difficulty: 1
+
+  - id: u04-alice-say-what-you-mean
+    pattern: deductive invalid (counterexample)
+    field: fiction
+    domain: puzzle and logic
+    era: past
+    author: Lewis Carroll
+    work: "Alice's Adventures in Wonderland, ch. 7 'A Mad Tea-Party'"
+    year: 1865
+    where: "Project Gutenberg ebook 11, chapter 7"
+    quote: "'I do,' Alice hastily replied; 'at least—at least I mean what I say—that's the same thing, you know.' 'Not the same thing a bit!' said the Hatter. 'You might just as well say that \"I see what I eat\" is the same thing as \"I eat what I see\"!'"
+    paraphrase: false
+    checked: page
+    checked_against: "pg11.txt (https://www.gutenberg.org/cache/epub/11/pg11.txt), ch. VII, lines 1631-1636; curly quotes straightened; the March Hare and Dormouse add two more pairs in the next lines ('I like what I get' / 'I get what I like'; 'I breathe when I sleep' / 'I sleep when I breathe')."
+    context: "At the Mad Hatter's tea party, the March Hare tells Alice she should say what she means. Alice replies that she means what she says, 'that's the same thing', and the Hatter and his friends pounce."
+    standard_form:
+      - "P1: Everything I say is something I mean (I mean what I say)."
+      - "C: Everything I mean is something I say (I say what I mean)."
+    reconstructed: true
+    map: "P1 -> C"
+    why: "Alice reverses 'all A are B' into 'all B are A', and the Hatter refutes her by a swap: same shape, plainly true premise ('I eat what I see' would be absurd). The Dormouse's 'I breathe when I sleep' is a ready-made case where the premise is true and the reversed claim false. Use in 4B block 2, 'Break it with a swap'."
+    use: lecture example
+    difficulty: 1
+
+  # ---------------- ADDED: BLACK SWANS (4A block 3) ----------------
+  - id: u04-juvenal-black-swan
+    pattern: inductive strong or weak
+    field: history
+    era: past
+    author: Juvenal
+    work: "Satires, Satire 6, line 165"
+    year: 115
+    where: "Juvenal and Persius, tr. G. G. Ramsay (Loeb Classical Library, 1918), on Wikisource: Satire 6, translation at line 161, Latin at line 165"
+    quote: "rara avis in terris nigroque simillima cycno … a prodigy as rare upon the earth as a black swan!"
+    paraphrase: false
+    checked: page
+    checked_against: "English: https://en.wikisource.org/wiki/Juvenal_and_Persius/The_Satires_of_Juvenal/Satire_6, paragraph numbered 161 ('Do you say no worthy wife is to be found…'). Latin: https://en.wikisource.org/w/index.php?title=Page:Juvenal_and_Persius_by_G._G._Ramsay.djvu/182&action=raw, line 165 (page marked proofread level 1, i.e. raw OCR; Ramsay spells 'cycno', Wikipedia gives 'cygno'). Facts in context and why are from Wikipedia ('Black swan', 'Black swan theory', 'Willem de Vlamingh', action=raw, downloaded 2026-12-16), so `summary` level; Britannica refused the request (HTTP 403)."
+    context: "Juvenal, a Roman satirist writing around AD 115, mocked the idea of a perfect wife as 'a bird as rare on earth as a black swan', and for centuries Europeans used 'black swan' to mean something that does not exist. In January 1697 the Dutch captain Willem de Vlamingh sailed up a river in Western Australia and named it the Swan River for the many black swans there (Wikipedia notes Dutch sailors had reported black swans in 1636). The Noongar people of the region had always known the bird; Wikipedia, citing a City of South Perth place-names study, gives its Noongar names as kuljak, kooldjak or gooldjak, and maali in language schools."
+    standard_form:
+      - "P1 (unstated): Every swan Europeans had ever seen was white."
+      - "C (implied in the proverb): There are no black swans; a black swan is the very image of the impossible."
+      - "P2 (1697 and long before, for the Noongar): Here are black swans."
+      - "C2: Some swans are not white."
+    reconstructed: true
+    map: "P1 -> C"
+    why: "Shows an inductive conclusion hardened into a proverb of impossibility, that is, treated as a guarantee, and then sunk by one new fact, which can never happen to a valid argument with true premises. The 'discovery' was new only to Europeans, which makes the point that a strong induction is strong relative to the evidence its users had. Complements, does not repeat, u04-popper-swans (the logic of the counterexample) and u04-mill-pliny (why the swan induction was weak)."
+    use: story
+    difficulty: 1
+
+  # ---------------- ADDED: NYAYA (non-European voice) ----------------
+  - id: u04-nyaya-smoke-fire
+    pattern: deductive vs inductive
+    field: philosophy
+    era: past
+    author: "Nyāya school (classical Indian logic), as set out by Surendranath Dasgupta"
+    work: "A History of Indian Philosophy, vol. 1, ch. 8 'The Nyāya-Vaiśeṣika Philosophy', section on inference"
+    year: 1922
+    where: "Wikisource, 'A History of Indian Philosophy Vol 1/CHAPTER VIII' (Cambridge University Press, 1922), around printed p. 353"
+    quote: "Anvayavyatireki is that inference where the vyāpti has been observed by a combination of a large number of instances of agreement in presence and agreement in absence, as in the case of the concomitance of smoke and fire … five propositions (avayavas) were regarded as necessary, namely pratijña (e.g. the hill is fiery), hetu (since it has smoke), udāharaṇa (where there is smoke there is fire, as in the kitchen), upanaya (this hill has smoke), nigamana (therefore it has got fire)."
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikisource.org/wiki/A_History_of_Indian_Philosophy_Vol_1/CHAPTER_VIII (rendered page, downloaded 2026-12-16), passage beginning 'In the new school of Nyaya (Navya-Nāyya) a formal distinction'; the cut drops the parenthesis giving the two rules and one sentence on inference 'for one's own self' and 'for the sake of convincing others'. Dasgupta's wording, not a translation of a sutra: the Nyāya Sūtra itself (I.i.32) only names the five members. A primary translation (Vidyabhusana, The Nyāya Sūtras of Gotama, 1913) is listed on archive.org but its text download is redirected to a host this environment refuses."
+    context: "For over two thousand years Indian philosophers of the Nyāya ('reasoning') school taught a standard five-step form for setting out an inference to convince someone else, and their stock example is seeing smoke on a hill. Surendranath Dasgupta (1887-1952), an Indian historian of philosophy at Calcutta and Cambridge, explains the form here. The general rule 'where there is smoke there is fire' was held to rest on many observed cases, like a kitchen hearth."
+    standard_form:
+      - "P1 (udāharaṇa, the rule with an example): Wherever there is smoke there is fire, as in a kitchen."
+      - "P2 (hetu and upanaya): This hill has smoke."
+      - "C (pratijñā, repeated as nigamana): This hill has fire."
+    reconstructed: false
+    map: "P1 + P2 -> C"
+    why: "Laid out with the general premise, the step is valid ('All A are B; x is an A; so x is a B'). Dasgupta also says where that premise comes from: 'a large number of instances' of smoke with fire and no-fire with no-smoke. That is lecture 4B's point about where 'all' comes from, made in a tradition independent of Mill and Hume, and students can ask whether 'where there is smoke there is fire' is really 'all' or 'most' (mist, dust, a smoke machine)."
+    use: lecture example
+    difficulty: 2
+
   # ---------------- COURSE-WRITTEN (current issues) ----------------
   # Written for the course, not quotations: never put in quotation marks or attribute to anyone.
   # See "Course-written entries" in README.md. checked: written, author: course.
