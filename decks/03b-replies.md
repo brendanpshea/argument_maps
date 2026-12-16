@@ -4,7 +4,7 @@
 
 Unit 3: Objections and Replies
 
-Note: 75 minutes. Opening: the hearing on Data 4 · What a reply can do, with one return to Lisbon 20 · Reading the marks 10 · Anticipated objections and the full exchange on Data 14 · Settled and open debates: smoking, the room, chatbots 15 · Procedure, practice and review 12. The deck doubles as the textbook chapter, so it is longer than you will show: slides marked "Reference" in their notes can be left for the reading. Students arrive from 3A able to say where an objection lands (a stated premise, or the supplied premise behind "that doesn't follow") and to spot counterfeits. The one big idea here: an objection is itself a small argument, so everything from 3A applies to it. A reply is an objection aimed at an objection, and it has a target too: the objection's own claim (deny it) or the objection's step (grant it, supply the premise the objection needs, test it: "it falls short"). The third honest move is to concede and repair, taught as respectable, not as losing. The map tool draws an objection to an objection as "rebuts" and marks claims "? challenged" or "✓ answered"; the lecture teaches students to read those marks as the state of the debate, not a verdict. Then: settled, open or stalled, judged by what is left standing. Threads: the hearing on Data (opens the lecture, resolved in the full-exchange block), one brief planned return to the Lisbon argument (registered with `also: [3]`; the lecture's first open debate), Wollstonecraft's anticipated objection, smoking and lung cancer (a debate that closed), Searle's room (one still open). Voices: Mary Wollstonecraft, R. A. Fisher, Jerome Cornfield, John Searle, Daniel Dennett; in the hearing Picard, the judge Phillipa Louvois and Guinan; in the practice sets Elizabeth Anscombe, C. S. Lewis, Hilary Putnam and J. J. C. Smart, and crews from Star Trek, Star Wars, The Martian and Dune. Names in the made-up everyday examples come from the lecture's sources: Eliza and Fanny (Wollstonecraft's sister and her closest friend), Phillipa (the judge) and Melinda (Snodgrass, who wrote the episode); Ronald (Fisher), Jerome (Cornfield), Richard Doll and Austin Bradford Hill (the British smoking studies): four women and four men.
+Note: 75 minutes. Opening: the hearing on Data 4 · What a reply can do, with one return to Lisbon 18 · Reading the marks 10 · Anticipated objections, the full exchange on Data and the three words for where a debate stands 16 · Settled and open debates: smoking, the room, the chatbot Try-it 17 · Procedure, practice and review 10. The deck doubles as the textbook chapter, so it is longer than you will show: slides marked "Reference" in their notes can be left for the reading. Students arrive from 3A able to say where an objection lands (a stated premise, or the supplied premise behind "that doesn't follow") and to spot counterfeits. The one big idea here: an objection is itself a small argument, so everything from 3A applies to it. A reply is an objection aimed at an objection, and it has a target too: the objection's own claim (say it is false: "deny it") or the objection's step (say it is true but doesn't hurt the argument: grant it, supply the premise the objection needs, test it: "it falls short"). The third honest move is to accept it and change the plan or the argument ("concede and repair"), taught as respectable, not as losing. The deck leads with these plain descriptions, which the unit activity uses, and keeps the three short labels attached to them. The map tool draws an objection to an objection as "rebuts" and marks claims "? challenged" or "✓ answered"; the lecture teaches students to read those marks as the state of the debate, not a verdict. Then: settled, open or stalled, judged by what is left standing. Threads: the hearing on Data (opens the lecture, resolved in the full-exchange block, and the first debate the words settled, open and stalled are applied to), one brief planned return to the Lisbon argument (registered with `also: [3]`, one slide), Wollstonecraft's anticipated objection, smoking and lung cancer (a debate that closed), Searle's room (one still open). Rule followed throughout: every new argument gets a context slide before its map, and each later slide adds one box, introduced in words on the slide. Voices: Mary Wollstonecraft, R. A. Fisher, Jerome Cornfield, John Searle, Daniel Dennett; in the hearing Picard, the judge Phillipa Louvois and Guinan; in a reading, Elizabeth Anscombe and C. S. Lewis; in the practice sets, crews from Star Trek, Star Wars, The Martian and Dune. Names in the made-up everyday examples come from the lecture's sources: Eliza and Fanny (Wollstonecraft's sister and her closest friend), Phillipa (the judge) and Melinda (Snodgrass, who wrote the episode); Ronald (Fisher), Jerome (Cornfield), Richard Doll and Austin Bradford Hill (the British smoking studies): four women and four men.
 
 ---
 
@@ -27,7 +27,7 @@ In a 1989 episode of *Star Trek: The Next Generation* called "The Measure of a M
 
 The passage gives the scientist's side in plain words written for this course, not lines from the episode. Read it and decide how you would answer it. Lecture 3A gave you the question to ask first: where would your answer land? On the first premise, the second, or nowhere? Write your answer down and keep it. This lecture does not settle the hearing straight away. First it shows what an answer to an objection can do, and how to draw one; then it comes back to Data and builds the whole exchange, one layer at a time.
 
-Note: Two minutes. Pose the question only; do not resolve it here. It is resolved in "Back to the hearing: is Data property?" Collect a few answers and park them. Good answers grant P1 and aim at P2 ("being made by someone doesn't make you property"). Expect "but he has feelings": ask which box that lands on (it is a reason to doubt that he is not a person, which the hearing reaches later). Episode facts follow Wikipedia, "The Measure of a Man (Star Trek: The Next Generation)" (written by Melinda M. Snodgrass, aired February 13, 1989); nothing is quoted, because the episode is in copyright, and Data is not drawn: the sticker is a generic robot.
+Note: Two minutes. Pose the question only; do not resolve it here. It is resolved from "The case against Data" to "The ruling". Collect a few answers and park them. Good answers grant P1 and aim at P2 ("being made by someone doesn't make you property"). Expect "but he has feelings": ask which box that lands on (it is a reason to doubt that he is not a person, which the hearing reaches later). Episode facts follow Wikipedia, "The Measure of a Man (Star Trek: The Next Generation)" (written by Melinda M. Snodgrass, aired February 13, 1989); nothing is quoted, because the episode is in copyright, and Data is not drawn: the sticker is a generic robot.
 
 ---
 
@@ -37,9 +37,9 @@ Note: Two minutes. Pose the question only; do not resolve it here. It is resolve
 
 | What you hear, after an objection | What it does |
 |---|---|
-| "No, the tournament moved to Sunday." | **Denies** the objection: it is false. |
-| "True, but the market opens on holidays." | Says it **falls short**: true, but it doesn't reach. |
-| "Fair point. I'll change the plan." | **Concedes and repairs.** |
+| "No, the tournament moved to Sunday." | Says the objection is false (**deny it**). |
+| "True, but the market opens on holidays." | Says it is true, but doesn't hurt the argument (**it falls short**). |
+| "Fair point. I'll change the plan." | Accepts it and changes the plan (**concede and repair**). |
 | "You always say that." | Nothing: the objection still **stands**. |
 
 What decides a debate is what is left standing, not who speaks last.
@@ -47,7 +47,7 @@ What decides a debate is what is left standing, not who speaks last.
 Reading:
 Lecture 3A was about the first move against an argument: the objection. But arguments do not stop there. Someone objects, and the arguer answers back; then the objector answers that. Every day you hear these answers at work, at home, in sport and in the news, and you make them yourself.
 
-The table shows the moves this lecture is about. Some answers deny the objection outright. Some grant it and show that it does not matter as much as it seemed. Some grant it and change the plan, which is not losing: it is how arguments get better. And some answers sound like answers but have nothing in them, so the objection is left exactly where it was.
+The table shows the moves this lecture is about. Some answers say the objection is false. Some say it is true, but show that it doesn't hurt the argument. Some accept it and change the plan, which is not losing: it is how arguments get better. Each move also has a short name, in bold, that you will see through the lecture. And some answers sound like answers but have nothing in them, so the objection is left exactly where it was.
 
 That last row matters most. People often feel that whoever spoke last has won. A debate is not like that. If an objection has not been answered, it still stands, however many words came after it. Once you can see what is left standing, you can tell when a question really has been settled, and when people are only going in circles.
 
@@ -60,13 +60,13 @@ Note: One minute. Ask for an argument from the news this week where someone "had
 <!-- outcomes -->
 <!-- outcome: none -->
 
-1. **Say** what a reply does: deny the objection, show it falls short, or concede and repair.
-2. **Map** a reply as an objection to an objection, and read the map's "challenged" and "answered" marks.
+1. **Say** what a reply does: says the objection is false, says it's true but doesn't hurt, or accepts it and changes the plan.
+2. **Map** a reply, and read the marks "challenged" and "answered".
 3. **Follow** and map a full exchange: argument, objections, replies.
-4. **Judge** where a debate stands (settled, open, or stalled) by which objections are left standing.
+4. **Judge** whether a debate is settled, open or stalled, by what is left standing.
 
 Reading:
-These four outcomes are what the lecture is for. The first section starts from one idea: an objection is itself a small argument, so everything you learned in 3A about objecting applies to it. A reply can deny an objection, show that it falls short, or concede and repair the original argument. You will see each done in an everyday case before you try it. The second section is about the map: a reply is drawn as an objection to an objection, and the map marks each disputed claim as challenged or answered. You will learn what those marks mean and what they do not mean. Then you put the pieces together and follow a whole exchange, including one where a writer answers an objection before anyone raises it, and the hearing on Data. The last section asks the question in the lecture's title: when is a debate settled? You will see one that closed (smoking and lung cancer) and one that is still open (can a machine understand?), and learn a procedure, "What is left standing?", for judging any debate. The "Check yourself" slide at the end has one question for each outcome.
+These four outcomes are what the lecture is for. The first section starts from one idea: an objection is itself a small argument, so everything you learned in 3A about objecting applies to it. A reply can say the objection is false, say it is true but doesn't hurt the argument, or accept it and change the plan or the argument. You will see each done in an everyday case before you try it. The second section is about the map: a reply is drawn as an objection to an objection, and the map marks each disputed claim as challenged or answered. You will learn what those marks mean and what they do not mean. Then you put the pieces together and follow a whole exchange, including one where a writer answers an objection before anyone raises it, and the hearing on Data, where you learn three words for where a debate stands. The last section asks the question in the lecture's title: when is a debate settled? You will see one that closed (smoking and lung cancer) and one that is still open (can a machine understand?), and learn a procedure, "What is left standing?", for judging any debate. The "Check yourself" slide at the end has one question for each outcome.
 
 Note: Thirty seconds.
 
@@ -80,22 +80,22 @@ Note: Thirty seconds.
 
 | The reply | It says | It aims at |
 |---|---|---|
-| **Deny** it | "That isn't true." | The objection's own claim |
-| It **falls short** | "Granted, but your target still stands." | The premise the objection needs: supply it, then test it |
-| **Concede and repair** | "You're right. Here is a better version." | The argument itself: change a premise or narrow the conclusion |
+| **Deny it**: say the objection is false | "That isn't true." | The objection's own claim |
+| **It falls short**: say it is true, but doesn't hurt the argument | "Granted, but your target still stands." | The premise the objection needs: supply it, then test it |
+| **Concede and repair**: accept it and change the plan (or the argument) | "You're right. Here is a better version." | The argument itself: change a premise or narrow the conclusion |
 
 Reading:
 In lecture 3A every objection you met was a claim with a reason behind it: "the tank was refilled on Saturday", "a written test shows he knows the rules, not that he follows them". That means an objection is a small argument of its own, and anything you can do to an argument you can do to it. An answer to an objection is called a *reply* (or a *rebuttal*). It has a target, just as an objection does, and there are three honest moves.
 
-**Deny it.** The reply says the objection's claim is false. This is 3A's objection to a premise, aimed one level up.
+**Deny it: say the objection is false.** The reply says the objection's claim is false. This is 3A's objection to a premise, aimed one level up.
 
-**It falls short.** The reply grants the objection's claim and says it does not reach its target: the target is still standing. This is 3A's "that doesn't follow", aimed at the objection, and it is met the same way. Ask what would have to be true for the objection to land, supply that premise, and test it. If the premise the objection needs is false, the objection falls short.
+**It falls short: say it is true, but doesn't hurt the argument.** The reply grants the objection's claim and says it does not reach its target: the target is still standing. This is 3A's "that doesn't follow", aimed at the objection, and it is met the same way. Ask what would have to be true for the objection to land, supply that premise, and test it. If the premise the objection needs is false, the objection falls short.
 
-**Concede and repair.** The reply grants that the objection lands, and fixes the argument: it changes a premise, or narrows the conclusion to something the objection does not touch. Conceding is not losing. An objection that makes you improve your argument has done you a favor, and saying so in public is a mark of a serious thinker.
+**Concede and repair: accept it and change the plan (or the argument).** The reply grants that the objection lands, and fixes the argument: it changes a premise, or narrows the conclusion to something the objection does not touch. Conceding is not losing. An objection that makes you improve your argument has done you a favor, and saying so in public is a mark of a serious thinker.
 
 The fourth thing people do, a counterfeit reply (a bare "no", a straw man, an attack on the objector), works no better against an objection than it did against an argument in 3A.
 
-Note: Board: "REPLY: DENY IT · IT FALLS SHORT · CONCEDE AND REPAIR". The middle move is the one students find hardest; the worked examples take it step by step. "Rebuttal" is the map's word ("rebuts"), so introduce both.
+Note: Board: "REPLY: IT'S FALSE (DENY IT) · TRUE, BUT IT DOESN'T HURT (FALLS SHORT) · ACCEPT IT AND CHANGE THE PLAN (CONCEDE AND REPAIR)". The plain descriptions are the activity's sorting categories; the short labels are handles. The middle move is the one students find hardest; the worked examples take it step by step. "Rebuttal" is the map's word ("rebuts"), so introduce both.
 
 ---
 
@@ -150,7 +150,7 @@ O -x P1        @3
 R -x O         @4
 ```
 
-Phillipa denies the objection, with a reason Austin can check.
+Phillipa says the objection is false (she denies it), with a reason Austin can check.
 
 Reading:
 Phillipa coaches a youth soccer team and is planning Saturday's practice. Read the exchange plainly first, then mark it.
@@ -289,13 +289,19 @@ That is why a repair is not drawn as a reply. Melinda does not aim an arrow at R
 
 There are two ways to repair. You can change a premise, as Melinda changed the flour, or you can narrow the conclusion, claiming less than you did. You will see both again before the lecture is over.
 
-Note: Reference if short of time. Written for the course. Two maps side by side; no arrows between them. Some students will want to draw Melinda's "Good point" as an arrow: ask what claim of Richard's it says is false (none).
+Serious thinkers repair in public. In 1948, at a debating society in Oxford, the philosopher Elizabeth Anscombe (1919–2001) criticized an argument in C. S. Lewis's book *Miracles* (1947) [@anscombe-1948]. Lewis (1898–1963), best known now for the Narnia books, rewrote the chapter for a new edition in 1960 [@lewis-1947], and Anscombe later said the rewrite showed his honesty and seriousness. Conceding made his argument better.
+
+Note: Reference if short of time. Written for the course. Two maps side by side; no arrows between them. Some students will want to draw Melinda's "Good point" as an arrow: ask what claim of Richard's it says is false (none). Anscombe and Lewis follow Wikipedia, "G. E. M. Anscombe" (Socratic Club, 1948) and "Miracles (book)" (published 1947, revised 1960; Anscombe on the rewrite's "honesty and seriousness"); Sayer's claim that Lewis was crushed is disputed, so leave it out.
 
 ---
 
 ## Lisbon: what the free-will reply needs
 
 <!-- outcome: 1, 2 model -->
+
+**The Lisbon argument (2B):** thousands of innocent people died in the 1755 earthquake, so no good and all-powerful God is watching over the world.
+
+**Augustine's reply (3A):** suffering is the price of a world with free creatures in it.
 
 ```argmap
 C*: No good and all-powerful God is watching over the world
@@ -310,42 +316,13 @@ O + OU -x U   @2
 To land on Lisbon, the free-will reply needs a premise it does not state.
 
 Reading:
-In lecture 3A you placed the famous replies to the Lisbon argument, which runs: thousands of innocent people died in the earthquake of 1755, so no good and all-powerful God is watching over the world. None of the replies denied the deaths; all of them aimed at the dashed box, the premise you supplied in 2B. One was Augustine's: suffering is the price of a world with free creatures in it. A world where people can choose is better than one where they cannot, even though some choose to do harm.
+In lecture 3A you placed the famous replies to the Lisbon argument, which runs: thousands of innocent people died in the earthquake of 1755, so no good and all-powerful God is watching over the world. None of the replies denied the deaths; all of them aimed at the dashed box, the premise you supplied in 2B. One was Augustine's: suffering is the price of a world with free creatures in it. A world where people can choose is better than one where they cannot, even though some choose to do harm. The two lines on the slide recall both, in plain words written for the course.
 
 Now treat that reply as you have just learned to treat any objection: as a small argument with a step. Grant it: suppose freedom really is worth its price. Could the dashed box still be true, at least for Lisbon? Yes, unless the deaths at Lisbon were part of that price. So the free-will reply needs a premise it does not say: the deaths at Lisbon were part of the price of a world with free creatures. On the map it goes in a dashed box beside the reply, and the two share the arrow.
 
-Supplying it is charity, not a trick. It is what the reply has to hold to answer the Lisbon argument at all, and Augustine did hold something like it: as 3A said, he traced even suffering from nature back to the first misuse of freedom. As in 2B and 3A, this lecture takes no side on whether God exists.
+Supplying it is charity, not a trick. It is what the reply has to hold to answer the Lisbon argument at all, and Augustine did hold something like it: as 3A said, he traced even suffering from nature back to the first misuse of freedom. It is also where critics aimed. Many answered that no free creature caused the earthquake, so the dashed box is false; Augustine's followers and others have replied to that in turn, and the exchange goes on today. As in 2B and 3A, this lecture takes no side on whether God exists.
 
-Note: Two clicks. This is the lecture's one return to the problem of evil (registered with `also: [3]`); keep it to this slide and the next. The map is 3A's ("Worked example: Augustine and Julian of Norwich") with only the free-will reply kept. Augustine is described, not quoted, after Wikipedia, "Augustinian theodicy". Framing as before: every position in the room is welcome.
-
----
-
-## Lisbon: a reply to the reply
-
-<!-- outcome: 1, 2 model -->
-
-```argmap
-C*: No good and all-powerful God is watching over the world
-P: Thousands of innocent people died in Lisbon
-U (unstated): A good and all-powerful God would not let thousands of innocent people die like this
-O: Suffering is the price of a world with free creatures in it
-OU (unstated): The deaths at Lisbon were part of that price
-R: No free creature caused the earthquake     @2
-P + U -> C
-O + OU -x U
-R -x OU   @2
-```
-
-It grants that freedom matters, and says the free-will reply falls short for an earthquake.
-
-Reading:
-Critics of the free-will reply answered it almost at once, and you can now map their answer. It does not deny that a world with free creatures is worth a great deal. It says the reply falls short: an earthquake is not anyone's choice. Nobody decided to shake the ground under Lisbon. So the premise the reply needs, that these deaths were part of the price of freedom, is false, and the critics' reply lands on that dashed box.
-
-Read the marks. The dashed box under the free-will reply is challenged, so the free-will reply no longer stands, and the Lisbon argument's own dashed box is marked answered. That mark means only this: on this map, the one objection to that box has been rebutted. It does not mean the Lisbon argument has won.
-
-And the debate did not stop here. Augustine's followers answer that suffering in nature, too, entered the world through the first misuse of freedom. Others reply that a world of free creatures needs fixed laws of nature for their choices to mean anything, and fixed laws also bring earthquakes. Marilyn McCord Adams, whom you met in 3A, argued that the worst sufferings are answered only if God in the end makes good every life that has been through them [@adams-1999]. Each of these is a reply to the reply, and each has its own critics. This is the lecture's first **open** debate: serious people on every side are still adding reasons, and no one has had the last word.
-
-Note: Two clicks. The reply box is a course-written summary of a common objection to the free-will defense, not a quotation. The further replies are mentioned, not mapped; "fixed laws" is the natural-law reply, described generally. Adams is described after Wikipedia, "Marilyn McCord Adams" (horrendous evils; all in the end restored), as in the pool entry; check her book before saying more. No winner is declared; move on.
+Note: Two clicks; the second adds the free-will reply with its supplied premise. This is the lecture's one return to the problem of evil (registered with `also: [3]`); keep it to this slide. The two-line recap is course-written (2B's argument and 3A's reply), not a quotation; it is plain text, not a passage block, because the passage itself is 2B's. The map is 3A's ("Worked example: Augustine and Julian of Norwich") with only the free-will reply kept. Augustine is described, not quoted, after Wikipedia, "Augustinian theodicy". The critics' answer (no free creature caused the earthquake) is mentioned, not mapped. Framing as before: every position in the room is welcome.
 
 ---
 
@@ -355,7 +332,7 @@ Note: Two clicks. The reply box is a course-written summary of a common objectio
 
 <!-- .slide: class="compact" -->
 
-Do: Does each last reply deny the objection, show it falls short, or concede and repair?
+Do: Does each last reply say the objection is false (deny it), say it is true but doesn't hurt the argument (falls short), or accept it and change the plan (concede and repair)?
 
 Q: *The Martian.* **Johanssen:** "The new course gets us home a month sooner, so let's take it." **Beck:** "It passes too close to the sun for our heat shields." **Johanssen:** "It stays farther out than our last mission did, and the shields held then."
 
@@ -366,11 +343,11 @@ Q: *Star Wars.* **Padmé:** "Hold the peace talks here on Naboo: it's neutral gr
 Reading:
 Three exchanges, three different stories, each written for this course. Decide on all three before reading on.
 
-(1) **Deny it.** Beck says the new course is too close to the sun for the ship's heat shields. Johanssen says that is false, and gives a reason he can check: the course never comes as close to the sun as their last mission did, and the shields were fine then. She does not grant his claim.
+(1) **Deny it: the objection is false.** Beck says the new course is too close to the sun for the ship's heat shields. Johanssen says that is false, and gives a reason he can check: the course never comes as close to the sun as their last mission did, and the shields were fine then. She does not grant his claim.
 
-(2) **It falls short.** Thufir's claim is true, and Leto grants it ("True, but…"). For it to show that the old crews should not be kept, Thufir needs a premise he does not say: whoever worked for our enemies will work against us. Leto's reply aims there: they worked for pay, not for a cause, and he pays more.
+(2) **It falls short: true, but it doesn't hurt the argument.** Thufir's claim is true, and Leto grants it ("True, but…"). For it to show that the old crews should not be kept, Thufir needs a premise he does not say: whoever worked for our enemies will work against us. Leto's reply aims there: they worked for pay, not for a cause, and he pays more.
 
-(3) **Concede and repair.** Padmé grants that Bail's objection lands: if two delegations will not come, not everyone can meet in person on Naboo. She keeps what was good in her plan (neutral ground, room for everyone who comes) and narrows it: those two join from a distance.
+(3) **Concede and repair: accept it and change the plan.** Padmé grants that Bail's objection lands: if two delegations will not come, not everyone can meet in person on Naboo. She keeps what was good in her plan (neutral ground, room for everyone who comes) and narrows it: those two join from a distance.
 
 Note: Five minutes. All three are written for the course and describe the stories without quoting them. Johanssen and Beck are crew members of the *Hermes* in *The Martian*; Leto is the Duke and Thufir his adviser in *Dune*; Padmé is Naboo's senator and Bail Organa a fellow senator in the *Star Wars* prequels. The plot details are ours.
 
@@ -439,33 +416,39 @@ Note: Four clicks. Written for the course; the figures are illustrative. The una
 <!-- outcome: 2 model -->
 
 ```passage
-**Eliza:** [r@2: That sign is from last year. The new managers close on every holiday.]
+**Ronald:** [p1: The farmers' market opens at eight every Saturday], and [p2: we'll get there at nine]. {So} [c: it will be open when we arrive].
+
+**Eliza:** [o@2: This Saturday is the Fourth of July.]
+
+**Ronald:** [r1@3: True, but the market opens on every holiday except Christmas. The sign at the gate says so.]
+
+**Eliza:** [r2@4: That sign is from last year. The new managers close on every holiday.]
 ```
 
 ```argmap
 C*: The market will be open when we arrive
 P1: The farmers' market opens at eight every Saturday
 P2: We'll get there at nine
-O: This Saturday is the Fourth of July
-OU (unstated): The market doesn't open on holidays
-R: It opens every holiday but Christmas, says the sign
-E: The sign is out of date   @2
+O: This Saturday is the Fourth of July                    @2
+OU (unstated): The market doesn't open on holidays        @2
+R: It opens every holiday but Christmas, says the sign    @3
+E: The sign is out of date                                @4
 P1 + P2 -> C
-O + OU -x P1
-R -x OU
-E -x R   @2
+O + OU -x P1   @2
+R -x OU        @3
+E -x R         @4
 ```
 
 One new box, and the marks flip all the way down.
 
 Reading:
-Back to Ronald and Eliza at the farmers' market. Ronald's reply said the market opens on holidays, because the sign says so. Eliza answers that reply: the sign is out of date, because the market has new managers who close it on every holiday. That is a reply to a reply, and it denies Ronald's claim. Its arrow goes to his box.
+Back to Ronald and Eliza at the farmers' market. The passage now gives the whole exchange, one line for each level of the map, and the map rebuilds it a line at a time: Ronald's argument, Eliza's objection with the premise it needs, and Ronald's reply. Ronald's reply said the market opens on holidays, because the sign says so. Then comes the new line. Eliza answers that reply: the sign is out of date, because the market has new managers who close it on every holiday. That is a reply to a reply, and it denies Ronald's claim. Its arrow goes to his box.
 
 Watch what one new arrow does. Ronald's reply is now challenged, so it no longer stands. With nothing standing against it, the dashed box (the market doesn't open on holidays) is marked answered. So Eliza's objection stands again, and P1 is challenged again. The marks flipped all the way down the chain.
 
 This is the point of the marks. A reply is a claim like any other, and it can be objected to. Nobody's word is final just because it came after someone else's. To know where a debate stands, follow the arrows from the newest box back to the argument, and see what is left standing. Here, on what has been said so far, the market may well be closed, and Ronald would do well to check the market's website before they set off.
 
-Note: Two clicks. Written for the course, continuing "Worked example: it falls short". The tool recomputes every mark: R challenged, OU answered, P1 challenged. Point out that E is a deny-it reply, the first move of the lecture, now three levels up.
+Note: Four clicks: the argument's marks; Eliza's objection and its supplied premise; Ronald's reply; Eliza's reply to the reply. Move quickly through the first three (they rebuild "Building a map: it falls short"); the fourth is the new step. Written for the course, continuing "Worked example: it falls short". The tool recomputes every mark: R challenged, OU answered, P1 challenged. Point out that E is a deny-it reply, the first move of the lecture, now three levels up.
 
 ---
 
@@ -525,7 +508,7 @@ Note: One minute. "I shall be told, that woman would then lose many of her pecul
 
 <img class="sticker" src="deck-images/extra/wollstonecraft.png" alt="Cartoon of Mary Wollstonecraft, an eighteenth-century English writer, with loose auburn curls and a white kerchief">
 
-She argued that girls should be raised to be strong and healthy. Then she answered an objection:
+Women are made for more than pleasing men, she argued, so girls should be raised to be strong and healthy. Then she answered an objection:
 
 > But should it be proved that woman is naturally weaker than man, from whence does it follow that it is natural for her to labour to become still weaker than nature intended her to be?
 
@@ -571,9 +554,34 @@ Note: Three clicks. The map is written for the course; only her reply's idea com
 
 ---
 
+## The case against Data
+
+<!-- outcome: 3 model -->
+
+Back to the hearing. Maddox, a scientist, wants to take Data apart. Captain Picard defends Data.
+
+```passage
+**Maddox:** [p1: Data is a machine, designed and built by a man]. [p2: Whatever people make is property, not a person]. {So} [c: Data is property, and he can be taken apart for study].
+```
+
+Q: Look at the answer you wrote at the start of the lecture. Did it land on P1, on P2, or nowhere?
+
+Reading:
+Back to the hearing on Data from the start of the lecture. In a 1989 episode of *Star Trek: The Next Generation*, a scientist, Maddox, wants to switch off Data, an android officer, and take him apart to learn how to build more like him. Data refuses. Maddox's side says Data has no right to refuse: he is a machine, and whatever people make is property. The passage gives that case again, in the same plain words written for the course. Data's captain, Jean-Luc Picard, defends him.
+
+You now know how to build a whole exchange in layers: first the argument, then each objection, then each reply. The next slides do that for the hearing, one move at a time. Before they start, look at the answer you wrote down at the start of the lecture. Where did it land?
+
+Note: One minute. A reminder slide: the opener was many slides ago. Same course-written passage as "The hearing on Data". Take two or three of the parked answers and say which premise each aims at; do not resolve them here.
+
+---
+
 ## Back to the hearing: is Data property?
 
 <!-- outcome: 3 model -->
+
+```passage
+**Picard:** [o@2: Being made by someone doesn't make you their property. Parents make their children, and children are not property.]
+```
 
 ```argmap
 C*: Data is property, and he can be taken apart for study    @1
@@ -587,19 +595,64 @@ O1 -x P2       @2
 Picard grants the first premise and objects to the second, with a counterexample.
 
 Reading:
-Back to the hearing on Data from the start of the lecture. Look at the answer you wrote down. Where did it land?
+In the episode, Picard's first move is a careful one. He does not deny that Data is a machine; the other side has shown that plainly, at one point by switching Data off in front of the court. He grants P1, and says it does not settle anything. Human beings, he points out, are machines of a kind too. And being made by someone does not make you their property: parents make their children, and nobody says children are their parents' property. The line on the slide gives his point in plain words written for the course.
 
-In the episode, Data's captain, Jean-Luc Picard, defends him, and Picard's first move is a careful one. He does not deny that Data is a machine; the other side has shown that plainly, at one point by switching Data off in front of the court. He grants P1, and says it does not settle anything. Human beings, he points out, are machines of a kind too. And being made by someone does not make you their property: parents make their children, and nobody says children are their parents' property.
+On the map that is an objection to P2, the claim that whatever people make is property. It is a counterexample: one case where the premise is plainly false. If your answer was "being built doesn't make you property", you aimed where Picard did. If you answered "but Data has feelings", hold on to it: the hearing gets there in two slides.
 
-On the map that is an objection to P2, the claim that whatever people make is property. It is a counterexample: one case where the premise is plainly false. If your answer was "being built doesn't make you property", you aimed where Picard did. If you answered "but Data has feelings", hold on to it: the hearing gets there on the next slide.
-
-Note: Two clicks. The argument and the objection are our wording. Wikipedia's plot summary says the other side "portray[s] Data as merely a machine constructed by man", that Riker switches him off, and that Picard "defuse[s] Riker's arguments"; the specific points (people are machines of another kind; children are made by their parents without being property) are from the episode as the course author recalls it, not checked against a transcript: verify before stating them as the episode's.
+Note: Two clicks. The argument, Picard's line and the objection box are our wording. Wikipedia's plot summary says the other side "portray[s] Data as merely a machine constructed by man", that Riker switches him off, and that Picard "defuse[s] Riker's arguments"; the specific points (people are machines of another kind; children are made by their parents without being property) are from the episode as the course author recalls it, not checked against a transcript: verify before stating them as the episode's.
 
 ---
 
-## The hearing: a repair, and two more objections
+## The other side repairs the second premise
+
+<!-- outcome: 1, 3 model -->
+
+Children aren't property because they are persons. So Maddox's side changes P2, and adds P3: Data is not a person.
+
+<div class="map-pair">
+<div>
+
+```argmap
+C*: Data is property, and he can be taken apart for study
+P1: Data is a machine, built by a man
+P2: Whatever people make is property, not a person
+O1: Parents make their children, and children are not property
+P1 + P2 -> C
+O1 -x P2
+```
+
+</div>
+<div>
+
+```argmap
+C*: Data is property, and he can be taken apart for study
+P1: Data is a machine, built by a man
+P2: Whatever people make is property, unless it is a person
+P3: Data is not a person: he is not intelligent, self-aware and conscious
+P1 + P2 + P3 -> C
+```
+
+</div>
+</div>
+
+Before and after: the counterexample has nothing to aim at in the new P2.
+
+Reading:
+The counterexample works, and the other side's best answer is to accept it and change the argument: concede and repair. Children are not property because they are persons. So P2 becomes: whatever people make is property, unless it is a person. On the left is the argument before the repair, with Picard's objection standing against P2; on the right, the argument after it.
+
+The repaired argument needs something the old one did not: a new premise saying that Data is not a person. In the episode the scientist names three things a person must have, intelligence, self-awareness and consciousness, and denies that Data has them. That is P3. As with Melinda's cake, the repair is drawn as a new map, not as an arrow: the other side does not say Picard's objection is false. Picard's counterexample has nothing left to hit, because children are persons. The fight has moved to a new question: is Data a person?
+
+Note: One minute. The plain-words boxes are ours. The criteria (intelligence, self-awareness, consciousness) follow Wikipedia's plot summary. Describing the other side's move as "concede and repair" is our reading of how the hearing shifts to the criteria. Two maps side by side, no arrows between them, as in "Building maps: before and after the repair".
+
+---
+
+## Picard objects to the new premise, twice
 
 <!-- outcome: 3 model -->
+
+```passage
+**Picard:** [o1@2: In court, Data shows he is intelligent and self-aware.] [o2@3: No one can test him, or anyone, for consciousness.]
+```
 
 ```argmap
 C*: Data is property, and he can be taken apart for study
@@ -613,16 +666,39 @@ O2 -x P3   @2
 O3 -x P3   @3
 ```
 
-The other side concedes and repairs. The fight moves to whether Data is a person.
+Two objections now stand against P3.
 
 Reading:
-The counterexample works, and the other side's best answer is to concede it and repair the argument. Children are not property because they are persons. So P2 becomes: whatever people make is property, unless it is a person. The repaired argument now needs a new premise, and the scientist supplies it: Data is not a person. In the episode the scientist names three things a person must have, intelligence, self-awareness and consciousness, and denies that Data has them. That is P3.
+Now Picard objects to P3, twice, and the passage gives each objection in plain words before it goes on the map. First, Data is plainly intelligent and self-aware: questioned in court, he shows both. That knocks out two of the three. Second, the third: Picard asks anyone in the room to show how to test Data for consciousness. Nobody can. Nobody could test anyone else in the room for it either. So P3 is marked challenged, with two objections against it that nobody has answered.
 
-Now Picard objects to P3, twice. First, Data is plainly intelligent and self-aware: questioned in court, he shows both. That knocks out two of the three. Second, the third: Picard asks anyone in the room to show how to test Data for consciousness. Nobody can. Nobody could test anyone else in the room for it either. So P3, the premise everything now rests on, is challenged by two objections that stand.
+Picard also raises a worry about what is at stake. A friend on the ship, Guinan, has pointed out to him that if Data can be copied and the copies are property, the fleet will have a race of disposable people to do its dangerous work. That is not a reply to any one box. It is a reason to be careful when a question cannot yet be answered and being wrong would be terrible.
 
-Picard also raises a worry about what is at stake. A friend on the ship, Guinan, has pointed out to him that if Data can be copied and the copies are property, the fleet will have a race of disposable people to do its dangerous work. That is not a reply to any one box. It is a reason to be careful when the question is open and being wrong would be terrible.
+Note: Three clicks. The plain-words boxes and Picard's lines are ours, not the episode's words. The criteria (Data meets the first two; no one can measure the third) and Guinan's point (Maddox's plan "would lead to a situation tantamount to slavery") follow Wikipedia's plot summary. Guinan is played by Whoopi Goldberg; Data by Brent Spiner.
 
-Note: Three clicks. The plain-words boxes are ours. The criteria (intelligence, self-awareness, consciousness; Data meets the first two; no one can measure the third) and Guinan's point (Maddox's plan "would lead to a situation tantamount to slavery") follow Wikipedia's plot summary. Describing the scientist's move as "concede and repair" is our reading of how the hearing shifts to the criteria. Guinan is played by Whoopi Goldberg; Data by Brent Spiner.
+---
+
+## Where does a debate stand?
+
+<!-- outcome: 4 teach -->
+
+| A debate is | When |
+|---|---|
+| **Settled** | Nothing on the map is still in dispute: every objection is answered, or the arguer has conceded it. |
+| **Open** | An objection still stands, and the latest moves add new reasons. |
+| **Stalled** | An objection still stands, but the latest moves add nothing: repeats, bare denials, attacks. |
+
+Ask what is left standing, not who spoke last.
+
+Reading:
+Before the judge in the hearing rules, you need three words. Once a debate is mapped, the marks tell you how to describe where it stands.
+
+A debate is **settled** when nothing on the map is still in dispute. That can happen two ways. Every objection may have been answered, with replies that land and stand. Or an objection may stand and the arguer may concede it, giving the argument up or repairing it. Either way, nobody has a live reason left. Settled does not mean settled forever: new evidence can always reopen a question. But until it does, the reasonable thing is to accept where it came out.
+
+A debate is **open** when an objection still stands and the latest moves are still adding something: new evidence, new cases, a new premise supplied and tested. An open debate is a healthy one. Many of the most important questions people ask are open, and saying so is honest, not weak.
+
+A debate is **stalled** when an objection still stands but the latest moves add nothing: the same claim repeated, a bare "no", an attack on the speaker. Nothing new lands, so the marks stop changing. What a stalled debate needs is not another round of the same, but new evidence or a new argument.
+
+Note: Board: the three words. Taught here, just before the ruling, so that the hearing is the first debate they are applied to (no earlier slide uses "open" as a term). The rest of the lecture models each: the hearing (next slide), a settled debate (smoking and lung cancer), an open one (Searle's room, then the chatbot Try-it), a stalled one (the space heater, in the procedure block).
 
 ---
 
@@ -643,36 +719,11 @@ Note: Three clicks. The plain-words boxes are ours. The criteria (intelligence, 
 Reading:
 The judge, Captain Phillipa Louvois, has to rule even though the deepest question cannot be answered. She grants what both sides grant: Data is a machine. She does not claim to know whether he has a soul, or whether she does. What she can say is that the argument for treating him as property depends on a premise, that Data is not a person, which has objections standing against it that nobody has answered. So she rules that he is not property, and that he is free to choose for himself. Data then refuses to be taken apart.
 
-Look at the shape of that ruling. It is narrower than either side's position. The scientist claimed Data is property; Picard came close to claiming that Data is a person. The judge claims only what the debate supports: the case for "property" has failed, so Data decides. That is a concede-and-repair move at the level of the whole debate. She concedes what is unknown, and limits her conclusion to what is not.
+Look at the shape of that ruling. It is narrower than either side's position. The scientist claimed Data is property; Picard came close to claiming that Data is a person. The judge claims only what the debate supports: the case for "property" has failed, so Data decides. She admits what nobody knows, and she limits her conclusion to what the debate supports.
 
-So where does the debate stand? For the court, the practical question is settled. The question underneath it, whether a machine like Data is conscious, is **open**: every reply on it still faces an objection that stands. You will see that same open question again in the real world, with real philosophers, later in this lecture.
+So where does the debate stand? Use the three words from the last slide. For the court, the practical question is **settled**: the other side has nothing left to answer Picard's objections with, and Data is free to choose. The question underneath it, whether a machine like Data is conscious, is **open**: an objection still stands, and people keep adding new reasons. You will see that same open question again in the real world, with real philosophers, later in this lecture.
 
-Note: Two minutes. Our summary of the ruling; nothing is quoted. The ruling follows Wikipedia's plot summary ("Louvois acknowledges that neither she nor anyone else can measure this in Data, and rules that he has the right to choose") and the ruling's wording on Wikiquote, "Star Trek: The Next Generation", section "The Measure of a Man [2.9]" (checked, not quoted, because the episode is in copyright). This closes the opening question.
-
----
-
-## Where does a debate stand?
-
-<!-- outcome: 4 teach -->
-
-| A debate is | When |
-|---|---|
-| **Settled** | Nothing on the map is still in dispute: every objection is answered, or the arguer has conceded it. |
-| **Open** | An objection still stands, and the latest moves add new reasons. |
-| **Stalled** | An objection still stands, but the latest moves add nothing: repeats, bare denials, attacks. |
-
-Ask what is left standing, not who spoke last.
-
-Reading:
-Once a debate is mapped, the marks tell you how to describe where it stands, in three words.
-
-A debate is **settled** when nothing on the map is still in dispute. That can happen two ways. Every objection may have been answered, with replies that land and stand. Or an objection may stand and the arguer may concede it, giving the argument up or repairing it. Either way, nobody has a live reason left. Settled does not mean settled forever: new evidence can always reopen a question. But until it does, the reasonable thing is to accept where it came out.
-
-A debate is **open** when an objection still stands and the latest moves are still adding something: new evidence, new cases, a new premise supplied and tested. An open debate is a healthy one. Many of the most important questions people ask are open, and saying so is honest, not weak.
-
-A debate is **stalled** when an objection still stands but the latest moves add nothing: the same claim repeated, a bare "no", an attack on the speaker. Nothing new lands, so the marks stop changing. What a stalled debate needs is not another round of the same, but new evidence or a new argument.
-
-Note: Board: the three words. The rest of the lecture models each: a settled debate (smoking and lung cancer), an open one (Searle's room and today's chatbots), a stalled one (the space heater, in the procedure block). Lisbon and the hearing are already on the board as open.
+Note: Two minutes. Our summary of the ruling; nothing is quoted. The ruling follows Wikipedia's plot summary ("Louvois acknowledges that neither she nor anyone else can measure this in Data, and rules that he has the right to choose") and the ruling's wording on Wikiquote, "Star Trek: The Next Generation", section "The Measure of a Man [2.9]" (checked, not quoted, because the episode is in copyright). This closes the opening question, and is the first use of the three words taught on the previous slide.
 
 ---
 
@@ -693,41 +744,117 @@ Now a real debate that did close. In the early 1950s, large studies in Britain a
 
 Ronald Fisher (1890–1962) objected. He was one of the most important statisticians who ever lived; many of the methods scientists still use to test their results are his. His objection was that a link between two things does not show that one causes the other. Perhaps something in a person's inherited makeup (their *genotype*, the genes they are born with) makes them both more likely to enjoy smoking and more likely to get lung cancer. Then smokers would get more cancer even if smoking did them no harm at all. In his words, "cigarette smoking and lung cancer … are both influenced by a common cause … the individual genotype": the quotation on the slide, given with its gaps as it appears in a history of the debate [@white-1990, p. 39].
 
-That is a serious objection, and in 3A's terms it is an objection to the step. Grant that smokers get far more lung cancer. Could it still be false that smoking causes it? Yes, if something else explains the link. The next slide maps the argument, the objections and the replies.
+That is a serious objection, and in 3A's terms it is an objection to the step. Grant that smokers get far more lung cancer. Could it still be false that smoking causes it? Yes, if something else explains the link. The next slides build the debate one move at a time: first the doctors' argument, then Fisher's objection, then the reply that answered it.
 
 Note: Fisher's words are checked only at second hand: they are quoted, with the ellipses, by Colin White, "Research on smoking and lung cancer" (Yale Journal of Biology and Medicine 63, 1990, p. 39, on PubMed Central), citing Fisher's "Cigarettes, Cancer, and Statistics" (Centennial Review 2, 1958); the 1958 essay itself could not be opened here. "About ten times": Ding and VanderWeele 2016 (PubMed Central) use Hammond and Horn's relative risk of 10.73 as the standard example. The unit's plan also lists smoking and lung cancer for unit 9 (cause): this lecture keeps to where the debate stood and how it closed; unit 9 can treat confounding in full.
 
 ---
 
-## Settled: the replies
+## The doctors' argument, and its step
+
+<!-- outcome: 4 model -->
+
+```passage
+**The doctors:** [p: Smokers get lung cancer about ten times as often as nonsmokers]. {So} [c: smoking causes lung cancer].
+```
+
+```argmap
+C*: Smoking causes lung cancer
+P: Smokers get lung cancer about ten times as often as nonsmokers
+U (unstated): Nothing else explains the link       @2
+P + U -> C   @2
+```
+
+The step from a link to a cause needs a premise the doctors don't state: nothing else explains the link.
+
+Reading:
+First the argument that most doctors drew from the studies, in plain words written for the course: smokers get lung cancer about ten times as often as nonsmokers, so smoking causes lung cancer.
+
+Recall from lecture 3A what "the step" is: the move from the premises to the conclusion. Here the premise is about a link (two things found together), and the conclusion is about a cause (one thing bringing about the other). That is a new subject, the sign of a gap. What would have to be true for the conclusion to follow? Nothing else explains the link. The doctors never said it, so it goes in a dashed box, sharing the arrow with the stated premise.
+
+Writing it down shows exactly where a critic would aim. Nobody disputed the figures. Fisher's objection, quoted earlier in his own words, aims at exactly this dashed box.
+
+Note: Two clicks: the passage marks, then the dashed box. The passage and boxes are ours. "Nothing else explains the link" is the characteristic unstated premise of a causal argument, which unit 9 develops; here it is only the target. Point back to 3A's definition of the step.
+
+---
+
+## Fisher's objection: a common cause
 
 <!-- outcome: 2, 4 model -->
+
+Fisher: perhaps an inherited makeup leads both to smoking and to lung cancer.
+
+<div class="map-pair">
+<div>
+
+```flow dir=down
+smoke: Smoking
+cancer: Lung cancer
+genes: Inherited makeup          [key] @2
+smoke2: Smoking                  @2
+cancer2: Lung cancer             @2
+smoke -> cancer : causes
+genes -> smoke2 : causes   @2
+genes -> cancer2 : causes  @2
+group The doctors: smoke cancer
+group Fisher: genes smoke2 cancer2
+```
+
+</div>
+<div>
 
 ```argmap
 C*: Smoking causes lung cancer
 P: Smokers get lung cancer about ten times as often as nonsmokers
 U (unstated): Nothing else explains the link
-O1: An inherited makeup might lead to both smoking and cancer          @2
-O2: The arrow might run the other way: early illness might lead people to smoke   @3
-R1: Such a makeup would have to be ten times as common in smokers; none was found   @4
-R2: Risk rises with each cigarette, and falls after quitting           @5
+O1: An inherited makeup might lead to both smoking and cancer     @2
 P + U -> C
 O1 -x U   @2
-O2 -x U   @3
-R1 -x O1  @4
-R2 -x O2  @5
 ```
 
-Every objection got a reply backed by evidence, and no new objection stood.
+</div>
+</div>
+
+Fisher's objection lands on the dashed box, which is now challenged.
 
 Reading:
-Here is the argument with its supplied premise: nothing else explains the link. Fisher's objection lands there. So does a second one that any careful critic has to raise: perhaps the arrow runs the other way, and an illness in its early, unnoticed stages leads people to smoke.
+The picture on the left shows two ways the link could come about. In the doctors' picture, smoking causes lung cancer. In Fisher's, something else (an inherited makeup, the genes a person is born with) causes both: it makes some people more likely to smoke and, separately, more likely to get cancer. Then smokers would get more cancer even if smoking did them no harm at all. A cause behind both things is called a *common cause*.
 
-In 1959 the statistician Jerome Cornfield and five colleagues published a long reply to the critics [@cornfield-1959]. One part of it has become famous, and it is reasoning anyone can follow. Suppose smoking itself does nothing, and an inherited trait explains the whole link. Then, for smokers to get lung cancer ten times as often, the trait would have to be at least ten times as common among smokers as among nonsmokers [@white-1990, p. 40]. A trait that lopsided would be hard to miss, and nothing of the kind was found. So R1 does not deny that genes matter. It says the shared-cause objection, to work, needs a premise (a trait that strong exists) that the evidence does not support.
+On the map on the right, Fisher's objection grants the figures and aims at the dashed box: something else might explain the link. So the dashed box is marked challenged. Notice what kind of objection this is. Fisher does not say the doctors' figures are wrong. He says the step from link to cause has not been earned.
 
-The second objection was answered by what the large studies showed. The more cigarettes a day people smoked, and the longer they smoked, the higher their risk; and people who quit lowered their risk, more the longer they stayed quit. If early illness caused smoking, giving up cigarettes should not make the illness less likely. Read the marks: both objections are challenged, and the dashed box is answered.
+Note: Two clicks: the doctors' picture and the argument; then Fisher's picture and his objection. Both diagrams are ours. Do not develop confounding beyond the picture: unit 9 treats it in full.
 
-Note: Five clicks. The boxes are our plain-words summaries; nothing is quoted. Cornfield's condition is described after White 1990, p. 40 ("the proportion of smokers with this genotype must be at least r times as great as the proportion of non-smokers"), and Ding and VanderWeele 2016. The reverse-direction objection is presented as a natural rival, not attributed to Fisher: he is said to have floated it in his 1958 essay, which could not be checked here. Dose and quitting follow Wikipedia, "Health effects of smoking tobacco" (risk rises with years smoked and cigarettes per day) and "Lung cancer" (quitting lowers risk, more the longer one goes without smoking).
+---
+
+## Cornfield's reply: "ten times as common"
+
+<!-- outcome: 2, 4 model -->
+
+In 1959 the statistician Jerome Cornfield and five colleagues answered Fisher.
+
+```passage
+**Cornfield:** [r@2: Suppose smoking does nothing, and an inherited trait explains the whole link. Then smokers would have to carry that trait at least ten times as often as nonsmokers. A trait that lopsided would be easy to find, and none was found.]
+```
+
+```argmap
+C*: Smoking causes lung cancer
+P: Smokers get lung cancer about ten times as often as nonsmokers
+U (unstated): Nothing else explains the link
+O1: An inherited makeup might lead to both smoking and cancer
+R1: Such a makeup would have to be ten times as common in smokers; none was found   @2
+P + U -> C
+O1 -x U
+R1 -x O1  @2
+```
+
+What changed: Fisher's objection is now challenged, and the dashed box is answered.
+
+Reading:
+In 1959 the statistician Jerome Cornfield and five colleagues published a long reply to the critics [@cornfield-1959]. One part of it has become famous, and it is reasoning anyone can follow, as the passage above sets out in plain words written for the course. Suppose smoking itself does nothing, and an inherited trait explains the whole link. Then, for smokers to get lung cancer ten times as often, the trait would have to be at least ten times as common among smokers as among nonsmokers [@white-1990, p. 40]. A trait that lopsided would be hard to miss, and nothing of the kind was found.
+
+So Cornfield's reply does not deny that genes matter. It says the common-cause objection, to work, needs a trait that strong to exist, and the evidence does not support that. On the map his reply aims at Fisher's objection. Read the marks: Fisher's objection is challenged, and the dashed box (nothing else explains the link) is marked answered.
+
+Note: Two clicks: the reply's mark in the passage and its box on the map. The passage and boxes are our plain-words summaries; nothing is quoted. Cornfield's condition is described after White 1990, p. 40 ("the proportion of smokers with this genotype must be at least r times as great as the proportion of non-smokers"), and Ding and VanderWeele 2016. "Five colleagues": the 1959 paper has six authors (Cornfield, Haenszel, Hammond, Lilienfeld, Shimkin and Wynder),, as in the refs.bib entry. The reverse-direction objection (early illness leads people to smoke) is left out of this lecture; unit 9 treats it.
 
 ---
 
@@ -740,19 +867,18 @@ Note: Five clicks. The boxes are our plain-words summaries; nothing is quoted. C
 | Objection | Reply | What made it land |
 |---|---|---|
 | A shared inherited cause | It would need a trait ten times as common in smokers | No such trait was found |
-| Illness leads to smoking | Risk tracks the dose, and falls after quitting | Studies following smokers for years |
 | "Fisher was paid by tobacco firms" | Not a reply at all | Nothing: it lands nowhere |
 
 By 1964 a U.S. government committee called smoking a cause of lung cancer.
 
 Reading:
-What did it take to close this debate? Not one clever argument, and not the last word. Every objection that stood was answered, and each answer rested on evidence: figures that anyone could check, from studies that followed tens of thousands of people for years. In January 1964 an advisory committee to the U.S. Public Health Service reported that cigarette smoking is a cause of lung cancer, and that smoking raises the risk of it ten to twenty times [@surgeon-general-1964]. Since then, new evidence has only added to the case. The debate is **settled**.
+What did it take to close this debate? Not one clever argument, and not the last word. Every objection that stood was answered, and each answer rested on evidence: figures that anyone could check, from studies that followed tens of thousands of people for years. Other evidence pointed the same way: the more cigarettes a day people smoked, and the longer they smoked, the higher their risk, and people who quit lowered their risk, more the longer they stayed quit. In January 1964 an advisory committee to the U.S. Public Health Service reported that cigarette smoking is a cause of lung cancer, and that smoking raises the risk of it ten to twenty times [@surgeon-general-1964]. Since then, new evidence has only added to the case. The debate is **settled**.
 
-The table's last row is about something else people said at the time. Fisher had been paid as a consultant by tobacco companies, and some said that this was enough to dismiss his objections. Use the test from lecture 3A for an attack on the speaker: does anything rest on taking this person's word? Fisher's objection did not. It was an argument about what the figures could show, and anyone could check it. So his pay was not what answered him; the evidence was. His biographers, for their part, thought his real motive was his dislike of anything puritanical, and his own love of his pipe.
+The table's last row is about something else people said at the time. Fisher had been paid as a consultant by tobacco companies, and some said that this was enough to dismiss his objections. Use the test from lecture 3A for an attack on the speaker: does anything rest on taking this person's word? Fisher's objection did not. It was an argument about what the figures could show, and anyone could check it. So dismissing it because of his pay would have been the fallacy from 3A: attacking the speaker when nothing rests on his word. His pay was not what answered him; the evidence was. His biographers, for their part, thought his real motive was his dislike of anything puritanical, and his own love of his pipe.
 
 Notice, too, what Fisher did right. He raised a real rival explanation, one that had to be ruled out. Ruling it out is what made the conclusion secure.
 
-Note: Reference if short of time. Fisher's consultancy follows Wikipedia, "Ronald Fisher", which quotes his biographers Yates and Mather (1963): "the fact that Fisher was employed as consultant by the tobacco firms in this controversy" and "his dislike and mistrust of puritanical tendencies of all kinds; and perhaps also the personal solace he had always found in tobacco". The 1964 report: Wikipedia, "Smoking and Health" (published January 11, 1964; "increases the chance of developing lung cancer by 10 to 20 times"; a causal relationship). Keep the tone neutral about Fisher.
+Note: Reference if short of time. Fisher's consultancy follows Wikipedia, "Ronald Fisher", which quotes his biographers Yates and Mather (1963): "the fact that Fisher was employed as consultant by the tobacco firms in this controversy" and "his dislike and mistrust of puritanical tendencies of all kinds; and perhaps also the personal solace he had always found in tobacco". Dose and quitting follow Wikipedia, "Health effects of smoking tobacco" (risk rises with years smoked and cigarettes per day) and "Lung cancer" (quitting lowers risk, more the longer one goes without smoking). The 1964 report: Wikipedia, "Smoking and Health" (published January 11, 1964; "increases the chance of developing lung cancer by 10 to 20 times"; a causal relationship). Keep the tone neutral about Fisher.
 
 ---
 
@@ -777,9 +903,38 @@ Note: Our summary; nothing of Searle's is quoted. The story follows Wikipedia, "
 
 ---
 
-## The systems reply, and Searle's answer
+## Searle's argument, mapped
+
+<!-- outcome: 3 model -->
+
+```argmap
+C*: Running a program is not enough for understanding
+P1: The man follows the rulebook and understands no Chinese
+P2: A computer running a program does just what the man does
+U (unstated): If the one following the rules understands nothing, nothing in the room does   @2
+P1 + P2 + U -> C   @2
+```
+
+The man is one part of the room; the conclusion is about the whole. The step needs the dashed box.
+
+Reading:
+First the argument alone, built from Searle's argument as told above. The two stated premises: the man follows the rulebook and understands no Chinese, and a computer running a program does just what the man does. The conclusion: running a program is not enough for understanding.
+
+Now look at the step. The man not understanding is about one part of the room; the conclusion is about the whole computer. What would have to be true for it to follow? If the one following the rules understands nothing, nothing in the room does. Searle does not say that, so it goes in a dashed box, sharing the arrow with the stated premises. As with the doctors' argument about smoking, writing the premise down shows where a critic would aim.
+
+Note: Two clicks: the stated premises and conclusion; then the dashed box. The boxes are our summaries. Leave the map up: the next three slides add one box each.
+
+---
+
+## The systems reply
 
 <!-- outcome: 2, 3 model -->
+
+The most popular objection is held, in one form or another, by many philosophers, among them Daniel Dennett.
+
+```passage
+**The systems reply:** [o@2: The man is only one part of a larger system: the man, the rulebook, the paper and the slot. No single neuron in your brain understands English, yet you do. So perhaps the whole system understands Chinese.]
+```
 
 ```argmap
 C*: Running a program is not enough for understanding
@@ -787,28 +942,57 @@ P1: The man follows the rulebook and understands no Chinese
 P2: A computer running a program does just what the man does
 U (unstated): If the one following the rules understands nothing, nothing in the room does
 O1: He is only one part; the whole system understands               @2
-R1: Let him memorize the rulebook: he is the whole system, and still understands nothing   @3
 P1 + P2 + U -> C
 O1 -x U    @2
-R1 -x O1   @3
 ```
 
-Searle denies the objection, so the dashed box is marked answered.
+The systems reply lands on the dashed box, which is now challenged.
 
 Reading:
-First the argument, with the premise it needs. The man not understanding is about one part of the room; the conclusion is about the whole computer. What would have to be true for it to follow? If the one following the rules understands nothing, nothing in the room does.
+The most popular objection to Searle's argument is called the *systems reply*, and many philosophers, Daniel Dennett among them, have held versions of it. The man, it says, is only one part of a larger system: the man, the rulebook, the paper, the slot. Think of your own brain. No single neuron (nerve cell) in it understands English, and yet you do. Perhaps, in the same way, the whole system understands Chinese, even though the man does not.
 
-The most popular objection lands exactly there. It is called the *systems reply*, and philosophers including Daniel Dennett have held versions of it. The man, it says, is only one part of a larger system: the man, the rulebook, the paper, the slot. No single neuron in your brain understands English either, and yet you do. Perhaps the whole system understands Chinese, even though the man does not.
+Where does it land? It grants both stated premises: the man understands nothing, and the computer does what he does. What it denies is the dashed box: that if the one following the rules understands nothing, nothing in the room does. So its arrow goes there, and the dashed box is marked challenged.
 
-Searle answered in the same article. Let the man memorize the whole rulebook and do everything in his head. Then there is nothing in the system that is not in him: he *is* the whole system. And he still understands no Chinese. So the systems reply is false. On the map that reply denies the objection, and the dashed box is marked answered.
-
-Note: Three clicks. The boxes are our summaries. The systems reply and Searle's memorizing answer follow Wikipedia, "Chinese room" (Searle 1980; versions of the systems reply are held by Ned Block, Jack Copeland, Daniel Dennett, Jerry Fodor and others, after Cole 2004). Searle also said the systems reply "begs the question" (Wikipedia quotes him); not used here. Do not say who is right.
+Note: Two clicks. The passage and the box are our summaries, not quotations. The systems reply follows Wikipedia, "Chinese room" (versions held by Ned Block, Jack Copeland, Daniel Dennett, Jerry Fodor and others, after Cole 2004).
 
 ---
 
-## "An intuition pump"
+## Searle's answer: memorize the rulebook
+
+<!-- outcome: 2, 3 model -->
+
+```passage
+**Searle:** [r@2: Let the man memorize the rulebook and do it all in his head. Then he is the whole system, and he still understands no Chinese.]
+```
+
+```argmap
+C*: Running a program is not enough for understanding
+P1: The man follows the rulebook and understands no Chinese
+P2: A computer running a program does just what the man does
+U (unstated): If the one following the rules understands nothing, nothing in the room does
+O1: He is only one part; the whole system understands
+R1: Let him memorize the rulebook: he is the whole system, and still understands nothing   @2
+P1 + P2 + U -> C
+O1 -x U
+R1 -x O1   @2
+```
+
+What changed: the systems reply is now challenged, and the dashed box is answered.
+
+Reading:
+Searle answered the systems reply in the same article. Let the man memorize the whole rulebook and do everything in his head. Then there is nothing in the system that is not in him: he *is* the whole system. And he still understands no Chinese. So, Searle says, the systems reply is false. The passage gives his answer in plain words written for the course.
+
+On the map his reply says the objection is false: it denies it. Its arrow goes to the systems reply's box. Read the marks: the systems reply is now challenged, and the dashed box it aimed at is marked answered.
+
+Note: Two clicks. Searle's memorizing answer follows Wikipedia, "Chinese room" (Searle 1980). Searle also said the systems reply "begs the question" (Wikipedia quotes him); not used here. Do not say who is right.
+
+---
+
+## Dennett: "an intuition pump"
 
 <!-- outcome: 3, 4 model -->
+
+Daniel Dennett, an American philosopher, answered Searle. An *intuition pump* is a story built to pump out a strong feeling, which we then mistake for a reason.
 
 ```argmap
 C*: Running a program is not enough for understanding
@@ -817,50 +1001,46 @@ P2: A computer running a program does just what the man does
 U (unstated): If the one following the rules understands nothing, nothing in the room does
 O1: He is only one part; the whole system understands
 R1: Let him memorize the rulebook: he is the whole system, and still understands nothing
-R2: The story hides how vast and fast such a system must be, so our sense that nothing there understands can't be trusted   @2
+R2: Our feeling misleads: a real system would be unimaginably vast and fast   @2
 P1 + P2 + U -> C
 O1 -x U
 R1 -x O1
 R2 -x R1   @2
 ```
 
-Dennett's reply puts the dashed box back under challenge. The debate is open.
+What changed: Searle's answer is challenged, the systems reply stands again, and the dashed box is challenged.
 
 Reading:
 Daniel Dennett (1942–2024), an American philosopher, answered Searle's answer. He called the Chinese room an *intuition pump*: a story built to pump out a strong feeling ("obviously nothing in there understands!") that we then mistake for a reason. The trouble, Dennett argued, is that the story asks us to picture something far too simple. A rulebook good enough to hold any conversation in Chinese would be unimaginably vast and detailed, and a man working through it by hand would take years to answer a single question. Our feeling about a man with a book tells us nothing about a system like that [@dennett-1991].
 
-On the map, Dennett's reply aims at Searle's. He does not deny that the man would feel he understood nothing. He says Searle's reply falls short: it needs us to trust our sense of what does and does not understand, in a case too large to picture. And the marks flip: Searle's reply is challenged, the systems reply stands again, and the dashed box is challenged.
+On the map, Dennett's reply aims at Searle's. He does not deny that the man would feel he understood nothing. He says Searle's reply falls short: it is true that the man would feel that way, but it doesn't hurt the systems reply, because it needs us to trust our sense of what does and does not understand, in a case too large to picture. And the marks flip: Searle's reply is challenged, the systems reply stands again, and the dashed box is challenged.
 
 Searle went on defending his argument for decades, and the replies and counter-replies have gone on for more than forty years. This is what an **open** debate looks like. Nobody has stopped giving reasons, and every reply so far has met another. That is not a failure. It means the question is hard, and that both sides have given the other something to answer.
 
-Note: Two clicks. Dennett is paraphrased, not quoted. Wikipedia, "Chinese room", quotes him (Consciousness Explained, 1991, pp. 437–440): the argument "depends, illicitly, on your imagining too simple a case, an irrelevant case, and drawing the obvious conclusion from it"; that wording was not checked against the book, so it is not shown. Dates: Wikipedia, "Daniel Dennett" (died April 19, 2024). The phrase "intuition pump" is Dennett's, and 1A cited his later book of that name for a different point.
+Note: Two clicks. Dennett is paraphrased, not quoted; the box is our short summary. Wikipedia, "Chinese room", quotes him (Consciousness Explained, 1991, pp. 437–440): the argument "depends, illicitly, on your imagining too simple a case, an irrelevant case, and drawing the obvious conclusion from it"; that wording was not checked against the book, so it is not shown. Dates: Wikipedia, "Daniel Dennett" (died April 19, 2024). The phrase "intuition pump" is Dennett's, and 1A cited his later book of that name for a different point. Do not say who is right.
 
 ---
 
-## Can a chatbot understand?
+## Try it: can a chatbot understand?
 
-<!-- outcome: 4 model -->
+<!-- outcome: 1, 3, 4 practice -->
 
 <img class="sticker" src="deck-images/u03/chat-phone.png" alt="A smartphone showing a chat screen with a speech bubble holding three dots">
 
-```passage
-**Phillipa:** [p: My chatbot explained a joke I didn't get]. {So} [c: it understands jokes].
+Do: Map the exchange in layers. Where does Austin's objection land? What does Phillipa's reply do? Where does the debate stand?
 
-**Austin:** [o: It's Searle's room. It predicts which words come next, and understands nothing.]
-
-**Phillipa:** [r: You could say the same of a brain: it's only cells firing.]
-```
-
-Open: each reply so far has met another, and new reasons keep coming.
+Q: **Phillipa:** "My chatbot explained a joke I didn't get, so it understands jokes." **Austin:** "It's Searle's room. It predicts which words come next, and understands nothing." **Phillipa:** "You could say the same of a brain: it's only cells firing."
 
 Reading:
-Searle wrote about computers that could barely hold a conversation. Today's chatbots hold them all day, and the old debate has come back. The exchange on the slide is written for this course, and nobody is quoted, but you will hear arguments like it.
+Searle wrote about computers that could barely hold a conversation. Today's chatbots hold them all day, and the old debate has come back. The exchange on the slide is written for this course, and nobody is quoted, but you will hear arguments like it. Answer all three questions before reading on.
 
-Map it in layers. Phillipa's argument has a gap: explaining a joke is evidence of understanding only if whatever can explain a joke understands it. Austin's objection lands on that supplied premise, and it is Searle's argument brought up to date: a chatbot is a program trained to predict which words come next, a man in the room with a very large rulebook. Phillipa's reply is Dennett's kind of move. She grants how the chatbot works and says Austin's objection falls short: "it's only X underneath" would rule out understanding in a brain as well.
+**Where does Austin's objection land?** On the step. Phillipa's argument has a gap: explaining a joke shows understanding only if whatever can explain a joke understands it. Supply that premise in a dashed box, and Austin's objection lands on it. It is Searle's argument brought up to date: a chatbot is a program trained to predict which words come next, a man in the room with a very large rulebook.
 
-So where does this debate stand? Open. People are still adding reasons on every side. Some point out that chatbots have learned only from text, never from seeing, touching or doing anything in the world. Others reply that newer systems take in pictures and sound, or that we learn much of what we know from words too. No one has the last word, and this lecture will not pretend to give it. What you can do is map each new argument you hear, and ask what it leaves standing.
+**What does Phillipa's reply do?** It says the objection is true but doesn't hurt her argument: it falls short. She grants how the chatbot works. But "it's only X underneath" would rule out understanding in a brain as well, since a brain is only cells firing. That is Dennett's kind of move. On the map her reply aims at Austin's objection; the objection is challenged, and the dashed box is answered.
 
-Note: Written for the course; the exchange is not anyone's words. Keep the claims about chatbots general: "trained to predict which words come next" is the standard plain description of how large language models are trained. Wikipedia, "Chinese room", has a section on large language models if students ask. Do not declare a winner, and do not let the room become a poll on whether chatbots are conscious.
+**Where does the debate stand?** Open. People are still adding reasons on every side. Some point out that chatbots have learned only from text, never from seeing, touching or doing anything in the world. Others reply that newer systems take in pictures and sound, or that we learn much of what we know from words too. No one has the last word, and this lecture will not pretend to give it. What you can do is map each new argument you hear, and ask what it leaves standing.
+
+Note: Four minutes. Written for the course; the exchange is not anyone's words. Keep the claims about chatbots general: "trained to predict which words come next" is the standard plain description of how large language models are trained. Wikipedia, "Chinese room", has a section on large language models if students ask. Do not declare a winner, and do not let the room become a poll on whether chatbots are conscious.
 
 ---
 
@@ -960,41 +1140,18 @@ Note: Six minutes. All three are written for the course; nothing is quoted. A st
 
 ---
 
-## Try it: exchanges between philosophers
-
-<!-- outcome: 1, 3 practice -->
-
-<!-- .slide: class="compact" -->
-
-Do: Map each exchange: the argument, the objection and the reply. Then say what the reply does.
-
-Q: **Clive:** "If my thoughts are only the result of atoms bumping around in my brain, I have no reason to trust them. So if atoms are all there is, I can't trust any of my beliefs." **Elizabeth:** "Whether reasoning is good depends on its steps, not on what caused it. A sum is right or wrong whatever made you write it down." **Clive:** "That's fair. I'll put it differently: how could bumping atoms ever let us see that a step is good?"
-
-Q: **Jack:** "Pain is one particular kind of nerve firing in the brain. So a creature without that kind of nerve firing cannot feel pain." **Hilary:** "An octopus has a nervous system built very differently from ours, yet it plainly feels pain." **Jack:** "Then pain is one brain state in us and a different one in an octopus."
-
-Reading:
-Two real debates from the twentieth century, written as dialogues in our own plain words: nobody is quoted. Decide on both before reading on.
-
-(1) Clive's argument: if my thoughts are only the result of atoms bumping around, I have no reason to trust them; so if atoms are all there is, I can't trust any of my beliefs. Elizabeth's objection lands on the first premise. Being caused and being good reasoning are different questions: a sum is right or wrong whatever brain process produced it, so knowing the cause of a thought does not show it cannot be trusted. Clive's reply **concedes and repairs**: he grants the point and restates the argument with a different premise. This happened. In 1948, at a debating society in Oxford, the philosopher Elizabeth Anscombe (1919–2001) criticized an argument in C. S. Lewis's book *Miracles* (1947) [@anscombe-1948]. Lewis (1898–1963), best known now for the Narnia books, rewrote the chapter for a new edition in 1960, separating causes that are merely "non-rational" from ones that are "irrational" [@lewis-1947]. Anscombe later said the rewrite showed Lewis's honesty and seriousness. Conceding made the argument better.
-
-(2) Jack's argument: pain is one kind of nerve firing, so a creature without it cannot feel pain. Hilary's objection lands on the premise: an octopus has very different nerves and still feels pain, so pain cannot be just that one kind of firing. Jack's reply also **concedes and repairs**, the other way: instead of changing a premise, he narrows his claim, so that pain is a brain state, but a different one in each kind of creature. In the 1950s philosophers such as J. J. C. Smart (1920–2012) argued that pain just is a certain process in the brain; from the 1960s Hilary Putnam (1926–2016) answered that the same feeling could arise in very different nervous systems, and in machines too [@putnam-1967]. Whether the narrowed claim still says enough is a debate that is still open.
-
-Note: Reference if short of time. Written for the course, with first names as speaker labels (Clive Staples Lewis, Elizabeth Anscombe, Jack Smart, Hilary Putnam). Anscombe and Lewis follow Wikipedia, "G. E. M. Anscombe" (Socratic Club, 1948) and "Miracles (book)" (published 1947, revised 1960; the revised chapter distinguishes "non-rational" from "irrational"; Anscombe on the rewrite's "honesty and seriousness"); Sayer's claim that Lewis was crushed is disputed, so leave it out. Putnam and Smart follow Wikipedia, "Multiple realizability" (Putnam 1967; pain realized differently across mammals, reptiles, birds and mollusks) and "Type physicalism" (Place, Feigl and Smart in the late 1950s); the octopus is our example of a mollusk. The sums in (1) and the octopus in (2) are ours.
-
----
-
 ## What to take away
 
 <!-- outcome: none -->
 
-- A **reply** aims at an objection's claim or at its step.
-- Three honest replies: **deny** it, show it **falls short**, or **concede and repair**.
-- "Falls short"? **Supply** the premise the objection needs, then test it.
+- A **reply** aims at an objection's claim or its step.
+- Three replies: it's false (**deny it**); true, but it doesn't hurt (**falls short**); accept it and change the plan (**concede and repair**).
+- Falls short? **Supply** the premise the objection needs; test it.
 - **Challenged** and **answered** record what stands, not who is right.
-- A debate is **settled**, **open** or **stalled** by what is left standing, not by who spoke last.
+- **Settled**, **open** or **stalled**: judged by what stands, not who spoke last.
 
 Reading:
-If you remember one thing, remember that nobody's word is final just because it came last. Every objection is a claim with a reason, and so is every reply, so you can ask of each one what you learned to ask in 3A: where does it land? When a reply says an objection falls short, do what you did with "that doesn't follow": write down the premise the objection needs, and ask whether it is true. When an objection lands, conceding it and repairing your argument is a strength, not a defeat; Wollstonecraft granted her opponents' claim for the sake of argument, and Lewis rewrote a chapter. And when you want to know where a debate stands, map it and read what is left standing. Smoking and lung cancer closed because every objection was answered with evidence. Searle's room, the problem of evil and the hearing on Data are still open, and saying so is the honest answer.
+If you remember one thing, remember that nobody's word is final just because it came last. Every objection is a claim with a reason, and so is every reply, so you can ask of each one what you learned to ask in 3A: where does it land? When a reply says an objection falls short, do what you did with "that doesn't follow": write down the premise the objection needs, and ask whether it is true. When an objection lands, conceding it and repairing your argument is a strength, not a defeat: the other side at Data's hearing narrowed its premise, and C. S. Lewis rewrote a chapter when Elizabeth Anscombe found a flaw in it. And when you want to know where a debate stands, map it and read what is left standing. Smoking and lung cancer closed because every objection was answered with evidence. Searle's room, the problem of evil and the question underneath the hearing on Data are still open, and saying so is the honest answer.
 
 Note: One minute.
 
@@ -1017,7 +1174,7 @@ Note: One minute.
 | **Settled, open, stalled** | Where a debate stands. Settled: no objection is left standing. Open: one stands, and new reasons keep coming. Stalled: one stands, and nobody has anything new to say. |
 
 Reading:
-This is your glossary for the lecture, alongside the terms from 3A (objection, target, counterfeit, attacking the speaker). If you can explain each term and give an example of your own, you are ready for the unit activity.
+This is your glossary for the lecture, alongside the terms from 3A (objection, target, the step, counterfeit, straw man, ad hominem). If you can explain each term and give an example of your own, you are ready for the unit activity.
 
 Note: Reference.
 
@@ -1062,6 +1219,6 @@ In the unit activity you will:
 - read what is left standing, and say whether each debate is settled, open or stalled.
 
 Reading:
-The unit's graded activity is called "Where does the objection land?" It uses both lectures. From 3A you need the targets: a stated premise, or the premise supplied for "that doesn't follow", and the test for counterfeits and attacks on the speaker. From this lecture you need replies: deny it, it falls short, concede and repair, and the procedure "What is left standing?". Keep both flow charts in front of you as you work. As always, map the argument charitably before you place anything on it: an objection or a reply that only works against a weaker version has not hit the argument at all.
+The unit's graded activity is called "Where does the objection land?" It uses both lectures. From 3A you need the targets: a stated premise, or the premise supplied for "that doesn't follow", and the test for counterfeits and attacks on the speaker. From this lecture you need the three replies: saying the objection is false (deny it), saying it is true but doesn't hurt the argument (it falls short), and accepting it and changing the plan (concede and repair); and the procedure "What is left standing?". Keep both flow charts in front of you as you work. As always, map the argument charitably before you place anything on it: an objection or a reply that only works against a weaker version has not hit the argument at all.
 
 Note: Thirty seconds. Point students to the two flow charts: 3A's "Where does the objection land?" and this lecture's "What is left standing?".
