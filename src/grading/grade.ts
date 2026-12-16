@@ -186,10 +186,23 @@ function wordingItems(lesson: Lesson, part: Part, map: ArgumentMap, mapping: Rec
   return items;
 }
 
+/** The same hint can come up for several links: show it once, with the points added together. */
+const mergeRepeats = (items: GradeItem[]): GradeItem[] => {
+  const merged: GradeItem[] = [];
+  for (const item of items) {
+    const same = merged.find((m) => m.message === item.message);
+    if (same) {
+      same.earned += item.earned;
+      same.possible += item.possible;
+    } else merged.push({ ...item });
+  }
+  return merged;
+};
+
 const total = (items: GradeItem[], mapping: Record<string, string>): GradeResult => ({
   earned: items.reduce((sum, i) => sum + i.earned, 0),
   possible: items.reduce((sum, i) => sum + i.possible, 0),
-  items,
+  items: mergeRepeats(items),
   mapping,
 });
 

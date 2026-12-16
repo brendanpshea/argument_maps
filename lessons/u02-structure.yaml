@@ -49,7 +49,12 @@ parts:
               extra:
                 - Main conclusion
                 - Basic premise
-              hint: Go back to the key-terms slides at the end of lectures 2A and 2B.
+              hint: >-
+                Start with the meanings you are surest of. One term names a
+                check you do. Two name kinds of premises. Two name parts of an
+                argument in steps. Two name what is missing from an argument.
+                One names an unfair move. (The key-terms slides at the end of
+                lectures 2A and 2B list them all.)
               explain: >-
                 Two terms were left over. The main conclusion is the claim the
                 whole argument is for. A basic premise is one offered with no
@@ -58,22 +63,28 @@ parts:
       - task: quiz
         title: Arrows and conclusions
         instructions: >-
-          Three questions about the words from lecture 2A. Each statement may
-          be true or false. Choose every true one.
+          Three questions about words from step 1. Each statement may be true
+          or false. Choose every true one. A reminder: on a map, an arrow runs
+          from a premise (a reason) to the claim it supports. A premise that
+          is a reason on its own gets its own arrow. Premises that only work
+          together share one arrow. The cover test is how you decide which:
+          hide the other premises, and ask whether this one is still any
+          reason for the conclusion.
         questions:
           - prompt: Which of the following are true about the cover test?
             select: all
             options:
               - text: You hide the other premises and ask whether this one is still any reason for the conclusion.
                 correct: true
-              - text: A weak reason that still counts on its own gets its own arrow.
+              - text: A premise that is only a weak reason, but still a reason on its own, gets its own arrow.
                 correct: true
               - text: You do the test on every premise, one at a time.
                 correct: true
               - text: It asks whether a premise is strong enough to prove the conclusion alone.
                 why: >-
-                  In lecture 2A, "the horse is fast" was only a weak reason to
-                  think it may win. Did it still get its own arrow?
+                  Take "the horse is fast" as a reason to think it may win the
+                  race. Alone, it proves nothing. But is it still some reason?
+                  Then does it get its own arrow? (lecture 2A)
               - text: It tells you whether a premise is true.
                 why: Does hiding the other premises tell you anything about whether this one is true?
             hint: The test is about what each premise does, not whether it is true or how strong it is.
@@ -88,7 +99,10 @@ parts:
                 correct: true
               - text: If one premise on a shared arrow turns out false, the whole arrow fails.
                 correct: true
-              - text: A general rule and a case that falls under it usually share an arrow.
+              - text: >-
+                  A general rule and a case that falls under it usually share an
+                  arrow. (For example, "Every ticket holder may board" and "Ana
+                  has a ticket", as reasons for "Ana may board".)
                 correct: true
               - text: Premises joined by the word "and" always share an arrow.
                 why: >-
@@ -97,12 +111,14 @@ parts:
               - text: A shared arrow is stronger than two separate arrows, so it is the better choice when you are unsure.
                 why: >-
                   If one premise fails, which loses more: a shared arrow or two
-                  separate ones? And which reading does charity pick when the
-                  text could go either way?
+                  separate ones? When the text could go either way, the fair
+                  choice is the reading that makes the argument as strong as the
+                  text allows. Which reading is that?
             hint: Think about what happens to a shared arrow when one of its premises is false.
             explain: >-
               A shared arrow stands or falls as a whole. That is why, when the
-              text could go either way, charity picks separate arrows: the
+              text could go either way, charity picks separate arrows. (Charity
+              means reading an argument as strongly as the text allows.) The
               argument then survives losing one reason.
 
           - prompt: Which of the following are true about intermediate conclusions?
@@ -117,7 +133,9 @@ parts:
               - text: It is the claim the whole argument is for.
                 why: That is the main conclusion. Does the main conclusion support anything?
               - text: If it turns out false, the main conclusion keeps all its support.
-                why: What happens to the steps above a broken link in a chain?
+                why: >-
+                  In a chain, each step's conclusion is a reason for the next
+                  step. If one link breaks, what happens to the steps above it?
             hint: Ask two questions of the claim. Is it supported? Does it support something?
             explain: >-
               A chain is only as strong as its links. If an intermediate
@@ -134,7 +152,8 @@ parts:
           Some reasons work separately: each would still be a reason if the
           others were covered up. Some work together: each needs the others.
           In a chain, a conclusion becomes a reason for a further conclusion.
-          Use the cover test on each of these eight.
+          Use the cover test on each of these eight: cover up one reason, and
+          ask whether what is left is still any reason for the conclusion.
         questions:
           - classify:
               prompt: Separate reasons, reasons that work together, or a chain?
@@ -198,7 +217,7 @@ parts:
               Start with the conclusion: what Sally wants the board to do. It
               is **we should recall it now**. Put it on the map.
             until: { claim: kc }
-          - say: Mark it as the main conclusion.
+          - say: Mark it as the main conclusion, the claim the whole argument is for.
             until: { conclusion: kc }
           - say: >-
               Sally's first reason starts from two facts. Add both: **our lab
@@ -210,7 +229,8 @@ parts:
               "So": **this fault will turn up in ordinary kitchens**.
             until: { claim: k3 }
           - say: >-
-              Use the cover test on the two facts. Cover the lab finding: does
+              Use the cover test on the two facts: hide one, and ask whether
+              the other is still any reason. Cover the lab finding: does
               "people put kettles back wet" show anything about the fault on
               its own? No. Cover the other: does the lab finding alone show
               that the fault will happen in kitchens? No. They work together,
@@ -230,7 +250,8 @@ parts:
             until: { relation: { type: support, from: [k4], to: kc } }
             how: Add it from the passage, then connect it to the main conclusion the same way as before.
           - say: >-
-              The first sentence is background, so leave it off. Your map now
+              The first sentence is background: it sets the scene, but it is
+              not a reason for the recall. Leave it off. Your map now
               has a shared arrow, a chain and a separate reason. Check it.
             until: checked
         answer:
@@ -315,8 +336,9 @@ parts:
         instructions: >-
           Add each claim that is a reason for the conclusion, and draw its
           arrow. Use the cover test on every reason: cover the others, and
-          ask whether this one still gives the board any reason. One claim is
-          background. Leave it off.
+          ask whether this one still gives the board any reason. A reason that
+          still counts on its own gets its own arrow. One claim is background:
+          it tells you about the speaker, but it is not a reason. Leave it off.
         strongHint: >-
           There are three reasons, each about a different problem with the
           income line. Cover any two of them. Does the third still give the
@@ -356,7 +378,12 @@ parts:
           about a plan to put a refundable deposit on drink bottles and cans:
           you pay a few cents extra and get it back when you return the
           empty. Find the main conclusion, add the claims that are reasons
-          for it, and draw the arrows. Use the cover test on every reason.
+          for it, and draw the arrows. Use the cover test on each reason:
+          hide the other one, and ask whether this one alone is still any
+          reason to think the hedges would be cleared. If it is, it gets its
+          own arrow. If neither is any reason without the other, they share
+          one arrow. Draw an arrow from one reason to the other (a chain)
+          only if the first is a reason to believe the second.
         passage: |
           {{b0|Every spring our litter cleanup fills twenty bags, mostly with plastic bottles and cans.}}
           {{bc|A small refundable deposit on drink bottles and cans would clear most of them out of our hedges.}}
@@ -381,9 +408,17 @@ parts:
               nothing. Does what people do with valuable empties, by itself,
               show that a deposit would clear the hedges?
           - relation: { type: support, from: [b1], to: b2 }
-            message: Is the deposit a reason to believe that people pick up valuable empties? Or do the two only work together, on one shared arrow?
+            message: >-
+              An arrow from one claim to another says the first makes the
+              second more believable. Does a deposit make you any surer that
+              people pick up empties worth money? Or does Ned need both claims
+              side by side to reach his conclusion?
           - relation: { type: support, from: [b2], to: b1 }
-            message: Is what people pick up a reason to believe that a deposit makes empties worth money? Or do the two only work together, on one shared arrow?
+            message: >-
+              An arrow from one claim to another says the first makes the
+              second more believable. Does what people pick up make you any
+              surer that a deposit makes empties worth money? Or does Ned need
+              both claims side by side to reach his conclusion?
           - relation: { type: support, from: [b0], to: bc }
             message: Does the number of bags show that a deposit would work? Or does it tell you what the problem is?
 
@@ -433,7 +468,10 @@ parts:
           Arline posts a comment under a newspaper column about tipping. Find
           the main conclusion, add the claims that belong in the argument, and
           draw the arrows. Look out for claims that are argued for and then
-          used as reasons.
+          used as reasons. Such a claim is an intermediate conclusion: it has
+          an arrow coming in and an arrow going out, so the argument becomes a
+          chain of steps. Leave off background, a sentence about the writer
+          that is not a reason.
         passage: |
           {{t0|I buy a coffee on the way to work most mornings.}}
           {{tc|Cafés should get rid of the tip screen at the counter.}}
@@ -483,23 +521,36 @@ parts:
         passage: |
           {{s0|It's time for the coach to go.}}
           {{s1|We have lost the lead in the last ten minutes in five of our last seven games.}}
-          That isn't bad luck.
+          {{s6|That isn't bad luck.}}
           {{s2|It's a team that is not fit enough to last ninety minutes.}}
           And {{s3|fitness is the coach's job.}}
           So {{s4|the coach is failing at the part of the job that is costing us points.}}
           {{s5|With nine games left, a new coach still has time to sort it out before we are relegated.}}
-          I've had a season ticket for twenty years.
+          {{s7|I've had a season ticket for twenty years.}}
+        conclusionHints:
+          s6: Is that what Donald wants to happen? Or a remark he makes on the way?
+          s7: Does Donald need to convince anyone of that? Or is he telling you who he is?
 
       - title: Map Donald's argument
         instructions: >-
           Tap each sentence that belongs in the argument, and draw the arrows.
-          Work from the top down: what is offered directly for the conclusion?
-          Then ask whether anything is offered for each of those, and go down
-          a level. Use the cover test at every level.
+          This argument has more than one level. Some claims are argued for
+          and then used as reasons for the next claim up, so the argument is
+          a chain of steps. Work from the top down. First, what does Donald
+          offer directly for his conclusion? Then, for each of those, ask
+          whether he gives a reason for it, and go down a level. At every
+          level, use the cover test: hide the other premises, and ask whether
+          this one is still any reason. If two only work together, they share
+          one arrow. Not every sentence is a reason. Leave off a remark that
+          only brushes an idea aside without giving a reason, and a sentence
+          that tells you about the writer.
         strongHint: >-
-          There is a chain of three steps, and its middle step is a shared
-          arrow. One more claim gives a reason at the top of the map. Two
-          sentences are not part of the argument.
+          Read it in three levels. Top: two claims support the conclusion. One
+          is the claim after "So"; the other is about the games left. Middle:
+          the claim after "So" rests on two claims that only work together, on
+          one shared arrow. Bottom: one of those two is argued for from the run
+          of results. Two sentences are not reasons: a remark that waves an
+          idea away, and one about the writer himself.
         answer:
           conclusion: s0
           relations:
@@ -527,6 +578,56 @@ parts:
             message: What does Donald draw from the results before he gets to the coach? Follow his reasoning one step at a time.
           - relation: { type: support, from: [s5], to: s4 }
             message: Is the time left in the season a reason to think the coach is failing? Or a reason about when to act?
+          # "That isn't bad luck" (s6) and the season ticket (s7) are marked only so these notes can name them.
+          - relation: { type: support, from: [s1], to: s6 }
+            message: >-
+              Does Donald argue that it isn't bad luck, or just wave that idea
+              away? What does he actually conclude about the team from the
+              results? Look at the sentence after it.
+          - relation: { type: support, from: [s6], to: s2 }
+            message: >-
+              "That isn't bad luck" only rules out one explanation, without a
+              reason. Does it give you any reason to think the team is unfit?
+              Which sentence is Donald's evidence about the team?
+          - relation: { type: support, from: [s1, s6], to: s2 }
+            message: >-
+              Cover "That isn't bad luck." Do the lost leads, by themselves,
+              still point to a team that can't last ninety minutes? If so, the
+              remark adds nothing to the arrow.
+          - relation: { type: support, from: [s6], to: s0 }
+            message: Is "That isn't bad luck" a reason the coach should go, or a remark that waves one idea away?
+          - relation: { type: support, from: [s6], to: s4 }
+            message: Is "That isn't bad luck" a reason to think the coach is failing, or a remark that waves one idea away?
+          - relation: { type: support, from: [s7], to: s0 }
+            message: Is Donald's season ticket a reason the coach should go, or is he telling you who he is?
+          - relation: { type: support, from: [s2], to: s3 }
+            message: >-
+              Does the team being unfit make it any more believable that
+              fitness is the coach's job? Or do the two claims only show
+              something together? Look at the "And" and the "So" that follow.
+          - relation: { type: support, from: [s3], to: s2 }
+            message: Does whose job fitness is tell you anything about whether the team is fit? Or do the two claims only show something together?
+          - relation: { type: support, from: [s4], to: s5 }
+            message: >-
+              Is the coach failing a reason to think there is still time for a
+              new coach? Or are these two different points, each aimed at the
+              conclusion?
+          - relation: { type: support, from: [s1, s2, s3, s4, s5], to: s0 }
+            message: &donaldOneArrow >-
+              Not everything here leads straight to the conclusion. Donald says
+              "So" in the middle: some of these claims are reasons for others.
+              Start with the claim after "So". Which claims are offered for it?
+              Then ask what is offered for each of those.
+          - relation: { type: support, from: [s1, s6, s2, s3, s4, s5], to: s0 }
+            message: *donaldOneArrow
+          - relation: { type: support, from: [s1, s6, s2, s3, s4, s5, s7], to: s0 }
+            message: *donaldOneArrow
+          - relation: { type: support, from: [s1, s2, s3, s4], to: s0 }
+            message: *donaldOneArrow
+          - relation: { type: support, from: [s1, s2, s3, s5], to: s0 }
+            message: *donaldOneArrow
+          - relation: { type: support, from: [s1, s2, s3], to: s0 }
+            message: *donaldOneArrow
 
       - task: quiz
         title: Look at your map
@@ -589,10 +690,15 @@ parts:
       - task: quiz
         title: Unstated premises and charity
         instructions: >-
-          Three questions on lecture 2B before you fill gaps in maps. The
-          principle of charity: when you restate or fill in someone's
-          argument, choose the reading that makes it as strong and sensible as
-          the text allows, in words the author would accept.
+          Three questions before you fill gaps in maps. An argument has a gap
+          when its stated premises, even if true, don't reach the conclusion.
+          An unstated premise is a claim the argument needs to close the gap
+          but does not say. A good one passes two tests: it closes the gap,
+          and the author would accept it. The principle of charity: when you
+          restate or fill in someone's argument, choose the reading that makes
+          it as strong and sensible as the text allows, in words the author
+          would accept. Pinning on someone a claim they would reject, so that
+          they are easier to attack, is called a straw man.
         questions:
           - prompt: Which of the following are true about unstated premises?
             select: all
@@ -613,8 +719,9 @@ parts:
                 why: Can you judge an argument by a premise you can't see?
             hint: Think of the two tests for a good unstated premise, and of what charity does and does not ask of you.
             explain: >-
-              Charity is not repair. It asks for the premise the author would
-              accept that closes the gap. If that premise is false, the
+              Charity is not repair: you don't swap in a better premise than
+              the author's. It asks for the premise the author would accept
+              that closes the gap. If that premise is false, the
               argument fails there, and that is the finding.
 
           - prompt: >-
@@ -667,7 +774,9 @@ parts:
           part of her deposit, the money she paid at the start to cover any
           damage, and she emails them. The first sentence only says what
           happened. After that her argument has one premise, one conclusion
-          and a gap. You will fill the gap from the claim bank.
+          and a gap: the premise, even if true, does not yet reach the
+          conclusion. You will fill the gap from the claim bank, a list of
+          claims the speaker did not say.
           Follow the steps in the box.
         passage: |
           {{d0|You have kept $300 of my deposit to repaint the living room.}}
@@ -675,7 +784,7 @@ parts:
           So {{dc|you should return my full deposit.}}
         coach:
           - say: >-
-              Start with what Irene wants from the agent: **you should return
+              Start with what Irene wants from the property manager: **you should return
               my full deposit**. Put it on the map.
             until: { claim: dc }
           - say: Mark it as the main conclusion.
@@ -708,7 +817,7 @@ parts:
           - relation: { type: support, from: [d1], to: dc }
             message: >-
               Suppose the marks are wear and tear. Does that alone mean the
-              agent must pay up? What rule is Irene relying on? Look in the
+              property manager must pay up? What rule is Irene relying on? Look in the
               claim bank.
           - relation: { type: support, from: [tb1], to: dc }
             message: Cover what Irene says about the marks. Does a rule about wear and tear, by itself, say anything about her deposit?
@@ -717,11 +826,11 @@ parts:
           - relation: { type: support, from: [d1, tb2], to: dc }
             message: Would Irene need a rule that strong? It would let a tenant who wrecked an apartment keep the whole deposit. Would she sign up to it?
           - relation: { type: support, from: [d1, tb3], to: dc }
-            message: Suppose that's true. Does it show that this agent must give Irene her money back?
+            message: Suppose that's true. Does it show that this property manager must give Irene her money back?
           - relation: { type: support, from: [d1, tb4], to: dc }
-            message: Would Irene say that? She argues that these marks are fair wear, not that anything goes. That reading is a straw man.
+            message: Would Irene say that? She argues that these marks are fair wear, not that anything goes. Pinning on her a claim she would reject is a straw man.
           - relation: { type: support, from: [d0], to: dc }
-            message: Is the money the agent kept a reason for Irene's conclusion, or what she is answering?
+            message: Is the money the property manager kept a reason for Irene's conclusion, or what she is answering?
 
   - title: "Unstated premise 1: e-bikes on the trails"
     claimMode: tap
@@ -744,7 +853,9 @@ parts:
           and draw the arrows. His reasons don't reach his conclusion without
           one more claim. Fill the gap with the most charitable claim from the
           claim bank: one that closes the gap and that Richard would accept.
-          Not every claim in the bank is needed.
+          Not every claim in the bank is needed. Claims that only work
+          together share one arrow. Leave off background, a sentence about
+          the writer that is not a reason.
         passage: |
           I've walked in this forest every Sunday for twenty years.
           {{e1|An e-bike can climb these paths at twenty miles an hour without the rider even breathing hard.}}
@@ -797,7 +908,10 @@ parts:
                 why: Does it claim less than Richard needs, or something he never meant?
               - text: Richard says it in the passage.
                 why: Read the passage again. Is it there?
-            hint: Ask the second test. Would Richard accept it?
+            hint: >-
+              A good unstated premise must pass two tests: it closes the gap,
+              and the speaker would accept it. Try the second test. Would
+              Richard accept it?
             explain: >-
               It closes the gap, but Richard's reason is fast bikes on blind
               bends, not who has rights in the forest. Pinning that claim on
@@ -840,9 +954,15 @@ parts:
         instructions: >-
           A city council is deciding whether to cap how much rents can rise
           each year. Allan calls in to a local radio talk show. Tap the
-          sentences that belong in his argument and draw the arrows. One step
-          has a gap: the conclusion is about something no premise mentions.
-          Fill it with the most charitable claim from the claim bank.
+          sentences that belong in his argument and draw the arrows. The
+          argument is a chain: some claims are argued for and then used as
+          reasons for the next claim. One step has a gap: its premises, even
+          if true, don't reach its conclusion. To find it, compare each step's
+          premises with its conclusion. Is the conclusion about more than the
+          premises are? Fill the gap with the most charitable claim from the
+          claim bank: one that closes the gap and that Allan would accept.
+          Leave off background, a sentence about the speaker that is not a
+          reason.
         passage: |
           I own two apartments, that's all.
           {{r1|The cap they're proposing is less than my mortgage and repairs go up by each year}},
@@ -881,9 +1001,25 @@ parts:
           - relation: { type: support, from: [r4, rb2], to: rc }
             message: Would Allan need a claim that strong? Would he even believe it? One landlord who keeps his apartments makes it false.
           - relation: { type: support, from: [r4, rb3], to: rc }
-            message: Suppose that's true. Does it say those other owners would sell? Does it get you from two apartments to the whole city?
+            message: >-
+              That is surely true, but it says nothing about what those owners
+              would do if a cap came in. Add it to "two fewer apartments for
+              rent". Do you now know that renting gets harder across the city?
+              What would you need to know about those other owners?
+          - relation: { type: support, from: [r2, r3, rb1], to: r4 }
+            message: >-
+              Cover the claim from the bank. Do Allan selling and the buyers
+              living in the apartments already get you to two fewer apartments
+              for rent? If so, this step has no gap. Where does Allan jump from
+              his own case to something bigger?
+          - relation: { type: support, from: [r2, r3, rb3], to: r4 }
+            message: >-
+              Cover the claim from the bank. Do Allan selling and the buyers
+              living in the apartments already get you to two fewer apartments
+              for rent? If so, this step has no gap. Where does Allan jump from
+              his own case to something bigger?
           - relation: { type: support, from: [r4, rb4], to: rc }
-            message: Would Allan say that? His argument is about how many apartments there will be, not whose interests matter more. That reading is a straw man.
+            message: Would Allan say that? His argument is about how many apartments there will be, not whose interests matter more. Pinning on him a claim he would reject is a straw man.
 
       - task: quiz
         title: Charity is not repair
@@ -899,7 +1035,7 @@ parts:
               - text: Nothing, because Allan's own two apartments would still be sold.
                 why: That is still true. But does it reach a claim about the whole city without the premise from the bank?
               - text: You should swap in a true premise, such as "Some small landlords would have to sell."
-                why: With that premise, do two apartments fewer still add up to renting getting harder across the city? Charity is not repair.
+                why: With that premise, do two apartments fewer still add up to renting getting harder across the city? Charity finds the premise Allan needs; it does not swap in a better one.
               - text: It shows you chose the wrong unstated premise.
                 why: Did that premise close the gap, and would Allan accept it? Then it was the right one to supply. Being false is a different problem.
             hint: Charity found the premise. Does it also make the premise true?
@@ -916,7 +1052,7 @@ parts:
               - text: Do people who buy apartments usually live in them?
                 why: That tests a premise Allan stated. Which premise did you add from the bank?
               - text: Is Allan a good landlord?
-                why: Would the answer change how many apartments are for rent?
+                why: Does any claim on Allan's map, stated or unstated, say what kind of landlord he is?
             hint: The premise you added is about many landlords, drawn from one. What would you need to count?
             explain: An argument from one case to many is only as good as the claim that the case is typical. Count the cases.
 
@@ -931,8 +1067,8 @@ parts:
         title: Find the main conclusion
         instructions: >-
           Mary gives a speech in a school debate competition. Read the whole
-          speech first. Then tap the sentence that states its main conclusion,
-          and press Check.
+          speech first. Then tap the sentence that states its main conclusion
+          (the claim the whole speech is for), and press Check.
         passage: |
           Imagine finishing school and spending a year not in a classroom and not stacking shelves,
           but working in a nursing home, on a flood-defense crew or in a library in a town you have
@@ -952,10 +1088,15 @@ parts:
 
       - title: Map Mary's argument
         instructions: >-
-          Map the whole speech. Use the order of work from lecture 2A: the
-          main conclusion, then what is offered directly for it, the cover
-          test, then down a level. Where the cover test could honestly go
-          either way, either answer is accepted.
+          Map the whole speech. Work in this order (lecture 2A). First, the
+          main conclusion. Then, what is offered directly for it. Then go down
+          a level: is anything offered for each of those? Where two premises
+          lead to one claim, use the cover test: hide one, and ask whether the
+          other is still any reason. If each still is, give each its own
+          arrow. If neither is any reason without the other, give them one
+          shared arrow. Draw an arrow from one premise to the other (a chain)
+          only if the first is a reason to believe the second. Where the
+          cover test could honestly go either way, either answer is accepted.
         strongHint: >-
           Mary numbers three separate reasons. Two of them end in a claim that
           is argued for, after "So". Where a step has two premises, use the
@@ -985,6 +1126,14 @@ parts:
             message: Is not knowing what you want to do a reason to believe that a year of work beats a college course? Or does Mary need both claims together, on one shared arrow, to make her third point?
           - relation: { type: support, from: [v8], to: v7 }
             message: Is a year of work a reason to think high school graduates don't know what they want? Or do the two only work together, on one shared arrow?
+          - relation: { type: support, from: [v1], to: v2 }
+            message: Is the shortage of hands a reason to believe that young people have hands to give? Or are these two facts that Mary puts side by side to reach the claim after "So"?
+          - relation: { type: support, from: [v2], to: v1 }
+            message: Is young people having hands to give a reason to believe there is a shortage? Or are these two facts that Mary puts side by side to reach the claim after "So"?
+          - relation: { type: support, from: [v4], to: v5 }
+            message: Is growing up among people like you a reason to believe the service teams are mixed? Or are these two facts that Mary puts side by side to reach the claim after "So"?
+          - relation: { type: support, from: [v5], to: v4 }
+            message: Are mixed service teams a reason to believe that most of us grow up meeting only people like us? Or are these two facts that Mary puts side by side to reach the claim after "So"?
           - relation: { type: support, from: [v3], to: v6 }
             message: Is filling gaps in nursing homes a reason to think young people learn about the country? Mary marks them "First" and "Second".
 
@@ -1017,11 +1166,15 @@ parts:
             shuffle: false
             options:
               - text: Telling separate reasons from reasons that work together
-                why: Go back to the cover test in lecture 2A and try it again on the warm-up passages you missed.
+                why: >-
+                  Try the cover test again on the warm-up passages: cover one
+                  reason, and ask whether the other is still any reason on its
+                  own. If it is, they are separate reasons. (Lecture 2A has
+                  more examples.)
               - text: Spotting a chain and its intermediate conclusion
                 why: Look for a claim that is argued for and then used as a reason. A "so" in the middle of a passage is a clue.
               - text: Choosing the most charitable unstated premise
-                why: Use the two tests from lecture 2B. Does it close the gap? Would the speaker accept it? Then pick the smallest.
+                why: Use the two tests. Does it close the gap? Would the speaker accept it? Then pick the smallest claim that passes both. (Lecture 2B has more examples.)
               - text: Using the claim bank or the mapping tool
                 why: Do the two guided maps in this activity again. The coach shows each control as you need it.
               - text: None of it was hard
