@@ -1,5 +1,6 @@
 import { esc } from '../diagram/svg';
 import {
+  caseOrder,
   checkValidity,
   groupsInStatement,
   isProbably,
@@ -18,29 +19,32 @@ import {
 } from './model';
 
 /**
- * The ```world block of a deck (see decks/README.md): a truth table for an argument about groups. Each ROW is one
- * kind of possible world (a thing in some groups and not in others); the columns say, for that row, whether each
- * premise and the conclusion is true. A row with every premise true and the conclusion false is a counterexample.
+ * The ```world block of a deck (see decks/README.md): the method of counterexample as a table of CASES. Each row is one case, one way a
+ * thing could be in or out of the groups, named in words. Each premise rules out the cases that break it (they are struck through and
+ * stay struck); of the cases left, the conclusion is true or false, and a case where it is false is a counterexample.
  *
- *   A: whales | whale
- *   B: mammals | mammal
- *   x: Bessie the cow                          (optional: without it the rows are about "a thing")
- *   premises: All A are B @1 | x is a B @2
- *   so: x is an A @3
- *   examples: A B: a blue whale | B: a cow | : a pebble     (optional: an example thing for some rows)
- *   verdict: off                               (hide the "counterexample" flags and the verdict)
+ *   A: things with peanuts | thing with peanuts
+ *   B: things banned from the sale | thing banned from the sale
+ *   x: James's tray of oat bars                (optional: without it the cases are about "a thing")
+ *   cases: A: peanuts / no peanuts | B: banned / not banned     (optional words for each case; else made from the singular names)
+ *   premises: All A are B @1 | x is not an A "The tray has no peanuts" @2     (a quoted sentence replaces the generated header)
+ *   so: x is not a B @3
+ *   examples: A B: a blue whale | B: a cow | : a pebble          (optional: an example thing for some cases)
+ *   verdict: off                               (no "a counterexample" wording, highlight or verdict line)
  *
- * Every row is one region of the matching Venn diagram. "All A are B" is false in the rows A-and-not-B (the region
- * a Venn diagram shades), "No A are B" in the rows A-and-B.
+ * Every case is one region of the matching Venn diagram, numbered the same way (see `caseOrder`: 1 in all, then ... the last in none).
+ * "All A are B" rules out the cases A-and-not-B (the region a Venn diagram shades), "No A are B" the cases A-and-B.
  */
 export interface WorldBlock {
   groups: GroupId[];
   names: Names;
   hasX: boolean;
-  premises: { statement: Statement; step: number }[];
-  conclusion?: { statement: Statement; step: number };
-  /** An example thing for some rows, keyed by the row's region ("A&B", "B", "out"). */
+  premises: { statement: Statement; step: number; text?: string }[];
+  conclusion?: { statement: Statement; step: number; text?: string };
+  /** An example thing for some cases, keyed by the case's region ("A&B", "B", "out"). */
   examples: Record<Region, string>;
+  /** The words for being in / not in each group, in a case's name ("peanuts" / "no peanuts"). */
+  cases: Partial<Record<GroupId, [string, string]>>;
   verdict: boolean;
 }
 
@@ -49,7 +53,13 @@ const stepOf = (text: string): { text: string; step: number } => {
   return m ? { text: text.slice(0, m.index).trim(), step: Math.max(1, Number(m[1])) } : { text: text.trim(), step: 1 };
 };
 
-const readStatement = (text: string, where: string, errors: string[]): Statement | null => {
+/** A statement, then an optional ordinary wording in quotes: `All A are B "Everything with peanuts is banned"`. */
+const quoted = (text: string): { text: string; words?: string } => {
+  const m = text.match(/^(.*?)\s*["\u201c]([^"\u201d]*)["\u201d]\s*$/);
+  return m ? { text: m[1].trim(), words: m[2].trim() || undefined } : { text: text.trim() };
+};
+
+export const readStatement = (text: string, where: string, errors: string[]): Statement | null => {
   const s = parseStatement(text);
   if (!s) {
     errors.push(`${where}: cannot read the statement "${text}" (a world block takes "All A are B", "No A are B", "x is an A" or "x is not an A")`);
@@ -68,9 +78,10 @@ const readStatement = (text: string, where: string, errors: string[]): Statement
 
 export function parseWorld(source: string): { block?: WorldBlock; errors: string[] } {
   const errors: string[] = [];
-  const block: WorldBlock = { groups: [], names: { plural: {}, singular: {} }, hasX: false, premises: [], examples: {}, verdict: true };
+  const block: WorldBlock = { groups: [], names: { plural: {}, singular: {} }, hasX: false, premises: [], examples: {}, cases: {}, verdict: true };
   let sawPremises = false;
   const exampleLines: { where: string; text: string }[] = [];
+  const caseLines: { where: string; text: string }[] = [];
 
   source.split('\n').forEach((raw, i) => {
     const line = raw.trim();
@@ -83,6 +94,8 @@ export function parseWorld(source: string): { block?: WorldBlock; errors: string
       else block.verdict = value === 'on';
     } else if ((m = line.match(/^labels\s*:\s*(.*)$/i))) {
       // Accepted and ignored, so a block can be switched between venn and world.
+    } else if ((m = line.match(/^cases\s*:\s*(.*)$/i))) {
+      caseLines.push({ where, text: m[1] });
     } else if ((m = line.match(/^examples\s*:\s*(.*)$/i))) {
       exampleLines.push({ where, text: m[1] });
     } else if ((m = line.match(/^([ABC])\s*:\s*(.*)$/))) {
@@ -99,16 +112,18 @@ export function parseWorld(source: string): { block?: WorldBlock; errors: string
       sawPremises = true;
       for (const item of m[1].split('|')) {
         if (!item.trim()) continue;
-        const { text, step } = stepOf(item);
+        const { text: rest, step } = stepOf(item);
+        const { text, words } = quoted(rest);
         const statement = readStatement(text, where, errors);
-        if (statement) block.premises.push({ statement, step });
+        if (statement) block.premises.push({ statement, step, text: words });
       }
     } else if ((m = line.match(/^so\s*:\s*(.*)$/i))) {
-      const { text, step } = stepOf(m[1]);
+      const { text: rest, step } = stepOf(m[1]);
+      const { text, words } = quoted(rest);
       if (block.conclusion) errors.push(`${where}: only one "so:" line`);
       else {
         const statement = readStatement(text, where, errors);
-        if (statement) block.conclusion = { statement, step };
+        if (statement) block.conclusion = { statement, step, text: words };
       }
     } else if ((m = line.match(/^x\s*:\s*(.*)$/))) {
       if (!m[1].trim()) errors.push(`${where}: x has no name`);
@@ -120,7 +135,7 @@ export function parseWorld(source: string): { block?: WorldBlock; errors: string
     } else if (/^things\s*:/i.test(line) || /^(dots|x\s+in)\s*:/i.test(line)) {
       errors.push(`${where}: "${line}" is not part of a world block: the rows are computed (one for each way a thing could be in or out of the groups)`);
     } else {
-      errors.push(`${where}: expected "A: name", "x: name", "premises: All A are B | x is an A", "so: …", "examples: A B: a blue whale | : a pebble" or "verdict: off", got "${raw.trim()}"`);
+      errors.push(`${where}: expected "A: name", "x: name", "cases: A: peanuts / no peanuts", "premises: All A are B | x is an A", "so: …", "examples: A B: a blue whale | : a pebble" or "verdict: off", got "${raw.trim()}"`);
     }
   });
 
@@ -136,6 +151,17 @@ export function parseWorld(source: string): { block?: WorldBlock; errors: string
   }
   if (block.hasX && !all.some(mentionsX)) errors.push('x is declared, but no statement is about x');
 
+  // cases: "A: peanuts / no peanuts | B: banned / not banned"
+  for (const { where, text } of caseLines) {
+    for (const item of text.split('|')) {
+      if (!item.trim()) continue;
+      const m = item.match(/^\s*([ABC])\s*:\s*(.+?)\s*\/\s*(.+?)\s*$/);
+      if (!m) errors.push(`${where}: cannot read the cases "${item.trim()}" (write "A: peanuts / no peanuts": the words for being in the group, a slash, the words for being out)`);
+      else if (!block.groups.includes(m[1] as GroupId)) errors.push(`${where}: cases for group ${m[1]}, which the table does not have`);
+      else if (block.cases[m[1] as GroupId]) errors.push(`${where}: cases for group ${m[1]} are given twice`);
+      else block.cases[m[1] as GroupId] = [m[2], m[3]];
+    }
+  }
   // examples: "A B: a blue whale | B: a cow | : a pebble"
   for (const { where, text } of exampleLines) {
     for (const item of text.split('|')) {
@@ -156,18 +182,24 @@ export function parseWorld(source: string): { block?: WorldBlock; errors: string
     }
   }
 
-  if (!errors.length && block.conclusion) {
-    const argument: Argument = { premises: block.premises.map((p) => p.statement), conclusion: block.conclusion.statement };
-    const rows = worldRows(block);
-    const byTable = rows.some((r) => r.kind === 'counter');
-    const byChecker = checkValidity(argument).kind === 'invalid';
-    if (byTable !== byChecker) {
-      errors.push(
-        `the table says ${byTable ? 'invalid' : 'valid'} but the validity checker says ${byChecker ? 'invalid' : 'valid'}: a table of single rows cannot show this argument (it may mix a claim about x with a claim about every member of a group, or its premises leave a group empty); use a venn picture`,
-      );
-    }
+  if (!errors.length) {
+    const crossCheck = worldCrossCheck(block);
+    if (crossCheck) errors.push(crossCheck);
   }
   return { block: errors.length ? undefined : block, errors };
+}
+
+/**
+ * The deck block's own cross-check, shared with the `task: world` step: the table of single rows must agree with the validity
+ * checker. Returns the error message, or null when they agree (or there is no conclusion to judge).
+ */
+export function worldCrossCheck(block: WorldBlock): string | null {
+  if (!block.conclusion) return null;
+  const argument: Argument = { premises: block.premises.map((p) => p.statement), conclusion: block.conclusion.statement };
+  const byTable = worldRows(block).some((r) => r.kind === 'counter');
+  const byChecker = checkValidity(argument).kind === 'invalid';
+  if (byTable === byChecker) return null;
+  return `the table says ${byTable ? 'invalid' : 'valid'} but the validity checker says ${byChecker ? 'invalid' : 'valid'}: a table of single rows cannot show this argument (it may mix a claim about x with a claim about every member of a group, or its premises leave a group empty); use a venn picture`;
 }
 
 // ---------------------------------------------------------------------------------------------
@@ -192,9 +224,7 @@ const worldOf = (block: WorldBlock, region: Region): Picture => ({ groups: [...b
 /** Every combination of in and out, "in all" first and "in none" last. */
 export function worldRows(block: WorldBlock): WorldRow[] {
   const regions = regionsFor(block.groups);
-  const n = block.groups.length;
-  const ordered: Region[] = [];
-  for (let mask = (1 << n) - 1; mask >= 0; mask--) ordered.push(regionName(block.groups.filter((_, i) => mask & (1 << (n - 1 - i)))));
+  const ordered = caseOrder(block.groups);
   return ordered.filter((r) => regions.includes(r)).map((region) => {
     const world = worldOf(block, region);
     const premises = block.premises.map((p) => truth(p.statement, world));
@@ -208,17 +238,37 @@ export function worldRows(block: WorldBlock): WorldRow[] {
 export const worldInvalid = (block: WorldBlock): boolean => worldRows(block).some((r) => r.kind === 'counter');
 
 // ---------------------------------------------------------------------------------------------
-// Drawing
+// Words
 
 const an = (word: string) => (/^[aeiou]/i.test(word) ? 'an' : 'a');
+const upper = (t: string) => t.replace(/^./, (c) => c.toUpperCase());
 
-const lineText = (s: Statement, conclusion: boolean, names: Names) => {
-  const text = statementText(s, names);
-  return conclusion === !mentionsX(s) ? text.replace(/^./, (c) => (conclusion ? c.toLowerCase() : c.toUpperCase())) : text;
-};
+/** The words for a group being in or out of a case: the author's `cases:`, else "a thing with peanuts" / "not a thing with peanuts". */
+export function caseWord(block: Pick<WorldBlock, 'cases' | 'names'>, g: GroupId, inside: boolean): string {
+  const given = block.cases[g];
+  if (given) return given[inside ? 0 : 1];
+  const one = block.names.singular?.[g];
+  const phrase = one ? `${an(one)} ${one}` : `one of the ${block.names.plural[g] ?? g}`;
+  return inside ? phrase : `not ${phrase}`;
+}
 
-/** The step at which the verdict (and the row flags) appear: the conclusion's click, or the last premise's. */
+/** A case in words: "peanuts, banned" or "a thing with peanuts, not a thing banned from the sale". */
+export const caseWords = (block: Pick<WorldBlock, 'cases' | 'names' | 'groups'>, row: Pick<WorldRow, 'inside'>): string => block.groups.map((g) => caseWord(block, g, row.inside.includes(g))).join(', ');
+
+/** A statement as a column header or in a message: the author's ordinary wording, else the generated sentence. */
+export const headerText = (item: { statement: Statement; text?: string }, names: Names): string => item.text ?? upper(statementText(item.statement, names));
+
+/** The step at which the verdict (and the highlight) appear: the conclusion's click, or the last premise's. */
 export const verdictStep = (block: WorldBlock): number => block.conclusion?.step ?? Math.max(1, ...block.premises.map((p) => p.step));
+
+/** The click at which a case is struck out: the first premise that rules it out. Null if no premise does. */
+export function strikeStep(block: WorldBlock, row: WorldRow): number | null {
+  const steps = block.premises.flatMap((p, i) => (row.premises[i] ? [] : [p.step]));
+  return steps.length ? Math.min(...steps) : null;
+}
+
+// ---------------------------------------------------------------------------------------------
+// Drawing
 
 export function renderWorldFigure(block: WorldBlock): string {
   const rows = worldRows(block);
@@ -226,43 +276,45 @@ export function renderWorldFigure(block: WorldBlock): string {
   const cls = (base: string, n: number) => `${base}${frag(n)}`;
   const x = block.names.x ?? 'a thing';
   const hasExamples = Object.keys(block.examples).length > 0;
-  const mark = (ok: boolean) => (ok ? '<span aria-hidden="true">✓</span><span class="visually-hidden">true</span>' : '<span aria-hidden="true">✗</span><span class="visually-hidden">false</span>');
+  const lastPremise = Math.max(1, ...block.premises.map((p) => p.step));
   const vstep = verdictStep(block);
-  const flags = block.verdict && (block.conclusion || rows.some((r) => r.kind === 'out'));
+  const flags = block.verdict && !!block.conclusion;
 
   const head = [
-    ...block.groups.map((g) => {
-      const one = block.names.singular?.[g];
-      const label = one ? `${an(one)} ${one}?` : `in the ${block.names.plural[g]}?`;
-      return `<th scope="col" class="world-group">${esc(label)}</th>`;
-    }),
-    ...block.premises.map((p) => `<th scope="col" class="${cls('world-stmt', p.step)}">${esc(lineText(p.statement, false, block.names))}</th>`),
-    ...(block.conclusion ? [`<th scope="col" class="${cls('world-stmt world-so', block.conclusion.step)}">So, ${esc(lineText(block.conclusion.statement, true, block.names))}</th>`] : []),
-    ...(flags ? ['<th scope="col" class="world-flag-head"><span class="visually-hidden">Verdict for this row</span></th>'] : []),
-    ...(hasExamples ? ['<th scope="col" class="world-eg">An example</th>'] : []),
+    '<th scope="col" class="world-case-head">Case</th>',
+    ...block.premises.map((p, i) => `<th scope="col" class="${cls('world-prem', p.step)}">Premise ${i + 1}: ${esc(headerText(p, block.names))}</th>`),
+    `<th scope="col" class="${cls('world-open-head', lastPremise)}">Still possible?</th>`,
+    ...(block.conclusion ? [`<th scope="col" class="${cls('world-concl-head', block.conclusion.step)}">Conclusion: ${esc(headerText(block.conclusion, block.names))}</th>`] : []),
   ].join('');
 
   const body = rows
-    .map((r) => {
+    .map((r, i) => {
+      const strike = strikeStep(block, r);
+      const example = r.example ? `<span class="world-eg">${esc(r.example)}</span>` : '';
+      const mark = strike !== null ? `<span class="${cls('world-mark', strike)}" aria-hidden="true"></span>` : '';
       const cells = [
-        ...block.groups.map((g) => `<td class="world-in">${r.inside.includes(g) ? '<span aria-hidden="true">✓</span><span class="visually-hidden">yes</span>' : '<span aria-hidden="true">–</span><span class="visually-hidden">no</span>'}</td>`),
-        ...block.premises.map((p, i) => `<td class="${cls(`world-tv ${r.premises[i] ? 'world-true' : 'world-false'}`, p.step)}">${mark(r.premises[i])}</td>`),
-        ...(block.conclusion ? [`<td class="${cls(`world-tv world-so ${r.conclusion ? 'world-true' : 'world-false'}`, block.conclusion.step)}">${mark(!!r.conclusion)}</td>`] : []),
-        ...(flags
-          ? [`<td class="${cls('world-flag', vstep)}">${r.kind === 'counter' ? 'counterexample' : r.kind === 'out' ? 'ruled out' : ''}</td>`]
+        `<th scope="row" class="world-case"><span class="world-case-text"><span class="world-num">${i + 1}.</span> ${esc(caseWords(block, r))}</span>${example}${mark}</th>`,
+        ...block.premises.map((p, k) => `<td class="${cls(`world-prem-cell ${r.premises[k] ? 'world-fits' : 'world-ruled'}`, p.step)}">${r.premises[k] ? 'fits' : 'ruled out'}</td>`),
+        `<td class="${cls(`world-open-cell ${r.kind === 'out' ? 'world-no' : 'world-yes'}`, lastPremise)}">${r.kind === 'out' ? 'no' : 'yes'}</td>`,
+        ...(block.conclusion
+          ? [
+              `<td class="${cls(`world-concl-cell ${r.kind === 'out' ? 'world-blank' : r.conclusion ? 'world-true' : 'world-false'}`, block.conclusion.step)}">${
+                r.kind === 'out' ? '' : r.conclusion ? 'true' : flags ? 'false: a counterexample' : 'false'
+              }</td>`,
+            ]
           : []),
-        ...(hasExamples ? [`<td class="world-eg">${r.example ? esc(r.example) : ''}</td>`] : []),
       ].join('');
-      return `<tr${flags ? ` data-row="${r.kind}"` : ''}>${cells}</tr>`;
+      const state = r.kind === 'out' ? 'out' : r.kind === 'counter' && flags ? 'counter' : 'open';
+      return `<tr data-row="${state}">${cells}</tr>`;
     })
     .join('');
 
-  const caption = `Each row is one way ${esc(x)} could be. ✓ means true, ✗ means false, in that row.`;
+  const caption = `Each case is one way ${esc(x)} could be. A premise rules out the cases that break it: they are struck through and stay out.${hasExamples ? ' The example under a case is one thing of that kind.' : ''}`;
   let verdict = '';
-  if (block.verdict && block.conclusion) {
+  if (flags) {
     const invalid = worldInvalid(block);
     verdict = `<p class="${cls(`world-verdict ${invalid ? 'world-invalid' : 'world-valid'}`, vstep)}"><span aria-hidden="true">${invalid ? '✗' : '✓'} </span>${
-      invalid ? 'A row with every premise true and the conclusion false: invalid' : 'No row has every premise true and the conclusion false: valid'
+      invalid ? 'The conclusion is false in a case the premises leave open: invalid' : 'The conclusion is true in every case the premises leave open: valid'
     }</p>`;
   }
   return `<figure class="argmap world"><table class="world-table"><caption>${caption}</caption><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table>${verdict}</figure>`;

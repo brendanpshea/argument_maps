@@ -1,0 +1,133 @@
+id: sample-counterexample
+title: "Sample: counterexamples, forms and cases"
+description: >-
+  A demonstration of the counterexample steps: pick the form of an argument, build a counterexample by
+  choosing terms (a made-up argument that has the same form, with true premises and a false conclusion),
+  see that a valid form has none, and then check the same argument in a Venn diagram. About 10 minutes.
+
+steps:
+  # ------------------------------------------------------------------
+  - task: counterexample
+    title: Pull out the form, then find a counterexample
+    instructions: >-
+      Dana's argument is about companies, but what matters is its pattern. First pick the pattern. Then choose a
+      term for each letter so that both premises are plainly true and the conclusion is plainly false.
+    speaker: Dana
+    premises:
+      - All companies that made it big started small.
+      - Zed's company started small.
+    conclusion: So Zed's company made it big.
+    form: affirm-the-consequent
+    find_form: true
+    terms:
+      A: companies that made it big | company that made it big
+      B: companies that started small | company that started small
+      x: Zed's company
+    choices:
+      A: [whales, dogs, cows, penguins]
+      B: [mammals, animals, birds, fish]
+      x: [bessie, rex, pete, goldie]
+    explain: >-
+      Dogs are mammals and Bessie is a mammal, but Bessie is not a dog. Whatever the topic, an argument with this
+      pattern can have true premises and a false conclusion, so the pattern is invalid. That says nothing yet about
+      whether Zed's company made it big.
+
+  - task: venn
+    title: Check the same argument with a diagram
+    show_form: true
+    instructions: >-
+      Here is Dana's argument again, with the same groups. Draw the premises, then look: is the conclusion already
+      in your picture?
+    groups:
+      A: companies that made it big | company that made it big
+      B: companies that started small | company that started small
+    individual: Zed's company
+    premises: ["All A are B", "x is a B"]
+    conclusion: "x is an A"
+    explain: >-
+      The mark has to sit on the line, because the premises do not say whether Zed's company is one that made it big.
+      The counterexample and the diagram agree: invalid.
+
+  - task: counterexample
+    title: Another invalid pattern (terms drawn from the bank)
+    instructions: >-
+      Choose a term for each letter to make both premises plainly true and the conclusion plainly false.
+    speaker: Sam
+    premises:
+      - All the teachers at my school are adults.
+      - Ms. Park is not a teacher at my school.
+    conclusion: So Ms. Park is not an adult.
+    form: deny-the-antecedent
+    terms:
+      A: teachers at my school | teacher at my school
+      B: adults | adult
+      x: Ms. Park
+    choices: auto
+    seed: 7
+
+  - task: counterexample
+    title: Is there any counterexample?
+    instructions: >-
+      Try some terms and press Check to see why they do not work. If you think no terms ever will, press "No terms will
+      work: this form is valid".
+    premises:
+      - Every ferry on the winter timetable stops at Pier 2.
+      - Everything that stops at Pier 2 is on the harbour map.
+    conclusion: So every ferry on the winter timetable is on the harbour map.
+    form: all-chain
+    terms:
+      A: ferries on the winter timetable | ferry on the winter timetable
+      B: boats that stop at Pier 2 | boat that stops at Pier 2
+      C: things on the harbour map | thing on the harbour map
+    choices: auto
+    seed: 3
+    explain: >-
+      If every A is a B and every B is a C, then every A is a C, whatever A, B and C are. The conclusion is already
+      contained in the premises, so no choice of terms can make the premises true and the conclusion false.
+
+  - task: counterexample
+    title: A new argument, drawn from the bank
+    instructions: >-
+      This argument was made from a list of terms. Its sentences may not be true: only the pattern matters. Find a
+      counterexample to the pattern, or say there is none.
+    generate:
+      forms: [affirm-the-consequent, deny-the-antecedent, converse, all-chain, contrapositive]
+      seed: 11
+
+  - task: world
+    mode: read
+    title: Read the cases
+    instructions: >-
+      Each premise rules out the cases that break it (they are crossed out). Look at the cases that are left: is the
+      conclusion false in any of them? Pick that case, or say it is true in all of them.
+    groups:
+      A: things with peanuts | thing with peanuts
+      B: things banned from the sale | thing banned from the sale
+    cases:
+      A: peanuts / no peanuts
+      B: banned / not banned
+    individual: James's tray of oat bars
+    premises: ["All A are B", "x is not an A"]
+    conclusion: "x is not a B"
+    examples:
+      "A&B": a peanut cookie
+      B: a sealed bag of nuts
+      A: peanut brittle
+      out: a carrot
+    explain: >-
+      Case 3 (no peanuts, banned) is left open by both premises, and the conclusion is false there. A counterexample:
+      the argument is invalid.
+
+  - task: world
+    mode: read
+    title: Read the cases (three groups)
+    instructions: >-
+      With three groups there are eight cases. The crossing out is done: pick a counterexample case, or say there is none.
+    groups:
+      A: ferries on the winter timetable | ferry on the winter timetable
+      B: ferries from Pier 2 | ferry from Pier 2
+      C: ferries that stop at the island | ferry that stops at the island
+    premises: ["All A are B", "All B are C"]
+    conclusion: "All A are C"
+    explain: >-
+      Every case the two premises leave open has the conclusion true. No counterexample: valid.

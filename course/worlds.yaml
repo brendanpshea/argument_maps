@@ -70,6 +70,12 @@ worlds:
       # Added with the 4B restructure (December 2026), described from memory of the Gutenberg texts: check before quoting.
       - 'Looking-Glass ch. 3: a Gnat (about the size of a chicken) talks with Alice; she walks into a wood where things have no names, cannot remember her own name inside it, and walks with a Fawn who has forgotten too, until they come out.'
       - 'Wonderland ch. 7: the Hatter quarreled with Time last March, and since then it is always six o''clock, always tea-time. (His watch tells the day of the month, not the hour: do not write that his watch says six o''clock.)'
+      # Added with the form-finding and Venn rework of 4B (December 2026), described from memory of the Gutenberg texts: check before quoting.
+      - 'Wonderland ch. 6: in the Duchess''s kitchen the cook puts so much pepper in the soup that everyone sneezes.'
+      - 'Oz ch. 7: the Lion warns of the Kalidahs, monstrous beasts with bodies like bears, heads like tigers, and claws long and sharp enough to tear him in two.'
+      - 'Peter Pan ch. 3: Tinker Bell (Tink) is a fairy no longer than your hand.'
+      - 'Looking-Glass ch. 3: the Gnat tells Alice about Looking-Glass insects; the Bread-and-butter-fly has wings of thin slices of bread-and-butter, a crust for a body and a lump of sugar for a head, and lives on weak tea with cream in it.'
+      - 'Oz ch. 3: the Scarecrow tells Dorothy he is never hungry (his mouth is only painted on), so he does not need to eat.'
       # No longer used in 4B after the restructure (free for the activity): the DRINK ME bottle and "poison", the Looking-Glass
       # book printed backwards, the Good Witch's kiss and the Winged Monkeys, the Wizard's green courage drink, the Jolly Roger,
       # the Never bird's nest (it remains in the parked studies Try-it, course/outlines/parked-u04-studies.md).

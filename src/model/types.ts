@@ -2,6 +2,7 @@
 
 import type { GroupId, Names, Region, Statement } from '../groups/model';
 import type { VennBlock } from '../groups/venn';
+import type { WorldBlock, WorldRow } from '../groups/world';
 
 export type RelationType = 'support' | 'objection' | 'explanation';
 
@@ -79,10 +80,10 @@ export interface Mistake {
   message: string;
 }
 
-export type StepTask = 'conclusion' | 'structure' | 'reword' | 'evaluate' | 'quiz' | 'venn' | 'count';
+export type StepTask = 'conclusion' | 'structure' | 'reword' | 'evaluate' | 'quiz' | 'venn' | 'count' | 'counterexample' | 'world';
 
 /** Steps with no map: the student answers questions or draws a picture. */
-export const isActivityTask = (t: StepTask) => t === 'quiz' || t === 'venn' || t === 'count';
+export const isActivityTask = (t: StepTask) => t === 'quiz' || t === 'venn' || t === 'count' || t === 'counterexample' || t === 'world';
 
 export type InferenceType = 'deductive' | 'inductive';
 export type InferenceQuality = 'valid' | 'invalid' | 'strong' | 'weak';
@@ -173,6 +174,8 @@ export interface VennStepData {
   mark: Region[] | null;
   /** Is the conclusion shown by the finished diagram (= is the argument valid)? */
   valid: boolean;
+  /** Show the argument's form (letters in chips) above the diagram. */
+  showForm?: boolean;
   /** Author's messages: `p1`, `p2`, ... (per premise) and `verdict`. */
   hints: Record<string, string>;
 }
@@ -219,7 +222,97 @@ export interface CountState {
   right: boolean[];
   misses: number[];
 }
-export type ActivityState = VennState | CountState;
+
+/** What a letter in a form stands for: a group (A, B, C) or the individual (x). */
+export type TermLetter = GroupId | 'x';
+
+/** One choice of terms for a form: the bank term id for each group letter, and the bank individual for x. */
+export interface TermChoice {
+  terms: Partial<Record<GroupId, string>>;
+  x?: string;
+}
+
+/** A `task: counterexample` step as compiled: the argument in words, its form, the offered terms and the key (computed from the fact table). */
+export interface CounterexampleStepData {
+  /** Who says the argument in words, if anyone. */
+  speaker?: string;
+  /** The original argument as plain sentences (authored, or drawn from the term bank for a generated step). */
+  premises: string[];
+  conclusion: string;
+  /** The form, in the model's statements. */
+  formPremises: Statement[];
+  formConclusion: Statement;
+  /** The catalog form id, when the form came from the catalog. */
+  formId?: string;
+  /** The letters the form uses, in order (A, B, C, then x), and so the blanks the student fills. */
+  letters: TermLetter[];
+  /** What each letter stands for in the original argument (for the key under the form). */
+  key: Partial<Record<TermLetter, { plural?: string; singular?: string; name?: string }>>;
+  /** Is the form valid (no terms can work)? */
+  valid: boolean;
+  /** The terms offered for each letter (bank ids: categories for A, B, C and individuals for x), in the order shown. */
+  choices: Partial<Record<TermLetter, string[]>>;
+  /** One assignment from the offered terms that is a counterexample (invalid forms only). */
+  hint?: TermChoice;
+  /** Optional first part: pick the form of the argument from a few options (the right one, and near misses). */
+  findForm?: { options: { premises: string[]; conclusion: string }[]; correct: number };
+  /** The "what does your counterexample show?" question (invalid forms only): a single-choice question with fixed options, shuffled once. */
+  show?: Question;
+  /** Set for a step drawn from the term bank by seed: the forms it may use and the seed (part of the saved-progress key). */
+  generated?: { forms: string[]; seed: number };
+  /** `choices: auto` with this seed (the offered terms were drawn from the bank). */
+  autoSeed?: number;
+  /** Author's messages: `counterexample`, `show` and `form`. */
+  hints: Record<string, string>;
+}
+
+/** A `task: world` step as compiled. */
+export interface WorldStepData {
+  mode: 'fill' | 'read';
+  block: WorldBlock;
+  groups: GroupId[];
+  names: Names;
+  premises: Statement[];
+  conclusion: Statement;
+  /** Every case, in order (1 = in all the groups, last = in none), with the truth of each statement in it (the key). */
+  rows: WorldRow[];
+  /** The columns of the crossing out: one per premise. */
+  columns: number;
+  /** Premises whose crossing out is done already (fill mode). */
+  given: number[];
+  /** Cases (indexes) that are counterexamples; empty when the argument is valid. */
+  counterRows: number[];
+  valid: boolean;
+  /** Author's messages: `cells` and `row`. */
+  hints: Record<string, string>;
+}
+
+/** A student's work on a counterexample step: a pick per letter (a bank id, or null), the "what does it show" answer, and per-part right/misses. */
+export interface CounterexampleState {
+  kind: 'counterexample';
+  /** Aligned with the step's `letters`. */
+  picks: (string | null)[];
+  /** Index of the option picked in the "what does it show" question. */
+  show: number | null;
+  /** Index of the form picked in the find-the-form part (when the step has one). */
+  formPick: number | null;
+  right: boolean[];
+  misses: number[];
+}
+
+/**
+ * A student's work on a world step. `cells` is cases x premises, case by case: 1 if the student crossed the case out for that premise, else 0.
+ * `pick` is the case chosen as the counterexample (an index), or the number of rows for "No: it is true in all of them"; null = not answered.
+ */
+export interface WorldState {
+  kind: 'world';
+  cells: number[];
+  pick: number | null;
+  right: boolean[];
+  misses: number[];
+}
+
+export type ActivityState = VennState | CountState | CounterexampleState | WorldState;
 
 /** When a coach instruction is done. Claim ids as in the lesson file. */
 export type CoachCondition =
@@ -257,7 +350,11 @@ export interface Step {
   venn?: VennStepData;
   /** Count steps: the picture, the argument and the key. */
   count?: CountStepData;
-  /** Venn and count steps: shown once the step is right. */
+  /** Counterexample steps: the argument, its form, the offered terms and the key. */
+  counterexample?: CounterexampleStepData;
+  /** World steps: the table and its key. */
+  world?: WorldStepData;
+  /** Venn, count, counterexample and world steps: shown once the step is right. */
   explain?: string;
   /** Conclusion and structure steps: instructions shown one at a time (empty if the step is not coached). */
   coach: CoachStep[];
@@ -299,6 +396,8 @@ export interface Lesson {
   /** Claim id -> representative of its `equivalent` set (only claims in a set appear). */
   equivalent: Record<string, string>;
   steps: Step[];
+  /** Things that compile but are probably a mistake (for example a fill table with too many cells); shown by `playtest.ts list`, checked by `npm test`. */
+  warnings?: string[];
 }
 
 /* ---- Student work ---- */

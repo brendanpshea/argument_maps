@@ -31,6 +31,9 @@
  *                 mark goes: a region name, or two region names joined by | for the line between them (leave out when there
  *                 is no individual); "verdict": valid | invalid. In read mode only "verdict" counts.
  *   count step    {"count":17,"strength":"strong","weaken":2}      the parts asked; "weaken" is an option number (or its exact text)
+ *   counterexample {"form":2,"terms":{"A":"dogs","B":"mammals","x":"Rex the dog"},"show":1}   "form": an option number (only when asked); "terms": a term for each letter,
+ *                 named as in the lists; {"declare":true} presses "No terms will work: this form is valid"; "show": an option number
+ *   world step    {"case":3} or {"case":"none"}   the case left open where the conclusion is false (read mode)
  *   quiz          {"1":2,"2":[1,3],"3":"Straw man"}   keyed by question number; an option number
  *                 (or its exact text), a list of them for "choose all that apply".
  *   Not playable in text (none is used in units 1 to 3): highlight claim mode, reword and evaluate steps.
@@ -43,7 +46,9 @@ import { tapSegments } from '../src/lesson/tapSegments';
 import { gradeStep } from '../src/grading/grade';
 import { checkQuiz, canCheckQuiz, GENERIC_WRONG, gradeQuestion, normalizeQuiz, quizFraction, quizPassed } from '../src/grading/quiz';
 import { coachProgress } from '../src/grading/coach';
-import { canCheckCount, canCheckVenn, checkCount, checkVenn, countFraction, countPassed, normalizeCount, normalizeVenn, vennFraction, vennPassed } from '../src/grading/activity';
+import { canCheckCount, canCheckVenn, checkCount, checkCounterexample, checkVenn, checkWorld, counterexampleFraction, counterexamplePassed, countFraction, countPassed, normalizeCount, normalizeCounterexample, normalizeVenn, normalizeWorld, vennFraction, vennPassed, worldFraction, worldPassed } from '../src/grading/activity';
+import { canCheckTerms, filledSentences, formText, keyAnswer as cxKeyAnswer, keyText, partsOf, termLabel } from '../src/groups/counterexampleStep';
+import { openCases, rowLabel, verdictLine } from '../src/groups/worldStep';
 import { countQuestion, dotsWord, STRENGTH_QUESTION } from '../src/groups/countStep';
 import { parseRegion, regionsFor } from '../src/groups/model';
 import { keyAnswer, parsePlace, regionLabel, sentence } from '../src/groups/vennStep';
@@ -277,6 +282,10 @@ const taskName = (lesson: Lesson, i: number) => {
       return step.venn?.mode === 'read' ? 'read a Venn diagram' : 'draw a Venn diagram';
     case 'count':
       return 'read a count picture';
+    case 'counterexample':
+      return step.counterexample?.valid ? 'find a counterexample, or say there is none' : 'find a counterexample';
+    case 'world':
+      return 'read a table of cases';
     case 'conclusion':
       return `pick the ${vocab(part.kind).conclusion}${guided}`;
     case 'structure':
@@ -290,7 +299,7 @@ const answerLabelDoc = 'Name claims by the numbers shown: [3] in the passage, B1
 
 function cmdList(id: string): string {
   const lesson = loadLesson(id);
-  const lines = [`${lesson.title} (${lesson.id}): ${lesson.steps.length} steps`];
+  const lines = [`${lesson.title} (${lesson.id}): ${lesson.steps.length} steps`, ...(lesson.warnings ?? []).map((w) => `  warning: ${w}`)];
   lesson.steps.forEach((s, i) => {
     const part = partOf(lesson, i);
     const bits = [lesson.parts.length > 1 ? `[${part.title ?? `Part ${partIndexOf(lesson, i) + 1}`}]` : '', s.title ?? '(untitled)', `(${taskName(lesson, i)})`];
@@ -409,6 +418,141 @@ function renderCount(step: Step): string[] {
   return out;
 }
 
+const worldTableText = (step: Step): string[] => {
+  const d = step.world!;
+  const out: string[] = ['', 'THE TABLE OF CASES (each premise rules out the cases that break it; the cases left are the ones it leaves open)'];
+  d.rows.forEach((r, i) => {
+    const premises = d.premises.map((_, k) => `premise ${k + 1}: ${r.premises[k] ? 'fits' : 'ruled out'}`).join('; ');
+    const left = r.kind !== 'out';
+    out.push(`  ${rowLabel(d, i)}${r.example ? ` (for example ${r.example})` : ''} | ${premises} | still possible: ${left ? 'yes' : 'no'}${left ? ` | conclusion: ${r.conclusion ? 'true' : 'false'}` : ''}`);
+  });
+  return out;
+};
+
+function renderWorld(step: Step): string[] {
+  const d = step.world!;
+  const out: string[] = ['', 'THE ARGUMENT'];
+  d.premises.forEach((p, k) => out.push(`  Premise ${k + 1}: ${sentence(p, d.names)}`));
+  out.push(`  Conclusion: ${sentence(d.conclusion, d.names)}`, '', groupLines(d.names, d.groups));
+  out.push(...worldTableText(step));
+  const none = d.rows.length;
+  out.push('', 'QUESTION: Is the conclusion false in any case the premises leave open?');
+  for (const i of openCases(d)) out.push(`  ${i + 1}) Yes: ${rowLabel(d, i)}`);
+  out.push(`  none) No: the conclusion is true in all of them`, '', 'ANSWER FORMAT', `  {"case": <case number>}   or   {"case": "none"}   (example of the shape only: {"case": ${none > 0 ? 1 : 'none'}})`);
+  return out;
+}
+
+function renderCounterexample(step: Step): string[] {
+  const d = step.counterexample!;
+  const out: string[] = ['', d.speaker ? `${d.speaker.toUpperCase()} SAYS` : 'THE ARGUMENT IN WORDS'];
+  d.premises.forEach((p, k) => out.push(`  Premise ${k + 1}: ${p}`));
+  out.push(`  Conclusion: ${d.conclusion}`);
+  const ft = formText(d);
+  if (d.findForm) {
+    out.push('', 'THE ARGUMENT WITH "all" AND "no", EACH TERM MARKED WITH ITS LETTER');
+    for (const l of d.letters) out.push(`  ${l} = ${keyText(d, l)}`);
+    out.push('', 'QUESTION 1: Which form does it have? (a letter stands for the same term every time)');
+    d.findForm.options.forEach((o, i) => out.push(`  ${i + 1}) ${o.premises.join('. ')}. So ${o.conclusion}.`));
+  } else {
+    out.push('', 'ITS FORM (letters only)');
+    ft.premises.forEach((p, k) => out.push(`  Premise ${k + 1}: ${p}`));
+    out.push(`  So: ${ft.conclusion}`);
+    for (const l of d.letters) out.push(`  ${l} stands for ${keyText(d, l)} in the original`);
+  }
+  out.push('', `${d.findForm ? 'QUESTION 2: ' : ''}CHOOSE A TERM FOR EACH LETTER (a different one for each of A, B and C), to make a new argument with the same form: every premise plainly true and the conclusion plainly false.`);
+  for (const l of d.letters) out.push(`  ${l}: ${(d.choices[l] ?? []).map((id) => termLabel(l, id)).join(' | ')}`);
+  out.push('  Or, if you are sure no terms can work: {"declare": true}  (the button "No terms will work: this form is valid")');
+  if (!d.valid) out.push('', `${d.findForm ? 'QUESTION 3' : 'QUESTION 2'} (once your counterexample is right): ${d.show!.prompt}`, ...d.show!.options.map((o, i) => `  ${i + 1}) ${o.text}`));
+  const example: Record<string, unknown> = {};
+  if (d.findForm) example.form = 1;
+  example.terms = Object.fromEntries(d.letters.map((l) => [l, termLabel(l, d.choices[l]![0])]));
+  if (!d.valid) example.show = 1;
+  out.push('', 'ANSWER FORMAT', 'Answer the parts open now (a part you have got right is locked); terms are named as in the lists.', `  (example of the shape only: ${JSON.stringify(example)})`);
+  return out;
+}
+
+function answerCounterexample(lesson: Lesson, i: number, raw: unknown, prior: ActivityState | undefined): Outcome {
+  const d = lesson.steps[i].counterexample!;
+  const fail = (text: string): Outcome => ({ text, correct: false, score: 0, invalid: true });
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return fail('The answer must be a JSON object, e.g. {"terms":{"A":"dogs","B":"mammals","x":"Rex the dog"},"show":1}');
+  const a = raw as Json;
+  const P = partsOf(d);
+  let state = normalizeCounterexample(d, prior);
+  if (a.form !== undefined) {
+    if (!d.findForm) return fail('This step does not ask for the form.');
+    const k = Number(a.form) - 1;
+    if (!Number.isInteger(k) || k < 0 || k >= d.findForm.options.length) return fail(`"form" is an option number, 1 to ${d.findForm.options.length}.`);
+    if (!state.right[P.form]) state.formPick = k;
+  }
+  if (a.terms !== undefined) {
+    if (!a.terms || typeof a.terms !== 'object' || Array.isArray(a.terms)) return fail('"terms" is an object like {"A":"dogs","B":"mammals","x":"Rex the dog"}.');
+    for (const [l, v] of Object.entries(a.terms as Json)) {
+      const li = d.letters.indexOf(l as never);
+      if (li < 0) return fail(`"${l}" is not a letter of this form (${d.letters.join(', ')}).`);
+      const id = (d.choices[l as 'A'] ?? []).find((c) => c === String(v) || termLabel(l as 'A', c).toLowerCase() === String(v).trim().toLowerCase());
+      if (!id) return fail(`"${String(v)}" is not one of the terms offered for ${l}: ${(d.choices[l as 'A'] ?? []).map((c) => termLabel(l as 'A', c)).join(' | ')}.`);
+      if (!state.right[P.cx]) state.picks[li] = id;
+    }
+  }
+  if (a.show !== undefined) {
+    if (d.valid) return fail('This step has no "what does it show" question.');
+    const k = optionIndex(d.show!.options, a.show);
+    if (k === undefined) return fail(`"show" is an option number, 1 to ${d.show!.options.length}.`);
+    state.show = k;
+  }
+  const declare = a.declare === true;
+  const lines: string[] = [];
+  let step = 0;
+  for (; step < 3; step++) {
+    const open = P.form >= 0 && !state.right[P.form] ? 'form' : !state.right[P.cx] ? 'terms' : 'show';
+    if (open === 'form' && state.formPick === null) return step ? done() : fail('Choose the form: {"form": <option number>}.');
+    if (open === 'terms' && !declare && !canCheckTerms(d, state.picks)) return step ? done() : fail(`Choose a term for every letter (${d.letters.join(', ')}), a different one for each of A, B and C; or {"declare": true}.`);
+    if (open === 'show' && state.show === null) return step ? done() : fail('Answer "what does your counterexample show?": {"show": <option number>}.');
+    const before = state.right.filter(Boolean).length;
+    const out = checkCounterexample(d, state, open === 'terms' && declare);
+    state = out.state;
+    if (out.form) lines.push(`Form: ${out.form.right ? '✓ right' : `✗ Not quite. ${out.form.message}`}`);
+    if (out.terms) {
+      lines.push(`Terms: ✗ Not quite. ${out.terms.message}`);
+      if (out.terms.hint) lines.push(`${out.terms.hint} (The app also marks that term in its list.)`);
+    }
+    if (out.show) lines.push(`What it shows: ✗ Not quite. ${out.show.message}`);
+    if (counterexamplePassed(state) || state.right.filter(Boolean).length === before) break;
+    const nextOpen = P.form >= 0 && !state.right[P.form] ? 'form' : !state.right[P.cx] ? 'terms' : 'show';
+    if ((nextOpen === 'terms' && a.terms === undefined && !declare) || (nextOpen === 'show' && a.show === undefined)) break;
+  }
+  return done();
+  function done(): Outcome {
+    const passed = counterexamplePassed(state);
+    const parts = ['form', 'terms', 'show'].filter((n) => (n === 'form' ? P.form >= 0 : n === 'show' ? P.show >= 0 : true));
+    parts.forEach((n, k) => lines.unshift(`${n === 'form' ? 'Form' : n === 'terms' ? (d.valid ? 'Terms or "valid"' : 'Counterexample') : 'What it shows'}: ${state.right[k] ? '✓ right (locked)' : '✗ not right yet'}`));
+    const seen = new Set<string>();
+    const unique = lines.filter((l) => (seen.has(l) ? false : (seen.add(l), true)));
+    if (state.right[P.cx] && !d.valid) unique.push(`Your argument: ${filledSentences(d, state.picks).premises.join('. ')}. So ${filledSentences(d, state.picks).conclusion}.`);
+    if (passed && lesson.steps[i].explain) unique.push(lesson.steps[i].explain!);
+    const head = `Result: ${state.right.filter(Boolean).length} of ${state.right.length} parts right${passed ? '. Step complete.' : '. Fix what is marked ✗ and check again.'}`;
+    return { text: [head, ...unique].join('\n'), correct: passed, score: counterexampleFraction(d, state), activity: state };
+  }
+}
+
+function answerWorld(lesson: Lesson, i: number, raw: unknown, prior: ActivityState | undefined): Outcome {
+  const d = lesson.steps[i].world!;
+  const fail = (text: string): Outcome => ({ text, correct: false, score: 0, invalid: true });
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return fail('The answer must be a JSON object, e.g. {"case": 3} or {"case": "none"}');
+  const a = raw as Json;
+  const state = normalizeWorld(d, prior);
+  if (a.case === undefined) return fail('Give your answer: {"case": <case number>} or {"case": "none"}.');
+  const v = String(a.case).trim().toLowerCase();
+  const pick = v === 'none' ? d.rows.length : Number(v) - 1;
+  if (!(v === 'none' || (Number.isInteger(pick) && openCases(d).includes(pick)))) return fail(`"case" is one of the cases left open (${openCases(d).map((k) => k + 1).join(', ')}) or "none".`);
+  state.pick = pick;
+  const out = checkWorld(d, state);
+  const passed = worldPassed(out.state);
+  const lines = [out.row && !out.row.right ? `✗ Not quite. ${out.row.message}` : `✓ Correct. ${verdictLine(d)}`];
+  if (passed && lesson.steps[i].explain) lines.push(lesson.steps[i].explain!);
+  return { text: [`Result: ${out.state.right.filter(Boolean).length} of ${out.state.right.length} parts right${passed ? '. Step complete.' : '.'}`, ...lines].join('\n'), correct: passed, score: worldFraction(d, out.state), activity: out.state };
+}
+
 function cmdShow(id: string, n: number, draft?: string): string {
   const lesson = loadLesson(id);
   const i = n - 1;
@@ -424,8 +568,8 @@ function cmdShow(id: string, n: number, draft?: string): string {
   if (why) return [...out, '', `NOT PLAYABLE IN TEXT: ${why}.`].join('\n');
   if (step.image?.alt) out.push(`[Picture: ${step.image.alt}]`);
   out.push('', 'INSTRUCTIONS', step.instructions);
-  if (step.task === 'venn' || step.task === 'count') {
-    out.push(...(step.task === 'venn' ? renderVenn(step) : renderCount(step)));
+  if (step.task === 'venn' || step.task === 'count' || step.task === 'counterexample' || step.task === 'world') {
+    out.push(...(step.task === 'venn' ? renderVenn(step) : step.task === 'count' ? renderCount(step) : step.task === 'counterexample' ? renderCounterexample(step) : renderWorld(step)));
     return out.join('\n');
   }
   const passage = step.task === 'quiz' && !lesson.steps.slice(part.start, i + 1).some((s) => s.passage) ? '' : renderPassage(lesson, i);
@@ -717,6 +861,10 @@ function gradeAnswer(lesson: Lesson, n: number, json: string, session: string, l
         ? answerVenn(lesson, i, raw, priorActivity)
         : step.task === 'count'
           ? answerCount(lesson, i, raw, priorActivity)
+          : step.task === 'counterexample'
+            ? answerCounterexample(lesson, i, raw, priorActivity)
+            : step.task === 'world'
+              ? answerWorld(lesson, i, raw, priorActivity)
           : answerMap(lesson, i, raw, solved ? 0 : mine.filter((a) => !a.correct).length + 1);
   if (log && !out.invalid) {
     mkdirSync(SCRATCH, { recursive: true });
@@ -801,6 +949,16 @@ function modelAnswer(lesson: Lesson, i: number, k: number): string {
     const k = keyAnswer(step.venn!);
     return JSON.stringify({ shade: k.shaded, ...(k.mark ? { x: k.mark } : {}), verdict: k.verdict });
   }
+  if (step.task === 'counterexample') {
+    const d = step.counterexample!;
+    if (d.valid) return JSON.stringify({ ...(d.findForm ? { form: d.findForm.correct + 1 } : {}), declare: true });
+    const k = cxKeyAnswer(d);
+    return JSON.stringify({ ...(d.findForm ? { form: d.findForm.correct + 1 } : {}), terms: Object.fromEntries(d.letters.map((l, j) => [l, termLabel(l, k.picks[j]!)])), show: k.show! + 1 });
+  }
+  if (step.task === 'world') {
+    const d = step.world!;
+    return JSON.stringify({ case: d.counterRows.length ? d.counterRows[0] + 1 : 'none' });
+  }
   if (step.task === 'count') {
     const d = step.count!;
     const out: Record<string, unknown> = {};
@@ -842,7 +1000,7 @@ function cmdSelftest(id: string): { text: string; failures: number } {
       lines.push(`  step ${i + 1}: skipped (${unplayable(lesson, i)})`);
       return;
     }
-    const variants = step.task === 'quiz' || step.task === 'venn' || step.task === 'count' ? 1 : step.answers.length;
+    const variants = step.task === 'quiz' || step.task === 'venn' || step.task === 'count' || step.task === 'counterexample' || step.task === 'world' ? 1 : step.answers.length;
     for (let k = 0; k < variants; k++) {
       const json = modelAnswer(lesson, i, k);
       const out = gradeAnswer(lesson, i + 1, json, 'selftest', false);

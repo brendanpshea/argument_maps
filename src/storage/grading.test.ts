@@ -95,8 +95,8 @@ describe('generous grading', () => {
     // Revealing every mapping step as well: the lowest a finishing student can go.
     expect(scoreFloor(load('u01-arguments-and-explanations.yaml'), 1000, true)).toBe(53);
     expect(scoreFloor(load('u02-structure.yaml'), 1000, true)).toBe(55);
-    // (The venn and count sample has only steps that, like quiz steps, floor at 60%.)
-    for (const f of lessonFiles.filter((f) => f !== 'sample-venn.yaml')) expect(scoreFloor(load(f)), f).toBeGreaterThanOrEqual(80);
+    // (The venn, count and counterexample samples have only steps that, like quiz steps, floor at 60%.)
+    for (const f of lessonFiles.filter((f) => f !== 'sample-venn.yaml' && f !== 'sample-counterexample.yaml')) expect(scoreFloor(load(f)), f).toBeGreaterThanOrEqual(80);
   });
 });
 

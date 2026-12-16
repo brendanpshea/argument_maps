@@ -96,9 +96,10 @@ export const stepSchema = z.object({
    * `structure`: build the map (the default);
    * `reword`: restate the claims on the finished map (answer taken from the previous structure step);
    * `evaluate`: judge the links; `quiz`: answer ordinary questions (no map);
-   * `venn`: draw (or read) a Venn diagram for an argument about groups; `count`: read a count picture.
+   * `venn`: draw (or read) a Venn diagram for an argument about groups; `count`: read a count picture;
+   * `counterexample`: build a counterexample to a form with terms from a list; `world`: cross out cases in a world table (or read one).
    */
-  task: z.enum(['conclusion', 'structure', 'reword', 'evaluate', 'quiz', 'venn', 'count']).default('structure'),
+  task: z.enum(['conclusion', 'structure', 'reword', 'evaluate', 'quiz', 'venn', 'count', 'counterexample', 'world']).default('structure'),
   instructions: z.string(),
   /** Text added to the passage at this step, if any. Claims are marked `{{id|text}}`. */
   passage: z.string().default(''),
@@ -126,8 +127,8 @@ export const stepSchema = z.object({
   mistakes: z.array(mistakeSchema).optional(),
   /** Quiz steps: the questions. Each entry is a question, a `classify` block or a `match` block; checked in compile.ts. */
   questions: z.array(z.unknown()).optional(),
-  /** Venn steps: `draw` (default) or `read`. */
-  mode: z.enum(['draw', 'read']).optional(),
+  /** Venn steps: `draw` (default) or `read`. World steps: `fill` (default) or `read`. */
+  mode: z.enum(['draw', 'read', 'fill']).optional(),
   /** Venn and count steps: the groups, "A: plural name | singular name". */
   groups: z.record(z.string(), z.union([z.string(), z.number()]).transform(String)).optional(),
   /** Venn and count steps: the individual ("x"), by name. */
@@ -141,9 +142,31 @@ export const stepSchema = z.object({
   strength: z.enum(['strong', 'weak']).optional(),
   /** Count steps, when `weaken` is asked: a single-choice question (prompt optional). */
   weaken: z.unknown().optional(),
-  /** Venn steps: messages per premise (`p1`, `p2`, ...) and `verdict`. Count steps: `count`, `strength`, `weaken`. They replace the automatic ones. */
+  /** Counterexample steps: the form, a catalog form id or explicit statements in the model's grammar. */
+  form: z.union([z.string(), z.object({ premises: z.array(z.string()).min(1), conclusion: z.string() }).strict()]).optional(),
+  /** Counterexample steps: first ask the student to pick the form of the argument from a few options. */
+  find_form: z.boolean().optional(),
+  /** Counterexample steps: who says the argument in words. */
+  speaker: z.string().optional(),
+  /** Counterexample steps: what each letter stands for in the original argument ("A: plural | singular", "x: a name"). */
+  terms: z.record(z.string(), z.union([z.string(), z.number()]).transform(String)).optional(),
+  /** Counterexample steps: the offered terms per letter (term-bank ids), or `auto` (drawn from the bank by `seed`). */
+  choices: z.union([z.literal('auto'), z.record(z.string(), z.array(z.string()))]).optional(),
+  /** Counterexample steps with `choices: auto`: the seed. */
+  seed: z.number().int().optional(),
+  /** Counterexample steps: draw the whole step from the term bank by seed instead of authoring it. */
+  generate: z.object({ forms: z.array(z.string()).min(1), seed: z.number().int() }).strict().optional(),
+  /** Venn steps: show the argument's form (All A are B ...) with lettered chips above the diagram. */
+  show_form: z.boolean().optional(),
+  /** World steps: premises whose crossing out is done already (`p1`, `p2`, ...). */
+  given: z.array(z.string()).optional(),
+  /** World steps: an example thing for some cases, keyed by the case's region ("A&B", "B", "out"). */
+  examples: z.record(z.string(), z.string()).optional(),
+  /** World steps: the words for being in / out of each group ("A: peanuts / no peanuts"). */
+  cases: z.record(z.string(), z.string()).optional(),
+  /** Venn steps: messages per premise (`p1`, `p2`, ...) and `verdict`. Count steps: `count`, `strength`, `weaken`. Counterexample steps: `counterexample`, `show`, `form`. World steps: `cells`, `row`. They replace the automatic ones. */
   hints: z.record(z.string(), z.string()).optional(),
-  /** Venn and count steps: shown once the step is right. */
+  /** Venn, count, counterexample and world steps: shown once the step is right. */
   explain: z.string().optional(),
   /** Mapping steps, generous grading: the stronger hint offered after several wrong checks (else an automatic one). */
   strongHint: z.string().optional(),

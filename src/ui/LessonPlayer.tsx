@@ -1,12 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { stringify as toYaml } from 'yaml';
 import { evaluationKeys, gradeStep, hasRewordStep, matchNodes, withKeyEvaluations, type GradeResult } from '../grading/grade';
-import { canCheckCount, canCheckVenn, checkCount, checkVenn, countFraction, countPassed, isCountEmpty, isVennEmpty, normalizeCount, normalizeVenn, vennFraction, vennPassed, type VennCheck } from '../grading/activity';
+import { canCheckCount, canCheckCounterexample, canCheckVenn, canCheckWorld, checkCount, checkCounterexample, checkVenn, checkWorld, counterexampleFraction, counterexamplePassed, countFraction, countPassed, isCounterexampleEmpty, isCountEmpty, isVennEmpty, isWorldEmpty, normalizeCount, normalizeCounterexample, normalizeVenn, normalizeWorld, vennFraction, vennPassed, worldFraction, worldPassed, type CounterexampleCheck, type VennCheck } from '../grading/activity';
 import { canCheckQuiz, checkQuiz, isQuizEmpty, normalizeQuiz, pickMatch, pickOption, quizFraction, quizPassed, type Verdict } from '../grading/quiz';
 import { mapFromAnswer } from '../model/layout';
 import * as ops from '../model/ops';
 import { stableShuffle } from '../model/shuffle';
-import { emptyMap, isActivityTask, isBank, partIndexOf, type ActivityState, type ArgumentMap, type ClaimSource, type CountState, type Lesson, type LessonKind, type Span, type VennState } from '../model/types';
+import { emptyMap, isActivityTask, isBank, partIndexOf, type ActivityState, type ArgumentMap, type ClaimSource, type CounterexampleState, type CountState, type Lesson, type LessonKind, type Span, type VennState, type WorldState } from '../model/types';
 import { vocab } from '../model/vocab';
 import { describeChanges } from '../model/describe';
 import { freshProgress, resetKeepingCredit, type LessonProgress, type ProgressStore } from '../storage/progress';
@@ -23,6 +23,8 @@ import { LessonPicture } from './LessonPicture';
 import { Quiz } from './Quiz';
 import { VennStep } from './VennStep';
 import { CountStep } from './CountStep';
+import { CounterexampleStep } from './CounterexampleStep';
+import { WorldStep } from './WorldStep';
 import { Coach } from './Coach';
 import { coachHow, coachProgress, coachTargets } from '../grading/coach';
 
@@ -69,7 +71,7 @@ const OUTLINE_MODE_KEY = 'argument-maps:outline-mode';
 
 const fresh = freshProgress;
 const untouched = (p: LessonProgress) =>
-  p.stepIndex === 0 && !p.completed && p.maps.length === 1 && !p.maps[0].nodes.length && p.scores.every((s) => s == null) && p.misses.every((m) => m === 0) && p.quiz.every(isQuizEmpty) && (p.activity ?? []).every((a) => !a || (a.kind === 'venn' ? isVennEmpty(a) : isCountEmpty(a)));
+  p.stepIndex === 0 && !p.completed && p.maps.length === 1 && !p.maps[0].nodes.length && p.scores.every((s) => s == null) && p.misses.every((m) => m === 0) && p.quiz.every(isQuizEmpty) && (p.activity ?? []).every((a) => !a || (a.kind === 'venn' ? isVennEmpty(a) : a.kind === 'count' ? isCountEmpty(a) : a.kind === 'counterexample' ? isCounterexampleEmpty(a) : isWorldEmpty(a)));
 
 export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚Üê All lessons' }: Props) {
   const [progress, setProgress] = useState<LessonProgress>(() => {
@@ -104,8 +106,14 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚
   const noMap = isActivityTask(task);
   const isVennStep = task === 'venn';
   const isCountStep = task === 'count';
+  const isCxStep = task === 'counterexample';
+  const isWorldStep = task === 'world';
   const vennState = useMemo(() => (step.venn ? normalizeVenn(step.venn, progress.activity?.[stepIndex]) : null) as VennState, [step, progress.activity, stepIndex]);
   const countState = useMemo(() => (step.count ? normalizeCount(step.count, progress.activity?.[stepIndex]) : null) as CountState, [step, progress.activity, stepIndex]);
+  const cxState = useMemo(() => (step.counterexample ? normalizeCounterexample(step.counterexample, progress.activity?.[stepIndex]) : null) as CounterexampleState, [step, progress.activity, stepIndex]);
+  const worldState = useMemo(() => (step.world ? normalizeWorld(step.world, progress.activity?.[stepIndex]) : null) as WorldState, [step, progress.activity, stepIndex]);
+  const [cxCheckResult, setCxCheckResult] = useState<CounterexampleCheck | null>(null);
+  const [worldFeedback, setWorldFeedback] = useState<{ right: boolean; message?: string } | null>(null);
   /** What the last Check said about a venn step, or about each part of a count step; cleared when the student changes an answer. */
   const [vennCheckResult, setVennCheckResult] = useState<VennCheck | null>(null);
   const [countFeedback, setCountFeedback] = useState<({ right: boolean; messages: string[] } | null)[]>([]);
@@ -179,7 +187,8 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚
   };
 
   const freeReword = task === 'reword' && part.rewording === 'free';
-  const passed = isQuizStep ? quizPassed(quizState) : isVennStep ? vennPassed(vennState) : isCountStep ? countPassed(countState) : !!result && result.earned === result.possible && (!freeReword || compared);
+  const passed = isQuizStep ? quizPassed(quizState) : isVennStep ? vennPassed(vennState) : isCountStep ? countPassed(countState) : isCxStep ? counterexamplePassed(cxState) : isWorldStep ? worldPassed(worldState) : !!result && result.earned === result.possible && (!freeReword || compared);
+  const canCheckActivity = isVennStep ? canCheckVenn(vennState) : isCxStep ? canCheckCounterexample(step.counterexample!, cxState) : isWorldStep ? canCheckWorld(step.world!, worldState) : isCountStep ? canCheckCount(countState) : false;
   /** Steps unlock one at a time: a student moves on only after getting the current step fully right. */
   const unlocked = (index: number) => authorMode || index < progress.maps.length;
   const canAdvance = !isLast && (passed || unlocked(stepIndex + 1));
@@ -219,6 +228,8 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚
     setVerdicts([]);
     setVennCheckResult(null);
     setCountFeedback([]);
+    setCxCheckResult(null);
+    setWorldFeedback(null);
     setHintOpen(false);
     setProgress((p) => {
       const maps = [...p.maps];
@@ -386,6 +397,49 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚
     announce(wrong === 0 ? `All correct. ${isLast ? 'Lesson complete.' : 'Step complete: you can go on to the next step.'}` : `${wrong} ${wrong === 1 ? 'answer needs' : 'answers need'} another look. ${out.feedback.flatMap((f) => (f && !f.right ? f.messages : [])).join(' ')}`);
   };
 
+  const changeCx = (next: CounterexampleState) => {
+    setCxCheckResult(null);
+    setActivity(next);
+  };
+
+  const checkCxStep = (declare = false) => {
+    const d = step.counterexample!;
+    const out = checkCounterexample(d, cxState, declare);
+    const fraction = counterexampleFraction(d, out.state);
+    setCxCheckResult(out);
+    setProgress((p) => {
+      const scores = [...p.scores];
+      scores[p.stepIndex] = fraction;
+      const activity = [...(p.activity ?? [])];
+      while (activity.length <= p.stepIndex) activity.push(null);
+      activity[p.stepIndex] = out.state;
+      return { ...p, scores, activity, completed: p.completed || (counterexamplePassed(out.state) && p.stepIndex === lesson.steps.length - 1) };
+    });
+    announce(counterexamplePassed(out.state) ? `Correct. ${isLast ? 'Lesson complete.' : 'Step complete: you can go on to the next step.'}` : `Not quite. ${out.form?.message ?? out.terms?.message ?? out.show?.message ?? ''}`);
+  };
+
+  const pickWorld = (pick: number) => {
+    if (worldState.right[worldState.right.length - 1]) return;
+    setWorldFeedback(null);
+    setActivity({ ...worldState, pick });
+  };
+
+  const checkWorldStep = () => {
+    const d = step.world!;
+    const out = checkWorld(d, worldState);
+    const fraction = worldFraction(d, out.state);
+    setWorldFeedback(out.row ?? out.cells ?? null);
+    setProgress((p) => {
+      const scores = [...p.scores];
+      scores[p.stepIndex] = fraction;
+      const activity = [...(p.activity ?? [])];
+      while (activity.length <= p.stepIndex) activity.push(null);
+      activity[p.stepIndex] = out.state;
+      return { ...p, scores, activity, completed: p.completed || (worldPassed(out.state) && p.stepIndex === lesson.steps.length - 1) };
+    });
+    announce(worldPassed(out.state) ? `Correct. ${isLast ? 'Lesson complete.' : 'Step complete: you can go on to the next step.'}` : `Not quite. ${out.row?.message ?? out.cells?.message ?? ''}`);
+  };
+
   const importMap = async (file: File) => {
     if (task !== 'structure') {
       setMessage('Maps can only be loaded on a mapping step: on this step, the structure of your map is fixed.');
@@ -421,6 +475,8 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚
     setVerdicts([]);
     setVennCheckResult(null);
     setCountFeedback([]);
+    setCxCheckResult(null);
+    setWorldFeedback(null);
     // Where the score is reported to a course, a reset must not let a student retry for full credit:
     // the wrong-try counts stay (and the best score already reported is never lowered).
     if (keeps) setProgress(resetKeepingCredit);
@@ -708,11 +764,15 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚
           {message && <p className="message">{message}</p>}
         </section>
 
-        {isVennStep || isCountStep ? (
-          <section className="canvas quiz-main" aria-label={isVennStep ? 'Venn diagram' : 'Count picture'}>
+        {isVennStep || isCountStep || isCxStep || isWorldStep ? (
+          <section className="canvas quiz-main" aria-label={isVennStep ? 'Venn diagram' : isCountStep ? 'Count picture' : isCxStep ? 'Counterexample' : 'Cases'}>
             {showModel && <div className="model-banner">Model answer (read-only)</div>}
             {isVennStep ? (
               <VennStep key={stepIndex} stepIndex={stepIndex} data={step.venn!} state={vennState} check={vennCheckResult} showModel={showModel} onChange={changeVenn} />
+            ) : isCxStep ? (
+              <CounterexampleStep stepIndex={stepIndex} data={step.counterexample!} state={cxState} check={cxCheckResult} showModel={showModel} onChange={changeCx} onDeclare={() => checkCxStep(true)} />
+            ) : isWorldStep ? (
+              <WorldStep stepIndex={stepIndex} data={step.world!} state={worldState} feedback={worldFeedback} showModel={showModel} onPick={pickWorld} />
             ) : (
               <CountStep stepIndex={stepIndex} data={step.count!} state={countState} feedback={countFeedback} showModel={showModel} onPick={pickCount} />
             )}
@@ -720,10 +780,10 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚
             <div className="actions">
               <button
                 className="primary"
-                onClick={isVennStep ? checkVennStep : checkCountStep}
-                disabled={showModel || passed || !(isVennStep ? canCheckVenn(vennState) : canCheckCount(countState))}
+                onClick={isVennStep ? checkVennStep : isCxStep ? () => checkCxStep() : isWorldStep ? checkWorldStep : checkCountStep}
+                disabled={showModel || passed || !canCheckActivity}
               >
-                {isVennStep ? 'Check' : 'Check answers'}
+                {isVennStep || isCxStep || isWorldStep ? 'Check' : 'Check answers'}
               </button>
               {authorMode && (
                 <button onClick={() => setShowModel((v) => !v)} aria-pressed={showModel}>
@@ -736,7 +796,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚
                 </button>
               )}
             </div>
-            {!passed && !(isVennStep ? canCheckVenn(vennState) : canCheckCount(countState)) && <p className="hint">{isVennStep ? 'Answer the valid or invalid question to check.' : 'Answer every question to check.'}</p>}
+            {!passed && !canCheckActivity && <p className="hint">{isVennStep ? 'Answer the valid or invalid question to check.' : isCxStep ? 'Make a choice to check (a different term for each of A, B and C).' : isWorldStep ? 'Choose an answer to check.' : 'Answer every question to check.'}</p>}
             {passed && !isLast && <p className="done">Step complete. Continue to the next step when you're ready.</p>}
             {passed && isLast && <p className="done">Lesson complete. Nice work!</p>}
           </section>

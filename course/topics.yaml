@@ -169,6 +169,8 @@ topics:
   - { id: ice-and-english, unit: 4, home: 04b, match: [ice cube, warm room, speaks English] }
   - { id: library-late-fee, unit: 4, home: 04b, match: [late fee] }
   - { id: airline-on-time, unit: 4, home: 04b, match: [Northline] }
+  - { id: swim-team-locker, unit: 4, home: 04b, match: [locker key] }
+  - { id: lunch-special-soup, unit: 4, home: 04b, match: [lunch special] }
   # practice items in 4B, all set in the classic-fantasy world
   - { id: pirates-crocodile-fly, unit: 4, home: 04b, match: [No pirate can fly] }
   - { id: card-gardeners, unit: 4, home: 04b, match: [royal pack] }
@@ -184,6 +186,11 @@ topics:
   - { id: cheshire-grin,   unit: 4, home: 04b, match: [grinning, Everyone who is mad] }
   - { id: white-knight-gadget, unit: 4, home: 04b, match: [White Knight] }
   - { id: hatter-six-oclock, unit: 4, home: 04b, match: [six o.clock, quarreled with Time] }
+  - { id: cook-pepper-soup, unit: 4, home: 04b, match: [full of pepper, "Duchess's cook"] }
+  - { id: kalidah-claws,   unit: 4, home: 04b, match: [Kalidah] }
+  - { id: tink-hand-size,  unit: 4, home: 04b, match: ['\bTink\b', bigger than my hand] }
+  - { id: bread-and-butter-fly, unit: 4, home: 04b, match: [Bread-and-butter-fly] }
+  - { id: scarecrow-never-hungry, unit: 4, home: 04b, match: [never gets hungry, never hungry] }
   # activity 3 (u03): maps and warm-up exchanges, all set in the space-crews world
   - { id: ghost-fuel-pump,    unit: 3, home: u03, match: [fuel pump, Hondo] }
   - { id: nevarro-smuggler,   unit: 3, home: u03, match: [card table, Nevarro] }

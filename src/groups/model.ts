@@ -43,6 +43,14 @@ export function regionsFor(groups: GroupId[]): Region[] {
   return out;
 }
 
+/** The cases of a world table (and the numbers on a Venn diagram), numbered from 1: "in all" first, "in none" last (A&B, A, B, out). */
+export function caseOrder(groups: GroupId[]): Region[] {
+  const n = groups.length;
+  const out: Region[] = [];
+  for (let mask = (1 << n) - 1; mask >= 0; mask--) out.push(regionName(groups.filter((_, i) => mask & (1 << (n - 1 - i)))));
+  return out;
+}
+
 export const regionName = (inside: GroupId[]): Region => (inside.length ? [...inside].sort().join('&') : OUT);
 
 /** The groups a region is inside. */

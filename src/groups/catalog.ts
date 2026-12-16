@@ -180,13 +180,13 @@ export const INDIVIDUALS: Individual[] = [
 // ---------------------------------------------------------------------------------------------
 // The fact table
 
-const byId = new Map(CATEGORIES.map((k) => [k.id, k]));
-const CATEGORY_IDS = CATEGORIES.map((k) => k.id);
+export const categoryById = new Map(CATEGORIES.map((k) => [k.id, k]));
+export const CATEGORY_IDS = CATEGORIES.map((k) => k.id);
 
 /** A category and everything it is inside. */
 const ancestors = (id: string): Set<string> => {
   const out = new Set<string>([id]);
-  for (const p of byId.get(id)?.parents ?? []) for (const a of ancestors(p)) out.add(a);
+  for (const p of categoryById.get(id)?.parents ?? []) for (const a of ancestors(p)) out.add(a);
   return out;
 };
 /** A category and everything inside it. */
@@ -225,7 +225,7 @@ export const allFact = (a: string, b: string): Fact => (a === b || properlyInsid
 /** Is "No a are b" true, false, or not settled? */
 export const noFact = (a: string, b: string): Fact => (disjoint(a, b) ? true : shares(a, b) ? false : undefined);
 
-const individualById = new Map(INDIVIDUALS.map((i) => [i.id, i]));
+export const individualById = new Map(INDIVIDUALS.map((i) => [i.id, i]));
 const membership = (i: Individual): Set<string> => new Set(i.in.flatMap((k) => [...ancestors(k)]));
 
 /** Is the individual in the category, certainly not, or not settled? */
@@ -281,8 +281,8 @@ export function breaksByFacts(arg: Argument, a: Assignment): boolean {
   return arg.premises.every((s) => factTruth(s, a) === true) && factTruth(arg.conclusion, a) === false;
 }
 
-const usesX = (arg: Argument) => [...arg.premises, arg.conclusion].some((s) => s.kind === 'isA' || s.kind === 'isNotA');
-const lettersOf = (arg: Argument): GroupId[] => {
+export const usesX = (arg: Argument) => [...arg.premises, arg.conclusion].some((s) => s.kind === 'isA' || s.kind === 'isNotA');
+export const lettersOf = (arg: Argument): GroupId[] => {
   const used = new Set<GroupId>();
   for (const s of [...arg.premises, arg.conclusion]) {
     if ('g' in s) used.add(s.g);
@@ -295,7 +295,7 @@ const lettersOf = (arg: Argument): GroupId[] => {
 };
 
 /** A small seeded generator (mulberry32): the same seed always gives the same stream. */
-function rng(seed: number): () => number {
+export function rng(seed: number): () => number {
   let t = (seed | 0) + 0x6d2b79f5;
   return () => {
     t = (t + 0x6d2b79f5) | 0;
@@ -305,16 +305,16 @@ function rng(seed: number): () => number {
   };
 }
 
-const article = (word: string) => {
+export const article = (word: string) => {
   if (/^(uni|use|usu|eu|one|ur[aeiou]|us\b)/i.test(word)) return 'a';
   if (/^(hour|honest|heir)/i.test(word)) return 'an';
   return /^[aeiou]/i.test(word) ? 'an' : 'a';
 };
-const capital = (text: string) => text.replace(/^./, (ch) => ch.toUpperCase());
+export const capital = (text: string) => text.replace(/^./, (ch) => ch.toUpperCase());
 
 /** A statement in words, with the assignment's terms: "All dogs are mammals", "Bessie the cow is not a dog". */
 export function sentence(s: Statement, a: Assignment): string {
-  const term = (g: GroupId) => byId.get(a.terms[g]!)!;
+  const term = (g: GroupId) => categoryById.get(a.terms[g]!)!;
   switch (s.kind) {
     case 'all': return `All ${term(s.a).plural} are ${term(s.b).plural}`;
     case 'no': return `No ${term(s.a).plural} are ${term(s.b).plural}`;
@@ -327,7 +327,28 @@ export function sentence(s: Statement, a: Assignment): string {
   }
 }
 
-const ref = (id: string): TermRef => ({ id, plural: byId.get(id)!.plural, singular: byId.get(id)!.singular });
+
+/**
+ * Like `sentence`, but a letter with no term yet shows as "___" (so a student sees the sentences fill in as they choose):
+ * "All ___ are mammals", "Bessie the cow is a ___".
+ */
+export function partialSentence(s: Statement, a: Assignment, blank = '___'): string {
+  const term = (g: GroupId) => (a.terms[g] ? categoryById.get(a.terms[g]!) : undefined);
+  const plural = (g: GroupId) => term(g)?.plural ?? blank;
+  const name = a.x ? individualById.get(a.x)?.name : undefined;
+  switch (s.kind) {
+    case 'all': return `All ${plural(s.a)} are ${plural(s.b)}`;
+    case 'no': return `No ${plural(s.a)} are ${plural(s.b)}`;
+    case 'isA':
+    case 'isNotA': {
+      const one = term(s.g)?.singular;
+      return `${name ? capital(name) : blank} is ${s.kind === 'isNotA' ? 'not ' : ''}${one ? `${article(one)} ${one}` : `a ${blank}`}`;
+    }
+    default: throw new RangeError(`the catalog cannot say "${s.kind}"`);
+  }
+}
+
+const ref = (id: string): TermRef => ({ id, plural: categoryById.get(id)!.plural, singular: categoryById.get(id)!.singular });
 
 /** All the assignments, in a fixed order, that break the argument by the facts (used for a search that must be exhaustive). */
 function* assignments(letters: GroupId[], withX: boolean): Generator<Assignment> {

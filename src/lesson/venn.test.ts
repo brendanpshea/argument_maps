@@ -85,7 +85,7 @@ describe('venn compile errors', () => {
     bad(`${AB}    premises: ["All A are B"]\n    conclusion: "All A are B"\n    dots: { A: 1 }`, /only applies to count steps/);
     bad(`    premises: ["All A are B"]\n    conclusion: "All A are B"`, /needs `groups`/);
     bad(`${AB}    premises: ["All A are B"]\n    conclusion: "All A are B"\n    passage: "{{a|A}}"`, /no passage/);
-    expect(() => compileLesson(lessonWith(`  - instructions: i\n    passage: "{{a|A}} so {{b|B}}"\n    groups: { A: x }\n    answer: { conclusion: b, relations: [{ type: support, from: [a], to: b }] }`))).toThrow(/only apply to venn and count steps/);
+    expect(() => compileLesson(lessonWith(`  - instructions: i\n    passage: "{{a|A}} so {{b|B}}"\n    groups: { A: x }\n    answer: { conclusion: b, relations: [{ type: support, from: [a], to: b }] }`))).toThrow(/only apply to venn, count, counterexample and world steps/);
   });
 });
 

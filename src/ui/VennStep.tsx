@@ -4,6 +4,7 @@ import { regionsFor, type Region } from '../groups/model';
 import { inline, inRegion, placeId, regionLabel, sentence } from '../groups/vennStep';
 import { describeStudentVenn, regionAtPoint, renderStudentVenn, vennLayout } from '../groups/vennTargets';
 import type { VennState, VennStepData } from '../model/types';
+import { Chip, FormLetters } from './FormChips';
 
 interface Props {
   /** Used to give the picture's definitions a unique id. */
@@ -70,6 +71,24 @@ export function VennStep({ stepIndex, data, state, check, showModel, onChange }:
           <span className="venn-label">Conclusion.</span> {sentence(data.conclusion, names)}
         </p>
       </section>
+
+      {data.showForm && (
+        <>
+          <FormLetters premises={data.premises} conclusion={data.conclusion} />
+          <ul className="cx-key" aria-label="What the letters stand for">
+            {groups.map((g) => (
+              <li key={g}>
+                <Chip letter={g} /> stands for {names.plural[g]}
+              </li>
+            ))}
+            {names.x && (
+              <li>
+                <Chip letter="x" /> is {names.x}
+              </li>
+            )}
+          </ul>
+        </>
+      )}
 
       {draw && !showModel && !diagramRight && (
         <div className="venn-tools" role="group" aria-label="Drawing tool">

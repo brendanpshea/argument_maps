@@ -116,5 +116,5 @@ units:
 
 # Demonstrations of the mapping tool, not part of the course sequence.
 samples:
-  lessons: [sample-coached, butler, zoos, survey, drug-testing, social-media-ban, autumn-leaves, sample-venn]
+  lessons: [sample-coached, butler, zoos, survey, drug-testing, social-media-ban, autumn-leaves, sample-venn, sample-counterexample]
   decks: [arguments-and-explanations]

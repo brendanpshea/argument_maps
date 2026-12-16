@@ -64,10 +64,21 @@ export const resetKeepingCredit = (p: LessonProgress): LessonProgress => ({
 });
 
 /** An activity step's state with its work cleared and its wrong tries kept. */
-const clearedActivity = (s: ActivityState): ActivityState =>
-  s.kind === 'venn'
-    ? { kind: 'venn', shaded: [], mark: null, verdict: null, right: s.right.map(() => false), misses: [...s.misses] }
-    : { kind: 'count', picks: s.picks.map(() => null), right: s.right.map(() => false), misses: [...s.misses] };
+const clearedActivity = (s: ActivityState): ActivityState => {
+  const right = s.right.map(() => false);
+  const misses = [...s.misses];
+  switch (s.kind) {
+    case 'venn':
+      return { kind: 'venn', shaded: [], mark: null, verdict: null, right, misses };
+    case 'count':
+      return { kind: 'count', picks: s.picks.map(() => null), right, misses };
+    case 'counterexample':
+      return { kind: 'counterexample', picks: s.picks.map(() => null), show: null, formPick: null, right, misses };
+    case 'world':
+      // A world step's own given columns are filled in again when the state is fitted to the step.
+      return { kind: 'world', cells: s.cells.map(() => 0), pick: null, right, misses };
+  }
+};
 
 const key = (lessonId: string) => `argument-maps:lesson:${lessonId}`;
 
@@ -96,6 +107,8 @@ function validActivity(a: unknown): a is ActivityState {
   if (!flags) return false;
   if (s.kind === 'venn') return Array.isArray(s.shaded) && s.shaded.every((r) => typeof r === 'string') && (s.mark === null || typeof s.mark === 'string') && (s.verdict === null || s.verdict === 'valid' || s.verdict === 'invalid');
   if (s.kind === 'count') return Array.isArray(s.picks) && s.picks.length === (s.right as unknown[]).length && s.picks.every((p) => p === null || isCount(p));
+  if (s.kind === 'counterexample') return Array.isArray(s.picks) && s.picks.every((p) => p === null || typeof p === 'string') && (s.show === null || isCount(s.show)) && (s.formPick === null || isCount(s.formPick));
+  if (s.kind === 'world') return Array.isArray(s.cells) && s.cells.every((c) => c === 0 || c === 1) && (s.pick === null || isCount(s.pick));
   return false;
 }
 

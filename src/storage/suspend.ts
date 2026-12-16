@@ -1,7 +1,7 @@
 import { autoLayout } from '../model/layout';
 import { emptyMap, isBank, partOf, type ArgumentMap, type ClaimSource, type Evaluation, type Lesson, type MapNode, type MapRelation, type QuizState, type RelationType, type ActivityState } from '../model/types';
 import { isQuizEmpty } from '../grading/quiz';
-import { emptyVennState, isCountEmpty, isVennEmpty, normalizeCount, normalizeVenn } from '../grading/activity';
+import { emptyCounterexampleState, emptyVennState, emptyWorldState, isCounterexampleEmpty, isCountEmpty, isVennEmpty, isWorldEmpty, normalizeCount, normalizeCounterexample, normalizeVenn, normalizeWorld } from '../grading/activity';
 import { regionsFor } from '../groups/model';
 import { validProgress, type LessonProgress } from './progress';
 
@@ -63,6 +63,13 @@ const evalFrom = (code: number): Evaluation | undefined => {
 };
 
 /**
+ * What fixes the meaning of a saved counterexample answer: the form, the terms offered (saved picks are positions in these lists) and, for
+ * a step drawn from the term bank, the forms it may use and its seed.
+ */
+const counterexampleShape = (c: NonNullable<Lesson['steps'][number]['counterexample']>) =>
+  [c.formId ?? '', c.letters.map((l) => `${l}:${(c.choices[l] ?? []).join('+')}`).join(';'), c.valid ? 'v' : 'i', c.findForm ? 'f' : '', c.generated ? `g${c.generated.seed}:${c.generated.forms.join('+')}` : c.autoSeed !== undefined ? `s${c.autoSeed}` : ''].join('/');
+
+/**
  * Changes whenever the lesson's list of claims does, the number of questions or options in any quiz
  * step, or where its parts start (FNV-1a over the claim ids in order, then the quiz shape, then the parts).
  */
@@ -73,7 +80,15 @@ export function lessonKey(lesson: Lesson): number {
   const partShape = lesson.parts.length > 1 ? [`@${lesson.parts.map((p) => p.start).join(',')}`] : [];
   // The shape of venn and count steps (only lessons with them change their key).
   const activityShape = lesson.steps.flatMap((s, i) =>
-    s.venn ? [`#${i}v${s.venn.mode}${s.venn.groups.join('')}`] : s.count ? [`#${i}c${s.count.ask.join(',')}${s.count.weaken?.options.length ?? ''}`] : [],
+    s.venn
+      ? [`#${i}v${s.venn.mode}${s.venn.groups.join('')}`]
+      : s.count
+        ? [`#${i}c${s.count.ask.join(',')}${s.count.weaken?.options.length ?? ''}`]
+        : s.counterexample
+          ? [`#${i}x${counterexampleShape(s.counterexample)}`]
+          : s.world
+            ? [`#${i}w${s.world.mode}${s.world.groups.join('')}${s.world.rows.length}.${s.world.columns}.${s.world.given.join(',')}`]
+            : [],
   );
   for (const ch of [Object.keys(lesson.claims).join('|'), ...quizShape, ...activityShape, ...partShape].join('')) {
     h ^= ch.charCodeAt(0);
@@ -150,6 +165,16 @@ function encodeActivity(lesson: Lesson, state: ActivityState | null | undefined,
     if (isCountEmpty(c)) return 0;
     return [c.picks.map((p) => (p === null ? -1 : p)), mask(c.right), c.misses];
   }
+  if (s?.counterexample && state?.kind === 'counterexample') {
+    const c = normalizeCounterexample(s.counterexample, state);
+    if (isCounterexampleEmpty(c)) return 0;
+    return [s.counterexample.letters.map((l, i) => (c.picks[i] === null ? -1 : s.counterexample!.choices[l]!.indexOf(c.picks[i]!))), c.show ?? -1, mask(c.right), c.misses, c.formPick ?? -1];
+  }
+  if (s?.world && state?.kind === 'world') {
+    const w = normalizeWorld(s.world, state);
+    if (isWorldEmpty(w, s.world)) return 0;
+    return [s.world.mode === 'fill' ? w.cells.join('') : '', w.pick ?? -1, mask(w.right), w.misses];
+  }
   return 0;
 }
 
@@ -176,6 +201,29 @@ function decodeActivity(lesson: Lesson, data: Json, step: number): ActivityState
     const n = s.count.ask.length;
     if (!Array.isArray(picks) || picks.length !== n || !picks.every((p) => isInt(p) && p >= -1) || !isInt(rightMask) || !Array.isArray(misses) || misses.length !== n || !misses.every((m) => isInt(m) && m >= 0)) throw new Error('count shape');
     return normalizeCount(s.count, { kind: 'count', picks: picks.map((p) => (p < 0 ? null : p)), right: unmask(rightMask, n), misses });
+  }
+  if (s?.counterexample) {
+    const [picks, show, rightMask, misses, formPick = -1] = data as [number[], number, number, number[], number?];
+    const base = emptyCounterexampleState(s.counterexample);
+    const letters = s.counterexample.letters;
+    if (!Array.isArray(picks) || picks.length !== letters.length || !picks.every((p, i) => isInt(p) && p >= -1 && p < (s.counterexample!.choices[letters[i]]?.length ?? 0))) throw new Error('counterexample shape');
+    if (!isInt(show) || show < -1 || !isInt(rightMask) || !Array.isArray(misses) || misses.length !== base.misses.length || !misses.every((m) => isInt(m) && m >= 0)) throw new Error('counterexample shape');
+    return normalizeCounterexample(s.counterexample, {
+      kind: 'counterexample',
+      picks: picks.map((p, i) => (p < 0 ? null : s.counterexample!.choices[letters[i]]![p])),
+      show: show < 0 ? null : show,
+      formPick: formPick < 0 ? null : formPick,
+      right: unmask(rightMask, base.right.length),
+      misses,
+    });
+  }
+  if (s?.world) {
+    const [cells, pick, rightMask, misses] = data as [string, number, number, number[]];
+    const base = emptyWorldState(s.world);
+    const length = s.world.rows.length * s.world.columns;
+    if (typeof cells !== 'string' || !(cells === '' || (cells.length === length && /^[01]*$/.test(cells))) || !isInt(pick) || pick < -1 || pick > s.world.rows.length) throw new Error('world shape');
+    if (!isInt(rightMask) || !Array.isArray(misses) || misses.length !== base.misses.length || !misses.every((m) => isInt(m) && m >= 0)) throw new Error('world shape');
+    return normalizeWorld(s.world, { kind: 'world', cells: cells === '' ? base.cells : [...cells].map(Number), pick: pick < 0 ? null : pick, right: unmask(rightMask, base.right.length), misses });
   }
   throw new Error('activity step');
 }

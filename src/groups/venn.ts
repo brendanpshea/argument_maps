@@ -1,6 +1,7 @@
 import { esc, FONT, fragment, wrap } from '../diagram/svg';
 import { during, INK, NAME_WRAPS, nameWidth, overlaps, pillBox, standardLayout, STROKE, X_LABEL_SIZE, X_LINE, X_SIZE, type Box, type Layout } from './draw';
 import {
+  caseOrder,
   describeRegion,
   GROUP_IDS,
   groupsInStatement,
@@ -29,6 +30,7 @@ import {
  *   so: x is a B @3           (optional)
  *   labels: off               (no "empty" label in the first shaded region)
  *   verdict: off              (the conclusion without "shown in the picture: valid")
+ *   numbers: on               (the case numbers of a world table, small in each region, to set the two side by side)
  *
  * "All A are B" shades (hatches) the part of A outside B, and "No A are B" the overlap: shaded means EMPTY.
  * "x is an A" is a mark for x: in the one region the premises leave for it, or, where they leave two or more,
@@ -43,6 +45,8 @@ export interface VennBlock {
   conclusion?: { statement: Statement; step: number };
   labels: boolean;
   verdict: boolean;
+  /** Print each region's case number (as in a world table) in it. */
+  numbers?: boolean;
 }
 
 const stepOf = (text: string): { text: string; step: number } => {
@@ -77,10 +81,10 @@ export function parseVenn(source: string): { block?: VennBlock; errors: string[]
     if (!line || line.startsWith('#') || line.startsWith('//')) return;
     const where = `line ${i + 1}`;
     let m: RegExpMatchArray | null;
-    if ((m = line.match(/^(labels|verdict)\s*:\s*(.*)$/i))) {
+    if ((m = line.match(/^(labels|verdict|numbers)\s*:\s*(.*)$/i))) {
       const value = m[2].trim().toLowerCase();
       if (value !== 'on' && value !== 'off') errors.push(`${where}: "${m[1]}:" is "on" or "off"`);
-      else block[m[1].toLowerCase() as 'labels' | 'verdict'] = value === 'on';
+      else block[m[1].toLowerCase() as 'labels' | 'verdict' | 'numbers'] = value === 'on';
     } else if ((m = line.match(/^([ABC])\s*:\s*(.*)$/))) {
       const g = m[1] as GroupId;
       const [plural, singular] = m[2].split('|').map((t) => t.trim());
@@ -116,7 +120,7 @@ export function parseVenn(source: string): { block?: VennBlock; errors: string[]
     } else if (/^tidy$/i.test(line) || /^(dots|x\s+in)\s*:/i.test(line) || /^say\s*:/i.test(line)) {
       errors.push(`${where}: "${line}" belongs in a groups (count) picture; a venn block is computed from "premises:"`);
     } else {
-      errors.push(`${where}: expected "A: name", "x: name", "premises: All A are B | x is an A", "so: …", "labels: off" or "verdict: off", got "${raw.trim()}"`);
+      errors.push(`${where}: expected "A: name", "x: name", "premises: All A are B | x is an A", "so: …", "labels: off", "verdict: off" or "numbers: on", got "${raw.trim()}"`);
     }
   });
 
@@ -226,6 +230,8 @@ export interface VennGeometry {
   marks: VennMark[];
   /** The "empty" label in the first shaded region, if there is room. */
   empty?: { at: Pt; box: Box; step: number };
+  /** Case numbers (1 = in all the groups, ... last = in none), one per region that has room. */
+  numbers: { region: Region; n: number; at: Pt }[];
   errors: string[];
 }
 
@@ -457,7 +463,28 @@ export function vennGeometry(block: VennBlock): VennGeometry {
         if (fits) (bestClear = clear), (empty = { at: { x, y }, box, step: first.step });
       }
   }
-  return { layout, marks, empty, errors };
+  // Case numbers: small, in the clearest spot of each region that is free of the labels, the marks and "empty".
+  const numbers: VennGeometry['numbers'] = [];
+  if (block.numbers) {
+    const pills = layout.pills.map(pillBox);
+    const taken: Box[] = [...marks.flatMap((m) => m.slot.parts), ...(empty ? [empty.box] : [])];
+    caseOrder(block.groups).forEach((region, k) => {
+      let best: { x: number; y: number; clear: number } | undefined;
+      for (let y = layout.frame.y + 14; y <= layout.frame.y + layout.frame.h - 14; y += 6)
+        for (let x = layout.frame.x + 14; x <= layout.frame.x + layout.frame.w - 14; x += 6) {
+          if (regionAt(layout, x, y) !== region) continue;
+          const box: Box = { x0: x - 9, y0: y - 11, x1: x + 9, y1: y + 11 };
+          if (pills.some((p) => overlaps(box, p, 4)) || taken.some((t) => overlaps(box, t, 4))) continue;
+          const clear = Math.min(...outlineDist(layout, x, y), frameDist(layout, x, y));
+          if (clear >= 12 && (!best || clear > best.clear)) best = { x, y, clear };
+        }
+      if (best) {
+        numbers.push({ region, n: k + 1, at: { x: best.x, y: best.y } });
+        taken.push({ x0: best.x - 9, y0: best.y - 11, x1: best.x + 9, y1: best.y + 11 });
+      }
+    });
+  }
+  return { layout, marks, empty, numbers, errors };
 }
 
 // ---------------------------------------------------------------------------------------------
@@ -552,6 +579,9 @@ export function renderVennSvg(block: VennBlock, { animate = true, uid = 'v1' }: 
   if (geometry.empty) {
     const e = geometry.empty;
     parts.push(fragment(step(e.step), `<text x="${e.at.x}" y="${e.at.y + 6}" text-anchor="middle" font-size="19" font-style="italic" font-weight="700" fill="#454b53" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">empty</text>`));
+  }
+  for (const n of geometry.numbers) {
+    parts.push(`<text x="${n.at.x}" y="${n.at.y + 5.5}" text-anchor="middle" font-size="16" font-weight="700" fill="#454b53" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" class="venn-case-number">${n.n}</text>`);
   }
   const label = describeVenn(block, geometry);
   return (
