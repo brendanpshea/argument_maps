@@ -1174,7 +1174,7 @@ Note: One minute.
 | **Settled, open, stalled** | Where a debate stands. Settled: no objection is left standing. Open: one stands, and new reasons keep coming. Stalled: one stands, and nobody has anything new to say. |
 
 Reading:
-This is your glossary for the lecture, alongside the terms from 3A (objection, target, the step, counterfeit, straw man, ad hominem). If you can explain each term and give an example of your own, you are ready for the unit activity.
+This is your glossary for the lecture, alongside the terms from 3A (objection, target, the step, counterfeit, straw man, attacking the speaker). If you can explain each term and give an example of your own, you are ready for the unit activity.
 
 Note: Reference.
 
