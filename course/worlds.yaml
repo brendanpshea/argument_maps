@@ -23,9 +23,30 @@ worlds:
   - { unit: 3,  id: space-crews,    status: agreed, quote: false,
       includes: [Star Trek, Star Wars, The Martian, Dune],
       why: 'Objections and replies: crews and councils arguing over what to do, and whether an android or a droid is a person (ties to the unit''s chatbot theme).' }
-  - { unit: 4,  id: classic-fantasy, status: agreed, quote: true,
-      includes: [Alice in Wonderland, Through the Looking-Glass, The Wizard of Oz, Peter Pan],
-      why: 'Guarantee and likelihood: characters reason validly from absurd premises, so validity and truth come apart. The books are public domain and may be quoted (the films are not).' }
+  - unit: 4
+    id: classic-fantasy
+    status: in use
+    quote: true
+    includes: [Alice in Wonderland, Through the Looking-Glass, The Wizard of Oz, Peter Pan]
+    why: 'Guarantee and likelihood: characters reason validly from absurd premises, so validity and truth come apart. The books are public domain and may be quoted (the films are not).'
+    # Facts the 4A passages rely on (lecture 4A, Try-its and Check yourself). All from the books, described from
+    # memory of the Gutenberg texts unless a pool entry is named; check the chapter before quoting any of them.
+    established:
+      - 'Wonderland ch. 1-2: Alice finds a bottle labeled DRINK ME and a cake labeled EAT ME, which make her shrink and grow.'
+      - 'Wonderland ch. 5: after eating, Alice''s neck stretches above the trees; a Pigeon takes her for a serpent because she eats eggs (pool u04-alice-pigeon-serpent, checked: page).'
+      - 'Wonderland ch. 8: the Queen of Hearts plays croquet and orders heads cut off for small offenses; the Duchess is among the players.'
+      - 'Wonderland ch. 11-12: the Knave of Hearts is tried for stealing the tarts; the King argues that a letter not in the Knave''s hand shows he disguised his writing (paraphrased, not quoted, in 4A).'
+      - 'Looking-Glass ch. 2: flowers in the garden (a tiger-lily, a rose, daisies) can talk; the country is laid out like a chessboard and Alice plays as a pawn who will be a queen at the eighth square (she becomes one in ch. 9).'
+      - 'Oz ch. 2: the Munchkins are small, friendly people of the blue eastern country; Dorothy''s house falls on the Wicked Witch of the East.'
+      - 'Oz ch. 5: the Tin Woodman rusts in rain and carries an oilcan.'
+      - 'Oz ch. 6: the Cowardly Lion says he learned that if he roared loudly, other animals ran away.'
+      - 'Oz ch. 10-11: everyone in the Emerald City wears green spectacles, locked on by the Guardian of the Gates; visitors wear them too.'
+      - 'Oz ch. 12: Dorothy throws a bucket of water over the Wicked Witch of the West, who melts; the two witches are called sisters in the book.'
+      - 'Oz ch. 15: the great Oz is an ordinary man from Omaha hiding behind a screen (a humbug).'
+      - 'Peter Pan ch. 1: Nana, a dog, is the Darling children''s nurse.'
+      - 'Peter Pan ch. 3: the Darling children (Wendy, John, Michael) can fly only after Peter blows fairy dust on them; they fly to Neverland.'
+      - 'Peter Pan ch. 5: the Lost Boys wear the skins of bears they have killed; the island has wild beasts; a crocodile that swallowed a clock follows Hook, ticking.'
+      - 'Peter Pan: Smee and Starkey are among Hook''s pirates; Wendy acts as mother to the Lost Boys and keeps house.'
   - { unit: 5,  id: worlds-with-rules, status: agreed, quote: false,
       includes: ['Avatar: The Last Airbender', 'Percy Jackson', 'Encanto', 'Frozen'],
       why: 'If, only if, either-or: magic with clear rules (who can do what, and on what condition) gives clean necessary and sufficient conditions.' }

@@ -13,7 +13,7 @@ topics:
   # --- stories and sources
   - { id: socrates,        unit: 1, home: 01a, match: [Socrates, hemlock] }
   - { id: semmelweis,      unit: 1, home: 01b, also: [10], match: [Semmelweis, childbed] }
-  - { id: sherlock-holmes, unit: 2, home: 02a, also: [1], match: [Holmes, Sherlock, Watson, Silver Blaze, Straker] }
+  - { id: sherlock-holmes, unit: 2, home: 02a, also: [1, '04a'], match: [Holmes, Sherlock, Watson, Silver Blaze, Straker] }
   - { id: feynman-challenger, unit: 2, home: 02b, match: [Feynman, Challenger, O-ring] }
   - { id: problem-of-evil, unit: 2, home: 02b, also: [3, 8], match: [problem of evil, 'all-powerful', theodicy] }
   - { id: design-argument, unit: 8, also: [02b], match: [Paley, watchmaker, argument from design] }
@@ -108,6 +108,42 @@ topics:
   - { id: almond-flour-cake, unit: 3, home: 03b, match: [almond flour, chocolate cake] }
   - { id: house-painting-job, unit: 3, home: 03b, match: [painting job, Johnsons] }
   - { id: space-heater-bill, unit: 3, home: 03b, match: [space heater, power bill] }
+  # lecture 4A: deductive and inductive
+  - { id: russell-chicken, unit: 4, home: 04a, also: ['04b'], match: ["Russell's chicken", 'the chicken', Bertrand Russell] }
+  - { id: black-swans,     unit: 4, home: 04a, also: ['04b', u04], match: [black swan, Juvenal, Swan River, Vlamingh, Noongar] }
+  - { id: ida-b-wells,     unit: 4, home: 04a, also: ['04b', u04], match: ['Ida B\. Wells', lynch, Chicago Tribune, Will Lewis, Southern Horrors, Red Record] }
+  - { id: carroll-logic-puzzles, unit: 4, match: [Game of Logic, Symbolic Logic, senna] }
+  - { id: alice-pigeon-serpent, unit: 4, home: 04a, match: [serpent] }
+  - { id: irving-fisher-1929, unit: 4, home: 04a, match: [Irving Fisher, permanently high plateau] }
+  - { id: crypto-recovers, unit: 4, home: 04a, match: [crypto] }
+  # everyday examples in 4A
+  - { id: island-ferry,    unit: 4, home: 04a, match: ['\bferr(y|ies)\b', Pier 2, westerly gale] }
+  - { id: nba-height,      unit: 4, home: 04a, match: ['\bNBA\b'] }
+  - { id: bike-helmet,     unit: 4, home: 04a, match: [helmet] }
+  - { id: trade-school-electrician, unit: 4, home: 04a, match: [trade school, breaker panel] }
+  - { id: night-shift-overtime, unit: 4, home: 04a, match: [night shift, overtime rate] }
+  - { id: home-games-lucky-socks, unit: 4, home: 04a, match: [lucky socks, eight home games] }
+  - { id: zinc-lozenges,   unit: 4, home: 04a, match: [lozenge] }
+  - { id: bike-repair-shop, unit: 4, home: 04a, match: ['bike in a day'] }
+  - { id: doctor-rash,     unit: 4, home: 04a, match: ['\brash\b'] }
+  # practice items in 4A, all set in the classic-fantasy world
+  - { id: talking-flowers-garden, unit: 4, home: 04a, match: [flower in this garden] }
+  - { id: tin-woodman-oilcan, unit: 4, home: 04a, match: [oilcan] }
+  - { id: nana-crocodile,  unit: 4, home: 04a, match: ['\bNana\b'] }
+  - { id: emerald-spectacles, unit: 4, home: 04a, match: [green spectacles] }
+  - { id: fairy-dust-flying, unit: 4, home: 04a, match: [fairy dust] }
+  - { id: munchkin-kindness, unit: 4, home: 04a, match: [kind to strangers] }
+  - { id: lost-boys-bearskins, unit: 4, home: 04a, match: [bearskin] }
+  - { id: alice-size-change, unit: 4, home: 04a, match: [changed my size, changes your size] }
+  - { id: crocodile-clock, unit: 4, home: 04a, match: [swallowed a clock] }
+  - { id: witch-melted,    unit: 4, home: 04a, match: [melted the Wicked Witch, water would have melted] }
+  - { id: lion-roar,       unit: 4, home: 04a, match: [roared] }
+  - { id: lost-boys-supper, unit: 4, home: 04a, match: [supper at six] }
+  - { id: pawn-eighth-square, unit: 4, home: 04a, match: [eighth square] }
+  - { id: queens-croquet,  unit: 4, home: 04a, match: [croquet] }
+  - { id: hook-cutlasses,  unit: 4, home: 04a, match: [cutlass] }
+  - { id: oz-greatest-wizard, unit: 4, home: 04a, match: [greatest wizard] }
+  - { id: knave-handwriting, unit: 4, home: 04a, match: ["Knave's handwriting", disguised it] }
   # activity 3 (u03): maps and warm-up exchanges, all set in the space-crews world
   - { id: ghost-fuel-pump,    unit: 3, home: u03, match: [fuel pump, Hondo] }
   - { id: nevarro-smuggler,   unit: 3, home: u03, match: [card table, Nevarro] }

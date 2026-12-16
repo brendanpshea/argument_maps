@@ -1,0 +1,1026 @@
+# 4A · Deductive and Inductive
+
+<!-- outcome: none -->
+
+Unit 4: Guarantee and Likelihood
+
+Note: 75 minutes. Opening: Russell's chicken, why this matters, the roadmap 6 · Part 1, the test 10 · Part 2, guarantee: arguments about groups, valid, invalid, sound 14 · Part 3, likelihood: "most", strong and weak, new information 10 · Part 4, arguments that are almost always inductive 16 · Part 5, which standard? 10 · Part 6, a real case: Ida B. Wells 6 · Close 3. The deck doubles as the textbook chapter, so it is longer than you will show: slides marked "Reference" in their notes can be left for the reading. Each part starts with "Part N" in its slide heading, and the outcomes slide shows the roadmap. Students arrive from unit 3 able to map an argument, supply an unstated premise (2B) and say where an objection lands (3A). This lecture makes 1A's first question exact. Its one big idea is a single test: imagine the premises true; could the conclusion still be false? Three answers give three verdicts: no, never (a guarantee: valid); yes, but it would be surprising (likely: strong); yes, easily (weak). Vocabulary taught: valid and invalid, strong and weak, sound, deductive and inductive (the standard an argument aims at), general premise. Not taught: cogent, figures, moods, rules, symbols; "counterexample" is named once, in passing, and lecture 4B teaches it. Students READ groups-and-dots pictures here; building a picture that breaks an argument is 4B and the activity. Hume and "where does 'all' come from?" are 4B: one forward sentence only. **Part 6 is about lynching** (the killing of Black Americans by white mobs, 1880s–1890s). The slides keep to Ida B. Wells's figures and her reasoning, with no graphic detail; read the Part 6 notes before class, and give students a sentence of warning when you reach it. Voices: Bertrand Russell, Juvenal, Lewis Carroll, Arthur Conan Doyle (Holmes), Irving Fisher, Ida B. Wells; in the practice sets, characters from *Alice in Wonderland*, *Through the Looking-Glass*, *The Wonderful Wizard of Oz* and *Peter Pan* (all public domain as books; the films are not, and nothing is drawn from them). Names in the made-up everyday examples come from the lecture's sources: Edith and Lorina (Alice Liddell's sisters), Maud (L. Frank Baum's wife), Dora (Russell's second wife), Willem (de Vlamingh, who named the Swan River), Arthur (Conan Doyle), Charles (Carroll's real first name) and Frank (L. Frank Baum): four women and four men. "Irving" is kept for Fisher, and the practice-world characters (Alice, Dorothy, Wendy) appear only in the practice sets and the two Carroll worked examples.
+
+---
+
+## Russell's chicken
+
+<!-- outcome: none -->
+
+IMAGE: A cartoon chicken pecking happily at grain in a wooden feed trough | u04 sheet 1, cell 1
+
+> The man who has fed the chicken every day throughout its life at last wrings its neck instead, showing that more refined views as to the uniformity of nature would have been useful to the chicken.
+
+<p class="credit">Bertrand Russell [@russell-1912, ch. 6]</p>
+
+Q: Every day of its life, the chicken was fed, and it expected to be fed the next day. Was its reasoning bad? Write down your answer and one reason.
+
+Reading:
+In 1912 the British philosopher Bertrand Russell wrote a short book called *The Problems of Philosophy*, and in its chapter on how we learn from experience he told the story of a chicken. Every morning the farmer comes with food. The chicken comes to expect him, and it is right, day after day. Then one morning the farmer comes and kills it.
+
+Russell's dry last line says that the chicken would have done well to have "more refined views as to the uniformity of nature": a better idea of how far the future is like the past. He was making fun of the chicken, but gently, because we all reason the way it did. You expect the bus to come, the store to be open and the floor to hold you, because they always have.
+
+So: was the chicken's reasoning bad? It was wrong in the end. But was it bad reasoning, or good reasoning that happened to fail? Write your answer down and keep it. By Part 3 of this lecture you will have the words to answer it exactly.
+
+Note: Two minutes of writing, then a few answers; do not resolve it here. It is answered on "New information: the chicken again" (Part 3), and the chicken returns as the example of prediction in Part 4. Good first answers split: "bad, it died" and "fine, it had every reason". Both contain half the answer. Quotation checked against Project Gutenberg ebook 5827, ch. 6 "On Induction" (pool u04-russell-chicken, checked: page). Russell (1872–1970): Wikipedia-level fact.
+
+---
+
+## Why this matters
+
+<!-- outcome: none -->
+
+| What you hear | Grant the reasons. Could the conclusion still be false? |
+|---|---|
+| "Everyone on the night shift gets the overtime rate. You're on the night shift. So you'll get it." | **No.** If the reasons are true, so is the conclusion. |
+| "The team has won its last eight home games, so it'll win on Saturday." | **Yes,** but it would be a surprise. |
+| "The new coach wears lucky socks, so we'll win on Saturday." | **Yes,** easily. |
+
+Three kinds of step: each needs a different kind of checking.
+
+Reading:
+Every day you hear reasons offered for conclusions: at work, in sport, in the news, in your group chats. Some of those reasons settle the matter. Some make the conclusion likely. Some barely touch it. This lecture gives you one question that tells them apart, and the words to say which is which.
+
+Look at the three rows. In the first, if the reasons are true, the conclusion cannot be false: the only way to escape it is to doubt a reason (perhaps you are not really on the night shift). In the second, the reasons could all be true and the team still lose, but that would be a surprise. In the third, the reasons could be true and the conclusion false without anyone being surprised at all.
+
+Knowing which kind you face tells you what to do. With the first, check the reasons and you are done. With the second, take the conclusion seriously but stay ready for a surprise, and ask what else you know. With the third, look for better reasons. And when someone says "this proves it", you will be able to tell whether it does. The next slide sets out the plan.
+
+Note: One minute. Ask which row the students would bet money on, and why not the first. The first row's rule is invented for the course.
+
+---
+
+## What you will be able to do
+
+<!-- outcomes -->
+<!-- outcome: none -->
+
+1. **Apply** the test: imagine the premises true; could the conclusion still be false? Give the step one of three verdicts: valid, strong or weak.
+2. **Read** a picture of groups and dots to judge an argument about groups.
+3. **Name** the family of an inductive argument, and say how its conclusion goes beyond its premises.
+4. **Decide** which standard an argument aims at, guarantee or likelihood, and judge it fairly by that standard.
+
+```flow dir=right
+p1: 1. The test
+p2: 2. Guarantee
+p3: 3. Likelihood
+p4: 4. The families
+p5: 5. Which standard?
+p6: 6. A real case
+p1 -> p2 -> p3 -> p4 -> p5 -> p6
+```
+
+Reading:
+These four outcomes are what the lecture is for, and it comes in six parts. Part 1 gives you the test and its three verdicts. Part 2 is about guarantees: you will meet a picture made of circles and dots that shows at a glance whether an argument about groups is airtight, and learn the words *valid*, *invalid* and *sound*. Part 3 changes "all" to "most" and shows what likelihood looks like in the same picture, with the words *strong* and *weak*. Part 4 introduces six families of argument that almost never give a guarantee, however certain they sound: they are the map for the rest of the course. Part 5 asks what an argument is *trying* to do, and how far its wording tells you. Part 6 is a real case: a journalist who answered a claim everyone "knew" by counting. As always, you see each idea first, then worked examples, and only then a question to try alone. The "Check yourself" slide at the end has one question for each outcome. First, the test.
+
+Note: Thirty seconds. Point at the roadmap; each part's first slide says "Part N" in its heading.
+
+---
+
+## Part 1 · The test
+
+<!-- outcome: 1 teach -->
+
+> **Imagine the premises true. Could the conclusion still be false?**
+
+| Answer | The premises… | The step is… |
+|---|---|---|
+| No, never | **guarantee** the conclusion | **valid** |
+| Yes, but it would be surprising | make it **likely** | **strong** |
+| Yes, easily | give it little support | **weak** |
+
+Reading:
+This is Part 1. In lecture 1A you learned to judge an argument with two questions, in order. First: if the premises were true, would they support the conclusion? Second: are the premises true? This lecture is about the first question, and it turns it into a test you can run on any argument.
+
+**Imagine the premises true. Could the conclusion still be false?** Notice what the test does *not* ask. It does not ask whether the premises are true; you grant them, for the moment, whatever you really think. It does not ask whether the conclusion is true either. It asks only about the connection: given the premises, is there any room left for the conclusion to fail?
+
+There are three answers. *No, never*: the premises **guarantee** the conclusion, and the step is called **valid**. *Yes, but it would be surprising*: the premises make the conclusion **likely**, and the step is called **strong**. *Yes, easily*: the premises give the conclusion little support, and the step is **weak**.
+
+A useful way to run the test is to look for a story: a way the world could be in which every premise is true and the conclusion is false. If no such story can be told, the argument is valid. If one can be told but it is far-fetched, the argument is strong. If one comes to mind at once, it is weak. The next slide runs the test on three arguments about one ferry.
+
+Note: Board: "IMAGINE THE PREMISES TRUE. COULD THE CONCLUSION BE FALSE?" and the three verdicts; leave them up all lecture. The story is the informal version of a counterexample; do not name it yet (4B teaches it). "Strong" and "weak" come in degrees; "valid" does not. Say so if asked, and come back to it in Part 3.
+
+---
+
+## Worked example: three ferry arguments
+
+<!-- outcome: 1 model -->
+
+IMAGE: A small island car ferry pitching in rough gray waves under a stormy sky | u04 sheet 1, cell 7
+
+| Speaker | The argument |
+|---|---|
+| **Edith** | "Every ferry on the winter timetable leaves from Pier 2. The 7:10 is on the winter timetable. So the 7:10 leaves from Pier 2." |
+| **Willem** | "A gale from the west is forecast for Friday, and on most westerly-gale mornings the ferry stays in port. So it will probably stay in port on Friday." |
+| **Arthur** | "The ferry company raised its fares this month. So Friday's ferry will stay in port." |
+
+<p class="fragment">Edith: <strong>no, never</strong>. Willem: <strong>yes, but it would be surprising</strong>. Arthur: <strong>yes, easily</strong>.</p>
+
+Reading:
+Edith, Willem and Arthur live on an island off the coast of Maine, where a small ferry is the only way to the mainland. All three arguments are about the same ferry, so the subject does not decide anything. The step does. Run the test on each before you click.
+
+Edith's: imagine that every ferry on the winter timetable leaves from Pier 2, and that the 7:10 is on the winter timetable. Could the 7:10 leave from somewhere else? Try to tell the story. If it left from Pier 5, then not every winter ferry would leave from Pier 2, and the first premise would be false. If it were not on the winter timetable, the second would be false. There is no story with both premises true and the conclusion false. Her premises **guarantee** the conclusion: the step is **valid**.
+
+Willem's: imagine the forecast is right and most westerly-gale mornings keep the ferry in port. Could it sail on Friday anyway? Yes: Friday could be one of the few gale mornings when it sails. That story is possible, but it would be a surprise. His premises make the conclusion **likely**: the step is **strong**. Notice that he says "probably". He is not claiming more than his premises give.
+
+Arthur's: imagine the fares really did go up. Could the ferry still sail on Friday? Of course; a fare rise says almost nothing about the weather or the boat. The step is **weak**. The next slide slows the test down, one step at a time.
+
+Note: One click (the verdicts). All three are written for the course; Willem's is adapted from pool u04-cw-ferry-wind (course-written). Ask students to vote on each before the click. Edith's argument returns as the first picture in Part 2 and Willem's as the first "most" picture in Part 3, so let them settle in.
+
+---
+
+## Worked example: looking for a story, step by step
+
+<!-- outcome: 1 model -->
+
+```passage
+**Willem:** [p1: A gale from the west is forecast for Friday], and [p2: on most westerly-gale mornings the ferry stays in port]. {So} [c: it will probably stay in port on Friday].
+```
+
+<p class="fragment" data-fragment-index="2"><strong>1. Grant the premises.</strong> The gale comes; most gale mornings keep the ferry in port.</p>
+<p class="fragment" data-fragment-index="3"><strong>2. Look for a story.</strong> The wind drops at dawn, and the ferry sails.</p>
+<p class="fragment" data-fragment-index="4"><strong>3. Is it possible? Surprising?</strong> Possible, and surprising: <strong>strong</strong>.</p>
+
+Reading:
+Here is the test done slowly, on Willem's argument. Read the passage plainly, then mark it: two premises, a conclusion after "so", and the word "probably" saying how sure the conclusion is.
+
+Step 1: grant the premises. Whatever you think of the forecast, suppose a westerly gale really does blow on Friday, and suppose it is true that on most mornings like that the ferry stays in port. Step 2: look for a story in which those premises are true and the conclusion is false. Here is one: the gale blows all night, the wind drops at dawn, and the 7:10 sails on time. Nothing in the story contradicts either premise. "Most" gale mornings is not "every" gale morning, and Friday could be one of the rest. Step 3: ask two things about the story. Is it possible? Yes, so the argument is not valid: there is room for the conclusion to fail. Is it surprising? Yes, given the premises, so the argument is **strong**.
+
+Now try the same steps on Edith's argument. Step 1: every ferry on the winter timetable leaves from Pier 2, and the 7:10 is on it. Step 2: any story in which the 7:10 leaves from another pier makes one of those premises false. Step 3: there is no story to judge. That is what a guarantee is. Now try three arguments yourself.
+
+Note: Four clicks: the marks, then the three steps. This is the step-by-step model for the part: say the three questions aloud. The passage is written for the course. Students often say "but the forecast could be wrong": yes, and that is doubting a premise, which the test sets aside for now (1A's second question).
+
+---
+
+## Try it: guarantee, likely or weak?
+
+<!-- outcome: 1 practice -->
+
+<!-- .slide: class="compact" -->
+
+Do: Imagine the premises true. Could the conclusion still be false? Answer: no, never; yes, but it would be surprising; or yes, easily.
+
+Q: *Through the Looking-Glass.* **Alice:** "Every flower in this garden can talk. This daisy grows in this garden. So this daisy can talk."
+
+Q: *The Wizard of Oz.* **The Tin Woodman:** "It has rained every afternoon this week, and the sky is clouding over again. So it will rain this afternoon. I had better keep my oilcan close."
+
+Q: *Peter Pan.* **Michael:** "Nana is a dog, and she is very good at looking after children. The crocodile is an animal too. So it would be good at looking after children."
+
+Reading:
+From this unit on, the practice arguments are set in four old books you may know from films: Lewis Carroll's *Alice's Adventures in Wonderland* (1865) and *Through the Looking-Glass* (1871), L. Frank Baum's *The Wonderful Wizard of Oz* (1900) and J. M. Barrie's *Peter Pan* (the play 1904, the novel 1911). You do not need to have read them. Each item gives what little set-up it needs. In these stories flowers talk and scarecrows walk, which is useful: you cannot judge the arguments by what you already believe, so you have to look at the step. The arguments are written for this course. Answer all three before reading on.
+
+(1) **No, never: a guarantee (valid).** In the looking-glass garden, Alice meets flowers that talk. Grant that every flower in the garden can talk and that the daisy grows there. A story where this daisy cannot talk would make one of those premises false.
+
+(2) **Yes, but it would be surprising: likely (strong).** The Tin Woodman is made of tin, and rain rusts his joints, so he carries an oilcan. A week of afternoon rain and clouds gathering make rain likely, but the clouds could blow over. A dry afternoon would be a surprise, not a contradiction. (Notice that he says "it will rain", with no "probably". Part 5 comes back to that.)
+
+(3) **Yes, easily: weak.** Nana is the Darling family's dog, who looks after the children. That she is good with children says almost nothing about a crocodile, which is also an animal and also hungry.
+
+That is Part 1. Part 2 looks more closely at the first verdict, the guarantee.
+
+Note: Four minutes. All three are written for the course; facts used are recorded in `course/worlds.yaml` (talking flowers, Looking-Glass ch. 2; the Tin Woodman's oilcan, Oz ch. 5; Nana, Peter Pan ch. 1). This is the unit's first Try-it, so the Reading introduces the practice world.
+
+---
+
+## Part 2 · Groups and dots: reading the picture
+
+<!-- outcome: 2 teach -->
+
+```groups
+A: ferries on the winter timetable | ferry on the winter timetable
+B: ferries from Pier 2 | ferry from Pier 2
+x: the 7:10
+dots: A&B 3, B 2 @2, out 2 @3
+x in: A&B @4
+say: All A are B @5 | x is an A @5
+tidy
+```
+
+A circle is a group. A dot is one thing. The diamond is the one thing the argument is about.
+
+Reading:
+This is Part 2: arguments that aim at a guarantee. Many of them are about groups: "every ferry on the winter timetable", "all medicine", "no children". For arguments like these there is a picture that shows at a glance what the premises say. Here is how to read it, before we use it to judge anything.
+
+Each **circle** is a group. The inner circle is the ferries on the winter timetable; the outer circle is the ferries that leave from Pier 2. The rectangle around everything holds all the island's ferries. Each **dot** is one thing: one ferry. Where a dot sits tells you which groups it belongs to. The three dots inside both circles are winter ferries that leave from Pier 2 (click 1). The two dots inside the outer circle only leave from Pier 2 but are not on the winter timetable: summer boats, say (click 2). The two dots outside both circles are in neither group: summer boats from another pier (click 3). The **diamond** is the one thing the argument is about, here the 7:10, with its name beside it (click 4).
+
+Under the picture are statements, each marked ✓ if the picture makes it true and ✗ if not (click 5). "All ferries on the winter timetable are ferries from Pier 2": true, because no dot sits in the inner circle outside the outer one. In fact the picture draws the winter circle *inside* the Pier 2 circle to show exactly that. "The 7:10 is a ferry on the winter timetable": true, because the diamond is inside that circle. These are Edith's two premises. The next slide adds her conclusion and tries to make it false.
+
+Note: Five clicks: the dots in both circles, the dots in the outer circle only, the dots outside, the diamond, the two statements. Go slowly: this is the first picture of its kind. Students will use the same pictures in the unit activity and in unit 5. The ✓ and ✗ are worked out from the dots by the slide software, so a picture can never disagree with its caption.
+
+---
+
+## Worked example: try to make the conclusion false
+
+<!-- outcome: 2 model -->
+
+```groups
+A: ferries on the winter timetable | ferry on the winter timetable
+B: ferries from Pier 2 | ferry from Pier 2
+x: the 7:10
+dots: A&B 3, B 2, out 2
+x in: A
+say: All A are B | x is an A | so: x is a B
+```
+
+To make the conclusion false, the diamond must leave the Pier 2 circle, and then the first premise is false.
+
+Reading:
+Now add Edith's conclusion: so the 7:10 leaves from Pier 2. Is it guaranteed? Use the picture to look for the story from Part 1: a picture in which both premises are true and the conclusion is false.
+
+For the conclusion to be false, the diamond has to be outside the Pier 2 circle. For the second premise to be true, it has to be inside the winter circle. So put it there: inside the winter circle, outside the Pier 2 circle, as this picture does. The circles have had to separate to make room, and now look at the marks. The conclusion is false, as we wanted. But so is the first premise: the 7:10 is a winter ferry that does not leave from Pier 2, so it is no longer true that *all* winter ferries leave from Pier 2.
+
+Try anywhere else and you lose the second premise instead. There is nowhere to put the diamond that keeps both premises true and makes the conclusion false. That is what **valid** means: no picture, and no story, makes the premises true and the conclusion false. Edith's argument has a shape that people use every day: *all* of a group are such-and-such; this one is in the group; so this one is such-and-such. Arguments with that shape are always valid, whatever the groups are. The next argument looks very like it, and is not.
+
+Note: No clicks. The picture is the failed attempt: point at the two ✗ marks and say that a picture that breaks an argument needs ✓ on every premise and ✗ on the conclusion. Students *read* such pictures here; building them is 4B and the activity. If asked, "x counts as one of the things in its region": the 7:10 itself is the winter ferry outside Pier 2.
+
+---
+
+## The Pigeon's argument
+
+<!-- outcome: 2 model -->
+
+IMAGE: A startled pigeon flapping above treetops beside a girl's very long, thin neck, after Tenniel's 1865 illustration | u04 sheet 1, cell 5
+
+> 'I have tasted eggs, certainly,' said Alice, who was a very truthful child; 'but little girls eat eggs quite as much as serpents do, you know.' 'I don't believe it,' said the Pigeon; 'but if they do, why then they're a kind of serpent, that's all I can say.'
+
+<p class="credit">[@carroll-1865, ch. 5]</p>
+
+```standard
+(unstated) All serpents eat eggs.
+Little girls eat eggs.
+So, little girls are a kind of serpent.
+```
+
+Reading:
+In Lewis Carroll's *Alice's Adventures in Wonderland*, Alice nibbles something that makes her neck stretch up above the trees. A pigeon guarding her nest sees a long, twisting neck among the branches and screams "Serpent!" Alice protests that she is a little girl. The Pigeon asks whether she eats eggs, and Alice, being honest, says she does.
+
+The Pigeon's reasoning, set out in standard form, has a premise she never says: serpents eat eggs. That is the reason she fears them, since she is guarding eggs. Her stated premise is Alice's own admission: little girls eat eggs. Her conclusion: little girls are a kind of serpent.
+
+Compare it with Edith's argument. Both have a premise about *all* of a group (winter ferries; serpents) and a premise about one thing (the 7:10; little girls). But they are not the same shape. Edith's second premise put the 7:10 in the *first* group: it is a winter ferry. The Pigeon's puts little girls in the *second* group: they are egg-eaters. Does that matter? The conclusion here is plainly false, which is a strong hint. But a false conclusion alone does not show that the step is bad: a valid argument with a false premise can have a false conclusion too. To judge the step, use the picture. The next slide draws it.
+
+Note: Quotation checked against Project Gutenberg ebook 11, ch. 5 "Advice from a Caterpillar" (pool u04-alice-pigeon-serpent, checked: page); curly quotes straightened, Carroll's italics on "have" dropped. The plain retelling avoids the word for what Alice ate (the topic register reserves it for 2B): she "nibbles something". The unstated premise is ours, marked unstated.
+
+---
+
+## Worked example: the Pigeon in a picture
+
+<!-- outcome: 2 model -->
+
+```groups
+A: serpents | serpent
+B: creatures that eat eggs | creature that eats eggs
+x: Alice
+dots: A&B 3, B 4, out 2
+x in: B
+say: All A are B | x is a B | so: x is an A @2
+tidy
+```
+
+Both premises true, the conclusion false: the Pigeon's step is **invalid**.
+
+Reading:
+Here is the Pigeon's argument as a picture, with Alice standing in for "little girls". The inner circle is serpents, drawn inside the circle of creatures that eat eggs: all serpents eat eggs, as the Pigeon's unstated premise says. The other dots in the big circle are egg-eaters that are not serpents (foxes, crows, people). Alice is among them.
+
+Read the marks. "All serpents are creatures that eat eggs": true. "Alice is a creature that eats eggs": true. "So, Alice is a serpent": false. This picture makes both premises true and the conclusion false. That is the story the test asks for, drawn, and it shows that the premises do not guarantee the conclusion. The step is **invalid**: the argument aimed at a guarantee and does not give one.
+
+Notice why. "All serpents eat eggs" says that the serpent circle sits inside the egg-eater circle. It says nothing about who else is in the big circle. Being in the big circle does not put you in the small one. Edith's argument moved from the small circle out to the big one, which is safe. The Pigeon's moves from the big circle in to the small one, which is not. Carroll, who taught logic at Oxford, knew exactly what he was doing: in his logic books he calls arguments of this shape a trick that "looks uncommonly LIKE" good reasoning [@carroll-1886, ch. 1]. You will meet it in newspapers and arguments every week ("all thieves wear gloves, and he wears gloves…").
+
+Note: One click: the conclusion, with its ✗. Carroll's "looks uncommonly LIKE a Syllogism" is from *The Game of Logic*, ch. 1 sect. 3 "Fallacies", Project Gutenberg ebook 4763 (pool u04-carroll-englishmen-fallacy, checked: page); his word for such pairs is "Fallacious premisses", which we call invalid. The picture gives Alice for "little girls" so the block can use one diamond.
+
+---
+
+## Valid is not the same as true: Carroll's senna
+
+<!-- outcome: 2 teach -->
+<!-- outcome: 2 model -->
+
+IMAGE: The White Rabbit in a waistcoat checking a pocket watch, after Tenniel's 1865 illustration | u04 sheet 1, cell 8
+
+> All medicine is nasty; Senna is a medicine. … i.e. Senna is nasty.
+
+<p class="credit">Lewis Carroll [@carroll-1886, ch. 2–3]</p>
+
+| Valid? | All premises true? | Sound? |
+|---|---|---|
+| **Yes**: the 7:10's shape | **No**: plenty of medicine tastes fine | **No** |
+
+Reading:
+Lewis Carroll was the pen name of Charles Dodgson (1832–1898), who taught mathematics at Christ Church, Oxford. Besides the Alice books he wrote logic games for children, full of practice arguments like this one, from *The Game of Logic* (1886). Senna was a common Victorian laxative with a famously foul taste. Carroll gives the two premises and asks what follows. His answer: senna is nasty.
+
+Run the test. Imagine that all medicine is nasty and that senna is a medicine. Could senna still not be nasty? No. The argument has the same shape as Edith's about the 7:10, and that shape is valid. But is the first premise true? Not at all: plenty of medicine tastes of nothing, or of cherries. Carroll chose silly premises on purpose, so that his players would attend to what follows and not to whether it is true.
+
+That gives us one more word. An argument is **sound** when it is valid *and* all its premises are true. A sound argument's conclusion has to be true, because true premises plus a guarantee leave no room for anything else. Carroll's argument is valid but not sound. Its conclusion happens to be true anyway (senna really was nasty), which shows that an unsound argument can still have a true conclusion. Being valid, having true premises and having a true conclusion are three different things. "Valid" answers 1A's first question; "sound" answers both. Now read two pictures yourself.
+
+Note: Quotation checked against Project Gutenberg ebook 4763: premises ch. 2 sect. 7 no. 20, Carroll's answer "i.e. Senna is nasty." ch. 3 sect. 7 (pool u04-carroll-senna, checked: page). Carroll's dates and post: Wikipedia-level. If time allows, Carroll's "No children are patient; No impatient person can sit still" (pool u04-carroll-children-sit-still) is another valid argument from false premises. The Monty Python witch scene from the outline is left out: it would have to be described from memory (the pool holds only the "newt" lines, and the scene is in copyright); mention it only if students raise it.
+
+---
+
+## Try it: valid or invalid?
+
+<!-- outcome: 2 practice -->
+
+<!-- .slide: class="compact" -->
+
+```groups
+A: people who live in the Emerald City | person who lives in the Emerald City
+B: people who wear green spectacles | person who wears green spectacles
+x: the Guardian
+dots: A&B 4, B 2
+x in: B
+```
+
+Q: *The Wizard of Oz.* **The Tin Woodman:** "Everyone who lives in the Emerald City wears green spectacles. The Guardian of the Gates wears green spectacles. So he lives in the Emerald City." Is each statement true of the picture? Is the step valid?
+
+Q: *Peter Pan.* **Wendy:** "Every child who flies to Neverland has been sprinkled with fairy dust. John is flying to Neverland. So John has been sprinkled with fairy dust." Valid or invalid? Which picture in this part has the same shape?
+
+Reading:
+In Baum's book, everyone in the Emerald City wears green spectacles, locked on by the Guardian of the Gates, and visitors wear them too. In Barrie's, Peter Pan teaches the Darling children (Wendy and her brothers John and Michael) to fly to Neverland, an island far away, and they cannot fly until he blows fairy dust on them. Decide on both before reading on.
+
+(1) **Invalid.** Read the picture. "Everyone who lives in the Emerald City wears green spectacles": true, since no dot is in the city circle outside the spectacles circle. "The Guardian wears green spectacles": true, since the diamond is in the spectacles circle. "So he lives in the Emerald City": false, since the diamond is outside the city circle. Both premises true, conclusion false: the Pigeon's shape. Wearing the spectacles puts you in the big circle, which does not put you in the small one. The two other dots in the big circle could be visitors such as Dorothy and the Scarecrow.
+
+(2) **Valid.** It has the shape of Edith's 7:10 argument: every child who flies to Neverland is in the group sprinkled with fairy dust, and John is one who flies, so he is in that group too. The picture would put the Neverland circle inside the fairy-dust circle, with John's diamond inside both. There is nowhere for the diamond to go that makes the conclusion false and keeps both premises true.
+
+That ends Part 2. Part 3 changes one word, "all", and everything changes with it.
+
+Note: Four minutes. Both written for the course. Facts recorded in `course/worlds.yaml` (green spectacles, Oz ch. 10–11; fairy dust, Peter Pan ch. 3). The picture has no statements printed under it on purpose: students read it. In the course, building the picture for item 2 is 4B's task; here "which picture has the same shape?" is enough.
+
+---
+
+## Part 3 · From "all" to "most"
+
+<!-- outcome: 1 teach -->
+<!-- outcome: 2 model -->
+
+```groups
+A: westerly-gale mornings | westerly-gale morning
+B: mornings the ferry stays in port | morning the ferry stays in port
+x: Friday
+dots: A&B 16, A 3, B 2, out 4
+x in: A&B @2
+say: Most A are B | x is an A @2 | so: x is a B @2
+```
+
+Of 20 gale mornings, 17 kept the ferry in port. Friday's diamond is among them.
+
+Reading:
+This is Part 3: arguments that aim at likelihood. Here is Willem's argument from Part 1 as a picture. The left circle is westerly-gale mornings; the right circle is mornings when the ferry stays in port. A dot is now one morning from the past few winters, not one ferry.
+
+Count the left circle. It holds 20 mornings: 16 dots, plus Friday's diamond, in the overlap, and 3 dots in the left circle only. So 17 of the 20 gale mornings kept the ferry in port, and 3 did not. That is what "most westerly-gale mornings keep the ferry in port" means in the picture: more than half of the left circle is inside the right one. The 2 dots in the right circle only are mornings the ferry stayed in port for other reasons (fog, a repair); the 4 outside both are calm mornings it sailed.
+
+Now Willem's argument: most gale mornings keep the ferry in port; Friday is a gale morning; so Friday's ferry will probably stay in port. In this picture, all three statements are true: Friday's diamond sits among the 17. But the picture does not *have* to look like this. The next slide moves one diamond.
+
+Note: Two clicks (the diamond and its two statements). The statements under the picture cannot say "probably"; the slide's caption and the reading carry it. The picture counts Friday as one of the 20, which is why the overlap shows 16 dots plus the diamond. Dot counts are illustrative, not a ferry company's records.
+
+---
+
+## Worked example: the surprising picture
+
+<!-- outcome: 1 model -->
+<!-- outcome: 2 model -->
+
+```groups
+A: westerly-gale mornings | westerly-gale morning
+B: mornings the ferry stays in port | morning the ferry stays in port
+x: Friday
+dots: A&B 17, A 2, B 2, out 4
+x in: A
+say: Most A are B | x is an A | so: x is a B
+```
+
+Premises true, conclusion false: not valid. But Friday had to be one of 3 in 20: **strong**.
+
+Reading:
+Here is the same island, the same 20 gale mornings and the same count: 17 of them kept the ferry in port. Only one thing has moved. Friday's diamond now sits in the left circle only: a gale blew and the ferry sailed anyway.
+
+Read the marks. "Most westerly-gale mornings are mornings the ferry stays in port": still true, 17 of 20. "Friday is a westerly-gale morning": true. "So, Friday is a morning the ferry stays in port": false. A picture with both premises true and the conclusion false: so Willem's argument is **not valid**. No argument from "most" can be valid, because "most" always leaves room for the rest.
+
+But look at where the diamond had to go to make the conclusion false: into one of the 3 places out of 20. If you picked a gale morning at random, you would land there only rarely. That is what "yes, but it would be surprising" means, and it is why the step is **strong**. Willem's "probably" says exactly that much and no more.
+
+Two things make a "most" argument stronger or weaker. One is how big "most" is: 17 of 20 makes a strong step; 11 of 20 makes a much weaker one, though it is still "most". The other is what else you know. If Friday's forecast said the gale would ease at dawn, Friday would no longer be a typical gale morning, and the 17 of 20 would tell you less about it. Strength comes in degrees; validity does not. The next slide shows a "most" argument that is weak.
+
+Note: No clicks. Put this slide beside the last one if you can, or flick back and forth: the only change is the diamond (and one dot, moved so the count stays 17 of 20). The point "no argument from 'most' is valid" is safe for these forms; do not go into arguments with "most" in both premises.
+
+---
+
+## Worked example: a weak step
+
+<!-- outcome: 2 model -->
+
+```passage
+**Lorina:** [p1: Charles is six foot five]. [p2: Most NBA players are over six foot four]. {So} [c: he probably plays in the NBA].
+```
+
+```groups
+A: NBA players | NBA player
+B: men over six foot four | man over six foot four
+x: Charles
+dots: A&B 4, A 1, B 16
+x in: B
+say: Most A are B | x is a B | so: x is an A
+```
+
+Reading:
+Lorina has just met Charles, who is very tall. Her argument also uses "most", and also says "probably". Read the passage, then the picture.
+
+The left circle is players in the NBA, the top men's professional basketball league; the right circle is men over six foot four. Most NBA players are in the right circle: 4 of the 5 dots in the left circle. Charles's diamond is in the right circle. So far it sounds like Willem's argument. But look at the shape. Willem's second premise put Friday in the *first* group (gale mornings) and concluded it was probably in the second. Lorina's puts Charles in the *second* group (very tall men) and concludes that he is probably in the first. It is the Pigeon's move, with "most" in place of "all".
+
+And look at the right circle. It is full of dots that are not NBA players: in the real world, there are many thousands of very tall men and only a few hundred NBA players. Picking a tall man, you would almost never pick a player. The premises are true and the conclusion is false in the picture, and nothing about that is surprising. The step is **weak**. "Probably" was the right word for Willem and the wrong one for Lorina: the word does not make a step strong. The next slide answers the question this lecture opened with.
+
+Note: The dot counts are illustrative; the right circle stands for thousands of men. Wikipedia-level facts: an NBA roster season has about 450 to 500 players, and the league's average height is about 6 ft 6 in; say "most", not a figure. Written for the course.
+
+---
+
+## New information: the chicken again
+
+<!-- outcome: 1 teach -->
+
+| | Edith's 7:10 (valid) | The chicken (strong) |
+|---|---|---|
+| **The premises** | Every winter ferry leaves from Pier 2; the 7:10 is a winter ferry | The farmer has fed me every morning of my life |
+| **Add a new fact** | The 7:10 is running ten minutes late | The farmer has been sharpening his ax |
+| **Now the step is…** | still valid | weak |
+
+New information can sink a strong argument. It can never sink a valid one.
+
+Reading:
+Here is the answer to the question this lecture opened with. Was the chicken's reasoning bad?
+
+Set out the chicken's argument: the farmer has fed me every morning of my life, so he will feed me tomorrow. Run the test. Could the premise be true and the conclusion false? Yes: that is exactly what happened. So the argument was never valid. But on the evidence the chicken had, it was strong. Hundreds of mornings, every one the same, and nothing to suggest a change: a hungry morning would have been a surprise. The chicken reasoned well from what it knew. What it did not know was the farmer's plans.
+
+Now watch what new information does. Add a fact to a valid argument (the 7:10 is running ten minutes late today) and it stays valid: if every winter ferry leaves from Pier 2 and the 7:10 is a winter ferry, the 7:10 leaves from Pier 2, late or not. Nothing you add can make room for the conclusion to fail, because there was no room to begin with. But add a fact to the chicken's argument (the farmer has been sharpening his ax, and the family is coming for a holiday dinner) and the step that was strong is now weak. A strong argument is strong *on the evidence it has*.
+
+So the honest verdict is: the chicken's reasoning was strong, not valid, and it failed in the way strong arguments sometimes do. Its mistake, if it made one, was to treat a strong argument as if it were a guarantee. That mistake comes back in Part 5. First, try two.
+
+Note: This resolves the opening question; collect a few of the answers students wrote. The ax and the holiday dinner are ours, not Russell's. If asked: a new premise can make a valid argument's conclusion feel less safe only by giving you a reason to doubt a premise, which is 1A's second question, not the step. Lecture 4B asks what, if anything, makes the chicken's kind of argument reasonable at all (Hume).
+
+---
+
+## Try it: strong or weak?
+
+<!-- outcome: 2 practice -->
+<!-- outcome: 1 practice -->
+
+Do: Imagine the premises true. Is it strong or weak? Picture the groups if it helps.
+
+Q: *The Wizard of Oz.* **Dorothy:** "Most of the people in Munchkin Country are kind to strangers. The woman in the blue house is a Munchkin. So she will probably let us rest here tonight."
+
+Q: *Peter Pan.* **Captain Hook:** "Most of the Lost Boys dress in bearskins. That figure moving in the trees is dressed in bearskins. So it is probably a Lost Boy."
+
+Reading:
+In Baum's book, the Munchkins are the small, friendly people of the blue eastern country where Dorothy's house lands. In Barrie's, the Lost Boys are the boys who live with Peter Pan on Neverland, and Captain Hook is the pirate who hunts them; the island also has its wild animals, bears among them. Decide on both before reading on.
+
+(1) **Strong.** It has Willem's shape: most of a group (Munchkins) are kind to strangers; this woman is in the group; so she probably is. A picture would put the Munchkin circle mostly inside the circle of people who are kind to strangers, and her diamond in the Munchkin circle. She could be one of the unkind few, but that would be a surprise. How strong depends on how big "most" is, and on anything else Dorothy knows about this woman.
+
+(2) **Weak.** It has Lorina's shape: most of a group (Lost Boys) are in a second group (things dressed in bearskins); this figure is in the second group; so it is probably in the first. But the bearskin circle holds more than Lost Boys. Every bear on the island is "dressed in bearskins", for a start. The figure could easily be something else. Hook's "probably" does not make the step strong.
+
+That ends Part 3. You now have all three verdicts. Part 4 turns to arguments that you will meet far more often than arguments about circles, and that almost never give a guarantee.
+
+Note: Four minutes. Both written for the course; facts recorded in `course/worlds.yaml` (Munchkins friendly, dressed in blue, Oz ch. 2; the Lost Boys' bearskins, Peter Pan ch. 5, described from memory: check before quoting). Item 2 is meant to raise a smile; the point is that the converse "most" shape is weak.
+
+---
+
+## Part 4 · Arguments that are almost always inductive
+
+<!-- outcome: 3 teach -->
+
+> The conclusion says **more** than the premises do. So the premises cannot guarantee it.
+
+| Family | The conclusion goes beyond… |
+|---|---|
+| **Generalization** | the cases seen, to the cases not seen |
+| **Prediction** | the past, to the future |
+| **Authority and testimony** | what was said, to what is so |
+| **Analogy** | one case, to a different case |
+| **Cause** | what happened together, to what produced what |
+| **Best explanation** | the facts, to what lies behind them |
+
+Reading:
+This is Part 4. Most of the arguments you meet are not about circles and dots. They are about what will happen, whom to believe, what caused what. And almost all of them share one feature: **the conclusion says more than the premises do.** It reaches past the evidence, to cases nobody has checked, to tomorrow, to what someone's words are about, to what lies behind the facts.
+
+That is why such arguments can never be valid. If the conclusion goes beyond the premises, there is always a story in which everything the premises say is true and the extra part of the conclusion is false. The best they can do is make the conclusion likely: be **strong**. Arguments that aim at likelihood, and are judged strong or weak, are called **inductive**; Part 5 says more about that word.
+
+The table names six families of argument that are almost always inductive. Each goes beyond its premises in its own direction, shown in the right-hand column. Each also leans on an unstated premise of its own, the claim that makes the jump look safe. And each has its own unit later in the course, so this table is also a map of what is coming. The next six slides take the families one at a time. For each, notice three things: how it *sounds* in ordinary speech (usually flat and certain), why it cannot be a guarantee, and the premise it leans on.
+
+Note: Board: the six family names, and leave them up. "Almost always": the exceptions are rare in everyday speech (mathematical induction, a complete count) and are not worth raising unless asked. Each family slide follows the same table so students can compare them.
+
+---
+
+## Generalization: the black swans
+
+<!-- outcome: 3 model -->
+
+IMAGE: A black swan with a red bill gliding on a calm river at dawn | u04 sheet 1, cell 3
+
+| | |
+|---|---|
+| **Sounds like** | "Swans are white. I've seen hundreds." |
+| **The step** | Every swan seen so far is white; so all swans are white. |
+| **Goes beyond** | the cases seen, to the cases not seen |
+| **Leans on** | (unstated) The swans seen are like the rest. |
+| **Later** | Unit 6 |
+
+Reading:
+A **generalization** moves from the cases someone has seen to a claim about all of them, or most of them, including the ones nobody has seen. "Swans are white. I've seen hundreds." It sounds like a plain fact. But the conclusion is about every swan, and the premise is only about the ones this speaker has seen.
+
+For centuries, Europeans treated this one as certain. The Roman poet Juvenal, writing around the year 115, mocked the idea of a perfect wife as "a prodigy as rare upon the earth as a black swan!" [@juvenal-satires, Satire 6, 165], and "black swan" became a byword for something that does not exist. Then, in January 1697, a Dutch expedition under Willem de Vlamingh sailed up a river in Western Australia and named it the Swan River, for the many black swans on it. They were news only to Europeans. The Noongar people of that region had always known the bird.
+
+So the generalization failed: all those white swans were true premises, and the conclusion was false. That cannot happen to a valid argument, and it shows that this argument never was one. It goes beyond the cases seen to the cases not seen. It leans on an unstated premise: the swans seen are like the rest. That premise was false, because nobody in Europe had seen the swans of Australia. Unit 6 is about when a sample is like the rest. Next, the chicken again.
+
+Note: Juvenal quotation checked against Ramsay's Loeb translation (1918) on Wikisource, Satire 6, English at the paragraph numbered 161, Latin "rara avis in terris nigroque simillima cycno" at line 165 (pool u04-juvenal-black-swan, checked: page). Facts about de Vlamingh, the Swan River (January 1697) and the Noongar are Wikipedia-level ("Black swan", "Willem de Vlamingh"; summary level in the pool): do not add detail. Do NOT say 1697 was the first European sighting (Wikipedia notes Dutch reports of black swans in 1636). The Noongar names for the bird (kuljak, kooldjak, gooldjak, maali) are in the pool entry if asked. The "sounds like" line is ours.
+
+---
+
+## Prediction: the chicken
+
+<!-- outcome: 3 model -->
+
+IMAGE: A cartoon head and shoulders of Bertrand Russell, white-haired, in a high collar, with a pipe | u04 sheet 1, cell 2
+
+| | |
+|---|---|
+| **Sounds like** | "He'll feed me tomorrow. He always has." |
+| **The step** | It has happened every time so far; so it will happen next time. |
+| **Goes beyond** | the past, to the future |
+| **Leans on** | (unstated) The future will be like the past. |
+| **Later** | Lecture 4B; unit 6 |
+
+Reading:
+A **prediction** moves from what has happened to what will happen. "He'll feed me tomorrow. He always has." The chicken does not say "probably". Nor do we, when we say the bus will come or the sun will rise. But every prediction's conclusion is about a time that has not happened yet, and every premise is about times that have.
+
+That is why no prediction from a track record can be a guarantee. However many mornings the farmer came, a story in which he does not come tomorrow contradicts nothing that has happened. Russell's point in telling the story was that we are all in the chicken's position. The step leans on an unstated premise: the future will be like the past. That premise is what made the chicken's argument strong, and its failure on one morning is what killed it.
+
+Where does our confidence in that premise come from? The only evidence for "the future will be like the past" seems to be that it always has been, which is itself a prediction from a track record. The Scottish philosopher David Hume saw the puzzle in the 1700s, and lecture 4B takes it up. Next, a family that relies on other people.
+
+Note: The "sounds like" line and the step are ours, not Russell's. One forward sentence on Hume only; do not develop it (4B). Russell's portrait: he died in 1970, so a cartoon head is allowed under the course rules; replace it with an object if you prefer.
+
+---
+
+## Authority and testimony
+
+<!-- outcome: 3 model -->
+
+| | |
+|---|---|
+| **Sounds like** | "It's harmless. The doctor said so." |
+| **The step** | The doctor says the rash is harmless; so it is harmless. |
+| **Goes beyond** | what was said, to what is so |
+| **Leans on** | (unstated) The doctor is reliable about this. |
+| **Later** | Unit 7 |
+
+Reading:
+Much of what you believe you believe because someone told you: a doctor, a teacher, a map, a news report, a friend who was there. An argument from **authority and testimony** moves from what a source says to what is so. "It's harmless. The doctor said so." Said like that, it settles the matter, and often it should: a doctor who has examined you is a very good source about a rash.
+
+But it cannot be a guarantee. Doctors are sometimes wrong, and so are witnesses, encyclopedias and newspapers. There is always a story in which the source said it and it is false. The conclusion is about the rash; the premise is about the doctor's words. The step leans on an unstated premise: this source is reliable about this kind of thing. Notice "about this": a doctor is a good source on rashes and no better than anyone on which team will win on Saturday.
+
+Lecture 3A showed one use of this family: when a premise rests on someone's word, doubting that person can be a fair objection to that premise. Unit 7 asks what makes a source reliable. Next, a family that reasons from likeness.
+
+Note: Written for the course. Unit 7 (whom to trust) treats it in full; the link to 3A's test for ad hominem is worth one sentence if students remember it.
+
+---
+
+## Analogy
+
+<!-- outcome: 3 model -->
+
+| | |
+|---|---|
+| **Sounds like** | "That shop fixed Dora's bike in a day, so it'll fix mine in a day." |
+| **The step** | The two cases are alike; the first turned out this way; so the second will too. |
+| **Goes beyond** | one case, to a different case |
+| **Leans on** | (unstated) The two cases are alike in the ways that matter. |
+| **Later** | Unit 8 |
+
+Reading:
+An argument from **analogy** moves from one case to another case that is like it. "That shop fixed Dora's bike in a day, so it'll fix mine in a day." The speaker does not say "probably", and if the two bikes need the same small repair, the argument is a good one.
+
+But it cannot be a guarantee, because the conclusion is about a different case from the one in the premise. Dora's bike needed a new chain; yours may need a wheel the shop has to order. There is always a story in which the first case went one way and the second goes another, because the two cases are never alike in *every* way. The step leans on an unstated premise: the two cases are alike in the ways that matter for the conclusion. Which ways matter is the whole question. You met the family in lecture 1A, in the argument that what worked for cigarettes would work for social media.
+
+Unit 8 is about how to test an analogy: list the likenesses, look for the differences that matter. Next, a family about what makes things happen.
+
+Note: Written for the course. The 1A example is mentioned, not shown again.
+
+---
+
+## Cause
+
+<!-- outcome: 3 model -->
+
+| | |
+|---|---|
+| **Sounds like** | "I took zinc lozenges and my cold cleared up. They work." |
+| **The step** | B came after A; so A caused B. |
+| **Goes beyond** | what happened together, to what produced what |
+| **Leans on** | (unstated) Nothing else explains the link. |
+| **Later** | Unit 9 |
+
+Reading:
+A **causal** argument moves from things that happened together (one after the other, or side by side) to a claim that one produced the other. "I took zinc lozenges and my cold cleared up. They work." It sounds like a report of what happened. But the premise says only that the cold cleared up after the lozenges; the conclusion says the lozenges made it clear up.
+
+That cannot be a guarantee, because things happen together for many reasons. Colds clear up on their own in a week or so, lozenges or not. There is always a story in which A came first, B came after, and A did nothing. The step leans on an unstated premise: nothing else explains the link. Here, something else plainly might: the cold was going to end anyway.
+
+Unit 9 gives four rival explanations to check before you accept "A causes B", and shows how experiments rule them out. It also returns to the smoking debate from lecture 3B, the most famous causal argument of the last century. Next, the last family, and the most famous detective.
+
+Note: Written for the course; whether zinc shortens colds is a real research question, so keep the point to the shape of the argument, not the answer. Smoking returns in unit 9: one line only here.
+
+---
+
+## Best explanation: Holmes's "deductions"
+
+<!-- outcome: 3 model -->
+
+IMAGE: A brass magnifying glass lying on a sheet of paper beside a muddy footprint | u04 sheet 1, cell 6
+
+| | |
+|---|---|
+| **Sounds like** | "Clearly an army doctor, then. … Clearly in Afghanistan." |
+| **The step** | These are the facts; this would explain them best; so this is true. |
+| **Goes beyond** | the facts, to what lies behind them |
+| **Leans on** | (unstated) No rival explains the facts better. |
+| **Later** | Unit 10 |
+
+<p class="credit">Holmes, in [@doyle-scarlet, ch. 2]</p>
+
+Reading:
+An argument to the **best explanation** moves from some facts to the explanation that would account for them best. You met its most famous user in lecture 1A. When Sherlock Holmes first meets Dr. Watson, he tells him that he has been in Afghanistan, and then explains how he knew: "Here is a gentleman of a medical type, but with the air of a military man. Clearly an army doctor, then. He has just come from the tropics… Where in the tropics could an English army doctor have seen much hardship and got his arm wounded? Clearly in Afghanistan" [@doyle-scarlet, ch. 2].
+
+Holmes calls this "deduction", and in ordinary English the word has come to mean exactly this kind of clever inference. "Clearly" twice. But by this lecture's test it is not a guarantee. Imagine all his facts true: a medical air, a military bearing, a tan, a wounded arm. Could Watson still not have been in Afghanistan? Yes: he could have served somewhere else, or been wounded in an accident. The step leans on an unstated premise: no rival explains the facts better. Holmes's reasoning is very strong, and that is what makes him a great detective. It is not valid, and his "deductions" are inductive arguments. (Many logic books make this point about Holmes.)
+
+Unit 10 is about rival explanations and how to test them. The next slide steps back and looks at all six families together.
+
+Note: Quotation checked against Project Gutenberg ebook 244, ch. 2 (pool u04-holmes-afghanistan, checked: page; the cut drops two sentences about his tan and wrists, which 1A quoted). Holmes is 2A's story and 1A's example: this is a brief callback, registered in `course/topics.yaml`. Cahn's comment that the argument "is obviously invalid" but strongly supports its conclusion is the logic-book point; it is not quoted on the slide.
+
+---
+
+## Written out, they look alike
+
+<!-- outcome: 3 teach -->
+
+| | Premises: the cases | Conclusion: a wider claim |
+|---|---|---|
+| **Generalization** | Every swan seen so far is white. | All swans are white. |
+| **Prediction** | The farmer has fed me every morning so far. | He will feed me tomorrow. |
+| **From a group to one member** (Part 3) | Most westerly-gale mornings keep the ferry in port. Friday is one. | Friday's ferry will probably stay in port. |
+
+Cases in, a wider claim out. Ask *which way* the conclusion goes beyond.
+
+Reading:
+Written out like this, several of the families look alike: some cases go in, and a wider claim comes out. A generalization and a prediction even share their premises' shape, "every one so far". What tells them apart is the direction in which the conclusion goes beyond the premises: to the swans not yet seen, or to tomorrow. And that direction tells you what question to ask. Of a generalization: were the cases seen like the rest? Of a prediction: will the future be like the past?
+
+The third row is Willem's argument from Part 3. It runs the other way: from a group (most gale mornings) to one member of it (Friday). It is sometimes called a **statistical** argument, and it is inductive too: it goes beyond what we know about the group to a claim about one case we have not seen yet.
+
+Two more things hold for every family. First, people state them flatly, with no "probably", or even add certainty words for effect ("this proves…"). The family is a better guide than the wording, and the principle of charity says to read them as aiming at likelihood: judge them strong or weak. Calling them "invalid" is true but misses the point, like complaining that a weather forecast is not a mathematical proof. Second, the unstated premise each one leans on is where objections land, as in 3A. Part 5 shows what happens when that premise is written as an "all". Now try naming the families yourself.
+
+Note: The table keeps to three rows on purpose; the other families have their own skeletons on their slides. "Statistical argument" is named but not drilled. If students ask whether a statistical argument is a "prediction": it can be, if Friday is in the future; the group-to-member direction is the point.
+
+---
+
+## Try it: name the family
+
+<!-- outcome: 3 practice -->
+
+<!-- .slide: class="compact" -->
+
+Do: Name the family. Then say what the conclusion claims that the premises do not.
+
+Q: *Alice in Wonderland.* **Alice:** "Every bottle and every cake I've tried in Wonderland has changed my size. So everything you can eat or drink here changes your size."
+
+Q: *Peter Pan.* **Michael:** "Peter says the crocodile that follows Captain Hook once swallowed a clock. Peter knows everything about Neverland. So it swallowed a clock."
+
+Q: *The Wizard of Oz.* **The Scarecrow:** "A bucket of water melted the Wicked Witch of the West. The Wicked Witch of the East was her sister, and just as wicked. So water would have melted her too."
+
+Reading:
+In *Alice in Wonderland*, Alice keeps finding things labeled "Drink me" or "Eat me" that make her grow or shrink. In *Peter Pan*, a crocodile follows Hook everywhere, ticking. In *The Wizard of Oz*, Dorothy's house lands on the Wicked Witch of the East, and later Dorothy throws a bucket of water over her sister, the Wicked Witch of the West, who melts away. The arguments are written for the course. Decide on all three before reading on.
+
+(1) **Generalization.** It goes beyond the things Alice has tried, to everything in Wonderland she has not tried. It leans on the premise that the things she has tried are like the rest.
+
+(2) **Authority and testimony.** It goes beyond what Peter said, to what is so. It leans on the premise that Peter is reliable about this. (Peter is a boy who forgets things and tells tales, so that premise deserves a hard look.)
+
+(3) **Analogy.** It goes beyond one case (the Witch of the West) to a different case (her sister). It leans on the premise that the two are alike in the way that matters, which wickedness and being sisters may not be. Water melted one witch; nobody tried it on the other.
+
+That ends Part 4. Part 5 asks what an argument is *trying* to do, and how much its words tell you.
+
+Note: Five minutes. All three written for the course; facts recorded in `course/worlds.yaml` (Alice's size changes, chs. 1–2; the crocodile and the clock, Peter Pan; the witches, Oz chs. 2 and 12). Some students will call (2) a prediction or (3) a cause: ask which way the conclusion goes beyond the premises.
+
+---
+
+## Part 5 · Deductive and inductive: the standard
+
+<!-- outcome: 4 teach -->
+
+| An argument that aims at… | is called… | and is judged… |
+|---|---|---|
+| a **guarantee** | **deductive** | **valid** or **invalid** |
+| **likelihood** | **inductive** | **strong** or **weak** |
+
+Judge an argument by the standard it aims at.
+
+Reading:
+This is Part 5. So far we have judged steps. Now a question about the arguer: what is the argument *trying* to do?
+
+Some arguments aim at a guarantee. The person means that if you accept the premises you *must* accept the conclusion. These are called **deductive** arguments, and they are judged by whether they succeed: a deductive argument is **valid** if its premises really do guarantee its conclusion, and **invalid** if they do not. Edith's 7:10 and Carroll's senna are deductive and valid; the Pigeon's argument is deductive and invalid.
+
+Other arguments aim only at likelihood. The person means that the premises make the conclusion likely. These are called **inductive** arguments, and they are judged **strong** or **weak**. Willem's ferry and the six families in Part 4 are inductive.
+
+The point of the distinction is fairness. It would be pointless to call Willem's argument "invalid": he never claimed a guarantee, and his argument does what it set out to do. It would be just as wrong to praise the Pigeon's argument as "fairly strong": she claimed that it followed, and it does not. Each argument is judged by its own standard. That raises a practical question: how do you tell which standard an argument aims at? The next slide gives the first clue.
+
+Note: "Deductive" and "inductive" here name what an argument aims at, not a verdict; some textbooks use them differently, and some students will have met "induction means from particular to general". Say that this course uses the words for the standard aimed at, because the families in Part 4 do not all go from particular to general (the statistical argument goes from general to particular). "Cogent" is not taught.
+
+---
+
+## Indicator words: a one-way guide
+
+<!-- outcome: 4 teach -->
+
+| Inductive words | Certainty words |
+|---|---|
+| probably, likely, most, usually, tends to | must, certainly, always, proves, it follows that |
+| **Reliable.** Someone who hedges is aiming at likelihood. | **Not reliable.** People add them for emphasis to arguments that aim at likelihood. |
+
+A hedge settles it. A certainty word does not: apply the test, and ask which family it is.
+
+Reading:
+In lecture 1A you learned indicator words that mark a premise or a conclusion. Some words also hint at the standard an argument aims at. But they are a one-way guide, and it matters which way.
+
+Inductive words are **reliable**. "Probably", "likely", "most", "usually", "tends to": someone who chooses a word like that is telling you that they are claiming likelihood and no more. Willem's "probably" settles it: his argument is inductive, and you judge it strong or weak. (A hedge cannot make a step strong, as Lorina's "probably" showed. It tells you only what is being claimed.)
+
+Certainty words are **not reliable**. "Must", "certainly", "always", "proves", "it follows that": people use these all the time on arguments that cannot be guarantees, for emphasis or to persuade. "This proves the new coach is a genius." "He must have left already." Holmes says "clearly". The chicken, had it spoken, would have said "he will certainly feed me". So when you hear a certainty word, do not take it at its word. Apply the test, and ask which family the argument belongs to. If it is a generalization, a prediction or one of the others, it is inductive whatever it says. Charity, from 1A and 2B, says to read it as aiming at the most it could sensibly claim, which is likelihood, and judge it strong or weak.
+
+Sometimes a certainty word is exactly right: "every winter ferry leaves from Pier 2, the 7:10 is one, so it *must* leave from Pier 2". The test tells you when. The next slide shows two mistakes people make about the standard.
+
+Note: This is the course author's standing rule: hedges are reliable indicators of an inductive argument; deductive indicator words are not, because they are so often rhetorical. Board: "HEDGE → INDUCTIVE. CERTAINTY WORD → RUN THE TEST." The coach and "must have left" lines are ours.
+
+---
+
+## Worked example: two mistakes about the standard
+
+<!-- outcome: 4 model -->
+
+IMAGE: A paper line graph rising steeply, running flat along the top, then dropping straight down off the page, with no numbers | u04 sheet 1, cell 9
+
+| The mistake | What it sounds like |
+|---|---|
+| **Claiming a guarantee from a track record** | "It has crashed loads of times before and every single time it came back higher. History says it'll recover. Put your savings in now." |
+| **Demanding a guarantee where only likelihood is possible** | "Nobody has proven a helmet would save me. Some people in helmets still get badly hurt. Until it's proven, I'll ride without one." |
+
+Reading:
+Two opposite mistakes come from forgetting which standard an argument can meet.
+
+The first is **claiming a guarantee from a track record**. The first row is a message in a group chat about a cryptocurrency that has just fallen in price. Its premise is a track record: every past crash was followed by a recovery. Its conclusion is a prediction, stated flatly ("it'll recover") and then bet with: "put your savings in". As a prediction, it is inductive, and not even very strong: a few recoveries in a short history, and nothing in the record explains why they would continue. The mistake is to treat it as settled. The most famous case is the Yale economist Irving Fisher, who said in October 1929 that stock prices had reached "what looks like a permanently high plateau" [@fisher-1929]. "Looks like" is a hedge, but "permanently" is a claim about all of the future, and no record of rising prices can reach that far. Within days the market crashed, beginning the worst economic collapse of the century.
+
+The second mistake is the opposite: **demanding a guarantee where only likelihood is possible**. In the second row, Frank tells Maud, who has just asked him to wear his bike helmet, that nobody has *proven* a helmet would save him. That is true, and it will always be true: whether a helmet will save him in a crash that has not happened yet is a prediction, and predictions are never guaranteed. Large studies of crashes find that riders in helmets suffer serious head injuries much less often; that is strong inductive support, and it is the best kind of support a question like this can have. "Science hasn't proven it" is often this mistake. Science gives strong arguments, not guarantees, and asking for a guarantee is asking for something no evidence about the world can give. The next slide shows a way to turn any inductive argument into a valid one, and why that does not help.
+
+Note: The crypto message is course-written (pool u04-cw-crypto-always-recovers, checked: written); nobody is quoted. Fisher's words are checked against Wikiquote, "Irving Fisher", which cites the New York Times of October 16, 1929, headline "Fisher Sees Stocks Permanently High" (pool u04-fisher-plateau, checked: page; the Times article itself was not opened). The crash began October 24, 1929 (Wikiquote; Wikipedia-level). The helmet exchange is written for the course; the claim about crash studies is stated at Wikipedia level and kept general on purpose: no figures. Smoking, which 3B used as a debate closed on likelihood, could be a third example here: one line only (it returns in unit 9).
+
+---
+
+## Worked example: "all" or "most" in the dashed box?
+
+<!-- outcome: 4 model -->
+
+<!-- .slide: class="compact" -->
+
+```passage
+**Dora:** [p: The new electrician trained at the Harbor Trade School]. {So} [c: she knows how to wire a breaker panel].
+```
+
+<div class="map-pair">
+<div>
+
+```argmap
+C*: She knows how to wire a breaker panel
+P: She trained at the Harbor Trade School
+U (unstated): Everyone who trained there knows how to wire a breaker panel
+P + U -> C [deductive, valid]
+```
+
+</div>
+<div>
+
+```argmap
+C*: She knows how to wire a breaker panel
+P: She trained at the Harbor Trade School
+U (unstated): Most people who trained there know how to wire a breaker panel
+P + U -> C [inductive, strong]
+```
+
+</div>
+</div>
+
+Reading:
+Dora runs a small building firm and has just hired an electrician. Her argument has a gap of the kind you learned to fill in lecture 2B: the premise is about a school, the conclusion is about a skill. The missing premise is a **general premise**, a claim about a whole group, and here there are two ways to write it.
+
+Write it with "all" (on the left): everyone who trained at the Harbor Trade School knows how to wire a breaker panel. Now the argument has Edith's shape, and it is **valid**. Write it with "most" (on the right): most people who trained there know how. Now it has Willem's shape, and it is **strong**.
+
+Which is better? The "all" version looks better, since it is valid. But all the doubt has moved into the dashed box. Is it really true that *everyone* who trained there can wire a panel? One student who skipped that course makes it false, and then the valid argument is not sound. The "most" version claims less, and is far more likely to be true. Making an argument valid by writing "all" into the dashed box is always possible, and it never makes the conclusion any safer. It only moves the doubt from the step into a premise.
+
+So choosing between them is a choice about charity, from 2B: supply the premise the speaker would accept that makes the argument strongest *overall*. Usually, for an argument like Dora's, that is "most": a modest premise that is probably true, with a strong step. Dora would not claim that every graduate is perfect. Choose "all" only when the speaker really means all, and the premise can bear it. Lecture 4B returns to this as a way of repairing arguments. Now decide which standard some arguments aim at.
+
+Note: Written for the course. This is the outline's "dashed box: all or most?" thread from 2B and the bridge to 4B's repair block. If students ask which map is "right": both are honest reconstructions; the right-hand one is the charitable choice for most everyday arguments. Point out the badges: the left link is drawn solid with "∴ deductive", the right one dashed with "≈ inductive".
+
+---
+
+## Try it: which standard?
+
+<!-- outcome: 4 practice -->
+
+<!-- .slide: class="compact" -->
+
+Do: Which standard does each argument aim at, guarantee or likelihood? Does its wording settle that? Then judge it by its standard.
+
+Q: *The Wizard of Oz.* **The Cowardly Lion:** "Every time I've roared, the other beasts have run away. So they will definitely run away this time."
+
+Q: *Peter Pan.* **Wendy:** "The Lost Boys usually have their supper at six, and it's past seven. So they've probably eaten by now."
+
+Q: *Through the Looking-Glass.* **Alice:** "Every pawn that reaches the eighth square becomes a queen. I'm a pawn, and I've reached the eighth square. So I must be a queen now."
+
+Reading:
+In *The Wizard of Oz*, the Lion says that he is a coward at heart, but learned long ago that if he roared loudly, other animals ran away. In *Peter Pan*, Wendy becomes a mother to the Lost Boys and keeps their house. In *Through the Looking-Glass*, the country is laid out like a chessboard, and Alice plays as a pawn who will become a queen when she reaches the eighth square. Decide on all three before reading on.
+
+(1) **Likelihood, despite "definitely".** The certainty word does not settle it. Apply the test: could every past roar have worked and this one fail? Yes. It is a prediction from a track record, so it is inductive. Read charitably, it aims at likelihood, and it is fairly strong: many roars, all successful. But "definitely" claims more than it can deliver, the chicken's mistake.
+
+(2) **Likelihood, and the wording settles it.** "Usually" and "probably" are hedges: Wendy is claiming likelihood, and no more. Judged as inductive, it is strong, though the boys may have been out on an adventure.
+
+(3) **A guarantee, and the step delivers one.** "Must" is a certainty word, so it settles nothing alone. Apply the test: if every pawn that reaches the eighth square becomes a queen, and Alice is a pawn on the eighth square, she cannot fail to be a queen. Edith's shape: deductive and valid. Here "must" is exactly right.
+
+That ends Part 5. Part 6 is a real case, in which a careful count overturned a claim that almost everyone repeated.
+
+Note: Four minutes. All three written for the course; facts recorded in `course/worlds.yaml` (the Lion's roar, Oz ch. 6; Wendy as mother, Peter Pan; the chessboard and Alice as a pawn, Looking-Glass ch. 2 and ch. 9).
+
+---
+
+## Part 6 · A real case: Ida B. Wells
+
+<!-- outcome: none -->
+
+IMAGE: A cartoon head and shoulders of Ida B. Wells as a young woman in the 1890s, hair pinned up, high-collared dark dress with a small brooch | u04 sheet 1, cell 4
+
+| | |
+|---|---|
+| **Who** | Ida B. Wells (1862–1931): born into slavery in Mississippi; teacher, then a Memphis newspaper editor |
+| **The claim** | Lynch mobs in the South were punishing Black men for one crime, the rape of white women |
+| **What she did** | She counted, using the records of a leading white-owned newspaper, the *Chicago Tribune* |
+
+Reading:
+This is Part 6. The subject is lynching: the killing of a person by a mob, without any trial. In the 1880s and 1890s, mobs lynched about a hundred Black Americans a year, most of them in the South, and in the early 1890s more. The slides that follow keep to the numbers and the reasoning.
+
+Ida B. Wells was born into slavery in Holly Springs, Mississippi, in 1862. She became a teacher and then the editor of a newspaper in Memphis, Tennessee. In 1892, after she wrote about lynching, she was threatened, her paper was shut down, and she could not safely return to Memphis. She spent the rest of the decade studying lynching, and she became one of the most important investigative journalists in American history and a founder of the NAACP.
+
+The defenders of lynching had an explanation that almost every white newspaper repeated: mobs were punishing one crime, the rape of white women by Black men. It was a general claim about lynching, and most white Americans took it as known. Wells tested it the way this lecture would: she looked at the cases. And she chose her evidence carefully. She did not rely on her own reports, which critics could dismiss. As she put it in a later book, "Out of their own mouths shall the murderers be condemned": she used the yearly lists of lynchings compiled by the *Chicago Tribune*, "admittedly one of the leading journals of America", and reported only incidents "vouched for by the Tribune" [@wells-1895, ch. 1]. The next slide gives her argument in her own words.
+
+Note: **Content: lynching.** Keep the set-up as sober and brief as it is here, name the subject plainly, and give students a moment before going on. Nothing on these slides describes violence; do not add detail. Wells's biography (born July 16, 1862, Holly Springs; Memphis editor; driven out in 1892; a founder of the NAACP; posthumous Pulitzer special citation, 2020) follows Wikipedia, "Ida B. Wells" (lead and infobox), as recorded in the pool: Wikipedia-level. "About a hundred a year, and in the early 1890s more" follows her figures from the Tribune: 728 in the eight years before 1892 (about 90 a year), then 160 Black victims in 1892, 159 in 1893 and 134 in 1894 (pools u04-wells-one-third, u04-wells-red-record-tally). The Tribune quotations are checked against Project Gutenberg ebook 14977, *The Red Record*, ch. 1 "The Case Stated" (pool u04-wells-tribune-source, checked: page; the cut drops one sentence).
+
+---
+
+## Wells's argument
+
+<!-- outcome: 4 practice -->
+
+```passage
+To palliate this record … [c: the South is shielding itself behind the plausible screen of defending the honor of its women]. This, too, in the face of the fact that [p: only one-third of the 728 victims to mobs have been charged with rape], to say nothing of those of that one-third who were innocent of the charge.
+```
+
+<p class="credit">Ida B. Wells, 1892 [@wells-1892, ch. 3]</p>
+
+Q: Grant her figures. Could the defenders' claim, that lynching was the South's punishment for rape, still be true? Is her argument deductive or inductive? Write down your answer.
+
+Reading:
+This passage comes from *Southern Horrors*, the pamphlet Wells published in 1892. Two paragraphs earlier she gives the *Chicago Tribune*'s count: 728 Black people lynched in the previous eight years. "To palliate this record" means "to excuse it". A "plausible screen" is something that looks convincing and hides what is behind it.
+
+Read it plainly first, then mark it. Her conclusion is that the explanation the South gives, defending the honor of its women, is a screen. Her premise is a count: only about a third of the 728 victims had even been *charged* with rape. And she adds that some of those were innocent of the charge.
+
+Now use the lecture. Grant her figure. Could the defenders' claim still be true? Which family is her argument, and does it aim at a guarantee or at likelihood? Write down your answer before the next slide maps it.
+
+Note: Three minutes. Quotation checked against Project Gutenberg ebook 14975, *Southern Horrors*, ch. 3 "The New Cry", paragraph beginning "To palliate this record" (pool u04-wells-one-third, checked: page); the cut drops a parenthesis and a clause about "heinous crimes", and her italics on "one-third" and "charged" are dropped. The 728 is the Tribune's count for the eight years before 1892, given two paragraphs earlier. **Say "about a third":** her yearly tables in *The Red Record* (1895) give between 29% and 36% depending on the year and on whether "attempted rape" and her printed totals are counted (1892: 46 or 57 of 160; 1893: 52 of 159; 1894: 41 of 134), and her twelve-year total is 348 of 1,115 (31%) (pool u04-wells-red-record-tally, u04-wells-1115). The conclusion does not depend on the exact fraction.
+
+---
+
+## Building a map: Wells's count
+
+<!-- outcome: 3 model -->
+<!-- outcome: 4 model -->
+
+```argmap
+C*: Lynching is not, in the main, a punishment for rape
+P: Of the 728 victims the Tribune counted, only about a third were even charged with rape
+U (unstated): The Tribune's count is accurate, and its cases are like lynchings in general
+D: Lynching is the South's punishment for rape        @2
+P + U -> C [inductive, strong]
+C -x D   @2
+```
+
+<p class="fragment" data-fragment-index="3">A count defeats "mostly". One clear case defeats "always".</p>
+
+Reading:
+Here is Wells's argument mapped. Her premise is the count, in her words: of the 728 victims, only about a third were even charged with rape. Her conclusion, stated plainly: lynching is not, in the main, a punishment for rape. The step is a **generalization**: from the cases the Tribune recorded to lynching in general. It leans on an unstated premise, in a dashed box: the Tribune's count is accurate, and its cases are like lynchings in general. That premise is about as safe as such a premise gets: the count came from her opponents' side, and nobody had disputed it.
+
+So the argument is **inductive**, and it is **strong**. Imagine her premises true. Could lynching still be, in the main, a punishment for rape? Only if the Tribune had somehow missed or mislabeled hundreds of cases, all in one direction. That would be very surprising. On the second click her conclusion appears where it belongs: as an objection to the defenders' general claim, which it contradicts.
+
+Notice the two kinds of evidence. Against the claim that lynching is *mostly* a punishment for rape, one case proves nothing; you have to count, as Wells did. But against the claim that *every* lynching punishes rape, one clear case is enough, and Wells gives one: "the case of the boy Will Lewis who was hanged at Tullahoma, Tenn., last year for being drunk and 'sassy' to white folks" [@wells-1892, ch. 3]. If that case is as she reports it, "every lynching punishes rape" cannot be true. That step is a guarantee. A count defeats "mostly"; one case defeats "always". Lecture 4B is about that second kind of evidence: breaking a claim, or an argument, with a single case.
+
+Note: Three clicks: the argument, the defenders' claim with the objection, the caption. The map's boxes are our plain-words restatements of her passage; the premise box keeps her figure and "about a third". The Will Lewis quotation is checked against Project Gutenberg ebook 14975, ch. 3, end of the paragraph beginning "But the sacrifice did not remove the trouble" (pool u04-wells-will-lewis, checked: page; inner double quotes changed to single). It mentions a hanging and nothing more; do not add detail. If asked why the step is not valid: the count is of reported cases over eight years, and the conclusion is about lynching as a practice. This is also the slide's answer to the question on "Wells's argument".
+
+---
+
+## Guarantee or likelihood?
+
+<!-- outcome: 1, 2, 3, 4 teach -->
+
+```flow dir=down
+q1: Imagine the premises true. Could the conclusion still be false?   [question]
+valid: No, never: VALID                                     [key]
+q2: Would that be surprising?                               [question] @2
+strong: Yes: STRONG                                         [key] @2
+weak: No, it could easily be false: WEAK                    [out] @2
+q3: Then ask: are the premises true?                        [fact] @3
+q1 -> valid : no
+q1 -> q2 : yes   @2
+q2 -> strong : yes   @2
+q2 -> weak : no   @2
+valid -> q3   @3
+strong -> q3   @3
+```
+
+Reading:
+Here is the whole lecture as one procedure. Start with the test: imagine the premises true; could the conclusion still be false? If not, the step is valid. If so, ask whether that would be surprising: if it would, the step is strong; if the conclusion could easily be false, it is weak. Only then turn to 1A's second question: are the premises true? A valid argument with true premises is sound; a strong argument with true premises is the best that most arguments about the world can be.
+
+Two more questions sit beside the chart. Which standard does the argument aim at? A hedge ("probably", "most") tells you: likelihood. A certainty word tells you nothing on its own: run the test and ask which family the argument belongs to. And which family is it? Generalization, prediction, authority, analogy, cause, best explanation: each goes beyond its premises in its own way, and each leans on its own unstated premise, which is where to look hardest.
+
+Note: Three clicks. Leave the chart up for the review and the Check yourself. If time allows, run one argument from the lecture through it aloud (Holmes's Afghanistan works well).
+
+---
+
+## What to take away
+
+<!-- outcome: none -->
+
+- **Imagine the premises true.** Could the conclusion still be false?
+- Never: **valid**. Surprising: **strong**. Easily: **weak**. Valid, premises true: **sound**.
+- "All" can guarantee; "most" leaves room for the rest.
+- Six families **go beyond** their premises: inductive, however certain they sound.
+- A hedge settles the standard; a certainty word does not.
+
+Next, 4B: breaking an argument with one case.
+
+Reading:
+If you remember one thing, remember the test: imagine the premises true, and ask whether the conclusion could still be false. It needs no facts, only the argument in front of you, and it answers 1A's first question exactly. Most of the arguments you will meet in your life (about the future, about causes, about whom to believe) cannot pass it with a "no, never", and that is not a defect: likelihood is the right standard for them. The chicken reasoned well and died anyway; the defenders of lynching repeated a "known" fact that a careful count showed to be false. The difference between those two is the difference between a strong argument that failed and a weak claim that was never tested.
+
+Coming next. Wells's last point, that one clear case defeats "always", is where lecture 4B begins. There you will learn to break an argument with a single case: a picture, a parallel argument, or a story in which every premise is true and the conclusion is false. That case has a name, a **counterexample**. And 4B asks the question this lecture has left hanging: if the "all" in a general premise comes from cases we have seen, how can it ever be more than likely? That question goes back to the chicken, and to David Hume.
+
+Note: One minute. The coming-next line stands in for a separate slide.
+
+---
+
+## Review: key terms
+
+<!-- outcome: none -->
+
+<!-- .slide: class="compact" -->
+
+| Term | Meaning |
+|---|---|
+| **Valid** | The premises guarantee the conclusion: if they are true, it cannot be false. |
+| **Invalid** | Aimed at a guarantee, and does not give one. |
+| **Strong** | The premises make the conclusion likely: it could be false, but that would be surprising. |
+| **Weak** | The premises give the conclusion little support. |
+| **Sound** | Valid, with all its premises true. |
+| **Deductive** | Aims at a guarantee; judged valid or invalid. |
+| **Inductive** | Aims at likelihood; judged strong or weak. |
+| **General premise** | A premise about a whole group ("all…", "most…", "no…"). Often the unstated one. |
+| **The families** | Generalization, prediction, authority and testimony, analogy, cause, best explanation. |
+
+Reading:
+This is your glossary for the lecture, alongside the terms from earlier units (premise, conclusion, unstated premise, the principle of charity, objection). If you can explain each term and give an example of your own, you are ready for lecture 4B.
+
+Note: Reference. "Counterexample" is named in the takeaways' reading but taught in 4B, so it is not in this glossary.
+
+---
+
+## Check yourself
+
+<!-- outcome: 1, 2, 3, 4 check -->
+
+<!-- .slide: class="compact" -->
+
+Q: *Alice in Wonderland.* Imagine the premises true: could the conclusion be false? Give the verdict. **The Duchess:** "Everyone who plays croquet with the Queen is in danger of losing their head. You are playing croquet with the Queen. So you are in danger of losing your head."
+
+Q: *Peter Pan.* Valid or invalid? Which picture from this lecture has its shape? **Smee:** "All of Captain Hook's crew carry cutlasses. Starkey carries a cutlass. So Starkey is one of Hook's crew."
+
+Q: *The Wizard of Oz.* Name the family, and say what the conclusion claims that the premises do not. **The Scarecrow:** "Everyone in the Emerald City says Oz is the greatest wizard in the world. So he is."
+
+Q: *Alice in Wonderland.* Which standard does it aim at? Does "proves" settle that? Judge it by its standard. **The King of Hearts:** "The letter isn't in the Knave's handwriting. That proves he disguised it. He is certainly guilty."
+
+Reading:
+Answers. All four are written for the course. In *Alice in Wonderland* the Queen of Hearts orders heads cut off at the slightest offense, and at the end the Knave of Hearts is tried for stealing her tarts. In *Peter Pan*, Starkey is one of Hook's pirates. In *The Wizard of Oz*, the great Oz turns out to be an ordinary man from Omaha, hiding behind a screen.
+
+(1) **No, never: valid.** If everyone who plays croquet with the Queen is in danger, and you are playing, you are in danger. Edith's shape: the small circle (croquet players) inside the big one (people in danger), and you inside the small one. The only way out is to doubt a premise.
+
+(2) **Invalid,** though its conclusion happens to be true. It has the Pigeon's shape: carrying a cutlass puts Starkey in the big circle (people with cutlasses), which does not put him in the small one (Hook's crew). A picture with Starkey's diamond among the other cutlass-carriers makes both premises true and the conclusion false.
+
+(3) **Authority and testimony.** It goes beyond what everyone says to what is so, and leans on the premise that the people of the Emerald City are reliable about this. They were not: none of them had seen behind the screen. Being widely repeated is not the same as being reliable, a point unit 7 develops.
+
+(4) **Likelihood, whatever the King says.** "Proves" and "certainly" are certainty words, so they settle nothing. Apply the test: could the letter be in someone else's hand and the Knave be innocent? Easily: the obvious explanation is that someone else wrote it. It is an argument to the best explanation, so it is inductive, and read charitably as aiming at likelihood, it is **weak**: "he disguised it" is one explanation among many, and not the best.
+
+Note: Five minutes at the end of class, or leave for the reading. One question per outcome, in order. Facts recorded in `course/worlds.yaml` (the Queen's croquet and her orders, Wonderland ch. 8; the trial and the letter, chs. 11–12; Starkey, Peter Pan; the Wizard as a humbug from Omaha, Oz ch. 15). Carroll's King really does argue that the letter's strange hand shows the Knave disguised it; the line here is our paraphrase, not a quotation.

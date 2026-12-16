@@ -54,6 +54,7 @@ units:
     summary: The difference between conclusions that must follow and ones that only probably follow.
     lectures:
       - title: "Deductive and inductive"
+        deck: 04a-deductive-and-inductive
       - title: "Validity by counterexample"
 
   - number: 5
