@@ -4,7 +4,7 @@
 
 Unit 3: Objections and Replies
 
-Note: 75 minutes. Opening: the Lisbon question, why this matters, the roadmap and the two targets 7 · Part 1, objecting to a stated premise 11 · Part 2, objecting to the step 20 · Part 3, two famous debates (Lisbon; Turing and Lovelace) 12 · Part 4, counterfeits 14 · Putting it together and review 11. The deck doubles as the textbook chapter, so it is longer than you will show: slides marked "Reference" in their notes can be left for the reading. Each part starts with "Part N" in its slide heading, and the outcomes slide shows the roadmap. Students arrive from 2B able to find an unstated premise, draw it as a dashed box and ask whether it is true; 2B deliberately drew no objections. This lecture introduces the objection arrow, and its one big idea is that an objection has a target: something the speaker said, or the step (the move from the reasons to the conclusion). Part 1 takes stated premises, the easier target, because it points at something the speaker said. Part 2 takes the step. It opens by saying what the step is and what "follows" means, and ties "that doesn't follow" back to 2B: the complaint points at a gap, and the class already knows how to fill a gap with a dashed box. Then it teaches a habit, not a mapping trick: when you hear (or feel) "that doesn't follow", ask what would have to be true for it to follow, write that premise in (charitably, the 2B skill), then ask whether it is true. The supplied premise helps both sides: the arguer sees what to defend or repair, and the objector gets a definite target. It is also why the map draws an objection to the step at the dashed box: the tool lets an objection point only at a claim, never at an arrow. Part 3 tells two famous debates once each, start to finish. Lisbon: the lecture opens on the planned return of 2B's Lisbon argument (registered with `also: [3]`) and its question (which box would a reply have to doubt?) is answered here: three famous replies aim at the premise the class supplied in 2B. Turing: one argument (the critics', built on Lovelace's words) and one objector (Turing), with two objections at two targets, a stated claim and the step. Part 4 is counterfeits: bare denial, straw man and ad hominem, each named and defined. "Ad hominem" names a fallacy only: attacking the speaker when nothing in the argument depends on the speaker's word. When a premise does rest on the speaker's word, doubting the speaker is a fair objection to that premise and is not ad hominem (Rice-Davies; the mechanic, run one premise at a time). Judging still runs in 1A's order (support, then truth): an objection to the step answers the first question, an objection to a premise the second. Replies to objections are 3B: no map here has an objection to an objection on it. Voices: the Book of Job, Augustine, Julian of Norwich, Ada Lovelace, Alan Turing, Mandy Rice-Davies; in the practice sets Elisabeth of Bohemia, Frank Jackson, Leibniz and Marilyn McCord Adams. Names in the made-up everyday examples come from the lecture's sources: Monica (Augustine's mother), Julian (Julian of Norwich), Annabella (Lovelace's mother), Charles (Babbage), Anne and Ralph (Lovelace's daughter and son), Byron (Lovelace's elder son) and Jemima (one of Job's daughters): four women and four men. From this unit on, practice arguments are set in one family of stories, here space crews (Star Trek, Star Wars, The Martian, Dune); they are written for the course, describe the stories without quoting them, and give their own set-up.
+Note: 75 minutes. Opening: the Lisbon question, why this matters, the roadmap and the two targets 7 · Objecting to a stated premise 11 · Objecting to the step 20 · Two famous debates (Lisbon; Turing and Lovelace) 12 · Counterfeits 14 · Putting it together and review 11. The deck doubles as the textbook chapter, so it is longer than you will show: slides marked "Reference" in their notes can be left for the reading. The outcomes slide shows the roadmap. Students arrive from 2B able to find an unstated premise, draw it as a dashed box and ask whether it is true; 2B deliberately drew no objections. This lecture introduces the objection arrow, and its one big idea is that an objection has a target: something the speaker said, or the step (the move from the reasons to the conclusion). The lecture takes stated premises first, the easier target, because it points at something the speaker said. Then it takes the step. It opens by saying what the step is and what "follows" means, and ties "that doesn't follow" back to 2B: the complaint points at a gap, and the class already knows how to fill a gap with a dashed box. Then it teaches a habit, not a mapping trick: when you hear (or feel) "that doesn't follow", ask what would have to be true for it to follow, write that premise in (charitably, the 2B skill), then ask whether it is true. The supplied premise helps both sides: the arguer sees what to defend or repair, and the objector gets a definite target. It is also why the map draws an objection to the step at the dashed box: the tool lets an objection point only at a claim, never at an arrow. Next come two famous debates, each told once, start to finish. Lisbon: the lecture opens on the planned return of 2B's Lisbon argument (registered with `also: [3]`) and its question (which box would a reply have to doubt?) is answered here: three famous replies aim at the premise the class supplied in 2B. Turing: one argument (the critics', built on Lovelace's words) and one objector (Turing), with two objections at two targets, a stated claim and the step. Last come counterfeits: bare denial, straw man and ad hominem, each named and defined. "Ad hominem" names a fallacy only: attacking the speaker when nothing in the argument depends on the speaker's word. When a premise does rest on the speaker's word, doubting the speaker is a fair objection to that premise and is not ad hominem (Rice-Davies; the mechanic, run one premise at a time). Judging still runs in 1A's order (support, then truth): an objection to the step answers the first question, an objection to a premise the second. Replies to objections are 3B: no map here has an objection to an objection on it. Voices: the Book of Job, Augustine, Julian of Norwich, Ada Lovelace, Alan Turing, Mandy Rice-Davies; in the practice sets Elisabeth of Bohemia, Frank Jackson, Leibniz and Marilyn McCord Adams. Names in the made-up everyday examples come from the lecture's sources: Monica (Augustine's mother), Julian (Julian of Norwich), Annabella (Lovelace's mother), Charles (Babbage), Anne and Ralph (Lovelace's daughter and son), Byron (Lovelace's elder son) and Jemima (one of Job's daughters): four women and four men. From this unit on, practice arguments are set in one family of stories, here space crews (Star Trek, Star Wars, The Martian, Dune); they are written for the course, describe the stories without quoting them, and give their own set-up.
 
 ---
 
@@ -26,11 +26,11 @@ Q: Someone in 1755 wants to answer this argument without denying a single death.
 Reading:
 In lecture 2B you met the argument many Europeans drew after the earthquake that destroyed Lisbon on November 1, 1755, a holy day when the churches were full. In plain words (written for the course, not a quotation): thousands of innocent people died in Lisbon, so no good and all-powerful God is watching over the world. You found the claim it needs but never says, and drew it as a dashed box: a good and all-powerful God would not let thousands of innocent people die like this. The map above is the one you built.
 
-Lecture 2B stopped there, at the point where a critic would aim. This lecture draws the critics in. Many people answered the Lisbon argument, and almost none of them did it by denying the deaths. So where did their answers land? Write down your guess and keep it. Part 3 of this lecture answers the question, once Parts 1 and 2 have shown you the two places an objection can land.
+Lecture 2B stopped there, at the point where a critic would aim. This lecture draws the critics in. Many people answered the Lisbon argument, and almost none of them did it by denying the deaths. So where did their answers land? Write down your guess and keep it. Once you have seen the two places an objection can land, the lecture comes back to this question and answers it.
 
 As in 2B, this lecture does not try to settle whether God exists, and it will not declare a winner. People on every side of the question have worked hard on this argument for centuries. The skill here is the same for all of them: seeing exactly what an answer is aimed at.
 
-Note: Two minutes. Pose the question only; do not resolve it here. Collect a few answers and park them: the replies of Job, Augustine and Julian answer it at the start of Part 3. Good answers: "the dashed box". Some students will say "the conclusion": hold that thought for Part 4 (a bare "no, God is watching" has no reason in it). Framing, as in 2B: every position in the room is welcome. The map is 2B's ("Building a map: the Lisbon argument"); facts and sources are checked there (Wikipedia, "1755 Lisbon earthquake"; Kendrick 1957 on archive.org). The plain-words argument is shown as a map, not re-quoted as a passage, because it is 2B's passage.
+Note: Two minutes. Pose the question only; do not resolve it here. Collect a few answers and park them: the replies of Job, Augustine and Julian answer it on "Back to the opening question". Good answers: "the dashed box". Some students will say "the conclusion": hold that thought for the counterfeit objections (a bare "no, God is watching" has no reason in it). Framing, as in 2B: every position in the room is welcome. The map is 2B's ("Building a map: the Lisbon argument"); facts and sources are checked there (Wikipedia, "1755 Lisbon earthquake"; Kendrick 1957 on archive.org). The plain-words argument is shown as a map, not re-quoted as a passage, because it is 2B's passage.
 
 ---
 
@@ -51,9 +51,9 @@ Every day you hear objections and make them: to a plan at work, a price, a refer
 
 The three rows show the three possibilities this lecture is about. The first says one of the speaker's reasons is false. The second accepts the reason (it is cheaper) and denies that it leads where the speaker says (that it is better). The third is about the speaker, not about the argument, so the argument is left standing exactly as it was. Knowing which of these you are facing tells you what would answer it, and knowing which one you are making keeps you from wasting your breath.
 
-The second row deserves a second look. "The step" is the move from the reasons to the conclusion. "That doesn't make it better" says something is missing in that move, but not what. Part 2 of this lecture shows you how to say what. The next slide sets out the plan.
+The second row deserves a second look. "The step" is the move from the reasons to the conclusion. "That doesn't make it better" says something is missing in that move, but not what. Later in this lecture you will learn how to say what. The next slide sets out the plan.
 
-Note: One minute. Ask for one objection the students heard this week and where it landed. Leave the second row on the board: it comes back at the start of Part 2.
+Note: One minute. Ask for one objection the students heard this week and where it landed. Leave the second row on the board: it comes back on "What 'the step' is".
 
 ---
 
@@ -68,17 +68,17 @@ Note: One minute. Ask for one objection the students heard this week and where i
 4. **Tell** a real objection from a counterfeit: a bare denial, a straw man, or an ad hominem.
 
 ```flow dir=right
-p1: Part 1. A stated premise
-p2: Part 2. The step
-p3: Part 3. Two famous debates
-p4: Part 4. Counterfeits
+p1: A stated premise
+p2: The step
+p3: Two famous debates
+p4: Counterfeits
 p1 -> p2 -> p3 -> p4
 ```
 
 Reading:
-These four outcomes are what the lecture is for, and the lecture comes in four parts. Part 1 is objections to a stated premise, something the speaker actually said. Part 2 is objections to the step, the kind that begin "that doesn't follow": you will learn to meet that complaint by supplying the premise the argument needs. Part 3 tells two famous debates from start to finish, so you can see both kinds of objection at work: the Lisbon argument (where the opening question gets its answer) and an argument about whether machines can think. Part 4 is about moves that look like objections but are not. In each part you first see the idea, then worked examples, and only then a question to try alone. At the end, one procedure, "Where does the objection land?", gathers everything together; it is also the name of this unit's activity. The "Check yourself" slide has one question for each outcome. First, the idea the whole lecture rests on.
+These four outcomes are what the lecture is for, and the chart shows the route. First come objections to a stated premise, something the speaker actually said. Then objections to the step, the kind that begin "that doesn't follow": you will learn to meet that complaint by supplying the premise the argument needs. Next, two famous debates told from start to finish, so you can see both kinds of objection at work: the Lisbon argument (where the opening question gets its answer) and an argument about whether machines can think. Last, moves that look like objections but are not. For each idea you first see it explained, then worked examples, and only then a question to try alone. At the end, one procedure, "Where does the objection land?", gathers everything together; it is also the name of this unit's activity. The "Check yourself" slide has one question for each outcome. First, the idea the whole lecture rests on.
 
-Note: Thirty seconds. Point at the roadmap; each part's first slide says "Part N" in its heading.
+Note: Thirty seconds. Point at the roadmap.
 
 ---
 
@@ -102,13 +102,13 @@ There are two kinds of target. One is something the speaker said: a **premise**.
 
 These match the two questions from lecture 1A. First: if the premises were true, would they support the conclusion? Second: are the premises true? An objection to the step says "no" to the first question; an objection to a premise says "no" to the second. When you judge an argument, keep 1A's order.
 
-On a map, an objection gets its own box, and a red arrow with a ✗ runs from it to its target. The target is then marked *challenged*. An arrow can point only at a box, never at another arrow, so every objection needs a claim to aim at. Part 1 starts with the easier target, something the speaker said.
+On a map, an objection gets its own box, and a red arrow with a ✗ runs from it to its target. The target is then marked *challenged*. An arrow can point only at a box, never at another arrow, so every objection needs a claim to aim at. The next slides start with the easier target, something the speaker said.
 
-Note: Board: "TARGET? PREMISE (is it true?) or STEP (would it support?)" and leave it up all lecture. The point about arrows matters later: the tool lets an objection target a claim, not a link, so an objection to the step is drawn at the premise the step needs, once that premise has been supplied. Don't develop that here; Part 2 does.
+Note: Board: "TARGET? PREMISE (is it true?) or STEP (would it support?)" and leave it up all lecture. The point about arrows matters later: the tool lets an objection target a claim, not a link, so an objection to the step is drawn at the premise the step needs, once that premise has been supplied. Don't develop that here; the slides on the step do.
 
 ---
 
-## Part 1 · Objecting to a stated premise
+## Objecting to a stated premise
 
 <!-- outcome: 2 teach -->
 
@@ -124,7 +124,7 @@ O -x P2   @2
 Put the objection in its own box. Aim the arrow at the one premise it says is false.
 
 Reading:
-This is Part 1: objections to a premise the speaker states. Such an objection says that one of the speaker's reasons is false, or at least that there is good reason to doubt it. Here is how to put it on a map.
+First, objections to a premise the speaker states. Such an objection says that one of the speaker's reasons is false, or at least that there is good reason to doubt it. Here is how to put it on a map.
 
 First, map the argument as you learned in units 1 and 2: the conclusion, the premises, the arrows, and any dashed box. Second, write the objection as a claim in its own box. Write the reason, not just "no": "The tank was refilled on Saturday" is an objection, while "that's wrong" is not yet one. Third, draw the red arrow from the objection to the premise it says is false. Aim at one box. If an objection seems to hit two premises, it is usually two objections, and each gets its own box.
 
@@ -189,7 +189,7 @@ Anne is urging her brother Ralph to take a job offer in Denver. Map her argument
 
 Now Ralph's objection. Which box does it doubt? Not the pay. Not the dashed box either: he would agree that more money for the same rent is better. He doubts P2: an apartment like his costs $500 a month more there, so rent is not the same at all. His arrow goes to P2.
 
-This example shows why you map the argument before you place the objection. With three premises on one arrow, you have to choose the box, and you choose it by asking what the objector says is false. The dashed box is in the map, but this objection does not touch it. Objections that do aim at a dashed box are Part 2. First, try two of your own.
+This example shows why you map the argument before you place the objection. With three premises on one arrow, you have to choose the box, and you choose it by asking what the objector says is false. The dashed box is in the map, but this objection does not touch it. Objections that do aim at a dashed box come next, after you try two of your own.
 
 Note: Four clicks: the marks, the stated boxes, the dashed box and arrow, the objection. Written for the course; the figures are illustrative.
 
@@ -216,13 +216,13 @@ Both items have the form of the worked examples: two stated premises that work t
 
 (2) Conclusion: the rocket can be launched on schedule. Premises: it has passed every safety test; the launch window closes in two weeks. Park's objection, "the final inspection was skipped", aims at the first premise. If a box closes the gap ("a rocket that has passed every test and is ready before the window closes can be launched"), she leaves it alone.
 
-That is Part 1. Part 2 turns to the other target, the step.
+Next: the other target, the step.
 
 Note: Five minutes. Both are written for the course. Rey sells scrap in the 2015 film; in *The Martian* (2015 film) the rushed probe does skip its inspections and fails on launch; the exchanges here are ours. Same form as the Denver example: stated premises on a shared arrow, objection to one. This is the unit's first Try-it, so the Reading introduces the space-crews stories.
 
 ---
 
-## Part 2 · What "the step" is
+## What "the step" is
 
 <!-- outcome: 3 teach -->
 
@@ -259,7 +259,7 @@ O -x U       @3
 </div>
 
 Reading:
-This is Part 2: objections to the step. First, what the step is. Every argument moves from its premises to its conclusion. That move is **the step**, and on a map it is the arrow. When we say a conclusion **follows**, we mean that if the premises are true, they really do give you the conclusion. When someone says "that doesn't follow", they are saying the premises could all be true and the conclusion still false.
+Now the second target: objections to the step. First, what the step is. Every argument moves from its premises to its conclusion. That move is **the step**, and on a map it is the arrow. When we say a conclusion **follows**, we mean that if the premises are true, they really do give you the conclusion. When someone says "that doesn't follow", they are saying the premises could all be true and the conclusion still false.
 
 Take the line from "Why this matters": "Even if it's cheaper, that doesn't make it better." Charles's premise is that this store is cheaper; his conclusion is that it is the better place to shop. Monica grants the premise ("even if it's cheaper"). She does not say anything Charles said is false. She says the step fails: being cheaper does not, by itself, make a store better.
 
@@ -319,7 +319,7 @@ Step 1: grant the premise. Jemima does: she does not doubt Byron's score. Step 2
 
 Step 3: what would have to be true for the conclusion to follow? The premise is about a test score and the conclusion is about driving, a new subject, the first sign of a gap from 2B. The recipe from 2B gives the missing premise: whoever scores highest on the written test drives most safely. Annabella needs it, and she would accept it as what she meant. Written down, it is the step said out loud, and it is something both of them can look at. Step 4 is the next slide.
 
-Note: Four clicks: the marks, then the three steps. Written for the course. This is the step-by-step model for the part: show all four steps once, slowly, and say the question of step 3 aloud: "what would have to be true for it to follow?"
+Note: Four clicks: the marks, then the three steps. Written for the course. This is the step-by-step model for objecting to the step: show all four steps once, slowly, and say the question of step 3 aloud: "what would have to be true for it to follow?"
 
 ---
 
@@ -343,7 +343,7 @@ Here is the argument built. The stated premise and the conclusion go in first, i
 
 Now step 4. Is the supplied premise true? Jemima's reason says it is not: knowing the rules and following them are different things. So the objection that began as "that doesn't follow" now has a definite target, the dashed box, and its arrow goes there.
 
-Compare this map with the one for Monica and Julian in Part 1. There the objection hit a solid box, a premise the speaker said, and the objector claimed it was false. Here it hits the dashed box, the claim the speaker assumed, and the objector grants everything that was said. Both are objections; they have different targets, and they answer different questions. Julian answered 1A's second question (is it true?). Jemima answers the first (would it support the conclusion?).
+Compare this map with the one for Monica and Julian earlier. There the objection hit a solid box, a premise the speaker said, and the objector claimed it was false. Here it hits the dashed box, the claim the speaker assumed, and the objector grants everything that was said. Both are objections; they have different targets, and they answer different questions. Julian answered 1A's second question (is it true?). Jemima answers the first (would it support the conclusion?).
 
 Why bother writing the premise in, when you could just say "the step is weak"? Because the box says exactly what is in dispute, and both sides gain. Annabella can see what she has to defend: she can argue that the top scorer really does drive most safely, or give a new reason, such as Byron's ten years without an accident. Jemima no longer has to repeat that it doesn't follow; she can say why the supplied premise is false. The next example runs the same habit faster.
 
@@ -423,13 +423,13 @@ You have now seen both kinds of objection worked through. Here the task is only 
 
 (2) The step. Chani grants the premise: Paul did win. What she denies is that winning a fight shows he can lead. What would have to be true for Stilgar's conclusion to follow? Roughly "whoever wins a fair fight is fit to lead". Supply that premise, and her objection lands on it. The test: does the objector accept the premises? If yes, the objection is aimed at the step.
 
-That ends Part 2. Part 3 puts both targets to work on two famous debates, starting with the question this lecture opened with.
+Next, both targets at work in two famous debates, starting with the question this lecture opened with.
 
 Note: Three minutes. Both are written for the course. In the novel and the 2024 film Paul does kill Jamis in ritual combat; the argument about leading is ours. Placed after both kinds have been modeled on purpose: students sort here, they do not map.
 
 ---
 
-## Part 3 · Back to the opening question
+## Back to the opening question
 
 <!-- outcome: 1, 3 model -->
 
@@ -447,7 +447,7 @@ O1 -x U   @2
 The Book of Job's reply grants every death and aims at the premise supplied in 2B.
 
 Reading:
-This is Part 3: two famous debates, each told from start to finish. The first is the Lisbon argument, and it begins with the question this lecture opened with: someone in 1755 wants to answer the argument without denying a single death. Which box would they have to doubt? You now have the tools to answer it. In lecture 2B you did step 3 for this argument: you asked what would have to be true for the deaths to show that no good and all-powerful God is watching, and supplied it as the dashed box. Step 4 asks whether that premise is true, and that is where the famous replies land. As in 2B, this lecture does not try to settle whether God exists, and it will not declare a winner.
+Now two famous debates, each told from start to finish. The first is the Lisbon argument, and it begins with the question this lecture opened with: someone in 1755 wants to answer the argument without denying a single death. Which box would they have to doubt? You now have the tools to answer it. In lecture 2B you did step 3 for this argument: you asked what would have to be true for the deaths to show that no good and all-powerful God is watching, and supplied it as the dashed box. Step 4 asks whether that premise is true, and that is where the famous replies land. As in 2B, this lecture does not try to settle whether God exists, and it will not declare a winner.
 
 The oldest answer to arguments like this one is far older than Lisbon. In the Book of Job, in the Hebrew Bible, a good man loses everything: his children die when "a great wind from the wilderness" brings their house down on them (Job 1:19). Job demands an explanation. At the end God answers him "out of the whirlwind" (38:1), and the answer is a question: "Where wast thou when I laid the foundations of the earth? declare, if thou hast understanding" (38:4) [@kjv-1611, Job 38:4]. In plain words: you do not see the whole of things, so you are in no position to judge.
 
@@ -508,7 +508,7 @@ Note: Three clicks. Augustine is described, not quoted, after Wikipedia, "August
 Alan Turing claims that machines will be able to think. Then he lists nine objections to his own view.
 
 Reading:
-The second debate in Part 3 is about machines. In 1950 the English mathematician Alan Turing published a paper that opens: "I propose to consider the question, 'Can machines think?'" Turing had helped break German codes in the Second World War and was building some of the first electronic computers. His answer is yes: his paper predicts that machines will one day hold typed conversations well enough to pass for people. That is his claim.
+The second debate is about machines. In 1950 the English mathematician Alan Turing published a paper that opens: "I propose to consider the question, 'Can machines think?'" Turing had helped break German codes in the Second World War and was building some of the first electronic computers. His answer is yes: his paper predicts that machines will one day hold typed conversations well enough to pass for people. That is his claim.
 
 Then he does something unusual, and it is why the paper belongs in this lecture. Instead of only arguing for his view, he sets out the objections against it: "I now proceed to consider opinions opposed to my own" [@turing-1950, p. 443]. He lists nine, gives each its own section, and answers each one. Some are weak: the one he calls "Heads in the Sand" says only "The consequences of machines thinking would be too dreadful. Let us hope and believe that they cannot do so" [@turing-1950, p. 444], which is a reason to hope, not a reason to believe.
 
@@ -591,11 +591,11 @@ O1 -x IC   @2
 Turing denies a claim the critics state, on the strength of his own experience.
 
 Reading:
-Turing's first objection is aimed at something the critics say: that a machine can never take us by surprise. It is the middle of the chain, a conclusion of the first step and a premise of the second, and Turing says it is false: "Machines take me by surprise with great frequency." That is an objection to a stated premise, like Julian's about the gas tank in Part 1. Turing has no quarrel with the dashed box beside it: he agrees that anything that thinks can sometimes surprise us.
+Turing's first objection is aimed at something the critics say: that a machine can never take us by surprise. It is the middle of the chain, a conclusion of the first step and a premise of the second, and Turing says it is false: "Machines take me by surprise with great frequency." That is an objection to a stated premise, like Julian's about the gas tank. Turing has no quarrel with the dashed box beside it: he agrees that anything that thinks can sometimes surprise us.
 
 He explains why he is so often surprised. When he works out what a machine will do, he does the calculation "in a hurried, slipshod fashion", so its results often catch him out. He adds, cheerfully: "These admissions lay me open to lectures on the subject of my vicious ways, but do not throw any doubt on my credibility when I testify to the surprises I experience" [@turing-1950, pp. 450–451].
 
-His objection rests on his own word, *I* am surprised, and Part 4 comes back to when a speaker's word matters. His second objection aims at a different target.
+His objection rests on his own word, *I* am surprised, and the slides on counterfeit objections come back to when a speaker's word matters. His second objection aims at a different target.
 
 Note: One click. Quotations checked against *Mind* 59 on archive.org, pp. 450–451 (the page break falls inside the paragraph). The objection box is a real quotation and is marked as one; the argument and the dashed boxes are written for the course. An objection to the middle claim of a chain is an objection to a stated premise of the last step: say so if students ask why it is not "the step".
 
@@ -626,17 +626,17 @@ One argument, one objector, two targets: a stated claim, and the step.
 Reading:
 Turing's second objection asks why anyone believed that machines cannot surprise us. Because of Lovelace's point: a machine does only what we order it to do. That is the first step of the chain, and its gap is the dashed box: if we know how to order every step, we can foresee every result.
 
-Turing does exactly what Part 2 teaches. He grants the premise: he accepts that a machine follows its instructions. Then he names the assumption the step needs, and denies it: "The view that machines cannot give rise to surprises is due, I believe, to a fallacy to which philosophers and mathematicians are particularly subject. This is the assumption that as soon as a fact is presented to a mind all consequences of that fact spring into the mind simultaneously with it" [@turing-1950, p. 451]. Think of chess: you know every rule, and the game still surprises you. So his arrow goes to the dashed box.
+Turing does exactly what "Objecting to the step" teaches. He grants the premise: he accepts that a machine follows its instructions. Then he names the assumption the step needs, and denies it: "The view that machines cannot give rise to surprises is due, I believe, to a fallacy to which philosophers and mathematicians are particularly subject. This is the assumption that as soon as a fact is presented to a mind all consequences of that fact spring into the mind simultaneously with it" [@turing-1950, p. 451]. Think of chess: you know every rule, and the game still surprises you. So his arrow goes to the dashed box.
 
 Look at the finished map. One argument, the critics'. One objector, Turing. Two targets: a claim the critics state (the first objection) and the step, written out as the premise it needs (the second). Whether he is right about thinking machines is a question this lecture leaves open; the next lecture comes back to machines and understanding.
 
-That ends Part 3. Every objection so far has had a target. Part 4 is about replies that look like objections but have none.
+Every objection so far has had a target. Next: replies that look like objections but have none.
 
-Note: One click. Quotation checked against *Mind* 59 on archive.org, p. 451. The objection box is our summary of Turing's sentence. Point out that Turing himself states the hidden assumption before attacking it: the habit Part 2 teaches. Do not use the 3B vocabulary of replies here: both of Turing's moves are objections to the critics' argument.
+Note: One click. Quotation checked against *Mind* 59 on archive.org, p. 451. The objection box is our summary of Turing's sentence. Point out that Turing himself states the hidden assumption before attacking it: the habit taught on "Objecting to the step". Do not use the 3B vocabulary of replies here: both of Turing's moves are objections to the critics' argument.
 
 ---
 
-## Part 4 · Counterfeit objections
+## Counterfeit objections
 
 <!-- outcome: 4 teach -->
 
@@ -651,7 +651,7 @@ Note: One click. Quotation checked against *Mind* 59 on archive.org, p. 451. The
 | **Ad hominem** | "You would say that." | Attacks the speaker when nothing in the argument depends on the speaker's word. |
 
 Reading:
-This is Part 4. Some replies sound like objections and do nothing to the argument. Call them *counterfeit objections*: they have the look of an objection but no target on the map. There are three kinds, and each has a name.
+Some replies sound like objections and do nothing to the argument. Call them *counterfeit objections*: they have the look of an objection but no target on the map. There are three kinds, and each has a name.
 
 A **bare denial** is just the opposite conclusion, with nothing under it: "No, it isn't." An objection has to give a reason to doubt something in the argument, and a bare "no" gives none.
 
@@ -711,7 +711,7 @@ Sometimes a premise *is* the speaker's word. "I saw the other car run the red li
 
 So here is the test: **does any premise depend on taking this person's word?** If yes, aim the doubt at that premise, and only that one. If no, the attack lands nowhere, and it is an ad hominem. Lecture 1B made a related point: explaining why someone believes something does not show it is false, but explaining away their *evidence* can remove a reason. When the evidence is the person's own word, an attack on the person can do exactly that.
 
-The same goes for objections. Turing's first objection in Part 3 rested on his word ("Machines take me by surprise"), so a doubt about his care or honesty would have been fair against it. That is why he bothers to say that his slipshod habits "do not throw any doubt on my credibility" [@turing-1950, p. 451]. The next two slides run the test on a famous case.
+The same goes for objections. Turing's first objection rested on his word ("Machines take me by surprise"), so a doubt about his care or honesty would have been fair against it. That is why he bothers to say that his slipshod habits "do not throw any doubt on my credibility" [@turing-1950, p. 451]. The next two slides run the test on a famous case.
 
 Note: Two clicks. "Ad hominem" is Latin for "to the person"; unit 7B ("attacking the person") gives the full treatment, with the different kinds. The course uses "ad hominem" for the fallacy only: when the test says "yes", the doubt is a fair objection and is never called ad hominem.
 
@@ -793,7 +793,7 @@ P1, "I measured them myself", rests on the mechanic's word. Anne did not see the
 
 P2 is a fact about brakes. Anne could check it in any car manual or with any other mechanic; it is true or false whoever says it. So the mechanic's motive tells you nothing about P2. The step from P1 and P2 to the conclusion does not depend on him either. The next slide shows what happens when the same remark is aimed at those other parts.
 
-Note: Three clicks: the marks, the argument, the objection with the caption. Written for the course; the figures are illustrative, not safety advice. This is the "mixed" case the part needs: one remark about the person, fair against one premise and an ad hominem against everything else.
+Note: Three clicks: the marks, the argument, the objection with the caption. Written for the course; the figures are illustrative, not safety advice. This is the "mixed" case these slides need: one remark about the person, fair against one premise and an ad hominem against everything else.
 
 ---
 
@@ -843,7 +843,7 @@ Use the test from "Attacking the speaker: when is it ad hominem?". Answer both b
 
 (2) A fair objection, not an ad hominem. Finn's premise "I know how to turn off its shields" rests entirely on his word: nobody else can check it before they arrive. Han's point is about Finn, but it is evidence about that premise: a cleaner may not have learned how the shields work. So the arrow goes to that premise and nowhere else. (Han does not say Finn is lying, only that his job may not have taught him what he claims to know.)
 
-That ends Part 4. The last section puts all four parts into one procedure.
+Next, one procedure that puts the whole lecture together.
 
 Note: Four minutes. Both are written for the course. In the 2015 film *The Martian*, Purnell is an eccentric young astrodynamicist and NASA does take up his route; in *The Force Awakens* (2015) Finn has deserted the enemy army and admits he worked in sanitation. The exchanges are ours; nothing is quoted.
 
@@ -876,7 +876,7 @@ q4 -> step : that doesn't follow   @4
 Reading:
 Here is the whole lecture as one procedure. It is also the name of this unit's activity. Before you start, map the argument, dashed boxes included: an objection can only land on something that is on the map.
 
-First: does the objection give a reason against something the argument says? A bare denial gives no reason, and a straw man attacks a claim the argument never made. Both are counterfeits. Second: is the reason about the speaker? If so, ask whether any premise rests on that person's word. If one does, aim at that premise; if none does, the attack is an ad hominem, a counterfeit. Third, if the reason is about the argument itself, what does it say? If it says a stated premise is false, aim at that premise (Part 1). If it grants the premises and says the conclusion could still be false, it is saying "that doesn't follow": ask what would have to be true for it to follow, supply that premise as a dashed box if your map does not have it yet, and aim at it (Part 2).
+First: does the objection give a reason against something the argument says? A bare denial gives no reason, and a straw man attacks a claim the argument never made. Both are counterfeits. Second: is the reason about the speaker? If so, ask whether any premise rests on that person's word. If one does, aim at that premise; if none does, the attack is an ad hominem, a counterfeit. Third, if the reason is about the argument itself, what does it say? If it says a stated premise is false, aim at that premise, as with the gas tank. If it grants the premises and says the conclusion could still be false, it is saying "that doesn't follow": ask what would have to be true for it to follow, supply that premise as a dashed box if your map does not have it yet, and aim at it, as with the written test.
 
 That order matters for one more reason: charity. Before you place an objection, make sure the argument on your map is the strongest version its speaker would accept, the 2B way. An objection that only works against a weaker version has not hit the argument at all. The next slide gives you one exchange to run through the whole chart.
 
