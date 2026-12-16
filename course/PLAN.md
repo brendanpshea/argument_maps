@@ -242,6 +242,10 @@ argument pool (below).
 | 11 | Chance and choice | Thinking in frequencies | Decisions under uncertainty | Monte Carlo 1913; the Sally Clark case; Pascal's wager | Medical test results; insurance; lotteries | Draw it as 100 people | Icon arrays; quiz-only activity |
 | 12 | Moral arguments | Facts, values and principles | Capstone: one long argument, start to finish | King's "Letter from Birmingham Jail" | Singer on giving; a live campus issue | The whole toolkit in order | None |
 
+Unit 4A introduces the inductive families by name (generalization, prediction, authority,
+analogy, cause, best explanation), each with an ordinary-speech example that sounds certain
+and the reason it cannot be a guarantee; `course/outlines/u04.md` has the table.
+
 The thread through units 6–10: each kind of inductive argument rests on a
 characteristic unstated premise (the sample is representative, the source is
 reliable, the cases are relevantly alike, nothing else explains the link, no
