@@ -191,6 +191,38 @@ topics:
   - { id: tink-hand-size,  unit: 4, home: 04b, match: ['\bTink\b', bigger than my hand] }
   - { id: bread-and-butter-fly, unit: 4, home: 04b, match: [Bread-and-butter-fly] }
   - { id: scarecrow-never-hungry, unit: 4, home: 04b, match: [never gets hungry, never hungry] }
+  # activity 4 (u04): practice items, all set in the classic-fantasy world unless noted
+  - { id: red-queen-chess-rules, unit: 4, home: u04, match: [rules of chess] }
+  - { id: balcony-row-k,      unit: 4, home: u04, match: [row K] }
+  - { id: never-bird-nest,    unit: 4, home: u04, match: [Never bird] }
+  - { id: pear-tree,          unit: 4, home: u04, match: ['\bpears?\b'] }
+  - { id: wizard-marble-throne, unit: 4, home: u04, match: [green marble] }
+  - { id: tweedle-brothers,   unit: 4, home: u04, match: [Tweedledum, Tweedledee] }
+  - { id: bakery-red-door,    unit: 4, home: u04, match: [red door] }
+  - { id: winkies-yellow,     unit: 4, home: u04, match: [Winkie] }
+  - { id: hook-promises,      unit: 4, home: u04, match: [every promise] }
+  - { id: silver-shoes,       unit: 4, home: u04, match: [silver shoes] }
+  - { id: lion-green-drink,   unit: 4, home: u04, match: [green drink] }
+  - { id: nursery-shadow,     unit: 4, home: u04, match: ["boy's shadow"] }
+  - { id: hollow-tree-lost-boys, unit: 4, home: u04, match: [hollow tree] }
+  - { id: china-country,      unit: 4, home: u04, match: [made of china, China Country] }
+  - { id: rabbit-servants-bill, unit: 4, home: u04, match: [Bill the lizard, "Rabbit's servants"] }
+  - { id: chess-queen-crown,  unit: 4, home: u04, match: [chess queen] }
+  - { id: drink-me-poison,    unit: 4, home: u04, match: ['marked .poison'] }
+  - { id: gardeners-soldiers-cards, unit: 4, home: u04, match: [gardeners is a soldier, soldiers is a playing card] }
+  - { id: hook-crew-grown-ups, unit: 4, home: u04, match: [sails with Captain Hook] }
+  - { id: golden-cap-monkeys, unit: 4, home: u04, match: [Golden Cap, Winged Monkeys] }
+  - { id: pirates-sworn-to-hunt, unit: 4, home: u04, match: [sworn to hunt] }
+  - { id: crocodile-ticking,  unit: 4, home: u04, match: [tick exactly like, 'pirates hear(d)? ticking'] }
+  - { id: chef-knives,        unit: 4, home: u04, match: [kitchen knives] }
+  - { id: boiled-eggs-gym,    unit: 4, home: u04, match: [boiled for ten minutes, my gym] }
+  - { id: tinker-bell-warning, unit: 4, home: u04, match: ["warned Peter's band", Tinker Bell hates me] }
+  - { id: carroll-babies-march, unit: 4, home: u04, match: [soldiers can march, babies cannot march] }
+  - { id: michael-asleep,     unit: 4, home: u04, match: [asleep since seven] }
+  - { id: experience-proves-itself, unit: 4, home: u04, match: [reasoning from experience is reliable, bridges held] }
+  - { id: tin-needs-no-food,  unit: 4, home: u04, match: ['needs? to eat'] }
+  - { id: pirates-asleep-midnight, unit: 4, home: u04, match: [asleep by midnight] }
+  - { id: rabbit-fan-gloves,  unit: 4, home: u04, match: [Mary Ann] }
   # activity 3 (u03): maps and warm-up exchanges, all set in the space-crews world
   - { id: ghost-fuel-pump,    unit: 3, home: u03, match: [fuel pump, Hondo] }
   - { id: nevarro-smuggler,   unit: 3, home: u03, match: [card table, Nevarro] }

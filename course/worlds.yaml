@@ -79,6 +79,21 @@ worlds:
       # No longer used in 4B after the restructure (free for the activity): the DRINK ME bottle and "poison", the Looking-Glass
       # book printed backwards, the Good Witch's kiss and the Winged Monkeys, the Wizard's green courage drink, the Jolly Roger,
       # the Never bird's nest (it remains in the parked studies Try-it, course/outlines/parked-u04-studies.md).
+      # Activity 4 (u04) now uses: the DRINK ME bottle and "poison", the Winged Monkeys, the green courage drink, the Never
+      # bird's nest, Tinker Bell, the Scarecrow not needing to eat (as the Tin Woodman's case), the Queen's gardeners.
+      # Added with activity 4 (u04, December 2026), described from memory of the Gutenberg texts: check the chapter before quoting.
+      - 'Oz ch. 11: the Wizard receives visitors in a throne room with a great throne of green marble.'
+      - 'Oz ch. 12-13: the Winkies are the people of the yellow western country; the Wicked Witch of the West keeps them as slaves, and after she melts they are freed.'
+      - 'Oz ch. 14: the Golden Cap commands the Winged Monkeys (each owner may call them three times); Dorothy takes it from the Witch''s cupboard.'
+      - 'Oz ch. 20: the Dainty China Country is a land of little china people and animals, among them a milkmaid and her cows; they break easily.'
+      - 'Oz ch. 23: Glinda tells Dorothy that her silver shoes can carry her anywhere, home included.'
+      - 'Wonderland ch. 4: the White Rabbit takes Alice for his housemaid Mary Ann and sends her for his fan and gloves; Bill the lizard is one of the Rabbit''s servants (sent down the chimney).'
+      - 'Wonderland ch. 8: the Queen''s gardeners are flat playing cards (spades), and her soldiers are cards too (clubs).'
+      - 'Looking-Glass ch. 4: Tweedledum and Tweedledee look exactly alike; they are frightened off by a monstrous crow. Ch. 1-2 and 9: the Red Queen and the other chess queens wear crowns.'
+      - 'Peter Pan ch. 1-3: Peter loses his shadow in the Darlings'' nursery; Mrs. Darling sees a strange boy at the window; Peter crows when pleased with himself.'
+      - 'Peter Pan ch. 7: the Lost Boys reach their home under the ground by squeezing down hollow trees, one tree each.'
+      - 'Peter Pan: Peter will not grow up; the pirates are grown men. Tinker Bell shows as a tiny darting light and is jealous of Wendy.'
+      - 'Peter Pan ch. 14: Peter imitates the crocodile''s tick so the pirates think the crocodile is near.'
   - { unit: 5,  id: worlds-with-rules, status: agreed, quote: false,
       includes: ['Avatar: The Last Airbender', 'Percy Jackson', 'Encanto', 'Frozen'],
       why: 'If, only if, either-or: magic with clear rules (who can do what, and on what condition) gives clean necessary and sufficient conditions.' }

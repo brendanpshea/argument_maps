@@ -57,6 +57,7 @@ units:
         deck: 04a-deductive-and-inductive
       - title: "Counterexamples"
         deck: 04b-counterexamples
+    activity: u04-guarantee-and-likelihood
 
   - number: 5
     title: If, only if, either-or
