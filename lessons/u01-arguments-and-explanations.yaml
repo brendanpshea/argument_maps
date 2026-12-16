@@ -35,9 +35,10 @@ parts:
       - task: quiz
         title: Match the key terms
         instructions: >-
-          These are the words lectures 1A and 1B use. Choose the term for each
-          meaning. Some terms are not used. If you are unsure, look at the
-          "Review: key terms" slide at the end of each lecture.
+          These are the key words of lectures 1A and 1B. Choose the term for
+          each meaning. Some terms are not used. If you are unsure, open the
+          hint for that meaning, or look at the "Review: key terms" slide at the
+          end of each lecture.
         questions:
           - match:
               prompt: "Key words from lecture 1A: arguments"
@@ -64,7 +65,7 @@ parts:
                   meaning: >-
                     Choosing the reading of an argument that makes it as strong and
                     sensible as the text allows, in words the author would accept.
-                  hint: In this course, "charity" is not about being kind. What is it about?
+                  hint: In this course, "charity" is not about being kind. It is a rule for how you read someone else's argument.
                 - term: Argument map
                   meaning: A diagram with a box for each claim and an arrow from each reason to what it supports.
                   hint: This one is a picture, not a list.
@@ -85,20 +86,31 @@ parts:
                   hint: Does it try to convince you of something, or tell you why?
                 - term: Explanandum
                   meaning: The fact being explained.
-                  hint: Is it doing the explaining, or being explained?
+                  hint: >-
+                    Both Latin words mean something to do with explaining. The
+                    one ending in "-andum" means "what is to be explained". Is
+                    this meaning doing the explaining, or being explained?
                 - term: Explanans
                   meaning: The claim or claims that do the explaining.
-                  hint: Is it doing the explaining, or being explained?
+                  hint: >-
+                    Both Latin words mean something to do with explaining. The
+                    one ending in "-ans" means "what is explaining". Is this
+                    meaning doing the explaining, or being explained?
                 - term: Doubt test
                   meaning: Asking whether the main claim is treated as doubtful or as already known.
-                  hint: This test sorts arguments from explanations. What does it ask about the main claim?
+                  hint: >-
+                    This test sorts arguments from explanations. An argument
+                    tries to get you to accept a claim you might doubt. An
+                    explanation starts from a fact you already accept.
                 - term: Cover test
                   meaning: Covering the other premises to see whether a premise is still a reason by itself.
-                  hint: This test decides how many arrows a map needs. What do you cover?
+                  hint: This test decides whether two reasons share one arrow or get one each. What do you cover?
               extra:
                 - Premise
                 - Indicator word
-              hint: Say each term aloud and think of the "glass broke because it fell" example.
+              hint: >-
+                Try the terms on "The glass broke because it fell." Which part is
+                being explained, and which part does the explaining?
               explain: >-
                 "The glass broke because it fell": the explanandum is that the
                 glass broke, and the explanans is that it fell. Nobody needs
@@ -126,15 +138,17 @@ parts:
                   is dark." Where is his conclusion?
               - text: Every argument contains a word such as "so" or "therefore".
                 why: >-
-                  King's letter from Birmingham Jail had no indicator words. Was
-                  it still an argument?
+                  Try "Take an umbrella. It's going to pour." There is no "so"
+                  or "therefore". Is it still a reason to do something?
             explain: >-
               Find the conclusion by asking what you are being asked to believe
               or do. Its position and its signal words are only clues.
 
           - prompt: Which of the following are true about explanations?
             select: all
-            hint: Use the doubt test. What does the speaker treat as already known?
+            hint: >-
+              Use the doubt test: is the main claim treated as doubtful, or as
+              already known? What does the speaker treat as already known?
             options:
               - text: An explanation says why something already accepted is so.
                 correct: true
@@ -148,16 +162,21 @@ parts:
                   convince you that the glass broke?
               - text: Calling something an explanation means it is the correct explanation.
                 why: >-
-                  The doctors in Vienna offered four explanations of the deaths.
-                  Could they all be right?
+                  One neighbor says a window broke because of the storm. Another
+                  says a ball hit it. Are both explanations correct?
             explain: >-
-              The asteroid sentence in lecture 1B was an explanation for a
-              ten-year-old and the start of an argument for the scientists of
-              1980. What decides is which claim the listener doubts.
+              "The dinosaurs died out because an asteroid hit Earth" is an
+              explanation for a child who already accepts that the dinosaurs died
+              out. For scientists in 1980, who doubted the asteroid, it was a claim
+              that needed an argument (lecture 1B). What decides is which claim the
+              listener doubts.
 
           - prompt: Which of the following are true about the principle of charity?
             select: all
-            hint: Look at the exact words of the principle on the key-terms slide in lecture 1A.
+            hint: >-
+              The principle of charity says: choose the reading that makes the
+              argument as strong and sensible as the text allows, in words the
+              author would accept. Check each statement against those words.
             options:
               - text: It applies when you restate or fill in someone's argument.
                 correct: true
@@ -166,7 +185,7 @@ parts:
               - text: Knocking down a weak version of an argument tells you little about whether its conclusion is true.
                 correct: true
               - text: It means being kind to the author and agreeing with them.
-                why: Lecture 1A said "charity" here is not about being nice. What is it a rule for?
+                why: '"Charity" here is not about being nice. It is a rule for how you read an argument. Does it ask you to agree?'
               - text: It lets you add any premise that would make the argument better.
                 why: >-
                   The reading has to be one the text allows, in words the
@@ -184,10 +203,12 @@ parts:
       - task: quiz
         title: What is each passage doing?
         instructions: >-
-          An argument gives reasons to believe or do something. An explanation
-          says why something already accepted is so. Plenty of passages do
-          neither. For each passage, find the main claim and use the doubt test:
-          is that claim treated as doubtful, or as already known?
+          Put each passage in one of three groups: Argument, Explanation or
+          Neither. An argument gives reasons to believe or do something. An
+          explanation says why something already accepted is so. A passage that
+          offers no reason and no cause is neither. To decide, find the main claim
+          (the main thing the speaker says is so) and use the doubt test: does the
+          speaker treat that claim as doubtful, or as already known?
         questions:
           - classify:
               prompt: Argument, explanation, or neither?
@@ -279,8 +300,9 @@ parts:
       - title: Build your first map
         instructions: >-
           Belinda finds a package on the doorstep and says this to her brother.
-          You will build a map of her argument one move at a time. Follow the
-          box: each move checks itself off when you have done it.
+          You will build a map of her argument one move at a time. The parts
+          you can add to the map are claims: sentences that say something is so.
+          Follow the box: each move checks itself off when you have done it.
         passage: |
           Look at this. {{k1|The package on the step has a Vermont postmark}},
           and {{k2|Aunt Fan is the only person we know in Vermont}}. {{k3|The address
@@ -309,9 +331,10 @@ parts:
               person we know in Vermont**.
             until: [{ claim: k1 }, { claim: k2 }]
           - say: >-
-              Cover test: neither is a reason without the other (a postmark alone
-              says nothing about Aunt Fan). So they share one arrow. Join them
-              into one reason for the conclusion.
+              Use the cover test: cover one claim with your thumb and ask whether
+              the other is still a reason by itself. Here neither is a reason
+              without the other (a postmark alone says nothing about Aunt Fan). So
+              they share one arrow. Join them into one reason for the conclusion.
             until: { relation: { type: support, from: [k1, k2], to: kc } }
           - say: >-
               That is the whole argument. Read each arrow aloud as "…, so the
@@ -377,10 +400,11 @@ parts:
       - task: conclusion
         title: Find the main conclusion
         instructions: >-
-          George writes to his local city council. Ask the first question from
-          lecture 1A: what is George asking the city council to believe or do? Click
-          that claim, then press Check. Tip: one indicator word points straight
-          at it.
+          George writes to his local city council. Ask the first of two questions
+          for any argument: what is George asking the city council to believe or
+          do? Click that claim, then press Check. Tip: one indicator word points
+          straight at it. An indicator word is a word like "therefore" or
+          "because" that signals a conclusion or a reason.
         passage: |
           {{f1|Lincoln Park has had no drinking fountain since the old one by
           the bandstand was taken out years ago.}} {{f2|A fountain would save families the three dollars a bottle that the
@@ -395,9 +419,11 @@ parts:
       - title: Map the argument
         instructions: >-
           Your conclusion is already on the map. Now ask the second question:
-          what reasons does George give? Add each reason, draw an arrow from it
-          to the conclusion, and use the cover test to decide whether reasons
-          share an arrow. Leave off any sentence that only sets the scene.
+          what reasons does George give? Add each reason and draw an arrow from it
+          to the conclusion. Use the cover test: cover one reason with your thumb
+          and ask whether the other is still a reason. If it is, each gets its own
+          arrow. Leave off any sentence that only sets the scene: it tells you the
+          situation but gives no reason.
         answer:
           conclusion: fc
           relations:
@@ -456,8 +482,9 @@ parts:
       - title: Map the argument
         instructions: >-
           Add Jane's reasons and draw an arrow from each to what it supports. Use
-          the cover test on every reason. Not every sentence has to go on the
-          map.
+          the cover test on every reason: with the other reasons covered, is it
+          still a reason by itself? Leave off any sentence that gives no reason
+          for her conclusion.
         answer:
           conclusion: mc
           relations:
@@ -484,7 +511,10 @@ parts:
 
       - task: quiz
         title: Look at your map
-        instructions: Two questions about Jane's argument.
+        instructions: >-
+          Two questions about Jane's argument. The second uses standard form: the
+          argument written as a numbered list of premises (reasons), then the
+          conclusion last.
         questions:
           - prompt: Jane's first sentence is not on the map. What is it doing in her paragraph?
             hint: Read the words that come straight after the first sentence.
@@ -502,9 +532,9 @@ parts:
               argument is about, but it is not part of the argument.
           - prompt: Which of these is the best standard form of Jane's argument?
             hint: >-
-              Check each one against the steps in lecture 1A: premises above,
-              the conclusion last after "So,", every line a full sentence, and
-              background left out.
+              Check each one against these rules: premises above, the conclusion
+              last after "So,", every line a full sentence that makes sense on its
+              own, and background left out (lecture 1A).
             options:
               - text: >-
                   1. Charging would stop school groups from visiting. 2. Free
@@ -528,8 +558,8 @@ parts:
                   3. They were paid for already. So, I disagree.
                 why: >-
                   Read each line on its own. Do "they" and "I disagree" make sense
-                  without the passage? (Step 3: every line a full sentence that
-                  stands alone.)
+                  without the passage? Every line should be a full sentence that
+                  makes sense on its own.
             explain: >-
               Standard form leaves out the opposing view, writes each reason as a
               sentence that stands alone, and puts the conclusion last.
@@ -544,9 +574,11 @@ parts:
         instructions: >-
           John wrote this letter to a personal-finance magazine about plans to
           raise inheritance tax (a tax on what people leave to their family when
-          they die). One thing is new: no indicator word marks the conclusion or
-          the reasons. Ask the two questions from lecture 1A. Which claim is John
-          asking readers to accept? Click it, then press Check.
+          they die). One thing is new: no indicator word (such as "so" or
+          "because") marks the conclusion or the reasons. Ask the two questions
+          for any argument: what does John want readers to believe or do, and
+          what reasons does he give? Click the claim he wants readers to accept,
+          then press Check.
         passage: |
           {{h1|My father ran a hardware store for forty years.}} {{h2|Everything my
           father left us came from money he had already paid income tax on.}} {{h3|The
@@ -557,8 +589,8 @@ parts:
         conclusionHints:
           h1: Is John trying to convince you of that, or telling you whose story this is?
           h2: >-
-            Try the "because" check from lecture 1A: put "because" in front of
-            it and read it after each other claim. Which claim does it make
+            Try the "because" check: put "because" in front of it and read it
+            after each other claim. Which claim does it make
             sense after?
           h3: That is one of John's reasons. What is it a reason for?
           h4: That is one of John's reasons. What is it a reason for?
@@ -568,7 +600,8 @@ parts:
           Add John's reasons and draw an arrow from each to what it supports.
           With no indicator words, use the "because" check: a claim is a reason
           for the conclusion if "conclusion, because claim" reads naturally. Then
-          use the cover test on each reason.
+          use the cover test on each reason: cover the others and ask whether it
+          is still a reason by itself.
         answer:
           conclusion: h5
           relations:
@@ -621,9 +654,10 @@ parts:
       - title: Map the argument
         instructions: >-
           Tap the claims that belong in the argument to put them on the map, and
-          connect each reason to the conclusion. Use the cover test: two of
+          connect each reason to the conclusion. Use the cover test: cover one
+          claim and ask whether the other is still a reason without it. Two of
           William's claims only work as a team, like the postmark and Vermont in
-          your first map.
+          your first map. A team shares one arrow.
         answer:
           conclusion: d4
           relations:
@@ -734,7 +768,8 @@ parts:
       - title: Map the explanation
         instructions: >-
           Tap the claims that explain the delay and draw an "explains" arrow from
-          each to what it explains. Use the cover test. The email also does
+          each to what it explains. Use the cover test: with one claim covered,
+          does the other still explain something by itself? The email also does
           something besides explaining: leave that part off this map.
         answer:
           explanandum: l1
@@ -760,14 +795,14 @@ parts:
       - task: quiz
         title: Two jobs in one email
         instructions: >-
-          Three questions about the airline's email. The first uses the two
-          questions that test any explanation (lecture 1B): is the fact really a
-          fact, and is this the right explanation?
+          Three questions about the airline's email. You can test any
+          explanation with two questions: Is the fact being explained really a
+          fact? Is this the right explanation of it?
         questions:
           - prompt: >-
               A passenger checks and finds that no thunderstorm was reported at
-              the previous airport that day. Which of the two questions does this
-              bear on?
+              the previous airport that day. Which of the two test questions does
+              this bear on?
             hint: Is there any doubt that the flight was late? What is now in doubt?
             options:
               - text: Is this the right explanation?
@@ -775,15 +810,17 @@ parts:
               - text: Is the fact really a fact?
                 why: Every passenger on board knows the flight was three hours late. Is that what the check calls into doubt?
               - text: Neither. It has nothing to do with the explanation.
-                why: The thunderstorm is half of the airline's explanans. What happens to an explanation if that part is false?
+                why: The thunderstorm is half of what the airline gives as the cause of the delay. What happens to an explanation if that part is false?
             explain: >-
-              The explanandum is not in doubt. The explanans is, so the passenger
-              should ask whether something else explains the delay.
+              The fact being explained (the explanandum) is not in doubt. What
+              explains it (the explanans) is, so the passenger should ask whether
+              something else explains the delay.
           - prompt: >-
               The last sentence says: "Because the delay was caused by weather,
               compensation does not apply." What is that sentence doing?
             hint: >-
-              Use the doubt test on "compensation does not apply". Would a
+              Use the doubt test on "compensation does not apply": is it treated
+              as already known, or as a claim someone might doubt? Would a
               passenger who wanted money accept it straight away?
             options:
               - text: Arguing that compensation does not apply, with the cause of the delay as a premise.
@@ -842,7 +879,8 @@ parts:
       - title: Map the argument
         instructions: >-
           Map Edward's argument. Tap each claim that belongs, connect each reason
-          to what it supports, and use the cover test. Leave off anything that
+          to what it supports, and use the cover test: a reason that still counts
+          with the others covered gets its own arrow. Leave off anything that
           gives no reason.
         answer:
           conclusion: g1
@@ -933,13 +971,13 @@ parts:
               - text: Matching the key terms
                 why: Keep the key-terms slides from lectures 1A and 1B beside you for the next activity.
               - text: Telling arguments from explanations
-                why: Go back to the doubt test in lecture 1B and try it on the passages you missed.
+                why: Use the doubt test on the passages you missed. Is the main claim treated as doubtful (argument) or as already known (explanation)?
               - text: Finding the conclusion
                 why: Ask what the speaker wants you to believe or do. Position in the passage tells you nothing.
               - text: Deciding which sentences belong on the map
                 why: A sentence belongs if it is the conclusion or a reason for it. Background stays off.
               - text: Deciding whether reasons share an arrow
-                why: Use the cover test, and read each arrow aloud as "…, so …".
+                why: Cover one reason and ask whether the other still works alone. If it does, it gets its own arrow. Then read each arrow aloud as "…, so …".
               - text: Using the mapping tool
                 why: The guided map in this activity can be done again at any time. Try it once more to get used to the tool.
               - text: None of it was hard
