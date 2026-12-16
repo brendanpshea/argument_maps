@@ -1,5 +1,5 @@
 import { useMemo } from 'react';
-import type { CounterexampleCheck } from '../grading/activity';
+import { feedbackText, type CounterexampleCheck } from '../grading/activity';
 import { filledSentences, keyText, partsOf, termLabel } from '../groups/counterexampleStep';
 import type { CounterexampleState, CounterexampleStepData, TermLetter } from '../model/types';
 import { Chip, FormLetters, FormWords } from './FormChips';
@@ -43,7 +43,7 @@ export function CounterexampleStep({ stepIndex, data, state, check, showModel, o
       <div className="quiz-feedback" aria-live="polite">
         <p className="quiz-wrong">
           <span aria-hidden="true">✗ </span>
-          {/^Choose /.test(fb.message) ? null : <strong>Not quite. </strong>}{fb.message}
+          {feedbackText(fb.message).lead ? <strong>Not quite. </strong> : null}{feedbackText(fb.message).text}
         </p>
         {extra && (
           <p className="venn-hint">
@@ -76,7 +76,7 @@ export function CounterexampleStep({ stepIndex, data, state, check, showModel, o
 
       {data.findForm && !formRight && (
         <fieldset className={`quiz-question${check?.form && !check.form.right ? ' is-wrong' : ''}`} disabled={!!showModel}>
-          <legend>Which form does this argument have? Each letter stands for one term, and a letter stands for the same term every time.</legend>
+          <legend>Which form does this argument have? Keep the logical words (all, no, not, is, so); put a letter in place of each piece of content. A letter stands for the same piece of content every time.</legend>
           <div className="quiz-options">
             {data.findForm.options.map((o, k) => (
               <label key={k} className="quiz-option">

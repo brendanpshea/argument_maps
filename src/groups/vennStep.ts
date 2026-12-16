@@ -171,35 +171,45 @@ export const sentence = (s: Statement, names: Names) => `${upper(statementText(s
 /** A statement inside a sentence ("says all wizards are ...": the quantifier lower-cased, a name left alone). */
 export const inline = (s: Statement, names: Names) => (mentionsX(s) ? statementText(s, names) : lower(statementText(s, names)));
 
-/** "wizards only", "both wizards and people who own a hat", "outside every circle", "wizards and cats, but not hat-owners". */
+const quoted = (names: Names, g: GroupId) => `'${gname(names, g)}'`;
+/** "the 'wizards' circle", "the 'wizards' and 'cats' circles". */
+const circles = (names: Names, gs: GroupId[]) => (gs.length === 1 ? `the ${quoted(names, gs[0])} circle` : `the ${list(gs.map((g) => quoted(names, g)))} circles`);
+
+/**
+ * A part of the picture in plain words: "inside both circles", "inside the 'wizards' circle only", "outside both circles",
+ * "inside the 'wizards' and 'cats' circles, but outside the 'hat-owners' circle".
+ */
 export function regionLabel(region: Region, groups: GroupId[], names: Names): string {
-  if (region === OUT) return groups.length === 2 ? 'outside both circles' : 'outside every circle';
+  if (region === OUT) return groups.length === 2 ? 'outside both circles' : 'outside all three circles';
   const inside = regionGroups(region);
   const outside = groups.filter((g) => !inside.includes(g));
-  if (!outside.length) return groups.length === 2 ? `both ${gname(names, inside[0])} and ${gname(names, inside[1])}` : `all three: ${list(inside.map((g) => gname(names, g)))}`;
-  if (inside.length === 1) return `${gname(names, inside[0])} only`;
-  return `${list(inside.map((g) => gname(names, g)))}, but not ${list(outside.map((g) => gname(names, g)))}`;
+  if (!outside.length) return groups.length === 2 ? 'inside both circles' : 'inside all three circles';
+  if (inside.length === 1) return `inside ${circles(names, inside)} only`;
+  return `inside ${circles(names, inside)}, but outside ${circles(names, outside)}`;
 }
 
-/** "in wizards only", but "outside both circles" as it is. */
-export const inRegion = (label: string) => (label.startsWith('outside') ? label : `in ${label}`);
+/** A part of the picture as "inside ..." or "outside ..." (a region label already says which). */
+export const inRegion = (label: string) => (/^(inside|outside) /.test(label) ? label : `inside ${label}`);
 
 /** The group whose outline separates two neighbouring regions. */
 export const lineGroup = (a: Region, b: Region): GroupId => [...regionGroups(a), ...regionGroups(b)].find((g) => inGroup(a, g) !== inGroup(b, g))!;
 
-/** "the wizards line inside hat-owners", "the hat-owners line outside wizards", "the wizards line inside hat-owners and outside cats". */
+/**
+ * A line between two neighbouring parts in plain words: "on the edge of the 'wizards' circle, inside the 'hat-owners' circle (could be in or
+ * out of 'wizards')": the mark is on that outline, so it is not known whether it is in the circle or not.
+ */
 export function lineLabel(a: Region, b: Region, groups: GroupId[], names: Names): string {
   const g = lineGroup(a, b);
   const others = groups.filter((o) => o !== g);
   const inside = others.filter((o) => inGroup(a, o));
   const outside = others.filter((o) => !inGroup(a, o));
-  const where = [inside.length ? `inside ${list(inside.map((o) => gname(names, o)))}` : '', outside.length ? `outside ${list(outside.map((o) => gname(names, o)))}` : ''].filter(Boolean).join(' and ');
-  return `the ${gname(names, g)} line ${where}`;
+  const where = [inside.length ? `inside ${circles(names, inside)}` : '', outside.length ? `outside ${circles(names, outside)}` : ''].filter(Boolean).join(' and ');
+  return `on the edge of the ${quoted(names, g)} circle${where ? `, ${where}` : ''} (could be in or out of ${quoted(names, g)})`;
 }
 
-/** Where a mark is, in words ("in wizards only", "on the wizards line inside hat-owners"). */
+/** Where a mark is, in words ("inside the 'wizards' circle only", "on the edge of the 'wizards' circle, ..."). */
 export function placeWords(regions: Region[], groups: GroupId[], names: Names): string {
-  return regions.length === 1 ? inRegion(regionLabel(regions[0], groups, names)) : `on ${lineLabel(regions[0], regions[1], groups, names)}`;
+  return regions.length === 1 ? regionLabel(regions[0], groups, names) : lineLabel(regions[0], regions[1], groups, names);
 }
 
 // ---------------------------------------------------------------------------------------------

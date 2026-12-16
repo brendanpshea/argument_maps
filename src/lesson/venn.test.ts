@@ -8,7 +8,7 @@ import { adjacent, buildVennStep, gradeVennDiagram, gradeVennVerdict, keyAnswer,
 import { renderStudentVenn, vennLayout } from '../groups/vennTargets';
 import type { CountState, Lesson, VennState } from '../model/types';
 import { freshProgress, resetKeepingCredit, validProgress } from '../storage/progress';
-import { activityCredit, ESCAPE, lessonScore, questionCredit, scoreFloor, vennWeights } from '../storage/score';
+import { activityCredit, ESCAPE, lessonScore, scoreFloor, vennWeights } from '../storage/score';
 import { decodeProgress, encodeProgress, lessonKey } from '../storage/suspend';
 import { compileLesson } from './compile';
 
@@ -141,14 +141,14 @@ describe('places and names', () => {
   });
   it('names regions in words', () => {
     const names = { plural: { A: 'wizards', B: 'hat-owners', C: 'cats' } };
-    expect(regionLabel('A', ['A', 'B'], names)).toBe('wizards only');
-    expect(regionLabel('A&B', ['A', 'B'], names)).toBe('both wizards and hat-owners');
+    expect(regionLabel('A', ['A', 'B'], names)).toBe("inside the 'wizards' circle only");
+    expect(regionLabel('A&B', ['A', 'B'], names)).toBe('inside both circles');
     expect(regionLabel('out', ['A', 'B'], names)).toBe('outside both circles');
-    expect(regionLabel('A&B', ['A', 'B', 'C'], names)).toBe('wizards and hat-owners, but not cats');
-    expect(regionLabel('A&B&C', ['A', 'B', 'C'], names)).toBe('all three: wizards, hat-owners and cats');
+    expect(regionLabel('A&B', ['A', 'B', 'C'], names)).toBe("inside the 'wizards' and 'hat-owners' circles, but outside the 'cats' circle");
+    expect(regionLabel('A&B&C', ['A', 'B', 'C'], names)).toBe('inside all three circles');
     const vl = vennLayout(['A', 'B'], { plural: { A: 'wizards', B: 'hat-owners' }, x: 'Zed' });
-    expect(vl.byId.get('B|A&B')!.label).toBe('the wizards line inside hat-owners');
-    expect(vl.byId.get('out|A')!.label).toBe('the wizards line outside hat-owners');
+    expect(vl.byId.get('B|A&B')!.label).toBe("on the edge of the 'wizards' circle, inside the 'hat-owners' circle (could be in or out of 'wizards')");
+    expect(vl.byId.get('out|A')!.label).toBe("on the edge of the 'wizards' circle, outside the 'hat-owners' circle (could be in or out of 'wizards')");
   });
 });
 
@@ -167,7 +167,7 @@ describe('venn grading: what is off first', () => {
     expect(gradeVennDiagram(valid, { shaded: ['A', 'B'], mark: 'A&B' }, true).focus).toEqual({ kind: 'clear', region: 'B' });
   });
   it('names a part shaded that the premises say nothing about', () => {
-    expect(gradeVennDiagram(valid, { shaded: ['A', 'B'], mark: 'A&B' }).message).toMatch(/^You shaded a part the premises say nothing about: people who own a hat only\. .*tap it again to clear it/);
+    expect(gradeVennDiagram(valid, { shaded: ['A', 'B'], mark: 'A&B' }).message).toMatch(/^You shaded a part the premises say nothing about: inside the 'people who own a hat' circle only\. .*tap it again to clear it/);
   });
   it('asks for the mark, and explains it by premise', () => {
     expect(gradeVennDiagram(valid, { shaded: ['A'], ...noMark }).message).toMatch(/^Now place the mark for the Scarecrow\. Premise 2 says the Scarecrow is a wizard/);
@@ -209,7 +209,7 @@ describe('venn grading: what is off first', () => {
     expect(d.valid).toBe(true);
     expect(gradeVennVerdict(d, 'invalid').message).toBe('Your picture is right. Now look again: are all the parts of the wizards circle outside the cats circle shaded in your picture?');
     // Two parts to shade for one premise in a three-circle picture.
-    expect(gradeVennDiagram(d, { shaded: [], mark: null }).message).toMatch(/^Premise 1 says all wizards are hat-owners\. So the parts of the wizards circle outside the hat-owners circle are empty\. Shade them \(wizards only; wizards and cats, but not hat-owners\)\.$/);
+    expect(gradeVennDiagram(d, { shaded: [], mark: null }).message).toMatch(/^Premise 1 says all wizards are hat-owners\. So the parts of the wizards circle outside the hat-owners circle are empty\. Shade them \(inside the 'wizards' circle only; inside the 'wizards' and 'cats' circles, but outside the 'hat-owners' circle\)\.$/);
   });
 });
 
@@ -277,7 +277,7 @@ describe('count grading', () => {
     expect(wrong(26)).toMatch(/every dot in the picture/);
     expect(wrong(19)).toMatch(/all the dots in the mornings the ferry stays in port circle/);
     expect(wrong(3)).toMatch(/other group of dots/);
-    expect(wrong(5)).toMatch(/Count inside the gale mornings circle only.*The diamond for Friday is not a dot/);
+    expect(wrong(5)).toMatch(/Count inside the gale mornings circle only.*Friday is not one of the dots/);
     expect(wrong(5, true)).toMatch(/Hint: the dots where the two circles overlap/);
   });
   it('gives the automatic strength hints, for strong and for weak', () => {
@@ -323,16 +323,16 @@ describe('scoring of venn and count steps', () => {
   });
   it('earns full credit with no wrong checks, and loses a part\'s credit by its own tries', () => {
     expect(lessonScore(l, progress([[0, 0], [0, 0], [0], [0, 0, 0]]))).toBe(100);
-    // Generous: the first wrong check is free; then 10% of that part each.
+    // Generous: like a map step, full credit once passed, however many checks.
     expect(lessonScore(l, progress([[1, 1], [1, 1], [1], [1, 1, 1]]))).toBe(100);
-    const generous = activityCredit([2, 1], [3, 0], 'generous');
-    expect(generous).toBeCloseTo((2 * questionCredit(3, 'generous') + 1) / 3);
+    expect(activityCredit([2, 1], [3, 0], 'generous')).toBe(1);
+    expect(activityCredit([2, 1], [30, 30], 'generous')).toBe(1);
     expect(activityCredit([2, 1], [2, 0], 'strict')).toBeCloseTo((2 * 0.64 + 1) / 3);
     expect(activityCredit([1], [1], 'strict')).toBeCloseTo(0.8);
   });
   it('earns nothing until the step is passed, and has a floor', () => {
     expect(lessonScore(l, progress([[0, 0], [0, 0], [0], [0, 0, 0]], [1, 1, null, 2 / 3]))).toBe(50);
-    expect(scoreFloor(l)).toBe(60);
+    expect(scoreFloor(l)).toBe(100);
     expect(scoreFloor({ ...l, grading: 'strict' })).toBeLessThan(5);
   });
   it('a venn step has no escape (no map to reveal)', () => {

@@ -1,5 +1,6 @@
 import { useMemo } from 'react';
 import { renderGroupsSvg } from '../groups/draw';
+import { feedbackText } from '../grading/activity';
 import { countBlock, countQuestion, STRENGTH_QUESTION } from '../groups/countStep';
 import { statementText } from '../groups/model';
 import type { CountState, CountStepData } from '../model/types';
@@ -41,7 +42,7 @@ export function CountStep({ stepIndex, data, state, feedback, showModel, onPick 
       <figure className="count-picture">
         <div className="count-svg" dangerouslySetInnerHTML={{ __html: svg }} />
         <figcaption className="hint count-legend">
-          <span className="count-diamond" aria-hidden="true">◆</span> {x} is the new case. It is not one of the dots, so it is not drawn in the picture and is not counted.
+          {x} is the new case. It is not one of the dots, so it is not drawn in the picture and is not counted.
         </figcaption>
       </figure>
       {data.ask.map((a, i) => {
@@ -52,7 +53,8 @@ export function CountStep({ stepIndex, data, state, feedback, showModel, onPick 
           <div className="quiz-feedback" aria-live="polite">
             <p className="quiz-wrong">
               <span aria-hidden="true">✗ </span>
-              <strong>Not quite.</strong> {fb.messages.join(' ')}
+              {feedbackText(fb.messages.join(' ')).lead && <strong>Not quite. </strong>}
+              {feedbackText(fb.messages.join(' ')).text}
             </p>
           </div>
         );

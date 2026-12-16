@@ -476,7 +476,16 @@ export const distinctTerms = (d: Pick<CounterexampleStepData, 'letters'>, picks:
   const groups = d.letters.flatMap((l, i) => (l === 'x' || !picks[i] ? [] : [picks[i]!]));
   return new Set(groups).size === groups.length;
 };
-/** Check needs a term for every letter, and a different term for each of A, B and C. */
+/** "A and B", "A, B and C": the group letters of the form (not x), which need different terms. Empty when there is only one. */
+export function groupLetterList(d: Pick<CounterexampleStepData, 'letters'>): string {
+  const gs = d.letters.filter((l) => l !== 'x');
+  return gs.length < 2 ? '' : `${gs.slice(0, -1).join(', ')} and ${gs[gs.length - 1]}`;
+}
+
+/** "a different one for each of A and B" (with `noun` "term": "a different term for each of ..."), or '' when the form has one group letter. */
+export const differentNote = (d: Pick<CounterexampleStepData, 'letters'>, noun = 'one'): string => (groupLetterList(d) ? `a different ${noun} for each of ${groupLetterList(d)}` : '');
+
+/** Check needs a term for every letter, and a different term for each group letter (A, B and C, as the form has them). */
 export const canCheckTerms = (d: Pick<CounterexampleStepData, 'letters'>, picks: (string | null)[]) => complete(d, picks) && distinctTerms(d, picks);
 
 /** Does the fact table make every premise true and the conclusion false under these picks? */
@@ -523,7 +532,7 @@ export interface CounterexampleFeedback {
  */
 export function gradeCounterexample(d: CounterexampleStepData, picks: (string | null)[], direct = false): CounterexampleFeedback {
   if (!complete(d, picks)) return { right: false, message: `Choose a term for every letter (${d.letters.join(', ')}).` };
-  if (!distinctTerms(d, picks)) return { right: false, message: 'Use a different term for each of A, B and C.' };
+  if (!distinctTerms(d, picks)) return { right: false, message: groupLetterList(d) ? `Use ${differentNote(d, 'term')}.` : 'Choose a term for every letter.' };
   const a = assignmentOf(d.letters, picks);
   const arg = formArg(d);
   const tail = d.valid ? ' If you think no terms can work, use the button "No terms will work: this form is valid".' : '';
@@ -551,11 +560,17 @@ export function gradeCounterexample(d: CounterexampleStepData, picks: (string | 
   return wrong(`Your premises are true, but the facts do not settle whether your conclusion is true or false. Look for terms that make the conclusion plainly false.${tail}`);
 }
 
-/** The button "No terms will work: this form is valid". Wrong for an invalid form: the feedback offers a hint assignment. */
-export function gradeDeclareValid(d: CounterexampleStepData): CounterexampleFeedback {
+/**
+ * The button "No terms will work: this form is valid". Wrong for an invalid form. The message does not say how to find a counterexample;
+ * only `direct` (after ESCAPE.hintAfter wrong tries) names ONE term of a working answer.
+ */
+export function gradeDeclareValid(d: CounterexampleStepData, direct = false): CounterexampleFeedback {
   if (d.valid) return { right: true };
-  const base = d.hints.counterexample ?? 'This form is invalid, so some terms do work. Look for terms that make every premise true and the conclusion false.';
-  return { right: false, message: d.hint && !d.hints.counterexample ? `${base} Hint: try ${describeChoice(d, d.hint)}.` : base };
+  const base = d.hints.counterexample ?? 'This form is not valid: some choice of terms makes the premises true and the conclusion false. Keep looking.';
+  if (!direct || !d.hint || d.hints.counterexample) return { right: false, message: base };
+  const k = 0;
+  const h = picksOf(d, d.hint);
+  return { right: false, message: base, hint: `Hint: in one counterexample, ${d.letters[k] === 'x' ? 'x stands for' : `${d.letters[k]} stands for`} ${termName(d.letters[k], h[k]!)}.`, focus: { letter: d.letters[k], id: h[k]! } };
 }
 
 /** The "what does it show" question. */

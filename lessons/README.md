@@ -551,9 +551,11 @@ pictures use). Compile errors say what is wrong with the argument.
   individual); `hints: verdict` replaces the verdict message.
 - **Parts and credit.** Draw mode has two parts: the diagram (2 points) and the
   verdict (1 point); read mode has the verdict (1 point). A part locks when
-  right, and each part counts its own wrong checks like a quiz question; the
-  verdict is judged once the diagram is right. The step is passed when every
-  part is right, and then earns the weighted mean of its parts' credit.
+  right, and each part counts its own wrong checks; the verdict is judged once
+  the diagram is right. The step is passed when every part is right. Under
+  `generous` grading a passed step earns full credit, as a passed map step does
+  (it is a drawing you can revise, not a one-shot question); under `strict` it
+  earns the weighted mean of its parts' credit (0.8 ^ wrong checks each).
 
 ### `task: count`: read the count, then judge
 
@@ -597,12 +599,13 @@ pictures use). Compile errors say what is wrong with the argument.
 - Each asked part is worth 1 point, locks when right and counts its own wrong
   checks.
 
-Scoring of both steps follows the quiz step (see [Grading](#grading)). Neither
+Scoring of both steps is described under [Grading](#grading). Neither
 step has the "stronger hint / show me the map" escape. See `sample-venn.yaml`.
-To try one in the play-test tool: `show` names every part and line, `answer`
-takes `{"shade":["A"],"x":"B|A&B","verdict":"invalid"}` (venn: `x` is a part, or
-two parts joined by `|` for the line between them; leave it out when there is no
-individual) or `{"count":17,"strength":"strong","weaken":2}` (count).
+To try one in the play-test tool (see [Play-testing in text](#play-testing-in-text)):
+`show` names every part and line, and `answer` takes
+`{"shade":[<part ids>],"x":<place id>,"verdict":"valid"|"invalid"}` (venn: `x` is a
+part, or two parts joined by `|` for the line between them; leave it out when
+there is no individual) or `{"count":<number>,"strength":"strong"|"weak","weaken":<option number>}` (count).
 
 ### `task: counterexample`: choose terms for the form
 
@@ -636,8 +639,10 @@ individual) or `{"count":17,"strength":"strong","weaken":2}` (count).
   the original conclusion is false, the original premises are false). Valid forms have no second part: Check of terms is only
   exploring (it costs nothing) and the button **No terms will work: this form is valid** is the answer (wrong, with a hint, for an
   invalid form).
+- Finding the form (`find_form`) is taught as: keep the logical words (all, no, not, is, so) and put a letter in place of each piece of
+  content. Instructions and hints should say it that way, not as "rewrite with all and no".
 - Scoring: counterexample 2 points, "what does it show" 1, `find_form` 1 (first). Each part locks when right and counts its own
-  wrong checks, like the other activity steps.
+  wrong checks (used by `strict` grading; `generous` gives a passed step full credit, as for a map step).
 - **Generated steps**: `generate: { forms: [all-chain, converse, ...], seed: 11 }` replaces `form`, `premises`, `conclusion`,
   `terms` and `choices`: the original argument is drawn from the bank with *different* terms (its premises need not be true), the
   offered terms are generated, and the seed goes into the lesson key and the saved data. `choices: auto` with `seed:` makes the
@@ -667,8 +672,33 @@ The finished table (as in the `world` deck block) is shown; the student picks th
 conclusion is true in all of them". One part, 1 point. The compile check cross-checks the table against `checkValidity`. A step that
 could need more than 12 student taps gives a warning on `Lesson.warnings` (shown by `playtest list`).
 
-Play-test answers: counterexample `{"form":2,"terms":{"A":"dogs","B":"mammals","x":"bessie"},"show":1}` (add `"declare":true` for the
-valid-form button; one call chains the parts); world `{"case":3}` or `{"case":"none"}`.
+Play-test answers: counterexample `{"form":<option number>,"terms":{"A":"<term>","B":"<term>","x":"<term>"},"show":<option number>}`
+(a valid form is played with terms to try, or `{"declare":true}` for the button "No terms will work", and has no `show`; one call
+chains the parts that follow); world `{"case":<case number>}` or `{"case":"none"}`.
+
+## Play-testing in text
+
+`scripts/playtest.ts` lets an agent (or you) work a lesson as a student sees it, in text, graded by the app's real grading code:
+
+```
+NODE_PATH=/opt/node22/lib/node_modules npx tsx scripts/playtest.ts <command> ...
+  list <lesson-id>                      the steps, and which can be played
+  show <lesson-id> <n>                  what the student sees on step n, and the answer format (a placeholder shape, never an answer)
+  answer <lesson-id> <n> '<json>'       grade an answer and print the feedback
+  reset <lesson-id>                     forget this session's answers on the lesson
+  report <lesson-id> [--sessions a,b]   tries and first-try results across sessions
+  selftest <lesson-id>|all              feed every step its model answer
+```
+
+**Sessions.** What has been answered, and which parts are locked as right, is stored per *session*. Give every tester its own
+(`--session <name>` on any command, or `PLAYTEST_SESSION=<name>` in its environment). Without one, everybody shares the session
+`default` and sees each other's answers, locked parts and attempt numbers. Every command prints the session it used on its first
+line. The files are `<tmp>/playtest/<session>.jsonl` (set `PLAYTEST_DIR` to move them). A step that is complete stays complete:
+a later answer to it is not graded (use `reset`).
+
+Playable: quiz, venn, count, counterexample, world, conclusion and map steps, and evaluate steps (the answer is
+`{"1":{"type":"deductive"|"inductive","quality":"valid"|"invalid"|"strong"|"weak"},"2":{...}}`, keyed by the link numbers `show` lists;
+`quality` only when the step asks for it). Not playable: highlight claim mode and reword steps.
 
 ## Parts: several passages in one lesson
 
@@ -793,8 +823,8 @@ passed so far. What a passed step earns:
 | quiz step | mean of its questions' credit | mean of its questions' credit |
 | quiz question (each `classify` item and each `match` pair is one) | first wrong check free, then −0.1 each, never below 0.6 | 0.8 ^ wrong checks |
 | poll | not graded | not graded |
-| venn step (draw: diagram 2, verdict 1; read: verdict 1) / count step (each asked part 1) | weighted mean of its parts' credit | weighted mean of its parts' credit |
-| a part of a venn or count step | first wrong check free, then −0.1 each, never below 0.6 | 0.8 ^ wrong checks |
+| venn, count, counterexample or world step | 1 (like a map step: they are tasks you build and revise, so checking costs nothing) | weighted mean of its parts' credit |
+| a part of such a step (weights: venn diagram 2, verdict 1; count parts 1 each; counterexample 2 and 1; world cells 2, row 1) | (not separate: the step earns 1) | 0.8 ^ wrong checks |
 | a step passed by **Show me the map** | 0.5 | (not offered) |
 
 Wrong checks are counted per step (per question in a quiz) until it is first
@@ -835,8 +865,12 @@ The numbers (3, 6, 0.5, and the quiz 0.1 and 0.6) are in `src/storage/score.ts`
 (`ESCAPE`, `GENEROUS_QUIZ`).
 
 With `generous`, a student who finishes every step without showing a map can't
-score below the share of mapping steps plus 0.6 × the share of quiz steps:
-87% for Activity 1 and 82% for Activity 2 (12 and 10).
+score below the share of mapping, venn, count, counterexample and world steps
+plus 0.6 × the share of quiz steps: 87% for Activity 1 and 82% for Activity 2
+(12 and 10). (A venn, count, counterexample or world step is a construction
+task like a map, so once passed it earns full credit under `generous`; only
+quiz questions can drop to 0.6.) For example, 10 such steps, 6 map or evaluate
+steps and 4 quiz steps score at least 92%.
 Showing every map as well, the floor is 54% and 55%.
 
 Students see these rules in **How this is graded**, under the step's controls

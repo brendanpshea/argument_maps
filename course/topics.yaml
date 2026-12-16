@@ -216,13 +216,13 @@ topics:
   - { id: crocodile-ticking,  unit: 4, home: u04, match: [tick exactly like, 'pirates hear(d)? ticking'] }
   - { id: chef-knives,        unit: 4, home: u04, match: [kitchen knives] }
   - { id: boiled-eggs-gym,    unit: 4, home: u04, match: [boiled for ten minutes, my gym] }
-  - { id: tinker-bell-warning, unit: 4, home: u04, match: ["warned Peter's band", Tinker Bell hates me] }
   - { id: carroll-babies-march, unit: 4, home: u04, match: [soldiers can march, babies cannot march] }
   - { id: michael-asleep,     unit: 4, home: u04, match: [asleep since seven] }
   - { id: experience-proves-itself, unit: 4, home: u04, match: [reasoning from experience is reliable, bridges held] }
   - { id: tin-needs-no-food,  unit: 4, home: u04, match: ['needs? to eat'] }
   - { id: pirates-asleep-midnight, unit: 4, home: u04, match: [asleep by midnight] }
   - { id: rabbit-fan-gloves,  unit: 4, home: u04, match: [Mary Ann] }
+  - { id: scarecrow-fire,     unit: 4, home: u04, match: [afraid of fire] }
   # activity 3 (u03): maps and warm-up exchanges, all set in the space-crews world
   - { id: ghost-fuel-pump,    unit: 3, home: u03, match: [fuel pump, Hondo] }
   - { id: nevarro-smuggler,   unit: 3, home: u03, match: [card table, Nevarro] }

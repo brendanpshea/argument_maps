@@ -144,7 +144,7 @@ export interface CountFeedback {
   message?: string;
 }
 
-/** The count: wrong answers say which circle to count in, and that the diamond is not counted. */
+/** The count: wrong answers say which circle to count in, and that the new case is not counted. */
 export function gradeCount(d: CountStepData, value: number | null, direct = false): CountFeedback {
   if (value === null || !Number.isFinite(value)) return { right: false, message: 'Type a number.' };
   if (value === d.count) return { right: true };
@@ -157,17 +157,21 @@ export function gradeCount(d: CountStepData, value: number | null, direct = fals
   else if (value === total && total !== d.of) message = `That counts every dot in the picture. Count only the dots inside ${here}.`;
   else if (value === inTarget && inTarget !== d.of) message = `That counts all the dots in ${there}, including some outside ${here}. Count only the dots inside ${here}.`;
   else if (value === d.of - d.count) message = `That is the other group of dots: the ones that ${negated(d) ? 'ARE' : 'are NOT'} in ${there}. Count the other ones.`;
-  else message = `Not quite. Count inside ${here} only (${d.names.x} is in ${gname(d, d.placedIn)}, so these are the cases that matter), and then count how many of those dots ${negated(d) ? 'are NOT in' : 'are also in'} ${there}. The diamond for ${d.names.x} is not a dot, so it is not counted.`;
+  else message = `Count inside ${here} only (${d.names.x} is in ${gname(d, d.placedIn)}, so these are the cases that matter), and then count how many of those dots ${negated(d) ? 'are NOT in' : 'are also in'} ${there}. ${d.names.x} is not one of the dots, so it is not counted.`;
   if (direct && !fixed) message += ` Hint: the dots ${negated(d) ? `inside ${here} but outside ${there}` : `where the two circles overlap`} are the ones to count.`;
   return { right: false, message: fixed ?? message };
 }
 
-/** Strong or weak: the automatic hint asks whether the new case could easily be one of the other dots. */
-export function gradeStrength(d: CountStepData, pick: 0 | 1 | null): CountFeedback {
+/**
+ * Strong or weak: the automatic hint asks whether the new case could easily be one of the other dots. It states the count, so it is given only
+ * once the count is right (`countKnown`; a step that does not ask for the count always has it): until then the hint does not give the number away.
+ */
+export function gradeStrength(d: CountStepData, pick: 0 | 1 | null, countKnown = true): CountFeedback {
   if (pick === null) return { right: false, message: 'Choose strong or weak.' };
   const answer = pick === 0 ? 'strong' : 'weak';
   if (answer === d.strength) return { right: true };
   if (d.hints.strength) return { right: false, message: d.hints.strength };
+  if (!countKnown) return { right: false, message: 'Get the count right first; then ask yourself whether it would be surprising if the new case were one of the dots that does not fit.' };
   const others = d.of - d.count;
   const x = d.names.x;
   const claim = negated(d) ? `are not ${gname(d, d.target)}` : `are ${gname(d, d.target)}`;

@@ -95,8 +95,18 @@ describe('generous grading', () => {
     // Revealing every mapping step as well: the lowest a finishing student can go.
     expect(scoreFloor(load('u01-arguments-and-explanations.yaml'), 1000, true)).toBe(53);
     expect(scoreFloor(load('u02-structure.yaml'), 1000, true)).toBe(55);
-    // (The venn, count and counterexample samples have only steps that, like quiz steps, floor at 60%.)
-    for (const f of lessonFiles.filter((f) => f !== 'sample-venn.yaml' && f !== 'sample-counterexample.yaml')) expect(scoreFloor(load(f)), f).toBeGreaterThanOrEqual(80);
+    for (const f of lessonFiles) expect(scoreFloor(load(f)), f).toBeGreaterThanOrEqual(80);
+  });
+
+  it('venn, count, counterexample and world steps guarantee what a map step does (full credit once passed)', () => {
+    const steps = [{ task: 'venn' as const, venn: { mode: 'draw' as const } }, { task: 'count' as const, count: { ask: [1, 2, 3] } }, { task: 'counterexample' as const, counterexample: { valid: false } }, { task: 'world' as const, world: { mode: 'fill' as const } }];
+    expect(scoreFloor({ grading: 'generous', steps })).toBe(100);
+    expect(scoreFloor({ grading: 'generous', steps: [...steps, { task: 'structure' as const }] })).toBe(100);
+    // Strict grading is unchanged: misses cost.
+    expect(scoreFloor({ grading: 'strict', steps })).toBeLessThan(5);
+    // 10 activity + 6 map/evaluate + 4 quiz steps, quizzes at their 0.6 floor: 10 + 6 + 2.4 of 20.
+    const mix = [...steps.slice(0, 1), ...Array(9).fill(steps[0]), ...Array(6).fill({ task: 'structure' as const }), ...Array(4).fill({ task: 'quiz' as const, questions: [{ poll: false }] })];
+    expect(scoreFloor({ grading: 'generous', steps: mix })).toBe(92);
   });
 });
 

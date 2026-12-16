@@ -14,6 +14,25 @@ import { gradeQuestion, type Verdict } from './quiz';
  * feedback gets more direct (a piece of the diagram is shown; the count says which dots to count).
  */
 
+/** Messages that ask for an answer (nothing was wrong yet): shown without "Not quite." in front. */
+const PROMPT = /^(Choose|Type|Use a different) /;
+
+/** The message of a wrong check without a leading "Not quite." (the screen adds its own), or '' when empty. */
+export const plainWrong = (message?: string): string => (message ?? '').replace(/^\s*Not quite\.?\s*/i, '').trim();
+
+/** A wrong-check message as the screen shows it: `lead` says whether "Not quite." goes in front (not for a message that only asks for an answer), `text` has no "Not quite." of its own. */
+export function feedbackText(message?: string): { lead: boolean; text: string } {
+  const text = plainWrong(message);
+  return { lead: !PROMPT.test(text), text };
+}
+
+/** What a screen reader hears after a check that was not right: "Not quite. <message>", or just the message when it only asks for an answer. */
+export function wrongAnnouncement(message?: string): string {
+  const m = plainWrong(message);
+  if (!m) return 'Not quite.';
+  return PROMPT.test(m) ? m : `Not quite. ${m}`;
+}
+
 // ---------------------------------------------------------------------------------------------
 // Venn
 
@@ -139,7 +158,10 @@ export function checkCount(d: CountStepData, state: CountState): { state: CountS
       right = f.right;
       messages = f.message ? [f.message] : [];
     } else if (a === 'strength') {
-      const f = gradeStrength(d, pick === null ? null : (pick as 0 | 1));
+      // The default hint states the count: only once the count part (if asked) is right, now or on this check.
+      const ci = d.ask.indexOf('count');
+      const countKnown = ci < 0 || state.right[ci] || (state.picks[ci] !== null && state.picks[ci] === d.count);
+      const f = gradeStrength(d, pick === null ? null : (pick as 0 | 1), countKnown);
       right = f.right;
       messages = f.message ? [f.message] : [];
     } else {
@@ -243,7 +265,11 @@ export function checkCounterexample(d: CounterexampleStepData, state: Counterexa
     if (declare) {
       const fb = gradeDeclareValid(d);
       if (fb.right) next.right[P.cx] = true;
-      else next.misses[P.cx] += 1;
+      else {
+        next.misses[P.cx] += 1;
+        out.terms = gradeDeclareValid(d, next.misses[P.cx] >= ESCAPE.hintAfter);
+        return out;
+      }
       out.terms = fb;
       return out;
     }
@@ -264,7 +290,8 @@ export function checkCounterexample(d: CounterexampleStepData, state: Counterexa
   }
   if (!d.valid && !next.right[P.show]) {
     const fb = gradeShow(d, state.show);
-    if (state.show === null) return { ...out, show: fb };
+    // The counterexample was just found by this check: the question about it appears now, and has not been answered, so there is nothing to say about it yet.
+    if (state.show === null) return state.right[P.cx] ? { ...out, show: fb } : out;
     if (fb.right) next.right[P.show] = true;
     else {
       next.misses[P.show] += 1;

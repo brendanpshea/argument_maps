@@ -12,11 +12,11 @@ export function Chip({ letter, children }: { letter: TermLetter; children?: stri
   );
 }
 
-/** A sentence as words and chips. `compact`: chips show only their letters (the form); otherwise the term's words too. */
+/** A sentence as logical words (bold: all, no, not, is, are) and chips. `compact`: chips show only their letters (the form); otherwise the term's words too. */
 export function ChipLine({ pieces, compact }: { pieces: Piece[]; compact?: boolean }) {
   return (
     <>
-      {pieces.map((p, i) => (p.letter ? <Chip key={i} letter={p.letter}>{compact ? undefined : p.text}</Chip> : <span key={i}>{p.text}</span>))}
+      {pieces.map((p, i) => (p.letter ? <Chip key={i} letter={p.letter}>{compact ? undefined : p.text}</Chip> : <b key={i} className="logic-word">{p.text}</b>))}
     </>
   );
 }
@@ -50,8 +50,8 @@ export function FormLetters({ premises, conclusion, label = 'The form' }: FormLi
   );
 }
 
-/** The argument with "all" and "no" wording and each term as a chip with its letter (so the form shows through the words). */
-export function FormWords({ premises, conclusion, keyTerms, label = 'The argument with all and no, and each term marked' }: FormLines & { keyTerms: Key; label?: string }) {
+/** The argument with its logical words kept (in bold) and each term as a chip with its letter (so the form shows through the words). */
+export function FormWords({ premises, conclusion, keyTerms, label = 'The argument with its logical words kept, and each piece of content marked with its letter' }: FormLines & { keyTerms: Key; label?: string }) {
   return (
     <section className="form-lines form-words" aria-label={label}>
       <ol className="form-premises">

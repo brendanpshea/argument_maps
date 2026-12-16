@@ -7,7 +7,8 @@ import type { LessonProgress } from './progress';
  *
  * strict    conclusion and evaluate steps: MISS_FACTOR ** (wrong checks); quiz questions likewise,
  *           each on its own; other mapping steps: 1. No escape from a stuck step.
- * generous  (the default) every mapping step: 1, however many checks. Quiz questions: the first wrong
+ * generous  (the default) every mapping step: 1, however many checks. Venn, count, counterexample and world
+ *           steps likewise: 1 once passed (see `activityCredit`). Quiz questions: the first wrong
  *           check is free, each later one costs GENEROUS_QUIZ.missCost, never below GENEROUS_QUIZ.floor.
  *           A stuck mapping step offers a stronger hint after ESCAPE.hintAfter wrong checks, and after
  *           ESCAPE.revealAfter the model map, which passes the step for ESCAPE.revealCredit.
@@ -83,10 +84,13 @@ const activityWeights = (step: ScoredStep): number[] =>
   step.task === 'venn' ? vennWeights(step.venn?.mode ?? 'draw') : step.task === 'counterexample' ? counterexampleWeights(step.counterexample?.valid ?? false, !!step.counterexample?.findForm) : step.task === 'world' ? worldPartWeights(step.world?.mode ?? 'fill') : countWeights(step.count?.ask ?? []);
 
 /**
- * Credit (0–1) a passed venn, count, counterexample or world step has earned: the weighted mean of each part's credit (see `questionCredit`),
- * so a part that took more wrong checks earns less, exactly as a quiz question does.
+ * Credit (0–1) a passed venn, count, counterexample or world step has earned. Strict: the weighted mean of each part's credit
+ * (`MISS_FACTOR ** wrong checks`), so a part that took more wrong checks earns less, as a quiz question does. Generous: 1. These are
+ * multi-attempt construction tasks like map steps (not one-shot quiz questions), so, like a passed map step, a passed one earns full credit
+ * however many checks it took; the guaranteed minimum is the same as for a map step.
  */
 export function activityCredit(weights: number[], misses: number[], grading: Grading = 'strict'): number {
+  if (grading === 'generous') return 1;
   const total = weights.reduce((a, b) => a + b, 0);
   return weights.reduce((n, w, i) => n + w * questionCredit(misses[i] ?? 0, grading), 0) / total;
 }

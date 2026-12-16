@@ -3,27 +3,32 @@ title: "Activity 4: Guarantee and likelihood"
 description: >-
   Sort steps into guarantee, likely or neither, and name the family of an
   inductive argument; find the form of an argument and build counterexamples
-  to it by choosing terms; read and draw Venn diagrams; read count pictures;
+  to it by choosing terms; read and draw Venn diagrams; read count pictures and
   see that a counterexample does not make an inductive step weak; judge the
   reasoning on maps of Ida B. Wells's count and one of Lewis Carroll's logic
-  puzzles; choose "all" or "most" for a missing premise; and ask what is wrong
-  with proving that experience works by pointing to experience. Goes with
-  lectures 4A and 4B. About an hour and a half to two hours.
+  puzzles; choose "all" or "most" for a missing premise; and ask what is
+  wrong with proving that experience works by pointing to experience. Goes
+  with lectures 4A and 4B. About an hour and a quarter.
 
 # Practice items are set in the unit's world, classic-fantasy (Alice in Wonderland, Through
 # the Looking-Glass, The Wonderful Wizard of Oz, Peter Pan; the books are public domain).
 # Every argument is written for the course; no line of the books is quoted. Facts the items
-# rely on are recorded in course/worlds.yaml (added with this activity). Everyday items use
-# names from the lectures' sources: Lorina, Edith, Maud, Dora (women) and Willem, Charles,
-# Frank, Arthur (men). Topics registered in course/topics.yaml with home u04.
+# rely on are recorded in course/worlds.yaml. Everyday items use names from the lectures'
+# sources: Lorina, Edith, Maud, Dora (women) and Willem, Charles, Frank, Arthur (men). Topics
+# registered in course/topics.yaml with home u04.
 # Real passages (course/pool/u04.yaml, checked: page, quoted exactly as recorded):
 #   Ida B. Wells, A Red Record (1895), ch. 6: pool u04-wells-1115 (4A maps a different
 #     passage, from Southern Horrors).
 #   Lewis Carroll, Symbolic Logic (1896), Book 5 ch. 2: pool u04-carroll-babies-march. The
 #     quotation is split: the proposed argument is mapped in its own part, and his verdict ("There
-#     is no Conclusion") is shown in the closing quiz, with nothing left out.
+#     is no Conclusion") is quoted in the next step's instructions and in the closing quiz, with
+#     nothing left out.
 # The philosophy item (Dora and Arthur) is written for the course and quotes nobody.
 # The world table (4B's bridge to unit 5) is not practiced here, as 4B's Note says.
+#
+# Map steps have no completion text, so the "What this shows" sentence for a map part opens the
+# instructions of the step after it (Wells -> Carroll -> Wendy). Activity and quiz steps say it
+# in their `explain`.
 
 # The two sentences of Wells's count say the same thing from opposite sides (348 charged with rape;
 # the rest, nearly 700, lynched for other reasons), so either can carry the count.
@@ -32,120 +37,146 @@ equivalent:
 
 parts:
   # ------------------------------------------------------------------
-  # 1. The test, and the families
+  # 1. The test, hedges, and the families
   # ------------------------------------------------------------------
   - title: Guarantee or likelihood?
     steps:
       - task: quiz
-        title: Guarantee or likelihood? Which family?
+        title: Guarantee, likely or neither? Which family?
         instructions: >-
-          Two sorting tasks. First, every item is one short argument. To judge its step (the move from
-          the reasons to the conclusion), use this test. Imagine that every
-          premise is true, whatever you really think. Could the conclusion
-          still be false? If no, never, the premises guarantee the conclusion
-          (the step is called valid). If yes, but it would be a surprise, the
-          premises make the conclusion likely (strong). If yes, easily, they
-          give it little support (weak), and the answer is "Neither". Most
-          items are set in four old stories, Alice in Wonderland, Through the
-          Looking-Glass, The Wizard of Oz and Peter Pan. You don't need to
-          know them: in these stories animals talk and scarecrows walk, so you
-          can't judge an argument by what you already believe, and you have
-          to look at the step. Second, name the family. An argument that aims
-          at a guarantee is called deductive; one that aims at likelihood is
-          called inductive. Most arguments about the world are inductive,
-          because the conclusion says more than the premises do, and they fall
-          into six families, named by the way the conclusion goes beyond the
-          premises. A generalization goes from the cases seen to cases not
-          seen. A prediction goes from the past to the future. Authority (or
-          testimony) goes from what someone says to what is so. Analogy goes
-          from one case to a different case that is like it. Cause goes from
-          two things happening together to one producing the other. Best
-          explanation goes from some facts to what would explain them best.
-          People say all of these flatly, with no "probably", so the family is
-          a better guide than the wording.
+          This step practices the test from lecture 4A. Imagine that every
+          premise is true, whatever you really think, and try to tell a
+          story in which the conclusion is still false. If no such story is
+          possible, the premises guarantee the conclusion; if one is possible
+          but would be a surprise, they make it likely; if one comes easily,
+          they give it little support ("Neither"). Most items are set in four
+          old children's books (Alice in Wonderland, Through the
+          Looking-Glass, The Wizard of Oz and Peter Pan). You don't need to
+          know them: in them animals talk and scarecrows walk, so judge the
+          step, not whether the premises are true.
         questions:
           - classify:
-              prompt: Imagine the premises true. Could the conclusion still be false?
-              categories: ["Guarantee: no, never", "Likely: yes, but it would be a surprise", "Neither: yes, easily"]
+              prompt: Imagine the premises true. Can you tell a story in which the conclusion is false?
+              categories: ["Guarantee: no story is possible", "Likely: a story is possible, but surprising", "Neither: a story comes easily"]
               items:
                 - text: >-
                     Through the Looking-Glass. The Red Queen: "Every piece on
                     this board has to obey the rules of chess. Alice is a piece
                     on this board. So Alice has to obey the rules of chess."
-                  answer: "Guarantee: no, never"
+                  answer: "Guarantee: no story is possible"
                   hint: >-
                     Try to tell a story in which both premises are true and
                     Alice does not have to obey the rules. What would you have
                     to change?
                   explain: >-
-                    Any such story makes a premise false: either Alice is not
-                    on the board, or not every piece has to obey. Nothing is
-                    left over, so the premises guarantee the conclusion.
+                    Every such story makes a premise false: either Alice is not
+                    on the board, or not every piece has to obey. No story is
+                    left, so the premises guarantee the conclusion.
                 - text: >-
                     Lorina: "Every seat in row K is in the balcony. My ticket is
                     for a seat in row K. So my seat is in the balcony."
-                  answer: "Guarantee: no, never"
+                  answer: "Guarantee: no story is possible"
                   hint: Could her seat be in row K and not in the balcony, if every row K seat is in the balcony?
                   explain: >-
                     If both premises are true, there is nowhere else her seat
-                    could be. (Whether the premises really are true is a
-                    separate question.)
+                    could be, so they guarantee the conclusion. (Whether the
+                    premises really are true is a separate question.)
                 - text: >-
                     Peter Pan. Michael: "Every night this week the Never bird
                     has sat on her nest out on the lagoon. So she'll be on it
                     tonight."
-                  answer: "Likely: yes, but it would be a surprise"
+                  answer: "Likely: a story is possible, but surprising"
                   hint: >-
                     Could every past night be just as Michael says and the bird
                     be somewhere else tonight? If so, would that be a surprise?
                   explain: >-
-                    A week of nights makes tonight likely, but tonight is not
-                    one of the nights in the premise. She could leave the nest;
-                    it would be a surprise, not a contradiction.
+                    A story fits: tonight she leaves the nest. Tonight is not
+                    one of the nights in the premise, so that is possible, but
+                    after a week of nights it would be a surprise. The premises
+                    make the conclusion likely, not certain.
                 - text: >-
                     Willem: "Nine of the ten pears I've picked from this tree
                     were sweet. So the next one I pick will probably be sweet
                     too."
-                  answer: "Likely: yes, but it would be a surprise"
+                  answer: "Likely: a story is possible, but surprising"
                   hint: Grant the nine sweet pears. Could the next one be sour? How surprising would that be?
                   explain: >-
-                    The next pear could be the sour kind, like one of the ten
-                    already was, so this is no guarantee. But nine of ten makes
-                    a sweet one likely. Willem's "probably" claims no more than
-                    that.
+                    The next pear could be sour, as one of the ten already was,
+                    so there is a story; but nine of ten makes a sweet one
+                    likely. Willem's "probably" claims no more than that.
                 - text: >-
                     The Wizard of Oz. The Scarecrow: "The Wizard sits on a
                     great throne of green marble. So he must be a real wizard."
-                  answer: "Neither: yes, easily"
+                  answer: "Neither: a story comes easily"
                   hint: >-
                     Ignore the word "must" for a moment. Could someone sit on a
                     marble throne and have no magic at all?
                   explain: >-
-                    A grand chair says almost nothing about magic, and "must"
-                    does not change that. People add certainty words to weak
-                    steps all the time. (In the book the Wizard turns out to be
-                    an ordinary man.)
-                - text: >-
-                    Through the Looking-Glass. Alice: "Tweedledum and
-                    Tweedledee look exactly alike. Tweedledum is good at
-                    riddles. So Tweedledee is good at riddles too."
-                  answer: "Neither: yes, easily"
-                  hint: Does looking alike tell you much about being good at riddles?
-                  explain: >-
-                    Two people can look alike and think quite differently, so
-                    the conclusion could easily be false.
+                    Easy story: an ordinary man sits on a grand chair. The
+                    premise gives the conclusion little support, and "must"
+                    does not change that. (In the book the Wizard turns out to
+                    be an ordinary man.)
                 - text: >-
                     Edith: "The new bakery on our street has a red door, and so
                     did the bakery that closed down last year. So the new one
                     will close down too."
-                  answer: "Neither: yes, easily"
+                  answer: "Neither: a story comes easily"
                   hint: Does the color of a door have much to do with whether a bakery stays open?
                   explain: >-
-                    The bakeries are alike only in a way that does not matter
-                    to staying open. The new one could easily do well.
+                    Easy story: the new bakery does well. The two bakeries are
+                    alike only in a way that has nothing to do with staying
+                    open, so the premises give little support.
+
+          - prompt: >-
+              Some words tell you what kind of step the speaker means. Which of
+              the following are true?
+            select: all
+            options:
+              - text: >-
+                  A hedge such as "probably", "most" or "usually" is a reliable
+                  sign that the speaker aims only at likelihood.
+                correct: true
+              - text: >-
+                  A certainty word such as "must" or "certainly" is not a
+                  reliable sign of a guarantee, because people use those words
+                  for emphasis.
+                correct: true
+              - text: >-
+                  When an argument has no hedge, the wording doesn't settle it:
+                  run the test (imagine the premises true; could the conclusion
+                  still be false?).
+                correct: true
+              - text: The word "must" shows that the premises guarantee the conclusion.
+                why: >-
+                  Think of the Scarecrow: "So he must be a real wizard." Do his
+                  premises guarantee that?
+              - text: An argument with no "probably" in it aims at a guarantee.
+                why: >-
+                  Michael said nothing like "probably" about the Never bird.
+                  Does a week of nights guarantee tonight?
+              - text: Adding "probably" makes a weak step strong.
+                why: >-
+                  A hedge tells you what the speaker claims, not whether the
+                  reasons back it up. Would "probably" help Edith's red-door
+                  argument?
+            hint: A hedge tells you what is claimed. A certainty word may be there only for emphasis.
+            explain: >-
+              What this shows: hedging words are a reliable sign that a
+              speaker aims at likelihood, but "must" and "certainly" are not a
+              reliable sign of a guarantee, so when there is no hedge you run
+              the test.
 
           - classify:
-              prompt: Which family does the argument belong to?
+              prompt: >-
+                Which family? An argument that aims at likelihood is called
+                inductive. Inductive arguments come in six families, named by
+                how the conclusion goes beyond the premises. Generalization:
+                from the cases seen to all cases, seen or not. Prediction: from
+                the past to the future. Authority: from what someone says to
+                what is so. Analogy: from one case to a different case that is
+                like it. Cause: from two things happening together to one
+                producing the other. Best explanation: from some clues to the
+                story that explains them best.
               categories: [Generalization, Prediction, Authority, Analogy, Cause, Best explanation]
               items:
                 - text: >-
@@ -176,8 +207,8 @@ parts:
                   hint: Does the argument go from many cases to all of them, or from one case to another one like it?
                   explain: >-
                     It goes from one brother to the other, because they are
-                    alike. It leans on their being alike in the way that
-                    matters, which looks is not.
+                    alike. Its "must" is emphasis: it leans on their being alike
+                    in a way that matters, and looks are not that.
                 - text: >-
                     The Wizard of Oz. The Lion: "I drank the Wizard's green
                     drink, and afterwards I felt brave. So the drink made me
@@ -197,78 +228,33 @@ parts:
                   hint: "Is she saying that one thing produced another thing she saw, or reasoning from several clues to the one story that would explain them all?"
                   explain: It goes from the clues to what would explain them all best. A better explanation could still turn up.
 
-          - prompt: >-
-              The Lion: "I drank the Wizard's green drink, and afterwards I
-              felt brave. So the drink made me brave." What does his
-              conclusion claim that his premises do not?
-            options:
-              - text: That the drink produced the bravery, not just that the bravery came after it.
-                correct: true
-              - text: That the Lion drank the green drink.
-                why: That is one of his premises. What does the conclusion add to it?
-              - text: That the Lion felt brave afterwards.
-                why: That is a premise too. Look at the word "made".
-              - text: That every drink in Oz makes people brave.
-                why: Does the Lion say anything about other drinks?
-            hint: Compare "afterwards" in the premise with "made" in the conclusion.
-            explain: >-
-              The premises say only what happened, in what order. The
-              conclusion adds what produced what, and that is the part that
-              could be false.
-
-          - prompt: Which of the following are true about the words people use?
-            select: all
-            options:
-              - text: >-
-                  A hedge such as "probably", "most" or "usually" is a reliable
-                  sign that the speaker is aiming at likelihood.
-                correct: true
-              - text: >-
-                  People often add "must", "certainly" or "this proves" to
-                  arguments that can only make their conclusion likely.
-                correct: true
-              - text: >-
-                  To decide whether an argument with "must" in it gives a
-                  guarantee, run the test and ask which family it belongs to.
-                correct: true
-              - text: The word "must" shows that an argument is deductive.
-                why: >-
-                  Think of Tweedledee "must" be terrified of crows. Is that
-                  aiming at a guarantee, or is it an analogy said loudly?
-              - text: An argument with no "probably" in it aims at a guarantee.
-                why: Did Dorothy say "probably" about the Winkies? Is her argument a guarantee?
-              - text: Adding "probably" makes a weak step strong.
-                why: >-
-                  A hedge tells you what the speaker is claiming, not whether
-                  the reasons back it. "Probably" on Edith's bakery argument
-                  would not help it.
-            hint: A hedge tells you what is claimed. A certainty word may be only for emphasis.
-            explain: >-
-              The guide works one way only. A hedge settles that the arguer
-              aims at likelihood. A certainty word settles nothing: test the
-              step and look at the family.
-
   # ------------------------------------------------------------------
   # 2. Find the form; the method of counterexample
   # ------------------------------------------------------------------
-  - title: Find the form, then build a counterexample
+  - title: Form and counterexamples
     steps:
       - task: counterexample
-        title: Find the form, then a counterexample
+        title: The method of counterexample, step by step
         instructions: >-
-          Captain Hook is spying on the Lost Boys, who live with Peter Pan
-          in a secret house under the ground. What matters for judging his
-          step is its form: the pattern left when you take out the subject.
-          To find it, (1) find the groups and the one individual, (2) rewrite
-          each sentence with "all" or "no", and (3) put letters in place of
-          the groups (A, B) and x for the individual. The same letter always
-          stands for the same group. The box shows step 2 done for you, with
-          each group as a lettered chip. First pick the form. Then build a
-          counterexample: choose a term for each letter so that both premises
-          are plainly true and the conclusion is plainly false. If one filling
-          of a form gives true premises and a false conclusion, the form does
-          not guarantee its conclusion, so it is invalid, and so is every
-          argument with that form.
+          New here: the whole method of counterexample, from an argument in
+          words to a case that breaks its form. (In Peter Pan, the Lost Boys
+          live in a secret house under the ground and get home by climbing
+          down hollow trees; Hook is spying on them.) A counterexample is a
+          case in which every premise is true and the conclusion is false.
+          Logical words are the words that carry the structure of an
+          argument, such as "all", "every", "no", "not", "is" and "so"; content
+          words say what it is about. The method has five steps. (1) Read
+          Hook's argument plainly. (2) Find the content: the groups (here,
+          Lost Boys, and people who climb down a hollow tree) and the one
+          individual (that boy), named the same way each time. (3) Keep the
+          logical words and put letters in place of the content: A and B for
+          the groups, x for the individual, the same letter for the same
+          content every time. What is left is the form ("every" does the job
+          of "all", so the form writes "all"). Pick it from the list. (4)
+          Choose new content for the letters that makes both premises plainly
+          true (anyone would agree, without looking anything up). (5) Check:
+          is the new conclusion plainly false? If so, you have a
+          counterexample.
         speaker: Captain Hook
         premises:
           - Every Lost Boy climbs down a hollow tree to get home.
@@ -281,9 +267,9 @@ parts:
           B: people who climb down a hollow tree | person who climbs down a hollow tree
           x: that boy
         choices:
-          A: [squares, cats, eagles, oaks]
-          B: [rectangles, animals, birds, trees]
-          x: [paper, rex, pete, tile]
+          A: [cats, cows, eagles, sharks]
+          B: [animals, mammals, birds, fish]
+          x: [rex, bessie, pete, goldie]
         hints:
           counterexample: >-
             Start from the conclusion you want to be false: "x is an A". Pick
@@ -291,123 +277,58 @@ parts:
             premise 2 stays true). Then check premise 1: is every A really a B?
         explain: >-
           For example: all cats are animals; Rex the dog is an animal; so Rex
-          the dog is a cat. True premises, false conclusion, and the same form
-          as Hook's. So the form gives no guarantee, and Hook's step is
-          invalid. Notice what this does not show. It does not show that the
-          boy is not a Lost Boy: he may well be one. (Peter Pan uses the trees
-          too, and he is the boys' captain.) A counterexample to the form
-          shows only that the premises do not force the conclusion.
-
-      - task: quiz
-        title: Which two share a form?
-        instructions: >-
-          Arguments that sound nothing alike can share a form, and
-          arguments about the same thing can have different forms. For each
-          argument, find the groups and the individual, rewrite each sentence
-          with "all" or "no", then put in letters. The order of the premises
-          does not matter. (A china figure is a little figure made of
-          porcelain; in The Wizard of Oz there is a whole country of them.)
-        questions:
-          - prompt: >-
-              "Nothing made of china can bend its knees." Which sentence says
-              the same thing with "all" or "no"?
-            options:
-              - text: No things made of china are things that can bend their knees.
-                correct: true
-              - text: All things made of china are things that can bend their knees.
-                why: That says the opposite. Does the sentence say china things CAN bend their knees?
-              - text: Some things made of china cannot bend their knees.
-                why: >-
-                  "Some" means at least one. Does "nothing made of china" talk
-                  about some of them, or every one of them?
-            hint: '"Nothing that is A is B" says that the two groups do not overlap at all.'
-            explain: >-
-              "Nothing made of china can..." is a "no" sentence: no A are B,
-              with A for things made of china and B for things that can bend
-              their knees.
-
-          - prompt: Which two of these arguments share a form?
-            passage: |
-              (1) The Tin Woodman: "Everything made of china breaks if it falls. This little milkmaid is made of china. So she will break if she falls."
-
-              (2) The Lion: "Nothing made of china can bend its knees. This little cow is made of china. So she can't bend her knees."
-
-              (3) Alice: "Bill the lizard is one of the White Rabbit's servants, and every one of the Rabbit's servants is afraid of him. So Bill is afraid of him."
-
-              (4) Alice: "Every chess queen in this country wears a crown. The lady by the brook is wearing a crown. So she is a chess queen."
-            options:
-              - text: (1) and (2)
-                why: >-
-                  They are both about china, but the form is in how the groups
-                  are linked, not the topic. Is the first premise of each an
-                  "all" or a "no"?
-              - text: (1) and (3)
-                correct: true
-              - text: (1) and (4)
-                why: >-
-                  In (1), the milkmaid is put in the FIRST group (things made
-                  of china). In (4), which group is the lady put in: chess
-                  queens, or crown-wearers?
-              - text: (2) and (4)
-                why: Does (4) have a "no" premise?
-              - text: (3) and (4)
-                why: In (3), Bill is put in the first group. In (4), which group is the lady put in?
-            hint: >-
-              Write each one with letters: A for the first group in the
-              "all" or "no" sentence, B for the second, x for the individual.
-              Then compare the letters, not the topic.
-            explain: >-
-              (1) is: all A are B; x is an A; so x is a B. (3) is the same,
-              with the premises in the other order: x is an A; all A are B; so
-              x is a B. (2) has a "no" premise, and (4) puts the lady in the
-              second group and concludes she is in the first, a different
-              form (the one Captain Hook used).
+          the dog is a cat. Both premises are plainly true and the conclusion
+          is plainly false, and the form is Hook's. What this shows: Hook's
+          premises do not guarantee that the boy is a Lost Boy; it does not
+          show that he isn't one (he may well be: Peter Pan uses the trees
+          too).
 
       - task: counterexample
-        title: "Another form: choose terms"
+        title: "A \"not\" in the argument"
         instructions: >-
-          In Alice in Wonderland, Alice finds a little bottle labeled DRINK
-          ME. She has read that you should never drink from a bottle marked
-          "poison", so she checks the label first. Her argument has a
-          different form from Hook's. The form is shown with letters, and
-          each letter's group in her argument is listed under it. Choose a
-          term for each letter so that both premises are plainly true and the
-          conclusion is plainly false. That is a counterexample to the form.
+          New here: a premise with "not" in it, and a form you find with less
+          help. In Alice in Wonderland, Alice finds a little bottle labeled
+          DRINK ME. She has read that a bottle marked "poison" is dangerous,
+          so she checks the label before she drinks. Read her argument, pick
+          its form, then choose terms that make both premises plainly true and
+          the conclusion plainly false. In a form, "x is not an A" just means
+          that x is outside group A.
         speaker: Alice
         premises:
           - Everything marked "poison" is dangerous to drink.
           - This bottle is not marked "poison".
         conclusion: So it is not dangerous to drink.
         form: deny-the-antecedent
+        find_form: true
         terms:
           A: things marked "poison" | thing marked "poison"
           B: things that are dangerous to drink | thing that is dangerous to drink
           x: the DRINK ME bottle
-        choices: auto
-        seed: 41
+        choices:
+          A: [cows, dogs, penguins, salmon]
+          B: [mammals, birds, fish, animals]
+          x: [rex, tom, ed, jaws]
         hints:
           counterexample: >-
-            You need x to be plainly NOT an A, and yet plainly a B, so
-            that "x is not a B" comes out false. So pick a bigger group for B,
-            a smaller group inside it for A, and an x that is in B but not in
-            A.
+            You need x to be plainly NOT an A, and yet plainly a B, so that
+            "x is not a B" comes out false. So pick a bigger group for B, a
+            smaller group inside it for A, and an x that is in B but not in A.
         explain: >-
-          The form (all A are B; x is not an A; so x is not a B) can carry true
-          premises to a false conclusion, so it is invalid. Being outside the
-          smaller group does not put you outside the bigger one. In the story
-          the bottle had no "poison" label, and it still made Alice shrink to
-          ten inches high. But even without that, the counterexample to the
-          form would show that her premises do not guarantee her conclusion.
+          For example: all cows are mammals; Rex the dog is not a cow; so Rex
+          the dog is not a mammal. Being outside the smaller group does not
+          put you outside the bigger one. What this shows: Alice's premises do
+          not guarantee that the bottle is safe; it does not show that the
+          bottle is dangerous (though in the story it did make her shrink).
 
       - task: counterexample
-        title: "Three groups: choose terms"
+        title: Three groups, no individual
         instructions: >-
-          In Alice in Wonderland, the Queen of Hearts's gardeners and her
-          soldiers are both playing cards, as everyone at her court is. This
-          argument links three groups, so its form needs three letters, A, B
-          and C, and no individual. Choose a term for each letter so that both
-          premises are plainly true and the conclusion is plainly false. Use a
-          different term for each letter.
+          New here: three groups and no individual, so the form needs three
+          letters, A, B and C. In Alice in Wonderland, everyone at the Queen
+          of Hearts's court is a playing card, her gardeners and her soldiers
+          included. Read the Queen's argument, then choose a different term
+          for each letter so that both premises are plainly true and the
+          conclusion is plainly false.
         speaker: The Queen of Hearts
         premises:
           - Every one of my gardeners is a playing card.
@@ -419,31 +340,34 @@ parts:
           B: playing cards | playing card
           C: soldiers | soldier
         choices:
-          A: [cows, triangles, salmon, apples]
-          B: [mammals, polygons, fish, fruits]
-          C: [whales, squares, sharks, bananas]
+          A: [cows, eagles, sharks, cats]
+          B: [mammals, birds, fish, animals]
+          C: [dogs, sparrows, salmon, horses]
         hints:
           counterexample: >-
             Both premises put a group inside B. Choose a big group for B and
             two different groups inside it for A and C, such as two kinds of
             animal inside "animals". Then "all A are C" will be false.
         explain: >-
-          For example: all cows are mammals; all whales are mammals; so all
-          cows are whales. Being inside the same big group does not put two
-          groups inside each other, so the form is invalid. (In the story the
-          gardeners are spades and the soldiers are clubs.)
+          For example: all cows are mammals; all dogs are mammals; so all cows
+          are dogs. Two groups can both sit inside a third without one being
+          inside the other. What this shows: the Queen's premises do not
+          guarantee her conclusion; it does not tell you whether any gardener
+          is a soldier (in the book the gardeners are spades and the soldiers
+          are clubs).
 
       - task: counterexample
-        title: Is there any counterexample?
+        title: When no terms will work
         instructions: >-
-          Peter Pan is the boy who refuses to grow up; Captain Hook's pirates
-          are grown men. Try some terms and press Check to see what happens
-          (trying terms costs nothing here). A counterexample needs every
-          premise plainly true and the conclusion plainly false. If you become
-          sure that no choice of terms can do that, press "No terms will work:
-          this form is valid". Be careful: not finding a counterexample, by
-          itself, proves nothing, since you might not have looked hard enough.
-          Think about why none can exist.
+          New here: a form with no counterexample. In Peter Pan, Peter is the
+          boy who will not grow up, and Captain Hook's pirates are grown men.
+          Read Michael's argument, then try some terms and press Check to see
+          what happens (trying terms costs nothing here). When you are sure
+          that no choice of terms could make both premises true and the
+          conclusion false, press "No terms will work: this form is valid"
+          (valid means the premises guarantee the conclusion). Not finding a
+          counterexample does not prove that by itself, since you might not
+          have looked hard enough, so ask why none could exist.
         speaker: Michael
         premises:
           - Everyone who sails with Captain Hook is a grown-up.
@@ -455,9 +379,9 @@ parts:
           B: grown-ups | grown-up
           x: Peter
         choices:
-          A: [dogs, squares, apples, eagles]
-          B: [mammals, rectangles, fruits, birds]
-          x: [goldie, plate, carrot, tom]
+          A: [dogs, cows, eagles, sharks]
+          B: [mammals, birds, fish, animals]
+          x: [goldie, tom, pete, bessie]
         hints:
           counterexample: >-
             For the conclusion to be false, x would have to be an A. But
@@ -465,10 +389,10 @@ parts:
             Can both premises be true while x is an A?
         explain: >-
           If every A is a B and x is not a B, then x cannot be an A: there is
-          nowhere for it to be. So no terms can give true premises and a false
-          conclusion, and the form is valid. Trying terms could never prove
-          that on its own; the reason does. The next part shows the same
-          reason in a picture.
+          nowhere for it to be. What this shows: Michael's premises guarantee
+          his conclusion; it does not show that his premises are true. Trying
+          terms could never prove this; the reason does, and the next step
+          shows the reason in a picture.
 
   # ------------------------------------------------------------------
   # 3. Venn diagrams
@@ -477,19 +401,20 @@ parts:
     steps:
       - task: venn
         mode: read
-        title: Read a diagram
+        title: Read a Venn diagram
         show_form: true
         instructions: >-
-          A Venn diagram checks every possibility at once. Each circle is a
-          group, and the circles overlap so that every combination has a
-          place. Shading a part means it is empty: the premises say nothing
-          is there. An "all A are B" premise shades the part of A outside B. A
-          premise about one individual puts its mark in an unshaded part, or
-          on the line between two parts when the premises do not say which
-          side it is on. Then look: if the picture already shows the
-          conclusion, the argument is valid; if not, it is invalid. This is
-          Michael's argument from the last step, already drawn. Is the
-          conclusion shown?
+          New here: the Venn diagram, the main tool for arguments about
+          groups, because it checks every possibility at once. This is
+          Michael's argument from the last step (everyone who sails with
+          Captain Hook is a grown-up; Peter is not a grown-up; so Peter does
+          not sail with Hook), already drawn. Each circle is a group, and
+          where two circles overlap are the things in both groups. Shading a
+          part means the premises say it is empty. "All A are B" shades the
+          part of A outside B. The diamond is the individual: it sits in a
+          part that is not shaded, or on a line when the premises do not say
+          which side of it the individual is on. Look at the picture: does it
+          already show the conclusion?
         groups:
           A: people who sail with Captain Hook | person who sails with Captain Hook
           B: grown-ups | grown-up
@@ -502,22 +427,24 @@ parts:
             mark anywhere inside the Hook's-crew circle, or on its line?
         explain: >-
           The only part of the Hook's-crew circle outside the grown-ups circle
-          is shaded, so Peter, who is outside the grown-ups circle, has only
-          one place left: outside both circles. The mark is wholly outside the
-          crew circle, so the conclusion is shown: valid. There is no open
-          place where a counterexample could be, which is why no terms worked.
+          is shaded, so Peter, who is outside the grown-ups circle, has one
+          place left: outside both circles. The picture shows the conclusion,
+          and there is no open place where a counterexample could be. What
+          this shows: Michael's argument is valid, which is why no terms
+          worked.
 
       - task: venn
         title: "Draw it: an \"all\" premise"
         show_form: true
         instructions: >-
-          Now draw one yourself. In The Wizard of Oz, the Golden Cap lets its
-          wearer command the Winged Monkeys, and Dorothy has found it. Step
-          1: there is a circle for each group. Step 2: draw each premise. For
-          "all A are B", shade the part of A that is outside B (shaded means
-          empty). For "x is an A", put the mark inside A, in a part that is
-          not shaded; if the premises leave two parts open, put it on the
-          line between them. Step 3: look. Is the conclusion already in your
+          New here: you draw the diagram yourself. In The Wizard of Oz, the
+          Golden Cap lets whoever wears it command the Winged Monkeys. The
+          argument: whoever wears the Golden Cap can command the Winged
+          Monkeys; Dorothy is wearing it; so Dorothy can command them. The
+          circles are drawn for you. Draw each premise: for "all A are B",
+          shade the part of A that is outside B; for "x is an A", put the mark
+          in a part of A that is not shaded (on a line, if the premises leave
+          two parts open). Then look: is the conclusion already in your
           picture? Yes means valid; no means invalid.
         groups:
           A: people who wear the Golden Cap | person who wears the Golden Cap
@@ -528,20 +455,23 @@ parts:
         explain: >-
           The shading empties the part of the Golden Cap circle outside the
           Winged Monkeys circle, so Dorothy's mark has only one place inside
-          the cap circle: the overlap. That is inside the Winged Monkeys
-          circle too. Drawing the premises already drew the conclusion: valid.
+          the cap circle: the overlap, which is inside the Winged Monkeys
+          circle too. Drawing the premises already drew the conclusion. What
+          this shows: Dorothy's premises guarantee that she can command the
+          Winged Monkeys; it does not show that the Cap really works.
 
       - task: venn
         title: "Draw it: a mark on the line"
         show_form: true
         instructions: >-
-          This is Alice's DRINK ME argument from earlier, the one you broke
-          with a counterexample. Draw it and see the same thing in the
-          picture. "All A are B" shades the part of A outside B. "x is not an
-          A" puts the mark outside A, in a part that is not shaded. If the
-          premises leave it two places, the mark goes on the line between
-          them. Then look: the conclusion is shown only if the mark is wholly
-          where the conclusion says.
+          New here: a mark that has to go on a line. This is Alice's DRINK ME
+          argument, the one you broke with terms earlier: everything marked
+          "poison" is dangerous to drink; this bottle is not marked "poison";
+          so it is not dangerous to drink. Draw it. "x is not an A" puts the
+          mark outside A, in a part that is not shaded. If the premises leave
+          two such parts, the mark goes on the line between them. The
+          conclusion is shown only if the mark is wholly where the conclusion
+          says.
         groups:
           A: things marked "poison" | thing marked "poison"
           B: things that are dangerous to drink | thing that is dangerous to drink
@@ -556,38 +486,75 @@ parts:
         explain: >-
           The bottle is outside the "poison" circle, but the premises do not
           say whether it is inside the dangerous circle, so its mark sits on
-          the line. The conclusion is not shown: invalid. The far side of the
-          line, dangerous but not marked "poison", is a place the premises
-          leave open where the conclusion is false. That is a counterexample,
-          read straight off the picture, and it matches the one you built
-          with terms.
+          the line, and the conclusion is not shown. The far side of that
+          line, dangerous but not marked "poison", is open: that open side is
+          the counterexample, read straight off the picture, and it matches the
+          one you built with terms. What this shows: Alice's premises do not
+          guarantee that the bottle is safe; it does not show that it is
+          dangerous.
 
       - task: venn
-        title: "Draw it: three groups and a \"no\""
+        title: "Draw it: a \"no\" premise"
+        show_form: true
         instructions: >-
-          In Peter Pan, the Lost Boys live in a secret house under the
-          ground, and Captain Hook's pirates hunt them. This argument links
-          three groups, so the diagram has three circles and no mark. Two
-          drawing rules. "All A are B" says no A is outside B, and with three
-          circles there are two parts of A outside B: shade both. "No B are
-          C" says nothing is in both B and C: shade every part where those
-          two circles overlap (with three circles, that is two parts too).
-          Then look: does your picture already show the conclusion, "no A
-          are C"? It does if every part where A and C overlap is shaded.
+          New here: a "no" premise. In The Wizard of Oz, the Tin Woodman is a
+          man made entirely of tin. The argument: no one made of tin needs to
+          eat; the Tin Woodman is made of tin; so he does not need to eat. "No
+          A are B" says nothing is in both groups, so it shades the part where
+          the two circles overlap. Draw that, place the mark for the Tin
+          Woodman, and look: is the conclusion already in your picture?
+        groups:
+          A: people made of tin | person made of tin
+          B: people who need to eat | person who needs to eat
+        individual: the Tin Woodman
+        premises: ["No A are B", "x is an A"]
+        conclusion: "x is not a B"
+        hints:
+          p1: >-
+            "No A are B" says no one is in both groups. Which part of the
+            picture is in both circles?
+        explain: >-
+          The overlap is shaded, so inside the tin circle the Tin Woodman has
+          one place left: the part outside the circle of people who need to
+          eat. The picture already shows the conclusion. What this shows: the
+          premises guarantee that the Tin Woodman does not need to eat;
+          whether the first premise is true is a separate question.
+
+      - task: venn
+        title: "Draw it: three groups"
+        instructions: >-
+          New here: three circles and no individual. In Peter Pan, the Lost
+          Boys live in a secret house under the ground, and Captain Hook's
+          pirates hunt them. The argument: every pirate on Hook's ship has
+          sworn to hunt Peter Pan; no one who has sworn to hunt Peter Pan is
+          welcome in the house under the ground; so no pirate on Hook's ship
+          is welcome there. The rules are the ones you used with two circles:
+          "all A are B" empties every part of A that is outside B, and "no B
+          are C" empties every part that is in both B and C. With three
+          circles, a premise can cover more than one part. Then look: the
+          conclusion "no A are C" is shown if every part in both A and C is
+          shaded.
         groups:
           A: pirates on Hook's ship | pirate on Hook's ship
           B: people who have sworn to hunt Peter Pan | person who has sworn to hunt Peter Pan
           C: people welcome in the house under the ground | person welcome in the house under the ground
         premises: ["All A are B", "No B are C"]
         conclusion: "No A are C"
+        hints:
+          p1: >-
+            The third circle cuts the pirates circle into four parts. Which of
+            them are outside the sworn-to-hunt circle? Shade every one.
+          p2: >-
+            Which parts are inside both the sworn-to-hunt circle and the
+            welcome circle? Count them: there is more than one.
         explain: >-
           The first premise shades the two parts of the pirate circle outside
           the sworn-to-hunt circle. The second shades the two parts where the
           sworn-to-hunt circle overlaps the welcome circle. Now both parts
           where the pirate circle overlaps the welcome circle are shaded, one
-          by each premise, so the picture shows that no pirate is welcome:
-          valid. Since the diagram checks every possibility, there is no
-          counterexample to find.
+          by each premise. What this shows: the premises guarantee that no
+          pirate is welcome in the house; there is no counterexample to find,
+          because the diagram has checked every possibility.
 
   # ------------------------------------------------------------------
   # 4. Likelihood: count pictures
@@ -595,18 +562,18 @@ parts:
   - title: Counting cases
     steps:
       - task: count
-        title: "A count: strong?"
+        title: "A count: strong or weak?"
         instructions: >-
-          A Venn diagram cannot draw "most": shading means empty, and "most"
-          empties nothing. So for a "most" argument we use a count picture:
-          the same circles, with one dot for each past case. It is not a test
-          of validity. It gives the count that strength is judged by: if the
-          conclusion would be a surprise to lose, the step is strong; if it
-          could easily fail, weak. In Peter Pan a crocodile follows Captain
-          Hook, and it ticks, because there is a clock inside it. Each dot is
-          one night Hook's pirates have kept watch. Tonight is a new night,
-          so it is not one of the dots.
-
+          New here: a "most" argument. A Venn diagram cannot draw "most"
+          (shading means empty, and "most" empties nothing), so we use a count
+          picture: the same circles, with one dot for each past case. It does
+          not test validity; it gives the count that strength is judged by.
+          In Peter Pan, a crocodile follows Captain Hook, and it
+          ticks, because there is a clock inside it. The pirates' argument: on most nights we heard
+          ticking, the crocodile was near; tonight we hear ticking; so the
+          crocodile is probably near. Each dot is one past night of watch;
+          tonight is new, so it is not a dot. Strong means a false conclusion
+          would be a surprise; weak means it could easily be false.
         groups:
           A: nights the pirates hear ticking | night the pirates hear ticking
           B: nights the crocodile is near the ship | night the crocodile is near the ship
@@ -638,20 +605,22 @@ parts:
             source?
         explain: >-
           On 18 of the 20 nights the pirates heard ticking, the crocodile was
-          near, so tonight's ticking probably means the crocodile too: strong.
-          A new fact can sink a strong argument: if Peter can tick like the
-          crocodile, ticking no longer points so clearly to it. (In the book
-          he does exactly that.) No new fact can sink a valid argument.
+          near: strong. But if Peter can tick like the crocodile, ticking no
+          longer points so clearly to it (in the book he does exactly that).
+          What this shows: the pirates' evidence makes the crocodile very
+          likely tonight, not certain; a new fact can sink a strong argument,
+          which can never happen to a valid one.
 
       - task: count
-        title: "A count: weak?"
+        title: "A count: which circle?"
         instructions: >-
-          The same kind of picture, the other way round. Charles has just
-          met his new neighbor and seen her kitchen. Here the dots are people
-          in his town. Read the count, then judge the step: strong (the
-          conclusion would be a surprise to lose) or weak (it could easily
-          fail).
-
+          New here: look carefully at which circle the new case is in.
+          Charles has just seen his new neighbor's kitchen, full of good
+          knives. His argument: most professional chefs own a set of good
+          kitchen knives; the new neighbor owns a set; so she is probably a
+          professional chef. Here each dot is one person in his town. Read the
+          count, then judge the step: strong (a false conclusion would be a
+          surprise) or weak (it could easily be false).
         groups:
           A: professional chefs | professional chef
           B: people who own a set of good kitchen knives | person who owns a set of good kitchen knives
@@ -669,26 +638,28 @@ parts:
             who is not a chef?
         explain: >-
           It is true that most chefs own good knives (4 of 5). But the
-          neighbor is in the knives circle, and most people in that circle
-          are not chefs: only 4 of 19 are. So the conclusion could easily be
-          false: weak. "Probably" does not make a step strong.
+          neighbor is in the knives circle, and only 4 of the 19 people there
+          are chefs. What this shows: Charles's premises give little support
+          to his conclusion (weak), and the "probably" in it does not make the
+          step strong.
 
       - task: quiz
         title: Counterexamples and strength
         instructions: >-
-          A counterexample to a step is a case in which every premise is true
-          and the conclusion is false. For an argument that claims a
+          New here: what a counterexample does to an argument that aims at
+          likelihood. A counterexample is a case in which every premise is
+          true and the conclusion is false. For an argument that claims a
           guarantee, one counterexample settles it: the step is invalid. An
-          inductive argument (one that aims at likelihood) is different.
-          Its conclusion says more than its premises, so there is always some
-          case where it fails. One counterexample does not show it is weak.
-          Ask how many there are, out of how many cases, and how surprising a
-          new one would be.
+          argument that aims at likelihood (inductive) always has some, since
+          its conclusion says more than its premises, so one counterexample
+          alone does not make it weak: ask how many there are, out of how many
+          cases.
         questions:
           - prompt: >-
-              Back to the crocodile count: on 2 of the 20 nights the pirates heard
-              ticking, the crocodile was not near. Which of the following are
-              true about those 2 nights?
+              In the crocodile count, the pirates heard ticking on 20 past
+              nights, and the crocodile was near on 18 of them. On the other 2
+              nights it was not. Which of the following are true about those 2
+              nights?
             select: all
             options:
               - text: Each is a counterexample to the step "we hear ticking, so the crocodile is near".
@@ -699,154 +670,50 @@ parts:
                 correct: true
               - text: They make the argument weak, since it has counterexamples.
                 why: >-
-                  Every inductive argument has some. The conclusion said "probably",
-                  which makes room for a few. What matters is how many, out of
-                  how many.
+                  Every inductive argument has some. The conclusion said
+                  "probably", which makes room for a few. What matters is how
+                  many, out of how many.
               - text: They show that the conclusion about tonight is false.
                 why: Do two past nights tell you what is happening tonight?
             hint: Think about what "most" and "probably" leave room for.
             explain: >-
-              One counterexample sinks a claimed guarantee. It does not sink
-              an inductive argument, which always has some. The step stays
-              strong: 2 exceptions in 20 is what "probably" allows for.
+              What this shows: the 2 nights prove that the step is no
+              guarantee, but they do not make it weak; 2 exceptions in 20 is
+              what "probably" allows for.
 
-          - prompt: Which of these two arguments is strong, and why?
+          - prompt: >-
+              These two arguments have the same form: every A I have seen was
+              a B, so all A are B. To judge each, ask: how much alike are the
+              cases the speaker has seen and the ones they have not? Which is
+              strong, and why?
             passage: |
               (a) Maud: "Every egg I have ever boiled for ten minutes came out hard. So every egg boiled for ten minutes comes out hard."
 
               (b) Frank: "Everyone I have met at my gym likes to exercise early in the morning. So everyone likes to exercise early in the morning."
             options:
               - text: >-
-                  (a) is strong and (b) is weak: boiling works the same way on
-                  any egg, but the people at one early-morning gym are not like
-                  everyone else.
+                  (a) is strong and (b) is weak: an egg boils the same way in
+                  any kitchen, but the people at one early-morning gym are not
+                  like everyone else.
                 correct: true
               - text: (b) is strong, because Frank has met more people than Maud has boiled eggs.
                 why: >-
                   Suppose Frank has met hundreds of people at his gym. Would
                   that make them like people everywhere?
               - text: Both are strong, because they have the same form.
-                why: >-
-                  They do have the same form: every A I have seen was a B, so
-                  all A are B. Does the form alone tell you how good the
-                  evidence is?
+                why: Does the form alone tell you how alike the cases seen and unseen are?
               - text: Both are weak, because no generalization can be strong.
                 why: Would you bet that the next egg boiled for ten minutes comes out runny?
             hint: >-
-              Both have the form "every A I have seen was a B, so all A are
-              B". Ask what you know about the content: are the cases seen like
-              the rest?
+              Are the eggs Maud has boiled much like other eggs? Are the people
+              at Frank's gym much like everyone else?
             explain: >-
-              Same form, different strength. What makes the difference is the
-              content: how eggs cook does not depend on whose kitchen they are
-              in, while who you meet at one gym depends on which gym. So
-              strength cannot be read off the form; you have to ask about what
-              the argument is about.
+              What this shows: two arguments with the same form can differ in
+              strength, so you cannot judge an inductive step from its form
+              alone; you have to ask about what it is about.
 
   # ------------------------------------------------------------------
-  # 5. Judging steps on a map (the unit's world)
-  # ------------------------------------------------------------------
-  - title: "Judge the steps: who warned Peter's band?"
-    claimMode: marked
-    rewording: none
-    steps:
-      - task: conclusion
-        title: Find the main conclusion
-        instructions: >-
-          A scene made up for practice, set in Peter Pan: Captain Hook
-          planned a night attack on Peter Pan and the Lost Boys, but someone
-          warned them and they hid. Tinker Bell is a fairy, a
-          tiny darting light, and she is Peter Pan's friend. Hook gives four
-          separate reasons for one conclusion. Which claim is he trying to get
-          his crew to accept?
-        passage: |
-          Hook: {{t0|Someone warned Peter's band that we were coming tonight.}} I say {{tc|it was Tinker Bell}}.
-
-          Consider. {{t1|Whoever warned them had to fly across the lagoon after dark}}, and {{t2|nobody but Tinker Bell can fly across the lagoon after dark}}. So it could only have been her.
-
-          Besides, {{t3|Smee saw a tiny light dart toward their hiding place just before they vanished}}, which makes it very likely it was her.
-
-          And {{t4|everyone who helps Peter Pan hates me}}. {{t5|Tinker Bell hates me}}, so she must be the one who helped them.
-
-          Last, {{t6|fairies are always making mischief}}, which suggests it was her.
-        conclusionHints:
-          t0: Hook takes it for granted that someone warned Peter's band. Is that what he is arguing for, or the starting point?
-
-      - title: Map the four reasons
-        instructions: >-
-          Map Hook's four reasons. Some reasons use two premises that work
-          only together: cover one of them and ask whether the other still
-          says anything for the conclusion alone. If not, they share one
-          arrow. The first sentence is background, so leave it off.
-        strongHint: >-
-          There are four arrows into the conclusion. Two of them carry two
-          premises each; the other two carry one premise each.
-        answer:
-          conclusion: tc
-          relations:
-            - { type: support, from: [t1, t2], to: tc }
-            - { type: support, from: [t3], to: tc }
-            - { type: support, from: [t4, t5], to: tc }
-            - { type: support, from: [t6], to: tc }
-        mistakes:
-          - relation: { type: support, from: [t1], to: tc }
-            message: Cover the other premise, about who is able to cross. Does the claim about the warner point to her by itself?
-          - relation: { type: support, from: [t2], to: tc }
-            message: Cover the claim about the warner. Does Tinker Bell's flying, by itself, show she was the one who warned them?
-          - relation: { type: support, from: [t4], to: tc }
-            message: Cover the other premise, about Tinker Bell's feelings. Does the claim about Peter's helpers, by itself, point to her?
-          - relation: { type: support, from: [t5], to: tc }
-            message: Cover the claim about Peter's helpers. Does hating Hook, by itself, show she was the one who warned them?
-
-      - task: evaluate
-        title: Judge each step
-        instructions: >-
-          Judge each of Hook's four steps, with its label on the map (or in
-          the outline). First, the type: does Hook present the premises as
-          guaranteeing the conclusion (deductive) or as making it likely
-          (inductive)? Hedges like "very likely" and "suggests" are reliable
-          signs of an inductive step; "must" is not reliable either way, so
-          ask whether the step rests on an "all" pattern about groups. Then
-          the quality. For a deductive step: imagine the premises true; could
-          the conclusion still be false? Never: valid. Yes: invalid. For an
-          inductive step: would a false conclusion be a surprise (strong) or
-          not (weak)? Judge the step only. Whether a premise is true is a
-          separate question.
-        evaluations:
-          - link: { from: [t1, t2], to: tc }
-            type: deductive
-            quality: valid
-            hint: >-
-              Grant both premises: the warner had to fly across the lagoon,
-              and only Tinker Bell can. Could the warner be anyone else? (You
-              may doubt the second premise, since Peter flies too. That is a
-              doubt about a premise, not about the step.)
-          - link: { from: [t3], to: tc }
-            type: inductive
-            quality: strong
-            hint: >-
-              "Very likely" says Hook is claiming likelihood. Grant that a
-              tiny light darted to their hiding place just before they vanished.
-              On an island where Tinker Bell is a tiny light, would it be a
-              surprise if it was someone else?
-          - link: { from: [t4, t5], to: tc }
-            type: deductive
-            quality: invalid
-            hint: >-
-              Find the form: all A (Peter's helpers) are B (people who hate
-              Hook); x (Tinker Bell) is a B; so x is an A. It is the same form
-              as Hook's hollow-tree argument earlier. Could someone hate Hook
-              without being the one who helped?
-          - link: { from: [t6], to: tc }
-            type: inductive
-            quality: weak
-            hint: >-
-              "Suggests" marks a claim of likelihood. Grant that fairies make
-              mischief. Would it surprise you if this warning came from
-              someone else?
-
-  # ------------------------------------------------------------------
-  # 6. A real passage: Ida B. Wells's count
+  # 5. A real passage: Ida B. Wells's count
   # ------------------------------------------------------------------
   - title: "A real count: Ida B. Wells"
     claimMode: marked
@@ -859,44 +726,35 @@ parts:
       - id: wb3
         text: Most newspapers of the time were owned by white people.
     steps:
-      - task: conclusion
-        title: Find the conclusion
+      - title: Map Wells's argument
         instructions: >-
           This passage is about lynching: the killing of a person by a mob,
           without any trial. It gives numbers, not details. Ida B. Wells
           (1862-1931) was born into slavery in Mississippi and became a
           teacher, a newspaper editor and one of the great investigative
-          journalists. In the 1890s, defenders of lynching said that mobs
-          were punishing Black men for one crime, the rape of white women.
-          Wells tested the claim by counting, using a white-owned newspaper's
-          own records. In this passage from her book A Red Record (1895), a
+          journalists. In the 1890s, defenders of lynching said that mobs were
+          punishing Black men for one crime, the rape of white women. Wells
+          tested the claim by counting, using a white-owned newspaper's own
+          records. In this passage from her book A Red Record (1895), a
           "lynching bee" means a lynching treated as a social event, and
           "Negro" is the word used in her time. She lets "the facts speak for
           themselves", so her conclusion is not in her words: it is given
-          after the quotation, in plain words. Which claim is the conclusion
-          her count is meant to support?
+          after the quotation. Map the argument: mark the conclusion, link the
+          count to it, and add the unstated premise the step needs from the
+          claim bank (an unstated premise is one the argument needs but does
+          not say). Two of her sentences give the same count from opposite
+          sides (348 charged with rape; nearly 700 for other reasons), so one
+          of them is enough: use either. Leave out any sentence that is not a
+          reason.
         passage: |
           Wells: "{{w0|…the situation demands that the facts be given, and they will speak for themselves.}} {{w1|Of the 1,115 Negro men, women and children … from January 1, 1882, to January 1, 1894, inclusive, only 348 of that number were charged with rape.}} {{w2|Nearly 700 of these persons were lynched for any other reason which could be manufactured by a mob wishing to indulge in a lynching bee.}}"
 
           Her conclusion, in plain words (not hers): {{wc|lynching was not, for the most part, a punishment for rape.}}
-        conclusionHints:
-          w0: Is this a claim she argues for, or her way of introducing the facts?
-          w1: This is her count. What is the count meant to show?
-          w2: This is her count again, seen from the other side. What is it meant to show?
-
-      - title: Map Wells's argument
-        instructions: >-
-          Map it: the conclusion, the count, and the unstated premise the
-          step leans on, from the claim bank (an unstated premise is one the
-          argument needs but does not say). The count is about the records
-          Wells used; the conclusion is about lynching as a practice. What
-          must be true of the records for the count to show something about
-          lynching in general? Leave out any sentence that is not a reason.
         strongHint: >-
           The count and one unstated premise from the bank work together on
-          one arrow. One sentence of the passage only introduces the facts.
-          Two sentences give the same count from opposite sides, so use one
-          of them.
+          one arrow. The count is about the records Wells used; the conclusion
+          is about lynching in general. What must be true of the records for
+          one to show the other?
         answer:
           conclusion: wc
           relations:
@@ -905,9 +763,9 @@ parts:
           - relation: { type: support, from: [w1], to: wc }
             message: >-
               The count is about the records Wells used. The conclusion is
-              about lynching as a practice. What must be true of the records
-              for the count to show something about lynching in general? Look
-              in the claim bank.
+              about lynching in general. What must be true of the records for
+              the count to show something about lynching in general? Look in
+              the claim bank.
           - relation: { type: support, from: [w0], to: wc }
             message: Is "the facts will speak for themselves" a fact about lynching, or Wells introducing the facts?
           - relation: { type: support, from: [w1, wb2], to: wc }
@@ -924,14 +782,13 @@ parts:
       - task: evaluate
         title: Judge the step
         instructions: >-
-          Now judge the step on your map, with its label (or in the
-          outline). First, the type: does the argument aim at a guarantee
-          (deductive) or at likelihood (inductive)? Ask whether the
-          conclusion goes beyond the premises, here from the records to
-          lynching as a practice. Second, the quality: for a deductive step,
-          valid (if the premises are true the conclusion cannot be false) or
-          invalid; for an inductive step, strong (if the premises are true,
-          a false conclusion would be very surprising) or weak.
+          Now judge the step on your map, with its label (or in the outline).
+          First, the type: does the argument aim at a guarantee (deductive) or
+          at likelihood (inductive)? Ask whether the conclusion goes beyond
+          the premises. Second, the quality: for a deductive step, valid (if
+          the premises are true, the conclusion cannot be false) or invalid;
+          for an inductive step, strong (if the premises are true, a false
+          conclusion would be very surprising) or weak.
         evaluations:
           - link: { from: [w1, wb1], to: wc }
             type: inductive
@@ -943,36 +800,31 @@ parts:
               that possible? Would it be surprising?
 
   # ------------------------------------------------------------------
-  # 7. A real passage: Lewis Carroll's puzzle
+  # 6. A real passage: Lewis Carroll's puzzle
   # ------------------------------------------------------------------
   - title: "A real puzzle: Lewis Carroll"
     claimMode: marked
     rewording: none
     steps:
-      - task: conclusion
-        title: Find the proposed conclusion
+      - title: Map Carroll's proposed argument
         instructions: >-
+          What Wells's count showed: if her records are fair, they make it
+          very likely that lynching was not mostly a punishment for rape; like
+          any inductive step it is not a guarantee, and a few mislabeled cases
+          would not overturn it. Next, a passage that claims a guarantee.
           Lewis Carroll, who wrote Alice in Wonderland, was really Charles
           Dodgson (1832-1898), a mathematics teacher at Oxford. In his
           textbook Symbolic Logic (1896) he sets out proposed arguments and
-          checks whether each conclusion really follows. He writes the two
+          asks whether each conclusion really follows. He writes the two
           premises first and the proposed conclusion last, with no "so".
-          "Some" means "at least one". Which claim is offered as following
-          from the others?
+          "Some" means "at least one". Map the argument. To decide whether
+          the premises work together on one arrow, cover one and ask whether
+          the other still says anything for the conclusion by itself.
         passage: |
           Carroll: "'{{s1|All soldiers can march}}; {{s2|Some babies are not soldiers}}. {{sc|Some babies cannot march}}'."
-        conclusionHints:
-          s1: Carroll puts the premises first. Is this the claim the others are meant to lead to?
-          s2: Carroll puts the premises first. Is this the claim the others are meant to lead to?
-
-      - title: Map Carroll's proposed argument
-        instructions: >-
-          Map the argument. Do the two premises work together, on one arrow,
-          or does each give a reason alone? Cover one and ask whether the
-          other still says anything for the conclusion.
         strongHint: >-
-          Cover either premise: does the other say anything about babies
-          marching on its own?
+          One claim is the proposed conclusion. Cover either of the others:
+          does the one left say anything about babies marching on its own?
         answer:
           conclusion: sc
           relations:
@@ -991,80 +843,21 @@ parts:
           (inductive). Then the quality. Careful: every sentence here is true.
           That is not the question. The question is whether the premises
           guarantee the conclusion: imagine the premises true; could the
-          conclusion still be false? One way to check is a counterexample to
-          the form: keep the pattern and change the groups.
+          conclusion still be false? One way to check is the method of
+          counterexample: keep the form and change the groups.
         evaluations:
           - link: { from: [s1, s2], to: sc }
             type: deductive
             quality: invalid
             hint: >-
-              Keep the pattern and change the groups: all dogs are animals;
-              some cats are not dogs; so some cats are not animals. Are the
+              Keep the form and change the groups: all dogs are animals; some
+              cats are not dogs; so some cats are not animals. Are the
               premises true? Is the conclusion? What does that say about
-              Carroll's form?
+              Carroll's argument?
 
   # ------------------------------------------------------------------
-  # 8, 9. "All" or "most" in the dashed box
+  # 7. "All" or "most" in the dashed box
   # ------------------------------------------------------------------
-  - title: "All or most? The silver shoes"
-    claimMode: marked
-    rewording: none
-    bank:
-      - id: gb1
-        text: Whoever wears the silver shoes can go anywhere they wish.
-      - id: gb2
-        text: Most people who wear the silver shoes can go anywhere they wish.
-      - id: gb3
-        text: Dorothy wants to go home to Kansas.
-    steps:
-      - title: Supply the premise
-        instructions: >-
-          In The Wizard of Oz, Dorothy wears a pair of silver shoes. The good
-          witch Glinda tells her their secret: they are a magic charm, and a
-          charm works by a fixed rule, not by luck. Glinda's argument has a
-          gap. Fill it with a general premise from the claim bank (a claim
-          about a whole group: "all", "whoever", "most"). With "all", the
-          step is valid, but the premise is bold: one exception makes it
-          false. With "most", the step is only strong, but the premise is
-          safer. Choose the charitable one: the one Glinda would accept that
-          makes her argument best overall. Usually that is "all" for a rule
-          the speaker means, and "most" for a habit or a record.
-        passage: |
-          Glinda: {{g1|Dorothy is wearing the silver shoes.}} So {{gc|she can go anywhere she wishes.}}
-        answer:
-          conclusion: gc
-          relations:
-            - { type: support, from: [g1, gb1], to: gc }
-        mistakes:
-          - relation: { type: support, from: [g1, gb2], to: gc }
-            message: >-
-              The shoes' power is a rule of the magic, and Glinda means it as
-              a rule: they work for whoever wears them. Would she settle for
-              "most"? Which premise says what she means?
-          - relation: { type: support, from: [g1, gb3], to: gc }
-            message: Does wanting to go home connect wearing the shoes to going anywhere?
-          - relation: { type: support, from: [g1], to: gc }
-            message: >-
-              Cover everything but the shoes. Why would wearing them let
-              Dorothy go anywhere? The missing link is a general premise in
-              the claim bank.
-
-      - task: evaluate
-        title: Judge the step
-        instructions: >-
-          Judge the step on your map. Is it deductive (aiming at a
-          guarantee) or inductive (aiming at likelihood)? Then: if the
-          premises are true, could the conclusion still be false?
-        evaluations:
-          - link: { from: [g1, gb1], to: gc }
-            type: deductive
-            quality: valid
-            hint: >-
-              Grant that whoever wears the shoes can go anywhere, and that
-              Dorothy wears them. Is there any room for her not to be able to
-              go anywhere? It is the pattern all A are B; x is an A; so x is
-              a B.
-
   - title: "All or most? Michael asleep"
     claimMode: marked
     rewording: none
@@ -1078,13 +871,23 @@ parts:
     steps:
       - title: Supply the premise
         instructions: >-
-          In Peter Pan, Wendy looks after her little brother Michael. Her
-          argument has a gap too. Fill it with the charitable general premise
-          from the claim bank: the one Wendy would accept that makes her
-          argument best overall. Is the gap a rule she means, or a habit with
-          exceptions?
+          What Carroll's puzzle showed: his premises do not guarantee his
+          conclusion, even though every sentence is true. His own verdict, in
+          the next line of his book, is "There is no Conclusion": it does not
+          follow. New here: filling a gap with a general premise (a claim
+          about a whole group, with "every" (the same as "all") or "most"). In Peter Pan, Wendy
+          looks after her little brother Michael. Her argument below has a gap
+          between its premise and its conclusion. Fill it from the claim bank,
+          on the same arrow as her premise. With "every", the step would be
+          valid but the premise is bold: one exception makes it false. With
+          "most", the step is only strong, but the premise is safer. Choose
+          the charitable premise: the version Wendy would accept that makes
+          her argument best.
         passage: |
           Wendy: {{m1|Michael has been asleep since seven.}} So {{mc|he won't wake up before morning.}}
+        strongHint: >-
+          One premise from the bank goes on the same arrow as Wendy's. Would
+          Wendy, who knows children, claim there are no exceptions?
         answer:
           conclusion: mc
           relations:
@@ -1106,9 +909,11 @@ parts:
         title: Judge the step
         instructions: >-
           Judge the step on your map. Wendy says "he won't wake", with no
-          "probably". Does that settle the type? Ask which kind of premise you
-          supplied, and which family the argument belongs to (it goes from
-          the past to the future). Then judge the quality.
+          "probably", and as you saw at the start, a missing hedge does not
+          settle the type. So look at the whole step, with the premise you
+          supplied: does it aim at a guarantee (deductive) or at likelihood
+          (inductive)? Then judge the quality: valid or invalid, or strong or
+          weak.
         evaluations:
           - link: { from: [m1, mb2], to: mc }
             type: inductive
@@ -1120,7 +925,7 @@ parts:
               surprise?
 
   # ------------------------------------------------------------------
-  # 10. A question about induction (written for the course)
+  # 8. A question about induction (written for the course)
   # ------------------------------------------------------------------
   - title: Can experience prove itself?
     claimMode: marked
@@ -1134,10 +939,12 @@ parts:
       - task: conclusion
         title: Find Dora's conclusion
         instructions: >-
-          A new argument about induction: reasoning from past cases to new
-          ones, as in predictions and generalizations. Two friends, Dora and
-          Arthur, are talking. Which claim is Dora trying to get Arthur to
-          accept?
+          What Wendy's argument showed: with "most", her premises make it
+          likely, not certain, that Michael sleeps until morning, and that is
+          the version she would accept. Now an argument about induction
+          itself: reasoning from past cases to new ones, as in predictions and
+          generalizations. Two friends, Dora and Arthur, are talking. Which
+          claim is Dora trying to get Arthur to accept?
         passage: |
           Dora: {{d0|Think of every time people have trusted experience: bridges held, medicines worked, the seasons came round.}} {{d1|Reasoning from experience has worked nearly every time.}} So {{dc|reasoning from experience is reliable, and it will keep working.}}
 
@@ -1154,19 +961,15 @@ parts:
 
       - title: Map the argument and Arthur's objection
         instructions: >-
-          Map Dora's argument and Arthur's objection. Her step goes from the
-          past record to the future, so it leans on an unstated premise:
-          supply it from the claim bank, on the same arrow as her evidence.
-          Arthur doesn't deny her record. He objects to the step, so his
-          objection lands on that supplied premise: the claim he says she
-          has no right to use. Dora's last line attacks something Arthur
-          never said, so it gets no arrow (it is a straw man). Her list of
-          examples is a reason for her record: give it its own arrow to the
-          record, or leave it off. Either is fine.
+          Map Dora's argument and Arthur's reply, with less help this time.
+          Dora's evidence is about the past and her conclusion is about the
+          future, so her step needs an unstated premise from the claim bank.
+          Then decide what Arthur objects to (an objection is a reason against
+          one claim in the argument) and draw his arrow to that claim.
         strongHint: >-
-          One support arrow carries Dora's evidence and one unstated premise.
-          One objection arrow goes from Arthur's reply to that unstated
-          premise. Nothing else needs an arrow.
+          One support arrow carries Dora's evidence together with one
+          unstated premise. One objection arrow comes from Arthur. Ask which
+          claim he says Dora has no right to use.
         answer:
           conclusion: dc
           relations:
@@ -1191,22 +994,148 @@ parts:
           - relation: { type: objection, from: [d2], to: a1 }
             message: >-
               Did Arthur say anyone should stop trusting experience? A reply
-              that attacks a claim nobody made gets no arrow.
+              that attacks a claim nobody made (a straw man) gets no arrow.
           - relation: { type: support, from: [d1, db2], to: dc }
             message: Does who builds bridges take Dora from the past record to the future?
 
   # ------------------------------------------------------------------
-  # 11. Closing quiz
+  # 9. Closing quiz
   # ------------------------------------------------------------------
   - title: Putting it together
     steps:
       - task: quiz
         title: Check yourself
         instructions: >-
-          A last round that mixes everything: Dora and Arthur again, Lewis
-          Carroll's verdict on his own puzzle, the key words, and which tool
-          fits which argument.
+          A last round, one skill per question: finding the form, valid versus
+          true, what a counterexample shows, which tool fits an argument, and
+          what Arthur's point about Dora's argument means.
         questions:
+          - prompt: >-
+              Which two of these arguments share a form? In each, keep the
+              logical words ("every", "nothing", "not", "is", "so") and put
+              letters for the content: A and B for the groups, x for the
+              individual. "Every" does the job of "all", and "nothing made of
+              china can..." does the job of "no things made of china can...".
+              The order of the premises does not matter. (In The Wizard of Oz there is a whole country of little
+              china figures.)
+            passage: |
+              (1) The Tin Woodman: "Everything made of china breaks if it falls. This little milkmaid is made of china. So she will break if she falls."
+
+              (2) The Lion: "Nothing made of china can bend its knees. This little cow is made of china. So she can't bend her knees."
+
+              (3) Alice: "Bill the lizard is one of the White Rabbit's servants, and every one of the Rabbit's servants has to obey the Rabbit. So Bill has to obey the Rabbit."
+
+              (4) Alice: "Every chess queen in this country wears a crown. The lady by the brook is wearing a crown. So she is a chess queen."
+            options:
+              - text: (1) and (2)
+                why: >-
+                  They are both about china, but the form is in how the groups
+                  are linked, not the topic. Is the first premise of each an
+                  "all" or a "no"?
+              - text: (1) and (3)
+                correct: true
+              - text: (1) and (4)
+                why: >-
+                  In (1), the milkmaid is put in the FIRST group (things made
+                  of china). In (4), which group is the lady put in: chess
+                  queens, or crown-wearers?
+              - text: (2) and (4)
+                why: Does (4) have a "no" premise?
+              - text: (3) and (4)
+                why: In (3), Bill is put in the first group. In (4), which group is the lady put in?
+            hint: >-
+              Write each one with letters: A for the first group in the "all"
+              or "no" sentence, B for the second, x for the individual. Then
+              compare the letters, not the topic.
+            explain: >-
+              (1) is: all A are B; x is an A; so x is a B. (3) is the same,
+              with the premises in the other order. (2) has a "no" premise,
+              and (4) puts the lady in the second group and concludes she is in
+              the first: Captain Hook's form. What this shows: arguments about
+              different things can share a form, and arguments about the same
+              thing can differ in form.
+
+          - prompt: >-
+              Earlier you mapped Lewis Carroll's proposed argument: "All
+              soldiers can march; some babies are not soldiers; so some babies
+              cannot march." His own verdict was "There is no Conclusion": the
+              conclusion does not follow. Which of the following are true?
+            select: all
+            options:
+              - text: An argument can have true premises and a true conclusion and still be invalid.
+                correct: true
+              - text: Valid means the premises guarantee the conclusion, not that the sentences are true.
+                correct: true
+              - text: >-
+                  "All dogs are animals; some cats are not dogs; so some cats
+                  are not animals" has the same form as Carroll's argument, and
+                  it is a counterexample to that form.
+                correct: true
+              - text: Because the conclusion is true, the argument is valid.
+                why: >-
+                  A true conclusion can come from premises that do not
+                  guarantee it. Did the dogs-and-cats argument, with the same
+                  form, keep its conclusion true?
+              - text: Carroll's verdict means he thinks babies can march.
+                why: Is his verdict about babies, or about whether the conclusion follows from the premises?
+            hint: "Keep apart two questions: are the sentences true, and do the premises force the conclusion?"
+            explain: >-
+              Carroll chose an argument whose sentences are all true to make a
+              point. Some babies really cannot march, but the premises do not
+              force that: the dogs-and-cats argument has the same form and a
+              false conclusion. What this shows: being true and following are
+              different things.
+
+          - prompt: Which of the following are true about counterexamples?
+            select: all
+            options:
+              - text: One counterexample shows that a claimed guarantee fails.
+                correct: true
+              - text: A counterexample to the form of an argument says nothing about whether its conclusion is true.
+                correct: true
+              - text: If you can't think of a counterexample, the argument is valid.
+                why: Maybe you didn't look hard enough. What tool checks every possibility at once?
+              - text: A counterexample shows that the conclusion is false.
+                why: Did the counterexample to Hook's hollow-tree form show that the boy was not a Lost Boy?
+            hint: A counterexample is about the step, not about whether the conclusion is true.
+            explain: >-
+              What this shows: a counterexample can show that a step is
+              invalid, never that it is valid, and it says nothing about the
+              conclusion itself. For an argument about groups, a Venn diagram
+              can show that there is none to find.
+
+          - classify:
+              prompt: >-
+                Which tool fits this argument best? A Venn diagram is for "all"
+                and "no" arguments about groups; a count picture is for "most";
+                for an argument with no groups and letters, tell a story in
+                which the premises are true and the conclusion false, and ask
+                whether it would be surprising.
+              categories: [A Venn diagram, A count picture, Tell a story]
+              items:
+                - text: >-
+                    The Wizard of Oz. The Scarecrow: "Everyone stuffed with
+                    straw is afraid of fire. I am stuffed with straw. So I am
+                    afraid of fire."
+                  answer: A Venn diagram
+                  hint: Is it about groups, joined by logical words like "everyone" or "no"?
+                  explain: '"Everyone stuffed with straw" is an "all" premise about groups: draw it and look. (It is valid.)'
+                - text: >-
+                    Peter Pan. John: "Most of the pirates are asleep by
+                    midnight. Starkey is a pirate. So he's probably asleep."
+                  answer: A count picture
+                  hint: Can a Venn diagram draw "most"?
+                  explain: A "most" argument needs a count of cases, not shading.
+                - text: >-
+                    Alice in Wonderland. The White Rabbit: "I've lost my fan and
+                    my gloves. So Mary Ann must have moved them."
+                  answer: Tell a story
+                  hint: Can you write this with groups and letters?
+                  explain: >-
+                    It has no form with groups, so tell a story: the premise
+                    true, the conclusion false. He dropped them himself on the
+                    way. Possible, and not surprising, so the step is weak.
+
           - prompt: >-
               Dora argued: "Reasoning from experience has worked nearly every
               time. So it is reliable, and it will keep working." If this is
@@ -1231,165 +1160,45 @@ parts:
               Dora's argument is a prediction from a track record. What is it
               trying to prove about predictions from track records?
             explain: >-
-              Dora's argument goes in a circle: to show that steps from the
-              past to the future can be trusted, it takes a step from the past
-              to the future. Whoever doubts such steps has been given no new
-              reason. This is the problem the philosopher David Hume raised in
-              the 1700s.
+              To show that steps from the past to the future can be trusted,
+              Dora takes a step from the past to the future, so whoever doubts
+              such steps has been given no new reason. This is the problem the
+              philosopher David Hume raised in the 1700s. What this shows:
+              experience cannot vouch for itself without going in a circle; it
+              does not show that experience is a bad guide.
 
           - prompt: >-
-              After Dora and Arthur's talk, which of the following are true
-              about induction (reasoning from past cases to new ones)?
+              Hume's point, as Arthur put it, has a lesson for judging
+              inductive arguments. Which of the following are true?
             select: all
             options:
               - text: No record of past success can guarantee future success.
                 correct: true
-              - text: You cannot prove that induction is reliable by using induction, without going in a circle.
-                correct: true
               - text: >-
-                  Inductive arguments can't be judged by their form alone:
-                  "every A so far was a B" is strong for some A and B and weak
-                  for others, so you have to ask what it is about.
+                  There is no test of strength that looks only at the form:
+                  "every A I have seen was a B, so all A are B" is strong for
+                  Maud's eggs and weak for Frank's gym, so you have to ask what
+                  the argument is about.
                 correct: true
               - text: All inductive arguments are equally bad.
                 why: >-
                   Are Maud's eggs and Frank's gym equally good evidence?
                   Arthur showed that one defense fails, not that all evidence
                   is equal.
-              - text: We should stop expecting bridges to hold.
-                why: Arthur says he didn't claim that. Does a failed proof show that the thing proved is false?
               - text: Dora's conclusion is false.
                 why: >-
                   A circular argument gives no new reason. Does that show its
                   conclusion is false, or only that this argument doesn't
                   establish it?
             hint: >-
-              Separate what Arthur's point rules out (a proof of induction
-              from experience) from what it leaves alone (that some inductive
-              arguments are strong). And think back to Maud's eggs and
-              Frank's gym: same form, different strength.
+              Separate what the point rules out (a proof of induction from
+              experience, or from form alone) from what it leaves alone (that
+              some inductive arguments are strong).
             explain: >-
-              The point shows that experience gives no guarantee about the
-              future and cannot vouch for itself, and so that strength is not
-              a matter of form. It does not show that induction is worthless:
-              strong inductive evidence is the best that claims about the
-              world allow, and the question is always which steps are strong.
-
-          - prompt: >-
-              Here is the rest of the Lewis Carroll passage you mapped: his own
-              verdict on "All soldiers can march; some babies are not
-              soldiers; so some babies cannot march". "There is no
-              Conclusion" is his way of saying the conclusion does not follow.
-              Which of the following are true?
-            passage: |
-              Carroll: "… There is no Conclusion."
-            select: all
-            options:
-              - text: An argument can have true premises and a true conclusion and still be invalid.
-                correct: true
-              - text: Valid means the premises guarantee the conclusion, not that the sentences are true.
-                correct: true
-              - text: >-
-                  "All dogs are animals; some cats are not dogs; so some cats
-                  are not animals" is a counterexample to Carroll's form.
-                correct: true
-              - text: Because the conclusion is true, the argument is valid.
-                why: >-
-                  A true conclusion can come from premises that do not
-                  guarantee it. Did the dogs-and-cats argument, with the same
-                  form, keep its conclusion true?
-              - text: Carroll's verdict means he thinks babies can march.
-                why: Is his verdict about babies, or about whether the conclusion follows from the premises?
-            hint: "Keep apart two questions: are the sentences true, and do the premises force the conclusion?"
-            explain: >-
-              Being true and following are different things. Carroll chose an
-              argument whose sentences are all true to make exactly that
-              point: the premises leave room for the conclusion to be false,
-              even though, as it happens, it isn't.
-
-          - match:
-              prompt: Key words
-              pairs:
-                - term: Valid
-                  meaning: If the premises are true, the conclusion cannot be false.
-                  hint: The step gives a guarantee.
-                - term: Strong
-                  meaning: If the premises are true, a false conclusion would be very surprising.
-                  hint: Likely, not guaranteed.
-                - term: Weak
-                  meaning: The premises give the conclusion little support.
-                  hint: The conclusion could easily be false.
-                - term: Sound
-                  meaning: Valid, and every premise is true.
-                  hint: "It answers both questions: does it follow, and are the premises true?"
-                - term: Counterexample
-                  meaning: A case in which every premise is true and the conclusion is false.
-                  hint: One of these shows a step is not a guarantee.
-                - term: Form
-                  meaning: The pattern of an argument, with its groups replaced by letters.
-                  hint: '"All A are B; x is an A; so x is a B" is one.'
-                - term: Inductive
-                  meaning: Aims at likelihood, and is judged strong or weak.
-                  hint: Generalizations and predictions are like this.
-                - term: Deductive
-                  meaning: Aims at a guarantee, and is judged valid or invalid.
-                  hint: It claims the conclusion must follow.
-              extra:
-                - Unstated premise
-                - Objection
-              hint: Match the pairs you are sure of first.
-              explain: >-
-                The two extra terms come from earlier units: an unstated
-                premise is a claim the argument needs but does not say, and
-                an objection is a reason to think part of an argument is
-                wrong.
-
-          - classify:
-              prompt: Which tool fits this argument best?
-              categories: [A Venn diagram, A count picture, Tell a story]
-              items:
-                - text: >-
-                    The Wizard of Oz. The Scarecrow: "No one made of tin needs
-                    to eat. The Tin Woodman is made of tin. So he doesn't need
-                    to eat."
-                  answer: A Venn diagram
-                  hint: Is it about groups, with "all" or "no"?
-                  explain: '"No" and "x is an A" about groups: draw it and look. (It is valid.)'
-                - text: >-
-                    Peter Pan. John: "Most of the pirates are asleep by
-                    midnight. Starkey is a pirate. So he's probably asleep."
-                  answer: A count picture
-                  hint: Can a Venn diagram draw "most"?
-                  explain: A "most" argument needs a count of cases, not shading.
-                - text: >-
-                    Alice in Wonderland. The White Rabbit: "I've lost my fan and
-                    my gloves. So Mary Ann must have moved them."
-                  answer: Tell a story
-                  hint: Can you write this with groups and letters?
-                  explain: >-
-                    It has no form with groups, so look for a story where the
-                    premise is true and the conclusion false: he dropped them
-                    himself on the way. Possible, and not surprising, so the
-                    step is weak.
-
-          - prompt: Which of the following are true about counterexamples?
-            select: all
-            options:
-              - text: One counterexample shows that a claimed guarantee fails.
-                correct: true
-              - text: A counterexample to the form of an argument says nothing about whether its conclusion is true.
-                correct: true
-              - text: An inductive argument always has some counterexample, so one alone does not make it weak.
-                correct: true
-              - text: If you can't think of a counterexample, the argument is valid.
-                why: Maybe you didn't look hard enough. What tool checks every possibility at once?
-              - text: A counterexample shows that the conclusion is false.
-                why: Did the counterexample to Hook's hollow-tree form show that the boy was not a Lost Boy?
-            hint: A counterexample is about the step, not about whether the conclusion is true.
-            explain: >-
-              A counterexample shows invalid, never valid, and it is about the
-              step, not the conclusion. For an argument about groups, a Venn
-              diagram can show that there is none to find.
+              What this shows: at the very least, strength cannot be read off
+              the form, because no rule about patterns tells you the future
+              will be like the past; you judge each inductive step by what it
+              is about. It does not show that induction is worthless.
 
           - prompt: Which part of this activity was hardest? (Not graded.)
             poll: true
@@ -1398,9 +1207,9 @@ parts:
               - text: Naming the family of an inductive argument
                 why: Look again at the six families in the first step. Ask which way the conclusion goes beyond the premises.
               - text: Finding the form
-                why: Rewrite each sentence with "all" or "no" first, then put in letters. That is where the work is.
+                why: Read it plainly, find the content and name each piece the same way each time, then keep the logical words and put letters for the content.
               - text: Choosing terms for a counterexample
-                why: Start from the conclusion you want to be false, then check the premises. Whales, cows, mammals and squares fit many forms.
+                why: Start from the conclusion you want to be false, then check the premises. Dogs, cows, mammals and animals fit many forms.
               - text: Drawing Venn diagrams
                 why: >-
                   Draw one premise at a time. "All A are B" shades the part of A outside B; "no" shades the

@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { stringify as toYaml } from 'yaml';
 import { evaluationKeys, gradeStep, hasRewordStep, matchNodes, withKeyEvaluations, type GradeResult } from '../grading/grade';
-import { canCheckCount, canCheckCounterexample, canCheckVenn, canCheckWorld, checkCount, checkCounterexample, checkVenn, checkWorld, counterexampleFraction, counterexamplePassed, countFraction, countPassed, isCounterexampleEmpty, isCountEmpty, isVennEmpty, isWorldEmpty, normalizeCount, normalizeCounterexample, normalizeVenn, normalizeWorld, vennFraction, vennPassed, worldFraction, worldPassed, type CounterexampleCheck, type VennCheck } from '../grading/activity';
+import { differentNote } from '../groups/counterexampleStep';
+import { plainWrong, wrongAnnouncement, canCheckCount, canCheckCounterexample, canCheckVenn, canCheckWorld, checkCount, checkCounterexample, checkVenn, checkWorld, counterexampleFraction, counterexamplePassed, countFraction, countPassed, isCounterexampleEmpty, isCountEmpty, isVennEmpty, isWorldEmpty, normalizeCount, normalizeCounterexample, normalizeVenn, normalizeWorld, vennFraction, vennPassed, worldFraction, worldPassed, type CounterexampleCheck, type VennCheck } from '../grading/activity';
 import { canCheckQuiz, checkQuiz, isQuizEmpty, normalizeQuiz, pickMatch, pickOption, quizFraction, quizPassed, type Verdict } from '../grading/quiz';
 import { mapFromAnswer } from '../model/layout';
 import * as ops from '../model/ops';
@@ -371,7 +372,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
     announce(
       vennPassed(out.state)
         ? `Correct. ${isLast ? 'Lesson complete.' : 'Step complete: you can go on to the next step.'}`
-        : `Not quite. ${out.diagram?.message ?? out.verdict?.message ?? ''}`,
+        : wrongAnnouncement(out.diagram?.message ?? out.verdict?.message),
     );
   };
 
@@ -394,7 +395,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
       return { ...p, scores, activity, completed: p.completed || (countPassed(out.state) && p.stepIndex === lesson.steps.length - 1) };
     });
     const wrong = out.feedback.filter((f) => f && !f.right).length;
-    announce(wrong === 0 ? `All correct. ${isLast ? 'Lesson complete.' : 'Step complete: you can go on to the next step.'}` : `${wrong} ${wrong === 1 ? 'answer needs' : 'answers need'} another look. ${out.feedback.flatMap((f) => (f && !f.right ? f.messages : [])).join(' ')}`);
+    announce(wrong === 0 ? `All correct. ${isLast ? 'Lesson complete.' : 'Step complete: you can go on to the next step.'}` : `${wrong} ${wrong === 1 ? 'answer needs' : 'answers need'} another look. ${out.feedback.flatMap((f) => (f && !f.right ? f.messages.map(plainWrong) : [])).join(' ')}`);
   };
 
   const changeCx = (next: CounterexampleState) => {
@@ -415,7 +416,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
       activity[p.stepIndex] = out.state;
       return { ...p, scores, activity, completed: p.completed || (counterexamplePassed(out.state) && p.stepIndex === lesson.steps.length - 1) };
     });
-    announce(counterexamplePassed(out.state) ? `Correct. ${isLast ? 'Lesson complete.' : 'Step complete: you can go on to the next step.'}` : `Not quite. ${out.form?.message ?? out.terms?.message ?? out.show?.message ?? ''}`);
+    announce(counterexamplePassed(out.state) ? `Correct. ${isLast ? 'Lesson complete.' : 'Step complete: you can go on to the next step.'}` : wrongAnnouncement(out.form?.message ?? out.terms?.message ?? out.show?.message));
   };
 
   const pickWorld = (pick: number) => {
@@ -437,7 +438,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
       activity[p.stepIndex] = out.state;
       return { ...p, scores, activity, completed: p.completed || (worldPassed(out.state) && p.stepIndex === lesson.steps.length - 1) };
     });
-    announce(worldPassed(out.state) ? `Correct. ${isLast ? 'Lesson complete.' : 'Step complete: you can go on to the next step.'}` : `Not quite. ${out.row?.message ?? out.cells?.message ?? ''}`);
+    announce(worldPassed(out.state) ? `Correct. ${isLast ? 'Lesson complete.' : 'Step complete: you can go on to the next step.'}` : wrongAnnouncement(out.row?.message ?? out.cells?.message));
   };
 
   const importMap = async (file: File) => {
@@ -796,7 +797,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
                 </button>
               )}
             </div>
-            {!passed && !canCheckActivity && <p className="hint">{isVennStep ? 'Answer the valid or invalid question to check.' : isCxStep ? 'Make a choice to check (a different term for each of A, B and C).' : isWorldStep ? 'Choose an answer to check.' : 'Answer every question to check.'}</p>}
+            {!passed && !canCheckActivity && <p className="hint">{isVennStep ? 'Answer the valid or invalid question to check.' : isCxStep ? `Make a choice to check${step.counterexample && differentNote(step.counterexample) ? ` (${differentNote(step.counterexample, 'term')})` : ''}.` : isWorldStep ? 'Choose an answer to check.' : 'Answer every question to check.'}</p>}
             {passed && !isLast && <p className="done">Step complete. Continue to the next step when you're ready.</p>}
             {passed && isLast && <p className="done">Lesson complete. Nice work!</p>}
           </section>

@@ -21,14 +21,14 @@ const ok = (src: string) => {
 describe('form grid', () => {
   it('has a row for each statement and a column for each version, with every term a chip carrying its letter', () => {
     const html = renderFormFigure(ok(FORM));
-    for (const head of ['In its own words', 'With all and no', 'The form', 'New terms']) expect(html).toContain(head);
+    for (const head of ['In its own words', 'Logical words kept', 'The form', 'New terms']) expect(html).toContain(head);
     expect(html.match(/<tr/g)).toHaveLength(1 + 3);
     // The chips carry their letters in every column: A appears in every statement that is about A.
     expect(html).toContain('<b class="chip-letter">A</b><span class="chip-text">peanuts in it</span>');
     expect(html).toContain('<b class="chip-letter">B</b><span class="chip-text">things banned from the sale</span>');
     expect(html).toContain('<b class="chip-letter">x</b><span class="chip-text">this dog</span>');
     expect(html).toContain('<span class="chip-text">cats</span>');
-    expect(html).toContain('this dog</span></span> is not a <span class="chip chip-A"><b class="chip-letter">A</b><span class="chip-text">cat</span>');
+    expect(html).toContain('this dog</span></span><strong class="form-logic"> is not a </strong><span class="chip chip-A"><b class="chip-letter">A</b><span class="chip-text">cat</span>');
   });
   it('reveals the columns left to right by click, and the blanks before the letters', () => {
     const html = renderFormFigure(ok(FORM));
@@ -37,6 +37,21 @@ describe('form grid', () => {
     expect(html).toContain('chip-blank');
     // "The form" is column 3 (index 2): its blank boxes show with it, and the letters come on the next click.
     expect(html).toMatch(/form-slot-on fragment" data-fragment-index="3"/);
+  });
+  it('with "reveal: click" starts empty: the first column and the row labels come on click 1, and every later click moves one along', () => {
+    const plain = renderFormFigure(ok(FORM));
+    const html = renderFormFigure(ok(`${FORM}\nreveal: click`));
+    // By default the first column and the row labels are there from the start.
+    expect(plain).toContain('<th scope="col" class="form-head">In its own words</th>');
+    expect(plain).toContain('<th scope="row" class="form-row">Premise 1</th>');
+    expect(html).toContain('<th scope="col" class="form-head fragment" data-fragment-index="1">In its own words</th>');
+    expect(html).toContain('<th scope="row" class="form-row fragment" data-fragment-index="1">Premise 1</th>');
+    expect(html).toContain('<th scope="col" class="form-head fragment" data-fragment-index="4">New terms</th>');
+    // The blank boxes come with "The form" on click 3, their letters on click 4; the counterexample note with the last column.
+    expect(html).toMatch(/form-slot-on fragment" data-fragment-index="4"/);
+    expect(html).toContain('class="form-counter fragment" data-fragment-index="4"');
+    expect(html).not.toMatch(/class="form-cell[^"]*"(?! data-fragment-index)/);
+    expect(parseForm(`${FORM}\nreveal: later`).errors.join('\n')).toMatch(/"reveal:" is "click"/);
   });
   it('tags the new sentences, and says when the tags make a counterexample', () => {
     const html = renderFormFigure(ok(FORM));
@@ -48,7 +63,22 @@ describe('form grid', () => {
     const html = renderFormFigure(ok('A: a | a\nB: b | b\nform: All A are B | so: All A are B'));
     expect(html).not.toContain('In its own words');
     expect(html).not.toContain('New terms');
-    expect(html).toContain('With all and no');
+    expect(html).toContain('Logical words kept');
+  });
+  it('sets the logical words in bold after the speaker\'s own words, and takes the author\'s wording of the middle column from "tidy:"', () => {
+    const html = renderFormFigure(ok(FORM));
+    // The speaker's own words stay plain; the generated middle column, the form and the new terms put their logical words in bold.
+    expect(html).toContain('<td class="form-cell form-col-words">Everything with <span class="chip chip-A">');
+    expect(html).toMatch(/form-col-allno[^>]*><strong class="form-logic">All <\/strong>/);
+    expect(html).toMatch(/form-col-new[^>]*><strong class="form-logic">All <\/strong>/);
+    const tidy = renderFormFigure(ok(`${FORM}\ntidy: All [A: things with peanuts] are [B: banned] | [x: James's tray] is not [A: a thing with peanuts] | So [x: it] is not [B: banned]`));
+    expect(tidy).toMatch(/form-col-allno[^>]*><strong class="form-logic">All <\/strong><span class="chip chip-A"><b class="chip-letter">A<\/b><span class="chip-text">things with peanuts<\/span>/);
+    expect(tidy).not.toContain('<span class="chip-text">things banned from the sale</span>');
+    // "The form" stays canonical, whatever the tidy wording.
+    expect(tidy).toMatch(/form-col-form[^>]*>.*?<strong class="form-logic">All <\/strong>/);
+    const bad = parseForm(`${FORM}\ntidy: All [A: things with peanuts] are banned | x | y`).errors.join('\n');
+    expect(bad).toMatch(/sentence 1 does not mark B/);
+    expect(parseForm(`${FORM}\ntidy: one | two`).errors.join('\n')).toMatch(/"tidy:" has 2 sentences/);
   });
   it('reports errors', () => {
     const bad = (src: string, re: RegExp) => expect(parseForm(src).errors.join('\n')).toMatch(re);

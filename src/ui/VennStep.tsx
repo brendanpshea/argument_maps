@@ -1,7 +1,7 @@
 import { useMemo, useState, type MouseEvent } from 'react';
-import type { VennCheck } from '../grading/activity';
+import { feedbackText, type VennCheck } from '../grading/activity';
 import { regionsFor, type Region } from '../groups/model';
-import { inline, inRegion, placeId, regionLabel, sentence } from '../groups/vennStep';
+import { inline, placeId, regionLabel, sentence } from '../groups/vennStep';
 import { describeStudentVenn, regionAtPoint, renderStudentVenn, vennLayout } from '../groups/vennTargets';
 import type { VennState, VennStepData } from '../model/types';
 import { Chip, FormLetters } from './FormChips';
@@ -121,7 +121,7 @@ export function VennStep({ stepIndex, data, state, check, showModel, onChange }:
               style={{ left: `${((t.at.x - f.x) / f.w) * 100}%`, top: `${((t.at.y - f.y) / f.h) * 100}%` }}
               tabIndex={-1}
               aria-hidden="true"
-              title={`Put the mark on ${t.label}`}
+              title={`Put the mark ${t.label}`}
               onClick={() => place(t.id)}
             >
               <span />
@@ -155,12 +155,12 @@ export function VennStep({ stepIndex, data, state, check, showModel, onChange }:
               <h3>Where the mark for {x} goes</h3>
               {regionTargets.map((t) => (
                 <button key={t.id} aria-pressed={state.mark === t.id} onClick={() => place(t.id)}>
-                  {state.mark === t.id ? '◆ ' : ''}{inRegion(t.label).replace(/^./, (c) => c.toUpperCase())}
+                  {state.mark === t.id ? '◆ ' : ''}{t.label.replace(/^./, (c) => c.toUpperCase())}
                 </button>
               ))}
               {lines.map((t) => (
                 <button key={t.id} aria-pressed={state.mark === t.id} onClick={() => place(t.id)}>
-                  {state.mark === t.id ? '◆ ' : ''}On {t.label}
+                  {state.mark === t.id ? '◆ ' : ''}{t.label.replace(/^./, (c) => c.toUpperCase())}
                 </button>
               ))}
               <button onClick={() => place(null)} disabled={!state.mark}>
@@ -180,7 +180,8 @@ export function VennStep({ stepIndex, data, state, check, showModel, onChange }:
         <div className="quiz-feedback venn-feedback" aria-live="polite">
           <p className="quiz-wrong">
             <span aria-hidden="true">✗ </span>
-            <strong>Not quite.</strong> {diagramFeedback.message}
+            {feedbackText(diagramFeedback.message).lead && <strong>Not quite. </strong>}
+            {feedbackText(diagramFeedback.message).text}
           </p>
         </div>
       )}
@@ -208,8 +209,8 @@ export function VennStep({ stepIndex, data, state, check, showModel, onChange }:
           {!verdictRight && check?.verdict && check.verdict.message && (
             <p className="quiz-wrong">
               <span aria-hidden="true">✗ </span>
-              {check.verdict.right ? '' : <strong>Not quite. </strong>}
-              {check.verdict.message}
+              {!check.verdict.right && feedbackText(check.verdict.message).lead && <strong>Not quite. </strong>}
+              {feedbackText(check.verdict.message).text}
             </p>
           )}
         </div>

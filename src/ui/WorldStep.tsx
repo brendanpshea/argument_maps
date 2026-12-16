@@ -1,4 +1,5 @@
 import { useMemo } from 'react';
+import { feedbackText } from '../grading/activity';
 import { renderWorldFigure } from '../groups/world';
 import { rowLabel, verdictLine } from '../groups/worldStep';
 import { openCases } from '../groups/worldStep';
@@ -55,7 +56,8 @@ export function WorldStep({ stepIndex, data, state, feedback, showModel, onPick 
           {!right && feedback && !feedback.right && feedback.message && (
             <p className="quiz-wrong">
               <span aria-hidden="true">✗ </span>
-              <strong>Not quite.</strong> {feedback.message}
+              {feedbackText(feedback.message).lead && <strong>Not quite. </strong>}
+              {feedbackText(feedback.message).text}
             </p>
           )}
         </div>

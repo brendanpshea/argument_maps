@@ -101,9 +101,10 @@ describe('counterexample grading', () => {
     const s = emptyCounterexampleState(d);
     s.right = [true, true, true];
     expect(counterexampleFraction(d, s)).toBe(1);
-    const c = activityCredit(counterexampleWeights(false, true), [0, 3, 0], 'generous');
-    expect(c).toBeLessThan(1);
-    expect(c).toBeGreaterThan(0.8);
+    expect(activityCredit(counterexampleWeights(false, true), [0, 3, 0], 'generous')).toBe(1);
+    const strict = activityCredit(counterexampleWeights(false, true), [0, 3, 0], 'strict');
+    expect(strict).toBeLessThan(1);
+    expect(strict).toBeGreaterThan(0.7);
   });
   it('normalizes damaged state', () => {
     const s = normalizeCounterexample(d, { picks: [5, 'zzz'], show: 99, formPick: -1, right: 'x', misses: [-1] });

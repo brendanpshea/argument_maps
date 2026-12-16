@@ -494,7 +494,6 @@ h3.new-tag { margin: 0; }
 .venn-explain { margin: 0; padding: 0.6rem 1rem; background: var(--panel); border-left: 4px solid var(--support); border-radius: 6px; }
 .count-picture { margin: 0 auto; width: 100%; max-width: 34rem; }
 .count-legend { margin: 0.3rem 0 0; }
-.count-diamond { font-size: 1.1rem; }
 .count-input { font: inherit; font-size: 1.1rem; min-height: 44px; width: 7rem; padding: 0.2rem 0.5rem; margin-top: 0.4rem; }
 
 /* Chips: a term carrying its letter (the letter is always printed; the colour is a second cue). */
@@ -539,3 +538,4 @@ h3.new-tag { margin: 0; }
 .world-wrap tr[data-row='out'] td, .world-wrap tr[data-row='out'] th { color: #5a6068; background: #f4f4f2; }
 .world-wrap tr[data-row='out'] .world-ruled { color: #2d3136; }
 .world-wrap .world-mark { display: none; }
+.logic-word { font-weight: 700; }

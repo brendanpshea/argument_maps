@@ -266,6 +266,8 @@ diagrams and are not exported as PNG.
 A `form` block shows an argument's **form** being pulled out of its words: one row per statement (the premises, then the
 conclusion), one column per version, revealed left to right by clicks. Each term is a chip carrying its letter (A blue, B
 orange, C green, x purple; the letter is always printed, so nothing depends on colour), in the same place in every column.
+The **logical words** (all, every, no, not, is, are, so: everything that is not a chip) are set in bold in every column after
+the speaker's own words, so students see them stay the same while the chips (the content) change.
 
 ````markdown
 ```form
@@ -274,6 +276,7 @@ B: things banned from the sale | thing banned from the sale
 x: James's tray of oat bars
 form: All A are B | x is not an A | so: x is not a B
 words: Everything with [A: peanuts in it] is [B: banned from the bake sale] | [x: James's tray of oat bars] has [A: no peanuts in it] | So [x: it] is [B: allowed]
+tidy: All [A: things with peanuts] are [B: banned] | [x: James's tray] is not [A: a thing with peanuts] | So [x: it] is not [B: banned]
 new: A: cats / cat | B: animals / animal | x: this dog
 truth: true | true | false
 blanks: on
@@ -283,14 +286,16 @@ blanks: on
 | Line | Meaning |
 |---|---|
 | `A:`, `B:`, `C:`, `x:` | The groups and the individual, named as in `venn` (plural, then `\| singular`). Every letter the form uses must be named, and every named letter must be used. |
-| `form: … \| … \| so: …` | The premises and the last `so:` conclusion, in the model grammar (`All A are B`, `No A are B`, `x is an A`, `x is not an A`). Gives the columns "With all and no" (the statements with the real terms in chips) and "The form" (letters only). |
+| `form: … \| … \| so: …` | The premises and the last `so:` conclusion, in the model grammar (`All A are B`, `No A are B`, `x is an A`, `x is not an A`). Gives the columns "Logical words kept" (the statements with the real terms in chips and the logical words in bold) and "The form" (letters only, always in this canonical wording, which the new terms and Venn diagrams also use). |
 | `words: …` | Optional first column, "In its own words": one sentence per statement, the words that carry a term marked `[A: those words]`. Same number of sentences as statements; an unmarked letter is an error. |
+| `tidy: …` | Optional: your own wording of the "Logical words kept" column, written like `words:` (one sentence per statement, every term marked), in place of the generated one, so it can read naturally ("All [A: things with peanuts] are [B: banned]" rather than "things banned from the sale"). Its unmarked words are set in bold as the logical words. |
 | `new: A: cats / cat \| B: … \| x: …` | Optional last column, "New terms": the form filled in with other terms (plural / singular). All letters must be given. |
 | `truth: true \| true \| false` | With `new:`, a true/false tag for each new sentence. True premises and a false conclusion add a note "a counterexample to the form". |
 | `blanks: on` | "The form" column first shows empty boxes in place of the chips, and the letters appear on the next click. |
+| `reveal: click` | Nothing of the grid shows at the start: the first column (with the row labels) appears on click 1, and every later column, letter and note one click later than without it. Use it when the argument is shown plain above the grid (a quotation or `passage`), so students read it before it is broken down. |
 
-Columns appear on clicks 1, 2, 3 (the first, "In its own words", or "With all and no" if there is no `words:`, is there at the
-start). A grid with 3 statements and 4 columns fits a 1280x720 slide with a heading and one line of text. The chapter page and
+Columns appear on clicks 1, 2, 3 (the first, "In its own words", or "Logical words kept" if there is no `words:`, is there at the
+start; with `reveal: click`, on clicks 1 to 4). A grid with 3 statements and 4 columns fits a 1280x720 slide with a heading and one line of text. The chapter page and
 the handout show the final state. Errors (unknown letters, a count that does not match, an unreadable statement) appear on the
 slide and in `npm run check:decks`, with the slide number.
 
