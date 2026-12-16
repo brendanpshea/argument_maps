@@ -474,11 +474,11 @@ parts:
               Cover one of these reasons with your thumb. Do the others still
               count for something? If so, each needs its own arrow.
           - relation: { type: support, from: [m2, m3], to: mc }
-            message: Would either of these still be a reason if the other were deleted? If so, give each its own arrow.
+            message: Look at {claims}. Would either still be a reason if the other were deleted? If so, give each its own arrow.
           - relation: { type: support, from: [m3, m4], to: mc }
-            message: Would either of these still be a reason if the other were deleted? If so, give each its own arrow.
+            message: Look at {claims}. Would either still be a reason if the other were deleted? If so, give each its own arrow.
           - relation: { type: support, from: [m2, m4], to: mc }
-            message: Would either of these still be a reason if the other were deleted? If so, give each its own arrow.
+            message: Look at {claims}. Would either still be a reason if the other were deleted? If so, give each its own arrow.
           - relation: { type: support, from: [m2], to: m3 }
             message: Is the point about school groups a reason to believe the point about dropping in for twenty minutes? Or are they two separate points?
 
@@ -587,11 +587,11 @@ parts:
               Cover one of these reasons. Do the others still count against
               raising the tax? If so, each needs its own arrow.
           - relation: { type: support, from: [h2, h3], to: h5 }
-            message: Would either of these still be a reason if the other were deleted? If so, give each its own arrow.
+            message: Look at {claims}. Would either still be a reason if the other were deleted? If so, give each its own arrow.
           - relation: { type: support, from: [h3, h4], to: h5 }
-            message: Would either of these still be a reason if the other were deleted? If so, give each its own arrow.
+            message: Look at {claims}. Would either still be a reason if the other were deleted? If so, give each its own arrow.
           - relation: { type: support, from: [h2, h4], to: h5 }
-            message: Would either of these still be a reason if the other were deleted? If so, give each its own arrow.
+            message: Look at {claims}. Would either still be a reason if the other were deleted? If so, give each its own arrow.
           - relation: { type: support, from: [h1, h2], to: h5 }
             message: Cover the hardware store. Is the point about tax already paid still a reason by itself?
 
@@ -860,11 +860,11 @@ parts:
               Cover one of these reasons. Do the others still count against the
               charge? If so, each needs its own arrow.
           - relation: { type: support, from: [g2, g3], to: g1 }
-            message: Would either of these still be a reason if the other were deleted? If so, give each its own arrow.
+            message: Look at {claims}. Would either still be a reason if the other were deleted? If so, give each its own arrow.
           - relation: { type: support, from: [g2, g4], to: g1 }
-            message: Would either of these still be a reason if the other were deleted? If so, give each its own arrow.
+            message: Look at {claims}. Would either still be a reason if the other were deleted? If so, give each its own arrow.
           - relation: { type: support, from: [g3, g4], to: g1 }
-            message: Would either of these still be a reason if the other were deleted? If so, give each its own arrow.
+            message: Look at {claims}. Would either still be a reason if the other were deleted? If so, give each its own arrow.
           - relation: { type: support, from: [g1], to: g2 }
             message: Which way does the reason run? Is the charge being a mistake a reason to believe tradespeople can't use the bus?
 

@@ -521,15 +521,14 @@ parts:
         passage: |
           Geordi: {{e0|We should put in at Starbase 12 for repairs before the survey mission.}}
           {{e1|The main sensors keep drifting out of line, and the logs show it.}}
-          And {{e2|on my own inspection yesterday, I found a crack in the hull near the shuttle bay that only a starbase can weld.}}
-          Nobody else has been out there since.
+          And {{e2|on my own inspection yesterday, I found a crack in the hull near the shuttle bay that only a starbase can weld. Nobody else has been out there since.}}
 
           Ro: {{eo1|The sensors aren't drifting anymore. The night crew lined them up again, and they've held for ten hours.}}
 
           Worf: {{eo2|Geordi has wanted shore leave at Starbase 12 for months, because his brother lives there.}}
         strongHint: >-
           Geordi gives two reasons, and each counts on its own. Each officer's
-          reply lands on a different one of them. One sentence is background.
+          reply lands on a different one of them.
         answer:
           conclusion: e0
           relations:
@@ -605,7 +604,8 @@ parts:
           - say: >-
               Now Mapes. She grants the stamp and says the water could still be
               bad. Her reason denies the premise you just supplied. Add her
-              objection and aim it at that dashed box.
+              objection and aim it at the premise you supplied. A supplied premise
+              shows on the map as a dashed box.
             until: { relation: { type: objection, from: [ho], to: hb1 } }
           - say: >-
               The rest of the bank is there to tempt you, and the first sentence
@@ -993,8 +993,10 @@ parts:
       - title: Add the reply
         instructions: >-
           Rex answers Ahsoka. A reply is an objection aimed at an objection. Add
-          it and aim its arrow at the box it says is false. Then look at the
-          challenged and answered marks.
+          it as an objection, and aim its arrow at the box it says is false. Then
+          look at the marks. Any box with an unanswered objection against it is
+          marked challenged, and that includes an objection. A box whose
+          objections have all been answered is marked answered.
         passage: |
           Rex: {{rr|Those aren't tanks, Commander. They're burned-out wrecks from yesterday's battle, and the scouts walked right past them.}}
         strongHint: >-
@@ -1114,8 +1116,9 @@ parts:
             until: { relation: { type: objection, from: [ko, kb1], to: k1 } }
           - say: >-
               Paul's reply begins "True, but…": he grants Kynes's claim. What he
-              denies is the premise her objection needs. Add his reply and aim
-              it at the dashed box. Its arrow reads "rebuts".
+              denies is the premise her objection needs. Add his reply as an
+              objection, and aim it at the dashed box: the premise you supplied
+              for Kynes. The map labels an objection to an objection "rebuts".
             until: { relation: { type: objection, from: [kr], to: kb1 } }
           - say: >-
               Look at the marks: the dashed box is challenged, and Paul's premise

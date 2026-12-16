@@ -60,12 +60,12 @@ export function gradeQuestion(q: Question, picks: number[]): Verdict {
   }
 
   const wrongPicks = picked.filter((o) => !o.correct);
-  const missing = q.options.some((o, i) => o.correct && !picks.includes(i));
+  const missing = q.options.filter((o, i) => o.correct && !picks.includes(i)).length;
   if (!wrongPicks.length && !missing && picked.length) return { right: true, messages: [] };
   const messages = wrongPicks.flatMap((o) => (o.why ? [o.why] : []));
   // Wrong picks with no explanation of their own fall back to the hint, then to the generic line.
   if (wrongPicks.some((o) => !o.why)) messages.push(q.hint ?? GENERIC_WRONG);
-  if (missing) messages.push('Something is missing.');
+  if (missing) messages.push(missing === 1 ? 'One more statement is true. Which one?' : `${missing} more statements are true. Which ones?`);
   return { right: false, messages: messages.length ? messages : [q.hint ?? GENERIC_WRONG] };
 }
 

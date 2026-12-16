@@ -381,9 +381,9 @@ parts:
               nothing. Does what people do with valuable empties, by itself,
               show that a deposit would clear the hedges?
           - relation: { type: support, from: [b1], to: b2 }
-            message: Is the deposit a reason to believe that people pick up valuable empties? Or do the two work side by side?
+            message: Is the deposit a reason to believe that people pick up valuable empties? Or do the two only work together, on one shared arrow?
           - relation: { type: support, from: [b2], to: b1 }
-            message: Is what people pick up a reason to believe that a deposit makes empties worth money? Or do the two work side by side?
+            message: Is what people pick up a reason to believe that a deposit makes empties worth money? Or do the two only work together, on one shared arrow?
           - relation: { type: support, from: [b0], to: bc }
             message: Does the number of bags show that a deposit would work? Or does it tell you what the problem is?
 
@@ -982,9 +982,9 @@ parts:
           - relation: { type: support, from: [v5], to: v0 }
             message: What does Mary draw from the mixed teams before she reaches her conclusion? Look for "So".
           - relation: { type: support, from: [v7], to: v8 }
-            message: Is not knowing what you want to do a reason to believe that a year of work beats a college course? Or does Mary need both claims, side by side, to make her third point?
+            message: Is not knowing what you want to do a reason to believe that a year of work beats a college course? Or does Mary need both claims together, on one shared arrow, to make her third point?
           - relation: { type: support, from: [v8], to: v7 }
-            message: Is a year of work a reason to think high school graduates don't know what they want? Or do the two work side by side?
+            message: Is a year of work a reason to think high school graduates don't know what they want? Or do the two only work together, on one shared arrow?
           - relation: { type: support, from: [v3], to: v6 }
             message: Is filling gaps in nursing homes a reason to think young people learn about the country? Mary marks them "First" and "Second".
 

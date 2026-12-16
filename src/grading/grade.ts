@@ -364,7 +364,11 @@ function gradeAgainst(lesson: Lesson, part: Part, step: Step, map: ArgumentMap, 
   const mistakeFor = (s: StudentLink) =>
     step.mistakes.find((m) => m.relation.type === s.raw.type && canon(m.relation.to) === s.to && sameSet(uniq(m.relation.from.map(canon)), s.from));
   /** For a near-miss: the author's note if one of these links is a listed mistake (more specific than the generic hint). */
-  const authored = (links: StudentLink[]) => links.map(mistakeFor).find(Boolean)?.message;
+  // An authored hint may say {claims} to name the claims on the link it is about.
+  const authored = (links: StudentLink[]) => {
+    const hit = links.find((l) => mistakeFor(l));
+    return hit && mistakeFor(hit)!.message.replace('{claims}', joinNames(hit.from.map(name)));
+  };
 
   // Feedback names only claims the student already has on their map, and never
   // says what the correct link is: it points at where to look again.
@@ -482,7 +486,7 @@ function gradeAgainst(lesson: Lesson, part: Part, step: Step, map: ArgumentMap, 
     if (accounted.has(s.raw)) continue;
     const mistake = mistakeFor(s);
     const message =
-      mistake?.message ??
+      mistake?.message.replace('{claims}', joinNames(s.from.map(name))) ??
       `Reconsider the link where ${joinNames(s.raw.from.map(nodeName))} ${verb(s.raw)} ${nodeName(s.raw.to)}. It doesn't fit the argument.`;
     if (mistake) s.from.forEach((id) => explained.add(id));
     items.push({ status: 'wrong', earned: 0, possible: POINTS.relation, message });

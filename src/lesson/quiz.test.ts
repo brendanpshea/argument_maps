@@ -224,10 +224,10 @@ describe('gradeQuestion', () => {
     expect(gradeQuestion(all, [0, 1, 3]).right).toBe(false);
     expect(gradeQuestion(all, [0, 1, 2]).right).toBe(false);
   });
-  it('select all: shows the why of each wrong pick, and only says that something is missing', () => {
-    expect(gradeQuestion(all, [0])).toEqual({ right: false, messages: ['Something is missing.'] });
+  it('select all: shows the why of each wrong pick, and says how many true ones are missing, not which', () => {
+    expect(gradeQuestion(all, [0])).toEqual({ right: false, messages: ['One more statement is true. Which one?'] });
     expect(gradeQuestion(all, [0, 1, 2]).messages).toEqual(['c is out']);
-    expect(gradeQuestion(all, [0, 2]).messages).toEqual(['c is out', 'Something is missing.']);
+    expect(gradeQuestion(all, [0, 2]).messages).toEqual(['c is out', 'One more statement is true. Which one?']);
     // A wrong pick with no why falls back to the hint.
     expect(gradeQuestion(all, [0, 1, 3]).messages).toEqual(['hint']);
   });
