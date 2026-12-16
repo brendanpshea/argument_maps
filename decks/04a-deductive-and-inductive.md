@@ -12,7 +12,7 @@ Note: 75 minutes. Opening: Russell's chicken, why this matters, the roadmap 6 ·
 
 <!-- outcome: none -->
 
-IMAGE: A cartoon chicken pecking happily at grain in a wooden feed trough | u04 sheet 1, cell 1
+<img class="sticker" src="deck-images/u04/chicken.png" alt="A brown hen pecking at grain in a wooden feed trough">
 
 > The man who has fed the chicken every day throughout its life at last wrings its neck instead, showing that more refined views as to the uniformity of nature would have been useful to the chicken.
 
@@ -110,7 +110,7 @@ Note: Board: "IMAGINE THE PREMISES TRUE. COULD THE CONCLUSION BE FALSE?" and the
 
 <!-- outcome: 1 model -->
 
-IMAGE: A small island car ferry pitching in rough gray waves under a stormy sky | u04 sheet 1, cell 7
+<img class="sticker" src="deck-images/u04/ferry.png" alt="A small car ferry pitching in rough waves under dark clouds">
 
 | Speaker | The argument |
 |---|---|
@@ -243,7 +243,7 @@ Note: Three clicks: premise 1 with its shading, premise 2 with the diamond, the 
 
 <!-- outcome: 2 model -->
 
-IMAGE: A startled pigeon flapping above treetops beside a girl's very long, thin neck, after Tenniel's 1865 illustration | u04 sheet 1, cell 5
+<img class="sticker" src="deck-images/u04/pigeon.png" alt="A startled pigeon flapping beside a very long neck that rises out of the treetops">
 
 > 'I have tasted eggs, certainly,' said Alice, who was a very truthful child; 'but little girls eat eggs quite as much as serpents do, you know.' 'I don't believe it,' said the Pigeon; 'but if they do, why then they're a kind of serpent, that's all I can say.'
 
@@ -298,7 +298,7 @@ Note: Three clicks: the shading, the mark on the line, the conclusion with its v
 <!-- outcome: 2 teach -->
 <!-- outcome: 2 model -->
 
-IMAGE: The White Rabbit in a waistcoat checking a pocket watch, after Tenniel's 1865 illustration | u04 sheet 1, cell 8
+<img class="sticker" src="deck-images/u04/white-rabbit.png" alt="A white rabbit in a checked jacket looking at a pocket watch">
 
 > All medicine is nasty; Senna is a medicine. … i.e. Senna is nasty.
 
@@ -518,7 +518,7 @@ Note: Board: the six family names, and leave them up. "Almost always": the excep
 
 <!-- outcome: 3 model -->
 
-IMAGE: A black swan with a red bill gliding on a calm river at dawn | u04 sheet 1, cell 3
+<img class="sticker" src="deck-images/u04/black-swan.png" alt="A black swan with a red bill on the water beside some reeds">
 
 | | |
 |---|---|
@@ -543,7 +543,7 @@ Note: Juvenal quotation checked against Ramsay's Loeb translation (1918) on Wiki
 
 <!-- outcome: 3 model -->
 
-IMAGE: A cartoon head and shoulders of Bertrand Russell, white-haired, in a high collar, with a pipe | u04 sheet 1, cell 2
+<img class="sticker" src="deck-images/u04/russell.png" alt="Cartoon of Bertrand Russell in old age, white-haired, in a dark suit, smoking a pipe">
 
 | | |
 |---|---|
@@ -637,7 +637,7 @@ Note: Written for the course; whether zinc shortens colds is a real research que
 
 <!-- outcome: 3 model -->
 
-IMAGE: A brass magnifying glass lying on a sheet of paper beside a muddy footprint | u04 sheet 1, cell 6
+<img class="sticker" src="deck-images/u04/magnifying-glass.png" alt="A brass magnifying glass on a sheet of paper with muddy boot prints">
 
 | | |
 |---|---|
@@ -764,7 +764,7 @@ Note: This is the course author's standing rule: hedges are reliable indicators 
 
 <!-- outcome: 4 model -->
 
-IMAGE: A paper line graph rising steeply, running flat along the top, then dropping straight down off the page, with no numbers | u04 sheet 1, cell 9
+<img class="sticker" src="deck-images/u04/plateau-graph.png" alt="A line graph on paper that climbs, runs flat along the top, then drops straight off the page">
 
 | The mistake | What it sounds like |
 |---|---|
@@ -861,7 +861,7 @@ Note: Four minutes. All three written for the course; facts recorded in `course/
 
 <!-- outcome: none -->
 
-IMAGE: A cartoon head and shoulders of Ida B. Wells as a young woman in the 1890s, hair pinned up, high-collared dark dress with a small brooch | u04 sheet 1, cell 4
+<img class="sticker" src="deck-images/u04/wells.png" alt="Cartoon portrait of Ida B. Wells as a young woman, hair pinned up, in a dark high-collared dress with a brooch">
 
 | | |
 |---|---|
