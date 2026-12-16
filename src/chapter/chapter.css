@@ -80,10 +80,20 @@ body { margin: 0; background: var(--ch-bg); color: var(--ch-text); font: 1.0625r
 .ch-describe p { font-size: 0.95rem; color: var(--ch-muted); margin: 0 0 0.3rem; }
 .chapter .argmap-error { color: #a32020; border: 2px solid #a32020; border-radius: 8px; padding: 0.5rem 1rem; }
 
+/* Groups and dots pictures: the statements under the picture, each marked true or false. */
+.chapter figure.groups svg { max-width: min(100%, 560px); }
+.chapter .groups-say { list-style: none; margin: 0.6rem auto 0; padding: 0; width: fit-content; max-width: 100%; }
+.chapter .groups-say li { display: flex; gap: 0.6em; align-items: baseline; margin: 0.15rem 0; }
+.chapter .groups-say .say-mark { flex: none; width: 1.3em; text-align: center; font-weight: 700; }
+.chapter .groups-say .say-false .say-mark { border: 2px solid currentColor; border-radius: 50%; width: 1.15em; height: 1.15em; line-height: 1.05; font-size: 0.85em; }
+.chapter .groups-say .say-conclusion { border-top: 3px solid #3d434b; padding-top: 0.2rem; font-weight: 600; }
+.chapter .groups-say .say-so { font-weight: 700; }
+
 /* On a phone a wide map keeps a readable size and scrolls sideways inside its own box. */
 @media (max-width: 40rem) {
   .chapter figure.argmap { overflow-x: auto; }
   .chapter figure.argmap svg { max-width: none; width: max(100%, calc(var(--w) * 0.85px)); margin: 0; }
+  .chapter figure.groups svg { max-width: 100%; width: 100%; }
 }
 
 /* ---- Standard form ---- */

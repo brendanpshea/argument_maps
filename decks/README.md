@@ -183,6 +183,52 @@ appearance), exported to PNG by `npm run build`, sized to the slide, revealed
 click by click, and read out to screen readers from a text description, all
 like `argmap` diagrams. The build fails on any error in a `flow` block.
 
+## Groups and dots
+
+Use a `groups` block for arguments about groups ("All A are B", "Most A are B", "x is an A"): a picture of
+circles and dots, with the statements written under it and a ✓ or ✗ worked out *from the dots*, so a
+slide can't show a picture that disagrees with its caption. (The rules are in `src/groups/model.ts`, which
+the practice activities will share.)
+
+````markdown
+```groups
+A: cats | cat
+B: animals | animal
+C: pets
+x: Dinah
+dots: A&B&C 2, A&B 3, B 4 @2, out 2
+x in: A&B&C @3
+say: All A are B | x is an A | so: x is a B @4
+tidy
+```
+````
+
+| Line | Meaning |
+|---|---|
+| `A: cats` | A group (up to three: `A`, `B`, `C`), named in the plural. Add `| cat` for the singular, so "x is a B" can read "Dinah is an animal"; without it, it reads "Dinah is one of the animals". |
+| `x: Dinah` | The individual (at most one), drawn as a diamond with its name beside it. |
+| `dots: A&B 3, B 4, out 2` | How many dots are in each region. A region is the groups it is inside joined by `&` (`A`, `A&B`, `A&B&C`), or `out` for outside every circle. A region not listed has no dots. Two groups make 4 regions, three make 8. |
+| `x in: A&B` | The region x is in. Required when `x:` is written. |
+| `say: All A are B \| x is an A \| so: x is a B` | Statements to print under the picture, separated by `\|`, written with the real names ("All cats are animals"). Each is checked against the picture: ✓ if true of it, ✗ if not. The item after `so:` is the conclusion ("So, Dinah is an animal"). The forms: `All A are B`, `No A are B`, `Some A are B`, `Some A are not B`, `Most A are B`, `x is an A` (or `a`), `x is not an A`. |
+| `tidy` | Draw a simpler picture when the dots allow it: A wholly inside B (nothing in A outside B), or two groups apart (nothing in both), or three groups in a chain, A in B in C. Otherwise the standard positions are used (two circles overlapping side by side; three in a triangle). The dots and x are drawn either way. |
+| `… @2` | On a `dots:` entry, `x in:` or a `say:` item: appears on the 2nd click, as in `argmap` (an entry's dots appear together). |
+| `# …` or `// …` | A comment. |
+
+Every named group must have at least one member (x counts), so a picture with an empty group is an error.
+So is a statement that can't be read, one that names a group the picture doesn't have or is about x when
+there is no `x:`, a region that isn't one of the picture's regions, and `x:` without `x in:`. The error is
+shown on the slide in a red box, and `npm run check:decks`, `npm run build` and `npm test` report it with the
+slide number.
+
+"Most A are B" is true when more than half of the things in A (dots, and x if it is in A) are in B. Nothing
+is shaded, and nothing depends on colour: each circle carries its name on a label, x is a diamond where the
+dots are circles, and a false statement is marked with a circled ✗ rather than a different colour. Screen readers
+get a description of every region with its count ("in cats, not in animals: no dots").
+
+A picture goes beside text or alone: like a diagram it shrinks to fit, and the slide moves its text
+beside it if the text would squeeze it. It also appears in the chapter page. Groups pictures are not
+numbered with `argmap` and `flow` diagrams and are not exported as PNG.
+
 ## PNG images
 
 `npm run build` renders every `argmap` or `flow` diagram to `diagrams/<deck>/<n>.png` (and

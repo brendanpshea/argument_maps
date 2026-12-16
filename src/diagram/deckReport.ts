@@ -30,10 +30,11 @@ const OTHERS_PRESENT = /\bpartners?\b|\bneighbou?rs?\b|person next to you|\bin p
 
 /** Does the deck teach to its stated outcomes? A table of counts per outcome, and the problems found. */
 export function reportDeck(deck: Deck): { rows: OutcomeRow[]; problems: DeckProblem[] } {
-  const problems: DeckProblem[] = [];
+  // Errors found while building the slides (groups pictures, passages, citations).
+  const problems: DeckProblem[] = deck.errors.map((e) => ({ level: 'error' as const, slide: e.slide, message: e.message }));
   const slides = deck.slideInfo;
   if (!deck.outcomes.length) {
-    return { rows: [], problems: [{ level: 'warning', message: 'no outcome tags' }] };
+    return { rows: [], problems: [...problems, { level: 'warning', message: 'no outcome tags' }] };
   }
 
   // Slides per outcome and role.

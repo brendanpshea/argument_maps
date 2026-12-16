@@ -14,6 +14,15 @@
 /* Fragments inside SVG: reveal toggles .visible; give them the same fade. */
 .reveal svg .fragment { transition: opacity 0.3s ease; }
 
+/* Groups and dots pictures (```groups; see decks/README.md): the statements under the picture, each marked true or false. */
+.reveal figure.groups .groups-say { list-style: none; margin: 0.3em auto 0; padding: 0; width: fit-content; max-width: 100%; text-align: left; font-size: 0.78em; line-height: 1.5; }
+.reveal figure.groups .groups-say li { display: flex; gap: 0.6em; align-items: baseline; }
+.reveal figure.groups .say-mark { flex: none; width: 1.3em; text-align: center; font-weight: 700; }
+.reveal figure.groups .say-false .say-mark { border: 2px solid currentColor; border-radius: 50%; width: 1.15em; height: 1.15em; line-height: 1.05; font-size: 0.85em; }
+.reveal figure.groups .say-conclusion { border-top: 3px solid #3d434b; margin-top: 0.15em; padding-top: 0.15em; font-weight: 600; }
+.reveal figure.groups .say-so { font-weight: 700; margin-right: -0.3em; }
+.reveal .argmap-split figure.groups .groups-say, .reveal .argmap-stack figure.groups .groups-say { font-size: 0.9em; }
+
 /* Deck list */
 /* (The list itself is styled by src/ui/course-site.css, loaded by the deck-index branch of main.ts.) */
 body.deck-index { background: #fbf6ec; margin: 0; }

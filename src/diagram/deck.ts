@@ -8,6 +8,8 @@ import { citedSurnames } from './refs';
 import { parsePassage, renderPassage } from './passage';
 import { CITATION, citationHtml, referenceHtml, sortReferences, type Reference } from './refs';
 import { esc, inline } from './text';
+import { parseGroups } from '../groups/block';
+import { renderGroupsFigure } from '../groups/draw';
 
 /** One ```argmap or ```flow block in a deck, numbered from 1 in the order they appear (one sequence for both). */
 export interface DeckDiagram {
@@ -146,6 +148,8 @@ export function renderStandardForm(body: string): string {
   return `<div class="standard-form" role="group" aria-label="Argument in standard form"><ol>${items.join('')}</ol></div>`;
 }
 
+const GROUPS_FENCE = /^```groups(?![\w-])[ \t]*([^\n]*)\n([\s\S]*?)^```[ \t]*$/gm;
+
 const PASSAGE_FENCE = /^```passage(?![\w-])[ \t]*([^\n]*)\n([\s\S]*?)^```[ \t]*$/gm;
 
 /** Options after `argmap`, e.g. `lesson=zoos step=2 kind=explanation`. */
@@ -241,8 +245,24 @@ export function buildDeck(
     return `\n${renderPassage(passage, { marks: options.marks !== 'off' })}\n`;
   });
   const withStandard = withPassages.replace(STANDARD_FENCE, (_, body: string) => `\n${renderStandardForm(body)}\n`);
+  // ```groups pictures (src/groups): HTML like passages, so diagram numbers are unchanged; errors name the slide.
+  let groupsCount = 0;
+  const withGroups = withStandard.replace(GROUPS_FENCE, (_, info: string, body: string, offset: number) => {
+    const index = ++groupsCount;
+    const problems: string[] = [];
+    if (info.trim()) problems.push(`unknown option "${info.trim()}" (a groups block has no options)`);
+    const { block, errors: found } = parseGroups(body);
+    problems.push(...found);
+    if (!block || problems.length) {
+      const slide = slideAt(withStandard, offset);
+      for (const message of problems) errors.push({ slide, message: `groups picture ${index}: ${message}` });
+      const list = problems.map((e) => `<li>${esc(e)}</li>`).join('');
+      return `\n<div class="argmap-error"><strong>Groups picture ${index} has errors:</strong><ul>${list}</ul></div>\n`;
+    }
+    return `\n${renderGroupsFigure(block)}\n`;
+  });
   const diagrams: DeckDiagram[] = [];
-  const withDiagrams = withStandard.replace(FENCE, (_, type: 'argmap' | 'flow', info: string, body: string) => {
+  const withDiagrams = withGroups.replace(FENCE, (_, type: 'argmap' | 'flow', info: string, body: string) => {
     const index = diagrams.length + 1;
     const options = parseOptions(info);
     let result: { diagram?: Diagram; chart?: FlowChart; errors: string[] };
