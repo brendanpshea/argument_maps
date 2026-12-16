@@ -24,7 +24,7 @@ export const GENEROUS_QUIZ = { freeMisses: 1, missCost: 0.1, floor: 0.6 } as con
 /** Generous grading: the escape from a stuck mapping step. All the thresholds live here. */
 export const ESCAPE = {
   /** Wrong checks on a step before the stronger hint is offered. */
-  hintAfter: 3,
+  hintAfter: 2,
   /** Wrong checks on a step before "Show me the map and move on" is offered. */
   revealAfter: 6,
   /** Credit for a step passed by showing the map. */

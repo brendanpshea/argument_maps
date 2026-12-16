@@ -515,7 +515,7 @@ function answerMap(lesson: Lesson, i: number, raw: unknown, misses: number): Out
       modelReworded.forEach((c) => lines.push(`  yours: ${map.nodes.find((n) => r.mapping[n.id] === c.id)?.text}  |  model: ${c.modelText}`));
     }
   }
-  // Generous grading: a stronger hint after three wrong checks, the map after six.
+  // Generous grading: a stronger hint after two wrong checks, the map after six.
   if (!correct && lesson.grading === 'generous' && ESCAPE_TASKS.has(step.task) && misses >= ESCAPE.hintAfter) {
     lines.push('', `Stuck? You have checked this step ${misses} times. Stronger hint (the app offers it behind a button): ${strongHint(lesson, i, r)}`);
     if (misses >= ESCAPE.revealAfter) lines.push('The app now also offers "Show me the map and move on", for half credit on this step. (In a play-test: this counts as giving up.)');

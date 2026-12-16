@@ -79,7 +79,7 @@ describe('generous grading', () => {
   });
 
   it('a revealed step earns ESCAPE.revealCredit, under either setting', () => {
-    expect(ESCAPE).toEqual({ hintAfter: 3, revealAfter: 6, revealCredit: 0.5 });
+    expect(ESCAPE).toEqual({ hintAfter: 2, revealAfter: 6, revealCredit: 0.5 });
     expect(stepCredit('structure', true, 7, 'generous', true)).toBe(0.5);
     const lesson = { grading: 'generous' as const, steps: [{ task: 'structure' as const }, { task: 'structure' as const }] };
     expect(lessonScore(lesson, { scores: [1, 1], misses: [7, 0], revealed: [true, false] })).toBe(75);

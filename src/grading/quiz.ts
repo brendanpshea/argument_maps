@@ -80,6 +80,11 @@ export function checkQuiz(questions: Question[], state: QuizState): { state: Qui
     const v = gradeQuestion(q, state.picks[i]);
     if (v.right) next.right[i] = true;
     else if (!q.poll) next.misses[i] += 1;
+    // From the second miss on a choose-all question, point at one true statement still unchosen.
+    if (!v.right && !q.poll && q.select === 'all' && next.misses[i] >= 2) {
+      const unchosen = q.options.find((o, k) => o.correct && !state.picks[i].includes(k));
+      if (unchosen) return { ...v, messages: [...v.messages, `Look again at this one: “${unchosen.text}”`] };
+    }
     return v;
   });
   return { state: next, verdicts };

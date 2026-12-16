@@ -491,3 +491,16 @@ describe('sample lesson (u01)', () => {
     }
   });
 });
+
+describe('choose-all nudge', () => {
+  it('names one unchosen true statement from the second miss', async () => {
+    const { checkQuiz, emptyQuizState } = await import('../grading/quiz');
+    const question = { prompt: 'p', select: 'all', options: [{ text: 'a', correct: true }, { text: 'b', correct: true }, { text: 'c', correct: false }] } as never;
+    let state = { ...emptyQuizState([question]), picks: [[0]] };
+    let out = checkQuiz([question], state);
+    expect(out.verdicts[0]!.messages.join(' ')).not.toContain('Look again at this one');
+    state = { ...out.state, picks: [[0]] };
+    out = checkQuiz([question], state);
+    expect(out.verdicts[0]!.messages.at(-1)).toBe('Look again at this one: “b”');
+  });
+});

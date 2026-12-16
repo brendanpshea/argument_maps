@@ -288,3 +288,5 @@ debate returns in units 1, 8 and 9).
 - **Sources:** the two course books held locally (never committed; short
   quotations with citations only), Project Gutenberg, Wikisource, Wikiquote,
   the Supreme Court's site, and web search for recent cases.
+
+**Activities stand on their own.** For many students the activity is the main way they learn the material, so no step may depend on having memorized the lecture. Each term or named test is explained in one plain sentence where a step first uses it, and every hint states its idea in full; "(lecture 3A)" may follow as a pointer but is never the whole hint. Play-test each activity with `scripts/playtest.ts` before release.
