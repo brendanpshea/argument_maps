@@ -215,3 +215,25 @@ cite.ref { font-style: normal; }
 
 /* Two maps (each with its passage, if any) side by side: <div class="map-pair"><div>…</div><div>…</div></div>. */
 .reveal .map-pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1em; align-items: start; }
+
+/* World tables (```world): a truth table, one row for each kind of possible world. Rows with every premise true and the conclusion false are the counterexamples. */
+.reveal .slides section figure.world { margin: 0.3em auto; max-width: 100%; }
+.reveal .slides section figure.world table { font-size: 0.56em; margin: 0 auto; border-collapse: collapse; width: auto; max-width: 100%; }
+.reveal .slides section figure.world caption { caption-side: bottom; font-size: 0.8em; color: #4a5058; padding-top: 0.3em; }
+.reveal .slides section figure.world th, .reveal .slides section figure.world td { text-align: center; padding: 0.12em 0.55em; border: 1px solid #b9bcc2; line-height: 1.25; vertical-align: middle; }
+.reveal .slides section figure.world th { background: #f1efe8; font-weight: 700; max-width: 11em; }
+.reveal .slides section figure.world .world-eg { text-align: left; font-style: italic; }
+.reveal .slides section figure.world .world-false { font-weight: 700; }
+.reveal .slides section figure.world .world-so { border-left: 3px solid #3d434b; }
+.reveal .slides section figure.world .world-flag { font-weight: 700; white-space: nowrap; border: none; text-align: left; background: transparent; }
+.reveal .slides section figure.world tr[data-row='counter']:has(.world-flag:is(:not(.fragment), .visible)) td:not(.world-flag) { background: #fff1c2; }
+.reveal .slides section figure.world tr[data-row='counter']:has(.world-flag:is(:not(.fragment), .visible)) { outline: 3px solid #3d434b; outline-offset: -2px; }
+.reveal .slides section figure.world tr[data-row='out']:has(.world-flag:is(:not(.fragment), .visible)) td:not(.world-flag) { color: #6b7078; background: #f4f4f2; }
+.reveal .slides section figure.world tr[data-row='out']:has(.world-flag:is(:not(.fragment), .visible)) .world-flag { font-weight: 400; font-size: 0.85em; color: #4a5058; }
+.reveal .slides section figure.world .world-verdict { display: inline-block; margin: 0.4em 0 0; font-size: 0.62em; font-weight: 700; padding: 0.05em 0.8em; border: 2px solid #3d434b; border-radius: 1em; }
+.reveal .slides section figure.world .world-invalid { border-style: dashed; }
+
+/* The outcome locator (slides script): which outcome the slide is for, beside the slide number. Not drawn when printing. */
+.reveal .outcome-locator { position: absolute; left: 112px; bottom: 11px; right: 150px; margin: 0; z-index: 30; font-size: 15px; line-height: 24px; color: #4a5058; text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; pointer-events: none; }
+.reveal .outcome-locator[hidden] { display: none; }
+@media print { .reveal .outcome-locator { display: none; } }

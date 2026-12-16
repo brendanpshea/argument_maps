@@ -1,11 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { stringify as toYaml } from 'yaml';
 import { evaluationKeys, gradeStep, hasRewordStep, matchNodes, withKeyEvaluations, type GradeResult } from '../grading/grade';
+import { canCheckCount, canCheckVenn, checkCount, checkVenn, countFraction, countPassed, isCountEmpty, isVennEmpty, normalizeCount, normalizeVenn, vennFraction, vennPassed, type VennCheck } from '../grading/activity';
 import { canCheckQuiz, checkQuiz, isQuizEmpty, normalizeQuiz, pickMatch, pickOption, quizFraction, quizPassed, type Verdict } from '../grading/quiz';
 import { mapFromAnswer } from '../model/layout';
 import * as ops from '../model/ops';
 import { stableShuffle } from '../model/shuffle';
-import { emptyMap, isBank, partIndexOf, type ArgumentMap, type ClaimSource, type Lesson, type LessonKind, type Span } from '../model/types';
+import { emptyMap, isActivityTask, isBank, partIndexOf, type ActivityState, type ArgumentMap, type ClaimSource, type CountState, type Lesson, type LessonKind, type Span, type VennState } from '../model/types';
 import { vocab } from '../model/vocab';
 import { describeChanges } from '../model/describe';
 import { freshProgress, resetKeepingCredit, type LessonProgress, type ProgressStore } from '../storage/progress';
@@ -20,6 +21,8 @@ import { Outline } from './Outline';
 import { Passage } from './Passage';
 import { LessonPicture } from './LessonPicture';
 import { Quiz } from './Quiz';
+import { VennStep } from './VennStep';
+import { CountStep } from './CountStep';
 import { Coach } from './Coach';
 import { coachHow, coachProgress, coachTargets } from '../grading/coach';
 
@@ -66,7 +69,7 @@ const OUTLINE_MODE_KEY = 'argument-maps:outline-mode';
 
 const fresh = freshProgress;
 const untouched = (p: LessonProgress) =>
-  p.stepIndex === 0 && !p.completed && p.maps.length === 1 && !p.maps[0].nodes.length && p.scores.every((s) => s == null) && p.misses.every((m) => m === 0) && p.quiz.every(isQuizEmpty);
+  p.stepIndex === 0 && !p.completed && p.maps.length === 1 && !p.maps[0].nodes.length && p.scores.every((s) => s == null) && p.misses.every((m) => m === 0) && p.quiz.every(isQuizEmpty) && (p.activity ?? []).every((a) => !a || (a.kind === 'venn' ? isVennEmpty(a) : isCountEmpty(a)));
 
 export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚Üê All lessons' }: Props) {
   const [progress, setProgress] = useState<LessonProgress>(() => {
@@ -97,7 +100,15 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚
   const partIndex = partIndexOf(lesson, stepIndex);
   const part = lesson.parts[partIndex];
   const task = step.task;
-  const isQuiz = task === 'quiz';
+  const isQuizStep = task === 'quiz';
+  const noMap = isActivityTask(task);
+  const isVennStep = task === 'venn';
+  const isCountStep = task === 'count';
+  const vennState = useMemo(() => (step.venn ? normalizeVenn(step.venn, progress.activity?.[stepIndex]) : null) as VennState, [step, progress.activity, stepIndex]);
+  const countState = useMemo(() => (step.count ? normalizeCount(step.count, progress.activity?.[stepIndex]) : null) as CountState, [step, progress.activity, stepIndex]);
+  /** What the last Check said about a venn step, or about each part of a count step; cleared when the student changes an answer. */
+  const [vennCheckResult, setVennCheckResult] = useState<VennCheck | null>(null);
+  const [countFeedback, setCountFeedback] = useState<({ right: boolean; messages: string[] } | null)[]>([]);
   const quizState = useMemo(() => normalizeQuiz(step.questions, progress.quiz[stepIndex]), [step, progress.quiz, stepIndex]);
   /** What the last Check said about each wrong question; cleared when the student changes that answer. */
   const [verdicts, setVerdicts] = useState<(Verdict | null)[]>([]);
@@ -109,7 +120,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚
 
   const { mapping } = useMemo(() => matchNodes(lesson, map), [lesson, map]);
   const modelMap = useMemo(() => {
-    if (step.task === 'quiz') return emptyMap();
+    if (noMap) return emptyMap();
     const model = mapFromAnswer(lesson, step.answers[0]);
     return step.task === 'evaluate' ? withKeyEvaluations(lesson, step, model) : model;
   }, [lesson, step]);
@@ -168,7 +179,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚
   };
 
   const freeReword = task === 'reword' && part.rewording === 'free';
-  const passed = isQuiz ? quizPassed(quizState) : !!result && result.earned === result.possible && (!freeReword || compared);
+  const passed = isQuizStep ? quizPassed(quizState) : isVennStep ? vennPassed(vennState) : isCountStep ? countPassed(countState) : !!result && result.earned === result.possible && (!freeReword || compared);
   /** Steps unlock one at a time: a student moves on only after getting the current step fully right. */
   const unlocked = (index: number) => authorMode || index < progress.maps.length;
   const canAdvance = !isLast && (passed || unlocked(stepIndex + 1));
@@ -206,12 +217,15 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚
     setCompared(false);
     setShowModel(false);
     setVerdicts([]);
+    setVennCheckResult(null);
+    setCountFeedback([]);
     setHintOpen(false);
     setProgress((p) => {
       const maps = [...p.maps];
       const scores = [...p.scores];
       const misses = [...p.misses];
       const quiz = [...p.quiz];
+      const activity = [...(p.activity ?? [])];
       // A newly unlocked step starts from the student's own (correct) map. (Authors can jump
       // ahead; fill any steps skipped on the way so saved progress has no gaps.)
       // The first step of a part starts from an empty map: each part has its own passage and map.
@@ -221,7 +235,8 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚
       while (scores.length <= index) scores.push(null);
       while (misses.length <= index) misses.push(0);
       while (quiz.length <= index) quiz.push(null);
-      return { ...p, stepIndex: index, maps, scores, misses, quiz };
+      while (activity.length <= index) activity.push(null);
+      return { ...p, stepIndex: index, maps, scores, misses, quiz, ...(activity.some(Boolean) ? { activity } : {}) };
     });
   };
 
@@ -233,7 +248,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚
 
   // After a reload, a step the student already got right stays passed (if the map still is right).
   useEffect(() => {
-    if (progress.scores[stepIndex] !== 1 || freeReword || isQuiz) return;
+    if (progress.scores[stepIndex] !== 1 || freeReword || noMap) return;
     const r = gradeStep(lesson, stepIndex, map);
     if (r.earned === r.possible) setResult(r);
     // Only on opening the lesson.
@@ -317,6 +332,60 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚
     );
   };
 
+  const setActivity = (next: ActivityState) => setProgress((p) => {
+    const activity = [...(p.activity ?? [])];
+    while (activity.length <= p.stepIndex) activity.push(null);
+    activity[p.stepIndex] = next;
+    return { ...p, activity };
+  });
+
+  const changeVenn = (next: VennState) => {
+    setVennCheckResult(null);
+    setActivity(next);
+  };
+
+  const checkVennStep = () => {
+    const d = step.venn!;
+    const out = checkVenn(d, vennState);
+    const fraction = vennFraction(d, out.state);
+    setVennCheckResult(out);
+    setProgress((p) => {
+      const scores = [...p.scores];
+      scores[p.stepIndex] = fraction;
+      const activity = [...(p.activity ?? [])];
+      while (activity.length <= p.stepIndex) activity.push(null);
+      activity[p.stepIndex] = out.state;
+      return { ...p, scores, activity, completed: p.completed || (vennPassed(out.state) && p.stepIndex === lesson.steps.length - 1) };
+    });
+    announce(
+      vennPassed(out.state)
+        ? `Correct. ${isLast ? 'Lesson complete.' : 'Step complete: you can go on to the next step.'}`
+        : `Not quite. ${out.diagram?.message ?? out.verdict?.message ?? ''}`,
+    );
+  };
+
+  const pickCount = (part: number, value: number | null) => {
+    if (countState.right[part]) return;
+    setCountFeedback((f) => f.map((x, i) => (i === part ? null : x)));
+    setActivity({ ...countState, picks: countState.picks.map((p, i) => (i === part ? value : p)) });
+  };
+
+  const checkCountStep = () => {
+    const d = step.count!;
+    const out = checkCount(d, countState);
+    setCountFeedback(out.feedback);
+    setProgress((p) => {
+      const scores = [...p.scores];
+      scores[p.stepIndex] = countFraction(out.state);
+      const activity = [...(p.activity ?? [])];
+      while (activity.length <= p.stepIndex) activity.push(null);
+      activity[p.stepIndex] = out.state;
+      return { ...p, scores, activity, completed: p.completed || (countPassed(out.state) && p.stepIndex === lesson.steps.length - 1) };
+    });
+    const wrong = out.feedback.filter((f) => f && !f.right).length;
+    announce(wrong === 0 ? `All correct. ${isLast ? 'Lesson complete.' : 'Step complete: you can go on to the next step.'}` : `${wrong} ${wrong === 1 ? 'answer needs' : 'answers need'} another look. ${out.feedback.flatMap((f) => (f && !f.right ? f.messages : [])).join(' ')}`);
+  };
+
   const importMap = async (file: File) => {
     if (task !== 'structure') {
       setMessage('Maps can only be loaded on a mapping step: on this step, the structure of your map is fixed.');
@@ -350,6 +419,8 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚
     setResult(null);
     setShowModel(false);
     setVerdicts([]);
+    setVennCheckResult(null);
+    setCountFeedback([]);
     // Where the score is reported to a course, a reset must not let a student retry for full credit:
     // the wrong-try counts stay (and the best score already reported is never lowered).
     if (keeps) setProgress(resetKeepingCredit);
@@ -407,7 +478,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚
           {lesson.title}
         </h1>
         {progress.scores.some((s) => s != null) && <span className="lesson-score">Score {score}%</span>}
-        {!isQuiz && (
+        {!noMap && (
         <button
           className="outline-toggle"
           aria-pressed={outlineMode}
@@ -505,13 +576,13 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚
           </div>
           {step.image?.size === 'large' && <LessonPicture image={step.image} />}
           {coachState && <Coach key={stepIndex} coach={step.coach} met={coachState.met} current={coachState.current} how={coachHowText} />}
-          {(!isQuiz || lesson.steps.slice(part.start, stepIndex + 1).some((s) => s.passage)) && (
+          {(!noMap || lesson.steps.slice(part.start, stepIndex + 1).some((s) => s.passage)) && (
             <Passage
               lesson={lesson}
               part={part}
               stepIndex={stepIndex}
               usedSpans={map.nodes.flatMap((n) => (isBank(n.source) ? [] : [n.source]))}
-              readOnly={showModel || isQuiz || task === 'reword' || task === 'evaluate'}
+              readOnly={showModel || noMap || task === 'reword' || task === 'evaluate'}
               addLabel={task === 'conclusion' ? `This is the ${vocab(part.kind).conclusion}` : undefined}
               onAddClaim={(span: Span, text: string) => (task === 'conclusion' ? pickConclusion(span, text) : setMap(ops.addNode(map, text, span)))}
               pointAt={coachPoint.claims}
@@ -528,7 +599,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚
             />
           )}
 
-          {!isQuiz && (
+          {!noMap && (
           <div className="actions">
             <button className={`primary${coachPoint.check ? ' coach-target' : ''}`} onClick={check} disabled={task === 'conclusion' ? !map.conclusion : !map.nodes.length}>
               {task === 'conclusion' ? 'Check' : task === 'reword' ? 'Check wording' : task === 'evaluate' ? 'Check evaluations' : 'Check my map'}
@@ -587,11 +658,11 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚
               )}
             </section>
           )}
-          {!isQuiz && revealed && <p className="hint revealed-note">The map for this step was shown, so it counts for half credit.</p>}
-          {!isQuiz && passed && !isLast && <p className="done">Step complete. Continue to the next step when you're ready.</p>}
-          {!isQuiz && passed && isLast && <p className="done">Lesson complete. Nice work!</p>}
+          {!noMap && revealed && <p className="hint revealed-note">The map for this step was shown, so it counts for half credit.</p>}
+          {!noMap && passed && !isLast && <p className="done">Step complete. Continue to the next step when you're ready.</p>}
+          {!noMap && passed && isLast && <p className="done">Lesson complete. Nice work!</p>}
 
-          {task !== 'conclusion' && !isQuiz && !outlineMode && (
+          {task !== 'conclusion' && !noMap && !outlineMode && (
             <details className="outline-wrap">
               <summary>
                 <h2>Outline view</h2> (edit with the keyboard)
@@ -614,8 +685,8 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚
           <details className="more">
             <summary>Save, load, and reset</summary>
             <div className="actions">
-              {!isQuiz && <button onClick={() => downloadMapJson(lesson.id, stepIndex, map)}>Download map file</button>}
-              {!isQuiz && <button onClick={() => fileInput.current?.click()}>Load map file‚Ä¶</button>}
+              {!noMap && <button onClick={() => downloadMapJson(lesson.id, stepIndex, map)}>Download map file</button>}
+              {!noMap && <button onClick={() => fileInput.current?.click()}>Load map file‚Ä¶</button>}
               <input
                 ref={fileInput}
                 type="file"
@@ -627,7 +698,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚
                   e.target.value = '';
                 }}
               />
-              {authorMode && !isQuiz && <button onClick={copyAnswerYaml}>Copy answer YAML</button>}
+              {authorMode && !noMap && <button onClick={copyAnswerYaml}>Copy answer YAML</button>}
               <button className="danger" onClick={reset}>
                 Reset lesson
               </button>
@@ -637,7 +708,39 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚
           {message && <p className="message">{message}</p>}
         </section>
 
-        {isQuiz ? (
+        {isVennStep || isCountStep ? (
+          <section className="canvas quiz-main" aria-label={isVennStep ? 'Venn diagram' : 'Count picture'}>
+            {showModel && <div className="model-banner">Model answer (read-only)</div>}
+            {isVennStep ? (
+              <VennStep key={stepIndex} stepIndex={stepIndex} data={step.venn!} state={vennState} check={vennCheckResult} showModel={showModel} onChange={changeVenn} />
+            ) : (
+              <CountStep stepIndex={stepIndex} data={step.count!} state={countState} feedback={countFeedback} showModel={showModel} onPick={pickCount} />
+            )}
+            {passed && step.explain && <p className="quiz-explain venn-explain">{step.explain}</p>}
+            <div className="actions">
+              <button
+                className="primary"
+                onClick={isVennStep ? checkVennStep : checkCountStep}
+                disabled={showModel || passed || !(isVennStep ? canCheckVenn(vennState) : canCheckCount(countState))}
+              >
+                {isVennStep ? 'Check' : 'Check answers'}
+              </button>
+              {authorMode && (
+                <button onClick={() => setShowModel((v) => !v)} aria-pressed={showModel}>
+                  {showModel ? 'Back to my answers' : 'Show model answer (author)'}
+                </button>
+              )}
+              {!isLast && (
+                <button className={passed ? 'primary' : ''} onClick={(e) => e.detail <= 1 && goTo(stepIndex + 1)} disabled={!canAdvance} title={canAdvance ? undefined : 'Get this step right to continue'}>
+                  Next step ‚Üí
+                </button>
+              )}
+            </div>
+            {!passed && !(isVennStep ? canCheckVenn(vennState) : canCheckCount(countState)) && <p className="hint">{isVennStep ? 'Answer the valid or invalid question to check.' : 'Answer every question to check.'}</p>}
+            {passed && !isLast && <p className="done">Step complete. Continue to the next step when you're ready.</p>}
+            {passed && isLast && <p className="done">Lesson complete. Nice work!</p>}
+          </section>
+        ) : isQuizStep ? (
           <section className="canvas quiz-main" aria-label="Questions">
             {showModel && <div className="model-banner">Model answer (read-only)</div>}
             <Quiz stepIndex={stepIndex} questions={step.questions} state={quizState} verdicts={verdicts} showModel={showModel} onPick={pickAnswer} onMatch={matchAnswer} />

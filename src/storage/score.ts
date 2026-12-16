@@ -1,4 +1,4 @@
-import type { Grading, Question, QuizState, StepTask } from '../model/types';
+import type { ActivityState, Grading, Question, QuizState, StepTask } from '../model/types';
 import type { LessonProgress } from './progress';
 
 /*
@@ -66,10 +66,26 @@ export function quizCredit(questions: Pick<Question, 'poll'>[], misses: number[]
   return scored.length ? scored.reduce((a, b) => a + b, 0) / scored.length : 1;
 }
 
+/** Point weights of a venn step's parts: the diagram 2 and the verdict 1 (draw mode), or the verdict 1 (read mode). */
+export const vennWeights = (mode: 'draw' | 'read') => (mode === 'draw' ? [2, 1] : [1]);
+/** Every part of a count step is worth 1 point. */
+export const countWeights = (ask: unknown[]) => ask.map(() => 1);
+
+/**
+ * Credit (0–1) a passed venn or count step has earned: the weighted mean of each part's credit (see `questionCredit`),
+ * so a part that took more wrong checks earns less, exactly as a quiz question does.
+ */
+export function activityCredit(weights: number[], misses: number[], grading: Grading = 'strict'): number {
+  const total = weights.reduce((a, b) => a + b, 0);
+  return weights.reduce((n, w, i) => n + w * questionCredit(misses[i] ?? 0, grading), 0) / total;
+}
+
+type ScoredStep = { task: StepTask; questions?: Pick<Question, 'poll'>[]; venn?: { mode: 'draw' | 'read' }; count?: { ask: unknown[] } };
+
 /** The lesson score, 0–100: every step is worth the same, and earns credit only once passed. */
 export function lessonScore(
-  lesson: { grading?: Grading; steps: { task: StepTask; questions?: Pick<Question, 'poll'>[] }[] },
-  progress: Pick<LessonProgress, 'scores' | 'misses'> & { quiz?: (QuizState | null)[]; revealed?: boolean[] },
+  lesson: { grading?: Grading; steps: ScoredStep[] },
+  progress: Pick<LessonProgress, 'scores' | 'misses'> & { quiz?: (QuizState | null)[]; activity?: (ActivityState | null)[]; revealed?: boolean[] },
 ): number {
   const n = lesson.steps.length;
   if (!n) return 0;
@@ -77,6 +93,10 @@ export function lessonScore(
   const credit = (step: (typeof lesson.steps)[number], i: number) => {
     const passed = progress.scores[i] === 1;
     if (step.task === 'quiz') return passed ? quizCredit(step.questions ?? [], progress.quiz?.[i]?.misses ?? [], grading) : 0;
+    if (step.task === 'venn' || step.task === 'count') {
+      const weights = step.task === 'venn' ? vennWeights(step.venn?.mode ?? 'draw') : countWeights(step.count?.ask ?? []);
+      return passed ? activityCredit(weights, progress.activity?.[i]?.misses ?? [], grading) : 0;
+    }
     return stepCredit(step.task, passed, progress.misses[i] ?? 0, grading, !!progress.revealed?.[i]);
   };
   const sum = lesson.steps.reduce((acc, step, i) => acc + credit(step, i), 0);
@@ -87,11 +107,12 @@ export function lessonScore(
  * The lowest score of a student who passes every step after `misses` wrong checks on each step and
  * each quiz question; with `revealed`, every mapping step that can be revealed was. For checks and docs.
  */
-export function scoreFloor(lesson: { grading?: Grading; steps: { task: StepTask; questions?: Pick<Question, 'poll'>[] }[] }, misses = 1000, revealed = false): number {
+export function scoreFloor(lesson: { grading?: Grading; steps: ScoredStep[] }, misses = 1000, revealed = false): number {
   return lessonScore(lesson, {
     scores: lesson.steps.map(() => 1),
     misses: lesson.steps.map(() => misses),
     quiz: lesson.steps.map((s) => (s.task === 'quiz' ? { picks: [], right: [], misses: (s.questions ?? []).map(() => misses) } : null)),
+    activity: lesson.steps.map((s) => (s.task === 'venn' ? { kind: 'venn' as const, shaded: [], mark: null, verdict: null, right: [], misses: vennWeights(s.venn?.mode ?? 'draw').map(() => misses) } : s.task === 'count' ? { kind: 'count' as const, picks: [], right: [], misses: (s.count?.ask ?? []).map(() => misses) } : null)),
     revealed: lesson.steps.map((s) => revealed && ESCAPE_TASKS.has(s.task)),
   });
 }

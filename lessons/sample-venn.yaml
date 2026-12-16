@@ -1,0 +1,86 @@
+id: sample-venn
+title: "Sample: Venn diagrams and counts"
+description: >-
+  A demonstration of the two picture steps for arguments about groups: draw
+  the premises in a Venn diagram and look for the conclusion (valid or invalid),
+  read a finished diagram, and read a count picture for a "probably" argument.
+  About 10 minutes.
+
+steps:
+  # ------------------------------------------------------------------
+  - task: venn
+    title: Draw it, then look (valid)
+    instructions: >-
+      Draw the premises. Shade a part of the picture to say it is empty, and
+      put the mark for the individual where the premises put it. Then look:
+      is the conclusion already in your picture?
+    groups:
+      A: wizards | wizard
+      B: people who own a hat | person who owns a hat
+    individual: the Scarecrow
+    premises: ["All A are B", "x is an A"]
+    conclusion: "x is a B"
+    explain: >-
+      The Scarecrow is a wizard, so the mark sits inside the wizards circle. Everything
+      in that circle outside the hat-owners circle is empty, so the mark is inside the
+      hat-owners circle too. Drawing the premises already drew the conclusion: valid.
+
+  - task: venn
+    title: Draw it, then look (invalid)
+    instructions: >-
+      Same procedure. This time, watch what the premises do not say.
+    groups:
+      A: wizards | wizard
+      B: people who own a hat | person who owns a hat
+    individual: the Scarecrow
+    premises: ["All A are B", "x is a B"]
+    conclusion: "x is an A"
+    explain: >-
+      The premises do not say whether the Scarecrow is a wizard, so his mark has to sit on
+      the line. A mark on the line is not inside the wizards circle, so the conclusion is
+      not shown in the picture: invalid. (Some hat-owners are not wizards.)
+
+  - task: venn
+    mode: read
+    title: Read the finished diagram
+    instructions: >-
+      The diagram is already drawn from the premises. Look at it, and say whether the
+      conclusion is shown.
+    groups:
+      A: ferries on the winter timetable | ferry on the winter timetable
+      B: ferries from Pier 2 | ferry from Pier 2
+      C: ferries that stop at the island | ferry that stops at the island
+    individual: the 7:10
+    premises: ["All A are B", "All B are C", "x is an A"]
+    conclusion: "x is a C"
+    explain: >-
+      Each "all" shades the part of one circle that lies outside the next, and the 7:10 can only
+      be in the middle, where all three circles overlap. That is inside the island circle: valid.
+
+  - task: count
+    title: How likely?
+    instructions: >-
+      This argument is about likelihood, so the picture is a count: one dot for each
+      morning we have records for. Read the count, then judge the argument.
+    groups:
+      A: gale mornings | gale morning
+      B: mornings the ferry stays in port | morning the ferry stays in port
+    individual: Friday
+    dots: { "A&B": 17, A: 3, B: 2, out: 4 }
+    premises: ["Most A are B", "x is an A"]
+    conclusion: "x is probably a B"
+    ask: [count, strength, weaken]
+    strength: strong
+    weaken:
+      prompt: Which new fact would weaken this argument most?
+      options:
+        - text: The ferry company has a new captain.
+          why: A new captain does not change what gales do to the ferry's timetable.
+        - text: Friday's gale is forecast to be much milder than the gales in the records.
+          correct: true
+        - text: Friday is a weekday.
+          why: The records include every kind of day, so this does not separate Friday from them.
+    explain: >-
+      Of the 20 gale mornings on record, the ferry stayed in port on 17. Friday is one more gale
+      morning, so it is probably another of the 17: strong, but only probable, since 3 gale mornings
+      the ferry still ran.

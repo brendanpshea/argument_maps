@@ -95,9 +95,10 @@ export const stepSchema = z.object({
    * `conclusion`: pick the main conclusion (answer taken from the next structure step);
    * `structure`: build the map (the default);
    * `reword`: restate the claims on the finished map (answer taken from the previous structure step);
-   * `evaluate`: judge the links; `quiz`: answer ordinary questions (no map).
+   * `evaluate`: judge the links; `quiz`: answer ordinary questions (no map);
+   * `venn`: draw (or read) a Venn diagram for an argument about groups; `count`: read a count picture.
    */
-  task: z.enum(['conclusion', 'structure', 'reword', 'evaluate', 'quiz']).default('structure'),
+  task: z.enum(['conclusion', 'structure', 'reword', 'evaluate', 'quiz', 'venn', 'count']).default('structure'),
   instructions: z.string(),
   /** Text added to the passage at this step, if any. Claims are marked `{{id|text}}`. */
   passage: z.string().default(''),
@@ -105,8 +106,8 @@ export const stepSchema = z.object({
   answer: answerSchema.optional(),
   /** Conclusion steps: a hint to show when a student picks this claim, overriding the automatic one. */
   conclusionHints: z.record(z.string(), z.string()).optional(),
-  /** Evaluate steps: `type` asks only deductive/inductive; `full` (default) also asks valid/invalid or strong/weak. */
-  ask: z.enum(['type', 'full']).optional(),
+  /** Evaluate steps: `type` asks only deductive/inductive; `full` (default) also asks valid/invalid or strong/weak. Count steps: a list of what to ask. */
+  ask: z.union([z.enum(['type', 'full']), z.array(z.enum(['count', 'strength', 'weaken'])).min(1)]).optional(),
   /** Evaluate steps: the support links to evaluate, with the expected answers. */
   evaluations: z
     .array(
@@ -125,6 +126,25 @@ export const stepSchema = z.object({
   mistakes: z.array(mistakeSchema).optional(),
   /** Quiz steps: the questions. Each entry is a question, a `classify` block or a `match` block; checked in compile.ts. */
   questions: z.array(z.unknown()).optional(),
+  /** Venn steps: `draw` (default) or `read`. */
+  mode: z.enum(['draw', 'read']).optional(),
+  /** Venn and count steps: the groups, "A: plural name | singular name". */
+  groups: z.record(z.string(), z.union([z.string(), z.number()]).transform(String)).optional(),
+  /** Venn and count steps: the individual ("x"), by name. */
+  individual: z.string().optional(),
+  /** Venn and count steps: the premises and the conclusion, as "All A are B", "x is an A", "x is probably a B". */
+  premises: z.array(z.string()).optional(),
+  conclusion: z.string().optional(),
+  /** Count steps: dots per region ("A&B", "A", "B", "out"). */
+  dots: z.record(z.string(), z.number()).optional(),
+  /** Count steps, when `strength` is asked: the key. */
+  strength: z.enum(['strong', 'weak']).optional(),
+  /** Count steps, when `weaken` is asked: a single-choice question (prompt optional). */
+  weaken: z.unknown().optional(),
+  /** Venn steps: messages per premise (`p1`, `p2`, ...) and `verdict`. Count steps: `count`, `strength`, `weaken`. They replace the automatic ones. */
+  hints: z.record(z.string(), z.string()).optional(),
+  /** Venn and count steps: shown once the step is right. */
+  explain: z.string().optional(),
   /** Mapping steps, generous grading: the stronger hint offered after several wrong checks (else an automatic one). */
   strongHint: z.string().optional(),
   /** Conclusion and structure steps: a script of small instructions shown one at a time (a guided tutorial). */

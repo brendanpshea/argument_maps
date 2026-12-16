@@ -1,5 +1,5 @@
 import { parseMap } from '../model/validate';
-import { emptyMap, type ArgumentMap, type QuizState } from '../model/types';
+import { emptyMap, type ActivityState, type ArgumentMap, type QuizState } from '../model/types';
 
 /** Everything we remember about one student's work on one lesson. */
 export interface LessonProgress {
@@ -24,6 +24,11 @@ export interface LessonProgress {
    * Absent when no step was revealed (and in progress saved before this existed).
    */
   revealed?: boolean[];
+  /**
+   * Venn and count steps: the student's drawing or answers, which parts are right, and wrong tries per part.
+   * One entry per step (null for other steps or no work yet). Absent when no such step has been touched.
+   */
+  activity?: (ActivityState | null)[];
   completed: boolean;
 }
 
@@ -55,7 +60,14 @@ export const resetKeepingCredit = (p: LessonProgress): LessonProgress => ({
   // A step passed by showing the map stays at half credit, however it is passed again.
   revealed: p.revealed,
   quiz: p.quiz.map((s) => s && { picks: s.picks.map(() => []), right: s.right.map(() => false), misses: [...s.misses] }),
+  ...(p.activity ? { activity: p.activity.map((s) => (s ? clearedActivity(s) : null)) } : {}),
 });
+
+/** An activity step's state with its work cleared and its wrong tries kept. */
+const clearedActivity = (s: ActivityState): ActivityState =>
+  s.kind === 'venn'
+    ? { kind: 'venn', shaded: [], mark: null, verdict: null, right: s.right.map(() => false), misses: [...s.misses] }
+    : { kind: 'count', picks: s.picks.map(() => null), right: s.right.map(() => false), misses: [...s.misses] };
 
 const key = (lessonId: string) => `argument-maps:lesson:${lessonId}`;
 
@@ -75,6 +87,16 @@ function validQuizState(q: unknown): q is QuizState {
     right.every((r) => typeof r === 'boolean') &&
     misses.every(isCount)
   );
+}
+
+function validActivity(a: unknown): a is ActivityState {
+  if (!a || typeof a !== 'object') return false;
+  const s = a as Record<string, unknown>;
+  const flags = Array.isArray(s.right) && s.right.every((r) => typeof r === 'boolean') && Array.isArray(s.misses) && s.misses.length === s.right.length && s.misses.every(isCount);
+  if (!flags) return false;
+  if (s.kind === 'venn') return Array.isArray(s.shaded) && s.shaded.every((r) => typeof r === 'string') && (s.mark === null || typeof s.mark === 'string') && (s.verdict === null || s.verdict === 'valid' || s.verdict === 'invalid');
+  if (s.kind === 'count') return Array.isArray(s.picks) && s.picks.length === (s.right as unknown[]).length && s.picks.every((p) => p === null || isCount(p));
+  return false;
 }
 
 /** Saved progress in the shape we expect, or null (e.g. corrupt, or saved by an older version). */
@@ -101,8 +123,13 @@ export function validProgress(data: unknown): LessonProgress | null {
   if (!Array.isArray(rawRevealed) || !rawRevealed.every((r) => typeof r === 'boolean')) return null;
   const revealed = [...(rawRevealed as boolean[])];
   while (revealed.length < p.scores.length) revealed.push(false);
+  // Likewise `activity` (venn and count steps): absent means no such work.
+  const rawActivity: unknown = p.activity ?? [];
+  if (!Array.isArray(rawActivity) || !rawActivity.every((a) => a === null || validActivity(a))) return null;
+  const activity = [...(rawActivity as (ActivityState | null)[])];
+  while (activity.length < p.scores.length) activity.push(null);
   // Left out when no step was revealed (the usual case), so such progress looks as it always did.
-  return { stepIndex: p.stepIndex, maps: maps as ArgumentMap[], scores: p.scores, misses, quiz, ...(revealed.some(Boolean) ? { revealed } : {}), completed: !!p.completed };
+  return { stepIndex: p.stepIndex, maps: maps as ArgumentMap[], scores: p.scores, misses, quiz, ...(revealed.some(Boolean) ? { revealed } : {}), ...(activity.some(Boolean) ? { activity } : {}), completed: !!p.completed };
 }
 
 export const localProgressStore: ProgressStore = {

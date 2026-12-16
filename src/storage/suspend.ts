@@ -1,13 +1,15 @@
 import { autoLayout } from '../model/layout';
-import { emptyMap, isBank, partOf, type ArgumentMap, type ClaimSource, type Evaluation, type Lesson, type MapNode, type MapRelation, type QuizState, type RelationType } from '../model/types';
+import { emptyMap, isBank, partOf, type ArgumentMap, type ClaimSource, type Evaluation, type Lesson, type MapNode, type MapRelation, type QuizState, type RelationType, type ActivityState } from '../model/types';
 import { isQuizEmpty } from '../grading/quiz';
+import { emptyVennState, isCountEmpty, isVennEmpty, normalizeCount, normalizeVenn } from '../grading/activity';
+import { regionsFor } from '../groups/model';
 import { validProgress, type LessonProgress } from './progress';
 
 /**
  * A compact text encoding of LessonProgress for SCORM's cmi.suspend_data, which SCORM 1.2
  * caps at 4096 characters. It is a JSON array:
  *
- *   [version, flags, stepIndex, completed, scores, misses, lessonKey, quiz, revealed, ...maps]
+ *   [version, flags, stepIndex, completed, scores, misses, lessonKey, quiz, revealed, activity, ...maps]
  *
  * - scores: whole percents (floored, so only a real 1 reads back as passed), -1 for "not checked yet"
  * - lessonKey: a hash of the lesson's claim ids and the shape of its quiz steps. Claims are stored by
@@ -18,6 +20,9 @@ import { validProgress, type LessonProgress } from './progress';
  *   when all zero
  * - revealed: a bitmask, bit i set when step i was passed by showing the map (0 for none). Version 2
  *   data (before this) has no such entry and decodes with nothing revealed
+ * - activity: one entry per step: 0 for no work, else for a venn step [shadedMask, mark (a place id, or 0), verdict (0 none, 1 valid,
+ *   2 invalid), rightMask, misses], for a count step [picks (-1 unanswered), rightMask, misses]. Version 3 data (before venn and count
+ *   steps) has no such entry and decodes with none
  * - map: [conclusionIndex, nodes, relations, positions?], or 1 for "same as the previous map"
  * - node: [source] or [source, text]; source is an index into the lesson's claims when it is
  *   one of them, else [segment, start, end]; text is stored only when it differs from the source's own text
@@ -36,8 +41,9 @@ export const SUSPEND_TARGET = 3900;
 /**
  * Version 1 (before quiz steps) had no quiz entry; it decodes to null rather than being misread.
  * Version 2 (before revealed steps) is read as having nothing revealed.
+ * Version 3 (before venn and count steps) is read as having no such work.
  */
-const VERSION = 3;
+const VERSION = 4;
 const NO_POSITIONS = 1;
 const CURRENT_MAP_ONLY = 2;
 
@@ -65,7 +71,11 @@ export function lessonKey(lesson: Lesson): number {
   const quizShape = lesson.steps.flatMap((s, i) => (s.task === 'quiz' ? [`#${i}:${s.questions.map((q) => q.options.length).join(',')}`] : []));
   // Where each part starts (only for lessons with several parts, so single-part lessons keep their key).
   const partShape = lesson.parts.length > 1 ? [`@${lesson.parts.map((p) => p.start).join(',')}`] : [];
-  for (const ch of [Object.keys(lesson.claims).join('|'), ...quizShape, ...partShape].join('')) {
+  // The shape of venn and count steps (only lessons with them change their key).
+  const activityShape = lesson.steps.flatMap((s, i) =>
+    s.venn ? [`#${i}v${s.venn.mode}${s.venn.groups.join('')}`] : s.count ? [`#${i}c${s.count.ask.join(',')}${s.count.weaken?.options.length ?? ''}`] : [],
+  );
+  for (const ch of [Object.keys(lesson.claims).join('|'), ...quizShape, ...activityShape, ...partShape].join('')) {
     h ^= ch.charCodeAt(0);
     h = Math.imul(h, 0x01000193);
   }
@@ -124,6 +134,52 @@ function decodeQuiz(lesson: Lesson, data: Json, step: number): QuizState | null 
   return state;
 }
 
+const mask = (flags: boolean[]) => flags.reduce((n, f, i) => (f ? n + 2 ** i : n), 0);
+const unmask = (n: number, length: number) => Array.from({ length }, (_, i) => Math.floor(n / 2 ** i) % 2 === 1);
+
+function encodeActivity(lesson: Lesson, state: ActivityState | null | undefined, step: number): Json {
+  const s = lesson.steps[step];
+  if (s?.venn && state?.kind === 'venn') {
+    const v = normalizeVenn(s.venn, state);
+    if (isVennEmpty(v)) return 0;
+    const all = regionsFor(s.venn.groups);
+    return [mask(all.map((r) => v.shaded.includes(r))), v.mark ?? 0, v.verdict === 'valid' ? 1 : v.verdict === 'invalid' ? 2 : 0, mask(v.right), v.misses];
+  }
+  if (s?.count && state?.kind === 'count') {
+    const c = normalizeCount(s.count, state);
+    if (isCountEmpty(c)) return 0;
+    return [c.picks.map((p) => (p === null ? -1 : p)), mask(c.right), c.misses];
+  }
+  return 0;
+}
+
+function decodeActivity(lesson: Lesson, data: Json, step: number): ActivityState | null {
+  if (data === 0) return null;
+  const s = lesson.steps[step];
+  if (s?.venn) {
+    const [shadedMask, mark, verdict, rightMask, misses] = data as [number, string | 0, number, number, number[]];
+    const base = emptyVennState(s.venn);
+    if (!isInt(shadedMask) || !isInt(rightMask) || !Array.isArray(misses) || misses.length !== base.misses.length || !misses.every((m) => isInt(m) && m >= 0)) throw new Error('venn shape');
+    if (![0, 1, 2].includes(verdict) || (mark !== 0 && typeof mark !== 'string')) throw new Error('venn shape');
+    const all = regionsFor(s.venn.groups);
+    return normalizeVenn(s.venn, {
+      kind: 'venn',
+      shaded: all.filter((_, i) => Math.floor(shadedMask / 2 ** i) % 2 === 1),
+      mark: mark === 0 ? null : mark,
+      verdict: verdict === 1 ? 'valid' : verdict === 2 ? 'invalid' : null,
+      right: unmask(rightMask, base.right.length),
+      misses,
+    });
+  }
+  if (s?.count) {
+    const [picks, rightMask, misses] = data as [number[], number, number[]];
+    const n = s.count.ask.length;
+    if (!Array.isArray(picks) || picks.length !== n || !picks.every((p) => isInt(p) && p >= -1) || !isInt(rightMask) || !Array.isArray(misses) || misses.length !== n || !misses.every((m) => isInt(m) && m >= 0)) throw new Error('count shape');
+    return normalizeCount(s.count, { kind: 'count', picks: picks.map((p) => (p < 0 ? null : p)), right: unmask(rightMask, n), misses });
+  }
+  throw new Error('activity step');
+}
+
 function build(lesson: Lesson, p: LessonProgress, flags: number): string {
   const withPositions = !(flags & NO_POSITIONS);
   const last = p.maps[p.stepIndex];
@@ -139,7 +195,7 @@ function build(lesson: Lesson, p: LessonProgress, flags: number): string {
   const scores = p.scores.map((s) => (s == null ? -1 : s >= 1 ? 100 : Math.min(99, Math.floor(s * 100))));
   // A number, not a list: suspend_data is small. (2 ** i is exact far beyond any lesson's step count.)
   const revealed = (p.revealed ?? []).reduce((mask, r, i) => (r ? mask + 2 ** i : mask), 0);
-  return JSON.stringify([VERSION, flags, p.stepIndex, p.completed ? 1 : 0, scores, p.misses, lessonKey(lesson), p.scores.map((_, i) => encodeQuiz(lesson, p.quiz[i], i)), revealed, ...encoded]);
+  return JSON.stringify([VERSION, flags, p.stepIndex, p.completed ? 1 : 0, scores, p.misses, lessonKey(lesson), p.scores.map((_, i) => encodeQuiz(lesson, p.quiz[i], i)), revealed, p.scores.map((_, i) => encodeActivity(lesson, p.activity?.[i], i)), ...encoded]);
 }
 
 /** Progress as suspend_data text, degrading (positions, then earlier maps) to stay under SUSPEND_TARGET. */
@@ -184,10 +240,11 @@ function decodeMap(lesson: Lesson, data: Json, withPositions: boolean): Argument
 export function decodeProgress(lesson: Lesson, data: string): LessonProgress | null {
   try {
     const parsed = JSON.parse(data) as Json[];
-    if (!Array.isArray(parsed) || (parsed[0] !== VERSION && parsed[0] !== 2)) return null;
-    // Version 2 has no `revealed` entry: put a 0 (nothing revealed) in its place.
-    const fields = parsed[0] === 2 ? [...parsed.slice(0, 8), 0, ...parsed.slice(8)] : parsed;
-    const [, flags, stepIndex, completed, scores, misses, key, rawQuiz, rawRevealed, ...rawMaps] = fields as [number, number, number, number, number[], number[], number, Json[], number, ...Json[]];
+    if (!Array.isArray(parsed) || (parsed[0] !== VERSION && parsed[0] !== 3 && parsed[0] !== 2)) return null;
+    // Version 2 has no `revealed` entry: put a 0 (nothing revealed) in its place. Versions 2 and 3 have no `activity`: none.
+    const withRevealed = parsed[0] === 2 ? [...parsed.slice(0, 8), 0, ...parsed.slice(8)] : parsed;
+    const fields = parsed[0] === VERSION ? withRevealed : [...withRevealed.slice(0, 9), (withRevealed[4] as number[]).map(() => 0), ...withRevealed.slice(9)];
+    const [, flags, stepIndex, completed, scores, misses, key, rawQuiz, rawRevealed, rawActivity, ...rawMaps] = fields as [number, number, number, number, number[], number[], number, Json[], number, Json[], ...Json[]];
     if (!isInt(rawRevealed) || rawRevealed < 0) return null;
     if (key !== lessonKey(lesson)) return null;
     const withPositions = !(flags & NO_POSITIONS);
@@ -208,6 +265,7 @@ export function decodeProgress(lesson: Lesson, data: string): LessonProgress | n
       misses,
       quiz: rawQuiz.map((q, i) => decodeQuiz(lesson, q, i)),
       revealed: scores.map((_, i) => Math.floor(rawRevealed / 2 ** i) % 2 === 1),
+      activity: rawActivity.map((a, i) => decodeActivity(lesson, a, i)),
       maps,
     });
   } catch {

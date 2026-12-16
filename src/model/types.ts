@@ -1,5 +1,8 @@
 /** Shared runtime types for lessons and student maps. */
 
+import type { GroupId, Names, Region, Statement } from '../groups/model';
+import type { VennBlock } from '../groups/venn';
+
 export type RelationType = 'support' | 'objection' | 'explanation';
 
 /** Argument lessons map reasons for a conclusion; explanation lessons map what explains an explanandum. */
@@ -76,7 +79,10 @@ export interface Mistake {
   message: string;
 }
 
-export type StepTask = 'conclusion' | 'structure' | 'reword' | 'evaluate' | 'quiz';
+export type StepTask = 'conclusion' | 'structure' | 'reword' | 'evaluate' | 'quiz' | 'venn' | 'count';
+
+/** Steps with no map: the student answers questions or draws a picture. */
+export const isActivityTask = (t: StepTask) => t === 'quiz' || t === 'venn' || t === 'count';
 
 export type InferenceType = 'deductive' | 'inductive';
 export type InferenceQuality = 'valid' | 'invalid' | 'strong' | 'weak';
@@ -152,6 +158,69 @@ export interface QuizState {
   misses: number[];
 }
 
+/** A `task: venn` step as compiled: the argument, and the diagram and verdict COMPUTED from it (authors never write a key). */
+export interface VennStepData {
+  mode: 'draw' | 'read';
+  /** The block the deck's Venn picture uses (groups, names, premises, conclusion). */
+  block: VennBlock;
+  groups: GroupId[];
+  names: Names;
+  premises: Statement[];
+  conclusion: Statement;
+  /** The regions the premises force to be empty, in region order. */
+  shaded: Region[];
+  /** Where the mark goes: the regions it touches (one = inside that region; two = on the line between them). Null when there is no individual. */
+  mark: Region[] | null;
+  /** Is the conclusion shown by the finished diagram (= is the argument valid)? */
+  valid: boolean;
+  /** Author's messages: `p1`, `p2`, ... (per premise) and `verdict`. */
+  hints: Record<string, string>;
+}
+
+/** A `task: count` step as compiled. */
+export interface CountStepData {
+  groups: GroupId[];
+  names: Names;
+  /** Dots per region (regions with none are left out). */
+  dots: Record<Region, number>;
+  premises: Statement[];
+  conclusion: Statement;
+  /** What the student answers, in order. */
+  ask: CountAsk[];
+  /** The count key, from `likelihood`: dots in the group x is placed in that are also in the conclusion's group. */
+  count: number;
+  of: number;
+  /** The group x is placed in by a premise, and the conclusion's group. */
+  placedIn: GroupId;
+  target: GroupId;
+  /** Authored key (when `strength` is asked). */
+  strength?: 'strong' | 'weak';
+  /** The `weaken` question (when asked): a single-choice quiz question. */
+  weaken?: Question;
+  hints: Record<string, string>;
+}
+export type CountAsk = 'count' | 'strength' | 'weaken';
+
+/** A student's work on a venn step. `right` has one entry per part (draw: diagram, verdict; read: verdict). */
+export interface VennState {
+  kind: 'venn';
+  shaded: Region[];
+  /** A region name ("A&B") or the line between two regions ("B|A&B", regions in region order); null = not placed. */
+  mark: string | null;
+  verdict: 'valid' | 'invalid' | null;
+  right: boolean[];
+  misses: number[];
+}
+
+/** A student's work on a count step, aligned with the step's `ask`: the number, 0 = strong / 1 = weak, or the option index; null = unanswered. */
+export interface CountState {
+  kind: 'count';
+  picks: (number | null)[];
+  right: boolean[];
+  misses: number[];
+}
+export type ActivityState = VennState | CountState;
+
 /** When a coach instruction is done. Claim ids as in the lesson file. */
 export type CoachCondition =
   | { kind: 'checked' }
@@ -184,6 +253,12 @@ export interface Step {
   evaluations: EvaluationKey[];
   /** Quiz steps: the questions (empty for every other task). */
   questions: Question[];
+  /** Venn steps: the argument and its computed key. */
+  venn?: VennStepData;
+  /** Count steps: the picture, the argument and the key. */
+  count?: CountStepData;
+  /** Venn and count steps: shown once the step is right. */
+  explain?: string;
   /** Conclusion and structure steps: instructions shown one at a time (empty if the step is not coached). */
   coach: CoachStep[];
   /** Mapping steps: the author's stronger hint for a student who is stuck (generous grading). */

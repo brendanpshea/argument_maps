@@ -260,6 +260,46 @@ A Venn picture is never drawn larger than about 420px tall, with its statements 
 shrinks to fit; it appears in the chapter page too. Venn and count pictures are not numbered with `argmap` and `flow`
 diagrams and are not exported as PNG.
 
+### World tables (a truth table for validity)
+
+A `world` block shows the same test as a Venn diagram in the form of a truth table, which suits the method of
+counterexample: **each row is one kind of possible world, and a counterexample is a row where every premise is true and
+the conclusion false.** The table is computed; nothing is placed.
+
+````markdown
+```world
+A: whales | whale
+B: mammals | mammal
+x: Bessie the cow
+premises: All A are B @1 | x is a B @2
+so: x is an A @3
+examples: A B: a blue whale | B: a cow | : a pebble
+```
+````
+
+| Line | Meaning |
+|---|---|
+| `A: whales \| whale`, `B: …`, `C: …` | The groups (one to three), as in `venn`. Two groups give 4 rows, three give 8: every combination of in and out, "in all" first and "in none" last. The group columns read "a whale?" (✓ or –), using the singular name (or "in the whales?" without one). |
+| `x: Bessie the cow` | Optional. Without it the rows are about "a thing": any one thing. With it they are the ways x could be (the caption says so). Required if a statement is about x, and an error if none is. |
+| `premises: All A are B @1 \| x is a B @2` | The premises, written with letters, each becoming a column of ✓ (true) and ✗ (false) *for that row*: the statement evaluated in a world that has just a thing of that kind (which is x when the statement is about x). `@n` reveals that column on click n; the group columns are there from the start. |
+| `so: x is an A @3` | The conclusion: a last column, set off by a heavy rule. With a verdict (below) its click also reveals the row flags and the verdict line. |
+| `examples: A B: a blue whale \| B: a cow \| : a pebble` | Optional. An example thing for some rows, keyed by the letters the row is in (no letters, a colon first, for the row in none). Shown in a last column, "An example". |
+| `verdict: off` | No flags and no verdict line, for a Try-it slide where students find the row themselves. Otherwise a row where every premise is true and the conclusion false is outlined and flagged "counterexample", the rows with a false premise are greyed and flagged "ruled out", and a line under the table says "A row with every premise true and the conclusion false: invalid" or "No row has every premise true and the conclusion false: valid". |
+| `# …` or `// …` | A comment. `labels:` is accepted and ignored. |
+
+Statements allowed: `All A are B`, `No A are B`, `x is an A`, `x is not an A` (as for `venn`); `Some…`, `Most…` and
+`probably` are errors here. **Each row is one region of the Venn diagram of the same argument**: a premise's column is ✗
+exactly in the rows the Venn diagram hatches for it (*All A are B*: the rows A-and-not-B; *No A are B*: the rows
+A-and-B), so "hatched region" and "row where a premise is false" are the same idea. The verdict is computed from the rows and
+cross-checked against the validity checker in `src/groups/model.ts`: if the two disagree (an argument that mixes a claim
+about x with a claim about every member of a group, or premises that empty a group), the deck reports an error and you
+should use a `venn` picture. The table is a plain HTML table (not numbered or exported as PNG), about 8 rows by 6 columns
+at the most, and fits a slide with a heading and two lines of text; the chapter page shows it complete.
+
+To fill the same form with everyday terms for a counterexample *story*, `npx tsx scripts/gen-counterexample.ts` lists the
+catalog of valid and invalid forms (`src/groups/catalog.ts`) and prints counterexamples to the invalid ones, for example "All
+dogs are mammals. Bessie the cow is a mammal. So Bessie the cow is a dog."
+
 ### Count pictures (likelihood)
 
 A `groups` block draws circles and **dots**: how past cases were distributed. Use it for "Most A are B" and "x is
@@ -533,3 +573,14 @@ but is no longer linked.
 
 Because the reading becomes the chapter's text, write it to stand on its own: say "the
 passage above" or name the example, and do not rely on the reader having sat in the lecture.
+
+
+## The outcome locator
+
+Each slide's `<!-- outcome: 2 teach -->` tag also drives a small, quiet line so students can see what a slide is for. On
+slides it sits at the bottom, beside the slide number: "Outcome 2 of 4 · Break an invalid step with a counterexample" (the
+outcome's text from the `<!-- outcomes -->` list, cut at the first colon, comma or full stop, or at about 60 characters), or
+"Outcomes 1, 2, 3" only for a slide tagged with several. A `none` slide, or an untagged one, shows nothing. It is not
+printed with `&print-pdf`; the handout's page footer carries it instead. On the chapter page the same line sits above a
+slide's heading, except where the section title already names that outcome. So write each outcome as a short imperative
+phrase before the first colon: that phrase is what students see.

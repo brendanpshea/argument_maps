@@ -106,3 +106,23 @@ computing inductive strength.
 ## To verify outside this environment
 
 Touch behavior on a real phone; the steps inside D2L under SCORM; screen-reader labels.
+
+
+## Addendum: world tables, a counterexample generator, an outcome locator
+
+**World table (`world` block).** A truth table in which each row is a kind of possible world (every combination of in and
+out of the groups: 4 rows for two groups, 8 for three) and each premise and the conclusion has a column of true / false for
+that row. A row with every premise true and the conclusion false is a counterexample; it is flagged, and the verdict
+line says "invalid", else "valid". Each row is one region of the Venn diagram: a premise is false in exactly the rows its
+shading covers. This is the second way to see the method of counterexample (after the formal form, before the stories), and the
+check is the same: it must agree with `checkValidity`, or the deck reports an error. An optional `examples:` line names a
+real thing for some rows ("A B: a blue whale | : a pebble"). All, no and x statements only. Syntax: `decks/README.md`.
+
+**Counterexample generator (`src/groups/catalog.ts`).** A catalog of named forms (five valid, eight invalid, over A, B, C and
+x) in the model's statement grammar, each checked against `checkValidity`, and `generateCounterexample(formId, seed)`, which fills an
+invalid form with everyday terms from a fact table (animals, shapes, places, foods, vehicles; only exceptionless facts)
+so that every premise is true and the conclusion false. It is deterministic by seed and returns null for a valid
+form. `npx tsx scripts/gen-counterexample.ts [formId] [seed] [count]` prints them; practice activities can call the
+function directly.
+
+**Outcome locator.** Slides and the chapter page show "Outcome 2 of 4 · …" from each slide's outcome tag; see decks/README.md.

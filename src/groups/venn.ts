@@ -188,11 +188,11 @@ export const vennArgument = (block: VennBlock): Argument | null => (block.conclu
 // ---------------------------------------------------------------------------------------------
 // Where things go
 
-interface Pt {
+export interface Pt {
   x: number;
   y: number;
 }
-interface Anchor extends Pt {
+export interface Anchor extends Pt {
   /** The regions the mark touches (a diamond's reach around the point). */
   touching: Region[];
   /** The regions at the very point (on an outline, the two it separates). */
@@ -232,16 +232,16 @@ export interface VennGeometry {
 const REACH = 11;
 const ANGLES = 16;
 const GRID = 8;
-const key = (rs: Region[]) => [...rs].sort().join('|');
-const same = (a: Region[], b: Region[]) => key(a) === key(b);
+export const key = (rs: Region[]) => [...rs].sort().join('|');
+export const same = (a: Region[], b: Region[]) => key(a) === key(b);
 
-const outlineDist = (layout: Layout, x: number, y: number) => layout.circles.map((c) => Math.abs(Math.hypot(x - c.x, y - c.y) - c.r));
-const regionAt = (layout: Layout, x: number, y: number): Region => {
+export const outlineDist = (layout: Layout, x: number, y: number) => layout.circles.map((c) => Math.abs(Math.hypot(x - c.x, y - c.y) - c.r));
+export const regionAt = (layout: Layout, x: number, y: number): Region => {
   const inside = layout.circles.filter((c) => Math.hypot(x - c.x, y - c.y) < c.r).map((c) => c.g);
   return inside.length ? [...inside].sort().join('&') : 'out';
 };
-const underPill = (layout: Layout, x: number, y: number, pad: number) => layout.pills.some((p) => Math.abs(x - p.x) < p.w / 2 + pad && Math.abs(y - p.y) < p.h / 2 + pad);
-const frameDist = (layout: Layout, x: number, y: number) => {
+export const underPill = (layout: Layout, x: number, y: number, pad: number) => layout.pills.some((p) => Math.abs(x - p.x) < p.w / 2 + pad && Math.abs(y - p.y) < p.h / 2 + pad);
+export const frameDist = (layout: Layout, x: number, y: number) => {
   const f = layout.frame;
   return Math.min(x - f.x, f.x + f.w - x, y - f.y, f.y + f.h - y);
 };
@@ -256,7 +256,7 @@ function touchingAt(layout: Layout, x: number, y: number, reach = REACH): Region
 }
 
 /** Every place a mark could go: the middle of a region, a point on an outline, a point where outlines cross. */
-function anchorsOf(layout: Layout): { interior: Anchor[]; lines: Anchor[] } {
+export function anchorsOf(layout: Layout): { interior: Anchor[]; lines: Anchor[] } {
   const { frame, circles } = layout;
   const interior: Anchor[] = [];
   const lines: Anchor[] = [];
@@ -297,7 +297,7 @@ function anchorsOf(layout: Layout): { interior: Anchor[]; lines: Anchor[] } {
  * The name beside a mark (or, in a narrow region, centred above or below it): the side and wrapping that cross the
  * fewest outlines and stay in the frame and clear of the group labels.
  */
-function nameSlot(layout: Layout, anchor: Anchor, name: string): { slot: VennSlot; score: number; inlineOk: boolean } | null {
+export function nameSlot(layout: Layout, anchor: Anchor, name: string): { slot: VennSlot; score: number; inlineOk: boolean } | null {
   let best = null as { slot: VennSlot; score: number } | null;
   let inlineOk = false;
   const pills = layout.pills.map(pillBox);
@@ -328,7 +328,7 @@ function nameSlot(layout: Layout, anchor: Anchor, name: string): { slot: VennSlo
 }
 
 /** A region too small for the name: stands it in the open space outside the circles, joined to the mark by a dotted line. */
-function awaySlot(layout: Layout, anchor: Anchor, name: string): { slot: VennSlot; score: number } | null {
+export function awaySlot(layout: Layout, anchor: Anchor, name: string): { slot: VennSlot; score: number } | null {
   const pills = layout.pills.map(pillBox);
   const f = layout.frame;
   let away = null as { slot: VennSlot; score: number } | null;
@@ -369,8 +369,8 @@ function awaySlot(layout: Layout, anchor: Anchor, name: string): { slot: VennSlo
 }
 
 /** The empty-region label's size. */
-const EMPTY_W = 58;
-const EMPTY_H = 24;
+export const EMPTY_W = 58;
+export const EMPTY_H = 24;
 
 export function vennGeometry(block: VennBlock): VennGeometry {
   const errors: string[] = [];
@@ -492,14 +492,26 @@ export function describeVenn(block: VennBlock, geometry = vennGeometry(block)): 
 // ---------------------------------------------------------------------------------------------
 // SVG
 
-const HATCH = '#6f767f';
+export const HATCH = '#6f767f';
 
 /** The nested clips that cut the region out of the frame: inside each circle it is in, outside each it is not. */
-function shadeRegion(region: Region, block: VennBlock, layout: Layout, uid: string): string {
+export function shadeRegion(region: Region, block: { groups: GroupId[] }, layout: Layout, uid: string): string {
   const f = layout.frame;
   let inner = `<rect x="${f.x}" y="${f.y}" width="${f.w}" height="${f.h}" fill="url(#${uid}-hatch)"/>`;
   for (const g of block.groups) inner = `<g clip-path="url(#${uid}-${inGroup(region, g) ? 'in' : 'out'}-${g})">${inner}</g>`;
   return `<g data-region="${esc(region)}">${inner}</g>`;
+}
+
+/** The hatch pattern and the clips that cut each region out of the frame (ids start with `uid`). */
+export function vennDefs(layout: Layout, uid: string): string[] {
+  const { frame } = layout;
+  const defs: string[] = [`<pattern id="${uid}-hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="9" stroke="${HATCH}" stroke-width="2"/></pattern>`];
+  for (const c of layout.circles) {
+    defs.push(`<clipPath id="${uid}-in-${c.g}"><circle cx="${c.x}" cy="${c.y}" r="${c.r}"/></clipPath>`);
+    const ring = `M ${c.x - c.r} ${c.y} a ${c.r} ${c.r} 0 1 0 ${2 * c.r} 0 a ${c.r} ${c.r} 0 1 0 ${-2 * c.r} 0 Z`;
+    defs.push(`<clipPath id="${uid}-out-${c.g}"><path clip-rule="evenodd" d="M ${frame.x} ${frame.y} h ${frame.w} v ${frame.h} h ${-frame.w} Z ${ring}"/></clipPath>`);
+  }
+  return defs;
 }
 
 export function renderVennSvg(block: VennBlock, { animate = true, uid = 'v1' }: { animate?: boolean; uid?: string } = {}): string {
@@ -507,12 +519,7 @@ export function renderVennSvg(block: VennBlock, { animate = true, uid = 'v1' }: 
   const { layout } = geometry;
   const { frame } = layout;
   const step = (n: number) => (animate ? n : 1);
-  const defs: string[] = [`<pattern id="${uid}-hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="9" stroke="${HATCH}" stroke-width="2"/></pattern>`];
-  for (const c of layout.circles) {
-    defs.push(`<clipPath id="${uid}-in-${c.g}"><circle cx="${c.x}" cy="${c.y}" r="${c.r}"/></clipPath>`);
-    const ring = `M ${c.x - c.r} ${c.y} a ${c.r} ${c.r} 0 1 0 ${2 * c.r} 0 a ${c.r} ${c.r} 0 1 0 ${-2 * c.r} 0 Z`;
-    defs.push(`<clipPath id="${uid}-out-${c.g}"><path clip-rule="evenodd" d="M ${frame.x} ${frame.y} h ${frame.w} v ${frame.h} h ${-frame.w} Z ${ring}"/></clipPath>`);
-  }
+  const defs = vennDefs(layout, uid);
   const parts: string[] = [`<defs>${defs.join('')}</defs>`];
   parts.push(`<rect x="${frame.x}" y="${frame.y}" width="${frame.w}" height="${frame.h}" rx="12" fill="#ffffff" stroke="#b9bdc4" stroke-width="1.5"/>`);
 

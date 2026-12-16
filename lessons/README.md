@@ -489,6 +489,121 @@ usually enough. In author mode, **Show model answer** marks the correct options.
 
 See `u01-arguments-and-explanations.yaml` for an example.
 
+## Venn and count steps
+
+Two steps for arguments about groups ("All wizards are hat-owners", "Most gale
+mornings are mornings the ferry stays in port"). Like a quiz step they have no
+map, and a lesson made only of them is valid. **The answers are computed**:
+authors never write the shading, the place of the mark, the verdict or the
+count (see `src/groups/`, the same checker the slides' `venn` and `groups`
+pictures use). Compile errors say what is wrong with the argument.
+
+### `task: venn`: draw the premises, then look
+
+```yaml
+- task: venn
+  mode: draw                 # draw (the default) or read
+  title: Draw the premises, then look
+  instructions: Draw the premises, then look: is the conclusion already in your picture?
+  groups:
+    A: wizards | wizard      # plural | singular, as in a deck's `venn` block
+    B: people who own a hat | person who owns a hat
+  individual: the Scarecrow  # optional: the one mark on the picture ("x")
+  premises: ["All A are B", "x is a B"]
+  conclusion: "x is an A"
+  explain: The premises do not say whether he is a wizard, so the mark sits on the line ...   # shown once right
+  hints:                     # optional: replace the automatic messages
+    p1: Think about which part of the wizards circle has no hat-owners in it.
+    p2: Does the premise say which side of the wizards line he is on?
+    verdict: Is the mark completely inside the wizards circle?
+```
+
+- Two or three groups (`A`, `B`, `C`, each used). Statements: `All A are B`,
+  `No A are B`, `x is an A`, `x is not an A` (a / an, any case for the words).
+  "Some" and "most" belong in a count step. Compile errors: statements that
+  cannot be drawn, a group or individual that is declared and not used (or
+  used and not declared), premises that contradict each other or leave a whole
+  circle empty, and a mark that cannot sit in one region or on one line (for
+  example `x is an A` in a three-circle picture with nothing else to narrow it).
+- **draw**: the student taps parts of the picture to shade them (hatching, with
+  the word "empty"; never colour alone), places the mark for the individual
+  inside a part or on a line between two parts (the mark tool shows round
+  handles on the lines, 44 px to tap), and answers "Is the conclusion already
+  in your picture?" (Yes: valid / No: invalid). The same controls are real
+  buttons in a list ("Use a list of buttons instead of tapping the picture"),
+  for keyboards and screen readers; every part and line has a name such as
+  "wizards only", "both wizards and people who own a hat", "the wizards line
+  inside people who own a hat". Works at 320 px.
+- **read**: the finished diagram is shown, and only the verdict is asked.
+- **Feedback** names the first thing that is off, in premise order, with the
+  group names: a part that should be shaded ("Premise 1 says all wizards are
+  people who own a hat. So the part of the wizards circle outside the people
+  who own a hat circle is empty. Shade it."), a part shaded that the premises
+  say nothing about, then the mark ("... but not whether the Scarecrow is a
+  wizard. The premises don't put the Scarecrow on one side of the wizards line,
+  so the mark goes on the line."), then the verdict ("Your picture is right.
+  Now look again: is the Scarecrow shown inside the wizards circle, or only on
+  its line?"). After 2 wrong checks (`ESCAPE.hintAfter`) of a part, the
+  feedback also shows one correct piece on the picture (a dotted part to
+  shade or clear, or a ring where the mark goes) and the verdict hint says
+  what makes the conclusion count as shown. `hints: p1, p2, ...` replace the
+  message for that premise (the mark's message uses the first premise about the
+  individual); `hints: verdict` replaces the verdict message.
+- **Parts and credit.** Draw mode has two parts: the diagram (2 points) and the
+  verdict (1 point); read mode has the verdict (1 point). A part locks when
+  right, and each part counts its own wrong checks like a quiz question; the
+  verdict is judged once the diagram is right. The step is passed when every
+  part is right, and then earns the weighted mean of its parts' credit.
+
+### `task: count`: read the count, then judge
+
+```yaml
+- task: count
+  title: How likely?
+  instructions: Read the count, then judge the argument.
+  groups: { A: gale mornings | gale morning, B: mornings the ferry stays in port | morning the ferry stays in port }
+  individual: Friday         # required: the NEW case (it is not one of the dots, and is not drawn)
+  dots: { "A&B": 17, A: 3, B: 2, out: 4 }     # dots per region; `out` is outside every circle
+  premises: ["Most A are B", "x is an A"]
+  conclusion: "x is probably a B"
+  ask: [count, strength, weaken]    # any of these, in this order
+  strength: strong           # the key when `strength` is asked (the one authored answer)
+  weaken:                    # when `weaken` is asked: a single-choice quiz question
+    prompt: Which new fact would weaken this argument most?    # optional
+    options:
+      - { text: The ferry company has a new captain., why: ... }
+      - { text: Friday's gale is forecast to be much milder., correct: true }
+  hints: { count: ..., strength: ..., weaken: ... }   # optional; replace the automatic messages
+  explain: ...               # shown once every part is right
+```
+
+- The picture is the deck's count picture. The premises that are not about the
+  individual must be true of the dots (checked), every group needs a dot, at
+  most 100 dots. One premise places the individual in a group ("x is an A"), the
+  conclusion is a "probably" claim about another.
+- **count**: "Of the 20 dots in the gale mornings circle, how many are also in
+  the mornings the ferry stays in port circle?" (a number; for "probably not",
+  "how many are NOT in"). The key is computed (`likelihood`). A wrong count says
+  which circle to count in, that the diamond is not counted, and recognises the
+  usual slips (every dot in the circle, every dot in the picture, all of the
+  other circle). After 2 wrong checks it says which dots to count.
+- **strength**: strong or weak, the author's key. The automatic hint reads "17
+  of 20 is most of them: would it be surprising if Friday were one of the other
+  3?" (or, for weak, "Only 4 of the 20 dots in the circle Charles is in are
+  goalkeepers. ..."). Computing strength is not attempted, so keep the key
+  consistent with the dots.
+- **weaken**: graded like a single-choice quiz question (options shuffled once
+  from a fixed seed; `why` shown when picked wrongly).
+- Each asked part is worth 1 point, locks when right and counts its own wrong
+  checks.
+
+Scoring of both steps follows the quiz step (see [Grading](#grading)). Neither
+step has the "stronger hint / show me the map" escape. See `sample-venn.yaml`.
+To try one in the play-test tool: `show` names every part and line, `answer`
+takes `{"shade":["A"],"x":"B|A&B","verdict":"invalid"}` (venn: `x` is a part, or
+two parts joined by `|` for the line between them; leave it out when there is no
+individual) or `{"count":17,"strength":"strong","weaken":2}` (count).
+
 ## Parts: several passages in one lesson
 
 A lesson can hold several separate passages, each with its own map, for example
@@ -612,6 +727,8 @@ passed so far. What a passed step earns:
 | quiz step | mean of its questions' credit | mean of its questions' credit |
 | quiz question (each `classify` item and each `match` pair is one) | first wrong check free, then −0.1 each, never below 0.6 | 0.8 ^ wrong checks |
 | poll | not graded | not graded |
+| venn step (draw: diagram 2, verdict 1; read: verdict 1) / count step (each asked part 1) | weighted mean of its parts' credit | weighted mean of its parts' credit |
+| a part of a venn or count step | first wrong check free, then −0.1 each, never below 0.6 | 0.8 ^ wrong checks |
 | a step passed by **Show me the map** | 0.5 | (not offered) |
 
 Wrong checks are counted per step (per question in a quiz) until it is first

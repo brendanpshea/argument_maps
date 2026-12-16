@@ -6,7 +6,8 @@ import { compileLesson } from '../lesson/compile';
 import { lessonImageFiles } from '../lesson/lessonImages';
 import { autoLayout, mapFromAnswer } from '../model/layout';
 import { emptyQuizState } from '../grading/quiz';
-import { emptyMap, partOf, type ArgumentMap, type Lesson, type QuizState, type StepTask } from '../model/types';
+import { keyAnswer } from '../groups/vennStep';
+import { emptyMap, isActivityTask, partOf, type ActivityState, type ArgumentMap, type Lesson, type QuizState, type StepTask } from '../model/types';
 import { validProgress, type LessonProgress } from './progress';
 import { createScormStore, findApi, formatSessionTime, type ScormApi } from './scorm';
 import { DECAYING_TASKS, lessonScore, MISS_FACTOR, stepCredit } from './score';
@@ -29,13 +30,26 @@ function rightQuiz(questions: Lesson['steps'][number]['questions'], seed = 0): Q
   return state;
 }
 
+/** A venn or count step answered with its key, after a wrong check on each part. */
+function rightActivity(step: Lesson['steps'][number]): ActivityState | null {
+  if (step.venn) {
+    const k = keyAnswer(step.venn);
+    return { kind: 'venn', shaded: k.shaded, mark: k.mark, verdict: k.verdict, right: step.venn.mode === 'draw' ? [true, true] : [true], misses: step.venn.mode === 'draw' ? [1, 0] : [2] };
+  }
+  if (step.count) {
+    const d = step.count;
+    return { kind: 'count', picks: d.ask.map((a) => (a === 'count' ? d.count : a === 'strength' ? (d.strength === 'strong' ? 0 : 1) : d.weaken!.options.findIndex((o) => o.correct))), right: d.ask.map(() => true), misses: d.ask.map((_, i) => i) };
+  }
+  return null;
+}
+
 /** Progress as if the student had finished the lesson with every step's model answer. */
 function modelProgress(lesson: Lesson): LessonProgress {
   // A quiz step carries the map through unchanged.
   const maps: ArgumentMap[] = [];
   lesson.steps.forEach((step, i) => {
     // (A part starts from an empty map.)
-    if (step.task === 'quiz') return maps.push(i === partOf(lesson, i).start ? emptyMap() : structuredClone(maps[i - 1] ?? emptyMap()));
+    if (isActivityTask(step.task)) return maps.push(i === partOf(lesson, i).start ? emptyMap() : structuredClone(maps[i - 1] ?? emptyMap()));
     const model = mapFromAnswer(lesson, step.answers[0]);
     maps.push(step.task === 'evaluate' ? withKeyEvaluations(lesson, step, model) : model);
   });
@@ -45,6 +59,7 @@ function modelProgress(lesson: Lesson): LessonProgress {
     scores: lesson.steps.map(() => 1),
     misses: lesson.steps.map((_, i) => i % 3),
     quiz: lesson.steps.map((step, i) => (step.task === 'quiz' ? rightQuiz(step.questions, i) : null)),
+    ...(lesson.steps.some((s) => s.venn || s.count) ? { activity: lesson.steps.map((step) => rightActivity(step)) } : {}),
     completed: true,
   };
 }

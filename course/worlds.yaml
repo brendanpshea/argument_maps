@@ -67,6 +67,12 @@ worlds:
       - 'Peter Pan: Hook''s pirates cannot fly (only those given fairy dust can); the crocodile hunts Hook; the pirate ship is the Jolly Roger.'
       - 'Peter Pan ch. 8: the mermaids of the Mermaids'' Lagoon are unfriendly to the Darling children and splash them; the Never bird''s nest floats on the lagoon.'
       - 'Peter Pan ch. 17: grown-ups, Wendy among them once grown, have forgotten how to fly.'
+      # Added with the 4B restructure (December 2026), described from memory of the Gutenberg texts: check before quoting.
+      - 'Looking-Glass ch. 3: a Gnat (about the size of a chicken) talks with Alice; she walks into a wood where things have no names, cannot remember her own name inside it, and walks with a Fawn who has forgotten too, until they come out.'
+      - 'Wonderland ch. 7: the Hatter quarreled with Time last March, and since then it is always six o''clock, always tea-time. (His watch tells the day of the month, not the hour: do not write that his watch says six o''clock.)'
+      # No longer used in 4B after the restructure (free for the activity): the DRINK ME bottle and "poison", the Looking-Glass
+      # book printed backwards, the Good Witch's kiss and the Winged Monkeys, the Wizard's green courage drink, the Jolly Roger,
+      # the Never bird's nest (it remains in the parked studies Try-it, course/outlines/parked-u04-studies.md).
   - { unit: 5,  id: worlds-with-rules, status: agreed, quote: false,
       includes: ['Avatar: The Last Airbender', 'Percy Jackson', 'Encanto', 'Frozen'],
       why: 'If, only if, either-or: magic with clear rules (who can do what, and on what condition) gives clean necessary and sufficient conditions.' }

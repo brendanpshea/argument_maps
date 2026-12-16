@@ -6,7 +6,7 @@ import { lessonImageFiles } from '../lesson/lessonImages';
 import { parsePassage } from '../lesson/passage';
 import { mapFromAnswer } from '../model/layout';
 import { asAnswer, expandVariants } from '../lesson/variants';
-import { isBank, partOf, type ArgumentMap, type Claim, type Evaluation, type Lesson, type MapNode, type Span } from '../model/types';
+import { isActivityTask, isBank, partOf, type ArgumentMap, type Claim, type Evaluation, type Lesson, type MapNode, type Span } from '../model/types';
 import { gradeStep, withKeyEvaluations } from './grade';
 
 const lessonsDir = join(__dirname, '../../lessons');
@@ -51,7 +51,7 @@ describe('lesson files', () => {
       if (lesson.steps[k].task !== 'structure') continue;
       // A quiz step in between passes the map through unchanged, so compare with the last step that has a map.
       let i = k - 1;
-      while (i >= 0 && lesson.steps[i].task === 'quiz') i--;
+      while (i >= 0 && isActivityTask(lesson.steps[i].task)) i--;
       // Each part has its own map: nothing carries across a part boundary.
       if (i < partOf(lesson, k).start) continue;
       const isNew = (id: string) => {
@@ -83,7 +83,7 @@ describe('feedback never reveals the answer', () => {
   it.each(lessonFiles)('%s', (file) => {
     const lesson = load(file);
     lesson.steps.forEach((step, i) => {
-      if (step.task === 'quiz') return; // no map to take a claim from
+      if (isActivityTask(step.task)) return; // no map to take a claim from
       const model = mapFromAnswer(lesson, step.answers[0]);
       for (const removed of model.nodes) {
         const claim = lesson.claims[removed.id.slice(2)];

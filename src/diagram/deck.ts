@@ -11,6 +11,7 @@ import { esc, inline } from './text';
 import { parseGroups } from '../groups/block';
 import { renderGroupsFigure } from '../groups/draw';
 import { parseVenn, renderVennFigure } from '../groups/venn';
+import { parseWorld, renderWorldFigure } from '../groups/world';
 
 /** One ```argmap or ```flow block in a deck, numbered from 1 in the order they appear (one sequence for both). */
 export interface DeckDiagram {
@@ -153,6 +154,8 @@ const GROUPS_FENCE = /^```groups(?![\w-])[ \t]*([^\n]*)\n([\s\S]*?)^```[ \t]*$/g
 
 const VENN_FENCE = /^```venn(?![\w-])[ \t]*([^\n]*)\n([\s\S]*?)^```[ \t]*$/gm;
 
+const WORLD_FENCE = /^```world(?![\w-])[ \t]*([^\n]*)\n([\s\S]*?)^```[ \t]*$/gm;
+
 const PASSAGE_FENCE = /^```passage(?![\w-])[ \t]*([^\n]*)\n([\s\S]*?)^```[ \t]*$/gm;
 
 /** Options after `argmap`, e.g. `lesson=zoos step=2 kind=explanation`. */
@@ -280,8 +283,24 @@ export function buildDeck(
     }
     return `\n${renderVennFigure(block, `v${index}`)}\n`;
   });
+  // ```world tables (src/groups/world): a truth table whose rows are possible worlds.
+  let worldCount = 0;
+  const withWorld = withVenn.replace(WORLD_FENCE, (_, info: string, body: string, offset: number) => {
+    const index = ++worldCount;
+    const problems: string[] = [];
+    if (info.trim()) problems.push(`unknown option "${info.trim()}" (a world block has no options on its first line)`);
+    const { block, errors: found } = parseWorld(body);
+    problems.push(...found);
+    if (!block || problems.length) {
+      const slide = slideAt(withVenn, offset);
+      for (const message of problems) errors.push({ slide, message: `world table ${index}: ${message}` });
+      const list = problems.map((e) => `<li>${esc(e)}</li>`).join('');
+      return `\n<div class="argmap-error"><strong>World table ${index} has errors:</strong><ul>${list}</ul></div>\n`;
+    }
+    return `\n${renderWorldFigure(block)}\n`;
+  });
   const diagrams: DeckDiagram[] = [];
-  const withDiagrams = withVenn.replace(FENCE, (_, type: 'argmap' | 'flow', info: string, body: string) => {
+  const withDiagrams = withWorld.replace(FENCE, (_, type: 'argmap' | 'flow', info: string, body: string) => {
     const index = diagrams.length + 1;
     const options = parseOptions(info);
     let result: { diagram?: Diagram; chart?: FlowChart; errors: string[] };

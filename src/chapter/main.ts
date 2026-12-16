@@ -1,6 +1,7 @@
 import { marked } from 'marked';
 import './chapter.css';
 import { buildDeck, type DeckSlide } from '../diagram/deck';
+import { outcomeLabel, outcomesOf } from '../diagram/outcomeLabel';
 import { parseBibtex, type Reference } from '../diagram/refs';
 import { findLesson } from '../lesson/registry';
 import { course, deckLinks } from '../course/course';
@@ -165,7 +166,11 @@ function show() {
             : practice
               ? `<details class="ch-answers"><summary>Show the answers and discussion</summary><div class="ch-reading">${part.reading}</div></details>`
               : `<div class="ch-reading">${part.reading}</div>`;
+          // A quiet line saying what the slide is for, except where the section's own title already says it.
+          const ns = outcomesOf(part.info.tags);
+          const label = ns.length === 1 && group.title.startsWith(`${ns[0]}. `) ? null : outcomeLabel(part.info.tags, deck.outcomes);
           return `<section class="ch-part" aria-labelledby="${id}">
+            ${label ? `<p class="ch-outcome">${esc(label)}</p>` : ''}
             <h3 id="${id}">${part.heading}</h3>
             ${part.shown.trim() ? `<div class="ch-shown">${part.shown}</div>` : ''}
             ${reading}

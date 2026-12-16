@@ -27,6 +27,10 @@
  *                 type: support | objection | explains; several `from` = premises that work together;
  *                 `claims` is only for claims on the map that have no link; the answer is the WHOLE map.
  *   conclusion    {"conclusion":"3"}
+ *   venn step     {"shade":["A"],"x":"A&B|B","verdict":"invalid"}   "shade": the regions to shade (empty); "x": where the individual's
+ *                 mark goes: a region name, or two region names joined by | for the line between them (leave out when there
+ *                 is no individual); "verdict": valid | invalid. In read mode only "verdict" counts.
+ *   count step    {"count":17,"strength":"strong","weaken":2}      the parts asked; "weaken" is an option number (or its exact text)
  *   quiz          {"1":2,"2":[1,3],"3":"Straw man"}   keyed by question number; an option number
  *                 (or its exact text), a list of them for "choose all that apply".
  *   Not playable in text (none is used in units 1 to 3): highlight claim mode, reword and evaluate steps.
@@ -39,12 +43,17 @@ import { tapSegments } from '../src/lesson/tapSegments';
 import { gradeStep } from '../src/grading/grade';
 import { checkQuiz, canCheckQuiz, GENERIC_WRONG, gradeQuestion, normalizeQuiz, quizFraction, quizPassed } from '../src/grading/quiz';
 import { coachProgress } from '../src/grading/coach';
+import { canCheckCount, canCheckVenn, checkCount, checkVenn, countFraction, countPassed, normalizeCount, normalizeVenn, vennFraction, vennPassed } from '../src/grading/activity';
+import { countQuestion, dotsWord, STRENGTH_QUESTION } from '../src/groups/countStep';
+import { parseRegion, regionsFor } from '../src/groups/model';
+import { keyAnswer, parsePlace, regionLabel, sentence } from '../src/groups/vennStep';
+import { describeStudentVenn, vennLayout } from '../src/groups/vennTargets';
 import { strongHint } from '../src/grading/escape';
 import { ESCAPE, ESCAPE_TASKS } from '../src/storage/score';
 import { stableShuffle } from '../src/model/shuffle';
 import { vocab } from '../src/model/vocab';
 import * as ops from '../src/model/ops';
-import { emptyMap, isBank, partIndexOf, partOf, type ArgumentMap, type ClaimSource, type Lesson, type QuizState, type RelationType, type Step } from '../src/model/types';
+import { emptyMap, isBank, partIndexOf, partOf, type ArgumentMap, type ActivityState, type ClaimSource, type Lesson, type QuizState, type RelationType, type Step } from '../src/model/types';
 
 const ROOT = resolve(import.meta.dirname, '..');
 const SCRATCH = process.env.PLAYTEST_DIR ?? '/tmp/claude-0/s/367444088462/scratchpad/playtest';
@@ -243,6 +252,7 @@ interface Attempt {
   earned?: number;
   possible?: number;
   state?: QuizState;
+  activity?: ActivityState;
   ts: string;
 }
 
@@ -263,6 +273,10 @@ const taskName = (lesson: Lesson, i: number) => {
   switch (step.task) {
     case 'quiz':
       return 'quiz';
+    case 'venn':
+      return step.venn?.mode === 'read' ? 'read a Venn diagram' : 'draw a Venn diagram';
+    case 'count':
+      return 'read a count picture';
     case 'conclusion':
       return `pick the ${vocab(part.kind).conclusion}${guided}`;
     case 'structure':
@@ -333,6 +347,68 @@ function renderQuiz(step: Step): { text: string; example: Record<string, unknown
   return { text: out.join('\n').trimEnd(), example };
 }
 
+const place = (id: string) => id;
+
+function groupLines(names: { plural: Record<string, string | undefined>; x?: string }, groups: string[]) {
+  return `Groups: ${groups.map((g) => `${g} = ${names.plural[g]}`).join('; ')}.${names.x ? ` The individual: ${names.x}.` : ''}`;
+}
+
+function renderVenn(step: Step): string[] {
+  const d = step.venn!;
+  const out: string[] = ['', 'THE ARGUMENT'];
+  d.premises.forEach((p, k) => out.push(`  Premise ${k + 1}: ${sentence(p, d.names)}`));
+  out.push(`  Conclusion: ${sentence(d.conclusion, d.names)}`, '', groupLines(d.names, d.groups));
+  const vl = vennLayout(d.groups, d.names);
+  out.push('');
+  if (d.mode === 'read') {
+    out.push('THE DIAGRAM (already drawn from the premises; you cannot change it)');
+    const k = keyAnswer(d);
+    out.push(describeStudentVenn(vl, d.names, k.shaded, k.mark));
+    out.push('', 'ANSWER FORMAT', 'Is the conclusion already in the picture? Answer with the verdict only:', '  {"verdict":"valid"}   or   {"verdict":"invalid"}');
+    return out;
+  }
+  out.push('THE PICTURE', 'Draw one circle per group. Shading a part means it is EMPTY. The individual has one mark (a diamond), which goes inside one part, or on the line between two parts when the premises do not say which side of it the individual is on. Then look: is the conclusion already in your picture?');
+  out.push('', 'PARTS OF THE PICTURE you can shade (use these names in "shade")');
+  for (const r of regionsFor(d.groups)) out.push(`  ${r.padEnd(6)} ${regionLabel(r, d.groups, d.names)}`);
+  if (d.names.x) {
+    out.push('', `PLACES for the mark of ${d.names.x} (use one in "x": a part, or two parts joined by | for the line between them)`);
+    for (const t of vl.targets) out.push(`  ${place(t.id).padEnd(12)} ${t.kind === 'region' ? 'the part:' : 'the line:'} ${t.label}`);
+  }
+  out.push('', 'ANSWER FORMAT', 'The whole picture as it stands, and your verdict:');
+  out.push(`  {"shade":["<part>"],${d.names.x ? '"x":"<place>",' : ''}"verdict":"valid"|"invalid"}`);
+  out.push(`  (example of the shape only: ${JSON.stringify({ shade: [regionsFor(d.groups)[1]], ...(d.names.x ? { x: regionsFor(d.groups)[0] } : {}), verdict: 'invalid' })})`);
+  out.push('Once your picture is right it is locked, and you need only give the verdict again.');
+  return out;
+}
+
+function renderCount(step: Step): string[] {
+  const d = step.count!;
+  const out: string[] = ['', 'THE ARGUMENT'];
+  d.premises.forEach((p, k) => out.push(`  Premise ${k + 1}: ${sentence(p, d.names)}`));
+  out.push(`  Conclusion: ${sentence(d.conclusion, d.names)}`, '', groupLines(d.names, d.groups));
+  out.push('', 'THE COUNT PICTURE (one dot per case; the circles overlap)');
+  for (const r of regionsFor(d.groups)) out.push(`  ${regionLabel(r, d.groups, d.names).replace(/^./, (c) => c.toUpperCase())} (${r}): ${dotsWord(d.dots[r] ?? 0)}`);
+  out.push(`  ${d.names.x} is the new case: not one of the dots, and not drawn in the picture.`);
+  out.push('', 'QUESTIONS');
+  const example: Record<string, unknown> = {};
+  d.ask.forEach((a, k) => {
+    if (a === 'count') {
+      out.push(`  count: ${countQuestion(d)}`);
+      example.count = 3;
+    } else if (a === 'strength') {
+      out.push(`  strength: ${STRENGTH_QUESTION} (strong / weak)`);
+      example.strength = 'weak';
+    } else {
+      out.push(`  weaken: ${d.weaken!.prompt}`);
+      d.weaken!.options.forEach((o, j) => out.push(`     ${j + 1}) ${o.text}`));
+      example.weaken = 1;
+    }
+    void k;
+  });
+  out.push('', 'ANSWER FORMAT', 'Answer every part asked. A part you have already got right is locked.', `  (example of the shape only: ${JSON.stringify(example)})`);
+  return out;
+}
+
 function cmdShow(id: string, n: number, draft?: string): string {
   const lesson = loadLesson(id);
   const i = n - 1;
@@ -348,6 +424,10 @@ function cmdShow(id: string, n: number, draft?: string): string {
   if (why) return [...out, '', `NOT PLAYABLE IN TEXT: ${why}.`].join('\n');
   if (step.image?.alt) out.push(`[Picture: ${step.image.alt}]`);
   out.push('', 'INSTRUCTIONS', step.instructions);
+  if (step.task === 'venn' || step.task === 'count') {
+    out.push(...(step.task === 'venn' ? renderVenn(step) : renderCount(step)));
+    return out.join('\n');
+  }
   const passage = step.task === 'quiz' && !lesson.steps.slice(part.start, i + 1).some((s) => s.passage) ? '' : renderPassage(lesson, i);
   if (passage) {
     out.push('', 'PASSAGE');
@@ -413,6 +493,7 @@ interface Outcome {
   earned?: number;
   possible?: number;
   state?: QuizState;
+  activity?: ActivityState;
   /** True when the answer could not be checked (nothing is logged, as the app would not check either). */
   invalid?: boolean;
 }
@@ -486,6 +567,91 @@ function answerQuiz(lesson: Lesson, i: number, raw: unknown, prior: QuizState | 
   return { text: [head, ...lines].join('\n'), correct: passed, score: quizFraction(state), state };
 }
 
+function answerVenn(lesson: Lesson, i: number, raw: unknown, prior: ActivityState | undefined): Outcome {
+  const d = lesson.steps[i].venn!;
+  const fail = (text: string): Outcome => ({ text, correct: false, score: 0, invalid: true });
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return fail('The answer must be a JSON object, e.g. {"shade":["A"],"x":"A&B|B","verdict":"invalid"}');
+  const a = raw as Json;
+  const state = normalizeVenn(d, prior);
+  const all = regionsFor(d.groups);
+  if (d.mode === 'draw' && !state.right[0]) {
+    if (a.shade !== undefined) {
+      if (!Array.isArray(a.shade)) return fail('"shade" is a list of part names, e.g. ["A","A&B"] (use [] for nothing shaded).');
+      const shaded: string[] = [];
+      for (const v of a.shade) {
+        const r = parseRegion(String(v), d.groups);
+        if (!r || !all.includes(r)) return fail(`There is no part "${String(v)}". The parts: ${all.join(', ')}.`);
+        if (!shaded.includes(r)) shaded.push(r);
+      }
+      state.shaded = shaded;
+    }
+    if (a.x !== undefined) {
+      if (!d.names.x) return fail('This picture has no individual, so leave out "x".');
+      const regions = a.x === null || a.x === '' ? null : parsePlace(String(a.x), d.groups);
+      if (a.x !== null && a.x !== '' && !regions) return fail(`"${String(a.x)}" is not a place for the mark. Use a part (${all.join(', ')}) or two neighbouring parts joined by |, as listed by show.`);
+      state.mark = regions ? (regions.length === 1 ? regions[0] : regions.join('|')) : null;
+    }
+  }
+  if (a.verdict !== undefined) {
+    const v = String(a.verdict).trim().toLowerCase();
+    if (v !== 'valid' && v !== 'invalid') return fail('"verdict" is "valid" or "invalid".');
+    if (!state.right[state.right.length - 1]) state.verdict = v;
+  }
+  if (!canCheckVenn(state)) return fail('Give your verdict too: {"verdict":"valid"} or {"verdict":"invalid"}.');
+  const out = checkVenn(d, state);
+  const lines: string[] = [];
+  const passed = vennPassed(out.state);
+  if (d.mode === 'draw') lines.push(`Picture: ${out.state.right[0] ? '✓ right (locked)' : '✗ not right yet'}`);
+  if (out.diagram && !out.diagram.right) {
+    lines.push(`✗ Not quite. ${out.diagram.message}`);
+    if (out.diagram.hint) lines.push(`${out.diagram.hint} (The app shows this on the picture: ${out.diagram.focus ? JSON.stringify(out.diagram.focus) : ''}.)`);
+  } else {
+    lines.push(`Verdict: ${out.state.right[out.state.right.length - 1] ? '✓ right' : '✗ not right'}`);
+    if (out.verdict && !out.verdict.right) lines.push(`✗ Not quite. ${out.verdict.message}`);
+  }
+  if (passed && lesson.steps[i].explain) lines.push(lesson.steps[i].explain!);
+  const head = `Result: ${out.state.right.filter(Boolean).length} of ${out.state.right.length} parts right${passed ? '. Step complete.' : '. Fix what is marked ✗ and check again.'}`;
+  return { text: [head, ...lines].join('\n'), correct: passed, score: vennFraction(d, out.state), activity: out.state };
+}
+
+function answerCount(lesson: Lesson, i: number, raw: unknown, prior: ActivityState | undefined): Outcome {
+  const d = lesson.steps[i].count!;
+  const fail = (text: string): Outcome => ({ text, correct: false, score: 0, invalid: true });
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return fail('The answer must be a JSON object, e.g. {"count":17,"strength":"strong","weaken":2}');
+  const a = raw as Json;
+  const state = normalizeCount(d, prior);
+  for (const k of Object.keys(a)) if (!d.ask.includes(k as never)) return fail(`"${k}" is not asked in this step. Parts: ${d.ask.join(', ')}.`);
+  for (const [k, part] of d.ask.entries()) {
+    const v = a[part];
+    if (v === undefined || state.right[k]) continue;
+    if (part === 'count') {
+      const n = typeof v === 'number' ? v : /^\s*-?\d+\s*$/.test(String(v)) ? Number(v) : NaN;
+      if (!Number.isInteger(n) || n < 0) return fail('"count" is a whole number of dots.');
+      state.picks[k] = n;
+    } else if (part === 'strength') {
+      const t = String(v).trim().toLowerCase();
+      if (t !== 'strong' && t !== 'weak') return fail('"strength" is "strong" or "weak".');
+      state.picks[k] = t === 'strong' ? 0 : 1;
+    } else {
+      const o = optionIndex(d.weaken!.options, v);
+      if (o === undefined) return fail(`"weaken": no option "${String(v)}". Options are 1 to ${d.weaken!.options.length}.`);
+      state.picks[k] = o;
+    }
+  }
+  if (!canCheckCount(state)) return fail(`Answer every part asked. Not answered yet: ${d.ask.filter((_, k) => !state.right[k] && state.picks[k] === null).join(', ')}`);
+  const { state: next, feedback } = checkCount(d, state);
+  const lines: string[] = [];
+  d.ask.forEach((part, k) => {
+    const f = feedback[k];
+    if (!f) return;
+    lines.push(f.right ? `${part} ✓ Correct.` : `${part} ✗ Not quite. ${f.messages.join(' ')}`);
+  });
+  const passed = countPassed(next);
+  if (passed && lesson.steps[i].explain) lines.push(lesson.steps[i].explain!);
+  const head = `Result: ${next.right.filter(Boolean).length} of ${next.right.length} parts right${passed ? '. All correct: step complete.' : '. Parts marked ✗ need another look; the ones you got right are locked.'}`;
+  return { text: [head, ...lines].join('\n'), correct: passed, score: countFraction(next), activity: next };
+}
+
 function answerMap(lesson: Lesson, i: number, raw: unknown, misses: number): Outcome {
   const step = lesson.steps[i];
   const part = partOf(lesson, i);
@@ -543,13 +709,18 @@ function gradeAnswer(lesson: Lesson, n: number, json: string, session: string, l
   const mine = prior.filter((a) => a.lesson === lesson.id && a.step === n && a.session === session);
   const solved = mine.some((a) => a.correct);
   const step = lesson.steps[i];
+  const priorActivity = [...mine].reverse().find((a) => a.activity)?.activity;
   const out =
     step.task === 'quiz'
       ? answerQuiz(lesson, i, raw, [...mine].reverse().find((a) => a.state)?.state)
-      : answerMap(lesson, i, raw, solved ? 0 : mine.filter((a) => !a.correct).length + 1);
+      : step.task === 'venn'
+        ? answerVenn(lesson, i, raw, priorActivity)
+        : step.task === 'count'
+          ? answerCount(lesson, i, raw, priorActivity)
+          : answerMap(lesson, i, raw, solved ? 0 : mine.filter((a) => !a.correct).length + 1);
   if (log && !out.invalid) {
     mkdirSync(SCRATCH, { recursive: true });
-    const line: Attempt = { lesson: lesson.id, step: n, attempt: mine.length + 1, session, answer: raw, score: out.score, correct: out.correct, earned: out.earned, possible: out.possible, state: out.state, ts: new Date().toISOString() };
+    const line: Attempt = { lesson: lesson.id, step: n, attempt: mine.length + 1, session, answer: raw, score: out.score, correct: out.correct, earned: out.earned, possible: out.possible, state: out.state, activity: out.activity, ts: new Date().toISOString() };
     appendFileSync(logPath(session), JSON.stringify(line) + '\n');
   }
   return out;
@@ -626,6 +797,16 @@ function cmdReport(id: string, sessionsArg?: string): string {
 /** The model answer of step `i` (answer `k`: 0 is the main one, later ones are `alternatives`) in the playtest format. */
 function modelAnswer(lesson: Lesson, i: number, k: number): string {
   const step = lesson.steps[i];
+  if (step.task === 'venn') {
+    const k = keyAnswer(step.venn!);
+    return JSON.stringify({ shade: k.shaded, ...(k.mark ? { x: k.mark } : {}), verdict: k.verdict });
+  }
+  if (step.task === 'count') {
+    const d = step.count!;
+    const out: Record<string, unknown> = {};
+    for (const part of d.ask) out[part] = part === 'count' ? d.count : part === 'strength' ? d.strength : d.weaken!.options.findIndex((o) => o.correct) + 1;
+    return JSON.stringify(out);
+  }
   if (step.task === 'quiz') {
     const out: Record<string, unknown> = {};
     step.questions.forEach((q, j) => {
@@ -661,7 +842,7 @@ function cmdSelftest(id: string): { text: string; failures: number } {
       lines.push(`  step ${i + 1}: skipped (${unplayable(lesson, i)})`);
       return;
     }
-    const variants = step.task === 'quiz' ? 1 : step.answers.length;
+    const variants = step.task === 'quiz' || step.task === 'venn' || step.task === 'count' ? 1 : step.answers.length;
     for (let k = 0; k < variants; k++) {
       const json = modelAnswer(lesson, i, k);
       const out = gradeAnswer(lesson, i + 1, json, 'selftest', false);

@@ -55,8 +55,8 @@ units:
     lectures:
       - title: "Deductive and inductive"
         deck: 04a-deductive-and-inductive
-      - title: "Validity by counterexample"
-        deck: 04b-validity-by-counterexample
+      - title: "Counterexamples"
+        deck: 04b-counterexamples
 
   - number: 5
     title: If, only if, either-or
@@ -116,5 +116,5 @@ units:
 
 # Demonstrations of the mapping tool, not part of the course sequence.
 samples:
-  lessons: [sample-coached, butler, zoos, survey, drug-testing, social-media-ban, autumn-leaves]
+  lessons: [sample-coached, butler, zoos, survey, drug-testing, social-media-ban, autumn-leaves, sample-venn]
   decks: [arguments-and-explanations]

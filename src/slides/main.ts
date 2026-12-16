@@ -5,6 +5,7 @@ import 'reveal.js/reveal.css';
 import 'reveal.js/theme/white.css';
 import './slides.css';
 import { buildDeck } from '../diagram/deck';
+import { outcomeLabel } from '../diagram/outcomeLabel';
 import { course } from '../course/course';
 import { parseBibtex, type Reference } from '../diagram/refs';
 import { findLesson } from '../lesson/registry';
@@ -117,6 +118,8 @@ if (!deck) {
 } else {
   document.title = deck.title;
   const SLIDE_HEIGHT = 800 * (1 - 0.06);
+  /** What each slide is for ("Outcome 2 of 4 · …"), by slide; null for a framing slide. Slides are in the order of deck.slideInfo. */
+  const deckLabels = deck.slideInfo.map((info) => outcomeLabel(info.tags, deck.outcomes));
   const GROUPS_MAX_HEIGHT = 420;
   /**
    * Lets a slide's diagram grow into (or shrink to) the slide's free height. A slide whose
@@ -293,7 +296,7 @@ if (!deck) {
       page.className = 'handout-page';
       page.innerHTML = `<div class="slide-box"><div class="reveal"><div class="slides"></div></div></div>
         <div class="reading-text"></div>
-        <footer>${escapeHtml(deck.title)} · Slide ${i + 1}</footer>`;
+        <footer>${escapeHtml(deck.title)} · Slide ${i + 1}${deckLabels[i] ? ` · ${escapeHtml(deckLabels[i]!)}` : ''}</footer>`;
       page.querySelector('.slides')!.append(slide);
       if (reading) page.querySelector('.reading-text')!.append(...reading.childNodes);
       else page.querySelector('.reading-text')!.remove();
@@ -311,6 +314,26 @@ if (!deck) {
     });
   };
 
+  /**
+   * A quiet line at the bottom of the slide, beside the slide number, that says which outcome the slide is for.
+   * It is one element outside the slides (so it changes no slide's layout) that follows the current slide.
+   */
+  const outcomeLocator = () => {
+    const stage = document.querySelector('.reveal');
+    const sections = [...document.querySelectorAll('.reveal .slides > section')];
+    if (!stage || !deckLabels.some(Boolean) || sections.length !== deck.slideInfo.length) return;
+    const line = document.createElement('p');
+    line.className = 'outcome-locator';
+    stage.append(line);
+    const update = () => {
+      const label = deckLabels[sections.indexOf(Reveal.getCurrentSlide() as Element)] ?? null;
+      line.textContent = label ?? '';
+      line.hidden = !label;
+    };
+    Reveal.on('slidechanged', update);
+    update();
+  };
+
   void Reveal.initialize(handout
     ? { embedded: true, hash: false, controls: false, progress: false, keyboard: false, touch: false, transition: 'none', width: 1280, height: 800, margin: 0.06, plugins: [Markdown] }
     : { hash: true, slideNumber: 'c/t', plugins: [Markdown, Notes], width: 1280, height: 800, margin: 0.06,
@@ -325,6 +348,7 @@ if (!deck) {
   }).then(() => {
     dressTitleSlide();
     if (handout) return showHandout();
+    outcomeLocator();
     phoneNote();
     readingsToNotes();
     // reveal.js puts its arrows in an <aside>, a landmark nested inside the page; they're just controls.

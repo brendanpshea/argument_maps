@@ -95,7 +95,8 @@ describe('generous grading', () => {
     // Revealing every mapping step as well: the lowest a finishing student can go.
     expect(scoreFloor(load('u01-arguments-and-explanations.yaml'), 1000, true)).toBe(53);
     expect(scoreFloor(load('u02-structure.yaml'), 1000, true)).toBe(55);
-    for (const f of lessonFiles) expect(scoreFloor(load(f)), f).toBeGreaterThanOrEqual(80);
+    // (The venn and count sample has only steps that, like quiz steps, floor at 60%.)
+    for (const f of lessonFiles.filter((f) => f !== 'sample-venn.yaml')) expect(scoreFloor(load(f)), f).toBeGreaterThanOrEqual(80);
   });
 });
 
@@ -123,8 +124,8 @@ describe('showing the map', () => {
   it('progress saved before (no revealed entry; suspend_data version 2) still loads, with nothing revealed', () => {
     const lesson = load('sample-coached.yaml');
     const p: LessonProgress = { ...freshProgress(), stepIndex: 1, maps: [emptyMap(), emptyMap()], scores: [1, null], misses: [0, 2], quiz: [null, null] };
-    const v3 = JSON.parse(encodeProgress(lesson, p));
-    const v2 = JSON.stringify([2, ...v3.slice(1, 8), ...v3.slice(9)]);
+    const v4 = JSON.parse(encodeProgress(lesson, p));
+    const v2 = JSON.stringify([2, ...v4.slice(1, 8), ...v4.slice(10)]);
     const back = decodeProgress(lesson, v2)!;
     expect(back).not.toBeNull();
     expect(back.revealed).toBeUndefined();

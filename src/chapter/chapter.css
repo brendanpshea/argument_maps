@@ -164,3 +164,23 @@ cite.ref { font-style: normal; }
   .ch-shown, .chapter figure, .chapter table, .chapter .passage, .chapter .standard-form, .chapter p.question { break-inside: avoid; }
   .chapter a { color: inherit; text-decoration: none; }
 }
+
+/* World tables (```world): a truth table, one row per kind of possible world. */
+.chapter figure.world { margin: 0.8rem 0; overflow-x: auto; }
+.chapter .world-table { border-collapse: collapse; margin: 0 auto; font-size: 0.9rem; }
+.chapter .world-table caption { caption-side: bottom; font-size: 0.85rem; color: var(--ch-muted); padding-top: 0.4rem; }
+.chapter .world-table th, .chapter .world-table td { text-align: center; padding: 0.2rem 0.5rem; border: 1px solid #b9bcc2; line-height: 1.3; }
+.chapter .world-table th { background: #f1efe8; max-width: 11rem; }
+.chapter .world-table .world-eg { text-align: left; font-style: italic; }
+.chapter .world-table .world-false { font-weight: 700; }
+.chapter .world-table .world-so { border-left: 3px solid #3d434b; }
+.chapter .world-table .world-flag { font-weight: 700; white-space: nowrap; border: none; text-align: left; }
+.chapter .world-table tr[data-row='counter'] td:not(.world-flag) { background: #fff1c2; }
+.chapter .world-table tr[data-row='counter'] { outline: 3px solid #3d434b; outline-offset: -2px; }
+.chapter .world-table tr[data-row='out'] td:not(.world-flag) { color: #5a6068; background: #f4f4f2; }
+.chapter .world-table tr[data-row='out'] .world-flag { font-weight: 400; font-size: 0.85em; }
+.chapter .world-verdict { display: block; width: fit-content; margin: 0.6rem auto 0; font-weight: 700; padding: 0 0.8em; border: 2px solid #3d434b; border-radius: 1em; }
+.chapter .world-invalid { border-style: dashed; }
+
+/* The outcome locator: which outcome a slide is for, a small line above its heading (not where the section title says it). */
+.chapter .ch-outcome { margin: 2.25rem 0 -2rem; font: 600 0.78rem var(--ch-sans); letter-spacing: 0.04em; color: var(--ch-muted); }

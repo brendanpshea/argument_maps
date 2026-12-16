@@ -466,3 +466,33 @@ h3.new-tag { margin: 0; }
 .steps-track span.is-current { background: var(--accent); }
 .steps-panel { position: absolute; z-index: 30; top: 100%; left: 0; right: 0; margin-top: 0.4rem; max-height: 70vh; overflow: auto; background: #fff; border: 1px solid var(--border); border-radius: 10px; box-shadow: 0 10px 30px rgb(0 0 0 / 0.18); padding: 0.8rem; }
 .steps-panel .steps { gap: 0.7rem 0.6rem; }
+
+/* Venn and count steps */
+.venn-step, .count-step { display: flex; flex-direction: column; gap: 0.75rem; min-width: 0; }
+.venn-argument { padding: 0.7rem 1rem; background: var(--panel); border: 1px solid var(--border); border-radius: 8px; }
+.venn-premises { margin: 0 0 0.4rem; padding: 0; list-style: none; }
+.venn-premises li, .venn-conclusion { margin: 0.15rem 0; }
+.venn-label { font-weight: 700; color: var(--muted); }
+.venn-tools { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.venn-tools button, .venn-verdict-buttons button, .venn-list button { min-height: 44px; }
+.venn-tools button[aria-pressed='true'], .venn-verdict-buttons button[aria-pressed='true'], .venn-list button[aria-pressed='true'] { background: #dfeaf7; border: 2px solid var(--accent); font-weight: 700; }
+.venn-tip { margin: 0; }
+.venn-board { position: relative; width: 100%; max-width: 38rem; margin: 0 auto; background: #fff; border-radius: 12px; line-height: 0; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.venn-board[data-locked='no'] { cursor: pointer; }
+.venn-svg svg, .count-svg svg { display: block; width: 100%; height: auto; }
+.venn-handle { position: absolute; width: 44px; height: 44px; transform: translate(-50%, -50%); padding: 0; border: none; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer; }
+.venn-handle span { display: block; width: 22px; height: 22px; border-radius: 50%; background: #fff; border: 3px solid #1f2328; box-shadow: 0 0 0 2px #fff; }
+.venn-handle.is-on { display: none; }
+.venn-hint { margin: 0; font-weight: 600; }
+.venn-list { border: 1px solid var(--border); border-radius: 8px; padding: 0.4rem 0.8rem; background: var(--panel); }
+.venn-list summary { cursor: pointer; font-weight: 600; min-height: 32px; }
+.venn-list-group { display: flex; flex-direction: column; gap: 0.3rem; margin: 0.5rem 0; }
+.venn-list-group h3 { margin: 0.3rem 0 0; font-size: 0.95rem; }
+.venn-list-group button { text-align: left; }
+.venn-verdict-buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.4rem; }
+.venn-ask { margin: 0.2rem 0 0; }
+.venn-explain { margin: 0; padding: 0.6rem 1rem; background: var(--panel); border-left: 4px solid var(--support); border-radius: 6px; }
+.count-picture { margin: 0 auto; width: 100%; max-width: 34rem; }
+.count-legend { margin: 0.3rem 0 0; }
+.count-diamond { font-size: 1.1rem; }
+.count-input { font: inherit; font-size: 1.1rem; min-height: 44px; width: 7rem; padding: 0.2rem 0.5rem; margin-top: 0.4rem; }

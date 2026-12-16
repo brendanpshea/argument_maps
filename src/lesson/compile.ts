@@ -3,7 +3,10 @@ import { z } from 'zod';
 import { lessonFileSchema, type coachStepSchema, type imageSchema, quizClassifySchema, quizMatchSchema, quizQuestionSchema, type AnswerFile, type RelationTypeFile } from './schema';
 import { stableShuffle } from '../model/shuffle';
 import { parsePassage } from './passage';
-import { isBank, QUALITIES, type Answer, type Claim, type CoachCondition, type CoachStep, type Lesson, type LessonImage, type Part, type Question, type RelationType, type Step } from '../model/types';
+import { buildCountStep } from '../groups/countStep';
+import { buildVennStep } from '../groups/vennStep';
+import { vennLayout } from '../groups/vennTargets';
+import { isBank, QUALITIES, type Answer, type Claim, type CoachCondition, type CoachStep, type CountAsk, type CountStepData, type Lesson, type LessonImage, type Part, type Question, type RelationType, type Step, type VennStepData } from '../model/types';
 
 type ImageFile = z.infer<typeof imageSchema>;
 type CoachFile = z.infer<typeof coachStepSchema>;
@@ -162,8 +165,47 @@ export function compileLesson(yamlSource: string, fileName = 'lesson', options: 
       fail(`step ${segment + 1} is a ${stepFile.task} step, which takes its answer from a structure step; remove answer/alternatives/mistakes`);
     }
     if (stepFile.conclusionHints && stepFile.task !== 'conclusion') fail(`step ${segment + 1}: conclusionHints only apply to conclusion steps`);
+    const vennStep = stepFile.task === 'venn';
+    const countStep = stepFile.task === 'count';
+    if (vennStep || countStep) {
+      const label = `step ${segment + 1} (${stepFile.task})`;
+      const unsupported = (['answer', 'alternatives', 'mistakes', 'evaluations', 'conclusionHints', 'questions', 'coach', 'strongHint'] as const).filter((k) => stepFile[k] !== undefined);
+      if (unsupported.length) fail(`${label} has no map and no quiz questions; remove ${unsupported.join('/')}`);
+      if (stepFile.passage.trim()) fail(`${label} has no passage; put the argument in \`premises\` and \`conclusion\``);
+      for (const k of (vennStep ? ['dots', 'strength', 'weaken', 'ask'] : ['mode']) as ('dots' | 'strength' | 'weaken' | 'ask' | 'mode')[]) {
+        if (stepFile[k] !== undefined) fail(`${label}: \`${k}\` only applies to ${vennStep ? 'count' : 'venn'} steps`);
+      }
+      if (!stepFile.groups) fail(`${label} needs \`groups\` (for example { A: wizards | wizard, B: people who own a hat | person who owns a hat })`);
+      if (!stepFile.premises?.length || stepFile.conclusion === undefined) fail(`${label} needs \`premises\` and a \`conclusion\``);
+    } else if (stepFile.mode !== undefined || stepFile.groups !== undefined || stepFile.individual !== undefined || stepFile.premises !== undefined || stepFile.conclusion !== undefined || stepFile.dots !== undefined || stepFile.strength !== undefined || stepFile.weaken !== undefined || stepFile.hints !== undefined || stepFile.explain !== undefined) {
+      fail(`step ${segment + 1}: mode, groups, individual, premises, conclusion, dots, strength, weaken, hints and explain only apply to venn and count steps`);
+    }
     const evaluate = stepFile.task === 'evaluate';
-    if (!evaluate && (stepFile.evaluations || stepFile.ask)) fail(`step ${segment + 1}: evaluations and ask only apply to evaluate steps`);
+    if (!evaluate && !countStep && (stepFile.evaluations || stepFile.ask)) fail(`step ${segment + 1}: evaluations and ask only apply to evaluate steps`);
+    if (evaluate && Array.isArray(stepFile.ask)) fail(`step ${segment + 1}: an evaluate step's \`ask\` is \`type\` or \`full\``);
+    if (countStep && !Array.isArray(stepFile.ask)) fail(`step ${segment + 1} (count) needs \`ask\`: a list of count, strength and/or weaken`);
+    let vennData: VennStepData | undefined;
+    let countData: CountStepData | undefined;
+    if (vennStep) {
+      const built = buildVennStep({ mode: stepFile.mode ?? 'draw', groups: stepFile.groups!, individual: stepFile.individual, premises: stepFile.premises!, conclusion: stepFile.conclusion!, hints: stepFile.hints });
+      if (!built.data) return fail(`step ${segment + 1} (venn): ${built.error}`);
+      vennData = built.data;
+      const placed = vennLayout(vennData.groups, vennData.names);
+      if (placed.missing.length) fail(`step ${segment + 1} (venn): the picture has no room to draw a mark at ${placed.missing.join(', ')}; rename the individual or the groups to something shorter`);
+    }
+    if (countStep) {
+      let weaken: Question | undefined;
+      if (stepFile.weaken !== undefined) {
+        if (!stepFile.weaken || typeof stepFile.weaken !== 'object' || Array.isArray(stepFile.weaken)) fail(`step ${segment + 1} (count): \`weaken\` is a question: { prompt, options: [...] }`);
+        const entry = { prompt: 'Which new fact would weaken this argument most?', select: 'one', ...(stepFile.weaken as object) };
+        if ((entry as { select?: string }).select !== 'one') fail(`step ${segment + 1} (count): \`weaken\` is a single-choice question`);
+        if ((entry as { poll?: boolean }).poll) fail(`step ${segment + 1} (count): \`weaken\` has a correct option, so it is not a poll`);
+        weaken = compileQuestions([entry], `step ${segment + 1} (count) weaken`, `${file.id}:${segment}:weaken`, fail, image)[0];
+      }
+      const built = buildCountStep({ groups: stepFile.groups!, individual: stepFile.individual, dots: stepFile.dots ?? {}, premises: stepFile.premises!, conclusion: stepFile.conclusion!, ask: stepFile.ask as CountAsk[], strength: stepFile.strength, weaken, hints: stepFile.hints });
+      if (!built.data) return fail(`step ${segment + 1} (count): ${built.error}`);
+      countData = built.data;
+    }
     if (evaluate && !stepFile.evaluations?.length) fail(`step ${segment + 1} is an evaluate step but lists no evaluations`);
     const evaluations = (stepFile.evaluations ?? []).map((e, k) => {
       const quality = e.quality === undefined ? [] : Array.isArray(e.quality) ? e.quality : [e.quality];
@@ -204,13 +246,16 @@ export function compileLesson(yamlSource: string, fileName = 'lesson', options: 
         ? [toAnswer(stepFile.answer!, 'answer'), ...(stepFile.alternatives ?? []).map((a, i) => toAnswer(a, `alternative ${i + 1}`))]
         : [],
       conclusionHints: stepFile.conclusionHints ?? {},
-      ask: stepFile.ask ?? 'full',
+      ask: typeof stepFile.ask === 'string' ? stepFile.ask : 'full',
       evaluations,
       mistakes: (stepFile.mistakes ?? []).map((m) => ({
         message: m.message,
         relation: { type: relationType(m.relation.type), from: m.relation.from, to: m.relation.to },
       })),
       questions,
+      venn: vennData,
+      count: countData,
+      explain: stepFile.explain?.trim(),
       coach,
       strongHint: stepFile.strongHint?.trim(),
       image: image(stepFile.image, `step ${segment + 1}`) ?? parts[part].image,
@@ -219,7 +264,7 @@ export function compileLesson(yamlSource: string, fileName = 'lesson', options: 
 
   // Conclusion steps grade against the next structure step; reword and evaluate steps against the previous one.
   steps.forEach((step, i) => {
-    if (step.task === 'structure' || step.task === 'quiz') return;
+    if (step.task === 'structure' || step.task === 'quiz' || step.task === 'venn' || step.task === 'count') return;
     // (Within the step's own part: each part has its own map.)
     const { start, end } = parts[partOfStep(i)];
     const source =
