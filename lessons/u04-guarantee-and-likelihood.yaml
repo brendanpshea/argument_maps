@@ -760,6 +760,12 @@ parts:
           relations:
             - { type: support, from: [w1, wb1], to: wc }
         mistakes:
+          - relation: { type: support, from: [w1, w2, wb1], to: wc }
+            message: >-
+              Two of Wells's sentences give one count from opposite sides: 348
+              charged with rape, so nearly 700 for other reasons. They are the
+              same reason said twice, so the map needs only one of them. Keep
+              either and take the other off.
           - relation: { type: support, from: [w1], to: wc }
             message: >-
               The count is about the records Wells used. The conclusion is
