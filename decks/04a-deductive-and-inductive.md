@@ -221,7 +221,7 @@ A: ferries on the winter timetable | ferry on the winter timetable
 B: ferries from Pier 2 | ferry from Pier 2
 x: the 7:10
 dots: A&B 3, B 2, out 2
-x in: A
+x in: A&B, then A @2
 say: All A are B | x is an A | so: x is a B
 ```
 
@@ -230,11 +230,11 @@ To make the conclusion false, the diamond must leave the Pier 2 circle, and then
 Reading:
 Now add Edith's conclusion: so the 7:10 leaves from Pier 2. Is it guaranteed? Use the picture to look for the story from Part 1: a picture in which both premises are true and the conclusion is false.
 
-For the conclusion to be false, the diamond has to be outside the Pier 2 circle. For the second premise to be true, it has to be inside the winter circle. So put it there: inside the winter circle, outside the Pier 2 circle, as this picture does. The circles have had to separate to make room, and now look at the marks. The conclusion is false, as we wanted. But so is the first premise: the 7:10 is a winter ferry that does not leave from Pier 2, so it is no longer true that *all* winter ferries leave from Pier 2.
+For the conclusion to be false, the diamond has to be outside the Pier 2 circle. For the second premise to be true, it has to be inside the winter circle. This slide draws the two circles overlapping, so that the diamond has somewhere to go. Move it there (one click): inside the winter circle, outside the Pier 2 circle. Nothing else in the picture changes. Now look at the marks. The conclusion is false, as we wanted. But so is the first premise: the 7:10 is a winter ferry that does not leave from Pier 2, so it is no longer true that *all* winter ferries leave from Pier 2.
 
 Try anywhere else and you lose the second premise instead. There is nowhere to put the diamond that keeps both premises true and makes the conclusion false. That is what **valid** means: no picture, and no story, makes the premises true and the conclusion false. Edith's argument has a shape that people use every day: *all* of a group are such-and-such; this one is in the group; so this one is such-and-such. Arguments with that shape are always valid, whatever the groups are. The next argument looks very like it, and is not.
 
-Note: No clicks. The picture is the failed attempt: point at the two ✗ marks and say that a picture that breaks an argument needs ✓ on every premise and ✗ on the conclusion. Students *read* such pictures here; building them is 4B and the activity. If asked, "x counts as one of the things in its region": the 7:10 itself is the winter ferry outside Pier 2.
+Note: One click moves the diamond, and the marks change with it. The picture after the click is the failed attempt: point at the two ✗ marks and say that a picture that breaks an argument needs ✓ on every premise and ✗ on the conclusion. Students *read* such pictures here; building them is 4B and the activity. If asked, "x counts as one of the things in its region": the 7:10 itself is the winter ferry outside Pier 2.
 
 ---
 
@@ -358,21 +358,21 @@ Note: Four minutes. Both written for the course. Facts recorded in `course/world
 A: westerly-gale mornings | westerly-gale morning
 B: mornings the ferry stays in port | morning the ferry stays in port
 x: Friday
-dots: A&B 16, A 3, B 2, out 4
+dots: A&B 17, A 3, B 2, out 4
 x in: A&B @2
-say: Most A are B | x is an A @2 | so: x is a B @2
+say: Most A are B | x is an A @2 | so: x is probably a B @2
 ```
 
-Of 20 gale mornings, 17 kept the ferry in port. Friday's diamond is among them.
+Of the last 20 gale mornings, 17 kept the ferry in port. Friday is a new one.
 
 Reading:
 This is Part 3: arguments that aim at likelihood. Here is Willem's argument from Part 1 as a picture. The left circle is westerly-gale mornings; the right circle is mornings when the ferry stays in port. A dot is now one morning from the past few winters, not one ferry.
 
-Count the left circle. It holds 20 mornings: 16 dots, plus Friday's diamond, in the overlap, and 3 dots in the left circle only. So 17 of the 20 gale mornings kept the ferry in port, and 3 did not. That is what "most westerly-gale mornings keep the ferry in port" means in the picture: more than half of the left circle is inside the right one. The 2 dots in the right circle only are mornings the ferry stayed in port for other reasons (fog, a repair); the 4 outside both are calm mornings it sailed.
+Count the dots in the left circle. There are 20: 17 in the overlap, and 3 in the left circle only. So 17 of the last 20 gale mornings kept the ferry in port, and 3 did not. That is what "most westerly-gale mornings keep the ferry in port" means in the picture: more than half of the left circle is inside the right one. The 2 dots in the right circle only are mornings the ferry stayed in port for other reasons (fog, a repair); the 4 outside both are calm mornings it sailed.
 
-Now Willem's argument: most gale mornings keep the ferry in port; Friday is a gale morning; so Friday's ferry will probably stay in port. In this picture, all three statements are true: Friday's diamond sits among the 17. But the picture does not *have* to look like this. The next slide moves one diamond.
+Now Willem's argument: most gale mornings keep the ferry in port; Friday is a gale morning; so Friday's ferry will probably stay in port. Friday is a new morning, not one of the 20 dots, so it gets the diamond. The picture puts it where Willem expects it: among the 17. Look at the mark on the conclusion. It is not a ✓, because nobody knows yet what Friday will bring. It is a ≈, for "likely", with the count the likelihood rests on: 17 of 20. But the diamond does not *have* to sit there. The next slide moves it.
 
-Note: Two clicks (the diamond and its two statements). The statements under the picture cannot say "probably"; the slide's caption and the reading carry it. The picture counts Friday as one of the 20, which is why the overlap shows 16 dots plus the diamond. Dot counts are illustrative, not a ferry company's records.
+Note: Two clicks (the diamond and its two statements). A conclusion with "probably" gets ≈ and a count (dots only; the diamond is the new case and is not counted). Dot counts are illustrative, not a ferry company's records.
 
 ---
 
@@ -385,23 +385,23 @@ Note: Two clicks (the diamond and its two statements). The statements under the 
 A: westerly-gale mornings | westerly-gale morning
 B: mornings the ferry stays in port | morning the ferry stays in port
 x: Friday
-dots: A&B 17, A 2, B 2, out 4
-x in: A
+dots: A&B 17, A 3, B 2, out 4
+x in: A&B, then A @2
 say: Most A are B | x is an A | so: x is a B
 ```
 
-Premises true, conclusion false: not valid. But Friday had to be one of 3 in 20: **strong**.
+After the move: premises true, conclusion false. Not valid. But only 3 gale mornings in 20 went that way: **strong**.
 
 Reading:
-Here is the same island, the same 20 gale mornings and the same count: 17 of them kept the ferry in port. Only one thing has moved. Friday's diamond now sits in the left circle only: a gale blew and the ferry sailed anyway.
+Here is the same island, the same 20 gale mornings and the same count: 17 of them kept the ferry in port. This time the conclusion is written without "probably", so that the picture can mark it true or false. Click once, and only one thing moves. Friday's diamond now sits in the left circle only: a gale blew and the ferry sailed anyway.
 
-Read the marks. "Most westerly-gale mornings are mornings the ferry stays in port": still true, 17 of 20. "Friday is a westerly-gale morning": true. "So, Friday is a morning the ferry stays in port": false. A picture with both premises true and the conclusion false: so Willem's argument is **not valid**. No argument from "most" can be valid, because "most" always leaves room for the rest.
+Read the marks. "Most westerly-gale mornings are mornings the ferry stays in port": still true (17 of the 20 dots, and still most when Friday is counted with them). "Friday is a westerly-gale morning": true. "So, Friday is a morning the ferry stays in port": false. A picture with both premises true and the conclusion false: so Willem's argument is **not valid**. No argument from "most" can be valid, because "most" always leaves room for the rest.
 
-But look at where the diamond had to go to make the conclusion false: into one of the 3 places out of 20. If you picked a gale morning at random, you would land there only rarely. That is what "yes, but it would be surprising" means, and it is why the step is **strong**. Willem's "probably" says exactly that much and no more.
+But look at where the diamond had to go to make the conclusion false: beside the 3 gale mornings in 20 when the ferry sailed. A gale morning picked at random would land there only rarely. That is what "yes, but it would be surprising" means, and it is why the step is **strong**. Willem's "probably" says exactly that much and no more.
 
 Two things make a "most" argument stronger or weaker. One is how big "most" is: 17 of 20 makes a strong step; 11 of 20 makes a much weaker one, though it is still "most". The other is what else you know. If Friday's forecast said the gale would ease at dawn, Friday would no longer be a typical gale morning, and the 17 of 20 would tell you less about it. Strength comes in degrees; validity does not. The next slide shows a "most" argument that is weak.
 
-Note: No clicks. Put this slide beside the last one if you can, or flick back and forth: the only change is the diamond (and one dot, moved so the count stays 17 of 20). The point "no argument from 'most' is valid" is safe for these forms; do not go into arguments with "most" in both premises.
+Note: One click: the diamond moves and the conclusion's ✓ becomes ✗; no dot moves. The point "no argument from 'most' is valid" is safe for these forms; do not go into arguments with "most" in both premises.
 
 ---
 
@@ -414,12 +414,12 @@ Note: No clicks. Put this slide beside the last one if you can, or flick back an
 ```
 
 ```groups
-A: NBA players | NBA player
+A: NBA players | player in the NBA
 B: men over six foot four | man over six foot four
 x: Charles
 dots: A&B 4, A 1, B 16
 x in: B
-say: Most A are B | x is a B | so: x is an A
+say: Most A are B | x is a B | so: x is probably an A
 ```
 
 Reading:
@@ -427,7 +427,7 @@ Lorina has just met Charles, who is very tall. Her argument also uses "most", an
 
 The left circle is players in the NBA, the top men's professional basketball league; the right circle is men over six foot four. Most NBA players are in the right circle: 4 of the 5 dots in the left circle. Charles's diamond is in the right circle. So far it sounds like Willem's argument. But look at the shape. Willem's second premise put Friday in the *first* group (gale mornings) and concluded it was probably in the second. Lorina's puts Charles in the *second* group (very tall men) and concludes that he is probably in the first. It is the Pigeon's move, with "most" in place of "all".
 
-And look at the right circle. It is full of dots that are not NBA players: in the real world, there are many thousands of very tall men and only a few hundred NBA players. Picking a tall man, you would almost never pick a player. The premises are true and the conclusion is false in the picture, and nothing about that is surprising. The step is **weak**. "Probably" was the right word for Willem and the wrong one for Lorina: the word does not make a step strong. The next slide answers the question this lecture opened with.
+And look at the right circle. It is full of dots that are not NBA players: in the real world, there are many thousands of very tall men and only a few hundred NBA players. Picking a tall man, you would almost never pick a player. The mark on the conclusion says so: of the 20 dots in the circle Charles is in, only 4 are players. The premises could be true and the conclusion false without surprising anyone. The step is **weak**. "Probably" was the right word for Willem and the wrong one for Lorina: the word does not make a step strong. The next slide answers the question this lecture opened with.
 
 Note: The dot counts are illustrative; the right circle stands for thousands of men. Wikipedia-level facts: an NBA roster season has about 450 to 500 players, and the league's average height is about 6 ft 6 in; say "most", not a figure. Written for the course.
 

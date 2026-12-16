@@ -111,6 +111,8 @@ function polish(main: HTMLElement) {
     details.querySelector('p')!.textContent = text;
     caption.replaceWith(details);
   }
+  // Where x moves on a slide, the page shows it where it ends up (a caption says where it started): drop the "before" states.
+  main.querySelectorAll('figure.groups .fragment.fade-out').forEach((el) => el.remove());
   // Every step of a slide is showing: nothing is a "fragment" on a page.
   main.querySelectorAll('.fragment').forEach((el) => el.classList.remove('fragment'));
   // Pictures the deck still wants are not content.

@@ -117,6 +117,7 @@ if (!deck) {
 } else {
   document.title = deck.title;
   const SLIDE_HEIGHT = 800 * (1 - 0.06);
+  const GROUPS_MAX_HEIGHT = 420;
   /**
    * Lets a slide's diagram grow into (or shrink to) the slide's free height. A slide whose
    * text would squeeze its only diagram to under 3/4 of its size puts the diagram and the
@@ -137,7 +138,11 @@ if (!deck) {
       const spare = SLIDE_HEIGHT - 6 - (slide as HTMLElement).offsetHeight;
       // Share the spare (or missing) height among the slide's diagrams.
       const sizes = svgs.map((svg) => svg.clientHeight);
-      svgs.forEach((svg, i) => (svg.style.maxHeight = `${Math.max(160, sizes[i] + spare / svgs.length)}px`));
+      svgs.forEach((svg, i) => {
+        const room = Math.max(160, sizes[i] + spare / svgs.length);
+        // A groups picture stays the size it has beside its statements, even on a slide with none.
+        svg.style.maxHeight = `${svg.closest('figure.groups') ? Math.min(room, GROUPS_MAX_HEIGHT) : room}px`;
+      });
       return { spare, natural: sizes[0] };
     };
     const { spare, natural } = fit();

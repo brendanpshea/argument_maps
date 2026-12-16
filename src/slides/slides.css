@@ -14,11 +14,23 @@
 /* Fragments inside SVG: reveal toggles .visible; give them the same fade. */
 .reveal svg .fragment { transition: opacity 0.3s ease; }
 
+/* A groups picture is never drawn larger than this, with or without statements under it (the slides script fits the others to the free height). */
+.reveal figure.groups svg { max-height: 420px; }
 /* Groups and dots pictures (```groups; see decks/README.md): the statements under the picture, each marked true or false. */
 .reveal figure.groups .groups-say { list-style: none; margin: 0.3em auto 0; padding: 0; width: fit-content; max-width: 100%; text-align: left; font-size: 0.78em; line-height: 1.5; }
 .reveal figure.groups .groups-say li { display: flex; gap: 0.6em; align-items: baseline; }
 .reveal figure.groups .say-mark { flex: none; width: 1.3em; text-align: center; font-weight: 700; }
 .reveal figure.groups .say-false .say-mark { border: 2px solid currentColor; border-radius: 50%; width: 1.15em; height: 1.15em; line-height: 1.05; font-size: 0.85em; }
+.reveal figure.groups .say-likely .say-mark, .reveal figure.groups .mk.say-likely { font-size: 1.1em; }
+.reveal figure.groups .say-count { font-size: 0.72em; font-weight: 600; margin-left: 0.6em; padding: 0 0.45em; border: 1.5px solid #6b7078; border-radius: 0.8em; white-space: nowrap; }
+/* A statement whose mark changes when x moves: the marks are stacked, one per place, shown by fragments. */
+.reveal figure.groups .say-moves .say-mark { display: inline-grid; justify-items: center; align-self: center; }
+.reveal figure.groups .say-moves .say-mark > * { grid-area: 1 / 1; }
+.reveal figure.groups .mk { display: block; }
+.reveal figure.groups .mk.say-false { border: 2px solid currentColor; border-radius: 50%; width: 1.15em; height: 1.15em; line-height: 1.05; font-size: 0.85em; margin: 0 auto; }
+/* The sentence about where x ends up is for the reading page and the handout, not the slide. */
+.reveal figure.groups .groups-moves { display: none; }
+body.handout .reveal figure.groups .groups-moves { display: block; font-size: 0.6em; margin: 0.2em 0 0; }
 .reveal figure.groups .say-conclusion { border-top: 3px solid #3d434b; margin-top: 0.15em; padding-top: 0.15em; font-weight: 600; }
 .reveal figure.groups .say-so { font-weight: 700; margin-right: -0.3em; }
 .reveal .argmap-split figure.groups .groups-say, .reveal .argmap-stack figure.groups .groups-say { font-size: 0.9em; }

@@ -26,7 +26,7 @@ export interface Picture {
 
 export type Statement =
   | { kind: 'all' | 'no' | 'some' | 'someNot' | 'most'; a: GroupId; b: GroupId }
-  | { kind: 'isA' | 'isNotA'; g: GroupId };
+  | { kind: 'isA' | 'isNotA'; g: GroupId; /** "x is probably a B": an inductive claim with no truth value (see `isInductive`). */ probably?: boolean };
 
 export interface Argument {
   premises: Statement[];
@@ -88,8 +88,8 @@ export function parseStatement(text: string): Statement | null {
     if (m[3]) return word === 'some' ? { kind: 'someNot', a: m[2] as GroupId, b: m[4] as GroupId } : null;
     return { kind: word as 'all' | 'no' | 'some' | 'most', a: m[2] as GroupId, b: m[4] as GroupId };
   }
-  m = t.match(new RegExp(`^x is (not )?(?:an? )?${LETTER}$`, 'i'));
-  if (m && letters(m[2])) return { kind: m[1] ? 'isNotA' : 'isA', g: m[2] as GroupId };
+  m = t.match(new RegExp(`^x is (probably )?(not )?(?:an? )?${LETTER}$`, 'i'));
+  if (m && letters(m[3])) return { kind: m[2] ? 'isNotA' : 'isA', g: m[3] as GroupId, ...(m[1] ? { probably: true } : {}) };
   return null;
 }
 
@@ -103,10 +103,13 @@ export function formatStatement(s: Statement): string {
     case 'some': return `Some ${s.a} are ${s.b}`;
     case 'someNot': return `Some ${s.a} are not ${s.b}`;
     case 'most': return `Most ${s.a} are ${s.b}`;
-    case 'isA': return `x is ${article(s.g)} ${s.g}`;
-    case 'isNotA': return `x is not ${article(s.g)} ${s.g}`;
+    case 'isA': return `x is ${s.probably ? 'probably ' : ''}${article(s.g)} ${s.g}`;
+    case 'isNotA': return `x is ${s.probably ? 'probably ' : ''}not ${article(s.g)} ${s.g}`;
   }
 }
+
+/** "x is probably a B": a claim about likelihood. It has no truth value in a picture, and no validity (see `isInductive`). */
+export const isProbably = (s: Statement): boolean => (s.kind === 'isA' || s.kind === 'isNotA') && !!s.probably;
 
 export const groupsInStatement = (s: Statement): GroupId[] => ('g' in s ? [s.g] : [s.a, s.b]);
 export const mentionsX = (s: Statement) => s.kind === 'isA' || s.kind === 'isNotA';
@@ -141,7 +144,7 @@ export function statementText(s: Statement, names: Names): string {
     case 'most': return `Most ${plural(s.a)} are ${plural(s.b)}`;
     case 'isA':
     case 'isNotA': {
-      const not = s.kind === 'isNotA' ? ' not' : '';
+      const not = (s.probably ? ' probably' : '') + (s.kind === 'isNotA' ? ' not' : '');
       const one = names.singular?.[s.g];
       return one ? `${x} is${not} ${an(one)} ${one}` : `${x} is${not} one of the ${plural(s.g)}`;
     }
@@ -165,9 +168,11 @@ export function describeRegion(region: Region, groups: GroupId[], names: Names):
  * Is the statement true of the picture? x counts as one of the things in its region, as a dot does
  * (so "All A are B" is false if x is in A outside B). "All A are B": nothing is in A outside B. "Most A are B":
  * more than half of the things in A are in B (the dots, and x if it is in A). "x is an A" is false, and "x is not an A"
- * false too, if the picture has no x.
+ * false too, if the picture has no x. A "probably" statement has no truth value: asking for one throws
+ * (use `likelihood` for the count a picture gives it).
  */
 export function truth(s: Statement, p: Picture): boolean {
+  if (isProbably(s)) throw new RangeError(`"${formatStatement(s)}" is about likelihood, so it is not true or false of a picture`);
   switch (s.kind) {
     case 'all': return dotsIn(p, (r) => inGroup(r, s.a) && !inGroup(r, s.b)) === 0;
     case 'no': return dotsIn(p, (r) => inGroup(r, s.a) && inGroup(r, s.b)) === 0;
@@ -184,11 +189,39 @@ export const emptyGroups = (p: Picture): GroupId[] => p.groups.filter((g) => dot
 
 export const acceptable = (p: Picture): boolean => emptyGroups(p).length === 0;
 
+/**
+ * The count behind "x is probably a B" (or "probably not a B"), given the premise that places x in a
+ * group A ("x is an A"): the dots in A that are also in B (outside B, for "not"), out of the dots in A.
+ * x itself is not counted, so the count does not change when x moves. Null if the premise is missing, is
+ * about the same group, or A has no dots.
+ */
+export function likelihood(conclusion: Statement, premises: Statement[], p: Picture): { count: number; of: number } | null {
+  if (!isProbably(conclusion) || !('g' in conclusion)) return null;
+  const premise = premises.find((s) => s.kind === 'isA' && !s.probably && s.g !== conclusion.g);
+  if (!premise || !('g' in premise)) return null;
+  let of = 0;
+  let count = 0;
+  for (const r in p.dots) {
+    if (!inGroup(r, premise.g)) continue;
+    of += p.dots[r];
+    if (inGroup(r, conclusion.g) === (conclusion.kind === 'isA')) count += p.dots[r];
+  }
+  return of ? { count, of } : null;
+}
+
 /** A counterexample: an acceptable picture where every premise is true and the conclusion is false. */
 export const breaks = (a: Argument, p: Picture): boolean => acceptable(p) && a.premises.every((s) => truth(s, p)) && !truth(a.conclusion, p);
 
-/** Reads an argument written as statement texts; `error` names the first one that can't be read. */
-export function parseArgument(premises: string[], conclusion: string): { argument?: Argument; error?: string } {
+/**
+ * Inductive arguments are not checked for validity. An argument is inductive if its conclusion (or any
+ * premise) is a "probably" statement. `parseArgument` flags it (`inductive: true`), `checkValidity` says
+ * `'inductive'` instead of a verdict, and `findCounterexample` / `isValid` throw rather than quietly
+ * treat "probably" as plain. Activities should call `checkValidity`, or test `isInductive`, first.
+ */
+export const isInductive = (a: Argument): boolean => [...a.premises, a.conclusion].some(isProbably);
+
+/** Reads an argument written as statement texts; `error` names the first one that can't be read; `inductive` flags a "probably" argument. */
+export function parseArgument(premises: string[], conclusion: string): { argument?: Argument; error?: string; inductive?: boolean } {
   const ps: Statement[] = [];
   for (const text of premises) {
     const s = parseStatement(text);
@@ -197,7 +230,8 @@ export function parseArgument(premises: string[], conclusion: string): { argumen
   }
   const c = parseStatement(conclusion);
   if (!c) return { error: `cannot read "${conclusion}"` };
-  return { argument: { premises: ps, conclusion: c } };
+  const argument = { premises: ps, conclusion: c };
+  return { argument, inductive: isInductive(argument) };
 }
 
 /**
@@ -208,6 +242,7 @@ export function parseArgument(premises: string[], conclusion: string): { argumen
  * 4^8 × 8 pictures.
  */
 export function findCounterexample(a: Argument, maxDots?: number): Picture | null {
+  if (isInductive(a)) throw new RangeError('an argument with "probably" is inductive: it is not checked for validity (see isInductive)');
   const all = [...a.premises, a.conclusion];
   const groups = groupsIn(all);
   const hasX = all.some(mentionsX);
@@ -241,3 +276,10 @@ export function findCounterexample(a: Argument, maxDots?: number): Picture | nul
 }
 
 export const isValid = (a: Argument, maxDots?: number): boolean => findCounterexample(a, maxDots) === null;
+
+/** The verdict for an argument: valid, invalid (with the smallest counterexample), or inductive (not checked). */
+export function checkValidity(a: Argument, maxDots?: number): { kind: 'valid' } | { kind: 'invalid'; counterexample: Picture } | { kind: 'inductive' } {
+  if (isInductive(a)) return { kind: 'inductive' };
+  const counterexample = findCounterexample(a, maxDots);
+  return counterexample ? { kind: 'invalid', counterexample } : { kind: 'valid' };
+}

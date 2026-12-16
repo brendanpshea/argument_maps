@@ -1,8 +1,9 @@
+import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { buildDeck } from '../diagram/deck';
 import { reportDeck } from '../diagram/deckReport';
 import { describeGroups, parseGroups, pictureOf, sayLines } from './block';
-import { chooseLayout, renderGroupsFigure, renderGroupsSvg } from './draw';
+import { chooseLayout, groupsGeometry, renderGroupsFigure, renderGroupsSvg, type Box } from './draw';
 
 const GOOD = `
 A: cats | cat
@@ -220,5 +221,153 @@ describe('in a deck', () => {
   it('counts figures together, one slide at a time', () => {
     const deck = buildDeck('t', `# T\n\n---\n\n## One\n\n\`\`\`groups\nA: a\ndots: A 1\n\`\`\`\n\n---\n\n## Two\n\n\`\`\`groups\nA: a\ndots: A 1, out 0\nsay: Every A\n\`\`\`\n`, () => undefined);
     expect(deck.errors).toEqual([{ slide: 3, message: expect.stringContaining('groups picture 2') }]);
+  });
+});
+
+const LONG = 'A: ferries on the winter timetable\nB: ferries from Pier 2 on weekdays\nC: ferries from the whole harbour\nx: the Guardian of the Gates\n';
+/** One block per layout kind (the dots decide which a `tidy` picture gets), with x in `region`. */
+const LAYOUTS: [string, string, string[]][] = [
+  ['standard two', 'A: ferries on the winter timetable\nB: ferries from Pier 2 on weekdays\nx: the Guardian of the Gates\ndots: A&B 3, A 2, B 2, out 2', ['out', 'A', 'B', 'A&B']],
+  ['standard three', `${LONG}dots: A&B&C 2, A&B 1, A&C 1, B&C 1, A 1, B 1, C 1, out 1`, ['out', 'A', 'B', 'C', 'A&B', 'A&C', 'B&C', 'A&B&C']],
+  ['inside', 'A: ferries on the winter timetable\nB: ferries from Pier 2 on weekdays\nx: the Guardian of the Gates\ndots: A&B 3, B 2, out 2\ntidy', ['out', 'B', 'A&B']],
+  ['apart', 'A: ferries on the winter timetable\nB: ferries from Pier 2 on weekdays\nx: the Guardian of the Gates\ndots: A 3, B 2, out 2\ntidy', ['out', 'A', 'B']],
+  ['chain', `${LONG}dots: A&B&C 3, B&C 2, C 2, out 2\ntidy`, ['out', 'C', 'B&C', 'A&B&C']],
+];
+const boxOfPill = (b: Box) => b;
+const apart = (a: Box, b: Box) => a.x1 <= b.x0 || b.x1 <= a.x0 || a.y1 <= b.y0 || b.y1 <= a.y0;
+
+describe('labels never overlap or leave the frame', () => {
+  it.each(LAYOUTS)('%s: group labels, with long names, are apart and inside the frame', (kind, src) => {
+    const g = groupsGeometry(ok(`${src}\nx in: out`));
+    expect(g.layout.kind).toBe(kind.startsWith('standard') ? 'standard' : kind);
+    const { frame } = g.layout;
+    g.pillBoxes.forEach((a, i) => {
+      expect(a.x0 >= frame.x && a.x1 <= frame.x + frame.w && a.y0 >= frame.y && a.y1 <= frame.y + frame.h, `label ${i} inside the frame`).toBe(true);
+      g.pillBoxes.slice(i + 1).forEach((b, j) => expect(apart(boxOfPill(a), b), `labels ${i} and ${i + 1 + j}`).toBe(true));
+    });
+  });
+
+  it.each(LAYOUTS)('%s: a 25-letter name for x, in each region, stays inside the frame and off the group labels', (_n, src, regions) => {
+    for (const region of regions) {
+      const g = groupsGeometry(ok(`${src}\nx in: ${region}`));
+      const { frame } = g.layout;
+      const slot = g.slots.get(region)!;
+      expect(slot, `a place for x in ${region}`).toBeDefined();
+      const b = slot.box;
+      expect(b.x0 >= frame.x && b.x1 <= frame.x + frame.w && b.y0 >= frame.y && b.y1 <= frame.y + frame.h, `name in ${region} inside the frame`).toBe(true);
+      for (const part of slot.parts) for (const pill of g.pillBoxes) expect(apart(part, pill), `name in ${region} clear of a group label`).toBe(true);
+      // And it is drawn there: the svg is as wide as the frame, and every x text sits inside it.
+      const svg = renderGroupsSvg(ok(`${src}\nx in: ${region}`));
+      expect(svg).toContain(`viewBox="${frame.x} ${frame.y} ${frame.w} ${frame.h}"`);
+    }
+  });
+
+  it('keeps all of a three-line group name (the last line is not covered by another label)', () => {
+    const g = groupsGeometry(ok('A: ferries on the winter timetable in the summer\nB: ferries from Pier 2 on the weekend\ndots: A&B 3, B 2, out 1\ntidy'));
+    expect(g.layout.kind).toBe('inside');
+    expect(g.layout.pills.some((p) => p.lines.length >= 3)).toBe(true);
+    const [a, b] = g.pillBoxes;
+    expect(apart(a, b)).toBe(true);
+  });
+});
+
+describe('dots do not jump', () => {
+  const dotsFor = (src: string) => [...groupsGeometry(ok(src)).dots.entries()].map(([r, pts]) => [r, pts.map((p) => [p.x, p.y])]);
+  it('are in the same places wherever x is', () => {
+    const base = 'A: cats\nB: animals\nC: pets\nx: Dinah\ndots: A&B 4, A 3, B 3, C 2, A&B&C 3, out 3\n';
+    const reference = dotsFor(`${base}x in: A&B`);
+    for (const region of ['out', 'A', 'B', 'C', 'A&B', 'A&C', 'B&C', 'A&B&C']) expect(dotsFor(`${base}x in: ${region}`), `x in ${region}`).toEqual(reference);
+  });
+  it('are in the same places when x moves, and whatever the other regions hold', () => {
+    const one = 'A: cats\nB: animals\nx: Dinah\ndots: A&B 5, B 2, A 2, out 2\n';
+    expect(dotsFor(`${one}x in: A`)).toEqual(dotsFor(`${one}x in: B, then A @2`));
+    // A region's dots depend on its own count: a region's dots are the same when another region has more or fewer.
+    const at = (src: string, r: string) => JSON.stringify(groupsGeometry(ok(src)).dots.get(r));
+    expect(at(`${one}x in: A`, 'A&B')).toBe(at(one.replace('B 2', 'B 9') + 'x in: out', 'A&B'));
+  });
+});
+
+describe('moving x', () => {
+  const SRC = 'A: cats | cat\nB: animals | animal\nx: Dinah\ndots: A&B 3, B 2\nx in: A&B, then A @2\nsay: All A are B | x is a B | so: x is an A';
+  it('reads "then REGION @n" steps', () => {
+    const b = ok(SRC);
+    expect(b.xIn).toEqual({ region: 'A&B', step: 1 });
+    expect(b.xThen).toEqual([{ region: 'A', step: 2 }]);
+    expect(ok('A: a\nB: b\nx: z\ndots: A&B 1, A 1, B 1\nx in: A @2, then B @4, then A&B @5').xThen.map((t) => [t.region, t.step])).toEqual([['B', 4], ['A&B', 5]]);
+    expect(pictureOf(b, 0).x).toBe('A&B');
+    expect(pictureOf(b, 1).x).toBe('A');
+  });
+  it.each([
+    ['A: a\nB: b\nx: z\ndots: A 1, B 1\nx in: A, then B', 'cannot read "then B"'],
+    ['A: a\nB: b\nx: z\ndots: A 1, B 1\nx in: A, then C @2', 'is not a region'],
+    ['A: a\nB: b\nx: z\ndots: A 1, B 1\nx in: A @3, then B @3', 'later click'],
+    ['A: a\nB: b\nx: z\ndots: A 1, B 1\nx in: A, then B @1', 'later click'],
+    ['A: a\nB: b\nx: z\ndots: B 1\nx in: A, then B @2', 'once x has moved'],
+  ])('rejects %j', (src, message) => expect(errorsOf(src)).toContain(message));
+  it('works out every mark for every place x is in', () => {
+    const lines = sayLines(ok(SRC));
+    expect(lines.map((l) => l.marks)).toEqual([['true', 'false'], ['true', 'false'], ['true', 'true']]);
+  });
+  it('moves the diamond and every changing mark on the same click', () => {
+    const b = ok(SRC);
+    const svg = renderGroupsSvg(b);
+    expect(svg.match(/<polygon/g)).toHaveLength(2);
+    expect(svg).toContain('<g class="fragment fade-out" data-fragment-index="2"><g>'); // the first diamond fades out on click 2 (index 2)
+    expect(svg).toContain('<g class="fragment" data-fragment-index="2"><polygon');
+    const html = renderGroupsFigure(b);
+    // "All A are B" and "x is a B" change: each has a mark that fades out on 2 and one that fades in on 2; "x is an A" stays ✓.
+    expect(html.match(/<span class="fragment fade-out" data-fragment-index="2"><span class="mk say-true">✓<\/span><\/span><span class="fragment" data-fragment-index="2"><span class="mk say-false">✗<\/span>/g)).toHaveLength(2);
+    expect(html.match(/say-moves/g)).toHaveLength(2);
+    expect(html).toContain('<li class="say-true say-conclusion"><span class="say-mark" aria-hidden="true">✓</span>');
+    expect(renderGroupsSvg(b, { animate: false }).match(/<polygon/g)).toHaveLength(1);
+  });
+  it('leaves a statement that does not change as one plain mark', () => {
+    const html = renderGroupsFigure(ok('A: a\nB: b\nx: z\ndots: A&B 2, B 1\nx in: B, then A&B @2\nsay: All A are B | x is a B'));
+    expect(html).toContain('<li class="say-true"><span class="say-mark" aria-hidden="true">✓</span>');
+  });
+  it('says what happens in words, and the page shows the end with a caption', () => {
+    const html = renderGroupsFigure(ok(SRC));
+    expect(html).toContain('<p class="groups-moves">The picture shows Dinah after it has moved. In the slides it starts in cats and animals, then is in cats, not in animals.</p>');
+    expect(describeGroups(ok(SRC))).toContain('moves');
+  });
+  it('lets the deck check report a picture that is not acceptable once x has moved', () => {
+    const deck = build('A: a\nB: b\nx: z\ndots: B 1\nx in: A, then B @2');
+    expect(deck.errors).toEqual([{ slide: 2, message: expect.stringContaining('once x has moved') }]);
+  });
+});
+
+describe('"probably" in a statement', () => {
+  const SRC = 'A: gale mornings | gale morning\nB: mornings the ferry stays in port | morning the ferry stays in port\nx: Friday\ndots: A&B 16, A 3, B 2, out 4\nx in: A&B\nsay: Most A are B | x is an A | so: x is probably a B';
+  it('prints as words, with a neutral ≈ mark and the count (x not counted)', () => {
+    const line = sayLines(ok(SRC))[2];
+    expect(line.text).toBe('Friday is probably a morning the ferry stays in port');
+    expect(line.marks).toEqual(['likely']);
+    expect(line.tag).toBe('16 of 19');
+    const html = renderGroupsFigure(ok(SRC));
+    expect(html).toContain('<li class="say-likely say-conclusion"><span class="say-mark" aria-hidden="true">≈</span><span class="visually-hidden">Likely: </span><span class="say-so">So,</span> Friday is probably a morning the ferry stays in port<span class="say-count" aria-hidden="true">16 of 19</span><span class="visually-hidden"> (16 of 19)</span></li>');
+  });
+  it('"probably not" counts the dots in A outside B', () => {
+    const line = sayLines(ok(SRC.replace('is probably a B', 'is probably not a B')))[2];
+    expect(line.text).toBe('Friday is probably not a morning the ferry stays in port');
+    expect(line.tag).toBe('3 of 19');
+  });
+  it('shows just ≈ when no premise places x in a group', () => {
+    const line = sayLines(ok('A: a\nB: b\nx: z\ndots: A&B 2, A 1\nx in: A\nsay: so: x is probably a B'))[0];
+    expect(line.tag).toBeUndefined();
+    expect(renderGroupsFigure(ok('A: a\nB: b\nx: z\ndots: A&B 2, A 1\nx in: A\nsay: so: x is probably a B'))).not.toContain('say-count');
+  });
+  it('keeps its count when x moves', () => {
+    const lines = sayLines(ok(SRC.replace('x in: A&B', 'x in: A&B, then B @2')));
+    expect(lines[2].tag).toBe('16 of 19');
+    expect(lines[2].marks).toEqual(['likely', 'likely']);
+    expect(renderGroupsFigure(ok(SRC.replace('x in: A&B', 'x in: A&B, then B @2')))).toContain('say-count');
+  });
+});
+
+describe('a groups picture without statements', () => {
+  it('is capped to the same size as with them', () => {
+    const css = readFileSync('src/slides/slides.css', 'utf8');
+    expect(css).toMatch(/figure\.groups svg \{ max-height: 420px; \}/);
+    expect(readFileSync('src/slides/main.ts', 'utf8')).toContain('GROUPS_MAX_HEIGHT');
   });
 });

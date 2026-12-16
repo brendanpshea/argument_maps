@@ -3,6 +3,8 @@ import {
   emptyGroups,
   GROUP_IDS,
   groupsInStatement,
+  isProbably,
+  likelihood,
   mentionsX,
   parseRegion,
   parseStatement,
@@ -22,7 +24,8 @@ import {
  *   A: cats | cat            a group, with its name (and, optionally, the singular, for "Dinah is a cat")
  *   x: Dinah                 the individual
  *   dots: A&B 3, B 4 @2      dots in a region (`out` is outside every circle); @n reveals them on click n
- *   x in: A&B @3             where x is
+ *   x in: A&B @3             where x is (appears on click 3)
+ *   x in: A&B, then A @2     x moves to A on click 2 (any number of `then REGION @n` steps)
  *   say: All A are B | x is an A | so: x is a B @4     statements to print under the picture, each marked ✓ or ✗
  *   tidy                     draw a circle inside another (or two apart) when the dots allow
  */
@@ -32,6 +35,8 @@ export interface GroupsBlock {
   hasX: boolean;
   dots: { region: Region; count: number; step: number }[];
   xIn?: { region: Region; step: number };
+  /** Later places x moves to: `then A @2`. Each has the click it happens on. */
+  xThen: { region: Region; step: number }[];
   say: { statement: Statement; step: number; conclusion: boolean }[];
   tidy: boolean;
 }
@@ -46,7 +51,7 @@ const stepOf = (text: string): { text: string; step: number } => {
 
 export function parseGroups(source: string): { block?: GroupsBlock; errors: string[] } {
   const errors: string[] = [];
-  const block: GroupsBlock = { groups: [], names: { plural: {}, singular: {} }, hasX: false, dots: [], say: [], tidy: false };
+  const block: GroupsBlock = { groups: [], names: { plural: {}, singular: {} }, hasX: false, dots: [], say: [], tidy: false, xThen: [] };
   const seenDots = new Set<Region>();
   let sawDots = false;
 
@@ -69,9 +74,17 @@ export function parseGroups(source: string): { block?: GroupsBlock; errors: stri
         if (singular) block.names.singular![g] = singular;
       }
     } else if ((m = line.match(/^x\s+in\s*:\s*(.*)$/i))) {
-      const { text, step } = stepOf(m[1]);
+      const [first, ...later] = m[1].split(',');
+      const { text, step } = stepOf(first);
       if (block.xIn) errors.push(`${where}: "x in:" appears twice`);
-      else block.xIn = { region: text, step };
+      else {
+        block.xIn = { region: text, step };
+        for (const part of later) {
+          const t = part.trim().match(/^then\s+(.+?)\s+@(\d+)$/i);
+          if (!t) errors.push(`${where}: cannot read "${part.trim()}" (a move is written "then A @2": the region, then the click)`);
+          else block.xThen.push({ region: t[1], step: Number(t[2]) });
+        }
+      }
     } else if ((m = line.match(/^x\s*:\s*(.*)$/))) {
       if (!m[1].trim()) errors.push(`${where}: x has no name`);
       else if (block.hasX) errors.push(`${where}: x is defined twice`);
@@ -131,6 +144,17 @@ export function parseGroups(source: string): { block?: GroupsBlock; errors: stri
       const region = parseRegion(block.xIn.region, block.groups);
       if (!region) errors.push(`x in: "${block.xIn.region}" is not a region of this picture (use ${[...regions].join(', ')})`);
       else block.xIn.region = region;
+      let from = block.xIn.step;
+      block.xThen = block.xThen.flatMap((t) => {
+        const r = parseRegion(t.region, block.groups);
+        if (!r) {
+          errors.push(`x in: "then ${t.region}" is not a region of this picture (use ${[...regions].join(', ')})`);
+          return [];
+        }
+        if (t.step <= from) errors.push(`x in: "then ${t.region} @${t.step}" must come on a later click than the one before it (click ${from})`);
+        from = t.step;
+        return [{ region: r, step: t.step }];
+      });
     }
   } else if (block.hasX) errors.push('x is declared, so say where x is with "x in: A&B"');
 
@@ -142,18 +166,31 @@ export function parseGroups(source: string): { block?: GroupsBlock; errors: stri
   if (block.say.filter((s) => s.conclusion).length > 1) errors.push('say: only one statement can follow "so:"');
 
   if (!errors.length) {
-    const p = pictureOf(block);
-    const empty = emptyGroups(p);
-    if (empty.length) errors.push(`Put at least one dot in each group (nothing is in ${empty.map((g) => block.names.plural[g] ?? g).join(' or ')})`);
+    // Every state of the picture (x in each place it moves to) must be acceptable.
+    const states = xStates(block);
+    for (let i = 0; i < Math.max(1, states.length); i++) {
+      const empty = emptyGroups(pictureOf(block, i));
+      if (empty.length) errors.push(`Put at least one dot in each group (nothing is in ${empty.map((g) => block.names.plural[g] ?? g).join(' or ')}${i ? `, once x has moved to ${states[i].region}` : ''})`);
+    }
   }
   return { block: errors.length ? undefined : block, errors };
 }
 
-/** The picture the block describes. */
-export function pictureOf(block: GroupsBlock): Picture {
+/**
+ * Where x is over the clicks: its first place (from the click `x in:` gives it) and each move, with the
+ * click each place is shown from and the click it is replaced on (`until`, absent for the last).
+ */
+export function xStates(block: GroupsBlock): { region: Region; from: number; until?: number }[] {
+  if (!block.hasX || !block.xIn) return [];
+  const all = [block.xIn, ...block.xThen];
+  return all.map((st, i) => ({ region: st.region, from: st.step, until: all[i + 1]?.step }));
+}
+
+/** The picture the block describes, with x in its `state`th place (0 = where it starts). */
+export function pictureOf(block: GroupsBlock, state = 0): Picture {
   const dots: Record<Region, number> = {};
   for (const d of block.dots) if (d.count) dots[d.region] = d.count;
-  return { groups: block.groups, dots, x: block.hasX ? block.xIn?.region : undefined };
+  return { groups: block.groups, dots, x: block.hasX ? xStates(block)[state]?.region : undefined };
 }
 
 export const dotWord = (n: number) => (n === 1 ? '1 dot' : n === 0 ? 'no dots' : `${n} dots`);
@@ -166,17 +203,27 @@ export function describeGroups(block: GroupsBlock, layout?: string): string {
   if (layout) parts.push(layout);
   for (const r of regionsFor(block.groups)) parts.push(`${describeRegion(r, block.groups, names).replace(/^./, (c) => c.toUpperCase())}: ${dotWord(p.dots[r] ?? 0)}.`);
   if (block.hasX && p.x) parts.push(`${names.x} (drawn as a diamond) is ${describeRegion(p.x, block.groups, names)}.`);
+  for (const st of xStates(block).slice(1)) parts.push(`On click ${st.from - 1 || 1} ${names.x} moves, and is then ${describeRegion(st.region, block.groups, names)}.`);
   return parts.join(' ');
 }
 
-/** The statements under the picture, with each one's truth worked out from the picture. */
+/**
+ * The statements under the picture, with each one's mark worked out from the picture: `marks` has one
+ * entry per place x can be (a single entry unless x moves): 'true' (✓), 'false' (✗) or 'likely' (≈, for a
+ * "probably" statement, which has no truth value). `true` is the first place's mark, as a boolean.
+ * A "probably" statement also gets `tag`: "17 of 20", the count `likelihood` finds from the premise that
+ * places x in a group (x itself not counted), if there is such a premise.
+ */
 export function sayLines(block: GroupsBlock) {
-  const p = pictureOf(block);
+  const states = Math.max(1, xStates(block).length);
   return block.say.map((s) => {
     let text = statementText(s.statement, block.names);
     // "So, all cats are animals"; but "Dinah is a cat" starts with a capital however x's name was written.
     const first = s.conclusion === !mentionsX(s.statement) ? (c: string) => (s.conclusion ? c.toLowerCase() : c.toUpperCase()) : undefined;
     if (first) text = text.replace(/^./, first);
-    return { ...s, text, true: truth(s.statement, p) };
+    const probably = isProbably(s.statement);
+    const marks = Array.from({ length: states }, (_, i): 'true' | 'false' | 'likely' => (probably ? 'likely' : truth(s.statement, pictureOf(block, i)) ? 'true' : 'false'));
+    const found = probably ? likelihood(s.statement, block.say.map((o) => o.statement), pictureOf(block)) : null;
+    return { ...s, text, marks, true: marks[0] === 'true', likely: probably, tag: found ? `${found.count} of ${found.of}` : undefined };
   });
 }

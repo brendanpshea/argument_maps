@@ -3,7 +3,10 @@ import {
   acceptable,
   breaks,
   describeRegion,
+  checkValidity,
   findCounterexample,
+  isInductive,
+  likelihood,
   formatStatement,
   isValid,
   parseArgument,
@@ -224,5 +227,40 @@ describe('validity', () => {
   it('reports an unreadable statement', () => {
     expect(parseArgument(['All A are B', 'Every A is B'], 'x is a B').error).toBe('cannot read "Every A is B"');
     expect(parseArgument(['All A are B'], 'x is Q').error).toBe('cannot read "x is Q"');
+  });
+});
+
+describe('"probably"', () => {
+  it('reads and writes "x is probably a B" and "x is probably not a B"', () => {
+    expect(st('x is probably a B')).toEqual({ kind: 'isA', g: 'B', probably: true });
+    expect(st('x is probably not an A')).toEqual({ kind: 'isNotA', g: 'A', probably: true });
+    expect(formatStatement(st('x is probably not an A'))).toBe('x is probably not an A');
+    expect(statementText(st('x is probably a B'), { plural: { B: 'ports' }, singular: { B: 'port' }, x: 'Friday' })).toBe('Friday is probably a port');
+    expect(statementText(st('x is probably not a B'), { plural: { B: 'ports' }, x: 'Friday' })).toBe('Friday is probably not one of the ports');
+  });
+  it('has no truth value', () => {
+    expect(() => truth(st('x is probably a B'), pic(['A', 'B'], { 'A&B': 1 }, 'A&B'))).toThrow(/likelihood/);
+  });
+  it('counts the dots in A that are in B (x not counted), or outside B for "probably not"', () => {
+    const p = pic(['A', 'B'], { 'A&B': 17, A: 3, B: 2, out: 4 }, 'A&B');
+    expect(likelihood(st('x is probably a B'), [st('x is an A')], p)).toEqual({ count: 17, of: 20 });
+    expect(likelihood(st('x is probably not a B'), [st('x is an A')], p)).toEqual({ count: 3, of: 20 });
+    expect(likelihood(st('x is probably an A'), [st('x is a B')], p)).toEqual({ count: 17, of: 19 });
+    expect(likelihood(st('x is probably a B'), [st('All A are B')], p)).toBeNull();
+    expect(likelihood(st('x is probably a B'), [st('x is a B')], p)).toBeNull();
+    expect(likelihood(st('x is an A'), [st('x is an A')], p)).toBeNull();
+  });
+  it('is inductive: flagged by parseArgument, not checked for validity', () => {
+    const parsed = parseArgument(['Most A are B', 'x is an A'], 'x is probably a B');
+    expect(parsed.error).toBeUndefined();
+    expect(parsed.inductive).toBe(true);
+    expect(isInductive(parsed.argument!)).toBe(true);
+    expect(checkValidity(parsed.argument!)).toEqual({ kind: 'inductive' });
+    expect(() => isValid(parsed.argument!)).toThrow(/inductive/);
+    expect(() => findCounterexample(parsed.argument!)).toThrow(/inductive/);
+    const plain = parseArgument(['All A are B', 'x is an A'], 'x is a B');
+    expect(plain.inductive).toBe(false);
+    expect(checkValidity(plain.argument!)).toEqual({ kind: 'valid' });
+    expect(checkValidity(parseArgument(['All A are B', 'x is a B'], 'x is an A').argument!).kind).toBe('invalid');
   });
 });

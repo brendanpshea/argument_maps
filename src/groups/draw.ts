@@ -1,12 +1,17 @@
 import { esc, FONT, fragment, wrap } from '../diagram/svg';
-import { describeGroups, pictureOf, sayLines, type GroupsBlock } from './block';
-import { inGroup, OUT, regionsFor, type GroupId, type Picture, type Region } from './model';
+import { describeGroups, pictureOf, sayLines, xStates, type GroupsBlock } from './block';
+import { describeRegion, inGroup, OUT, regionsFor, type GroupId, type Picture, type Region } from './model';
 
 /**
  * Draws a groups-and-dots picture as SVG. Circles sit in fixed positions (no layout engine);
  * dots are spread evenly inside their region, and x is a diamond with its name beside it.
  * Nothing depends on colour: each circle carries its name on a label that straddles its outline,
  * and x differs from the dots in shape.
+ *
+ * Nothing jumps: every region has a reserved place for the diamond and its name (used or not), and dots
+ * are spread around it, so dots depend only on the layout, the names and each region's own count, never
+ * on where x is. Labels (the group names, x's name) are measured: they never overlap each other, and
+ * x's name never crosses the frame.
  */
 
 type Pt = { x: number; y: number };
@@ -46,6 +51,18 @@ const X_LABEL_SIZE = 19;
 
 const radians = (deg: number) => (deg * Math.PI) / 180;
 
+export interface Box {
+  x0: number;
+  y0: number;
+  x1: number;
+  y1: number;
+}
+const overlaps = (a: Box, b: Box, gap = 0) => a.x0 < b.x1 + gap && b.x0 < a.x1 + gap && a.y0 < b.y1 + gap && b.y0 < a.y1 + gap;
+const pillBox = (p: Pill): Box => ({ x0: p.x - p.w / 2, y0: p.y - p.h / 2, x1: p.x + p.w / 2, y1: p.y + p.h / 2 });
+/** Other angles to try for a group's label, in order, when its own place is taken (0 = right, 90 = down). */
+const PILL_ANGLES = [270, 90, 225, 315, 135, 45, 180, 0, 250, 290, 110, 70, 200, 340, 160, 20];
+const PILL_GAP = 8;
+
 /** The pill (label) for a group, centred on the circle's outline at `angle` (degrees, 0 = right, 90 = down). */
 function pillFor(c: Circle, name: string, angle: number): Pill {
   const lines = wrap(name, LABEL_CHARS);
@@ -83,7 +100,12 @@ export function chooseLayout(block: GroupsBlock): Layout {
   const name = (g: GroupId) => block.names.plural[g] ?? g;
   const made = (kind: LayoutKind, specs: { g: GroupId; x: number; y: number; r: number; angle: number }[]): Layout => {
     const circles: Circle[] = specs.map(({ g, x, y, r }) => ({ g, x, y, r }));
-    const pills = specs.map((s, i) => pillFor(circles[i], name(s.g), s.angle));
+    // Each label goes at its circle's preferred angle, or the nearest other one where it would overlap a label already placed.
+    const pills: Pill[] = [];
+    specs.forEach((s, i) => {
+      const options = [s.angle, ...PILL_ANGLES.filter((a) => a !== s.angle)].map((a) => pillFor(circles[i], name(s.g), a));
+      pills.push(options.find((o) => pills.every((q) => !overlaps(pillBox(o), pillBox(q), PILL_GAP))) ?? options[0]);
+    });
     return { kind, circles, pills, frame: frameAround(circles, pills) };
   };
   const occ = occupied(picture);
@@ -95,7 +117,7 @@ export function chooseLayout(block: GroupsBlock): Layout {
         if (occ.every((r) => !inGroup(r, p) || inGroup(r, q)))
           return made('inside', [
             { g: q, x: 0, y: 0, r: 150, angle: 225 },
-            { g: p, x: -25, y: 30, r: 82, angle: 270 },
+            { g: p, x: -25, y: 30, r: 82, angle: 90 },
           ]);
       }
       if (occ.every((r) => !(inGroup(r, gs[0]) && inGroup(r, gs[1]))))
@@ -199,68 +221,220 @@ function spread(cands: Cand[], n: number): Pt[] {
   return seeds;
 }
 
+/** The reserved place for the diamond in one region, and its name beside it. */
+export interface Slot {
+  at: Pt;
+  lines: string[];
+  /** Where the name's text starts (or ends, for `anchor` "end"), and its baseline offset is set when drawing. */
+  tx: number;
+  anchor: 'start' | 'end';
+  /** Where the name's middle line is (the diamond's height, unless the name is put away from it). */
+  ty: number;
+  /** The diamond and its name together. */
+  box: Box;
+  /** The diamond's box, then the name's box: what dots keep clear of. */
+  parts: Box[];
+  /** A line from the diamond to its name, when a region is too small for the name and it stands in the open space outside the circles. */
+  leader?: { x1: number; y1: number; x2: number; y2: number };
+  /** True if the name does not fit inside the region (a very small one): other regions' dots then keep clear of it too. */
+  spills: boolean;
+}
+
 interface Placed {
+  /** The layout drawn: the chosen one, its frame widened if the name of x needed room outside the circles. */
+  layout: Layout;
   dots: Map<Region, Pt[]>;
-  x?: { at: Pt; labelRight: boolean; labelW: number };
+  slots: Map<Region, Slot>;
   dotR: number;
 }
 
-const xLabelWidth = (name: string) => Math.ceil(name.length * 10.6 + 12);
+const X_LINE = 22;
+/** Ways to wrap the individual's name, in turn, until it fits beside the diamond in its region. */
+const NAME_WRAPS = [40, 18, 13, 9];
+const STEP = 5;
+const nameWidth = (lines: string[]) => Math.ceil(Math.max(...lines.map((l) => l.length)) * 10.6 + 12);
 
-function place(layout: Layout, block: GroupsBlock): Placed {
+function placeIn(layout: Layout, block: GroupsBlock): Placed {
   const picture = pictureOf(block);
   const { frame } = layout;
-  const step = 5;
+  const cols = Math.floor(frame.w / STEP) + 1;
+  const rows = Math.floor(frame.h / STEP) + 1;
+  const px = (i: number) => frame.x + i * STEP;
+  const py = (j: number) => frame.y + j * STEP;
   /** Every grid point in a region at least `margin` from any outline. */
   const grid = (margin: number) => {
-    const byRegion = new Map<Region, Cand[]>();
-    for (let py = frame.y; py <= frame.y + frame.h; py += step)
-      for (let px = frame.x; px <= frame.x + frame.w; px += step) {
-        const c = classify(layout, px, py, margin);
-        if (c) (byRegion.get(c.region) ?? byRegion.set(c.region, []).get(c.region)!).push({ x: px, y: py, clear: c.clear });
+    const byRegion = new Map<Region, (Cand & { i: number; j: number })[]>();
+    for (let j = 0; j < rows; j++)
+      for (let i = 0; i < cols; i++) {
+        const c = classify(layout, px(i), py(j), margin);
+        if (c) (byRegion.get(c.region) ?? byRegion.set(c.region, []).get(c.region)!).push({ x: px(i), y: py(j), clear: c.clear, i, j });
       }
     return byRegion;
   };
-  const grids = new Map<number, Map<Region, Cand[]>>();
-  /** The points for a region: from the first (widest) margin that leaves room for `n` things. */
+  const grids = new Map<number, ReturnType<typeof grid>>();
+  const gridAt = (m: number) => grids.get(m) ?? grids.set(m, grid(m)).get(m)!;
+  /** The region of every grid point with a hand's breadth to spare, or null (an outline, a label or the frame is too close). */
+  const cls = Array.from({ length: rows }, (_, j) =>
+    Array.from({ length: cols }, (_, i) => {
+      // Clear of the group labels by a few pixels, so a name never touches one.
+      const under = layout.pills.some((p) => Math.abs(px(i) - p.x) < p.w / 2 + 8 && Math.abs(py(j) - p.y) < p.h / 2 + 8);
+      return under ? null : (classify(layout, px(i), py(j), 3)?.region ?? null);
+    }),
+  );
+
+  // The diamond's place in every region, used or not: the most open point with room beside it for the name.
+  const slots = new Map<Region, Slot>();
+  const name = block.names.x ?? 'x';
+  if (block.hasX) {
+    const wanted = new Set(xStates(block).map((st) => st.region));
+    for (const region of regionsFor(block.groups)) {
+      let cands: (Cand & { i: number; j: number })[] = [];
+      for (const m of MARGINS) {
+        cands = gridAt(m).get(region) ?? [];
+        if (cands.length >= ROOM) break;
+      }
+      // A region the circles do not make (A outside B when A is drawn inside B) has no place for x, unless x is put there.
+      if (!cands.length && !wanted.has(region)) continue;
+      let chosen: Slot | undefined;
+      for (const wrapAt of NAME_WRAPS) {
+        const lines = wrap(name, wrapAt);
+        const w = nameWidth(lines);
+        const wc = Math.ceil(w / STEP);
+        const hc = Math.ceil((lines.length * X_LINE) / 2 / STEP) + 1;
+        const fits = (c: { i: number; j: number }, right: boolean) => {
+          // The whole box (the diamond and its name, a few pixels to spare) is in this region.
+          const i0 = right ? c.i - 2 : c.i - 3 - wc;
+          const i1 = right ? c.i + 3 + wc : c.i + 2;
+          if (i0 < 0 || i1 >= cols || c.j - hc < 0 || c.j + hc >= rows) return false;
+          for (let j = c.j - hc; j <= c.j + hc; j++) for (let i = i0; i <= i1; i++) if (cls[j][i] !== region) return false;
+          return true;
+        };
+        const best = (right: boolean) => cands.filter((c) => fits(c, right)).reduce<(typeof cands)[number] | undefined>((b, c) => (!b || c.clear > b.clear ? c : b), undefined);
+        const r = best(true);
+        const l = best(false);
+        const right = !!r && (!l || r.clear >= l.clear);
+        const at = right ? r : l;
+        if (at) {
+          chosen = slotAt(at, right, lines, w, false);
+          break;
+        }
+      }
+      if (!chosen) {
+        // A region too small for the name: the name may cross its outline, but never the frame or a group label.
+        // Take the place (and wrapping, and side) that leaves the least of the name outside the region.
+        let bestScore = Infinity;
+        const pillBoxes = layout.pills.map(pillBox);
+        const home = cands.reduce<Pt & { clear: number }>((b, c) => (c.clear > b.clear ? c : b), cands[0] ?? { x: frame.x + frame.w / 2, y: frame.y + frame.h / 2, clear: 0 });
+        let inlineShare = 1;
+        for (const wrapAt of NAME_WRAPS.slice(1)) {
+          const lines = wrap(name, wrapAt);
+          const w = nameWidth(lines);
+          for (const c of cands.length ? cands : [{ x: frame.x + frame.w / 2, y: frame.y + frame.h / 2, clear: 0, i: Math.floor(cols / 2), j: Math.floor(rows / 2) }]) {
+            for (const right of [true, false]) {
+              const sl = slotAt(c, right, lines, w, true);
+              const b = sl.box;
+              if (b.x0 < frame.x + 3 || b.x1 > frame.x + frame.w - 3 || b.y0 < frame.y + 3 || b.y1 > frame.y + frame.h - 3) continue;
+              if (pillBoxes.some((pb) => overlaps(b, pb, 6))) continue;
+              let outside = 0;
+              for (let y = b.y0; y <= b.y1; y += STEP)
+                for (let x = b.x0; x <= b.x1; x += STEP) {
+                  const i = Math.round((x - frame.x) / STEP);
+                  const j = Math.round((y - frame.y) / STEP);
+                  if (cls[j]?.[i] !== region) outside++;
+                }
+              const score = outside * 10 - c.clear;
+              if (score < bestScore) {
+                bestScore = score;
+                chosen = sl;
+                inlineShare = outside / (((b.x1 - b.x0) / STEP + 1) * ((b.y1 - b.y0) / STEP + 1));
+              }
+            }
+          }
+        }
+        // If the name would stick out of its region a lot, stand it in the open space outside the circles, joined to the diamond by a line.
+        const open = gridAt(MARGINS[1]).get(OUT) ?? [];
+        if (inlineShare > 0.12 && region !== OUT && cands.length) {
+          let awaySlot: Slot | undefined;
+          for (const wrapAt of NAME_WRAPS.slice(1, 3)) {
+            const lines = wrap(name, wrapAt);
+            const w = nameWidth(lines);
+            const wc = Math.ceil(w / STEP);
+            const hc = Math.ceil((lines.length * X_LINE) / 2 / STEP) + 1;
+            let bestD = Infinity;
+            for (const c of open) {
+              const ci = Math.round((c.x - frame.x) / STEP);
+              const cj = Math.round((c.y - frame.y) / STEP);
+              if (ci + wc >= cols || cj - hc < 0 || cj + hc >= rows) continue;
+              const d = Math.hypot(c.x + w / 2 - home.x, c.y - home.y);
+              if (d >= bestD) continue;
+              let ok = true;
+              for (let j = cj - hc; ok && j <= cj + hc; j++) for (let i = ci; i <= ci + wc; i++) if (cls[j][i] !== OUT) ok = false;
+              if (ok) {
+                bestD = d;
+                awaySlot = slotAt(home, true, lines, w, true, { x0: c.x, y: c.y });
+              }
+            }
+            if (awaySlot) break;
+          }
+          if (awaySlot) chosen = awaySlot;
+        }
+        if (!chosen) {
+          const lines = wrap(name, NAME_WRAPS[NAME_WRAPS.length - 1]);
+          const at = cands.reduce<Pt & { clear: number }>((b, c) => (c.clear > b.clear ? c : b), cands[0] ?? { x: frame.x + frame.w / 2, y: frame.y + frame.h / 2, clear: 0 });
+          chosen = slotAt(at, true, lines, nameWidth(lines), true);
+        }
+      }
+      slots.set(region, chosen);
+    }
+  }
+  function slotAt(at: Pt, right: boolean, lines: string[], w: number, spills: boolean, labelAt?: { x0: number; y: number }): Slot {
+    let x0 = labelAt ? labelAt.x0 : right ? at.x + 15 : at.x - 15 - w;
+    // Never across the frame.
+    x0 += Math.max(frame.x + 4 - x0, Math.min(0, frame.x + frame.w - 4 - (x0 + w)));
+    const half = (lines.length * X_LINE) / 2;
+    const ty = labelAt ? labelAt.y : at.y;
+    const diamond: Box = { x0: at.x - X_SIZE, y0: at.y - X_SIZE, x1: at.x + X_SIZE, y1: at.y + X_SIZE };
+    const label: Box = { x0, y0: ty - half, x1: x0 + w, y1: ty + half };
+    const box: Box = { x0: Math.min(diamond.x0, label.x0), y0: Math.min(diamond.y0, label.y0), x1: Math.max(diamond.x1, label.x1), y1: Math.max(diamond.y1, label.y1) };
+    const slot: Slot = { at: { x: at.x, y: at.y }, lines, anchor: right ? 'start' : 'end', tx: right ? x0 + 1 : x0 + w - 1, ty, box, parts: [diamond, label], spills };
+    if (labelAt) {
+      // The leader runs from the diamond's edge to the nearest point of the name's box.
+      const nx = Math.max(label.x0, Math.min(at.x, label.x1));
+      const ny = Math.max(label.y0, Math.min(at.y, label.y1));
+      const d = Math.hypot(nx - at.x, ny - at.y) || 1;
+      slot.leader = { x1: at.x + ((nx - at.x) / d) * (X_SIZE + 2), y1: at.y + ((ny - at.y) / d) * (X_SIZE + 2), x2: nx, y2: ny };
+    }
+    return slot;
+  }
+
+  /** Is the point under the reserved place (the diamond, or with `full` its name too) in this region, or a name that spills out of its own region? */
+  const blocked = (region: Region, c: Pt, full: boolean) => {
+    for (const [r, sl] of slots) {
+      if (r !== region && !sl.spills) continue;
+      for (const b of full || r !== region ? sl.parts : sl.parts.slice(0, 1)) if (c.x > b.x0 - 9 && c.x < b.x1 + 9 && c.y > b.y0 - 9 && c.y < b.y1 + 9) return true;
+    }
+    return false;
+  };
+  /**
+   * The points for a region: from the first (widest) margin that leaves room for `n` things around the reserved
+   * places. A region too crowded to keep the diamond's name clear gives up the name's space (never the diamond's).
+   */
   const room = (region: Region, n: number): Cand[] => {
     let last: Cand[] = [];
-    for (const m of MARGINS) {
-      const g = grids.get(m) ?? grids.set(m, grid(m)).get(m)!;
-      last = g.get(region) ?? [];
-      if (last.length >= n * ROOM) break;
-    }
+    // Roomy first; then squeezed but still clear of the name; last, clear of the diamond only.
+    for (const [full, per] of [[true, ROOM], [true, 3], [false, ROOM]] as const)
+      for (const m of MARGINS) {
+        last = (gridAt(m).get(region) ?? []).filter((c) => !blocked(region, c, full));
+        if (last.length >= n * per) return last;
+      }
     return last;
   };
 
-  // x first: the point in its region with most room around it, with room beside it for its name.
-  let placedX: Placed['x'];
   const dots = new Map<Region, Pt[]>();
-  const xr = picture.x;
-  let xCands: Cand[] | undefined;
-  if (xr !== undefined) {
-    const cands = room(xr, (picture.dots[xr] ?? 0) + 1);
-    const labelW = xLabelWidth(block.names.x ?? 'x');
-    const fits = (c: Pt, right: boolean) => {
-      const x0 = right ? c.x + 15 : c.x - 15 - labelW;
-      const x1 = x0 + labelW;
-      return [x0, (x0 + x1) / 2, x1].every((sx) => [c.y - 11, c.y, c.y + 11].every((sy) => classify(layout, sx, sy, 3)?.region === xr));
-    };
-    const best = (right: boolean) => cands.filter((c) => fits(c, right)).reduce<Cand | undefined>((b, c) => (!b || c.clear > b.clear ? c : b), undefined);
-    const r = best(true);
-    const l = best(false);
-    const pickRight = r && (!l || r.clear >= l.clear);
-    const at = pickRight ? r! : l ?? cands.reduce((b, c) => (c.clear > b.clear ? c : b), cands[0] ?? { x: 0, y: 0, clear: 0 });
-    placedX = { at, labelRight: pickRight || !l, labelW };
-    // Dots in x's region keep clear of x and of its name.
-    const x0 = placedX.labelRight ? at.x + 15 : at.x - 15 - labelW;
-    xCands = cands.filter((c) => Math.hypot(c.x - at.x, c.y - at.y) > 24 && !(c.x > x0 - 10 && c.x < x0 + labelW + 10 && Math.abs(c.y - at.y) < 24));
-  }
-
   for (const r of regionsFor(block.groups)) {
     const n = picture.dots[r] ?? 0;
     if (!n) continue;
-    dots.set(r, spread(r === xr && xCands ? xCands : room(r, n), n));
+    dots.set(r, spread(room(r, n), n));
   }
 
   // One dot size for the whole picture: as big as the most crowded region allows.
@@ -268,16 +442,45 @@ function place(layout: Layout, block: GroupsBlock): Placed {
   for (const pts of dots.values())
     for (let i = 0; i < pts.length; i++) for (let j = i + 1; j < pts.length; j++) nearest = Math.min(nearest, Math.hypot(pts[i].x - pts[j].x, pts[i].y - pts[j].y));
   const dotR = Math.max(DOT_MIN, Math.min(DOT_MAX, nearest * 0.4));
-  return { dots, x: placedX, dotR };
+  return { layout, dots, slots, dotR };
+}
+
+/** Places everything, widening the frame (never moving a circle) until x's name fits outside the circles, if x can be there. */
+function place(base: Layout, block: GroupsBlock): Placed {
+  let layout = base;
+  let placed = placeIn(layout, block);
+  for (let tries = 0; tries < 15 && placed.slots.get(OUT)?.spills; tries++) {
+    const f = layout.frame;
+    layout = { ...base, frame: { x: f.x - 20, y: f.y, w: f.w + 40, h: f.h } };
+    placed = placeIn(layout, block);
+  }
+  return placed;
+}
+
+/** The measured geometry of a picture, for tests: the layout, every dot, and the reserved place for x in each region. */
+export function groupsGeometry(block: GroupsBlock) {
+  const placed = place(chooseLayout(block), block);
+  const layout = placed.layout;
+  return { layout, dots: placed.dots, slots: placed.slots, dotR: placed.dotR, pillBoxes: layout.pills.map(pillBox) };
 }
 
 // ---------------------------------------------------------------------------------------------
 // SVG
 
-/** Renders the picture's SVG. With `animate` (the default) later steps are reveal.js fragments. */
+/** Shown from click `from` until click `until` (when it fades out; none = stays). A reveal.js fragment pair, as in diagrams. */
+const during = (from: number, until: number | undefined, body: string) =>
+  until === undefined ? fragment(from, body) : `<g class="fragment fade-out" data-fragment-index="${until}">${fragment(from, body)}</g>`;
+
+/** The same for HTML (the marks beside the statements). */
+const duringHtml = (from: number, until: number | undefined, body: string, tag = 'span') => {
+  const inner = from > 1 ? `<${tag} class="fragment" data-fragment-index="${from}">${body}</${tag}>` : body;
+  return until === undefined ? inner : `<${tag} class="fragment fade-out" data-fragment-index="${until}">${inner}</${tag}>`;
+};
+
+/** Renders the picture's SVG. With `animate` (the default) later steps are reveal.js fragments; without, x is where it ends up. */
 export function renderGroupsSvg(block: GroupsBlock, { animate = true }: { animate?: boolean } = {}): string {
-  const layout = chooseLayout(block);
-  const placed = place(layout, block);
+  const placed = place(chooseLayout(block), block);
+  const layout = placed.layout;
   const step = (n: number) => (animate ? n : 1);
   const { frame } = layout;
   const parts: string[] = [];
@@ -293,18 +496,23 @@ export function renderGroupsSvg(block: GroupsBlock, { animate = true }: { animat
       ),
     );
 
-  if (placed.x && block.hasX) {
-    const { at, labelRight } = placed.x;
+  const states = xStates(block);
+  if (block.hasX && states.length) {
     const s = X_SIZE;
-    const name = block.names.x ?? 'x';
-    const lx = labelRight ? at.x + 16 : at.x - 16;
-    parts.push(
-      fragment(
-        step(block.xIn?.step ?? 1),
+    // Static: only where x ends up. Animated: each place from its click until the click x leaves it.
+    const shown = animate ? states : states.slice(-1);
+    for (const st of shown) {
+      const slot = placed.slots.get(st.region);
+      if (!slot) continue;
+      const { at } = slot;
+      const body =
+        (slot.leader ? `<line x1="${slot.leader.x1}" y1="${slot.leader.y1}" x2="${slot.leader.x2}" y2="${slot.leader.y2}" stroke="${INK}" stroke-width="2" stroke-dasharray="1 5" stroke-linecap="round"/>` : '') +
         `<polygon points="${at.x},${at.y - s} ${at.x + s},${at.y} ${at.x},${at.y + s} ${at.x - s},${at.y}" fill="#ffffff" stroke="${INK}" stroke-width="3" stroke-linejoin="round"/>` +
-          `<text x="${lx}" y="${at.y + 6.5}" text-anchor="${labelRight ? 'start' : 'end'}" font-size="${X_LABEL_SIZE}" font-weight="700" fill="${INK}" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">${esc(name)}</text>`,
-      ),
-    );
+        slot.lines
+          .map((l, k) => `<text x="${slot.tx}" y="${slot.ty + 6.5 + (k - (slot.lines.length - 1) / 2) * X_LINE}" text-anchor="${slot.anchor}" font-size="${X_LABEL_SIZE}" font-weight="700" fill="${INK}" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">${esc(l)}</text>`)
+          .join('');
+      parts.push(animate ? during(st.from, st.until, body) : `<g>${body}</g>`);
+    }
   }
 
   for (const p of layout.pills) {
@@ -323,21 +531,44 @@ export function renderGroupsSvg(block: GroupsBlock, { animate = true }: { animat
   );
 }
 
-/** The whole figure for a deck: the picture, the statements under it with ✓ or ✗, and a description in words. */
+const MARK = { true: '✓', false: '✗', likely: '≈' } as const;
+const WORD = { true: 'True', false: 'False', likely: 'Likely' } as const;
+
+/** The whole figure for a deck: the picture, the statements under it with ✓, ✗ or ≈, and a description in words. */
 export function renderGroupsFigure(block: GroupsBlock): string {
   const svg = renderGroupsSvg(block);
   const description = describeGroups(block, layoutWords(chooseLayout(block), block));
+  const states = xStates(block);
   const say = sayLines(block);
   const list = say.length
     ? `<ul class="groups-say" aria-label="Statements about the picture">${say
         .map((s) => {
           const frag = s.step > 1 ? ` fragment" data-fragment-index="${s.step}` : '';
-          const cls = `${s.true ? 'say-true' : 'say-false'}${s.conclusion ? ' say-conclusion' : ''}${frag}`;
+          const changes = new Set(s.marks).size > 1;
+          const base = s.conclusion ? ' say-conclusion' : '';
           const so = s.conclusion ? '<span class="say-so">So,</span> ' : '';
-          return `<li class="${cls}"><span class="say-mark" aria-hidden="true">${s.true ? '✓' : '✗'}</span><span class="visually-hidden">${s.true ? 'True' : 'False'}: </span>${so}${esc(s.text)}</li>`;
+          const tag = s.tag ? `<span class="say-count" aria-hidden="true">${esc(s.tag)}</span><span class="visually-hidden"> (${esc(s.tag)})</span>` : '';
+          if (!changes) {
+            const kind = s.marks[0];
+            return `<li class="say-${kind}${base}${frag}"><span class="say-mark" aria-hidden="true">${MARK[kind]}</span><span class="visually-hidden">${WORD[kind]}: </span>${so}${esc(s.text)}${tag}</li>`;
+          }
+          // The mark changes when x moves: each place's mark shows from the click x gets there until the click it leaves.
+          const span = (i: number) => ({ from: i === 0 ? 1 : states[i].from, until: states[i].until });
+          const marks = s.marks.map((kind, i) => duringHtml(span(i).from, span(i).until, `<span class="mk say-${kind}">${MARK[kind]}</span>`)).join('');
+          const words = s.marks.map((kind, i) => duringHtml(span(i).from, span(i).until, `${WORD[kind]}: `)).join('');
+          return `<li class="say-moves${base}${frag}"><span class="say-mark" aria-hidden="true">${marks}</span><span class="visually-hidden">${words}</span>${so}${esc(s.text)}${tag}</li>`;
         })
         .join('')}</ul>`
     : '';
   const hidden = svg.replace(/ role="img" aria-label="[^"]*"/, ' aria-hidden="true"');
-  return `<figure class="argmap groups">${hidden}${list}<figcaption class="visually-hidden">Diagram: ${esc(description)}</figcaption></figure>`;
+  const names = block.names;
+  const where = (r: Region) => describeRegion(r, block.groups, names);
+  const moves =
+    states.length > 1
+      ? `<p class="groups-moves">The picture shows ${esc(names.x ?? 'x')} after it has moved. In the slides it starts ${esc(where(states[0].region))}${states
+          .slice(1)
+          .map((st) => `, then is ${esc(where(st.region))}`)
+          .join('')}.</p>`
+      : '';
+  return `<figure class="argmap groups">${hidden}${list}${moves}<figcaption class="visually-hidden">Diagram: ${esc(description)}</figcaption></figure>`;
 }
