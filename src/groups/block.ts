@@ -27,7 +27,6 @@ import {
  *   x in: A&B @3             where x is (appears on click 3)
  *   x in: A&B, then A @2     x moves to A on click 2 (any number of `then REGION @n` steps)
  *   say: All A are B | x is an A | so: x is a B @4     statements to print under the picture, each marked ✓ or ✗
- *   tidy                     draw a circle inside another (or two apart) when the dots allow
  */
 export interface GroupsBlock {
   groups: GroupId[];
@@ -38,7 +37,6 @@ export interface GroupsBlock {
   /** Later places x moves to: `then A @2`. Each has the click it happens on. */
   xThen: { region: Region; step: number }[];
   say: { statement: Statement; step: number; conclusion: boolean }[];
-  tidy: boolean;
 }
 
 /** More dots than this in one picture is not a picture anyone reads at a glance. */
@@ -51,7 +49,7 @@ const stepOf = (text: string): { text: string; step: number } => {
 
 export function parseGroups(source: string): { block?: GroupsBlock; errors: string[] } {
   const errors: string[] = [];
-  const block: GroupsBlock = { groups: [], names: { plural: {}, singular: {} }, hasX: false, dots: [], say: [], tidy: false, xThen: [] };
+  const block: GroupsBlock = { groups: [], names: { plural: {}, singular: {} }, hasX: false, dots: [], say: [], xThen: [] };
   const seenDots = new Set<Region>();
   let sawDots = false;
 
@@ -62,7 +60,7 @@ export function parseGroups(source: string): { block?: GroupsBlock; errors: stri
     let m: RegExpMatchArray | null;
 
     if (/^tidy$/i.test(line)) {
-      block.tidy = true;
+      errors.push(`${where}: tidy was removed: use a venn block for all/no arguments`);
     } else if ((m = line.match(/^([ABC])\s*:\s*(.*)$/))) {
       const g = m[1] as GroupId;
       const [plural, singular] = m[2].split('|').map((t) => t.trim());
@@ -116,7 +114,7 @@ export function parseGroups(source: string): { block?: GroupsBlock; errors: stri
         else block.say.push({ statement, step, conclusion: !!so });
       }
     } else {
-      errors.push(`${where}: expected "A: name", "x: name", "dots: A&B 3, B 4", "x in: A&B", "say: …" or "tidy", got "${raw.trim()}"`);
+      errors.push(`${where}: expected "A: name", "x: name", "dots: A&B 3, B 4", "x in: A&B", "say: …", got "${raw.trim()}"`);
     }
   });
 
@@ -196,11 +194,10 @@ export function pictureOf(block: GroupsBlock, state = 0): Picture {
 export const dotWord = (n: number) => (n === 1 ? '1 dot' : n === 0 ? 'no dots' : `${n} dots`);
 
 /** A plain-text description of the picture for screen readers: every region and its count, and x. */
-export function describeGroups(block: GroupsBlock, layout?: string): string {
+export function describeGroups(block: GroupsBlock): string {
   const p = pictureOf(block);
   const names = block.names;
   const parts = [`Groups and dots. Groups: ${block.groups.map((g) => names.plural[g] ?? g).join(', ')}.`];
-  if (layout) parts.push(layout);
   for (const r of regionsFor(block.groups)) parts.push(`${describeRegion(r, block.groups, names).replace(/^./, (c) => c.toUpperCase())}: ${dotWord(p.dots[r] ?? 0)}.`);
   if (block.hasX && p.x) parts.push(`${names.x} (drawn as a diamond) is ${describeRegion(p.x, block.groups, names)}.`);
   for (const st of xStates(block).slice(1)) parts.push(`On click ${st.from - 1 || 1} ${names.x} moves, and is then ${describeRegion(st.region, block.groups, names)}.`);

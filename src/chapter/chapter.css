@@ -95,6 +95,17 @@ body { margin: 0; background: var(--ch-bg); color: var(--ch-text); font: 1.0625r
 .chapter .groups-say .say-conclusion { border-top: 3px solid #3d434b; padding-top: 0.2rem; font-weight: 600; }
 .chapter .groups-say .say-so { font-weight: 700; }
 
+/* Venn diagrams: the premises under the picture, each with a "drawn" tick, then the conclusion and its verdict. */
+.chapter .venn-say { list-style: none; margin: 0.6rem auto 0; padding: 0; width: fit-content; max-width: 100%; }
+.chapter .venn-say li { display: flex; gap: 0 0.5em; align-items: baseline; margin: 0.15rem 0; }
+.chapter .venn-premise .venn-drawn { order: -1; }
+.chapter .venn-conclusion { flex-wrap: wrap; }
+.chapter .venn-drawn { font-size: 0.72em; font-weight: 600; color: #4a5058; border: 1.5px solid #8a9099; border-radius: 0.8em; padding: 0 0.5em; white-space: nowrap; }
+.chapter .venn-conclusion { border-top: 3px solid #3d434b; padding-top: 0.2rem; font-weight: 600; }
+.chapter .venn-so { font-weight: 700; }
+.chapter .venn-verdict { font-size: 0.8em; font-weight: 700; padding: 0 0.55em; border: 2px solid #3d434b; border-radius: 0.8em; white-space: nowrap; }
+.chapter .venn-invalid { border-style: dashed; }
+
 /* On a phone a wide map keeps a readable size and scrolls sideways inside its own box. */
 @media (max-width: 40rem) {
   .chapter figure.argmap { overflow-x: auto; }

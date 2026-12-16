@@ -22,8 +22,8 @@ const errorsOf = (src: string) => parseGroups(src).errors.join('\n');
 const build = (body: string) => buildDeck('t', `# T\n\n---\n\n## Slide\n\n\`\`\`groups\n${body}\n\`\`\`\n`, () => undefined);
 
 describe('groups block syntax', () => {
-  it('parses groups, x, dots, say and tidy', () => {
-    const b = ok(`${GOOD}\ntidy\n# a comment`);
+  it('parses groups, x, dots and say', () => {
+    const b = ok(`${GOOD}\n# a comment`);
     expect(b.groups).toEqual(['A', 'B']);
     expect(b.names).toEqual({ plural: { A: 'cats', B: 'animals' }, singular: { A: 'cat', B: 'animal' }, x: 'Dinah' });
     expect(b.dots).toEqual([
@@ -33,7 +33,6 @@ describe('groups block syntax', () => {
     ]);
     expect(b.xIn).toEqual({ region: 'A&B', step: 1 });
     expect(b.say.map((s) => [s.statement.kind, s.conclusion])).toEqual([['all', false], ['isA', false], ['isA', true]]);
-    expect(b.tidy).toBe(true);
     expect(pictureOf(b)).toEqual({ groups: ['A', 'B'], dots: { 'A&B': 3, B: 4, out: 2 }, x: 'A&B' });
   });
 
@@ -97,27 +96,16 @@ describe('groups block syntax', () => {
 });
 
 describe('layouts', () => {
-  const layoutOf = (src: string) => chooseLayout(ok(src));
-  it('uses the standard positions unless tidy and the dots allow more', () => {
-    expect(layoutOf('A: a\nB: b\ndots: A&B 1, A 1, B 1').kind).toBe('standard');
-    expect(layoutOf('A: a\nB: b\ndots: A&B 1, B 1\ntidy').kind).toBe('inside');
-    expect(layoutOf('A: a\nB: b\ndots: A&B 1, B 1').kind).toBe('standard');
-    expect(layoutOf('A: a\nB: b\ndots: A&B 1, A 1, B 1\ntidy').kind).toBe('standard');
-    expect(layoutOf('A: a\nB: b\ndots: A 1, B 1, out 1\ntidy').kind).toBe('apart');
-    expect(layoutOf('A: a\nB: b\nC: c\ndots: A&B&C 1, B&C 1, C 1\ntidy').kind).toBe('chain');
-    expect(layoutOf('A: a\nB: b\nC: c\ndots: A&B&C 1, A&B 1, B&C 1, C 1, B 1\ntidy').kind).toBe('standard');
+  it('always uses the standard positions: two overlapping circles, or three in a triangle', () => {
+    expect(chooseLayout(ok('A: a\nB: b\ndots: A&B 1, A 1, B 1')).circles.map((c) => [c.g, c.x, c.r])).toEqual([['A', -65, 120], ['B', 65, 120]]);
+    expect(chooseLayout(ok('A: a\nB: b\nC: c\ndots: A&B&C 1, B&C 1, C 1')).circles).toHaveLength(3);
   });
 
-  it('nests the right circles: A inside B, either way round, and a chain in the order of the dots', () => {
-    const inner = (src: string) => chooseLayout(ok(src)).circles.map((c) => `${c.g}:${c.r}`);
-    expect(inner('A: a\nB: b\ndots: A&B 1, B 1\ntidy')).toEqual(['B:150', 'A:82']);
-    expect(inner('A: a\nB: b\ndots: A&B 1, A 1\ntidy')).toEqual(['A:150', 'B:82']);
-    expect(inner('A: a\nB: b\nC: c\ndots: A&B&C 1, A&C 1, C 1\ntidy').map((s) => s.split(':')[0])).toEqual(['C', 'A', 'B']);
-  });
-
-  it('x counts when choosing a tidy layout', () => {
-    expect(layoutOf('A: a\nB: b\nx: z\ndots: A&B 1, B 1\nx in: A\ntidy').kind).toBe('standard');
-    expect(layoutOf('A: a\nB: b\nx: z\ndots: A&B 1, B 1\nx in: B\ntidy').kind).toBe('inside');
+  it('retired tidy: a block that says it is a deck error', () => {
+    expect(errorsOf('A: a\nB: b\ndots: A&B 1, B 1\ntidy')).toContain('tidy was removed: use a venn block for all/no arguments');
+    const deck = build('A: a\nB: b\ndots: A&B 1, B 1\ntidy');
+    expect(deck.errors).toHaveLength(1);
+    expect(deck.errors[0].message).toContain('tidy was removed');
   });
 });
 
@@ -129,9 +117,6 @@ describe('drawing', () => {
     ['two groups', 'A: a\nB: b\ndots: A 20, B 20, A&B 20, out 20'],
     ['three groups', 'A: a\nB: b\nC: c\ndots: A 5, B 5, C 5, A&B 20, A&C 20, B&C 20, A&B&C 20, out 5'],
     ['three groups, with x', 'A: wizards\nB: people who own a hat\nC: Oz\nx: the Scarecrow\ndots: A&B&C 20, A 3\nx in: A&B&C'],
-    ['tidy inside', 'A: a\nB: b\ndots: A&B 20, B 20, out 20\ntidy'],
-    ['tidy chain', 'A: a\nB: b\nC: c\ndots: A&B&C 20, B&C 20, C 20, out 20\ntidy'],
-    ['tidy apart', 'A: a\nB: b\ndots: A 20, B 20, out 20\ntidy'],
   ])('%s: 20 dots in a region, every dot in its region and none touching', (_n, src) => {
     const block = ok(src);
     const layout = chooseLayout(block);
@@ -225,21 +210,17 @@ describe('in a deck', () => {
 });
 
 const LONG = 'A: ferries on the winter timetable\nB: ferries from Pier 2 on weekdays\nC: ferries from the whole harbour\nx: the Guardian of the Gates\n';
-/** One block per layout kind (the dots decide which a `tidy` picture gets), with x in `region`. */
+/** One block per layout (two and three groups), with x in `region`. */
 const LAYOUTS: [string, string, string[]][] = [
   ['standard two', 'A: ferries on the winter timetable\nB: ferries from Pier 2 on weekdays\nx: the Guardian of the Gates\ndots: A&B 3, A 2, B 2, out 2', ['out', 'A', 'B', 'A&B']],
   ['standard three', `${LONG}dots: A&B&C 2, A&B 1, A&C 1, B&C 1, A 1, B 1, C 1, out 1`, ['out', 'A', 'B', 'C', 'A&B', 'A&C', 'B&C', 'A&B&C']],
-  ['inside', 'A: ferries on the winter timetable\nB: ferries from Pier 2 on weekdays\nx: the Guardian of the Gates\ndots: A&B 3, B 2, out 2\ntidy', ['out', 'B', 'A&B']],
-  ['apart', 'A: ferries on the winter timetable\nB: ferries from Pier 2 on weekdays\nx: the Guardian of the Gates\ndots: A 3, B 2, out 2\ntidy', ['out', 'A', 'B']],
-  ['chain', `${LONG}dots: A&B&C 3, B&C 2, C 2, out 2\ntidy`, ['out', 'C', 'B&C', 'A&B&C']],
 ];
 const boxOfPill = (b: Box) => b;
 const apart = (a: Box, b: Box) => a.x1 <= b.x0 || b.x1 <= a.x0 || a.y1 <= b.y0 || b.y1 <= a.y0;
 
 describe('labels never overlap or leave the frame', () => {
-  it.each(LAYOUTS)('%s: group labels, with long names, are apart and inside the frame', (kind, src) => {
+  it.each(LAYOUTS)('%s: group labels, with long names, are apart and inside the frame', (_kind, src) => {
     const g = groupsGeometry(ok(`${src}\nx in: out`));
-    expect(g.layout.kind).toBe(kind.startsWith('standard') ? 'standard' : kind);
     const { frame } = g.layout;
     g.pillBoxes.forEach((a, i) => {
       expect(a.x0 >= frame.x && a.x1 <= frame.x + frame.w && a.y0 >= frame.y && a.y1 <= frame.y + frame.h, `label ${i} inside the frame`).toBe(true);
@@ -263,8 +244,7 @@ describe('labels never overlap or leave the frame', () => {
   });
 
   it('keeps all of a three-line group name (the last line is not covered by another label)', () => {
-    const g = groupsGeometry(ok('A: ferries on the winter timetable in the summer\nB: ferries from Pier 2 on the weekend\ndots: A&B 3, B 2, out 1\ntidy'));
-    expect(g.layout.kind).toBe('inside');
+    const g = groupsGeometry(ok('A: ferries on the winter timetable in the summer\nB: ferries from Pier 2 on the weekend\ndots: A&B 3, B 2, out 1'));
     expect(g.layout.pills.some((p) => p.lines.length >= 3)).toBe(true);
     const [a, b] = g.pillBoxes;
     expect(apart(a, b)).toBe(true);

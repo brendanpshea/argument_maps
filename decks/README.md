@@ -183,37 +183,116 @@ appearance), exported to PNG by `npm run build`, sized to the slide, revealed
 click by click, and read out to screen readers from a text description, all
 like `argmap` diagrams. The build fails on any error in a `flow` block.
 
-## Groups and dots
+## Pictures for arguments about groups
 
-Use a `groups` block for arguments about groups ("All A are B", "Most A are B", "x is an A"): a picture of
-circles and dots, with the statements written under it and a ✓ or ✗ worked out *from the dots*, so a
-slide can't show a picture that disagrees with its caption. (The rules are in `src/groups/model.ts`, which
-the practice activities will share.)
+There are two blocks, for two different jobs. **A Venn diagram shows what the premises force, so it is a test of
+validity: if the conclusion is in the picture, the argument is valid. A count picture shows how past cases were
+distributed, so it is not a test of anything: it can make a conclusion likely, never guaranteed.** Use `venn` for
+"All", "No" and "x is an A" arguments that claim a guarantee, and `groups` for "Most" and "probably". The two look
+different on purpose (hatching and a mark on a Venn diagram; dots on a count picture), and "Some" and "Most" are
+not drawn in a Venn diagram at all (the error says to use a count picture).
+
+(The rules for both are in `src/groups/model.ts`, which the practice activities will share.)
+
+### Venn diagrams (guarantee)
+
+A `venn` block draws a standard Venn diagram *from the premises*: you place nothing. It is the paper procedure
+students can do themselves: draw the circles, shade what each premise says is empty, put a mark for the
+individual, then look: is the conclusion already in the picture?
 
 ````markdown
-```groups
-A: cats | cat
-B: animals | animal
-C: pets
-x: Dinah
-dots: A&B&C 2, A&B 3, B 4 @2, out 2
-x in: A&B&C @3
-say: All A are B | x is an A | so: x is a B @4
-tidy
+```venn
+A: ferries on the winter timetable | ferry on the winter timetable
+B: ferries from Pier 2 | ferry from Pier 2
+x: the 7:10
+premises: All A are B @1 | x is an A @2
+so: x is a B @3
 ```
 ````
 
 | Line | Meaning |
 |---|---|
-| `A: cats` | A group (up to three: `A`, `B`, `C`), named in the plural. Add `| cat` for the singular, so "x is a B" can read "Dinah is an animal"; without it, it reads "Dinah is one of the animals". |
+| `A: ferries on the winter timetable` | A group (up to three: `A`, `B`, `C`), named in the plural. Add `\| ferry on the winter timetable` for the singular, so "x is a B" can read "The 7:10 is a ferry from Pier 2"; without it, it reads "The 7:10 is one of the ferries from Pier 2". One group gives one circle, two give two overlapping circles, three give a triangle: always the standard positions, inside a frame. |
+| `x: the 7:10` | The individual (at most one), drawn as a diamond with its name beside it. Needed if any statement is about x, and an error if none is. |
+| `premises: All A are B @1 \| x is an A @2` | The premises, separated by `\|`, written with the letters (the words are filled in under the picture). `@n` reveals that premise, its drawing *and* its line of text, on click n (no `@n` means it is there from the start). Premises are drawn in the order written. A `premises:` line may be repeated. |
+| `so: x is a B @3` | The conclusion (optional). It is printed under a rule with its verdict, and `@n` reveals it (and the verdict) on click n. |
+| `labels: off` | No small "empty" label in the first shaded region (on by default; it is left out anyway if the region is too small for it). |
+| `verdict: off` | Print the conclusion without the verdict tag: for a Try-it slide where students judge it themselves. |
+| `# …` or `// …` | A comment. |
+
+Statements allowed: `All A are B`, `No A are B`, `x is an A` (or `a`), `x is not an A`. `Some…`, `Most…` and
+`probably` are errors in a `venn` block: put those in a `groups` picture.
+
+**How each premise is drawn.** *All A are B*: the part of A outside B is hatched (diagonal lines), meaning
+**empty**. *No A are B*: the overlap is hatched. With three circles every region concerned is hatched (*All A
+are B* hatches both the part of A outside B and C, and the part of A in C outside B). The hatching is clipped
+exactly to its region, and nothing depends on colour: it is a pattern, and the first hatched region carries the
+word "empty".
+
+**Where the mark goes.** *x is an A* / *x is not an A* put x somewhere, and the picture works out where: the set
+of regions x could be in, given every premise drawn so far (not hatched, and consistent with the statements about
+x). If that is exactly one region, the mark sits in it. If it is two or more, the mark sits **on the line** between
+them (on the shared arc of two adjacent regions; with three or four regions, where they all meet), so the diamond
+visibly straddles it: x is on one side or the other and the picture does not say which. If no point of the picture
+touches exactly those regions the deck reports "x could be in too many places to draw; add a premise or use two groups",
+and if there are none, "the premises contradict each other".
+
+The mark follows the clicks. With `x is a B @1 | All B are A @2` the mark sits on the line inside B at click 1,
+and at click 2 the hatching pushes it into the overlap: it fades out of the first place as it fades into the second
+(the same mechanism as `x in: …, then …` in a count picture). The chapter page and the handout show the final state,
+with a caption saying where the mark started.
+
+**The verdict.** "Shown" is read from the finished picture, not argued: *All A are B* is shown if every region it
+needs empty is hatched; *No A are B* if the overlap is; *x is an A* if the mark lies wholly inside A (not on A's
+line); *x is not an A* if it lies wholly outside. The tag says "✓ shown in the picture: valid" or "✗ not shown: invalid"
+(a dashed outline, so nothing depends on colour). Under the picture the premises are printed in words, each with a small
+"drawn ✓" tag, then a rule and the conclusion. The picture, the tag and the validity checker in
+`src/groups/model.ts` agree for every argument made of all, no and x statements (`src/groups/venn.test.ts` checks them
+all), with one caveat: the checker assumes every group has at least one member, so if the premises themselves empty a
+whole group (*No A are B* and *All B are A* leave nothing in B), the checker calls the argument valid whatever the
+conclusion, while a picture only shows what it contains. Avoid such premises on slides.
+
+Screen readers get a description: which regions are hatched, where the mark is ("on the line between … and …"), and the
+verdict. Errors (including a group the block does not declare, or a statement that can't be read) appear in a red box
+on the slide and in `npm run check:decks`, `npm run build` and `npm test`, with the slide number.
+
+A Venn picture is never drawn larger than about 420px tall, with its statements or without, and like a diagram it
+shrinks to fit; it appears in the chapter page too. Venn and count pictures are not numbered with `argmap` and `flow`
+diagrams and are not exported as PNG.
+
+### Count pictures (likelihood)
+
+A `groups` block draws circles and **dots**: how past cases were distributed. Use it for "Most A are B" and "x is
+probably a B", where the point is how many, not what is forced. It does not test validity: a picture where the
+premises hold and the conclusion fails is not an argument that the conclusion is false, and a picture where it
+holds proves nothing. The statements under it are marked ✓ or ✗ *from the dots*, so a slide can't show a picture
+that disagrees with its caption.
+
+````markdown
+```groups
+A: gale mornings | gale morning
+B: mornings the ferry stays in port | morning the ferry stays in port
+x: Friday
+dots: A&B 16, A 3, B 2, out 4
+x in: A&B @2
+say: Most A are B | x is an A @2 | so: x is probably a B @3
+```
+````
+
+| Line | Meaning |
+|---|---|
+| `A: cats` | A group (up to three: `A`, `B`, `C`), named in the plural. Add `\| cat` for the singular, so "x is a B" can read "Dinah is an animal"; without it, it reads "Dinah is one of the animals". |
 | `x: Dinah` | The individual (at most one), drawn as a diamond with its name beside it. |
 | `dots: A&B 3, B 4, out 2` | How many dots are in each region. A region is the groups it is inside joined by `&` (`A`, `A&B`, `A&B&C`), or `out` for outside every circle. A region not listed has no dots. Two groups make 4 regions, three make 8. |
 | `x in: A&B` | The region x is in. Required when `x:` is written. |
 | `x in: A&B, then A @2` | x moves: the diamond is in `A&B` until click 2, then in `A`. Add as many `then REGION @n` steps as you like; each click number must be later than the one before (the first place can have its own `@n` too: `x in: A&B @3, then A @5`). Every ✓ and ✗ that changes with the move changes on the same click (the old mark fades out as the new one fades in), and a "probably" count never changes, because x is not counted. Each place x passes through has to make an acceptable picture (every group still has a member), or the deck check reports an error. In the chapter page, and in the handout, the picture shows x where it ends up, with a one-line caption saying where it started. |
 | `say: All A are B \| x is an A \| so: x is a B` | Statements to print under the picture, separated by `\|`, written with the real names ("All cats are animals"). Each is checked against the picture: ✓ if true of it, ✗ if not. The item after `so:` is the conclusion ("So, Dinah is an animal"). The forms: `All A are B`, `No A are B`, `Some A are B`, `Some A are not B`, `Most A are B`, `x is an A` (or `a`), `x is not an A`, and the inductive `x is probably a B` / `x is probably not a B` (see below). |
-| `tidy` | Draw a simpler picture when the dots allow it: A wholly inside B (nothing in A outside B), or two groups apart (nothing in both), or three groups in a chain, A in B in C. Otherwise the standard positions are used (two circles overlapping side by side; three in a triangle). The dots and x are drawn either way. |
 | `… @2` | On a `dots:` entry, `x in:` or a `say:` item: appears on the 2nd click, as in `argmap` (an entry's dots appear together). |
 | `# …` or `// …` | A comment. |
+
+`tidy` (drawing one circle inside another, or two apart) was removed: it made a count picture look like a
+deductive one. A block that says `tidy` is a deck error ("tidy was removed: use a venn block for all/no arguments"),
+and circles are always in the standard positions.
 
 **"Probably".** `so: x is probably a B` prints as "So, Friday is probably a morning the ferry stays in port". A "probably" statement is not true or false of a picture, so it gets a neutral **≈** instead of ✓ or ✗ (screen readers hear "Likely: …"). If a premise in the same `say:` puts x in a group ("x is an A"), a small tag after it gives the count behind the word: **17 of 20**, the dots in A that are also in B out of the dots in A, *not counting x* (for "probably not a B", the dots in A outside B). With no such premise there is just the ≈. In the model (`src/groups/model.ts`) an argument with a "probably" statement is *inductive* and has no validity: `parseArgument` returns `inductive: true`, `checkValidity` returns `{ kind: 'inductive' }`, and `isValid` / `findCounterexample` throw instead of treating "probably" as plain; `likelihood` gives the count.
 

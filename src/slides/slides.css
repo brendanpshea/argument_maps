@@ -35,6 +35,17 @@ body.handout .reveal figure.groups .groups-moves { display: block; font-size: 0.
 .reveal figure.groups .say-so { font-weight: 700; margin-right: -0.3em; }
 .reveal .argmap-split figure.groups .groups-say, .reveal .argmap-stack figure.groups .groups-say { font-size: 0.9em; }
 
+/* Venn diagrams (```venn): the premises under the picture, each with a "drawn" tick, then the conclusion and its verdict. */
+.reveal figure.venn .venn-say { list-style: none; margin: 0.3em auto 0; padding: 0; width: fit-content; max-width: 100%; text-align: left; font-size: 0.78em; line-height: 1.5; }
+.reveal figure.venn .venn-say li { display: flex; gap: 0 0.5em; align-items: baseline; }
+.reveal figure.venn .venn-premise .venn-drawn { order: -1; flex: none; }
+.reveal figure.venn .venn-conclusion { flex-wrap: wrap; }
+.reveal figure.venn .venn-drawn { font-size: 0.65em; font-weight: 600; color: #4a5058; border: 1.5px solid #8a9099; border-radius: 0.8em; padding: 0 0.5em; white-space: nowrap; }
+.reveal figure.venn .venn-conclusion { border-top: 3px solid #3d434b; margin-top: 0.15em; padding-top: 0.15em; font-weight: 600; }
+.reveal figure.venn .venn-so { font-weight: 700; margin-right: -0.2em; }
+.reveal figure.venn .venn-verdict { font-size: 0.72em; font-weight: 700; padding: 0 0.55em; border: 2px solid #3d434b; border-radius: 0.8em; white-space: nowrap; }
+.reveal figure.venn .venn-invalid { border-style: dashed; }
+
 /* Deck list */
 /* (The list itself is styled by src/ui/course-site.css, loaded by the deck-index branch of main.ts.) */
 body.deck-index { background: #fbf6ec; margin: 0; }

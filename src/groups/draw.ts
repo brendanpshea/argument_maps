@@ -1,6 +1,6 @@
 import { esc, FONT, fragment, wrap } from '../diagram/svg';
 import { describeGroups, pictureOf, sayLines, xStates, type GroupsBlock } from './block';
-import { describeRegion, inGroup, OUT, regionsFor, type GroupId, type Picture, type Region } from './model';
+import { describeRegion, OUT, regionsFor, type GroupId, type Region } from './model';
 
 /**
  * Draws a groups-and-dots picture as SVG. Circles sit in fixed positions (no layout engine);
@@ -15,27 +15,25 @@ import { describeRegion, inGroup, OUT, regionsFor, type GroupId, type Picture, t
  */
 
 type Pt = { x: number; y: number };
-interface Circle extends Pt {
+export interface Circle extends Pt {
   g: GroupId;
   r: number;
 }
-interface Pill extends Pt {
+export interface Pill extends Pt {
   g: GroupId;
   w: number;
   h: number;
   lines: string[];
 }
-export type LayoutKind = 'standard' | 'inside' | 'apart' | 'chain';
-interface Layout {
-  kind: LayoutKind;
+export interface Layout {
   circles: Circle[];
   pills: Pill[];
   /** The frame (the "everything" box); things outside every circle are inside it. */
   frame: { x: number; y: number; w: number; h: number };
 }
 
-const STROKE = '#3d434b';
-const INK = '#1f2328';
+export const STROKE = '#3d434b';
+export const INK = '#1f2328';
 const LABEL_SIZE = 20;
 const LABEL_LINE = 24;
 const LABEL_CHARS = 16;
@@ -46,8 +44,8 @@ const MARGINS = [17, 13, 9, 6];
 const ROOM = 14;
 const DOT_MAX = 7;
 const DOT_MIN = 4;
-const X_SIZE = 10;
-const X_LABEL_SIZE = 19;
+export const X_SIZE = 10;
+export const X_LABEL_SIZE = 19;
 
 const radians = (deg: number) => (deg * Math.PI) / 180;
 
@@ -57,24 +55,21 @@ export interface Box {
   x1: number;
   y1: number;
 }
-const overlaps = (a: Box, b: Box, gap = 0) => a.x0 < b.x1 + gap && b.x0 < a.x1 + gap && a.y0 < b.y1 + gap && b.y0 < a.y1 + gap;
-const pillBox = (p: Pill): Box => ({ x0: p.x - p.w / 2, y0: p.y - p.h / 2, x1: p.x + p.w / 2, y1: p.y + p.h / 2 });
+export const overlaps = (a: Box, b: Box, gap = 0) => a.x0 < b.x1 + gap && b.x0 < a.x1 + gap && a.y0 < b.y1 + gap && b.y0 < a.y1 + gap;
+export const pillBox = (p: Pill): Box => ({ x0: p.x - p.w / 2, y0: p.y - p.h / 2, x1: p.x + p.w / 2, y1: p.y + p.h / 2 });
 /** Other angles to try for a group's label, in order, when its own place is taken (0 = right, 90 = down). */
 const PILL_ANGLES = [270, 90, 225, 315, 135, 45, 180, 0, 250, 290, 110, 70, 200, 340, 160, 20];
 const PILL_GAP = 8;
 
 /** The pill (label) for a group, centred on the circle's outline at `angle` (degrees, 0 = right, 90 = down). */
-function pillFor(c: Circle, name: string, angle: number): Pill {
+export function pillFor(c: Circle, name: string, angle: number): Pill {
   const lines = wrap(name, LABEL_CHARS);
   const w = Math.ceil(Math.max(...lines.map((l) => l.length)) * 11.2 + 28);
   const h = lines.length * LABEL_LINE + 12;
   return { g: c.g, x: c.x + c.r * Math.cos(radians(angle)), y: c.y + c.r * Math.sin(radians(angle)), w, h, lines };
 }
 
-/** Which regions have something in them (dots or x): the regions the tidy layouts must respect. */
-const occupied = (p: Picture): Region[] => regionsFor(p.groups).filter((r) => (p.dots[r] ?? 0) > 0 || p.x === r);
-
-function frameAround(circles: Circle[], pills: Pill[]) {
+export function frameAround(circles: Circle[], pills: Pill[]) {
   const xs = [...circles.flatMap((c) => [c.x - c.r, c.x + c.r]), ...pills.flatMap((p) => [p.x - p.w / 2, p.x + p.w / 2])];
   const ys = [...circles.flatMap((c) => [c.y - c.r, c.y + c.r]), ...pills.flatMap((p) => [p.y - p.h / 2, p.y + p.h / 2])];
   let x = Math.min(...xs) - FRAME_PAD;
@@ -89,75 +84,33 @@ function frameAround(circles: Circle[], pills: Pill[]) {
   return { x, y, w, h };
 }
 
-function permutations<T>(items: T[]): T[][] {
-  return items.length <= 1 ? [items] : items.flatMap((it, i) => permutations([...items.slice(0, i), ...items.slice(i + 1)]).map((rest) => [it, ...rest]));
+/** The standard positions: one circle, two overlapping side by side, or three in a triangle; each group's label on its outline. */
+export function standardLayout(gs: GroupId[], name: (g: GroupId) => string): Layout {
+  const specs: { g: GroupId; x: number; y: number; r: number; angle: number }[] =
+    gs.length === 1
+      ? [{ g: gs[0], x: 0, y: 0, r: 125, angle: 225 }]
+      : gs.length === 2
+        ? [
+            { g: gs[0], x: -65, y: 0, r: 120, angle: 225 },
+            { g: gs[1], x: 65, y: 0, r: 120, angle: 315 },
+          ]
+        : [
+            { g: gs[0], x: -75, y: -43, r: 140, angle: 225 },
+            { g: gs[1], x: 75, y: -43, r: 140, angle: 315 },
+            { g: gs[2], x: 0, y: 87, r: 140, angle: 90 },
+          ];
+  const circles: Circle[] = specs.map(({ g, x, y, r }) => ({ g, x, y, r }));
+  // Each label goes at its circle's preferred angle, or the nearest other one where it would overlap a label already placed.
+  const pills: Pill[] = [];
+  specs.forEach((s, i) => {
+    const options = [s.angle, ...PILL_ANGLES.filter((a) => a !== s.angle)].map((a) => pillFor(circles[i], name(s.g), a));
+    pills.push(options.find((o) => pills.every((q) => !overlaps(pillBox(o), pillBox(q), PILL_GAP))) ?? options[0]);
+  });
+  return { circles, pills, frame: frameAround(circles, pills) };
 }
 
-/** Chooses where the circles go: the standard positions, or (with `tidy`, when the dots allow) a simpler arrangement. */
-export function chooseLayout(block: GroupsBlock): Layout {
-  const picture = pictureOf(block);
-  const gs = block.groups;
-  const name = (g: GroupId) => block.names.plural[g] ?? g;
-  const made = (kind: LayoutKind, specs: { g: GroupId; x: number; y: number; r: number; angle: number }[]): Layout => {
-    const circles: Circle[] = specs.map(({ g, x, y, r }) => ({ g, x, y, r }));
-    // Each label goes at its circle's preferred angle, or the nearest other one where it would overlap a label already placed.
-    const pills: Pill[] = [];
-    specs.forEach((s, i) => {
-      const options = [s.angle, ...PILL_ANGLES.filter((a) => a !== s.angle)].map((a) => pillFor(circles[i], name(s.g), a));
-      pills.push(options.find((o) => pills.every((q) => !overlaps(pillBox(o), pillBox(q), PILL_GAP))) ?? options[0]);
-    });
-    return { kind, circles, pills, frame: frameAround(circles, pills) };
-  };
-  const occ = occupied(picture);
-
-  if (block.tidy) {
-    if (gs.length === 2) {
-      for (const [p, q] of [[gs[0], gs[1]], [gs[1], gs[0]]]) {
-        // p inside q: nothing is in p outside q.
-        if (occ.every((r) => !inGroup(r, p) || inGroup(r, q)))
-          return made('inside', [
-            { g: q, x: 0, y: 0, r: 150, angle: 225 },
-            { g: p, x: -25, y: 30, r: 82, angle: 90 },
-          ]);
-      }
-      if (occ.every((r) => !(inGroup(r, gs[0]) && inGroup(r, gs[1]))))
-        return made('apart', [
-          { g: gs[0], x: -130, y: 0, r: 100, angle: 270 },
-          { g: gs[1], x: 130, y: 0, r: 100, angle: 270 },
-        ]);
-    }
-    if (gs.length === 3) {
-      for (const [p, q, r] of permutations(gs)) {
-        if (occ.every((reg) => (!inGroup(reg, p) || inGroup(reg, q)) && (!inGroup(reg, q) || inGroup(reg, r))))
-          return made('chain', [
-            { g: r, x: 0, y: 0, r: 165, angle: 270 },
-            { g: q, x: 0, y: 32, r: 112, angle: 270 },
-            { g: p, x: 0, y: 58, r: 60, angle: 270 },
-          ]);
-      }
-    }
-  }
-  if (gs.length === 1) return made('standard', [{ g: gs[0], x: 0, y: 0, r: 125, angle: 225 }]);
-  if (gs.length === 2)
-    return made('standard', [
-      { g: gs[0], x: -65, y: 0, r: 120, angle: 225 },
-      { g: gs[1], x: 65, y: 0, r: 120, angle: 315 },
-    ]);
-  return made('standard', [
-    { g: gs[0], x: -75, y: -43, r: 140, angle: 225 },
-    { g: gs[1], x: 75, y: -43, r: 140, angle: 315 },
-    { g: gs[2], x: 0, y: 87, r: 140, angle: 90 },
-  ]);
-}
-
-const layoutWords = (layout: Layout, block: GroupsBlock): string | undefined => {
-  const name = (g: GroupId) => block.names.plural[g] ?? g;
-  const [a, b, c] = layout.circles.map((x) => name(x.g));
-  if (layout.kind === 'inside') return `Drawn with the circle for ${b} inside the circle for ${a}.`;
-  if (layout.kind === 'apart') return `Drawn with the circles for ${a} and ${b} apart.`;
-  if (layout.kind === 'chain') return `Drawn with the circle for ${c} inside the circle for ${b}, inside the circle for ${a}.`;
-  return undefined;
-};
+/** Where the circles go for a groups block: always the standard positions. */
+export const chooseLayout = (block: GroupsBlock): Layout => standardLayout(block.groups, (g) => block.names.plural[g] ?? g);
 
 // ---------------------------------------------------------------------------------------------
 // Placing dots
@@ -248,11 +201,11 @@ interface Placed {
   dotR: number;
 }
 
-const X_LINE = 22;
+export const X_LINE = 22;
 /** Ways to wrap the individual's name, in turn, until it fits beside the diamond in its region. */
-const NAME_WRAPS = [40, 18, 13, 9];
-const STEP = 5;
-const nameWidth = (lines: string[]) => Math.ceil(Math.max(...lines.map((l) => l.length)) * 10.6 + 12);
+export const NAME_WRAPS = [40, 18, 13, 9];
+export const STEP = 5;
+export const nameWidth = (lines: string[]) => Math.ceil(Math.max(...lines.map((l) => l.length)) * 10.6 + 12);
 
 function placeIn(layout: Layout, block: GroupsBlock): Placed {
   const picture = pictureOf(block);
@@ -468,11 +421,11 @@ export function groupsGeometry(block: GroupsBlock) {
 // SVG
 
 /** Shown from click `from` until click `until` (when it fades out; none = stays). A reveal.js fragment pair, as in diagrams. */
-const during = (from: number, until: number | undefined, body: string) =>
+export const during = (from: number, until: number | undefined, body: string) =>
   until === undefined ? fragment(from, body) : `<g class="fragment fade-out" data-fragment-index="${until}">${fragment(from, body)}</g>`;
 
 /** The same for HTML (the marks beside the statements). */
-const duringHtml = (from: number, until: number | undefined, body: string, tag = 'span') => {
+export const duringHtml = (from: number, until: number | undefined, body: string, tag = 'span') => {
   const inner = from > 1 ? `<${tag} class="fragment" data-fragment-index="${from}">${body}</${tag}>` : body;
   return until === undefined ? inner : `<${tag} class="fragment fade-out" data-fragment-index="${until}">${inner}</${tag}>`;
 };
@@ -523,7 +476,7 @@ export function renderGroupsSvg(block: GroupsBlock, { animate = true }: { animat
     );
   }
 
-  const label = describeGroups(block, layoutWords(layout, block));
+  const label = describeGroups(block);
   return (
     `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${frame.x} ${frame.y} ${frame.w} ${frame.h}" width="${frame.w}" height="${frame.h}" style="--w:${frame.w}" font-family="${esc(FONT)}" role="img" aria-label="${esc(label)}">` +
     parts.join('') +
@@ -537,7 +490,7 @@ const WORD = { true: 'True', false: 'False', likely: 'Likely' } as const;
 /** The whole figure for a deck: the picture, the statements under it with ✓, ✗ or ≈, and a description in words. */
 export function renderGroupsFigure(block: GroupsBlock): string {
   const svg = renderGroupsSvg(block);
-  const description = describeGroups(block, layoutWords(chooseLayout(block), block));
+  const description = describeGroups(block);
   const states = xStates(block);
   const say = sayLines(block);
   const list = say.length
