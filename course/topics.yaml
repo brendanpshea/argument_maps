@@ -144,6 +144,45 @@ topics:
   - { id: hook-cutlasses,  unit: 4, home: 04a, match: [cutlass] }
   - { id: oz-greatest-wizard, unit: 4, home: 04a, match: [greatest wizard] }
   - { id: knave-handwriting, unit: 4, home: 04a, match: ["Knave's handwriting", disguised it] }
+  # lecture 4B: validity by counterexample, and where "all" comes from
+  - { id: twelve-angry-men, unit: 1, home: u01, also: ['04b'], match: [Angry Men, Juror 8] }
+  - { id: alice-tea-party-say-mean, unit: 4, home: 04b, match: [mean what I say, see what I eat, tea party] }
+  - { id: mill-syllogism,  unit: 4, home: 04b, match: [petitio principii, System of Logic] }
+  - { id: nyaya-smoke-fire, unit: 4, home: 04b, match: ['Ny[aā]ya', Dasgupta, smoke on the hill] }
+  - { id: hume-induction,  unit: 4, home: 04b, also: [7], match: [sun will not rise, produce that reasoning, "Hume's problem", Enquiry Concerning Human Understanding] }
+  - { id: popper-swans,    unit: 4, home: 04b, match: [Popper, Logic of Scientific Discovery] }
+  - { id: mmr-denmark,     unit: 4, home: 04b, match: ['\bMMR\b', autism] }
+  - { id: cochrane-masks,  unit: 4, home: 04b, match: [Cochrane, '\bmasks?\b'] }
+  - { id: parachute-trial, unit: 4, home: 04b, match: [parachute] }
+  - { id: ioannidis,       unit: 4, home: 04b, match: [Ioannidis] }
+  # everyday examples in 4B
+  - { id: clearance-returns, unit: 4, home: 04b, match: [clearance] }
+  - { id: apprentice-insurance, unit: 4, home: 04b, match: [apprentice] }
+  - { id: startup-founder-pitch, unit: 4, home: 04b, match: [charisma, made it big] }
+  - { id: bake-sale-peanuts, unit: 4, home: 04b, match: [peanut, bake sale] }
+  - { id: car-gone-from-lot, unit: 4, home: 04b, match: [car is gone] }
+  - { id: rent-check-mail, unit: 4, home: 04b, match: [rent check, number 14] }
+  - { id: library-late-fee, unit: 4, home: 04b, match: [late fee] }
+  - { id: airline-on-time, unit: 4, home: 04b, match: [Northline] }
+  # practice items in 4B, all set in the classic-fantasy world
+  - { id: pirates-crocodile-fly, unit: 4, home: 04b, match: [No pirate can fly] }
+  - { id: card-gardeners, unit: 4, home: 04b, match: [royal pack] }
+  - { id: poppy-field-sleep, unit: 4, home: 04b, match: [poppies, poppy field] }
+  - { id: humpty-cravat,   unit: 4, home: 04b, match: [Humpty] }
+  - { id: grown-ups-forget-flying, unit: 4, home: 04b, match: [forgotten how to fly] }
+  - { id: rabbit-duchess-late, unit: 4, home: 04b, match: [kept waiting] }
+  - { id: wizard-promise-home, unit: 4, home: 04b, match: [home in Kansas, balloon] }
+  - { id: skull-and-crossbones, unit: 4, home: 04b, match: [skull and crossbones] }
+  - { id: bottle-not-poison, unit: 4, home: 04b, match: [marked .poison.] }
+  - { id: scarecrow-crows, unit: 4, home: 04b, match: [never let me down, old crow] }
+  - { id: never-bird-nest, unit: 4, home: 04b, match: [Never bird] }
+  - { id: looking-glass-book, unit: 4, home: 04b, match: [printed backwards] }
+  - { id: good-witch-kiss, unit: 4, home: 04b, match: ["Good Witch's kiss", Winged Monkeys] }
+  - { id: mermaids-splash, unit: 4, home: 04b, match: [mermaid] }
+  - { id: hammer-heads,    unit: 4, home: 04b, match: [Hammer-Head] }
+  - { id: cheshire-grin,   unit: 4, home: 04b, match: [grinning, Everyone who is mad] }
+  - { id: white-knight-gadget, unit: 4, home: 04b, match: [White Knight] }
+  - { id: lion-courage-drink, unit: 4, home: 04b, match: ["Wizard's courage", green liquid] }
   # activity 3 (u03): maps and warm-up exchanges, all set in the space-crews world
   - { id: ghost-fuel-pump,    unit: 3, home: u03, match: [fuel pump, Hondo] }
   - { id: nevarro-smuggler,   unit: 3, home: u03, match: [card table, Nevarro] }

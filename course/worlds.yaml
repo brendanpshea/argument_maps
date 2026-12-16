@@ -47,6 +47,26 @@ worlds:
       - 'Peter Pan ch. 3: the Darling children (Wendy, John, Michael) can fly only after Peter blows fairy dust on them; they fly to Neverland.'
       - 'Peter Pan ch. 5: the Lost Boys wear the skins of bears they have killed; the island has wild beasts; a crocodile that swallowed a clock follows Hook, ticking.'
       - 'Peter Pan: Smee and Starkey are among Hook''s pirates; Wendy acts as mother to the Lost Boys and keeps house.'
+      # Facts the 4B passages rely on (lecture 4B, Try-its, mixed practice and Check yourself). Described from memory of
+      # the Gutenberg texts; check the chapter before quoting any of them. The Hatter's tea-party exchange is quoted from
+      # pool u04-alice-say-what-you-mean (checked: page).
+      - 'Wonderland ch. 1: before drinking from the DRINK ME bottle, Alice checks whether it is marked "poison", having read that a bottle marked "poison" is almost certain to disagree with you; the bottle makes her shrink.'
+      - 'Wonderland ch. 2: the White Rabbit fears the Duchess will be savage if he has kept her waiting.'
+      - 'Wonderland ch. 6: the Cheshire Cat grins (and later fades away).'
+      - 'Wonderland ch. 7: at the Mad Tea-Party, Alice says "I mean what I say" is the same as "I say what I mean"; the Hatter, March Hare and Dormouse answer with reversed pairs (pool u04-alice-say-what-you-mean).'
+      - 'Wonderland ch. 8: the Queen''s gardeners (Two, Five and Seven) are playing cards, terrified of the Queen, who orders heads cut off.'
+      - 'Looking-Glass ch. 1: in the Looking-Glass House Alice finds a book whose poem is printed backwards; she reads it by holding it to a mirror.'
+      - 'Looking-Glass ch. 6: Humpty Dumpty''s cravat was a present from the White King and Queen, not for his birthday (an un-birthday present).'
+      - 'Looking-Glass ch. 8: the White Knight is a kindly, clumsy inventor of odd gadgets who keeps falling off his horse.'
+      - 'Oz ch. 2 and 12: the Good Witch of the North kisses Dorothy''s forehead, leaving a mark that protects her; the Winged Monkeys dare not harm her because of it.'
+      - 'Oz ch. 3: the Scarecrow tells Dorothy that the crows feared him on his pole in the corn until an old crow saw he was only stuffed with straw.'
+      - 'Oz ch. 8: the scent of the poppy field sends Dorothy and the Lion to sleep; the Scarecrow and the Tin Woodman, not being flesh, stay awake.'
+      - 'Oz ch. 11 and 17: the Wizard promises to send Dorothy home if she kills the Wicked Witch of the West; his balloon rises without her.'
+      - 'Oz ch. 15: the Wizard gives the Lion a green liquid to drink in the throne room, calling it courage.'
+      - 'Oz ch. 23: the Hammer-Heads, on a hill on the way south, are short, flat-headed and have no arms.'
+      - 'Peter Pan: Hook''s pirates cannot fly (only those given fairy dust can); the crocodile hunts Hook; the pirate ship is the Jolly Roger.'
+      - 'Peter Pan ch. 8: the mermaids of the Mermaids'' Lagoon are unfriendly to the Darling children and splash them; the Never bird''s nest floats on the lagoon.'
+      - 'Peter Pan ch. 17: grown-ups, Wendy among them once grown, have forgotten how to fly.'
   - { unit: 5,  id: worlds-with-rules, status: agreed, quote: false,
       includes: ['Avatar: The Last Airbender', 'Percy Jackson', 'Encanto', 'Frozen'],
       why: 'If, only if, either-or: magic with clear rules (who can do what, and on what condition) gives clean necessary and sufficient conditions.' }

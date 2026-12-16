@@ -56,6 +56,7 @@ units:
       - title: "Deductive and inductive"
         deck: 04a-deductive-and-inductive
       - title: "Validity by counterexample"
+        deck: 04b-validity-by-counterexample
 
   - number: 5
     title: If, only if, either-or

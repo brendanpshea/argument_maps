@@ -1,7 +1,7 @@
 # Unit 4 image sheet
 
 Two sheets of small illustrations, one per lecture: a 3×3 sheet of nine for lecture 4A
-(sheet 1, below) and a sheet for lecture 4B (sheet 2, to be added when 4B is written). Both
+(sheet 1, below) and a 3×3 sheet of nine for lecture 4B (sheet 2, at the end). Both
 are drawn on solid magenta so the background can be keyed out and each picture dropped on a
 white slide. The decks show a dashed placeholder box wherever one of these pictures will go.
 
@@ -88,7 +88,70 @@ Style: clean flat cartoon illustration, bold dark-navy outline of even thickness
 The illustration: A black swan with a bright red bill and a white band on its bill, gliding on a calm teal river at dawn, a few reeds at the water's edge.
 ```
 
-## Sheet 2: lecture 4B
+## Sheet 2: lecture 4B (validity by counterexample)
 
-To be added when lecture 4B is written. The outline's wanted list for 4B: David Hume (or an
-object standing for him), a sunrise, a jury room. Keep the portrait rule above in mind.
+Portraits: none. The outline wanted a cartoon head of David Hume, but with Bertrand Russell
+and Ida B. Wells on sheet 1, a Hume head would leave the unit's portraits two-thirds white men,
+against the portrait rule above, and 4B's own sources offer no woman or non-white person who
+could be drawn from a known likeness. So the sunrise (cell 5) stands for Hume, and the smoking
+hill (cell 6) for the Nyāya inference. Paste the whole block into the image generator as it
+stands. Ask for a square image at the largest size offered.
+
+```
+A 3x3 grid of nine separate sticker-style illustrations on a perfectly flat, solid magenta background (#FF00FF). Three equal rows and three equal columns, each illustration centered in its own cell with a wide empty magenta margin around it, nothing touching or overlapping a neighboring cell. No grid lines, no borders, no frames.
+
+Style for every cell: clean flat cartoon illustration, bold dark-navy outline of even thickness, simple flat colors with one tone of shading, friendly and slightly humorous, like a modern textbook spot illustration. Warm palette of cream, ochre, terracotta, teal and navy. No magenta, pink or purple anywhere in the illustrations. No drop shadows, no glow, no gradients on the background. No text, letters, numbers or labels anywhere.
+
+Row 1, left to right:
+1. A long, plain wooden jury-room table seen from one end, with twelve empty wooden chairs around it, a glass water jug and a small pile of papers on the table, and a tall window behind. No people.
+2. After John Tenniel's 1865 illustration for Alice in Wonderland: a long table laid for tea outdoors under a big tree, crowded with teacups, saucers and a teapot, and a tall top hat resting on one of the chairs. No people or animals.
+3. A white envelope sticking halfway out of the wrong one of two identical side-by-side wall mailboxes on a wooden porch.
+
+Row 2, left to right:
+4. A wooden-handled screwdriver and a small steel adjustable wrench lying crossed over a neatly stitched square patch on a sturdy canvas bag.
+5. A large orange sun just rising over a line of low rolling green hills, long shadows across the grass, a pale sky.
+6. A green hill with a thin column of gray smoke rising from among the trees on its top; in the foreground, a simple clay kitchen hearth with a small fire and a curl of smoke.
+
+Row 3, left to right:
+7. One black swan with a red bill swimming among five white swans on a calm teal lake.
+8. A tall, slightly untidy stack of printed journal papers held with a large black binder clip, a pair of round reading glasses resting on top. The pages show only gray lines, no letters.
+9. An open red-and-white parachute drifting down against a clear blue sky, its jumper a tiny dark figure hanging below.
+```
+
+### Where each picture goes
+
+| Cell | File name | Used on |
+|---|---|---|
+| 1 | `jury-room.png` | 4B · Twelve jurors, one doubt |
+| 2 | `tea-table.png` | 4B · Alice at the tea party |
+| 3 | `wrong-mailbox.png` | 4B · Worked example: a story, step by step |
+| 4 | `repair-tools.png` | 4B · Part 4 · Repair: write in the general premise |
+| 5 | `sunrise.png` | 4B · Hume and the sunrise |
+| 6 | `smoking-hill.png` | 4B · The Nyāya five steps: smoke on the hill |
+| 7 | `swans.png` | 4B · Popper's swans, and the chicken again |
+| 8 | `journal-stack.png` | 4B · Part 6 · "Every study shows…" |
+| 9 | `parachute.png` | 4B · The parachute trial: how far do the cases reach? |
+
+Cut it with
+
+```
+python3 scripts/slice-sheet.py decks/images/u04-sheet2.jpg public/deck-images/u04 3 3 \
+    jury-room tea-table wrong-mailbox repair-tools sunrise smoking-hill swans journal-stack parachute
+```
+
+Save the sheet as `decks/images/u04-sheet2.jpg` before cutting. Then replace each slide's
+`IMAGE:` line with `<img class="sticker" src="deck-images/u04/NAME.png" alt="…">`, the alt text
+being the first half of the `IMAGE:` line.
+
+### One picture at a time
+
+To redo a single picture from sheet 2, paste this and put that picture's sentence from the
+list above in place of the last line:
+
+```
+One single sticker-style illustration, centered, on a perfectly flat, solid magenta background (#FF00FF), with a wide empty magenta margin all round. No border, no frame.
+
+Style: clean flat cartoon illustration, bold dark-navy outline of even thickness, simple flat colors with one tone of shading, friendly and slightly humorous, like a modern textbook spot illustration. Warm palette of cream, ochre, terracotta, teal and navy. No magenta, pink or purple anywhere in the illustrations. No drop shadows, no glow, no gradients on the background. No text, letters, numbers or labels anywhere.
+
+The illustration: A large orange sun just rising over a line of low rolling green hills, long shadows across the grass, a pale sky.
+```
