@@ -12,7 +12,7 @@ Note: 75 minutes. Opening: the jury room and the roadmap 5 · Part 1, the counte
 
 <!-- outcome: none -->
 
-IMAGE: A long wooden jury-room table with twelve empty chairs, a water jug and a pile of papers, under a tall window | u04 sheet 2, cell 1
+<img class="sticker" src="deck-images/u04/jury-room.png" alt="A long wooden jury-room table with twelve empty chairs, a water jug and some papers, under a tall window">
 
 | | What they claim |
 |---|---|
@@ -68,7 +68,7 @@ Note: Thirty seconds. Point at the roadmap; each part's first slide says "Part N
 
 | One counterexample… | |
 |---|---|
-| **shows** | the step is not a guarantee: it is **invalid** (or, for an inductive argument, not valid) |
+| **shows** | the step is not a guarantee: it is **invalid** |
 | **does not show** | that the conclusion is false |
 | **Finding none** | does not show the step is valid |
 
@@ -236,16 +236,16 @@ Note: Five minutes. Both written for the course; facts recorded in `course/world
 |---|---|---|
 | **The shape** | All A are B. x is a B. | So x is an A. |
 | **The pitch** | Every company that made it big had a charismatic founder. Ours has one. | So we'll make it big. |
-| **The swap** | Every dog has four legs. This table has four legs. | So this table is a dog. |
+| **The swap** | Every whale is a mammal. This cow is a mammal. | So this cow is a whale. |
 
 Same shape. True premises, plainly false conclusion. So the shape is **no guarantee**.
 
 Reading:
 This is Part 2. Not every argument comes with a diagram, but many come with a *shape*, and there is a fast way to break a bad one. Here is a pitch of a kind investors hear every day: every company that has made it big had a founder with vision and charisma; our founder has both; so our company is going to make it big.
 
-Write its shape with letters. "Companies that made it big" are A, "companies with a charismatic founder" are B, and our company is x: all A are B; x is a B; so x is an A. It is the Pigeon's shape from 4A. Now keep the shape and **swap** in new groups, chosen so that the premises are plainly true and the conclusion plainly false. A: dogs. B: things with four legs. x: this table. Every dog has four legs; this table has four legs; so this table is a dog.
+Write its shape with letters. "Companies that made it big" are A, "companies with a charismatic founder" are B, and our company is x: all A are B; x is a B; so x is an A. It is the Pigeon's shape from 4A. Now keep the shape and **swap** in new groups, chosen so that the premises are plainly true and the conclusion plainly false. A: whales. B: mammals. x: this cow. Every whale is a mammal; this cow is a mammal; so this cow is a whale. (Choose premises with no exceptions. "Every dog has four legs" would not do: a three-legged dog is a counterexample to it.)
 
-Nobody believes that conclusion, and nobody doubts those premises. So this shape can carry true premises to a false conclusion. The swap is a counterexample to the *shape*, and since the pitch has the same shape, its premises cannot guarantee its conclusion either. In ordinary talk the move sounds like this: "that's like saying this table is a dog". It is one of the oldest moves in argument, and one of the most useful, because it needs no diagram and no special words, only a parallel case anyone can see is wrong.
+Nobody believes that conclusion, and nobody doubts those premises. So this shape can carry true premises to a false conclusion. The swap is a counterexample to the *shape*, and since the pitch has the same shape, its premises cannot guarantee its conclusion either. In ordinary talk the move sounds like this: "that's like saying a cow is a whale because they're both mammals". It is one of the oldest moves in argument, and one of the most useful, because it needs no diagram and no special words, only a parallel case anyone can see is wrong.
 
 Note: The pitch is adapted from pool u04-cw-charismatic-founder (course-written); nobody is quoted. Note the slide is the teach slide: the step-by-step model comes two slides later. If students object that the pitch was not meant as a guarantee: fair, and Part 3 handles arguments meant as likely. Read as likely, it is weak (many start-ups with charismatic founders fail).
 
@@ -255,7 +255,7 @@ Note: The pitch is adapted from pool u04-cw-charismatic-founder (course-written)
 
 <!-- outcome: 2 model -->
 
-IMAGE: A long table laid for tea outdoors under a tree, with many teacups, a teapot and a top hat on one chair, after Tenniel's 1865 illustration | u04 sheet 2, cell 2
+<img class="sticker" src="deck-images/u04/tea-table.png" alt="A long table laid for tea under a tree, with teacups, teapots and a top hat on one chair">
 
 > 'I do,' Alice hastily replied; 'at least—at least I mean what I say—that's the same thing, you know.' 'Not the same thing a bit!' said the Hatter. 'You might just as well say that "I see what I eat" is the same thing as "I eat what I see"!'
 
@@ -345,7 +345,7 @@ Q: *Peter Pan.* **Wendy:** "Every grown-up has forgotten how to fly. Mother is a
 Reading:
 In L. Frank Baum's *The Wonderful Wizard of Oz*, Dorothy and her friends cross a field of red poppies whose scent sends people to sleep; the Scarecrow, stuffed with straw, does not breathe and stays awake. In *Through the Looking-Glass*, Humpty Dumpty boasts of his cravat, a present from the White King and Queen that was not for his birthday. In *Peter Pan*, children can fly to Neverland, and Wendy is the oldest of the Darling children. Decide on all three before reading on.
 
-(1) **Invalid.** The shape: all A are B; x is a B; so x is an A, the Pigeon's shape. A swap: all dogs have tails; my cat has a tail; so my cat is a dog. Notice that the Scarecrow's conclusion may well be true (the Lion was in the poppy field). The swap shows only that his premises do not guarantee it: the Lion could have fallen asleep because he was tired.
+(1) **Invalid.** The shape: all A are B; x is a B; so x is an A, the Pigeon's shape. A swap: all dogs are animals; my cat is an animal; so my cat is a dog. Notice that the Scarecrow's conclusion may well be true (the Lion was in the poppy field). The swap shows only that his premises do not guarantee it: the Lion could have fallen asleep because he was tired.
 
 (2) **Invalid.** The shape: all A are B; x is not an A; so x is not a B, Katherine's shape. A swap: all cats are animals; my goldfish is not a cat; so my goldfish is not an animal.
 
@@ -382,7 +382,7 @@ Note: Written for the course. The point of the slide: stories work on arguments 
 
 <!-- outcome: 2 model -->
 
-IMAGE: A white envelope sticking out of the wrong one of two side-by-side mailboxes on a porch | u04 sheet 2, cell 3
+<img class="sticker" src="deck-images/u04/wrong-mailbox.png" alt="Two metal mailboxes side by side on a wooden wall, an envelope sticking out of one">
 
 ```passage
 **Ferdinand:** [p: I mailed the rent check across town on Monday, and today is Thursday]. {So} [c: the landlord must have it by now].
@@ -489,7 +489,7 @@ Note: Four minutes. Both written for the course; facts recorded in `course/world
 
 <!-- .slide: class="compact" -->
 
-IMAGE: A wooden-handled screwdriver and a small adjustable wrench crossed over a neatly mended patch on a canvas bag | u04 sheet 2, cell 4
+<img class="sticker" src="deck-images/u04/repair-tools.png" alt="A screwdriver and a wrench crossed over a stitched patch on a canvas bag">
 
 <div class="standard-pair">
 
@@ -513,7 +513,7 @@ This is Part 4. When a story or a swap breaks a step, the arguer has a way to fi
 
 On the left is Ferdinand's argument as he said it. A story breaks it, so it is not valid. On the right is the same argument with the general premise written in: every letter mailed across town arrives within three days. Now try to tell a story. If every such letter arrives within three days, and his was mailed on Monday, then by Thursday the landlord has it. The story about number 14 is no longer a story with all the premises true: it makes the new premise false. The argument on the right is **valid**: it has Edith's shape.
 
-So writing in an "all" premise always makes an argument valid. But it never makes the conclusion any safer, because it has a price: **is the new premise true?** "Every letter arrives within three days" is false (letters do go astray), so the repaired argument is valid but not sound. The doubt has not gone away. It has moved, from the step into a premise, where it is easier to see. That is the trade a repair always makes, and the next slide shows the other way to make it.
+So writing in the right "all" premise always makes an argument valid. But it never makes the conclusion any safer, because it has a price: **is the new premise true?** "Every letter arrives within three days" is false (letters do go astray), so the repaired argument is valid but not sound. The doubt has not gone away. It has moved, from the step into a premise, where it is easier to see. That is the trade a repair always makes, and the next slide shows the other way to make it.
 
 Note: Written for the course. This is 4A's "all or most in the dashed box" slide made into a repair: 4A used the electrician; this lecture keeps to Ferdinand so the before-and-after can be compared with the map in Part 3. "Every letter mailed across town arrives within three days" is our wording. Say aloud: a valid argument with a false premise is not sound (4A).
 
@@ -645,7 +645,7 @@ John Stuart Mill (1806–1873) was an English philosopher and economist, now bes
 
 A **syllogism** is an argument of exactly the kind in Part 1: two premises about groups, and a conclusion. A *petitio principii* (Latin; in English, "begging the question") is an argument that assumes what it sets out to prove. Mill's claim is that every syllogism, if you use it to *prove* its conclusion, begs the question. Take the example on the slide: all ice melts in a warm room; this ice cube is in a warm room; so it will melt. How do you know the first premise? Not by checking every piece of ice, past and future. You know it from the cases seen: every piece of ice anyone has watched in a warm room has melted. But then you can only be sure that *all* ice melts if you are already sure that this cube will. The "all" contains the very conclusion it was supposed to prove.
 
-Mill did not conclude that syllogisms are useless. His point was about where their force comes from. The real inference, he said, runs from the cases seen to the new case, and the general premise is a kind of record of those cases, a note we keep so that we do not have to reason them through again each time. The diagram is still a perfect test of what follows from what. But for an "all" about the world, the knowledge was inductive all along. Mill was not the first to see this. The next slide is about a tradition that saw it two thousand years earlier.
+Mill did not conclude that syllogisms are useless. His point was about where their force comes from. The real inference, he said, runs from the cases seen to the new case, and the general premise is a kind of record of those cases, a note we keep so that we do not have to reason them through again each time. The diagram is still a perfect test of what follows from what. But for an "all" about the world, the knowledge was inductive all along. Mill was not the first to tie a general premise to its cases. The next slide is about a much older tradition that wrote the cases into the argument itself.
 
 Note: Quotation checked against Project Gutenberg ebook 27942, bk. 2, ch. 3, sect. 2 (pool u04-mill-syllogism, checked: page). The quotation stops before Mill's own example, which is the stock "mortal" syllogism on the course's list of tired examples: the slide uses an example of ours (ice) instead; say that Mill used the textbook example, without giving it. Mill's dates and *On Liberty*: Wikipedia-level. "A kind of record of those cases" summarizes his answer on the following page of the *System* (pool: "Mill's own answer is on the page after the quotation"); it is not quoted, and the phrase sometimes attributed to him ("a register of inferences") is not in the pool, so do not quote it.
 
@@ -655,7 +655,7 @@ Note: Quotation checked against Project Gutenberg ebook 27942, bk. 2, ch. 3, sec
 
 <!-- outcome: 4 model -->
 
-IMAGE: A green hill with a thin column of gray smoke rising from among trees on its top, and in the foreground a simple clay kitchen hearth with a small fire and smoke | u04 sheet 2, cell 6
+<img class="sticker" src="deck-images/u04/smoking-hill.png" alt="A green hill with smoke rising from its top, and a small clay hearth with a fire in front">
 
 | Step | In Dasgupta's words |
 |---|---|
@@ -668,13 +668,13 @@ IMAGE: A green hill with a thin column of gray smoke rising from among trees on 
 <p class="credit">[@dasgupta-1922, ch. 8]</p>
 
 Reading:
-For more than two thousand years, philosophers of the Nyāya school in India (the name means roughly "reasoning" or "method") taught a standard way to lay out an inference when you want to convince someone else. Their stock example is a traveler who sees smoke rising from a distant hill. The Indian historian of philosophy Surendranath Dasgupta (1887–1952), who taught at Calcutta and Cambridge, set out the five steps in English in 1922, and the table gives them in his words.
+For some two thousand years, philosophers of the Nyāya school in India (the name means roughly "reasoning" or "method") taught a standard way to lay out an inference when you want to convince someone else. Their stock example is a traveler who sees smoke rising from a distant hill. The Indian historian of philosophy Surendranath Dasgupta (1887–1952), who taught at Calcutta and Cambridge, set out the five steps in English in 1922, and the table gives them in his words.
 
 Look at the middle line: the rule, "where there is smoke there is fire", given *with an example*, "as in the kitchen". The Nyāya logicians did not treat the rule as a bare "all" that fell from the sky. Dasgupta explains that the rule (they called it *vyāpti*, the "pervasion" of smoke by fire) is learned from "a large number of instances" of smoke with fire, and of no fire with no smoke [@dasgupta-1922, ch. 8]. The example in the third step is there to remind the listener where the rule comes from: you have seen it at every hearth.
 
-Set out as we would, the argument has Edith's shape: all places with smoke are places with fire; this hill is a place with smoke; so this hill is a place with fire. The step is valid. But the "all" rests on cases, exactly Mill's point, made in a tradition that owed nothing to Mill. And you can ask the question this lecture has trained you to ask: is it really "all", or "most"? Morning mist, dust, a smoke machine at a concert: each is a story worth telling. Next, the philosopher who asked how cases could ever be enough.
+Set out as we would, the argument has Edith's shape: all places with smoke are places with fire; this hill is a place with smoke; so this hill is a place with fire. The step is valid. But the "all" rests on cases, which is close to Mill's point, made in a tradition that owed nothing to Mill. And you can ask the question this lecture has trained you to ask: is it really "all", or "most"? Morning mist, dust, a smoke machine at a concert: each is a story worth telling. Next, the philosopher who asked how cases could ever be enough.
 
-Note: Quotations checked against Wikisource, *A History of Indian Philosophy* vol. 1, ch. 8 (Cambridge University Press, 1922), passage beginning "In the new school of Nyaya" (pool u04-nyaya-smoke-fire, checked: page). These are Dasgupta's English glosses, not translations of a sutra; the Sanskrit names of the five steps (pratijña, hetu, udāharaṇa, upanaya, nigamana) are in the pool entry if students ask. "A large number of instances" is from the same passage. "More than two thousand years" and Dasgupta's dates and posts are Wikipedia-level (pool context). The table's step names in bold are ours. Do not claim the Nyāya logicians anticipated Hume's skepticism: they held that a rule rests on observed cases, not that cases cannot justify it.
+Note: Quotations checked against Wikisource, *A History of Indian Philosophy* vol. 1, ch. 8 (Cambridge University Press, 1922), passage beginning "In the new school of Nyaya" (pool u04-nyaya-smoke-fire, checked: page). These are Dasgupta's English glosses, not translations of a sutra; the Sanskrit names of the five steps (pratijña, hetu, udāharaṇa, upanaya, nigamana) are in the pool entry if students ask. "A large number of instances" is from the same passage. "Some two thousand years" (the school's founding text is variously dated between the 6th century BCE and the 2nd century CE) and Dasgupta's dates and posts are Wikipedia-level (pool context). The table's step names in bold are ours. Do not claim the Nyāya logicians anticipated Hume's skepticism: they held that a rule rests on observed cases, not that cases cannot justify it.
 
 ---
 
@@ -682,7 +682,7 @@ Note: Quotations checked against Wikisource, *A History of Indian Philosophy* vo
 
 <!-- outcome: 4 teach -->
 
-IMAGE: A large orange sun just rising over a line of low green hills, with long shadows | u04 sheet 2, cell 5
+<img class="sticker" src="deck-images/u04/sunrise.png" alt="An orange sun rising over low green hills">
 
 > That the sun will not rise to-morrow is no less intelligible a proposition, and implies no more contradiction than the affirmation, that it will rise.
 
@@ -758,7 +758,7 @@ Note: Reference if short of time, but the course author wants this slide shown: 
 
 <!-- outcome: 4 model -->
 
-IMAGE: One black swan swimming among five white swans on a calm blue lake | u04 sheet 2, cell 7
+<img class="sticker" src="deck-images/u04/swans.png" alt="One black swan swimming among five white swans">
 
 > …no matter how many instances of white swans we may have observed, this does not justify the conclusion that all swans are white.
 
@@ -784,7 +784,7 @@ Note: Quotation checked against Wikiquote, "Karl Popper", which gives *The Logic
 
 <!-- outcome: 4 teach -->
 
-IMAGE: A tall, slightly untidy stack of printed journal papers held together with a binder clip, a pair of reading glasses on top | u04 sheet 2, cell 8
+<img class="sticker" src="deck-images/u04/journal-stack.png" alt="A stack of printed papers held by a binder clip, with a pair of round glasses on top">
 
 | You read… | It means… | It does not mean… |
 |---|---|---|
@@ -855,7 +855,7 @@ Note: The quotation is checked against PMC9885521 (*Cochrane Database of Systema
 
 <!-- outcome: 4 model -->
 
-IMAGE: An open red-and-white parachute drifting down against a blue sky, its jumper a tiny dark figure | u04 sheet 2, cell 9
+<img class="sticker" src="deck-images/u04/parachute.png" alt="A red-and-white parachute coming down with a tiny figure beneath it">
 
 > Parachute use did not reduce death or major traumatic injury when jumping from aircraft in the first randomized evaluation of this intervention. However, the trial was only able to enroll participants on small stationary aircraft on the ground, suggesting cautious extrapolation to high altitude jumps.
 
@@ -947,7 +947,7 @@ Q: *Peter Pan.* **Michael:** "The mermaids splashed us the last two times we swa
 Reading:
 In *Through the Looking-Glass*, Alice climbs through the mirror into the Looking-Glass House, where she finds a book whose poem is printed backwards, so that she must hold it up to a mirror to read it. In *The Wizard of Oz*, the Good Witch of the North kisses Dorothy on the forehead, leaving a mark that protects her, and the Winged Monkeys, sent to attack, dare not hurt her. In *Peter Pan*, the mermaids of the lagoon are unfriendly to the Darling children. Decide on all three before reading on.
 
-(1) **Invalid.** About groups: draw it. "All books in the house are backwards books" shades the part of the house circle outside the backwards circle; the book's mark goes in the backwards circle, on the line of the house circle. The conclusion is not shown. It is the Pigeon's shape. The counterexample: a backwards book from somewhere else, printed that way as a joke. (A swap works too: every dog has four legs; this table has four legs…)
+(1) **Invalid.** About groups: draw it. "All books in the house are backwards books" shades the part of the house circle outside the backwards circle; the book's mark goes in the backwards circle, on the line of the house circle. The conclusion is not shown. It is the Pigeon's shape. The counterexample: a backwards book from somewhere else, printed that way as a joke. (A swap works too: every whale is a mammal; this cow is a mammal…)
 
 (2) **Valid.** About groups, with a "no" premise: Helen's shape. The overlap of "protected by the kiss" and "can be harmed by the Monkeys" is shaded, so Dorothy's mark is forced outside the harmed circle. The conclusion is in the picture.
 
@@ -1021,7 +1021,7 @@ Answers. All four are written for the course. In *The Wizard of Oz*, the Hammer-
 
 (1) **Invalid,** though its conclusion happens to be true. The "no" premise shades the overlap of the Hammer-Head circle and the circle of things with arms. "The Scarecrow is not a Hammer-Head" puts his mark outside the Hammer-Head circle, on the line of the arms circle, because the premises do not say whether he has arms. The conclusion is not shown. The counterexample is on the far side of the line: something that is not a Hammer-Head and has no arms, such as a snake.
 
-(2) **Invalid.** The shape: all A are B; x is a B; so x is an A, the Pigeon's shape. A swap: every dog has a tail; my cat has a tail; so my cat is a dog. True premises, false conclusion. (Alice might be grinning because the Cat is funny.)
+(2) **Invalid.** The shape: all A are B; x is a B; so x is an A, the Pigeon's shape. A swap: every dog is an animal; my cat is an animal; so my cat is a dog. True premises, false conclusion. (Alice might be grinning because the Cat is funny.)
 
 (3) **"All":** everything the White Knight makes fails. Valid, but the premise is a bold claim about every gadget. **"Most":** most of what he makes fails. Alice would accept this, and the step is fairly strong on what she has seen. Charity gives "most", with "probably won't work".
 
