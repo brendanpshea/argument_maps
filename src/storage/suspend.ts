@@ -21,7 +21,7 @@ import { validProgress, type LessonProgress } from './progress';
  * - revealed: a bitmask, bit i set when step i was passed by showing the map (0 for none). Version 2
  *   data (before this) has no such entry and decodes with nothing revealed
  * - activity: one entry per step: 0 for no work, else for a venn step [shadedMask, mark (a place id, or 0), verdict (0 none, 1 valid,
- *   2 invalid), rightMask, misses], for a count step [picks (-1 unanswered), rightMask, misses]. Version 3 data (before venn and count
+ *   2 invalid), rightMask, misses], for a count step [picks (-1 unanswered), rightMask, misses], for a counterexample step [pick index per letter (-1 none), show (-1 none), rightMask, misses, formPick (-1 none)], for a world step [cells ('0'/'1' string, '' if none), pick (-1 none), rightMask, misses]. Version 3 data (before venn and count
  *   steps) has no such entry and decodes with none
  * - map: [conclusionIndex, nodes, relations, positions?], or 1 for "same as the previous map"
  * - node: [source] or [source, text]; source is an index into the lesson's claims when it is

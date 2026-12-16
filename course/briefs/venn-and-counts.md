@@ -110,7 +110,7 @@ Touch behavior on a real phone; the steps inside D2L under SCORM; screen-reader 
 
 ## Addendum: world tables, a counterexample generator, an outcome locator
 
-**World table (`world` block).** A truth table in which each row is a kind of possible world (every combination of in and
+**World table (`world` block).** (Redesigned later: rows are cases named in words, each premise crosses out the cases it rules out, a "Still possible?" column and a conclusion column only for cases left; `numbers: on` on a Venn block and a `world-venn` side-by-side wrapper; a `form` block shows the form with lettered chips. See `decks/README.md`; the Venn diagram stays the lecture's main tool and the table a one-slide bridge to truth tables.) Original description: A truth table in which each row is a kind of possible world (every combination of in and
 out of the groups: 4 rows for two groups, 8 for three) and each premise and the conclusion has a column of true / false for
 that row. A row with every premise true and the conclusion false is a counterexample; it is flagged, and the verdict
 line says "invalid", else "valid". Each row is one region of the Venn diagram: a premise is false in exactly the rows its
@@ -126,3 +126,8 @@ form. `npx tsx scripts/gen-counterexample.ts [formId] [seed] [count]` prints the
 function directly.
 
 **Outcome locator.** Slides and the chapter page show "Outcome 2 of 4 · …" from each slide's outcome tag; see decks/README.md.
+
+**Activity steps `task: counterexample` and `task: world`.** Counterexample: pick the form (`find_form: true`), choose a term for each letter
+from the term bank (authored `choices:` or `choices: auto` with a seed, or `generate: {forms, seed}`), the checker decides every sentence
+by the fact table; then "what does your counterexample show?". Valid forms have the button "No terms will work: this form is valid".
+World (read only): the crossed-out table is shown and the student picks the counterexample case or "none". Syntax: `lessons/README.md`.

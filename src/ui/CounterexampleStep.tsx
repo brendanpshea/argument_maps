@@ -43,7 +43,7 @@ export function CounterexampleStep({ stepIndex, data, state, check, showModel, o
       <div className="quiz-feedback" aria-live="polite">
         <p className="quiz-wrong">
           <span aria-hidden="true">✗ </span>
-          <strong>Not quite.</strong> {fb.message}
+          {/^Choose /.test(fb.message) ? null : <strong>Not quite. </strong>}{fb.message}
         </p>
         {extra && (
           <p className="venn-hint">

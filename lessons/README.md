@@ -604,6 +604,72 @@ takes `{"shade":["A"],"x":"B|A&B","verdict":"invalid"}` (venn: `x` is a part, or
 two parts joined by `|` for the line between them; leave it out when there is no
 individual) or `{"count":17,"strength":"strong","weaken":2}` (count).
 
+### `task: counterexample`: choose terms for the form
+
+```yaml
+- task: counterexample
+  title: Pull out the form, then find a counterexample
+  instructions: First pick the pattern. Then choose a term for each letter so both premises are plainly true and the conclusion plainly false.
+  speaker: Dana                      # optional: "Dana says:"
+  premises: ["All companies that made it big started small.", "Zed's company started small."]
+  conclusion: So Zed's company made it big.
+  form: affirm-the-consequent        # a catalog id (src/groups/catalog.ts) or { premises: [...], conclusion: ... } in the model grammar
+  find_form: true                    # optional first part (1 point): pick the form from 3-4 options
+  terms:                             # the original argument's terms (plural | singular); required
+    A: companies that made it big | company that made it big
+    B: companies that started small | company that started small
+    x: Zed's company
+  choices:                           # term-bank ids offered per letter; or `choices: auto` with `seed: 7`
+    A: [whales, dogs, cows, penguins]
+    B: [mammals, animals, birds, fish]
+    x: [bessie, rex, pete, goldie]
+  hints: { form: ..., counterexample: ..., show: ... }   # optional; replace the automatic messages
+  explain: ...
+```
+
+- The argument in words and its form (the letters, as chips that always print the letter) are shown, with a pick list for
+  each letter and the filled-in sentences live. **Check** decides each premise and the conclusion from the fact table: right
+  only if every premise is true and the conclusion false. The feedback names the first problem ("Your second premise is false:
+  .... A counterexample needs every premise true." / "Your premises are true, but so is your conclusion. ..."). After two wrong
+  checks it names one term of a working answer. Terms for A, B and C must differ.
+- Second part (1 point, invalid forms only): "What does your counterexample show?" with fixed options (the form is invalid [right],
+  the original conclusion is false, the original premises are false). Valid forms have no second part: Check of terms is only
+  exploring (it costs nothing) and the button **No terms will work: this form is valid** is the answer (wrong, with a hint, for an
+  invalid form).
+- Scoring: counterexample 2 points, "what does it show" 1, `find_form` 1 (first). Each part locks when right and counts its own
+  wrong checks, like the other activity steps.
+- **Generated steps**: `generate: { forms: [all-chain, converse, ...], seed: 11 }` replaces `form`, `premises`, `conclusion`,
+  `terms` and `choices`: the original argument is drawn from the bank with *different* terms (its premises need not be true), the
+  offered terms are generated, and the seed goes into the lesson key and the saved data. `choices: auto` with `seed:` makes the
+  offered terms (4 per letter, with at least one working assignment) for an authored argument.
+- Compile checks: the form parses; validity is computed by `checkValidity`; an invalid form needs at least one offered
+  counterexample; offered terms must be in the bank; the original needs `terms:`.
+- Pattern: **counterexample, then diagram.** Put a `task: venn` step with the same groups right after, so the student checks the
+  same argument two ways. `task: venn` takes an optional `show_form: true` that prints the form line, with lettered chips for the
+  groups, above the diagram. See `sample-counterexample.yaml`.
+- Pattern: **same form?** Use an ordinary `task: quiz` question ("Which of these arguments has the same form as ...?") for this.
+
+### `task: world`: read the cases
+
+```yaml
+- task: world
+  mode: read                          # the only mode available (mode: fill is a compile error)
+  instructions: Each premise crosses out the cases it rules out. Is the conclusion false in any case left?
+  groups: { A: things with peanuts | thing with peanuts, B: things banned | thing banned }
+  cases: { A: peanuts / no peanuts, B: banned / not banned }    # optional
+  individual: James's tray of oat bars
+  premises: ["All A are B", "x is not an A"]
+  conclusion: "x is not a B"
+  examples: { "A&B": a peanut cookie, out: a carrot }          # optional
+```
+
+The finished table (as in the `world` deck block) is shown; the student picks the one case that is a counterexample, or "No: the
+conclusion is true in all of them". One part, 1 point. The compile check cross-checks the table against `checkValidity`. A step that
+could need more than 12 student taps gives a warning on `Lesson.warnings` (shown by `playtest list`).
+
+Play-test answers: counterexample `{"form":2,"terms":{"A":"dogs","B":"mammals","x":"bessie"},"show":1}` (add `"declare":true` for the
+valid-form button; one call chains the parts); world `{"case":3}` or `{"case":"none"}`.
+
 ## Parts: several passages in one lesson
 
 A lesson can hold several separate passages, each with its own map, for example

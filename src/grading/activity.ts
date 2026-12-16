@@ -234,7 +234,7 @@ export function checkCounterexample(d: CounterexampleStepData, state: Counterexa
     if (pick === d.findForm!.correct) next.right[P.form] = true;
     else {
       next.misses[P.form] += 1;
-      const base = d.hints.form ?? 'Not quite. Look at the pattern, not the topic: which term comes first in each sentence, and which comes second? Compare each letter with the chips above.';
+      const base = d.hints.form ?? 'Look at the pattern, not the topic: which term comes first in each sentence, and which comes second? Compare each letter with the chips above.';
       out.form = { right: false, message: next.misses[P.form] >= ESCAPE.hintAfter && !d.hints.form ? `${base} Hint: premise 1 of the right form is "${d.findForm!.options[d.findForm!.correct].premises[0]}".` : base };
     }
     return out;

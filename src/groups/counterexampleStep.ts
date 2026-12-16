@@ -183,12 +183,12 @@ export function showQuestion(shuffleSeed: string, hint?: string): Question {
     {
       text: 'The conclusion of the original argument is false.',
       correct: false,
-      why: 'Not quite. Your terms were made up to test the form, so they say nothing about whether the original conclusion is true. The original conclusion might be true or false: a counterexample is about the form.',
+      why: 'Your terms were made up to test the form, so they say nothing about whether the original conclusion is true. The original conclusion might be true or false: a counterexample is about the form.',
     },
     {
       text: 'The premises of the original argument are false.',
       correct: false,
-      why: 'Not quite. Whether the original premises are true depends on the original topic, and your made-up terms do not touch it. What your counterexample tests is the form.',
+      why: 'Whether the original premises are true depends on the original topic, and your made-up terms do not touch it. What your counterexample tests is the form.',
     },
   ];
   return { prompt: SHOW_PROMPT, options: stableShuffle(options, (o) => o.text, shuffleSeed), select: 'one', poll: false, hint };
@@ -554,7 +554,7 @@ export function gradeCounterexample(d: CounterexampleStepData, picks: (string | 
 /** The button "No terms will work: this form is valid". Wrong for an invalid form: the feedback offers a hint assignment. */
 export function gradeDeclareValid(d: CounterexampleStepData): CounterexampleFeedback {
   if (d.valid) return { right: true };
-  const base = d.hints.counterexample ?? 'Not quite: this form is invalid, so some terms do work. Look for terms that make every premise true and the conclusion false.';
+  const base = d.hints.counterexample ?? 'This form is invalid, so some terms do work. Look for terms that make every premise true and the conclusion false.';
   return { right: false, message: d.hint && !d.hints.counterexample ? `${base} Hint: try ${describeChoice(d, d.hint)}.` : base };
 }
 

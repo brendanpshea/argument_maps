@@ -256,13 +256,15 @@ cite.ref { font-style: normal; }
 .reveal .chip-blank { min-width: 1.4em; border-style: dashed; background: #fff; --chip: #8a9099; }
 .reveal .form-slot { display: inline-grid; vertical-align: baseline; }
 .reveal .form-slot > * { grid-area: 1 / 1; }
-.reveal .form-slot-on .chip { background-clip: padding-box; box-shadow: 0 0 0 100em var(--chip-bg) inset; }
+.reveal .form-slot:has(.form-slot-on.visible) .chip-blank { visibility: hidden; }
 .reveal figure.form-grid { margin: 0.2em auto; max-width: 100%; }
 .reveal figure.form-grid table { font-size: 0.5em; margin: 0 auto; border-collapse: separate; border-spacing: 0.25em 0.25em; width: 100%; table-layout: fixed; }
 .reveal figure.form-grid th, .reveal figure.form-grid td { text-align: left; vertical-align: middle; padding: 0.3em 0.5em; border: none; line-height: 1.7; }
 .reveal figure.form-grid thead th { font-size: 0.85em; color: #4a5058; border-bottom: 3px solid #3d434b; }
 .reveal figure.form-grid th.form-row { width: 5.5em; white-space: nowrap; color: #4a5058; font-weight: 700; }
 .reveal figure.form-grid td { background: #fff; border-radius: 0.5em; border: 1.5px solid #d5d3cc; }
+.reveal figure.form-grid tbody tr:last-child td, .reveal figure.form-grid tbody tr:last-child th { border-bottom: 1.5px solid #d5d3cc; }
+.reveal figure.form-grid tbody tr:last-child th { border-bottom: none; }
 .reveal figure.form-grid tr.form-so td { border-top: 3px solid #3d434b; }
 .reveal figure.form-grid .form-col-form { background: #fffdf3; }
 .reveal figure.form-grid .form-truth { display: block; font-size: 0.8em; font-weight: 700; margin-top: 0.1em; }

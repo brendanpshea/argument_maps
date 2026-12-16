@@ -218,6 +218,7 @@ so: x is a B @3
 | `so: x is a B @3` | The conclusion (optional). It is printed under a rule with its verdict, and `@n` reveals it (and the verdict) on click n. |
 | `labels: off` | No small "empty" label in the first shaded region (on by default; it is left out anyway if the region is too small for it). |
 | `verdict: off` | Print the conclusion without the verdict tag: for a Try-it slide where students judge it themselves. |
+| `numbers: on` | Print the case number of each region (1 = in every group ... last = in none, as in a `world` table) in a free spot of the region. |
 | `# …` or `// …` | A comment. |
 
 Statements allowed: `All A are B`, `No A are B`, `x is an A` (or `a`), `x is not an A`. `Some…`, `Most…` and
@@ -260,41 +261,94 @@ A Venn picture is never drawn larger than about 420px tall, with its statements 
 shrinks to fit; it appears in the chapter page too. Venn and count pictures are not numbered with `argmap` and `flow`
 diagrams and are not exported as PNG.
 
-### World tables (a truth table for validity)
+### Form grids (making the form visible)
 
-A `world` block shows the same test as a Venn diagram in the form of a truth table, which suits the method of
-counterexample: **each row is one kind of possible world, and a counterexample is a row where every premise is true and
-the conclusion false.** The table is computed; nothing is placed.
+A `form` block shows an argument's **form** being pulled out of its words: one row per statement (the premises, then the
+conclusion), one column per version, revealed left to right by clicks. Each term is a chip carrying its letter (A blue, B
+orange, C green, x purple; the letter is always printed, so nothing depends on colour), in the same place in every column.
 
 ````markdown
-```world
-A: whales | whale
-B: mammals | mammal
-x: Bessie the cow
-premises: All A are B @1 | x is a B @2
-so: x is an A @3
-examples: A B: a blue whale | B: a cow | : a pebble
+```form
+A: things with peanuts | thing with peanuts
+B: things banned from the sale | thing banned from the sale
+x: James's tray of oat bars
+form: All A are B | x is not an A | so: x is not a B
+words: Everything with [A: peanuts in it] is [B: banned from the bake sale] | [x: James's tray of oat bars] has [A: no peanuts in it] | So [x: it] is [B: allowed]
+new: A: cats / cat | B: animals / animal | x: this dog
+truth: true | true | false
+blanks: on
 ```
 ````
 
 | Line | Meaning |
 |---|---|
-| `A: whales \| whale`, `B: …`, `C: …` | The groups (one to three), as in `venn`. Two groups give 4 rows, three give 8: every combination of in and out, "in all" first and "in none" last. The group columns read "a whale?" (✓ or –), using the singular name (or "in the whales?" without one). |
-| `x: Bessie the cow` | Optional. Without it the rows are about "a thing": any one thing. With it they are the ways x could be (the caption says so). Required if a statement is about x, and an error if none is. |
-| `premises: All A are B @1 \| x is a B @2` | The premises, written with letters, each becoming a column of ✓ (true) and ✗ (false) *for that row*: the statement evaluated in a world that has just a thing of that kind (which is x when the statement is about x). `@n` reveals that column on click n; the group columns are there from the start. |
-| `so: x is an A @3` | The conclusion: a last column, set off by a heavy rule. With a verdict (below) its click also reveals the row flags and the verdict line. |
-| `examples: A B: a blue whale \| B: a cow \| : a pebble` | Optional. An example thing for some rows, keyed by the letters the row is in (no letters, a colon first, for the row in none). Shown in a last column, "An example". |
-| `verdict: off` | No flags and no verdict line, for a Try-it slide where students find the row themselves. Otherwise a row where every premise is true and the conclusion false is outlined and flagged "counterexample", the rows with a false premise are greyed and flagged "ruled out", and a line under the table says "A row with every premise true and the conclusion false: invalid" or "No row has every premise true and the conclusion false: valid". |
-| `# …` or `// …` | A comment. `labels:` is accepted and ignored. |
+| `A:`, `B:`, `C:`, `x:` | The groups and the individual, named as in `venn` (plural, then `\| singular`). Every letter the form uses must be named, and every named letter must be used. |
+| `form: … \| … \| so: …` | The premises and the last `so:` conclusion, in the model grammar (`All A are B`, `No A are B`, `x is an A`, `x is not an A`). Gives the columns "With all and no" (the statements with the real terms in chips) and "The form" (letters only). |
+| `words: …` | Optional first column, "In its own words": one sentence per statement, the words that carry a term marked `[A: those words]`. Same number of sentences as statements; an unmarked letter is an error. |
+| `new: A: cats / cat \| B: … \| x: …` | Optional last column, "New terms": the form filled in with other terms (plural / singular). All letters must be given. |
+| `truth: true \| true \| false` | With `new:`, a true/false tag for each new sentence. True premises and a false conclusion add a note "a counterexample to the form". |
+| `blanks: on` | "The form" column first shows empty boxes in place of the chips, and the letters appear on the next click. |
 
-Statements allowed: `All A are B`, `No A are B`, `x is an A`, `x is not an A` (as for `venn`); `Some…`, `Most…` and
-`probably` are errors here. **Each row is one region of the Venn diagram of the same argument**: a premise's column is ✗
-exactly in the rows the Venn diagram hatches for it (*All A are B*: the rows A-and-not-B; *No A are B*: the rows
-A-and-B), so "hatched region" and "row where a premise is false" are the same idea. The verdict is computed from the rows and
-cross-checked against the validity checker in `src/groups/model.ts`: if the two disagree (an argument that mixes a claim
-about x with a claim about every member of a group, or premises that empty a group), the deck reports an error and you
-should use a `venn` picture. The table is a plain HTML table (not numbered or exported as PNG), about 8 rows by 6 columns
-at the most, and fits a slide with a heading and two lines of text; the chapter page shows it complete.
+Columns appear on clicks 1, 2, 3 (the first, "In its own words", or "With all and no" if there is no `words:`, is there at the
+start). A grid with 3 statements and 4 columns fits a 1280x720 slide with a heading and one line of text. The chapter page and
+the handout show the final state. Errors (unknown letters, a count that does not match, an unreadable statement) appear on the
+slide and in `npm run check:decks`, with the slide number.
+
+### World tables (cases, crossing out, and a truth table)
+
+A `world` block shows the test for validity as a table of **cases**: each row is one way things could be, named in words.
+Each premise crosses out the cases it rules out; what is left is "still possible", and a counterexample is a still-possible
+case where the conclusion is false. Prefer a `venn` block for the lecture: use this table as a one-slide bridge to truth
+tables. It is computed; nothing is placed.
+
+````markdown
+```world
+A: things with peanuts | thing with peanuts
+B: things banned from the sale | thing banned from the sale
+x: James's tray of oat bars
+cases: A: peanuts / no peanuts | B: banned / not banned
+premises: All A are B "Everything with peanuts is banned" @1 | x is not an A @2
+so: x is not a B @3
+examples: A B: a peanut cookie | B: a sealed bag of nuts | : a carrot
+```
+````
+
+| Line | Meaning |
+|---|---|
+| `A: …`, `B: …`, `C: …`, `x: …` | As in `venn`. Two groups give 4 cases, three give 8 (the largest supported: for three groups prefer a Venn diagram). |
+| `cases: A: peanuts / no peanuts \| B: …` | Optional. How to say "in A" and "not in A" in a case. By default they are made from the singular names ("a thing with peanuts, not a thing banned"). |
+| `premises: All A are B "…" @1 \| …` | The premises. Each is a column "Premise k: <sentence>". An optional quoted text after the statement replaces the sentence in the header (ordinary wording). `@n` reveals the column on click n. |
+| `so: x is not a B @3` | The conclusion; a quoted override works here too. Its column has an entry only for the cases still possible: "true", or "false: a counterexample" (that row is outlined). |
+| `examples: A B: a peanut cookie \| : a carrot` | Optional. An example, in italics under the case, keyed by the letters the case is in (a colon first for the case in none). |
+| `verdict: off` | No counterexample wording, outline or verdict line (a Try-it slide). Cases are still crossed out. |
+
+Cases are numbered 1 to 4 (or 8): 1 = in every group, 2 = in A only, 3 = in B only, 4 = in neither; with three groups in the order of
+the Venn regions, the last in none. Each premise's click draws a line through the cases it rules out (a line plus grey plus the
+words "ruled out", never colour alone), and they stay crossed out. Cells read "fits" or "ruled out"; a "Still possible?" column
+(yes or no) appears with the last premise. The verdict line reads "The conclusion is false in a case the premises leave open:
+invalid" or "The conclusion is true in every case the premises leave open: valid". It is cross-checked against `checkValidity`
+(a disagreement is a deck error: use a `venn` picture then).
+
+**Side by side with a Venn diagram.** Wrap a `world` block and a `venn` block with `numbers: on` in a `<div class="world-venn">` to get the
+table on the left and the picture on the right on a 1280x720 slide, under a heading and one line of text. The case numbers
+in the table match the small numbers printed in each Venn region. In the chapter page the two stack if they do not fit.
+
+````markdown
+<div class="world-venn">
+
+```world
+…
+```
+
+```venn
+…
+numbers: on
+```
+
+</div>
+````
+
+`numbers: on` prints each region's case number in it (the same numbering as the world table) in a free spot of the region.
 
 To fill the same form with everyday terms for a counterexample *story*, `npx tsx scripts/gen-counterexample.ts` lists the
 catalog of valid and invalid forms (`src/groups/catalog.ts`) and prints counterexamples to the invalid ones, for example "All
