@@ -166,7 +166,7 @@ export const stepSchema = z.object({
   cases: z.record(z.string(), z.string()).optional(),
   /** Venn steps: messages per premise (`p1`, `p2`, ...) and `verdict`. Count steps: `count`, `strength`, `weaken`. Counterexample steps: `counterexample`, `show`, `form`. World steps: `cells`, `row`. They replace the automatic ones. */
   hints: z.record(z.string(), z.string()).optional(),
-  /** Venn, count, counterexample and world steps: shown once the step is right. */
+  /** Shown once the step is right: venn, count, counterexample and world steps, and map (structure), conclusion and evaluate steps. */
   explain: z.string().optional(),
   /** Mapping steps, generous grading: the stronger hint offered after several wrong checks (else an automatic one). */
   strongHint: z.string().optional(),

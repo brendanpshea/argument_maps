@@ -22,6 +22,9 @@ steps:
         - { type: support, from: [c2], to: c1 }
 ```
 
+In a step's `instructions` (written with `>-`), a blank line starts a new
+paragraph.
+
 ## Marking claims
 
 Wrap each claim in the passage as `{{id|text}}`. Ids start with a letter and
@@ -198,6 +201,13 @@ steps:
   `rewording: choose`, each claim that has `wordingChoices` is scored. With
   `rewording: free`, students compare their wording with the model wording
   and confirm they have done so.
+
+**Completion text.** A `structure`, `conclusion` or `evaluate` step can carry
+`explain:`, shown under "Your map is correct." / "Yes, that's the main
+conclusion." / "All your evaluations are right." once the step is fully right
+(as on venn and count steps; the play-test tool prints it too). Use it for the
+takeaway of the argument just mapped or judged ("What this shows: ..."), so it
+does not have to open the next step's instructions.
 
 When a lesson has a reword step, the structure steps keep the passage wording
 (no ✎ button) and don't score wording, so a wording slip never blocks a

@@ -4,6 +4,7 @@ import { checkCount, checkCounterexample, emptyCountState, emptyCounterexampleSt
 import { differentNote, gradeDeclareValid, groupLetterList, keyAnswer, picksOf } from '../groups/counterexampleStep';
 import { gradeStrength } from '../groups/countStep';
 import { ESCAPE } from '../storage/score';
+import { compileLesson } from './compile';
 import type { Attempt } from '../../scripts/playtest';
 
 // The play-test text tool (scripts/playtest.ts) plays the app's real grading code; these tests keep its text paths honest.
@@ -133,5 +134,50 @@ describe('play-test: evaluate steps', () => {
       expect(out.text).toMatch(/NOT fully right/);
       expect(gradeAnswer(l, n, '{"7":{"type":"deductive"}}', 's', false).invalid).toBe(true);
     }
+  });
+});
+
+describe('completion text on map, conclusion and evaluate steps', () => {
+  const src = `id: done-text
+title: Done text
+claimMode: marked
+steps:
+  - task: conclusion
+    instructions: Pick it.
+    passage: |
+      {{c2|The forecast says rain}}, so {{c1|take an umbrella}}.
+    explain: "What this shows: the umbrella is what she argues for."
+  - instructions: Map it.
+    answer:
+      conclusion: c1
+      relations:
+        - { type: support, from: [c2], to: c1 }
+    explain: "What this shows: one reason, one arrow."
+  - task: evaluate
+    instructions: Judge it.
+    evaluations:
+      - link: { from: [c2], to: c1 }
+        type: inductive
+        quality: strong
+    explain: "What this shows: likely, not certain."
+`;
+  it('compiles `explain` on these steps, and rejects it on a quiz step', () => {
+    const l = compileLesson(src, 'done-text');
+    expect(l.steps.map((s) => s.explain)).toEqual(['What this shows: the umbrella is what she argues for.', 'What this shows: one reason, one arrow.', 'What this shows: likely, not certain.']);
+    const quiz = `id: q\ntitle: Q\nsteps:\n  - task: quiz\n    instructions: x\n    explain: no\n    questions:\n      - prompt: p\n        options: [{ text: a, correct: true }, { text: b }]\n`;
+    expect(() => compileLesson(quiz, 'q')).toThrow(/explain/);
+  });
+  it('the play-test prints it only once the step is right', () => {
+    const l = compileLesson(src, 'done-text');
+    expect(gradeAnswer(l, 1, '{"conclusion":"1"}', 's', false).text).not.toContain('What this shows');
+    const right = gradeAnswer(l, 1, '{"conclusion":"2"}', 's', false);
+    expect(right.text).toContain("Yes, that's the main conclusion.");
+    expect(right.text).toContain('What this shows: the umbrella is what she argues for.');
+    expect(gradeAnswer(l, 2, '{"conclusion":"2","claims":["1"]}', 's', false).text).not.toContain('What this shows');
+    expect(gradeAnswer(l, 2, '{"conclusion":"2","relations":[{"type":"support","from":["1"],"to":"2"}]}', 's', false).text).toContain('What this shows: one reason, one arrow.');
+    expect(gradeAnswer(l, 3, '{"1":{"type":"deductive","quality":"valid"}}', 's', false).text).not.toContain('What this shows');
+    const judged = gradeAnswer(l, 3, '{"1":{"type":"inductive","quality":"strong"}}', 's', false);
+    expect(judged.text).toContain('All your evaluations are right.');
+    expect(judged.text).toContain('What this shows: likely, not certain.');
   });
 });

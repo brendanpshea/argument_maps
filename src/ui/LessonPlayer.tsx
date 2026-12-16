@@ -715,6 +715,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
               )}
             </section>
           )}
+          {!noMap && passed && step.explain && <p className="quiz-explain venn-explain">{step.explain}</p>}
           {!noMap && revealed && <p className="hint revealed-note">The map for this step was shown, so it counts for half credit.</p>}
           {!noMap && passed && !isLast && <p className="done">Step complete. Continue to the next step when you're ready.</p>}
           {!noMap && passed && isLast && <p className="done">Lesson complete. Nice work!</p>}

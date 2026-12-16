@@ -184,7 +184,7 @@ export function compileLesson(yamlSource: string, fileName = 'lesson', options: 
       strength: ['count'],
       weaken: ['count'],
       hints: ['venn', 'count', 'counterexample', 'world'],
-      explain: ['venn', 'count', 'counterexample', 'world'],
+      explain: ['venn', 'count', 'counterexample', 'world', 'structure', 'conclusion', 'evaluate'],
       form: ['counterexample'],
       find_form: ['counterexample'],
       speaker: ['counterexample'],
@@ -206,7 +206,8 @@ export function compileLesson(yamlSource: string, fileName = 'lesson', options: 
     for (const [k, kinds] of Object.entries(FIELD_USE)) {
       if ((stepFile as Record<string, unknown>)[k] !== undefined && !kinds.includes(stepFile.task)) {
         if (activity) fail(`${label}: \`${k}\` only applies to ${kinds.join(' and ')} steps`);
-        else fail(`step ${segment + 1}: mode, groups, individual, premises, conclusion, dots, strength, weaken, hints, explain, form, find_form, speaker, terms, choices, seed, generate, given, examples, cases and show_form only apply to venn, count, counterexample and world steps`);
+        else if (k === 'explain') fail(`step ${segment + 1}: \`explain\` applies to structure, conclusion, evaluate, venn, count, counterexample and world steps (quiz questions have their own \`explain\`)`);
+        else fail(`step ${segment + 1}: mode, groups, individual, premises, conclusion, dots, strength, weaken, hints, form, find_form, speaker, terms, choices, seed, generate, given, examples, cases and show_form only apply to venn, count, counterexample and world steps`);
       }
     }
     if (activity && !(cxStep && stepFile.generate)) {

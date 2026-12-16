@@ -389,7 +389,7 @@ function renderVenn(step: Step): string[] {
     out.push('THE DIAGRAM (already drawn from the premises; you cannot change it)');
     const k = keyAnswer(d);
     out.push(describeStudentVenn(vl, d.names, k.shaded, k.mark));
-    out.push('', 'ANSWER FORMAT', 'Is the conclusion already in the picture? Answer with the verdict only:', '  {"verdict":"valid"}   or   {"verdict":"invalid"}');
+    out.push('', 'ANSWER FORMAT', 'Is the conclusion already in the picture? The app\'s two buttons are "Yes: valid" and "No: invalid". Answer with the verdict only:', '  {"verdict":"valid"} (Yes: valid)   or   {"verdict":"invalid"} (No: invalid)');
     return out;
   }
   out.push('THE PICTURE', 'Draw one circle per group. Shading a part means it is EMPTY. The individual has one mark (a diamond), which goes inside one part, or on the edge between two parts when the premises do not say which side of it the individual is on. Then look: is the conclusion already in your picture?');
@@ -399,7 +399,7 @@ function renderVenn(step: Step): string[] {
     out.push('', `PLACES for the mark of ${d.names.x} (use one in "x": a part, or two parts joined by | for the line between them)`);
     for (const t of vl.targets) out.push(`  ${place(t.id).padEnd(12)} ${t.label}`);
   }
-  out.push('', 'ANSWER FORMAT', 'The whole picture as it stands, and your verdict:');
+  out.push('', 'ANSWER FORMAT', 'The whole picture as it stands, and your verdict on "Is the conclusion already in your picture?" ("valid" is the button "Yes: valid", "invalid" is "No: invalid"):');
   out.push(`  (the shape only, not an answer: {"shade":[<part ids>]${d.names.x ? ',"x":<place id>' : ''},"verdict":"valid"|"invalid"})`);
   out.push('Once your picture is right it is locked, and you need only give the verdict again.');
   return out;
@@ -913,13 +913,15 @@ function mapOutcome(lesson: Lesson, i: number, map: ArgumentMap, misses: number)
   const scored = r.items.filter((it) => it.status !== 'note' && it.status !== 'correct');
   const notes = r.items.filter((it) => it.status === 'note');
   const lines = [`Result: ${r.earned} / ${r.possible} points (${pct}%)${correct ? ' CORRECT' : ' NOT fully right yet'}`];
-  if (!scored.length) lines.push(step.task === 'conclusion' ? `Yes, that's the ${V.conclusion}.` : 'Your map is correct.');
+  if (!scored.length) lines.push(step.task === 'conclusion' ? `Yes, that's the ${V.conclusion}.` : step.task === 'evaluate' ? 'All your evaluations are right.' : 'Your map is correct.');
   else scored.forEach((it) => lines.push(`${ICON[it.status]} ${it.message}`));
   if (notes.length) {
     lines.push('Also worth a look (no points):');
     notes.forEach((it) => lines.push(`${ICON.note} ${it.message}`));
   }
-  if (scored.length) lines.push(step.task === 'conclusion' ? 'Pick another claim and check again.' : 'Revise your map and check again.');
+  if (scored.length) lines.push(step.task === 'conclusion' ? 'Pick another claim and check again.' : step.task === 'evaluate' ? 'Change your evaluation, then check again.' : 'Revise your map and check again.');
+  // The step's completion text (`explain`), as the app shows it under the feedback once the step is right.
+  if (correct && step.explain) lines.push(step.explain);
   // The wording comparison appears once a map with free rewording is right.
   if (part.rewording === 'free' && !scored.length) {
     const modelReworded = Object.values(lesson.claims).filter((c) => c.modelText !== c.passageText && map.nodes.some((n) => r.mapping[n.id] === c.id));

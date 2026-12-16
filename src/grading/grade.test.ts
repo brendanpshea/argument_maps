@@ -776,3 +776,32 @@ describe('regressions', () => {
     for (const bad of broken) expect(parseMap(bad)).toBeNull();
   });
 });
+
+describe('an authored message for a near miss', () => {
+  const src = `id: near
+title: Near
+claimMode: marked
+bank:
+  - { id: b1, text: Most children asleep by seven sleep until morning. }
+  - { id: b2, text: Every child asleep by seven sleeps until morning. }
+steps:
+  - instructions: Map it.
+    passage: |
+      {{m1|He has been asleep since seven}}, so {{mc|he won't wake before morning}}.
+    answer:
+      conclusion: mc
+      relations:
+        - { type: support, from: [m1, b1], to: mc }
+    mistakes:
+      - relation: { type: support, from: [m1, b2], to: mc }
+        message: One bad dream makes that premise false.
+`;
+  it('is not followed by a "not part of the argument" note on the claim it is about', () => {
+    const lesson = compileLesson(src, 'near');
+    const node = (id: string, claim: string): MapNode => ({ id, text: lesson.claims[claim].passageText, source: lesson.claims[claim].source, position: { x: 0, y: 0 } });
+    const map: ArgumentMap = { nodes: [node('n1', 'm1'), node('n2', 'mc'), node('n3', 'b2')], conclusion: 'n2', relations: [{ id: 'r1', type: 'support', from: ['n1', 'n3'], to: 'n2' }] };
+    const r = gradeStep(lesson, 0, map);
+    expect(r.items.some((i) => i.message === 'One bad dream makes that premise false.')).toBe(true);
+    expect(r.items.some((i) => i.status === 'note')).toBe(false);
+  });
+});

@@ -59,7 +59,7 @@ button.link-button { border: none; background: none; color: var(--accent); paddi
   background: var(--panel); display: flex; flex-direction: column; gap: 0.9rem;
 }
 .canvas { flex: 1; position: relative; min-width: 0; }
-.instructions { margin: 0; padding: 0.6rem 0.8rem; background: #eef3f9; border-radius: 8px; font-size: 0.95rem; }
+.instructions { margin: 0; padding: 0.6rem 0.8rem; background: #eef3f9; border-radius: 8px; font-size: 0.95rem; white-space: pre-line; }
 .actions { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
 
 /* Portrait tablets: the passage and controls go above the map, which gets the full width.

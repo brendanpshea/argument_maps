@@ -354,7 +354,7 @@ export interface Step {
   counterexample?: CounterexampleStepData;
   /** World steps: the table and its key. */
   world?: WorldStepData;
-  /** Venn, count, counterexample and world steps: shown once the step is right. */
+  /** Shown once the step is right (venn, count, counterexample, world, structure, conclusion and evaluate steps). */
   explain?: string;
   /** Conclusion and structure steps: instructions shown one at a time (empty if the step is not coached). */
   coach: CoachStep[];

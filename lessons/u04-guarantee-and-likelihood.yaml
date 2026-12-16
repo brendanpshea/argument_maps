@@ -26,9 +26,9 @@ description: >-
 # The philosophy item (Dora and Arthur) is written for the course and quotes nobody.
 # The world table (4B's bridge to unit 5) is not practiced here, as 4B's Note says.
 #
-# Map steps have no completion text, so the "What this shows" sentence for a map part opens the
-# instructions of the step after it (Wells -> Carroll -> Wendy). Activity and quiz steps say it
-# in their `explain`.
+# Every step says its takeaway once it is right: map, conclusion and evaluate steps in their
+# completion text (`explain`, "What this shows: ..."), activity steps in `explain`, quiz questions
+# in their own `explain`.
 
 # The two sentences of Wells's count say the same thing from opposite sides (348 charged with rape;
 # the rest, nearly 700, lynched for other reasons), so either can carry the count.
@@ -114,8 +114,8 @@ parts:
                   explain: >-
                     Easy story: an ordinary man sits on a grand chair. The
                     premise gives the conclusion little support, and "must"
-                    does not change that. (In the book the Wizard turns out to
-                    be an ordinary man.)
+                    does not change that. (As it happens in the story, the
+                    Wizard turns out to be an ordinary man.)
                 - text: >-
                     Edith: "The new bakery on our street has a red door, and so
                     did the bakery that closed down last year. So the new one
@@ -156,15 +156,20 @@ parts:
                   Does a week of nights guarantee tonight?
               - text: Adding "probably" makes a weak step strong.
                 why: >-
-                  A hedge tells you what the speaker claims, not whether the
-                  reasons back it up. Would "probably" help Edith's red-door
-                  argument?
-            hint: A hedge tells you what is claimed. A certainty word may be there only for emphasis.
+                  A hedge reliably tells you what the speaker is aiming at
+                  (likelihood). It does not tell you whether the reasons
+                  reach it, that is, whether the argument is strong. Would
+                  "probably" help Edith's red-door argument?
+            hint: >-
+              A hedge reliably tells you what the speaker is aiming at, not
+              whether the argument is strong. A certainty word may be there
+              only for emphasis.
             explain: >-
-              What this shows: hedging words are a reliable sign that a
-              speaker aims at likelihood, but "must" and "certainly" are not a
-              reliable sign of a guarantee, so when there is no hedge you run
-              the test.
+              What this shows: a hedge is a reliable sign that the speaker
+              aims at likelihood, though it does not tell you whether the
+              argument is strong; "must" and "certainly" are not a reliable
+              sign of a guarantee, so when there is no hedge you run the
+              test.
 
           - classify:
               prompt: >-
@@ -280,8 +285,8 @@ parts:
           the dog is a cat. Both premises are plainly true and the conclusion
           is plainly false, and the form is Hook's. What this shows: Hook's
           premises do not guarantee that the boy is a Lost Boy; it does not
-          show that he isn't one (he may well be: Peter Pan uses the trees
-          too).
+          show that he isn't one (he may well be one: the premises just do
+          not settle it).
 
       - task: counterexample
         title: "A \"not\" in the argument"
@@ -318,7 +323,7 @@ parts:
           the dog is not a mammal. Being outside the smaller group does not
           put you outside the bigger one. What this shows: Alice's premises do
           not guarantee that the bottle is safe; it does not show that the
-          bottle is dangerous (though in the story it did make her shrink).
+          bottle is dangerous.
 
       - task: counterexample
         title: Three groups, no individual
@@ -343,18 +348,14 @@ parts:
           A: [cows, eagles, sharks, cats]
           B: [mammals, birds, fish, animals]
           C: [dogs, sparrows, salmon, horses]
-        hints:
-          counterexample: >-
-            Both premises put a group inside B. Choose a big group for B and
-            two different groups inside it for A and C, such as two kinds of
-            animal inside "animals". Then "all A are C" will be false.
         explain: >-
           For example: all cows are mammals; all dogs are mammals; so all cows
           are dogs. Two groups can both sit inside a third without one being
           inside the other. What this shows: the Queen's premises do not
           guarantee her conclusion; it does not tell you whether any gardener
-          is a soldier (in the book the gardeners are spades and the soldiers
-          are clubs).
+          is a soldier. (As it happens in the story, the gardeners are spades
+          and the soldiers are clubs, so none is; but you learn that from the
+          story, not from the counterexample.)
 
       - task: counterexample
         title: When no terms will work
@@ -382,14 +383,10 @@ parts:
           A: [dogs, cows, eagles, sharks]
           B: [mammals, birds, fish, animals]
           x: [goldie, tom, pete, bessie]
-        hints:
-          counterexample: >-
-            For the conclusion to be false, x would have to be an A. But
-            premise 1 says every A is a B, and premise 2 says x is not a B.
-            Can both premises be true while x is an A?
         explain: >-
-          If every A is a B and x is not a B, then x cannot be an A: there is
-          nowhere for it to be. What this shows: Michael's premises guarantee
+          Why no terms work: for the conclusion to be false, x would have to
+          be an A. But every A is a B, and x is not a B, so x cannot be an A:
+          there is nowhere for it to be. What this shows: Michael's premises guarantee
           his conclusion; it does not show that his premises are true. Trying
           terms could never prove this; the reason does, and the next step
           shows the reason in a picture.
@@ -413,8 +410,9 @@ parts:
           part means the premises say it is empty. "All A are B" shades the
           part of A outside B. The diamond is the individual: it sits in a
           part that is not shaded, or on a line when the premises do not say
-          which side of it the individual is on. Look at the picture: does it
-          already show the conclusion?
+          which side of it the individual is on. Then answer the question
+          under the picture: is the conclusion already in the picture? "Yes:
+          valid" if it is shown there; "No: invalid" if it is not.
         groups:
           A: people who sail with Captain Hook | person who sails with Captain Hook
           B: grown-ups | grown-up
@@ -589,24 +587,30 @@ parts:
             - text: Peter Pan has learned to tick exactly like the crocodile.
               correct: true
             - text: Captain Hook is more afraid of the crocodile than ever.
-              why: Does Hook's fear change whether the ticking tonight comes from the crocodile?
+              why: >-
+                Hook's fear changes how he feels about the ticking, not where
+                it comes from. The 18 of 20 nights still tell you what ticking
+                has meant, so the argument is as strong as before.
             - text: The crocodile once bit off Captain Hook's hand.
-              why: That is old news, and it was just as true on all the nights the dots record.
+              why: >-
+                That was already true on all 20 nights the dots record, so it
+                cannot change what the count says ticking means tonight.
             - text: Tonight is cloudy.
-              why: Is there any reason to think clouds change where ticking comes from?
+              why: >-
+                Clouds do not make ticking come from anywhere else, so the past
+                nights are still a good guide to tonight. The argument is as
+                strong as before.
         hints:
           strength: >-
             Use your count: of the ticking nights, how many went the usual
             way, and how many did not? Would it surprise you if tonight were
             one of the nights that did not?
-          weaken: >-
-            The argument works because, in the past, ticking nearly always
-            meant the crocodile. Which fact gives tonight's ticking another
-            source?
         explain: >-
           On 18 of the 20 nights the pirates heard ticking, the crocodile was
-          near: strong. But if Peter can tick like the crocodile, ticking no
-          longer points so clearly to it (in the book he does exactly that).
+          near: strong. But if Peter can tick like the crocodile, tonight's
+          ticking could come from somewhere the past nights never counted, so
+          it no longer points so clearly to the crocodile. (As it happens in
+          the story, Peter does exactly that.)
           What this shows: the pirates' evidence makes the crocodile very
           likely tonight, not certain; a new fact can sink a strong argument,
           which can never happen to a valid one.
@@ -614,8 +618,10 @@ parts:
       - task: count
         title: "A count: which circle?"
         instructions: >-
-          New here: look carefully at which circle the new case is in.
-          Charles has just seen his new neighbor's kitchen, full of good
+          New here: a hedge does not make a step strong. Charles's conclusion
+          says "probably", which tells you only that he aims at likelihood;
+          whether the step is strong depends on the count, so look carefully
+          at which circle the new case is in. Charles has just seen his new neighbor's kitchen, full of good
           knives. His argument: most professional chefs own a set of good
           kitchen knives; the new neighbor owns a set; so she is probably a
           professional chef. Here each dot is one person in his town. Read the
@@ -739,13 +745,23 @@ parts:
           "lynching bee" means a lynching treated as a social event, and
           "Negro" is the word used in her time. She lets "the facts speak for
           themselves", so her conclusion is not in her words: it is given
-          after the quotation. Map the argument: mark the conclusion, link the
-          count to it, and add the unstated premise the step needs from the
-          claim bank (an unstated premise is one the argument needs but does
-          not say). Two of her sentences give the same count from opposite
-          sides (348 charged with rape; nearly 700 for other reasons), so one
-          of them is enough: use either. Leave out any sentence that is not a
-          reason.
+          after the quotation.
+
+          A map shows how an argument works: you put its claims on the map,
+          mark the one that is the main conclusion, and draw a support arrow
+          from a reason to the claim it is a reason for (reasons that only
+          work together share one arrow). The claim bank is a list of extra
+          claims that are not in the passage; you can add any of them to the
+          map. Here it holds the unstated premise the step needs (a claim the
+          argument needs but does not say), along with some that it does not
+          need.
+
+          Map Wells's argument: mark the conclusion, draw one arrow from the
+          count to it, and put the unstated premise from the claim bank on
+          the same arrow. Two of her sentences give the same count from
+          opposite sides (348 charged with rape; so nearly 700 for other
+          reasons). Use ONE of them on the arrow, either one, and leave the
+          other off the map. Leave off any sentence that is not a reason.
         passage: |
           Wells: "{{w0|…the situation demands that the facts be given, and they will speak for themselves.}} {{w1|Of the 1,115 Negro men, women and children … from January 1, 1882, to January 1, 1894, inclusive, only 348 of that number were charged with rape.}} {{w2|Nearly 700 of these persons were lynched for any other reason which could be manufactured by a mob wishing to indulge in a lynching bee.}}"
 
@@ -762,10 +778,10 @@ parts:
         mistakes:
           - relation: { type: support, from: [w1, w2, wb1], to: wc }
             message: >-
-              Two of Wells's sentences give one count from opposite sides: 348
-              charged with rape, so nearly 700 for other reasons. They are the
-              same reason said twice, so the map needs only one of them. Keep
-              either and take the other off.
+              Two of Wells's sentences give the same count from opposite
+              sides: 348 charged with rape, so nearly 700 for other reasons.
+              The second adds no new reason. Keep one of them on the arrow and
+              take the other off the map.
           - relation: { type: support, from: [w1], to: wc }
             message: >-
               The count is about the records Wells used. The conclusion is
@@ -784,6 +800,12 @@ parts:
               Who owned the newspapers matters to whether the records can be
               trusted, but this claim does not say they are accurate. Which
               bank claim says what the count needs?
+        explain: >-
+          What this shows: Wells's count reaches her conclusion only together
+          with a premise she does not state, that her records are accurate and
+          like lynchings in general; that premise is where a critic would have
+          to attack. The map shows how her reasons fit, not yet how good the
+          step is.
 
       - task: evaluate
         title: Judge the step
@@ -804,6 +826,11 @@ parts:
               still have been mostly a punishment for rape? Only if hundreds
               of cases were missed or mislabeled, all in one direction. Is
               that possible? Would it be surprising?
+        explain: >-
+          What this shows: if her records are fair, Wells's count makes it very
+          likely that lynching was not mostly a punishment for rape. Like any
+          inductive step it is not a guarantee, but a few mislabeled cases
+          would not overturn it; it would take hundreds, all in one direction.
 
   # ------------------------------------------------------------------
   # 6. A real passage: Lewis Carroll's puzzle
@@ -814,11 +841,7 @@ parts:
     steps:
       - title: Map Carroll's proposed argument
         instructions: >-
-          What Wells's count showed: if her records are fair, they make it
-          very likely that lynching was not mostly a punishment for rape; like
-          any inductive step it is not a guarantee, and a few mislabeled cases
-          would not overturn it. Next, a passage that claims a guarantee.
-          Lewis Carroll, who wrote Alice in Wonderland, was really Charles
+          New here: a real passage that claims a guarantee. Lewis Carroll, who wrote Alice in Wonderland, was really Charles
           Dodgson (1832-1898), a mathematics teacher at Oxford. In his
           textbook Symbolic Logic (1896) he sets out proposed arguments and
           asks whether each conclusion really follows. He writes the two
@@ -840,26 +863,41 @@ parts:
             message: Cover the claim about babies. Does "all soldiers can march", by itself, say anything about babies?
           - relation: { type: support, from: [s2], to: sc }
             message: Cover the claim about soldiers. Does "some babies are not soldiers", by itself, say anything about marching?
+        explain: >-
+          What this shows: Carroll's two premises work only together, so they
+          share one arrow: neither says anything about babies marching on its
+          own. Whether together they guarantee the conclusion is the next
+          question.
 
       - task: evaluate
         title: Judge the step
         instructions: >-
           Judge the step. Carroll sets it out as a proposed proof, so ask
           first whether it aims at a guarantee (deductive) or at likelihood
-          (inductive). Then the quality. Careful: every sentence here is true.
-          That is not the question. The question is whether the premises
-          guarantee the conclusion: imagine the premises true; could the
-          conclusion still be false? One way to check is the method of
-          counterexample: keep the form and change the groups.
+          (inductive). Then the quality. Careful: you may well think every
+          sentence here is true, but that is not the question. The question is
+          whether the premises guarantee the conclusion: suppose the premises
+          true; could the conclusion still be false? One way to check is the
+          method of counterexample: keep the form and change the groups.
         evaluations:
           - link: { from: [s1, s2], to: sc }
             type: deductive
             quality: invalid
             hint: >-
-              Keep the form and change the groups: all dogs are animals; some
-              cats are not dogs; so some cats are not animals. Are the
-              premises true? Is the conclusion? What does that say about
-              Carroll's argument?
+              Carroll offers it as a proof. Try new content in the same form:
+              keep "all", "some", "are not" and "can", and put other groups in
+              place of soldiers, babies and things that can march. Can you make
+              both premises plainly true and the conclusion plainly false?
+        strongHint: >-
+          Keep the form and change the groups: all dogs are animals; some cats
+          are not dogs; so some cats are not animals. Are the premises true? Is
+          the conclusion? What does that say about Carroll's argument?
+        explain: >-
+          What this shows: Carroll's premises do not guarantee his conclusion,
+          even if all three sentences are true; the same form takes you from
+          true premises about dogs and cats to a false conclusion. His own
+          verdict, in the next line of his book, is "There is no Conclusion".
+          It does not show that babies can march.
 
   # ------------------------------------------------------------------
   # 7. "All" or "most" in the dashed box
@@ -877,18 +915,18 @@ parts:
     steps:
       - title: Supply the premise
         instructions: >-
-          What Carroll's puzzle showed: his premises do not guarantee his
-          conclusion, even though every sentence is true. His own verdict, in
-          the next line of his book, is "There is no Conclusion": it does not
-          follow. New here: filling a gap with a general premise (a claim
-          about a whole group, with "every" (the same as "all") or "most"). In Peter Pan, Wendy
-          looks after her little brother Michael. Her argument below has a gap
-          between its premise and its conclusion. Fill it from the claim bank,
-          on the same arrow as her premise. With "every", the step would be
-          valid but the premise is bold: one exception makes it false. With
-          "most", the step is only strong, but the premise is safer. Choose
-          the charitable premise: the version Wendy would accept that makes
-          her argument best.
+          New here: filling a gap with a general premise (a claim about a
+          whole group, with "every" (the same as "all") or "most"). In Peter
+          Pan, Wendy looks after her little brother Michael. Her argument
+          below has a gap between its premise and its conclusion. Fill it from
+          the claim bank, on the same arrow as her premise. With "every", the
+          step would be valid, but the premise is bold: one exception makes it
+          false. With "most", the step is only strong, but the premise is
+          safer. Choose the charitable premise: one that Wendy would really
+          accept as true AND that makes her argument work. A premise that
+          makes the step a guarantee but is plainly false does not help her,
+          because an argument with a false premise gives no reason to accept
+          its conclusion.
         passage: |
           Wendy: {{m1|Michael has been asleep since seven.}} So {{mc|he won't wake up before morning.}}
         strongHint: >-
@@ -910,6 +948,22 @@ parts:
             message: >-
               Why would being asleep since seven mean sleeping until morning?
               The missing link is a general premise in the claim bank.
+          - relation: { type: support, from: [mb1], to: mc }
+            message: &every >-
+              One bad dream makes "every child..." false, and Wendy knows
+              children sometimes wake, so she would not claim it, and a false
+              premise does not help her argument. Take "every child..." off
+              the map and keep the premise she would agree to at once.
+          - relation: { type: support, from: [m1, mb1, mb2], to: mc }
+            message: *every
+          - relation: { type: support, from: [mb1, mb2], to: mc }
+            message: *every
+        explain: >-
+          What this shows: the charitable premise is the "most" one: Wendy
+          would accept it, and with it her step is strong. The "every" premise
+          would make the step valid, but it is false, so it would not help
+          her. It does not show that Michael will sleep through: only that
+          her reasons make it likely.
 
       - task: evaluate
         title: Judge the step
@@ -925,10 +979,19 @@ parts:
             type: inductive
             quality: strong
             hint: >-
-              With "most" in the premise, the step aims at likelihood: it is a
-              prediction. Grant that Michael has slept since seven and that
-              most such children sleep until morning. Would his waking be a
-              surprise?
+              Look at the premise you supplied from the claim bank. Which word
+              in it tells you whether the step claims a guarantee or only
+              likelihood? Then grant both premises: would Michael's waking be
+              a surprise?
+        strongHint: >-
+          The supplied premise says "most", so the step aims at likelihood:
+          it is a prediction (inductive). Grant that Michael has slept since
+          seven and that most such children sleep until morning. Would his
+          waking be a big surprise?
+        explain: >-
+          What this shows: with "most", Wendy's step aims at likelihood and is
+          strong: if both premises are true, his waking would be a surprise.
+          It is not a guarantee: a bad dream could still wake him.
 
   # ------------------------------------------------------------------
   # 8. A question about induction (written for the course)
@@ -945,10 +1008,7 @@ parts:
       - task: conclusion
         title: Find Dora's conclusion
         instructions: >-
-          What Wendy's argument showed: with "most", her premises make it
-          likely, not certain, that Michael sleeps until morning, and that is
-          the version she would accept. Now an argument about induction
-          itself: reasoning from past cases to new ones, as in predictions and
+          New here: an argument about induction itself: reasoning from past cases to new ones, as in predictions and
           generalizations. Two friends, Dora and Arthur, are talking. Which
           claim is Dora trying to get Arthur to accept?
         passage: |
@@ -964,18 +1024,30 @@ parts:
           d1: This is her evidence. What does she draw from it?
           a1: That is Arthur's reply. What is Dora arguing for?
           d2: This comes later, in answer to Arthur. What was her conclusion before he spoke?
+        explain: >-
+          What this shows: Dora argues for the reliability of experience from
+          its record. Arthur does not deny the record; what he questions comes
+          next.
 
       - title: Map the argument and Arthur's objection
         instructions: >-
           Map Dora's argument and Arthur's reply, with less help this time.
           Dora's evidence is about the past and her conclusion is about the
           future, so her step needs an unstated premise from the claim bank.
-          Then decide what Arthur objects to (an objection is a reason against
-          one claim in the argument) and draw his arrow to that claim.
+
+          Then Arthur. An objection is a reason against one claim on the map.
+          It can be aimed at a stated premise (a reason to think it false), or
+          at the unstated premise the step relies on (a reason to doubt it,
+          or to think the arguer has no right to assume it). An objection aimed at the
+          conclusion itself would be a reason to think the conclusion false.
+          So ask: is Arthur saying that experience is unreliable, or that
+          Dora's way of showing it is reliable doesn't work? Draw his arrow
+          to the claim he is really against.
         strongHint: >-
           One support arrow carries Dora's evidence together with one
-          unstated premise. One objection arrow comes from Arthur. Ask which
-          claim he says Dora has no right to use.
+          unstated premise. One objection arrow comes from Arthur: aim it at
+          the claim her step assumes, the one he says she has no right to
+          use.
         answer:
           conclusion: dc
           relations:
@@ -990,9 +1062,10 @@ parts:
               assume?
           - relation: { type: objection, from: [a1], to: dc }
             message: >-
-              Arthur's point is about how Dora got there, not a reason to think
-              experience is unreliable. Aim his objection at the claim her step
-              assumes.
+              An objection to the conclusion would be a reason to think it
+              false. Is Arthur saying that experience is unreliable, or that
+              Dora's way of showing it is reliable doesn't work? He even says
+              "I didn't say that" when Dora takes him to doubt experience.
           - relation: { type: support, from: [d1], to: dc }
             message: >-
               Her record is about the past; her conclusion is about the
@@ -1003,6 +1076,12 @@ parts:
               that attacks a claim nobody made (a straw man) gets no arrow.
           - relation: { type: support, from: [d1, db2], to: dc }
             message: Does who builds bridges take Dora from the past record to the future?
+        explain: >-
+          What this shows: Dora's step from the past to the future needs the
+          premise that what has worked will keep working, and that is exactly
+          what was in question, so Arthur aims there: she has assumed what she
+          set out to show. It does not show that experience is unreliable,
+          only that this argument cannot prove it reliable.
 
   # ------------------------------------------------------------------
   # 9. Closing quiz
@@ -1086,9 +1165,9 @@ parts:
                 why: Is his verdict about babies, or about whether the conclusion follows from the premises?
             hint: "Keep apart two questions: are the sentences true, and do the premises force the conclusion?"
             explain: >-
-              Carroll chose an argument whose sentences are all true to make a
-              point. Some babies really cannot march, but the premises do not
-              force that: the dogs-and-cats argument has the same form and a
+              Carroll chose an argument whose sentences most people would
+              accept as true, to make a point. Some babies really cannot march,
+              but the premises do not force that: the dogs-and-cats argument has the same form and a
               false conclusion. What this shows: being true and following are
               different things.
 
@@ -1100,9 +1179,17 @@ parts:
               - text: A counterexample to the form of an argument says nothing about whether its conclusion is true.
                 correct: true
               - text: If you can't think of a counterexample, the argument is valid.
-                why: Maybe you didn't look hard enough. What tool checks every possibility at once?
+                why: >-
+                  Not finding one may only mean you have not looked hard
+                  enough; it does not show that none exists. To show that,
+                  you need a reason why none could exist (for an argument
+                  about groups, a Venn diagram gives one).
               - text: A counterexample shows that the conclusion is false.
-                why: Did the counterexample to Hook's hollow-tree form show that the boy was not a Lost Boy?
+                why: >-
+                  A counterexample has different content (cats, dogs, mammals)
+                  and a false conclusion of its own. It shows that the form
+                  can go from true premises to a false conclusion, not that
+                  the original conclusion is false.
             hint: A counterexample is about the step, not about whether the conclusion is true.
             explain: >-
               What this shows: a counterexample can show that a step is
@@ -1138,9 +1225,10 @@ parts:
                   answer: Tell a story
                   hint: Can you write this with groups and letters?
                   explain: >-
-                    It has no form with groups, so tell a story: the premise
-                    true, the conclusion false. He dropped them himself on the
-                    way. Possible, and not surprising, so the step is weak.
+                    It has no form with groups, so tell a story in which the
+                    premise is true and the conclusion false: for example, the
+                    Rabbit dropped the fan and gloves himself on the way.
+                    That is possible, and not surprising, so the step is weak.
 
           - prompt: >-
               Dora argued: "Reasoning from experience has worked nearly every
@@ -1168,14 +1256,16 @@ parts:
             explain: >-
               To show that steps from the past to the future can be trusted,
               Dora takes a step from the past to the future, so whoever doubts
-              such steps has been given no new reason. This is the problem the
-              philosopher David Hume raised in the 1700s. What this shows:
+              such steps has been given no new reason. What this shows:
               experience cannot vouch for itself without going in a circle; it
               does not show that experience is a bad guide.
 
           - prompt: >-
-              Hume's point, as Arthur put it, has a lesson for judging
-              inductive arguments. Which of the following are true?
+              The philosopher David Hume raised Arthur's problem in the 1700s:
+              a record of past success can only show that experience will keep
+              working if we already trust experience. The problem has a lesson
+              for judging inductive arguments. Which of the following are
+              true?
             select: all
             options:
               - text: No record of past success can guarantee future success.
@@ -1211,7 +1301,11 @@ parts:
             shuffle: false
             options:
               - text: Naming the family of an inductive argument
-                why: Look again at the six families in the first step. Ask which way the conclusion goes beyond the premises.
+                why: >-
+                  A tip for next time: ask which way the conclusion goes beyond
+                  the premises (to unseen cases, to the future, from what
+                  someone says, to a similar case, to a cause, or to the best
+                  explanation).
               - text: Finding the form
                 why: Read it plainly, find the content and name each piece the same way each time, then keep the logical words and put letters for the content.
               - text: Choosing terms for a counterexample

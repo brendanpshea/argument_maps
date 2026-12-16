@@ -378,8 +378,11 @@ function gradeAgainst(lesson: Lesson, part: Part, step: Step, map: ArgumentMap, 
     step.mistakes.find((m) => m.relation.type === s.raw.type && canon(m.relation.to) === s.to && sameSet(uniq(m.relation.from.map(canon)), s.from));
   /** For a near-miss: the author's note if one of these links is a listed mistake (more specific than the generic hint). */
   // An authored hint may say {claims} to name the claims on the link it is about.
+  /** Claims on a link that an authored mistake message speaks to: they get no "isn't part of the argument" note as well. */
+  const explained = new Set<string>();
   const authored = (links: StudentLink[]) => {
     const hit = links.find((l) => mistakeFor(l));
+    if (hit) hit.from.forEach((id) => explained.add(id));
     return hit && mistakeFor(hit)!.message.replace('{claims}', joinNames(hit.from.map(name)));
   };
 
@@ -494,7 +497,6 @@ function gradeAgainst(lesson: Lesson, part: Part, step: Step, map: ArgumentMap, 
 
   // Links the model answer doesn't have cost a link's worth of points, so drawing every
   // possible link can't earn full marks.
-  const explained = new Set<string>();
   for (const s of student) {
     if (accounted.has(s.raw)) continue;
     const mistake = mistakeFor(s);
