@@ -267,6 +267,8 @@ cite.ref { font-style: normal; }
 .reveal figure.form-grid tbody tr:last-child th { border-bottom: none; }
 .reveal figure.form-grid tr.form-so td { border-top: 3px solid #3d434b; }
 .reveal figure.form-grid .form-col-form { background: #fffdf3; }
+/* Logical words: an outlined, bold box (not colour alone), the same in every column after the plain English. */
+.reveal figure.form-grid .form-logic { font-weight: 800; border: 1.5px solid #3d434b; border-radius: 0.35em; padding: 0 0.25em; background: #f1efe8; white-space: nowrap; }
 .reveal figure.form-grid .form-truth { display: block; font-size: 0.8em; font-weight: 700; margin-top: 0.1em; }
 .reveal figure.form-grid .form-false::before { content: '✗ '; }
 .reveal figure.form-grid .form-true::before { content: '✓ '; }

@@ -4,7 +4,7 @@
 
 Unit 4: Guarantee and Likelihood
 
-Note: 75 minutes. Opening: the jury room and the roadmap 5 · the counterexample, and why validity belongs to the form 5 · finding the form and the method of counterexample 17 · the Venn diagram, and the same check as a table 14 · stories 6 · one counterexample does not sink an inductive argument; same form, different strength 6 · repair 5 · where "all" comes from, and Hume 12 · close 5. The deck doubles as the textbook chapter, so it is longer than you will show: slides marked "Reference" in their notes can be left for the reading. Students arrive from 4A with the test (imagine the premises true: could the conclusion be false?), the verdicts valid, strong, weak and sound, the two-circle Venn procedure for "all" and "x is an A", count pictures for "most", the six inductive families, and indicator words as a one-way guide. 4A's names for two forms are used here: **Edith's form** (All A are B; x is an A; so x is a B: valid; 4A calls these "shapes", and the Reading on "Validity belongs to the form" says so once) and **the Pigeon's form** (All A are B; x is a B; so x is an A: invalid). The lecture's key term is the **counterexample**: a case in which every premise is true and the conclusion false. It shows **invalidity**, never validity. Its spine is the **method of counterexample**, always said as the same five steps: (1) find the groups (and the individual, if there is one); (2) rewrite each sentence with "all" or "no"; (3) put letters in place of the groups: that is the form; (4) fill in new terms that make the premises plainly true; (5) is the conclusion plainly false? Then it is a counterexample to the form. Steps 1–3 are "finding the form", taught on their own slide and practiced on their own Try-it before any counterexample is built; step 2 is where the work is. The `form` grids show the same statements in four columns (the speaker's words, with all/no, the form, new terms), each group a coloured chip in the same place in every column. The method shows a form invalid but can never show one valid, so the next block gives the check that can, for arguments about groups: the **Venn diagram** from 4A (find the form, then draw the form's diagram), now with "no" premises (shade the overlap), with the counterexample read off the open side of the line, and with three circles. One slide then shows the same check written as a table (each case a row; each premise crosses out the cases it forbids; crossing out a case is shading its region), only as a bridge to the truth tables of unit 5: it is not practiced or tested here. Then stories, for arguments with no form; the headline contrast with inductive arguments (one counterexample settles a claimed guarantee, but an inductive argument always has some, so ask how surprising and how many); repair with "all" or "most"; and Hume, slowly, with what his argument shows at the very least: there is no purely formal test of strength. The "every study shows" block that the outline planned has been parked for units 6 and 9 (`course/outlines/parked-u04-studies.md`). Voices: the jurors of *12 Angry Men* (described, not quoted: the film is in copyright), Ida B. Wells (callback), Lewis Carroll, John Stuart Mill (one sentence), the classical Indian Nyāya school as set out by Surendranath Dasgupta, David Hume, Karl Popper, Bertrand Russell (callback). Names in the made-up everyday examples come from the lecture's sources: Harriet (Harriet Taylor Mill, Mill's wife and co-author), Helen (Helen Taylor, his stepdaughter), Katherine (Hume's sister), Surama (Surama Dasgupta, the philosopher, Surendranath's wife), Henry (Henry Fonda, who played Juror 8), Reginald (Reginald Rose, who wrote the play), James (James Mill, John Stuart's father) and Ferdinand (Ferdinand Barnett, Wells's husband): four women and four men, none of them 4A's. Practice items are set in the unit's world (*Alice*, *Looking-Glass*, *Oz*, *Peter Pan*), each in a new situation; facts are recorded in `course/worlds.yaml`.
+Note: 75 minutes. Opening: the jury room and the roadmap 5 · the counterexample, and why validity belongs to the form 5 · finding the form and the method of counterexample 17 · the Venn diagram, and the same check as a table 14 · stories 6 · one counterexample does not sink an inductive argument; same form, different strength 6 · repair 5 · where "all" comes from, and Hume 12 · close 5. The deck doubles as the textbook chapter, so it is longer than you will show: slides marked "Reference" in their notes can be left for the reading. Students arrive from 4A with the test (imagine the premises true: could the conclusion be false?), the verdicts valid, strong, weak and sound, the two-circle Venn procedure for "all" and "x is an A", count pictures for "most", the six inductive families, and indicator words as a one-way guide. 4A's names for two forms are used here: **Edith's form** (All A are B; x is an A; so x is a B: valid; 4A calls these "shapes", and the Reading on "Validity belongs to the form" says so once) and **the Pigeon's form** (All A are B; x is a B; so x is an A: invalid). The lecture's key term is the **counterexample**: a case in which every premise is true and the conclusion false. It shows **invalidity**, never validity. Its spine is the **method of counterexample**, always said as the same five steps: (1) read the argument plainly; (2) find the content, the groups and things it is about, each named the same way each time ("allowed" is "not banned"); (3) keep the logical words and put a letter for each piece of content: that is the form; (4) fill in new content that makes the premises plainly true; (5) is the conclusion plainly false? Then it is a counterexample to the form. The idea behind steps 1–3: an argument's sentences are made of **logical words** (all, every, no, not, is, are, so; next unit if, or, and), which carry the structure, and **content**, which says what it is about. The same logical word can be said several ways ("every", "any", "whoever" do the job of "all"), so the form writes each one way. This is deliberately not "rewrite with all or no": the method has to generalize, and one slide ("What the method can and cannot show") shows it on an "if" argument. Steps 1–3 are "finding the form", taught on their own slide and practiced on their own Try-it before any counterexample is built; step 2 is where the work is. The argument is quoted plain above each `form` grid, once; the grid then shows three columns, one per click (logical words marked, the form, a counterexample), each piece of content a coloured chip in the same place in every column and the logical words highlighted in an outlined box. Every slide that analyzes an argument with a visual shows the argument plain first and ends on a "What this shows" line (course/PLAN.md, "English first, takeaway last"). The method shows a form invalid but can never show one valid, so the next block gives the check that can, for arguments about groups: the **Venn diagram** from 4A (find the form, then draw the form's diagram), now with "no" premises (shade the overlap), with the counterexample read off the open side of the line, and with three circles. One slide then shows the same check written as a table (each case a row; each premise crosses out the cases it forbids; crossing out a case is shading its region), only as a bridge to the truth tables of unit 5: it is not practiced or tested here. Then stories, for arguments with no form; the headline contrast with inductive arguments (one counterexample settles a claimed guarantee, but an inductive argument always has some, so ask how surprising and how many); repair with "all" or "most"; and Hume, slowly, with what his argument shows at the very least: there is no purely formal test of strength. The "every study shows" block that the outline planned has been parked for units 6 and 9 (`course/outlines/parked-u04-studies.md`). Voices: the jurors of *12 Angry Men* (described, not quoted: the film is in copyright), Ida B. Wells (callback), Lewis Carroll, John Stuart Mill (one sentence), the classical Indian Nyāya school as set out by Surendranath Dasgupta, David Hume, Karl Popper, Bertrand Russell (callback). Names in the made-up everyday examples come from the lecture's sources: Harriet (Harriet Taylor Mill, Mill's wife and co-author), Helen (Helen Taylor, his stepdaughter), Katherine (Hume's sister), Surama (Surama Dasgupta, the philosopher, Surendranath's wife), Henry (Henry Fonda, who played Juror 8), Reginald (Reginald Rose, who wrote the play), James (James Mill, John Stuart's father) and Ferdinand (Ferdinand Barnett, Wells's husband): four women and four men, none of them 4A's. Practice items are set in the unit's world (*Alice*, *Looking-Glass*, *Oz*, *Peter Pan*), each in a new situation; facts are recorded in `course/worlds.yaml`.
 
 ---
 
@@ -37,7 +37,7 @@ Note: Two minutes of writing. Do not show or describe any scene in detail; the f
 <!-- outcomes -->
 <!-- outcome: none -->
 
-1. **Show** that a step is invalid: find its form, then new terms that make the premises plainly true and the conclusion plainly false.
+1. **Show** that a step is invalid: find its form, then new content that makes the premises plainly true and the conclusion plainly false.
 2. **Use** a Venn diagram to tell whether an argument about groups has any counterexample, and read it off.
 3. **Tell** a story for an argument with no form; **explain** why one counterexample does not make an inductive argument weak; **repair** a step with "all" or "most".
 4. **Explain** Hume's problem about the future, and what it does and does not show.
@@ -51,7 +51,7 @@ p1 -> p2 -> p3 -> p4
 ```
 
 Reading:
-These four outcomes are what the lecture is for. First comes the case Juror 8 was looking for, the **counterexample**, and the main method for finding one. You first **find the argument's form**: you write it with letters in place of its subject words. Then you fill in new terms until the premises are plainly true and the conclusion plainly false. That method can show that a step is invalid, but it can never show that a step is valid. So the next part gives you a check that can, for arguments about groups: the **Venn diagram** from 4A, now with more kinds of premise. It shows whether any counterexample exists at all, and when one does, it shows you where. Then come arguments that have no form you can write with letters, where you tell a story instead, and the big difference with inductive arguments: for them, one counterexample settles nothing. Last, the Scottish philosopher David Hume's famous puzzle about the future, and what it does and does not show. As always, you see each idea first, then worked examples, and only then a question to try alone. The "Check yourself" slide at the end has one question for each outcome.
+These four outcomes are what the lecture is for. First comes the case Juror 8 was looking for, the **counterexample**, and the main method for finding one. You first **find the argument's form**: you keep its **logical words** (all, no, not, so and the like) and put letters in place of its content, the words that say what it is about. Then you fill in new content until the premises are plainly true and the conclusion plainly false. That method can show that a step is invalid, but it can never show that a step is valid. So the next part gives you a check that can, for arguments about groups: the **Venn diagram** from 4A, now with more kinds of premise. It shows whether any counterexample exists at all, and when one does, it shows you where. Then come arguments that have no form you can write with letters, where you tell a story instead, and the big difference with inductive arguments: for them, one counterexample settles nothing. Last, the Scottish philosopher David Hume's famous puzzle about the future, and what it does and does not show. As always, you see each idea first, then worked examples, and only then a question to try alone. The "Check yourself" slide at the end has one question for each outcome.
 
 Note: Thirty seconds. Point at the roadmap. There are no part numbers in the headings; each slide's outcome is shown by the tool from its tag.
 
@@ -112,43 +112,41 @@ Note: The table is ours. The penguin row is there on purpose: a valid form with 
 
 > **Harriet**, the swim coach, handing out keys: "Every member of the swim team has a locker key. Helen is on the swim team. So she has a locker key."
 
-**1** Read it plainly. **2** Find the content, named the same way each time. **3** Keep the logical words (in bold); put a letter for each piece of content.
+**1** Read it plainly. **2** Find the content, named one way. **3** Keep the logical words (bold); a letter for each piece of content.
 
 ```form
 A: members of the swim team | member of the swim team
 B: people with a locker key | person with a locker key
 x: Helen
 form: All A are B | x is an A | so: x is a B
-words: Every [A: member of the swim team] has [B: a locker key] | [x: Helen] is [A: on the swim team] | So [x: she] has [B: a locker key]
 tidy: Every [A: swim-team member] is [B: someone with a locker key] | [x: Helen] is [A: a swim-team member] | So [x: Helen] is [B: someone with a locker key]
 blanks: on
-reveal: click
 ```
 
 <div class="fragment" data-fragment-index="5">
 
 | Henry, at a diner | The form |
 |---|---|
-| "I ordered the lunch special, and the soup comes free with it. So I won't pay for my soup." | x is an A. All A are B. So x is a B. |
+| "I got the lunch special, and soup comes free with it. So my soup is free." | x is an A. All A are B. So x is a B. |
 
 </div>
 
-<p class="fragment" data-fragment-index="6"><strong>What this shows:</strong> Harriet's argument has Edith's form, and so does Henry's in quite different words, so the two stand or fall together.</p>
+<p class="fragment" data-fragment-index="6"><strong>What this shows:</strong> Harriet's and Henry's arguments share Edith's form, so they stand or fall together.</p>
 
 Reading:
 An argument's form is often hidden in its everyday words. Finding it takes three steps, and you will use them all through this lecture. Each step uses the difference between the two kinds of words: the **logical words** (all, every, no, not, is, are, so), which carry the structure, and the **content**, which says what the argument is about. Take this one. Harriet, the swim coach, is handing out keys: "Every member of the swim team has a locker key. Helen is on the swim team. So she has a locker key."
 
 **Step 1: read the argument plainly.** Say what it claims, in order: a premise about the whole swim team, a premise about Helen, and a conclusion about Helen.
 
-**Step 2: find the content**: the groups and the things the argument is about, here two groups (swim-team members, and people with a locker key) and one individual (Helen). This is where the work is, because the speaker may name the same content in different ways. "On the swim team" and "member of the swim team" are the same group; "has a locker key" and "someone with a locker key" are the same group too. Choose one name for each, and use it every time. In the grid's first column, each piece of content is a coloured chip.
+**Step 2: find the content**: the groups and the things the argument is about, here two groups (swim-team members, and people with a locker key) and one individual (Helen). This is where the work is, because the speaker may name the same content in different ways. "On the swim team" and "member of the swim team" are the same group; "has a locker key" and "someone with a locker key" are the same group too. Choose one name for each, and use it every time. In the grid's first column, each piece of content is a coloured chip, named one way.
 
-**Step 3: keep the logical words, and put a letter for each piece of content.** In the second column, "Logical words kept", the logical words are in bold: *every*, *is*, *so*. They stay exactly where they are. Then each piece of content becomes a letter: A for swim-team members, B for people with a locker key, x for Helen. What is left is the form: all A are B; x is an A; so x is a B. It is Edith's form. One more thing: the same logical word can be said several ways. "Every", "any", "whoever" and "everything that" all do the job of "all"; "none" and "nothing that" do the job of "no". So in the form we write each one a single way: "every swim-team member" becomes "all A".
+**Step 3: keep the logical words, and put a letter for each piece of content.** In that same column, "Logical words marked", the logical words are highlighted: *every*, *is*, *so*. In the next column they stay exactly where they are, and each piece of content becomes a letter: A for swim-team members, B for people with a locker key, x for Helen. What is left is the form: all A are B; x is an A; so x is a B. It is Edith's form. One more thing: the same logical word can be said several ways. "Every", "any", "whoever" and "everything that" all do the job of "all"; "none" and "nothing that" do the job of "no". So in the form we write each one a single way: "every swim-team member" becomes "all A".
 
-Now look at the table under the grid. Henry is at a diner: "I ordered the lunch special, and the soup comes free with it. So I won't pay for my soup." It sounds nothing like the swim team. But take the steps. The content is two groups, people who order the lunch special (A) and people who get free soup (B), and one individual, Henry (x). "I won't pay for my soup" is "I get free soup", named the same way as in the premise. Keep the logical words, put in the letters: Henry is one who ordered the special; everyone who orders the special gets free soup; so Henry gets free soup. That is x is an A; all A are B; so x is a B: the **same form**, with the premises in the other order. (The order of the premises never matters.) Arguments that sound quite different can share a form, and arguments with the same form stand or fall together. That is why finding the form is worth the trouble.
+Now look at the table under the grid. Henry is at a diner: "I got the lunch special, and soup comes free with it. So my soup is free." It sounds nothing like the swim team. But take the steps. The content is two groups, people who order the lunch special (A) and people who get free soup (B), and one individual, Henry (x). "My soup is free" is "I get free soup", named the same way as in the premise. Keep the logical words, put in the letters: Henry is one who ordered the special; everyone who orders the special gets free soup; so Henry gets free soup. That is x is an A; all A are B; so x is a B: the **same form**, with the premises in the other order. (The order of the premises never matters.) Arguments that sound quite different can share a form, and arguments with the same form stand or fall together. That is why finding the form is worth the trouble.
 
 What this shows: Harriet's argument about the swim team has Edith's form, all A are B; x is an A; so x is a B. Henry's argument about his soup, in quite different words and with its premises the other way round, has the same form. So whatever is true of that form, valid or not, is true of both arguments.
 
-Note: The argument is shown plain first; the grid's clicks: Harriet's words with the content marked as chips, the "Logical words kept" column (logical words in bold, content named one way), the form as empty boxes, the letters in them, then Henry's table, then the takeaway. Written for the course. Point at the bold words staying put from column to column: that is what "keep the logical words" means. Do step 2 aloud and slowly: it is where students stall. The common slip is naming one piece of content two ways ("has a key" here, "someone with a key" there), which breaks the one rule about letters. Say once that "every" is written "all" in the form. Before pointing at the table, ask "what is Henry's form?" and give a minute. Say once that the order of the premises does not matter.
+Note: The argument is shown plain first; the grid's clicks: the "Logical words marked" column (logical words highlighted, content as chips named one way), the form as empty boxes, the letters in them, then Henry's table, then the takeaway. Written for the course. Point at the bold words staying put from column to column: that is what "keep the logical words" means. Do step 2 aloud and slowly: it is where students stall. The common slip is naming one piece of content two ways ("has a key" here, "someone with a key" there), which breaks the one rule about letters. Say once that "every" is written "all" in the form. Before pointing at the table, ask "what is Henry's form?" and give a minute. Say once that the order of the premises does not matter.
 
 ---
 
@@ -168,11 +166,9 @@ A: companies that made it big | company that made it big
 B: companies with a charismatic founder | company with a charismatic founder
 x: Reginald's company
 form: All A are B | x is a B | so: x is an A
-words: Every [A: company that made it big] had [B: a charismatic founder] | [x: Our] founder is [B: charismatic] | So [x: we]'re going to [A: make it big]
 tidy: Every [A: big success] is [B: a company with a charismatic founder] | [x: Our company] is [B: a company with a charismatic founder] | So [x: our company] is [A: a big success]
 new: A: whales / whale | B: mammals / mammal | x: Bessie the cow
 truth: true | true | false
-reveal: click
 ```
 
 <p class="fragment" data-fragment-index="5"><strong>What this shows:</strong> Reginald's premises could both be true and his conclusion false, so they do not guarantee it. It does not show his company will fail.</p>
@@ -188,13 +184,15 @@ Reginald is pitching his start-up to investors: "Every company that made it big 
 
 What this shows: Reginald's premises could both be true and his conclusion false, so they do not guarantee that his company will make it big: his step is invalid. It does not show that his company will fail. Plenty of companies with charismatic founders do make it big; his premises just cannot promise it.
 
-Note: The pitch is on the slide plain before anything else. The grid's clicks reveal its columns left to right: his words, the logical words kept, the form, then the new terms with their true/false tags and the computed line; the last click is the takeaway. Say the five steps aloud and have students copy them; they are the procedure for the lecture's first outcome, and every later slide says them the same way. The pitch is adapted from pool u04-cw-charismatic-founder (course-written); nobody is quoted. If students object that the pitch was not meant as a guarantee: fair; the section on inductive arguments handles that, and read as likely it is weak (many start-ups with charismatic founders fail). "Bessie the cow" is our filling.
+Note: The pitch is on the slide plain before anything else. The grid's clicks reveal its columns left to right: logical words marked, the form, then the counterexample with its true/false tags and the computed line; the last click is the takeaway. Say the five steps aloud and have students copy them; they are the procedure for the lecture's first outcome, and every later slide says them the same way. The pitch is adapted from pool u04-cw-charismatic-founder (course-written); nobody is quoted. If students object that the pitch was not meant as a guarantee: fair; the section on inductive arguments handles that, and read as likely it is weak (many start-ups with charismatic founders fail). "Bessie the cow" is our filling.
 
 ---
 
 ## Alice at the tea party
 
 <!-- outcome: 1 model -->
+
+<!-- .slide: class="compact" -->
 
 <img class="sticker" src="deck-images/u04/tea-table.png" alt="A long table laid for tea under a tree, with teacups, teapots and a top hat on one chair">
 
@@ -208,11 +206,9 @@ The March Hare tells Alice she should say what she means.
 A: things I say | thing I say
 B: things I mean | thing I mean
 form: All A are B | so: All B are A
-words: [B: I mean] [A: what I say] | So [A: I say] [B: what I mean]
 tidy: Everything [A: I say] is something [B: I mean] | So everything [B: I mean] is something [A: I say]
 new: A: things I eat / thing I eat | B: things I see / thing I see
 truth: true | false
-reveal: click
 ```
 
 <p class="fragment" data-fragment-index="5"><strong>What this shows:</strong> "I mean what I say" can be true while "I say what I mean" is false, so Alice's step is invalid. It does not show that she fails to say what she means.</p>
@@ -226,7 +222,7 @@ The March Hare and the Dormouse join in with counterexamples of their own. The D
 
 What this shows: "I mean what I say" can be true while "I say what I mean" is false, so Alice's premise does not guarantee her conclusion, and her step is invalid. It does not show that Alice fails to say what she means; it shows only that "the same thing" was wrong.
 
-Note: Quotation checked against Project Gutenberg ebook 11, ch. 7 "A Mad Tea-Party" (pool u04-alice-say-what-you-mean, checked: page; curly quotes straightened, inner quotes double inside single as in the pool). It reads cold, so it stays on the slide without an "in plain words" line. The Dormouse's pair is quoted from the next lines of the same page as recorded in the pool entry's checked_against note. The tea party is in the public domain as a book, and the picture is after Tenniel; nothing from any film. The grid comes on clicks after the quotation has been read: Alice's words (our restatement), the logical words kept (the hidden "everything" made visible), the form, then the Hatter's new terms; the last click is the takeaway. ("Hastily" means quickly, without stopping to think.)
+Note: Quotation checked against Project Gutenberg ebook 11, ch. 7 "A Mad Tea-Party" (pool u04-alice-say-what-you-mean, checked: page; curly quotes straightened, inner quotes double inside single as in the pool). It reads cold, so it stays on the slide without an "in plain words" line. The Dormouse's pair is quoted from the next lines of the same page as recorded in the pool entry's checked_against note. The tea party is in the public domain as a book, and the picture is after Tenniel; nothing from any film. The grid comes on clicks after the quotation has been read: logical words marked (the hidden "everything" made visible, our restatement), the form, then the Hatter's counterexample; the last click is the takeaway. ("Hastily" means quickly, without stopping to think.)
 
 ---
 
@@ -243,11 +239,9 @@ A: things with peanuts | thing with peanuts
 B: things banned from the sale | thing banned from the sale
 x: James's tray of oat bars
 form: All A are B | x is not an A | so: x is not a B
-words: Everything with [A: peanuts in it] is [B: banned from the bake sale] | [x: James's tray of oat bars] has [A: no peanuts in it] | So [x: it] is [B: allowed]
 tidy: Every [A: thing with peanuts] is [B: banned] | [x: James's tray] is not [A: a thing with peanuts] | So [x: it] is not [B: banned]
 new: A: cats / cat | B: animals / animal | x: this dog
 truth: true | true | false
-reveal: click
 ```
 
 <p class="fragment" data-fragment-index="5"><strong>What this shows:</strong> Katherine's premises could both be true and the oat bars still be banned (for walnuts, say), so her step is invalid. It does not show that the oat bars are banned.</p>
@@ -265,7 +259,7 @@ Now go back to the bake sale. The counterexample to the form points to a story a
 
 What this shows: Katherine's premises could both be true and James's oat bars still be banned, so her premises do not guarantee that the tray is allowed: her step is invalid. It does not show that the oat bars are banned. They are probably fine; she just needs a better reason than "no peanuts" to be sure.
 
-Note: The argument is on the slide plain first; the grid's clicks reveal its columns left to right (her words, the logical words kept, the form, the new terms), then the takeaway. Written for the course. Point at step 2: "is allowed" is "is not banned", the banned group with a "not" in front; it is the one students miss. If a student says "you could draw a Venn diagram": yes, and that comes in the next block, with this very argument.
+Note: The argument is on the slide plain first; the grid's clicks reveal its columns left to right (logical words marked, the form, the counterexample), then the takeaway. Written for the course. Point at step 2: "is allowed" is "is not banned", the banned group with a "not" in front; it is the one students miss. If a student says "you could draw a Venn diagram": yes, and that comes in the next block, with this very argument.
 
 ---
 
@@ -282,11 +276,9 @@ A: cooks at this diner | cook at this diner
 B: people who taste the food while cooking | person who tastes the food while cooking
 C: good chefs | good chef
 form: All A are B | All C are B | so: All A are C
-words: Every [A: cook at this diner] [B: tastes the food while cooking] | Every [C: good chef] [B: tastes the food while cooking] | So every [A: cook at this diner] is [C: a good chef]
 tidy: Every [A: cook here] is [B: a taster] | Every [C: good chef] is [B: a taster] | So every [A: cook here] is [C: a good chef]
 new: A: cows / cow | B: mammals / mammal | C: whales / whale
 truth: true | true | false
-reveal: click
 ```
 
 <p class="fragment" data-fragment-index="5"><strong>What this shows:</strong> James's premises could both be true and the diner's cooks still be mediocre, so his step is invalid. It does not show that the cooks are bad.</p>
@@ -312,13 +304,25 @@ Note: Three letters, so the form needs C as well as A and B. The argument is on 
 
 <!-- outcome: 1 teach -->
 
+<!-- .slide: class="compact" -->
+
 | If… | then… |
 |---|---|
-| **you find a counterexample to the form** | the step is **invalid**. |
-| **you can't find one** | nothing is shown yet. Valid needs a different check. |
-| **either way** | the method says nothing about whether the conclusion is true. |
+| **a counterexample to the form** | the step is **invalid**. |
+| **none found** | nothing is shown yet. |
+| **either way** | nothing about whether the conclusion is true. |
 
-The method of counterexample shows invalid, never valid.
+Not only "all". **Henry**, at his window: "If it rained last night, the street is wet. The street is wet. So it rained last night."
+
+<div class="fragment" data-fragment-index="1">
+
+| **Logical words kept** | If P, then Q. | Q. | So P. |
+|---|---|---|---|
+| **New content** | If Bessie is a whale, she is a mammal. **true** | Bessie is a mammal. **true** | So she is a whale. **false** |
+
+</div>
+
+<p class="fragment" data-fragment-index="2"><strong>What this shows:</strong> Henry's premises could both be true and his conclusion false (a street sweeper came by), so his step is invalid. The method works on "if" too.</p>
 
 Reading:
 The method of counterexample is powerful, but it has limits, and you should state them as clearly as its strength.
@@ -327,9 +331,13 @@ The method of counterexample is powerful, but it has limits, and you should stat
 
 **It cannot show that a step is valid.** If you try ten fillings and every one with true premises has a true conclusion, perhaps the form is valid, or perhaps you have not found the right terms yet. Try filling Edith's form (all A are B; x is an A; so x is a B) as long as you like: you will never get true premises and a false conclusion, but your failure is not a proof. To show that a form is valid, you need a check that looks at *every* possibility, not just the ones you thought of. For arguments about groups there is one, and it comes after the practice: the Venn diagram.
 
-**It says nothing about the conclusion.** A counterexample to the form shows that the premises fail to guarantee the conclusion, not that the conclusion is false. James's oat bars may well be allowed; Reginald's company may make it big. And the method only works on an argument with a form you can write with letters. Many arguments have none; stories deal with them, later. First, try the method yourself.
+**It says nothing about the conclusion.** A counterexample to the form shows that the premises fail to guarantee the conclusion, not that the conclusion is false. James's oat bars may well be allowed; Reginald's company may make it big. And the method only works on an argument with a form you can write with letters. Many arguments have none; stories deal with them, later.
 
-Note: Board summary: "COUNTEREXAMPLE TO THE FORM → INVALID. NONE FOUND → NOTHING YET." A common confusion: students think a filling with a true conclusion "proves" the original. Point out that an invalid form has plenty of fillings with true premises and a true conclusion (all whales are mammals; this blue whale is a mammal; so it is a whale): only one filling with a false conclusion counts.
+**It is not only for "all".** The method never needed "all" or "no" in particular: it keeps whatever logical words the argument has. Henry looks out of the window one morning: "If it rained last night, the street is wet. The street is wet. So it rained last night." The logical words are *if*, *then* and *so*; the content is two whole sentences, "it rained last night" (P) and "the street is wet" (Q). Keep the logical words: if P, then Q; Q; so P. Now fill in new content that makes the premises plainly true: if Bessie is a whale, Bessie is a mammal (true: every whale is a mammal); Bessie is a mammal (true: she is a cow). The conclusion, so Bessie is a whale, is plainly false. A counterexample to the form. Forms with "if" are the next unit's subject; the method is the same.
+
+What this shows: Henry's premises could both be true and his conclusion false (a street sweeper went by in the night), so they do not guarantee that it rained: his step is invalid. It does not show that it did not rain. And the method that showed it is the one you used on Reginald's pitch, with "if" as the logical word instead of "all". First, try it yourself.
+
+Note: The "if" example is shown plain first; then its form and new content (one click), then the takeaway. It is there only to show that the method generalizes: do not drill "if" forms (unit 5). The letters P and Q stand for whole sentences, not groups; say so in one breath. Board summary: "COUNTEREXAMPLE TO THE FORM → INVALID. NONE FOUND → NOTHING YET." A common confusion: students think a filling with a true conclusion "proves" the original. Point out that an invalid form has plenty of fillings with true premises and a true conclusion (all whales are mammals; this blue whale is a mammal; so it is a whale): only one filling with a false conclusion counts.
 
 ---
 
@@ -339,7 +347,7 @@ Note: Board summary: "COUNTEREXAMPLE TO THE FORM → INVALID. NONE FOUND → NOT
 
 <!-- .slide: class="compact" -->
 
-Do: Find the groups (and the individual). Rewrite each sentence with "all" or "no". Write the form with letters. Then say which two arguments share a form.
+Do: Find the content, named the same way each time. Keep the logical words; write a letter for each piece of content. Then say which two arguments share a form.
 
 Q: *Wonderland.* **Alice:** "Everything the Duchess's cook makes is full of pepper. This soup was made by the cook. So it's full of pepper."
 
@@ -352,17 +360,17 @@ Q: *Looking-Glass.* **The Gnat:** "That's a Bread-and-butter-fly, and every Brea
 Reading:
 In *Alice in Wonderland*, the Duchess's cook puts so much pepper in the soup that everyone in the kitchen sneezes. In *The Wizard of Oz*, the Lion warns his friends about the Kalidahs, monstrous beasts with bodies like bears, heads like tigers and long, sharp claws. In *Peter Pan*, Tinker Bell ("Tink") is a fairy no longer than your hand. In *Through the Looking-Glass*, a Gnat tells Alice about the insects of the Looking-Glass country, among them the Bread-and-butter-fly, whose wings are thin slices of bread-and-butter and which lives on weak tea with cream in it. Do all four before reading on. No counterexamples yet: only the form.
 
-(1) The groups: things the cook makes (A) and things full of pepper (B); the soup is x. Rewritten: all things the cook makes are things full of pepper; this soup is a thing the cook made; so this soup is a thing full of pepper. **Form:** all A are B; x is an A; so x is a B (Edith's form).
+(1) The content: things the cook makes (A), things full of pepper (B), and the soup (x). With the content named one way: all things the cook makes are things full of pepper; this soup is a thing the cook made; so this soup is a thing full of pepper. **Form:** all A are B; x is an A; so x is a B (Edith's form).
 
-(2) The groups: Kalidahs (A) and beasts with long, sharp claws (B); that beast is x. Rewritten: all Kalidahs are beasts with long, sharp claws; that beast is a beast with long, sharp claws; so that beast is a Kalidah. **Form:** all A are B; x is a B; so x is an A (the Pigeon's form).
+(2) The content: Kalidahs (A), beasts with long, sharp claws (B), and that beast (x). With the content named one way: all Kalidahs are beasts with long, sharp claws; that beast is a beast with long, sharp claws; so that beast is a Kalidah. **Form:** all A are B; x is a B; so x is an A (the Pigeon's form).
 
-(3) The groups: fairies (A) and things bigger than Peter's hand (B); Tink is x. "Isn't bigger than my hand" becomes "is not a thing bigger than my hand". Rewritten: no fairies are things bigger than Peter's hand; Tink is a fairy; so Tink is not a thing bigger than Peter's hand. **Form:** no A are B; x is an A; so x is not a B.
+(3) The content: fairies (A), things bigger than Peter's hand (B), and Tink (x). The logical words are *no*, *is*, *not* and *so*: "isn't bigger than my hand" is "is not a thing bigger than my hand", with the *not* kept. With the content named one way: no fairies are things bigger than Peter's hand; Tink is a fairy; so Tink is not a thing bigger than Peter's hand. **Form:** no A are B; x is an A; so x is not a B.
 
-(4) The groups: Bread-and-butter-flies (A) and things that live on weak tea with cream (B); that insect is x. Rewritten: that insect is a Bread-and-butter-fly; all Bread-and-butter-flies are things that live on weak tea with cream; so that insect is a thing that lives on weak tea with cream. **Form:** x is an A; all A are B; so x is a B.
+(4) The content: Bread-and-butter-flies (A), things that live on weak tea with cream (B), and that insect (x). With the content named one way: that insect is a Bread-and-butter-fly; all Bread-and-butter-flies are things that live on weak tea with cream; so that insect is a thing that lives on weak tea with cream. **Form:** x is an A; all A are B; so x is a B.
 
-**Items 1 and 4 share a form**, Edith's, even though item 4 gives its premises in the other order (the order never matters). Notice that items 2 and 4 are both about creatures and sound alike, yet their forms differ: the form is in how the groups are linked, not in what the argument is about. The next slide asks you to break invalid forms like item 2's.
+**Items 1 and 4 share a form**, Edith's, even though item 4 gives its premises in the other order (the order never matters). Notice that items 2 and 4 are both about creatures and sound alike, yet their forms differ: the form is in the logical words that link the content, not in what the argument is about. The next slide asks you to break invalid forms like item 2's.
 
-Note: Five minutes. All four written for the course; facts recorded in `course/worlds.yaml` (the pepper, Wonderland ch. 6; the Kalidahs, Oz ch. 7; Tink's size, Peter Pan ch. 3; the Bread-and-butter-fly, Looking-Glass ch. 3). No counterexample building on this slide: the point is steps 1–3 alone. Watch step 2 in item 3 ("isn't bigger than my hand" to "is not a thing bigger than my hand") and the order in item 4.
+Note: Five minutes. All four written for the course; facts recorded in `course/worlds.yaml` (the pepper, Wonderland ch. 6; the Kalidahs, Oz ch. 7; Tink's size, Peter Pan ch. 3; the Bread-and-butter-fly, Looking-Glass ch. 3). No counterexample building on this slide: the point is steps 1–3 alone. Watch the logical words in item 3 ("no" and "isn't": both kept, as *no* and *not*) and the order in item 4. "Everything", "every" and "no" are said several ways; in the form each is written one way.
 
 ---
 
@@ -372,7 +380,7 @@ Note: Five minutes. All four written for the course; facts recorded in `course/w
 
 <!-- .slide: class="compact" -->
 
-Do: Use the five steps. Find the groups; rewrite with "all" or "no"; write the form with letters; fill in new terms that make the premises plainly true; is the conclusion plainly false? If no terms work, say what that shows.
+Do: Use the five steps. Read it plainly; find the content; keep the logical words and write the form with letters; fill in new content that makes the premises plainly true; is the conclusion plainly false? If nothing works, say what that shows.
 
 Q: *Oz.* **The Scarecrow:** "Everyone who breathes the scent of these poppies falls asleep. The Lion has fallen asleep. So he has breathed their scent."
 
@@ -383,11 +391,11 @@ Q: *Peter Pan.* **Wendy:** "Every grown-up has forgotten how to fly. Mother is a
 Reading:
 In L. Frank Baum's *The Wonderful Wizard of Oz*, Dorothy and her friends cross a field of red poppies whose scent sends people to sleep; the Scarecrow, stuffed with straw, does not breathe and stays awake. In *Through the Looking-Glass*, Humpty Dumpty boasts of his cravat (a kind of necktie), a present from the White King and Queen that was not for his birthday. In *Peter Pan*, children can fly to Neverland, and Wendy is the oldest of the Darling children. Decide on all three before reading on.
 
-(1) **Invalid.** Rewritten: all those who breathe the scent of the poppies are those who fall asleep; the Lion is one who fell asleep; so the Lion is one who breathed the scent. The form: all A are B; x is a B; so x is an A, the Pigeon's form, like Reginald's pitch. New terms: all whales are mammals; Bessie the cow is a mammal; so Bessie is a whale. Notice that the Scarecrow's conclusion may well be true (the Lion was in the poppy field). The counterexample shows only that his premises do not guarantee it: the Lion could have fallen asleep because he was tired.
+(1) **Invalid.** With the content named one way: all those who breathe the scent of the poppies are those who fall asleep; the Lion is one who fell asleep; so the Lion is one who breathed the scent. The form: all A are B; x is a B; so x is an A, the Pigeon's form, like Reginald's pitch. New content: all whales are mammals; Bessie the cow is a mammal; so Bessie is a whale. Notice that the Scarecrow's conclusion may well be true (the Lion was in the poppy field). The counterexample shows only that his premises do not guarantee it: the Lion could have fallen asleep because he was tired.
 
-(2) **Invalid.** Rewritten: all birthday presents are things that come with a card; the cravat is not a birthday present; so the cravat is not a thing that comes with a card. The form: all A are B; x is not an A; so x is not a B, Katherine's form. New terms: all cats are animals; my goldfish is not a cat; so my goldfish is not an animal.
+(2) **Invalid.** With the content named one way ("came without a card" is "is not a thing that comes with a card"): all birthday presents are things that come with a card; the cravat is not a birthday present; so the cravat is not a thing that comes with a card. The form: all A are B; x is not an A; so x is not a B, Katherine's form. New content: all cats are animals; my goldfish is not a cat; so my goldfish is not an animal.
 
-(3) **No terms work.** The form: all A are B; x is an A; so x is a B, Edith's form. Every filling with true premises has a true conclusion. That alone proves nothing, but the Venn diagram, next, does: once the part of the grown-up circle outside the forgetters' circle is shaded, Mother's mark is forced into the overlap, and there is no line for it to sit on. **Valid.** (Whether the first premise is true is another question.)
+(3) **No new content works.** The form: all A are B; x is an A; so x is a B, Edith's form. Every filling with true premises has a true conclusion. That alone proves nothing, but the Venn diagram, next, does: once the part of the grown-up circle outside the forgetters' circle is shaded, Mother's mark is forced into the overlap, and there is no line for it to sit on. **Valid.** (Whether the first premise is true is another question.)
 
 Note: Five minutes. All three written for the course; facts recorded in `course/worlds.yaml` (the poppy field, Oz ch. 8; Humpty Dumpty's cravat as an un-birthday present, Looking-Glass ch. 6; grown-ups forget how to fly, Peter Pan ch. 17). Item 3 is there to make students say "no counterexample found shows nothing yet"; the Venn diagram on the next slides is the check that settles it.
 
@@ -398,7 +406,9 @@ Note: Five minutes. All three written for the course; facts recorded in `course/
 <!-- outcome: 2 teach -->
 <!-- outcome: 2 model -->
 
-> **Katherine**, at the bake sale: "Everything with peanuts is banned. James's oat bars have no peanuts. So they're allowed."
+```passage marks=off
+**Katherine**, at the bake sale: "Everything with peanuts is banned. James's oat bars have no peanuts. So they're allowed."
+```
 
 <p class="fragment" data-fragment-index="1"><strong>The form:</strong> all A are B; x is not an A; so x is not a B.</p>
 
@@ -421,7 +431,7 @@ Use it after finding the form. Katherine's bake-sale argument has the form all A
 
 **Look.** The conclusion is "the tray is not banned". For it to be shown, the mark would have to be wholly outside the banned circle (click 5). It is on the line, so the conclusion is not shown: **invalid**. And the diagram tells you more. The far side of the line, inside the banned circle, is a place the premises leave open where the conclusion is false: a tray with no peanuts that is banned anyway. That is a **counterexample**, read straight off the picture. Turn it into a story: the oat bars have walnuts in them, or no ingredient label. **Whenever the mark ends up on a line and the conclusion is not shown, the open side of the line is a counterexample.**
 
-What this shows: the far side of the line is a place the premises leave open, a tray with no peanuts that is banned anyway, so Katherine's premises do not guarantee that James's tray is allowed. The diagram has found the same verdict as the cats and dogs, invalid, without anyone having to think of new terms. It does not show that the tray is banned.
+What this shows: the far side of the line is a place the premises leave open, a tray with no peanuts that is banned anyway, so Katherine's premises do not guarantee that James's tray is allowed. The diagram has found the same verdict as the cats and dogs, invalid, without anyone having to think of new content. It does not show that the tray is banned.
 
 Note: Six clicks: the form, the two circles, the shading, the mark on the line, the conclusion with its computed verdict, the takeaway. The argument is on the slide plain first. Written for the course. This is the block's main slide; say the order aloud: find the form, draw it, look. The key sentence: "the open side of the line is a counterexample." A Venn diagram has no mark for "something is here", so the counterexample is said in words. Shading is only for statements about whole groups; a statement about x places the mark and shades nothing.
 
@@ -431,7 +441,9 @@ Note: Six clicks: the form, the two circles, the shading, the mark on the line, 
 
 <!-- outcome: 2 model -->
 
-> **Reginald**, pitching his start-up: "Every company that made it big had a charismatic founder. Our founder is charismatic. So we're going to make it big."
+```passage marks=off
+**Reginald**, pitching his start-up: "Every company that made it big had a charismatic founder. Our founder is charismatic. So we're going to make it big."
+```
 
 <p class="fragment" data-fragment-index="1"><strong>The form:</strong> the Pigeon's, all A are B; x is a B; so x is an A.</p>
 
@@ -463,7 +475,11 @@ Note: Six clicks: the form, the circles, the shading, the mark on the line, the 
 <!-- outcome: 2 teach -->
 <!-- outcome: 2 model -->
 
-> **Helen**, at a store's returns desk: "No clearance item can be returned. This lamp was a clearance item. So it can't be returned."
+<!-- .slide: class="compact" -->
+
+```passage marks=off
+**Helen**, at a store's returns desk: "No clearance item can be returned. This lamp was a clearance item. So it can't be returned."
+```
 
 <p class="fragment" data-fragment-index="1"><strong>The form:</strong> no A are B; x is an A; so x is not a B.</p>
 
@@ -481,7 +497,7 @@ so: x is not a B @5
 <p class="fragment" data-fragment-index="6"><strong>What this shows:</strong> if both of Helen's premises are true, the lamp cannot be returned, so the customer has to question a premise, not the step.</p>
 
 Reading:
-Helen works the customer-service desk at a home-goods store, and a customer wants to return a lamp. Her argument is on the slide. First find the form. The groups are clearance items (A) and returnable items (B); the lamp is x. Rewritten: no clearance items are returnable items; the lamp is a clearance item; so the lamp is not a returnable item. With letters: no A are B; x is an A; so x is not a B. The first premise is a new kind: a **"no" premise**, which says that nothing is in *both* groups.
+Helen works the customer-service desk at a home-goods store, and a customer wants to return a lamp. Her argument is on the slide. First find the form. The groups are clearance items (A) and returnable items (B); the lamp is x. Keeping the logical words: no clearance items are returnable items; the lamp is a clearance item; so the lamp is not a returnable item. With letters: no A are B; x is an A; so x is not a B. The first premise is a new kind: a **"no" premise**, which says that nothing is in *both* groups.
 
 **Draw a circle for each group,** clearance items and returnable items. **Draw each premise.** Where would a returnable clearance item go? In the overlap. "No clearance items are returnable" says there are none, so the **overlap is shaded**: empty (click 3). This is the one new drawing rule. 4A's "all" premise shaded the part of the first circle *outside* the second; "no" shades the part they *share*. The second premise puts the lamp's mark inside the clearance circle, in a part that is not shaded. There is only one such part, the clearance circle alone, so the mark goes there, not on a line (click 4).
 
@@ -499,7 +515,9 @@ Note: Six clicks: the form, the circles, the "no" premise and its shading, the m
 
 <!-- .slide: class="compact" -->
 
-> **Surama**, the site manager, to a new apprentice who asks whether she is insured: "Every apprentice on this site is a union member. Every union member is covered by the accident insurance. So every apprentice is covered."
+```passage marks=off
+**Surama**, the site manager, to a new apprentice who asks whether she is insured: "Every apprentice on this site is a union member. Every union member is covered by the accident insurance. So every apprentice is covered."
+```
 
 <p class="fragment" data-fragment-index="1"><strong>The form:</strong> all A are B; all B are C; so all A are C.</p>
 
@@ -517,7 +535,7 @@ so: All A are C @5
 <p class="fragment" data-fragment-index="6"><strong>What this shows:</strong> if Surama's two premises are true, the new apprentice is covered. Any doubt has to be about a premise: is every apprentice really in the union?</p>
 
 Reading:
-Some arguments link three groups in a chain. Surama manages a building site, and a new apprentice asks whether she is covered if she is hurt. Surama: "Every apprentice on this site is a union member. Every union member is covered by the accident insurance. So every apprentice is covered." The groups are apprentices (A), union members (B) and insured workers (C). Rewritten with "all", the form is: all A are B; all B are C; so all A are C.
+Some arguments link three groups in a chain. Surama manages a building site, and a new apprentice asks whether she is covered if she is hurt. Surama: "Every apprentice on this site is a union member. Every union member is covered by the accident insurance. So every apprentice is covered." The groups are apprentices (A), union members (B) and insured workers (C). Keeping the logical words (every, is, so), the form is: all A are B; all B are C; so all A are C.
 
 With three groups, one thing could be in all three groups, in any two, in any one, or in none: eight possibilities. The diagram has a place for each (seven regions inside the circles, plus the space outside), so it still checks every possibility at once.
 
@@ -537,7 +555,7 @@ Note: Six clicks: the form, the three circles, each premise, the conclusion, the
 
 <!-- .slide: class="compact" -->
 
-> **Katherine**, at the bake sale: "Everything with peanuts is banned. James's oat bars have no peanuts. So they're allowed." Each case below has the same number as its region in the diagram.
+**Katherine:** "Everything with peanuts is banned. James's oat bars have none. So they're allowed."
 
 <div class="world-venn">
 
@@ -548,7 +566,6 @@ x: James's tray of oat bars
 cases: A: peanuts / no peanuts | B: banned / not banned
 premises: All A are B "Everything with peanuts is banned" @2 | x is not an A "The tray has no peanuts" @3
 so: x is not a B "So it's allowed" @4
-examples: A B: peanut-butter cookies | A: peanut brittle let in by mistake | B: walnut brownies | : plain oat bars
 ```
 
 ```venn
@@ -562,10 +579,10 @@ numbers: on
 
 </div>
 
-<p class="fragment" data-fragment-index="5"><strong>What this shows:</strong> case 3, no peanuts but banned anyway, survives both of Katherine's premises, so the table finds the same counterexample as the diagram: her step is invalid.</p>
+<p class="fragment" data-fragment-index="5"><strong>What this shows:</strong> case 3 (no peanuts, banned anyway) is left open, so Katherine's step is invalid.</p>
 
 Reading:
-There is another way to write the same check, and you will meet it again in the next unit, so here it is once. Instead of drawing regions, **list every case** in a table, called a **world table** because each case is one way the world could be. For one thing and two groups there are only four: 1. peanuts, banned; 2. peanuts, not banned; 3. no peanuts, banned; 4. no peanuts, not banned. Each case is one region of the Venn diagram, and the numbers printed in the diagram show which. Each case has an example beside it: peanut-butter cookies are case 1, walnut brownies case 3.
+There is another way to write the same check, and you will meet it again in the next unit, so here it is once. Instead of drawing regions, **list every case** in a table, called a **world table** because each case is one way the world could be. For one thing and two groups there are only four: 1. peanuts, banned; 2. peanuts, not banned; 3. no peanuts, banned; 4. no peanuts, not banned. Each case is one region of the Venn diagram, and the numbers printed in the diagram show which. For example, peanut-butter cookies are case 1, peanut brittle let in by mistake would be case 2, walnut brownies are case 3, and plain oat bars are case 4.
 
 **Each premise crosses out the cases it forbids.** "Everything with peanuts is banned" forbids case 2, peanuts and not banned (click 2). In the table, case 2 is struck through: that premise rules it out, and the other three cases fit it. In the diagram, region 2 is shaded. **Crossing out a case and shading its region are the same act**: both say "nothing is here". "The tray has no peanuts" forbids the cases in which the tray has peanuts, 1 and 2 (click 3). In the diagram that premise shades nothing, because it is only about the tray, but it moves the tray's mark out of the peanut circle, onto the line between regions 3 and 4: the two cases still possible.
 
@@ -607,9 +624,9 @@ In J. M. Barrie's *Peter Pan*, John is one of the three Darling children whom Pe
 
 (1) **Invalid.** The form: no A are B; x is not an A; so x is a B. In the diagram the overlap is shaded (no pirate flies), and the crocodile's mark is outside the pirate circle, on the line between the flying circle alone and the space outside both. The conclusion needs the mark wholly inside the flying circle. It is on the line, so the conclusion is not shown. The open side of the line, outside both circles, is a counterexample: a creature that is neither a pirate nor a flier. It is the real crocodile, which swims.
 
-(2) **Invalid.** Let A be "those who walk into the wood" and B "those who forget their names"; x is the Gnat. Rewritten: all A are B; the Gnat is not an A; so the Gnat is not a B. It is Katherine's form. Shade the part of A outside B; the Gnat's mark goes outside A, on the line of the B circle. The conclusion needs it wholly outside B, so it is not shown. The open side of the line, inside B, is a counterexample: the Gnat forgets his name without entering the wood, for some other reason.
+(2) **Invalid.** Let A be "those who walk into the wood" and B "those who forget their names"; x is the Gnat. "Has stayed outside" is "is not one who walks into the wood", and "remembers his name" is "is not one who forgets". Keeping the logical words: all A are B; the Gnat is not an A; so the Gnat is not a B. It is Katherine's form. Shade the part of A outside B; the Gnat's mark goes outside A, on the line of the B circle. The conclusion needs it wholly outside B, so it is not shown. The open side of the line, inside B, is a counterexample: the Gnat forgets his name without entering the wood, for some other reason.
 
-(3) **Valid.** Let A be "those stuffed with straw" and B "those who get hungry"; x is the Scarecrow. Rewritten: no A are B; the Scarecrow is an A; so the Scarecrow is not a B. It is Helen's form. Shade the overlap; the mark goes in the one unshaded part of the straw circle, wholly outside the hungry circle. The conclusion is in the picture, and there is no line for it to sit on: no counterexample.
+(3) **Valid.** Let A be "those stuffed with straw" and B "those who get hungry"; x is the Scarecrow. Keeping the logical words: no A are B; the Scarecrow is an A; so the Scarecrow is not a B. It is Helen's form. Shade the overlap; the mark goes in the one unshaded part of the straw circle, wholly outside the hungry circle. The conclusion is in the picture, and there is no line for it to sit on: no counterexample.
 
 Note: Six minutes. All three written for the course; facts recorded in `course/worlds.yaml` (pirates cannot fly, the crocodile, Peter Pan; the wood where things have no names and the Gnat, Looking-Glass ch. 3; the Scarecrow is never hungry, Oz ch. 3). The diagram's verdict is off on purpose: students judge it. Items 2 and 3 are drawn on paper: check that they shade the right part (the part of A outside B for "all"; the overlap for "no") and that the Gnat's mark sits on the line.
 
@@ -627,7 +644,7 @@ Note: Six minutes. All three written for the course; facts recorded in `course/w
 **Possible?** Then the step is not valid. **Surprising?** Then it may still be strong.
 
 Reading:
-Most arguments do not come with a form you can write as "all A are B". "Harriet's car is gone from the lot, so she must have left work" is about a car and a person, not about groups. You cannot find a form with letters, fill in new terms, or draw it as circles. But you can still look for a counterexample, the way 4A's test first suggested: **tell a story** in which every premise is true and the conclusion is false.
+Most arguments do not come with a form you can write as "all A are B". "Harriet's car is gone from the lot, so she must have left work" is about a car and a person, not about groups. Its only logical words are "so" and "must": whatever link it relies on lies in its content, in what cars and workdays are like. So writing it with letters shows nothing useful, and there are no groups to draw as circles. But you can still look for a counterexample, the way 4A's test first suggested: **tell a story** in which every premise is true and the conclusion is false.
 
 Here is one. Her brother borrowed the car at lunch, and Harriet is still at her desk. The premise is true in that story (the car is gone), and the conclusion is false (she has not left). A story needs only three things: every premise true, the conclusion false, and nothing impossible. If you can tell one, the step is not a guarantee, whatever words it uses. Notice the "must": as you learned in 4A, certainty words are not reliable guides. The story shows that this "must" claims too much.
 
@@ -697,7 +714,9 @@ Note: Four minutes. Both written for the course; facts recorded in `course/world
 
 <!-- .slide: class="compact" -->
 
-> **Henry**, at the bus stop on Wednesday night: "Most weekday mornings the 6:40 is on time, and tomorrow's a weekday. So it'll probably be on time on Thursday."
+```passage marks=off
+**Henry**, at the bus stop on Wednesday night: "Most weekday mornings the 6:40 is on time, and tomorrow's a weekday. So it'll probably be on time on Thursday."
+```
 
 ```groups
 A: weekday mornings | weekday morning
@@ -737,6 +756,8 @@ Note: Six clicks: the empty circles, the 17 on-time mornings, the 3 late ones wi
 <!-- outcome: 3 teach -->
 <!-- outcome: 4 model -->
 
+<!-- .slide: class="compact" -->
+
 > **Surama**, a cook: "Every ice cube I've seen left in a warm room melted. So all ice left in a warm room melts."
 >
 > **Ferdinand**, who has never left his English-speaking town: "Everyone I've met speaks English. So everyone speaks English."
@@ -758,9 +779,9 @@ Here is one more difference, and it explains why this lecture's first method wor
 
 Surama is a cook who has watched ice melt in her kitchen for years: every ice cube she has seen left in a warm room has melted, so all ice left in a warm room melts. That is **strong**. Ferdinand has never left his small English-speaking town: everyone he has met speaks English, so everyone speaks English. That is **weak**: the people he has met are nothing like a fair sample of the world. The same form, and very different strength. What makes the difference is not the form at all. It is what you know about the content: that ice melts because of warmth, which works the same everywhere, while the language people speak depends on where they live, and your sample came from one place.
 
-So strength is not in the form, and you cannot judge an inductive step by writing it with letters and filling in new terms. That is why the method of counterexample works for validity and not for strength, and why units 6 to 10 of this course give you questions about content: is the sample like the rest? is the source reliable here? are the cases alike where it matters? Hume, at the end of this lecture, gives the deeper reason.
+So strength is not in the form, and you cannot judge an inductive step by writing it with letters and filling in new content. That is why the method of counterexample works for validity and not for strength, and why units 6 to 10 of this course give you questions about content: is the sample like the rest? is the source reliable here? are the cases alike where it matters? Hume, at the end of this lecture, gives the deeper reason.
 
-What this shows: Surama's argument and Ferdinand's have exactly the same form, yet hers is strong and his is weak. So no check of the form alone (no letters, no new terms, no picture) can tell a strong inductive argument from a weak one. To judge Ferdinand's, you have to know something about the world: that languages differ from place to place.
+What this shows: Surama's argument and Ferdinand's have exactly the same form, yet hers is strong and his is weak. So no check of the form alone (no letters, no new content, no picture) can tell a strong inductive argument from a weak one. To judge Ferdinand's, you have to know something about the world: that languages differ from place to place.
 
 Note: Two clicks: the table (the shared form, the verdicts and why), then the takeaway. The two arguments are on the slide plain first. The table and both fillings are ours; the old first row (Edith's form, always valid) is now said only in the Reading. Ice is also the example used (in the earlier draft) for Mill's point; here it stands on its own. Keep "strong" honest: the ice conclusion is true as far as anyone knows; the English one is plainly false. Do not use ravens (an all-black claim with known albino exceptions muddles the point). Hume's slide "What Hume's argument shows" refers back here.
 
@@ -773,7 +794,7 @@ Note: Two clicks: the table (the shared form, the verdicts and why), then the ta
 
 <!-- .slide: class="compact" -->
 
-> **Ferdinand**, when his landlord phones about the rent: "I mailed the check across town on Monday, and today is Thursday. So the landlord must have it by now."
+> **Ferdinand**, when his landlord phones: "I mailed the check across town on Monday, and it's Thursday. So you must have it."
 
 <div class="map-pair">
 <div class="fragment" data-fragment-index="1">
@@ -800,8 +821,7 @@ P + U -> C [inductive, strong]
 </div>
 </div>
 
-<p class="fragment" data-fragment-index="2">Left: valid, but the story makes its premise false. Right: "most" allows for it. The box is no longer challenged.</p>
-<p class="fragment" data-fragment-index="3"><strong>What this shows:</strong> Ferdinand can have a valid argument with a false "all" or a strong one with a true "most"; charity picks "most", so his "must" should be "probably".</p>
+<p class="fragment" data-fragment-index="3"><strong>What this shows:</strong> the "all" is false (the story breaks it); the "most" allows for the story and is not challenged, so charity reads Ferdinand's "must" as "probably": strong.</p>
 
 Reading:
 Start with where Ferdinand's story lands on a map. It does not deny either fact in the solid box: he did mail the check, and it is Thursday. It is a case in which the unstated premise in the dashed box is false, so it is an objection to the step, and it lands on the dashed box, where every objection to the step lands (lecture 3A).
@@ -816,7 +836,7 @@ Which repair is better? The one Ferdinand would accept that makes his argument b
 
 What this shows: Ferdinand can make his argument valid only by adding an "all" that is false, or strong by adding a "most" that is true. Charity picks the second, so the fair verdict on what he said is: a strong argument, with "must" softened to "probably". It does not show that the landlord has the check.
 
-Note: Ferdinand's argument is on the slide plain first; then the "all" map, then the "most" map with the line saying what changed, then the takeaway. Two maps side by side; no arrows between them. Written for the course. The slide says what changed: the "most" box carries no objection, so it is not challenged. Point at the badges: left solid with "∴ deductive", right dashed with "≈ inductive". A repair is a new argument, as in 3B; it is not drawn as a reply. This slide compresses the earlier draft's standard-form repair slide and the maps slide.
+Note: Ferdinand's argument is on the slide plain first; then the "all" map, then the "most" map, then the takeaway, which says what changed (the challenged mark is gone). Two maps side by side; no arrows between them. Written for the course. The slide says what changed: the "most" box carries no objection, so it is not challenged. Point at the badges: left solid with "∴ deductive", right dashed with "≈ inductive". A repair is a new argument, as in 3B; it is not drawn as a reply. This slide compresses the earlier draft's standard-form repair slide and the maps slide.
 
 ---
 
@@ -946,7 +966,9 @@ Note: The standard form is ours; Hume's example is the sun. The story is describ
 
 <!-- outcome: 4 model -->
 
-> **Katherine**, asked why she trusts experience at all: "Going by experience has always worked before. So it will work next time."
+```passage marks=off
+**Katherine**, asked why she trusts experience at all: "Going by experience has always worked before. So it will work next time."
+```
 
 ```flow dir=right
 q: Why trust a step from past cases to the next case?   [question] @2
@@ -1022,6 +1044,8 @@ Note: Reference if short of time, but the course author wants this point made: i
 
 <!-- outcome: 4 model -->
 
+<!-- .slide: class="compact" -->
+
 <img class="sticker" src="deck-images/u04/swans.png" alt="One black swan swimming among five white swans">
 
 > …no matter how many instances of white swans we may have observed, this does not justify the conclusion that all swans are white.
@@ -1061,7 +1085,7 @@ Note: Two clicks: the table, then the takeaway; Popper's sentence and its plain-
 ```flow dir=down
 q1: Does it claim a guarantee?                                        [question]
 q2: Can you write its form with letters?                              [question]
-method: Find the form; fill in new terms. True premises, false conclusion: INVALID   [key]
+method: Find the form; fill in new content. True premises, false conclusion: INVALID   [key]
 table: About groups? Draw the Venn diagram. Conclusion shown: VALID. Mark on a line: INVALID   [key] @2
 story: No form? Tell a story. Possible: NOT VALID                      @3
 ind: Inductive: there is always a counterexample. How surprising? How many? STRONG or WEAK   [key] @4
@@ -1081,7 +1105,7 @@ repair -> truth @5
 Reading:
 Here is the whole lecture as one procedure. Start with 4A's test in mind: imagine the premises true; could the conclusion still be false?
 
-If the argument claims a guarantee and has a form you can write with letters, try the **method of counterexample**: find the form (the groups, "all" or "no", letters), then fill in new terms so the premises are plainly true and the conclusion plainly false. If you find such terms, the step is invalid. If you cannot, nothing is shown yet: for an argument about groups, draw the **Venn diagram**. If the conclusion is in the picture, there is no counterexample anywhere, and the step is valid; if the mark is on a line and the conclusion is not shown, the open side of the line is a counterexample. If the argument has no form, **tell a story**: if a story is possible, the step is not valid.
+If the argument claims a guarantee and has a form you can write with letters, try the **method of counterexample**: find the form (keep the logical words, put a letter for each piece of content), then fill in new content so the premises are plainly true and the conclusion plainly false. If you find such terms, the step is invalid. If you cannot, nothing is shown yet: for an argument about groups, draw the **Venn diagram**. If the conclusion is in the picture, there is no counterexample anywhere, and the step is valid; if the mark is on a line and the conclusion is not shown, the open side of the line is a counterexample. If the argument has no form, **tell a story**: if a story is possible, the step is not valid.
 
 If the argument is inductive, or is better read as aiming at likelihood, remember that there is always a counterexample. So ask how surprising it would be, and how many there are in the record: surprising and few, strong; unsurprising or many, weak. Then look for the gap, and **repair** charitably with "all" if it is a rule the speaker means, "most" if it is a habit or a record. Last, as always, 1A's second question: are the premises true?
 
@@ -1121,7 +1145,7 @@ Note: Six minutes. All three written for the course; facts recorded in `course/w
 <!-- outcome: none -->
 
 - A **counterexample** (premises true, conclusion false) shows **invalid**, never valid.
-- **Method of counterexample:** find the form, then fill in new terms.
+- **Method of counterexample:** keep the logical words, then fill in new content.
 - **Venn diagram:** conclusion shown means **valid**; the open side of a line is a counterexample.
 - Inductive arguments always have one: ask **how surprising**, **how many**.
 - **Hume:** no number of cases guarantees the next; strength is not in the form.
@@ -1129,7 +1153,7 @@ Note: Six minutes. All three written for the course; facts recorded in `course/w
 Reading:
 If you remember one thing, remember the counterexample: a case in which every premise is true and the conclusion is false. Juror 8 needed only one, Wells needed only one, and one black swan was enough to sink "all swans are white". It shows that a step is invalid. It never shows that the conclusion is false, and failing to find one never shows that a step is valid.
 
-The main way to find one is the method of counterexample, in five steps: find the groups; rewrite each sentence with "all" or "no"; put letters in place of the groups, which gives the form; fill in new terms that make the premises plainly true; and ask whether the conclusion is plainly false. When you cannot find one, an argument about groups can be checked another way: draw the form's Venn diagram. If the conclusion is in the picture, there is no counterexample to find, and the form is valid; if the mark sits on a line, the open side of the line is a counterexample. For arguments with no form, tell a story.
+The main way to find one is the method of counterexample, in five steps: read the argument plainly; find its content, named the same way each time; keep the logical words and put a letter for each piece of content, which gives the form; fill in new content that makes the premises plainly true; and ask whether the conclusion is plainly false. When you cannot find one, an argument about groups can be checked another way: draw the form's Venn diagram. If the conclusion is in the picture, there is no counterexample to find, and the form is valid; if the mark sits on a line, the open side of the line is a counterexample. For arguments with no form, tell a story.
 
 Inductive arguments are different: they always have a counterexample, so one settles nothing. Ask how surprising it would be, and how many there are. When a step breaks, repair it charitably with "all" for a rule and "most" for a record. And remember Hume: no number of past cases guarantees the next, a track record cannot vouch for itself, and, at the very least, there is no way to read an inductive step's strength off its form. That leaves the question the rest of this course answers, family by family: what makes an inductive step strong?
 
@@ -1146,11 +1170,12 @@ Note: One minute.
 | Term | Meaning |
 |---|---|
 | **Counterexample** | A case, real or imagined, in which every premise is true and the conclusion is false. One shows a step is invalid; it never shows a step is valid. |
-| **Form** | An argument with its groups replaced by letters: "All A are B. x is an A. So x is a B." Find it in three steps: find the groups; rewrite each sentence with "all" or "no"; put in letters. |
-| **Method of counterexample** | Find the form; fill in new terms that make the premises plainly true; is the conclusion plainly false? Then the form is invalid. Finding none shows nothing. |
+| **Logical words; content** | Logical words carry the structure (all, no, not, is, so; later if, or). Content is what it is about. |
+| **Form** | The logical words kept, a letter for each piece of content: "All A are B. x is an A. So x is a B." |
+| **Method of counterexample** | Find the form; fill in new content that makes the premises plainly true; is the conclusion plainly false? Then the form is invalid. Finding none shows nothing. |
 | **"No" premise** | "No A are B": nothing is in both groups. In a Venn diagram, shade the overlap. |
 | **World table** | The Venn check written as a table, one case per row: each premise crosses out the cases it forbids. |
-| **Story** | A possible situation with the premises true and the conclusion false, for an argument with no form. For an inductive argument, ask how surprising it is. |
+| **Story** | A possible situation with the premises true and the conclusion false. For an inductive argument, ask how surprising it is. |
 | **Repair** | Writing in the general premise that makes the step follow. "All" makes it valid; the price is whether the premise is true. |
 | **Hume's problem** | No number of past cases guarantees the next; the defense "it has always worked" uses the step it defends. |
 
@@ -1178,7 +1203,7 @@ Q: *Wonderland.* Is this a guarantee? If he defends it with "my predictions abou
 Reading:
 Answers. All four are written for the course. In *Alice in Wonderland*, the Cheshire Cat grins and fades away, and the Hatter has quarreled with Time, so that it is always six o'clock, always tea-time. In *The Wizard of Oz*, the Hammer-Heads are short, flat-headed creatures with no arms who guard a hill on the way south. In *Through the Looking-Glass*, the White Knight is a kindly, clumsy inventor who keeps falling off his horse.
 
-(1) **Invalid.** Rewritten: all those who are mad are those who grin; Alice is one who grins; so Alice is one who is mad. The form: all A are B; x is a B; so x is an A, the Pigeon's form. New terms: every whale is a mammal; Bessie the cow is a mammal; so Bessie is a whale. True premises, false conclusion: a counterexample to the form. (Alice might be grinning because the Cat is funny.)
+(1) **Invalid.** With the content named one way: all those who are mad are those who grin; Alice is one who grins; so Alice is one who is mad. The form: all A are B; x is a B; so x is an A, the Pigeon's form. New content: every whale is a mammal; Bessie the cow is a mammal; so Bessie is a whale. True premises, false conclusion: a counterexample to the form. (Alice might be grinning because the Cat is funny.)
 
 (2) **Invalid,** though its conclusion happens to be true. The form: no A are B; x is not an A; so x is a B, with A for Hammer-Heads, B for those with arms, and x for the Scarecrow. "No Hammer-Head has arms" shades the overlap. "The Scarecrow is not a Hammer-Head" puts his mark outside the Hammer-Head circle, on the line between the arms circle alone and the space outside both. The conclusion needs the mark wholly inside the arms circle, so it is not shown. The open side of the line, outside both circles, is a counterexample: something that is neither a Hammer-Head nor armed (a snake, say).
 
@@ -1202,6 +1227,6 @@ In the unit activity you will:
 - judge steps on maps; choose **"all" or "most"**; spot **same form, different strength**.
 
 Reading:
-The unit's graded activity is called "Guarantee and likelihood", and it uses both lectures. From 4A you need the test (imagine the premises true: could the conclusion be false?), the three verdicts, the two pictures (the Venn diagram, which tests validity, and the count picture, which gives the count that strength rests on), the six inductive families, and indicator words as a one-way guide. From this lecture you need the counterexample, finding the form, the method of counterexample (find the form, fill in new terms), the Venn diagram with "no" premises, a mark on the line and three circles, the story with its question "how surprising?", the point that one counterexample does not make an inductive argument weak, the repair with "all" or "most", and Hume's point about what no number of cases can do. Keep this lecture's chart in front of you as you work. As always, read each argument charitably before you judge it: an argument "broken" only in a version its author would not accept has not been broken at all.
+The unit's graded activity is called "Guarantee and likelihood", and it uses both lectures. From 4A you need the test (imagine the premises true: could the conclusion be false?), the three verdicts, the two pictures (the Venn diagram, which tests validity, and the count picture, which gives the count that strength rests on), the six inductive families, and indicator words as a one-way guide. From this lecture you need the counterexample, finding the form, the logical words and the content, the method of counterexample (find the form, fill in new content), the Venn diagram with "no" premises, a mark on the line and three circles, the story with its question "how surprising?", the point that one counterexample does not make an inductive argument weak, the repair with "all" or "most", and Hume's point about what no number of cases can do. Keep this lecture's chart in front of you as you work. As always, read each argument charitably before you judge it: an argument "broken" only in a version its author would not accept has not been broken at all.
 
 Note: Thirty seconds. Point students to the chart "The unit in one chart" and to 4A's "Guarantee or likelihood?".

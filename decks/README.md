@@ -263,40 +263,50 @@ diagrams and are not exported as PNG.
 
 ### Form grids (making the form visible)
 
-A `form` block shows an argument's **form** being pulled out of its words: one row per statement (the premises, then the
-conclusion), one column per version, revealed left to right by clicks. Each term is a chip carrying its letter (A blue, B
-orange, C green, x purple; the letter is always printed, so nothing depends on colour), in the same place in every column.
-The **logical words** (all, every, no, not, is, are, so: everything that is not a chip) are set in bold in every column after
-the speaker's own words, so students see them stay the same while the chips (the content) change.
+A `form` block shows an argument's **form** being pulled out of its words. Show the argument itself in plain English **above**
+the grid, once, with the speaker named (a quoted line or a `passage`): it is there from the start, and the grid does not repeat
+it. The grid has one row per statement (the premises, then the conclusion) and three columns; nothing of it shows at the start,
+and each click reveals one column:
+
+1. **Logical words marked** (`tidy:`, or generated from `form:`): the argument with its **logical words** (all, every, no, not, is,
+   are, so: everything that is not content) highlighted in an outlined bold box, and each piece of **content** a chip carrying its
+   letter (A blue, B orange, C green, x purple; the letter is always printed, so nothing depends on colour). This is where each
+   piece of content is named the same way every time ("allowed" written "not banned").
+2. **The form**: the logical words kept, with the same highlight, and letters in place of the content.
+3. **A counterexample** (`new:`, `truth:`): new content in the same slots, with true/false tags and, when the premises are true and
+   the conclusion false, the note "a counterexample to the form". The header reads "New content" when the tags do not make a
+   counterexample.
+
+Then put the slide's `What this shows:` line on the next click.
 
 ````markdown
+> **Katherine**, at the bake sale: "Everything with peanuts in it is banned. James's tray has no peanuts in it. So it's allowed."
+
 ```form
 A: things with peanuts | thing with peanuts
 B: things banned from the sale | thing banned from the sale
 x: James's tray of oat bars
 form: All A are B | x is not an A | so: x is not a B
-words: Everything with [A: peanuts in it] is [B: banned from the bake sale] | [x: James's tray of oat bars] has [A: no peanuts in it] | So [x: it] is [B: allowed]
-tidy: All [A: things with peanuts] are [B: banned] | [x: James's tray] is not [A: a thing with peanuts] | So [x: it] is not [B: banned]
+tidy: Every [A: thing with peanuts] is [B: banned] | [x: James's tray] is not [A: a thing with peanuts] | So [x: it] is not [B: banned]
 new: A: cats / cat | B: animals / animal | x: this dog
 truth: true | true | false
-blanks: on
 ```
 ````
 
 | Line | Meaning |
 |---|---|
 | `A:`, `B:`, `C:`, `x:` | The groups and the individual, named as in `venn` (plural, then `\| singular`). Every letter the form uses must be named, and every named letter must be used. |
-| `form: … \| … \| so: …` | The premises and the last `so:` conclusion, in the model grammar (`All A are B`, `No A are B`, `x is an A`, `x is not an A`). Gives the columns "Logical words kept" (the statements with the real terms in chips and the logical words in bold) and "The form" (letters only, always in this canonical wording, which the new terms and Venn diagrams also use). |
-| `words: …` | Optional first column, "In its own words": one sentence per statement, the words that carry a term marked `[A: those words]`. Same number of sentences as statements; an unmarked letter is an error. |
-| `tidy: …` | Optional: your own wording of the "Logical words kept" column, written like `words:` (one sentence per statement, every term marked), in place of the generated one, so it can read naturally ("All [A: things with peanuts] are [B: banned]" rather than "things banned from the sale"). Its unmarked words are set in bold as the logical words. |
-| `new: A: cats / cat \| B: … \| x: …` | Optional last column, "New terms": the form filled in with other terms (plural / singular). All letters must be given. |
-| `truth: true \| true \| false` | With `new:`, a true/false tag for each new sentence. True premises and a false conclusion add a note "a counterexample to the form". |
-| `blanks: on` | "The form" column first shows empty boxes in place of the chips, and the letters appear on the next click. |
-| `reveal: click` | Nothing of the grid shows at the start: the first column (with the row labels) appears on click 1, and every later column, letter and note one click later than without it. Use it when the argument is shown plain above the grid (a quotation or `passage`), so students read it before it is broken down. |
+| `form: … \| … \| so: …` | The premises and the last `so:` conclusion, in the model grammar (`All A are B`, `No A are B`, `x is an A`, `x is not an A`). Gives "The form" (always in this canonical wording, which the new content and Venn diagrams also use) and, without `tidy:`, the generated "Logical words marked" column. |
+| `tidy: …` | Optional but recommended: your wording of the "Logical words marked" column, one sentence per statement with every piece of content marked `[A: those words]`, so it reads naturally ("Every [A: thing with peanuts] is [B: banned]" rather than the generated "things banned from the sale"). Its unmarked words are highlighted as the logical words. An unmarked letter is an error. |
+| `new: A: cats / cat \| B: … \| x: …` | Optional last column: the form filled in with new content (plural / singular). All letters must be given. |
+| `truth: true \| true \| false` | With `new:`, a true/false tag for each new sentence. |
+| `blanks: on` | "The form" column first shows empty boxes in place of the letters, and the letters appear with the next column (use it at most once in a deck). |
+| `reveal: start` | The first column (with the row labels) is there from the start instead of on click 1. The default is `reveal: click`. |
+| `words:` | Removed: it put the plain argument inside the grid, a second time. It is an error; show the argument above the grid. |
 
-Columns appear on clicks 1, 2, 3 (the first, "In its own words", or "Logical words kept" if there is no `words:`, is there at the
-start; with `reveal: click`, on clicks 1 to 4). A grid with 3 statements and 4 columns fits a 1280x720 slide with a heading and one line of text. The chapter page and
-the handout show the final state. Errors (unknown letters, a count that does not match, an unreadable statement) appear on the
+The columns appear on clicks 1, 2, 3. A grid with 3 statements and 3 columns fits a 1280x720 slide with a heading, a two-line
+quotation and a one-line takeaway. The chapter page and the handout show the final state. Errors (unknown letters, a count that
+does not match, an unreadable statement) appear on the
 slide and in `npm run check:decks`, with the slide number.
 
 ### World tables (cases, crossing out, and a truth table)

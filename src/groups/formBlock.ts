@@ -4,21 +4,20 @@ import { groupsInStatement, GROUP_IDS, mentionsX, parseStatement, type GroupId, 
 import type { CounterexampleStepData, TermLetter } from '../model/types';
 
 /**
- * The ```form block of a deck (see decks/README.md): makes the FORM of an argument visible. A grid with one row for each statement
- * (the premises, then the conclusion) and one column for each version of the argument, revealed left to right by clicks: "In its own
- * words" (optional), "Logical words kept", "The form", "New terms" (optional). Every term is a chip carrying its letter (A, B, C or x) in
- * the same place in every column, so the terms visibly lift out and new ones drop in.
+ * The ```form block of a deck (see decks/README.md): makes the FORM of an argument visible. The argument itself is shown plain above
+ * the grid, once; the grid breaks it down, with one row for each statement (the premises, then the conclusion) and three columns
+ * revealed left to right, one per click: "Logical words marked" (the logical words highlighted, each piece of content a chip carrying
+ * its letter A, B, C or x), "The form" (the logical words kept, letters in place of the content) and, optionally, "A counterexample" /
+ * "New content" (new content in the same slots). Nothing of the grid shows before the first click (`reveal: start` shows the first
+ * column from the start).
  *
  *   A: things with peanuts | thing with peanuts
  *   B: things banned from the sale | thing banned from the sale
  *   x: James's tray of oat bars
  *   form: All A are B | x is not an A | so: x is not a B
- *   words: Everything with [A: peanuts in it] is [B: banned from the bake sale] | [x: James's tray of oat bars] has [A: no peanuts in it] | So [x: it] is [B: allowed]
- *   tidy: All [A: things with peanuts] are [B: banned] | [x: James's tray] is not [A: a thing with peanuts] | So [x: it] is not [B: banned]   (optional)
+ *   tidy: Every [A: thing with peanuts] is [B: banned] | [x: James's tray] is not [A: a thing with peanuts] | So [x: it] is not [B: banned]
  *   new: A: cats / cat | B: animals / animal | x: this dog
  *   truth: true | true | false
- *   blanks: on
- *   reveal: click        (optional: the whole grid arrives on click 1, so the argument can be read plain first)
  */
 export interface FormBlock {
   groups: GroupId[];
@@ -26,18 +25,16 @@ export interface FormBlock {
   key: CounterexampleStepData['key'];
   premises: Statement[];
   conclusion: Statement;
-  /** The ordinary wording of each statement (premises, then conclusion), as pieces: words and the chips that mark the terms. */
-  words?: { text: string; letter?: TermLetter }[][];
-  /** The author's wording of the "Logical words kept" column, in place of the generated one (same pieces as `words`). */
+  /** The author's wording of the "Logical words marked" column, in place of the generated one: words and the chips that mark the content. */
   tidy?: { text: string; letter?: TermLetter }[][];
-  /** New terms to put in. */
+  /** New content to put in. */
   fresh?: CounterexampleStepData['key'];
   /** Authored truth of each new sentence. */
   truth?: boolean[];
   /** In "The form" column show empty boxes first, then the letters on the next click. */
   blanks: boolean;
-  /** With `reveal: click` nothing shows at the start: the first column (and the row labels) appear on click 1 and every later
-   * click moves one along. By default the first column is there from the start. */
+  /** Nothing shows at the start (the default, `reveal: click`): the first column and the row labels appear on click 1 and every later
+   * click moves one along. With `reveal: start` the first column is there from the start. */
   onClick: boolean;
 }
 
@@ -54,12 +51,11 @@ export function parseForm(source: string): { block?: FormBlock; errors: string[]
   const key: FormBlock['key'] = {};
   let premises: Statement[] | undefined;
   let conclusion: Statement | undefined;
-  let wordsLine: { where: string; text: string } | undefined;
   let tidyLine: { where: string; text: string } | undefined;
   let freshLine: { where: string; text: string } | undefined;
   let truthLine: { where: string; text: string } | undefined;
   let blanks = false;
-  let onClick = false;
+  let onClick = true;
   let formWhere = '';
 
   source.split('\n').forEach((raw, i) => {
@@ -90,7 +86,7 @@ export function parseForm(source: string): { block?: FormBlock; errors: string[]
         } else ps.push(s);
       });
       premises = ps;
-    } else if ((m = line.match(/^words\s*:\s*(.*)$/i))) wordsLine = { where, text: m[1] };
+    } else if (/^words\s*:/i.test(line)) errors.push(`${where}: "words:" was removed: show the argument in plain English above the grid, once, and give the marked wording in "tidy:"`);
     else if ((m = line.match(/^tidy\s*:\s*(.*)$/i))) tidyLine = { where, text: m[1] };
     else if ((m = line.match(/^new\s*:\s*(.*)$/i))) freshLine = { where, text: m[1] };
     else if ((m = line.match(/^truth\s*:\s*(.*)$/i))) truthLine = { where, text: m[1] };
@@ -100,9 +96,9 @@ export function parseForm(source: string): { block?: FormBlock; errors: string[]
       else blanks = v === 'on';
     } else if ((m = line.match(/^reveal\s*:\s*(.*)$/i))) {
       const v = m[1].trim().toLowerCase();
-      if (v !== 'click' && v !== 'start') errors.push(`${where}: "reveal:" is "click" (the grid arrives on click 1) or "start" (the default)`);
+      if (v !== 'click' && v !== 'start') errors.push(`${where}: "reveal:" is "click" (the default: the grid arrives on click 1) or "start" (its first column is there from the start)`);
       else onClick = v === 'click';
-    } else errors.push(`${where}: expected "A: name", "x: name", "form: All A are B | x is an A | so: x is a B", "words: …", "tidy: …", "new: A: cats / cat | x: this dog", "truth: true | false", "blanks: on" or "reveal: click", got "${raw.trim()}"`);
+    } else errors.push(`${where}: expected "A: name", "x: name", "form: All A are B | x is an A | so: x is a B", "tidy: …", "new: A: cats / cat | x: this dog", "truth: true | false", "blanks: on" or "reveal: click", got "${raw.trim()}"`);
   });
 
   if (!premises?.length) errors.push('add a "form:" line with the premises and a last "so:" conclusion (for example "form: All A are B | x is an A | so: x is a B")');
@@ -118,8 +114,8 @@ export function parseForm(source: string): { block?: FormBlock; errors: string[]
   for (const l of used) if (!key[l]) errors.push(l === 'x' ? 'the form is about x, but there is no "x: name" line' : `the form uses ${l}, which has no "${l}: name" line`);
   for (const l of Object.keys(key) as TermLetter[]) if (!used.has(l)) errors.push(`${l} is named, but no statement in the form uses it`);
 
-  /** A `words:` or `tidy:` line: one sentence per statement, each term marked [A: the words that name it]. */
-  const readMarked = (line: { where: string; text: string }, name: string): FormBlock['words'] => {
+  /** The `tidy:` line: one sentence per statement, each piece of content marked [A: the words that name it]. */
+  const readMarked = (line: { where: string; text: string }, name: string): FormBlock['tidy'] => {
     const items = line.text.split('|').map((t) => t.trim());
     if (items.length !== statements.length) {
       errors.push(`${line.where}: "${name}:" has ${items.length} sentence${items.length === 1 ? '' : 's'} but the form has ${statements.length} statements (premises, then the conclusion)`);
@@ -142,7 +138,6 @@ export function parseForm(source: string): { block?: FormBlock; errors: string[]
       return pieces;
     });
   };
-  const words = wordsLine ? readMarked(wordsLine, 'words') : undefined;
   const tidy = tidyLine ? readMarked(tidyLine, 'tidy') : undefined;
   let fresh: FormBlock['fresh'];
   if (freshLine) {
@@ -168,7 +163,7 @@ export function parseForm(source: string): { block?: FormBlock; errors: string[]
   }
   void GROUP_IDS;
   if (errors.length) return { errors };
-  return { block: { groups: GROUP_IDS.filter((g) => used.has(g)), key, premises, conclusion, words, tidy, fresh, truth, blanks, onClick }, errors };
+  return { block: { groups: GROUP_IDS.filter((g) => used.has(g)), key, premises, conclusion, tidy, fresh, truth, blanks, onClick }, errors };
 }
 
 const chip = (letter: TermLetter, text?: string) => `<span class="chip chip-${letter}"><b class="chip-letter">${letter}</b>${text ? `<span class="chip-text">${esc(text)}</span>` : ''}</span>`;
@@ -178,19 +173,21 @@ const LETTER_KEY = { A: { plural: 'A', singular: 'A' }, B: { plural: 'B', singul
 
 export function renderFormFigure(b: FormBlock): string {
   const statements = [...b.premises, b.conclusion];
-  const columns: { id: 'words' | 'allno' | 'form' | 'new'; head: string }[] = [
-    ...(b.words ? [{ id: 'words' as const, head: 'In its own words' }] : []),
-    { id: 'allno', head: 'Logical words kept' },
-    { id: 'form', head: 'The form' },
-    ...(b.fresh ? [{ id: 'new' as const, head: 'New terms' }] : []),
-  ];
-  // With `reveal: click` every column comes one click later, and the row labels come with the first.
-  const o = b.onClick ? 1 : 0;
   const counter = !!b.truth && b.truth.slice(0, -1).every(Boolean) && b.truth[b.truth.length - 1] === false;
-  // The logical words (everything that is not a chip) are bold in every column after the speaker's own words, so students see
-  // them stay put while the chips change.
-  const logic = (text: string) => (text.trim() ? `<strong class="form-logic">${esc(text)}</strong>` : esc(text));
-  const marked = (ps: { text: string; letter?: TermLetter }[], bold: boolean) => ps.map((p) => (p.letter ? chip(p.letter, p.text) : bold ? logic(p.text) : esc(p.text))).join('');
+  const columns: { id: 'allno' | 'form' | 'new'; head: string }[] = [
+    { id: 'allno', head: 'Logical words marked' },
+    { id: 'form', head: 'The form' },
+    ...(b.fresh ? [{ id: 'new' as const, head: counter ? 'A counterexample' : 'New content' }] : []),
+  ];
+  // By default (`reveal: click`) every column comes one click later, and the row labels come with the first.
+  const o = b.onClick ? 1 : 0;
+  // The logical words (everything that is not a chip) are highlighted (an outlined, bold box) in every column,
+  // so students see them stay put while the content changes. The spaces around them stay outside the box.
+  const logic = (text: string) => {
+    const m = text.match(/^(\s*)([\s\S]*?)(\s*)$/)!;
+    return m[2] ? `${esc(m[1])}<strong class="form-logic">${esc(m[2])}</strong>${esc(m[3])}` : esc(text);
+  };
+  const marked = (ps: { text: string; letter?: TermLetter }[]) => ps.map((p) => (p.letter ? chip(p.letter, p.text) : logic(p.text))).join('');
   /** chipPieces, with neighbouring words joined, so " is not " and "a " are one bold run. */
   const joined = (s: Statement, key: FormBlock['key']) =>
     chipPieces(s, key as CounterexampleStepData['key']).reduce<ReturnType<typeof chipPieces>>((out, p) => {
@@ -206,10 +203,8 @@ export function renderFormFigure(b: FormBlock): string {
     const s = statements[k];
     const cls = `form-cell form-col-${id}${frag(at)}`;
     switch (id) {
-      case 'words':
-        return `<td class="${cls}">${marked(b.words![k], false)}</td>`;
       case 'allno':
-        return `<td class="${cls}">${b.tidy ? marked(b.tidy[k], true) : pieces(s, b.key, false)}</td>`;
+        return `<td class="${cls}">${b.tidy ? marked(b.tidy[k]) : pieces(s, b.key, false)}</td>`;
       case 'form': {
         if (!b.blanks) return `<td class="${cls}">${pieces(s, LETTER_KEY, true)}</td>`;
         // Empty boxes first; the letters drop in on the next click.

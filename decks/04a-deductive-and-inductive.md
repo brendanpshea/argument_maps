@@ -189,13 +189,17 @@ Note: Four minutes. All three are written for the course; facts used are recorde
 
 <!-- outcome: 2 teach -->
 
+**Edith**, about the island ferry: "Every ferry on the winter timetable leaves from Pier 2."
+
 ```venn
 A: ferries on the winter timetable | ferry on the winter timetable
 B: ferries from Pier 2 | ferry from Pier 2
-premises: All A are B @1
+premises: All A are B @2
 ```
 
 Each circle is a group. They overlap, so every combination has a place. Shading means empty: nothing is there.
+
+<p class="fragment" data-fragment-index="3"><strong>What this shows:</strong> Edith's sentence rules out one area, winter ferries that leave from somewhere else; it says nothing about where any particular ferry is.</p>
 
 Reading:
 Start with arguments that aim at a guarantee. Many of them are about groups: "every ferry on the winter timetable", "all medicine", "every child who flies to Neverland". For arguments like these there is a picture you can draw on paper in a minute, called a **Venn diagram** (after John Venn, the English logician who made it popular in the 1880s). This slide shows how to read one; the next shows how to use it to judge an argument.
@@ -206,7 +210,9 @@ Now draw a premise (click 1). "All ferries on the winter timetable are ferries f
 
 This feels backwards at first. You might expect to color in the place where the ferries *are*. But the premise does not say where any ferry is. It says only where none can be, and that is what the shading records. An area left blank is not a claim that something is there. It just means the premises have not ruled it out. Keep this in mind: in a Venn diagram, *shaded means empty*.
 
-Note: One click: the first premise and its shading. Go slowly: this is the first picture of its kind, and the only new idea is "shaded means empty". Ask: "Where does the premise say there are no ferries?" before the click. Venn (1834–1923): Wikipedia-level. The picture is computed from the premise by the slide software, so it can never disagree with its caption. Students draw these diagrams themselves from the next slide on; "no" premises and three circles are 4B.
+What this shows: Edith's sentence "every ferry on the winter timetable leaves from Pier 2" rules out one area of the picture, winter ferries that leave from somewhere else, and so that area is shaded. It does not say where any particular ferry is.
+
+Note: Edith's sentence is on the slide first. Two clicks: the premise and its shading, then the takeaway. Go slowly: this is the first picture of its kind, and the only new idea is "shaded means empty". Ask: "Where does the premise say there are no ferries?" before the click. Venn (1834–1923): Wikipedia-level. The picture is computed from the premise by the slide software, so it can never disagree with its caption. Students draw these diagrams themselves from the next slide on; "no" premises and three circles are 4B.
 
 ---
 
@@ -214,17 +220,24 @@ Note: One click: the first premise and its shading. Go slowly: this is the first
 
 <!-- outcome: 2 model -->
 
+<!-- .slide: class="compact" -->
+
+```passage marks=off
+**Edith:** "Every ferry on the winter timetable leaves from Pier 2. The 7:10 is on the winter timetable. So the 7:10 leaves from Pier 2."
+```
+
 ```venn
 A: ferries on the winter timetable | ferry on the winter timetable
 B: ferries from Pier 2 | ferry from Pier 2
 x: the 7:10
-premises: All A are B @1 | x is an A @2
-so: x is a B @3
+premises: All A are B @2 | x is an A @3
+so: x is a B @4
 ```
 
-<p class="fragment" data-fragment-index="1"><strong>1. Draw a circle for each group,</strong> overlapping. <strong>2. Draw each premise.</strong> "All…": shade the part of the first group outside the second.</p>
-<p class="fragment" data-fragment-index="2">"…is a…": put the diamond inside that group, where it isn't shaded. Not sure which side of a line? Put it on the line.</p>
-<p class="fragment" data-fragment-index="3"><strong>3. Look.</strong> Is the conclusion already in the picture? Yes: <strong>valid</strong>. No: <strong>invalid</strong>.</p>
+<p class="fragment" data-fragment-index="2"><strong>1. Draw a circle for each group,</strong> overlapping. <strong>2. Draw each premise.</strong> "All…": shade the part of the first group outside the second.</p>
+<p class="fragment" data-fragment-index="3">"…is a…": put the diamond inside that group, where it isn't shaded. Not sure which side of a line? Put it on the line.</p>
+<p class="fragment" data-fragment-index="4"><strong>3. Look.</strong> Is the conclusion already in the picture? Yes: <strong>valid</strong>. No: <strong>invalid</strong>.</p>
+<p class="fragment" data-fragment-index="5"><strong>What this shows:</strong> if Edith's premises are true, the 7:10 must leave from Pier 2: her argument is valid.</p>
 
 Reading:
 Here is the whole procedure, run on Edith's ferry argument from earlier: every ferry on the winter timetable leaves from Pier 2; the 7:10 is on the winter timetable; so the 7:10 leaves from Pier 2. Copy the three steps down. You can run them on paper on any argument of this kind.
@@ -235,7 +248,9 @@ Here is the whole procedure, run on Edith's ferry argument from earlier: every f
 
 **Step 3: look.** The conclusion is "the 7:10 is a ferry from Pier 2". Is that already in the picture? Yes: the diamond is inside the Pier 2 circle. You drew only the premises, and the conclusion came with them (click 3). That is what **valid** means: if the premises are true, the conclusion cannot be false. It is the lecture's test, done with a pencil. Arguments with this form (*all* of a group are such-and-such; this one is in the group; so this one is such-and-such) are always valid, whatever the groups are. Call this pattern Edith's **form** (the form of an argument is its pattern, whatever groups it is about): the premises force the mark inside the second circle. The next argument looks very like it, and is not.
 
-Note: Three clicks: premise 1 with its shading, premise 2 with the diamond, the conclusion with its verdict. Each step of the procedure appears with the click that does it. Say the steps aloud and have students copy them; they will use them in the Try-it, in 4B and in the unit activity. The verdict tag ("shown in the picture: valid") is computed from the drawing by the slide software, never typed in.
+What this shows: if Edith's two premises are true, the 7:10 must leave from Pier 2; there is no way for them to be true and her conclusion false. Her argument is valid. Whether the 7:10 really leaves from Pier 2 now depends only on whether her premises are true.
+
+Note: Edith's argument is on the slide plain first. Four clicks: premise 1 with its shading, premise 2 with the diamond, the conclusion with its verdict, then the takeaway. Each step of the procedure appears with the click that does it. Say the steps aloud and have students copy them; they will use them in the Try-it, in 4B and in the unit activity. The verdict tag ("shown in the picture: valid") is computed from the drawing by the slide software, never typed in.
 
 ---
 
@@ -270,15 +285,20 @@ Note: Quotation checked against Project Gutenberg ebook 11, ch. 5 "Advice from a
 
 <!-- outcome: 2 model -->
 
+```passage marks=off
+**The Pigeon's argument to Alice, in plain words:** serpents eat eggs; you eat eggs; so you are a kind of serpent.
+```
+
 ```venn
 A: serpents | serpent
 B: creatures that eat eggs | creature that eats eggs
 x: Alice
-premises: All A are B @1 | x is a B @2
-so: x is an A @3
+premises: All A are B @2 | x is a B @3
+so: x is an A @4
 ```
 
-The premises don't say which side of the serpent line Alice is on, so the mark sits on the line. The conclusion is not shown: **invalid**.
+<p class="fragment" data-fragment-index="4">The premises don't say which side of the serpent line Alice is on, so the mark sits on the line. The conclusion is not shown: <strong>invalid</strong>.</p>
+<p class="fragment" data-fragment-index="5"><strong>What this shows:</strong> Alice can eat eggs without being a serpent, so the Pigeon's premises do not guarantee her conclusion, even if both are true.</p>
 
 Reading:
 Here is the Pigeon's argument as a Venn diagram, with Alice standing in for "little girls". Run the same three steps.
@@ -289,7 +309,9 @@ Here is the Pigeon's argument as a Venn diagram, with Alice standing in for "lit
 
 Look at the far side of that line, the egg-eaters that are not serpents. That open possibility is the kind of story the test looks for: a world in which all serpents eat eggs, Alice eats eggs, and Alice is not a serpent. Both premises true, the conclusion false. Edith's premises forced her mark inside the second circle; the Pigeon's leave Alice's mark on the line. That is the whole difference between the two forms. Carroll, who taught mathematics at Oxford and wrote books on logic, knew exactly what he was doing: in one of them he calls a closely related form a trick that "looks uncommonly LIKE" good reasoning [@carroll-1886, ch. 1]. You will meet it in newspapers and arguments every week ("all thieves wear gloves, and he wears gloves…").
 
-Note: Three clicks: the shading, the mark on the line, the conclusion with its verdict. The mark on the line is the new idea: ask "which side is Alice on?" and let students say "we don't know". Carroll's "looks uncommonly LIKE a Syllogism" is from *The Game of Logic*, ch. 1 sect. 3 "Fallacies", Project Gutenberg ebook 4763 (pool u04-carroll-englishmen-fallacy, checked: page); his word for such pairs is "Fallacious premisses", which we call invalid. The picture gives Alice for "little girls" so the diagram can use one mark. 4B names the open possibility a counterexample.
+What this shows: Alice can eat eggs without being a serpent, so the Pigeon's premises, even if both are true, do not guarantee her conclusion: her step is invalid. It does not show that her premises are false; serpents may well all eat eggs.
+
+Note: The Pigeon's argument is on the slide plain first. Four clicks, then the takeaway: the shading, the mark on the line, the conclusion with its verdict. The mark on the line is the new idea: ask "which side is Alice on?" and let students say "we don't know". Carroll's "looks uncommonly LIKE a Syllogism" is from *The Game of Logic*, ch. 1 sect. 3 "Fallacies", Project Gutenberg ebook 4763 (pool u04-carroll-englishmen-fallacy, checked: page); his word for such pairs is "Fallacious premisses", which we call invalid. The picture gives Alice for "little girls" so the diagram can use one mark. 4B names the open possibility a counterexample.
 
 ---
 
@@ -327,6 +349,8 @@ Note: Quotation checked against Project Gutenberg ebook 4763: premises ch. 2 sec
 
 <!-- .slide: class="compact" -->
 
+Q: *The Wizard of Oz.* **The Tin Woodman:** "Everyone who lives in the Emerald City wears green spectacles. The Guardian of the Gates wears green spectacles. So he lives in the Emerald City." Read the diagram. Is the conclusion shown? Is the step valid?
+
 ```venn
 A: people who live in the Emerald City | person who lives in the Emerald City
 B: people who wear green spectacles | person who wears green spectacles
@@ -335,8 +359,6 @@ premises: All A are B | x is a B
 so: x is an A
 verdict: off
 ```
-
-Q: *The Wizard of Oz.* **The Tin Woodman:** "Everyone who lives in the Emerald City wears green spectacles. The Guardian of the Gates wears green spectacles. So he lives in the Emerald City." Read the diagram. Is the conclusion shown? Is the step valid?
 
 Q: *Peter Pan.* **Wendy:** "Every child who flies to Neverland has been sprinkled with fairy dust. John is flying to Neverland. So John has been sprinkled with fairy dust." Draw the diagram on paper. Valid or invalid?
 
@@ -358,6 +380,10 @@ Note: Four minutes. Both written for the course. Facts recorded in `course/world
 <!-- outcome: 1 teach -->
 <!-- outcome: 2 teach -->
 
+```passage marks=off
+**Willem:** "A gale from the west is forecast for Friday, and on most westerly-gale mornings the ferry stays in port. So it will probably stay in port on Friday."
+```
+
 ```groups
 A: westerly-gale mornings | westerly-gale morning
 B: mornings the ferry stays in port | morning the ferry stays in port
@@ -368,6 +394,8 @@ say: Most A are B | x is an A @2 | so: x is probably a B @2
 ```
 
 A different kind of picture: one dot per past gale morning. It counts cases. It is not a test of validity.
+
+<p class="fragment" data-fragment-index="3"><strong>What this shows:</strong> 17 of the last 20 gale mornings kept the ferry in port, so Willem's "probably" rests on a count, not a guarantee.</p>
 
 Reading:
 Now arguments that aim at likelihood. Here is Willem's ferry argument again: most westerly-gale mornings keep the ferry in port; Friday is a gale morning; so Friday's ferry will probably stay in port. Before we draw it, notice that we need **a different kind of picture**.
@@ -380,7 +408,9 @@ Count the dots in the left circle, the gale mornings. There are 20: 17 in the ov
 
 Now Willem's argument (one click). Friday is a new morning, not one of the 20 dots, so it gets the diamond. The picture puts it where Willem expects it: among the 17. Look at the mark on the conclusion. It is not a ✓, because nobody knows yet what Friday will bring. It is a ≈, for "likely", with the count the likelihood rests on: 17 of 20. But Friday does not *have* to fall there. The next slide shows the other side.
 
-Note: One click (the diamond and its two statements). Say plainly that this is a different kind of picture from the Venn diagram: same circles, dots instead of shading, a count instead of a verdict. Students should not try to "draw the premises and look" here; "most" cannot be shaded. A conclusion with "probably" gets ≈ and a count (dots only; the diamond is the new case and is not counted). Dot counts are illustrative, not a ferry company's records.
+What this shows: 17 of the last 20 westerly-gale mornings kept the ferry in port, so Willem's "probably" rests on a count of past cases. That makes his conclusion likely, not guaranteed: Friday is a new morning, and it could be one of the few when the ferry sails.
+
+Note: Willem's argument is on the slide plain first. Two clicks: the diamond and its two statements, then the takeaway. Say plainly that this is a different kind of picture from the Venn diagram: same circles, dots instead of shading, a count instead of a verdict. Students should not try to "draw the premises and look" here; "most" cannot be shaded. A conclusion with "probably" gets ≈ and a count (dots only; the diamond is the new case and is not counted). Dot counts are illustrative, not a ferry company's records.
 
 ---
 
@@ -398,7 +428,7 @@ x in: A&B, then A @2
 say: Most A are B | x is an A | so: x is a B
 ```
 
-Friday can fall on either side. But only 3 gale mornings in 20 fell where the ferry sails: **strong**.
+<p class="fragment" data-fragment-index="3"><strong>What this shows:</strong> Friday could be a gale morning when the ferry sails, so Willem's argument is not valid; but only 3 gale mornings in 20 went that way, so it is strong.</p>
 
 Reading:
 Here is the same island, the same 20 gale mornings and the same count: 17 of them kept the ferry in port. This time the conclusion is written without "probably", so that the marks can say whether it is true of each Friday shown. Click once, and only one thing moves. Friday's diamond now sits in the left circle only: a gale blew and the ferry sailed anyway.
@@ -409,7 +439,9 @@ But look at how often a gale morning has fallen on that side: 3 times in 20. Fri
 
 Two things make a "most" argument stronger or weaker. One is how big "most" is: 17 of 20 makes a strong step; 11 of 20 makes a much weaker one, though it is still "most". The other is what else you know. If Friday's forecast said the gale would ease at dawn, Friday would no longer be a typical gale morning, and the 17 of 20 would tell you less about it. Strength comes in degrees; validity does not. The next slide shows a "most" argument that is weak.
 
-Note: One click: the diamond moves and the conclusion's ✓ becomes ✗; no dot moves. Do not present the click as "finding a picture that breaks the argument": a count picture is not a test of validity (the lecture's test is); the click only shows where Friday can fall, and the count shows how often mornings have fallen there. The point "no argument from 'most' is valid" is safe for these forms; do not go into arguments with "most" in both premises.
+What this shows: Friday could be one of the gale mornings when the ferry sails, so Willem's premises do not guarantee his conclusion: his argument is not valid. But only 3 gale mornings in 20 have gone that way, so a sailing on Friday would be a surprise: his argument is strong.
+
+Note: Two clicks, the second being the takeaway. First click: the diamond moves and the conclusion's ✓ becomes ✗; no dot moves. Do not present the click as "finding a picture that breaks the argument": a count picture is not a test of validity (the lecture's test is); the click only shows where Friday can fall, and the count shows how often mornings have fallen there. The point "no argument from 'most' is valid" is safe for these forms; do not go into arguments with "most" in both premises.
 
 ---
 
@@ -431,12 +463,16 @@ x in: B
 say: Most A are B | x is a B | so: x is probably an A
 ```
 
+<p class="fragment" data-fragment-index="2"><strong>What this shows:</strong> only 4 of the 20 very tall men in the picture play in the NBA, so Lorina's premises make it unlikely that Charles does: her "probably" does not make the step strong.</p>
+
 Reading:
 Lorina has just met Charles, who is very tall. Her argument also uses "most", and also says "probably". Read the passage, then the picture.
 
 The left circle is players in the NBA, the top men's professional basketball league; the right circle is men over six foot four. Most NBA players are in the right circle: 4 of the 5 dots in the left circle. Charles's diamond is in the right circle. So far it sounds like Willem's argument. But look at the form. Willem's second premise put Friday in the *first* group (gale mornings) and concluded it was probably in the second. Lorina's puts Charles in the *second* group (very tall men) and concludes that he is probably in the first. It is the Pigeon's move, with "most" in place of "all".
 
 And look at the right circle. It is full of dots that are not NBA players: in the real world, there are many thousands of very tall men and only a few hundred NBA players. Picking a tall man, you would almost never pick a player. The mark on the conclusion says so: of the 20 dots in the circle Charles is in, only 4 are players. The premises could be true and the conclusion false without surprising anyone. The step is **weak**. "Probably" was the right word for Willem and the wrong one for Lorina: the word does not make a step strong. The next slide answers the question this lecture opened with.
+
+What this shows: of the very tall men in the picture, only 4 in 20 play in the NBA, so Lorina's premises leave it unlikely that Charles is a player. Her step is weak, whatever her "probably" says. It does not show that Charles is not a player; it shows that her reasons do not make it likely.
 
 Note: The dot counts are illustrative; the right circle stands for thousands of men. Wikipedia-level facts: an NBA roster season has about 450 to 500 players, and the league's average height is about 6 ft 6 in; say "most", not a figure. Written for the course.
 
@@ -818,6 +854,8 @@ P + U -> C [inductive, strong]
 </div>
 </div>
 
+<p class="fragment" data-fragment-index="2"><strong>What this shows:</strong> "all" makes Dora's argument valid but rests it on a premise that is probably false; "most" gives a strong step on a premise that is probably true.</p>
+
 Reading:
 Dora runs a small building firm and has just hired an electrician. Her argument has a gap of the kind you learned to fill in lecture 2B: the premise is about a school, the conclusion is about a skill. The missing premise is a **general premise**, a claim about a whole group, and here there are two ways to write it.
 
@@ -826,6 +864,8 @@ Write it with "all" (on the left): everyone who trained at the Harbor Trade Scho
 Which is better? The "all" version looks better, since it is valid. But all the doubt has moved into the dashed box. Is it really true that *everyone* who trained there can wire a panel? One student who skipped that course makes it false, and then the valid argument is not sound. The "most" version claims less, and is far more likely to be true. Making an argument valid by writing "all" into the dashed box is always possible, and it never makes the conclusion any safer. It only moves the doubt from the step into a premise.
 
 So choosing between them is a choice about charity, from 2B: supply the premise the speaker would accept that makes the argument strongest *overall*. Usually, for an argument like Dora's, that is "most": a modest premise that is probably true, with a strong step. Dora would not claim that every graduate is perfect. Choose "all" only when the speaker really means all, and the premise can bear it. Lecture 4B returns to this as a way of repairing arguments. Now decide which standard some arguments aim at.
+
+What this shows: writing "all" into the dashed box makes Dora's argument valid, but rests it on a premise that is probably false; writing "most" gives a strong step on a premise that is probably true. Either way, her argument does not guarantee that the new electrician can wire a panel, and the charitable reading is the "most" one.
 
 Note: Written for the course. This is the outline's "dashed box: all or most?" thread from 2B and the bridge to 4B's repair block. If students ask which map is "right": both are honest reconstructions; the right-hand one is the charitable choice for most everyday arguments. Point out the badges: the left link is drawn solid with "∴ deductive", the right one dashed with "≈ inductive".
 
@@ -913,6 +953,8 @@ Note: Three minutes. Quotation checked against Project Gutenberg ebook 14975, *S
 <!-- outcome: 3 model -->
 <!-- outcome: 4 model -->
 
+**Wells's argument, in plain words:** only a third of the 728 people killed by mobs were even accused of rape, so lynching is not mostly a punishment for rape.
+
 ```argmap
 C*: Lynching is not mostly a punishment for rape
 P: Of the 728 victims the Tribune counted, only about a third were even charged with rape
@@ -923,6 +965,7 @@ C -x D   @2
 ```
 
 <p class="fragment" data-fragment-index="3">A count defeats "mostly". One clear case defeats "always".</p>
+<p class="fragment" data-fragment-index="4"><strong>What this shows:</strong> if the Tribune's count is accurate, the defenders' claim is very probably false: Wells's argument is not a guarantee, but it is strong.</p>
 
 Reading:
 Here is Wells's argument mapped. Her premise is the count, in her words: of the 728 victims, only about a third were even charged with rape. Her conclusion, stated plainly: lynching is not mostly a punishment for rape. The step is a **generalization**: from the cases the Tribune recorded to lynching in general. It leans on an unstated premise, in a dashed box: the Tribune's count is accurate, and its cases are like lynchings in general. That premise is about as safe as such a premise gets: the count came from a leading white-owned newspaper, not from Wells, so her critics could not wave it away as hers.
@@ -931,7 +974,9 @@ So the argument is **inductive**, and it is **strong**. Imagine her premises tru
 
 Notice the two kinds of evidence. Against the claim that lynching is *mostly* a punishment for rape, one case proves nothing; you have to count, as Wells did. But against the claim that *every* lynching punishes rape, one clear case is enough, and Wells gives one: "the case of the boy Will Lewis who was hanged at Tullahoma, Tenn., last year for being drunk and 'sassy' to white folks" [@wells-1892, ch. 3]. If that case is as she reports it, "every lynching punishes rape" cannot be true. That step is a guarantee. A count defeats "mostly"; one case defeats "always". Lecture 4B is about that second kind of evidence: breaking a claim, or an argument, with a single case.
 
-Note: Three clicks: the argument, the defenders' claim with the objection, the caption. The map's boxes are our plain-words restatements of her passage; the premise box keeps her figure and "about a third". The Will Lewis quotation is checked against Project Gutenberg ebook 14975, ch. 3, end of the paragraph beginning "But the sacrifice did not remove the trouble" (pool u04-wells-will-lewis, checked: page; inner double quotes changed to single). It mentions a hanging and nothing more; do not add detail. If asked why the step is not valid: the count is of reported cases over eight years, and the conclusion is about lynching as a practice. This is also the slide's answer to the question on "Wells's argument".
+What this shows: if the Tribune's count is accurate, the defenders' claim that lynching was mostly a punishment for rape is very probably false. Wells's argument is not a guarantee, but it is strong, and it was built so that her critics could not dismiss her evidence.
+
+Note: Her argument is on the slide in plain words first. Four clicks, the last being the takeaway: the argument, the defenders' claim with the objection, the caption. The map's boxes are our plain-words restatements of her passage; the premise box keeps her figure and "about a third". The Will Lewis quotation is checked against Project Gutenberg ebook 14975, ch. 3, end of the paragraph beginning "But the sacrifice did not remove the trouble" (pool u04-wells-will-lewis, checked: page; inner double quotes changed to single). It mentions a hanging and nothing more; do not add detail. If asked why the step is not valid: the count is of reported cases over eight years, and the conclusion is about lynching as a practice. This is also the slide's answer to the question on "Wells's argument".
 
 ---
 

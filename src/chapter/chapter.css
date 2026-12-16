@@ -205,6 +205,7 @@ cite.ref { font-style: normal; }
 .chapter .form-table thead th { border-bottom: 3px solid #3d434b; font-size: 0.85rem; }
 .chapter .form-table td { background: #fff; border: 1.5px solid #d5d3cc; border-radius: 0.4rem; }
 .chapter .form-table tr.form-so td { border-top: 3px solid #3d434b; }
+.chapter .form-table .form-logic { font-weight: 800; border: 1.5px solid #3d434b; border-radius: 0.35em; padding: 0 0.25em; background: #f1efe8; }
 .chapter .form-truth { display: block; font-size: 0.8em; font-weight: 700; }
 .chapter .form-false::before { content: '✗ '; }
 .chapter .form-true::before { content: '✓ '; }
