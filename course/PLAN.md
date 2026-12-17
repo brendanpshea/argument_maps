@@ -69,6 +69,11 @@ Rules:
 - **Names in made-up examples** come from that lecture's own sources and examples (1A: Austen,
   Plato, Conan Doyle; 1B: Dickens), never from a stock list of generic names, and each lecture
   uses an even mix of men's and women's names.
+- **No name or scene unless it does work.** A made-up argument is shown on its own. Add a
+  speaker or a setting only when the situation is needed to understand or judge the argument (an
+  exchange between two sides; an inductive argument that depends on what the speaker has seen; a
+  scene the student must picture), and then in one short clause. Refer back to an argument by its
+  subject ("the swim-team argument"), not by a speaker, and never name a form after a speaker.
 - **Current issues can use arguments we write ourselves**, representing how people really
   reason about the issue, so long as nobody is quoted or named as having said them. Label them
   as written for the course in the Note. Real quotations still have to be real and checked.

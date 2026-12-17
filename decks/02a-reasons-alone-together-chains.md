@@ -160,8 +160,6 @@ Note: Four clicks: the marks, then the map box by box. The slide passage is writ
 <!-- outcome: 1 teach -->
 <!-- outcome: 1 model -->
 
-Ned is looking at a used car:
-
 ```passage
 [c@1: This car is probably a good buy.] [p1@1: It has had only one owner], and [p2@1: the tires look almost new].
 ```
@@ -177,13 +175,13 @@ P2 -> C  @4
 <p class="fragment" data-fragment-index="4">Neither is enough alone, but each is <em>some</em> reason. <strong>Two arrows.</strong></p>
 
 Reading:
-Here is a trap. Neither of Ned's reasons is much to go on. One careful owner is a good sign, but that owner may have driven the car hard. New-looking tires are a good sign, but a seller may have put them on just to sell it. So it is tempting to say "neither premise works alone, so they must work together", and draw one shared arrow.
+Here is a trap. Neither reason is much to go on. One careful owner is a good sign, but that owner may have driven the car hard. New-looking tires are a good sign, but a seller may have put them on just to sell it. So it is tempting to say "neither premise works alone, so they must work together", and draw one shared arrow.
 
 That mixes up two questions. The cover test does not ask whether a premise is *enough* on its own. It asks whether it is *any* reason at all. Cover the tires: "it has had only one owner, so it is probably a good buy" makes some sense. Cover the owner: "the tires look almost new, so it is probably a good buy" makes some sense too. Each is a weak reason, but each is a reason, so each gets its own arrow.
 
 Compare the taqueria that closes on Sundays. There, with one premise covered, the other gave no reason at all. Here, with one covered, the other gives a little. Two weak separate reasons make a better case than one, and they still get an arrow each. If one turned out false, the other would still count for something.
 
-Note: Four clicks: the marks, the two boxes, then both arrows. Written for the course; Ned Hunter is a stable lad in "Silver Blaze". Students who say "neither is enough alone" are right; ask them whether either is any reason at all.
+Note: Four clicks: the marks, the two boxes, then both arrows. Written for the course. Students who say "neither is enough alone" are right; ask them whether either is any reason at all.
 
 ---
 
@@ -784,18 +782,18 @@ Note: Reference in class: go to the plasma worked example and point back at the 
 
 <!-- outcome: 4 model -->
 
-Plasma is the liquid part of blood, and medicines are made from it. Donors give it at a clinic after answering health questions. Helen, who volunteers for a blood service, writes:
+Plasma is the liquid part of blood, and medicines are made from it. Donors give it at a clinic after answering health questions. A volunteer for a blood service writes:
 
 ```passage
 [c: Donors should not be paid for plasma.] [p1: Payment most attracts people who badly need money], and [p2: some of them will hide a health risk on the questionnaire so as not to be turned away]. {So} [ic: paid donors are more likely to give dishonest answers]. And [p3: the safety of the supply depends on honest answers].
 ```
 
 Reading:
-Before giving plasma, a donor answers questions about recent illnesses and risks, and anyone whose answers suggest their plasma might carry an infection is turned away. In some countries plasma donors are paid; in others they give it for free. People disagree about which is better. Those on the other side argue that payment brings in far more plasma, and that every donation is tested anyway. You do not need to settle who is right to map Helen's argument.
+Before giving plasma, a donor answers questions about recent illnesses and risks, and anyone whose answers suggest their plasma might carry an infection is turned away. In some countries plasma donors are paid; in others they give it for free. People disagree about which is better. Those on the other side argue that payment brings in far more plasma, and that every donation is tested anyway. You do not need to settle who is right to map the argument.
 
-Find the main conclusion first. Helen puts it at the start: donors should not be paid for plasma. One claim is marked as an intermediate conclusion: "paid donors are more likely to give dishonest answers". The word "so" in front of it tells you it is drawn from what comes before, and it is also one of Helen's reasons. The last sentence gives a further premise. Try the order of work on the passage before you look at the next slide.
+Find the main conclusion first. It comes at the start: donors should not be paid for plasma. One claim is marked as an intermediate conclusion: "paid donors are more likely to give dishonest answers". The word "so" in front of it tells you it is drawn from what comes before, and it is also one of the reasons. The last sentence gives a further premise. Try the order of work on the passage before you look at the next slide.
 
-Note: Written for the course; nobody is quoted. Helen is from Holmes's "The Speckled Band" (Helen Stoner). Every box on the next slide's map is a claim stated in the passage.
+Note: Written for the course; nobody is quoted. Every box on the next slide's map is a claim stated in the passage.
 
 ---
 
@@ -888,7 +886,7 @@ Note: Four clicks. All three shapes are here: separate arrows at the top, a chai
 
 <!-- outcome: 4 practice -->
 
-Gregory manages a small design firm. He writes to its owners:
+The manager of a small design firm writes to its owners:
 
 ```passage marks=off
 We should move to a four-day week. Most of our mistakes happen on Thursdays and Fridays, when people are tired. A three-day weekend would give everyone time to rest. So a four-day week would cut our mistakes. Besides, two of our best designers left last year for firms that already work four days a week.
@@ -896,14 +894,14 @@ We should move to a four-day week. Most of our mistakes happen on Thursdays and 
 
 Q: Map this argument. Which premises share an arrow, and which reason stands alone?
 
-Q: Suppose the two designers had really left for higher pay. What would be left of Gregory's case?
+Q: Suppose the two designers had really left for higher pay. What would be left of the manager's case?
 
 Reading:
 Use the order of work: main conclusion, the claims offered directly for it, the cover test, then down a level. Draw your map before turning to the next slide.
 
 Some companies have tried letting staff work four days a week for the same pay. This message gives one side. Others argue that some work cannot be squeezed into four days, and that customers expect someone to answer on Fridays. You do not need to settle who is right to map the argument, and mapping it is the first step to judging it.
 
-Note: Four minutes. Written for the course; nobody is quoted. Gregory is the police inspector's name in "Silver Blaze". Same form as the sugar-tax worked example: a separate reason beside a chain whose first step is a shared arrow.
+Note: Four minutes. Written for the course; nobody is quoted. Same form as the sugar-tax worked example: a separate reason beside a chain whose first step is a shared arrow.
 
 ---
 
@@ -929,7 +927,7 @@ Start at the top. The main conclusion is that the firm should move to a four-day
 
 Down a level: why would a four-day week cut mistakes? Because most mistakes happen late in the week when people are tired, and a three-day weekend gives time to rest. Neither alone is enough. Tiredness late in the week says nothing about a four-day week without the rest it gives, and rest says nothing about mistakes unless tiredness causes them. So they share an arrow, and "a four-day week would cut our mistakes" is an intermediate conclusion.
 
-Now the second question. If the designers really left for higher pay, P3 would give no reason for a four-day week, and its arrow would go. The chain on the other side would be untouched, so Gregory would still have a case, just a weaker one.
+Now the second question. If the designers really left for higher pay, P3 would give no reason for a four-day week, and its arrow would go. The chain on the other side would be untouched, so the manager would still have a case, just a weaker one.
 
 Note: If a student put P3 on the shared arrow with the others, ask them to cover P1 and P2 and read P3's arrow aloud: "two designers left for four-day firms, so we should move to a four-day week." It makes sense on its own.
 

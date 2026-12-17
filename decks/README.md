@@ -264,7 +264,7 @@ diagrams and are not exported as PNG.
 ### Form grids (making the form visible)
 
 A `form` block shows an argument's **form** being pulled out of its words. Show the argument itself in plain English **above**
-the grid, once, with the speaker named (a quoted line or a `passage`): it is there from the start, and the grid does not repeat
+the grid, once, on its own with no speaker or scene unless the situation matters (a quoted line or a `passage`): it is there from the start, and the grid does not repeat
 it. The grid has one row per statement (the premises, then the conclusion) and three columns; nothing of it shows at the start,
 and each click reveals one column:
 

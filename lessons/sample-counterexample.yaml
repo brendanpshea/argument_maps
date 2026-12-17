@@ -10,9 +10,8 @@ steps:
   - task: counterexample
     title: Pull out the form, then find a counterexample
     instructions: >-
-      Dana's argument is about companies, but what matters is its pattern. First pick the pattern. Then choose a
+      This argument is about companies, but what matters is its pattern. First pick the pattern. Then choose a
       term for each letter so that both premises are plainly true and the conclusion is plainly false.
-    speaker: Dana
     premises:
       - All companies that made it big started small.
       - Zed's company started small.
@@ -36,7 +35,7 @@ steps:
     title: Check the same argument with a diagram
     show_form: true
     instructions: >-
-      Here is Dana's argument again, with the same groups. Draw the premises, then look: is the conclusion already
+      Here is the same argument again, with the same groups. Draw the premises, then look: is the conclusion already
       in your picture?
     groups:
       A: companies that made it big | company that made it big
@@ -52,7 +51,6 @@ steps:
     title: Another invalid pattern (terms drawn from the bank)
     instructions: >-
       Choose a term for each letter to make both premises plainly true and the conclusion plainly false.
-    speaker: Sam
     premises:
       - All the teachers at my school are adults.
       - Ms. Park is not a teacher at my school.
