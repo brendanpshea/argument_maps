@@ -89,7 +89,7 @@ Note: Board: "COUNTEREXAMPLE: EVERY PREMISE TRUE, CONCLUSION FALSE. IT SHOWS INV
 
 > "Every member of the swim team has a locker key. Helen is on the swim team. So she has a locker key."
 
-**1** Read it plainly. **2** Find the content, named one way. **3** Keep the logical words (bold); a letter for each piece of content.
+**Logical words** (all, no, not, is, so) carry the structure; **content** says what it is about. To find the **form**: **1** read it plainly; **2** find the content, named one way; **3** keep the logical words; put a letter for each piece of content.
 
 ```form
 A: members of the swim team | member of the swim team
@@ -111,7 +111,7 @@ blanks: on
 <p class="fragment" data-fragment-index="6"><strong>What this shows:</strong> the swim-team and lunch-special arguments sound nothing alike, but they have the same form.</p>
 
 Reading:
-To find counterexamples you first need to see an argument's **form**. An argument's sentences are made of two kinds of words. **Logical words** carry the structure: words such as *all*, *every*, *no*, *not*, *is*, *are* and *so* (and, in the next unit, *if*, *or* and *and*). **Content** words say what the argument is about. The form is what you get when you keep the logical words and put a letter in place of each piece of content. In everyday speech the form is often hidden, and finding it takes three steps, which you will use all through this lecture. Take this one: "Every member of the swim team has a locker key. Helen is on the swim team. So she has a locker key."
+The last slide defined a counterexample. To find one, you first need to see an argument's **form**, and this slide teaches how, in three steps that are printed on the slide. An argument's sentences are made of two kinds of words. **Logical words** carry the structure: words such as *all*, *every*, *no*, *not*, *is*, *are* and *so* (and, in the next unit, *if*, *or* and *and*). **Content** words say what the argument is about. The form is what you get when you keep the logical words and put a letter in place of each piece of content. In everyday speech the form is often hidden, and finding it takes three steps, which you will use all through this lecture. Take this one: "Every member of the swim team has a locker key. Helen is on the swim team. So she has a locker key."
 
 **Step 1: read the argument plainly.** Say what it claims, in order: a premise about the whole swim team, a premise about Helen, and a conclusion about Helen.
 
@@ -146,7 +146,7 @@ Note: The argument is shown plain first; the grid's clicks: the "Logical words m
 <p class="fragment" data-fragment-index="3"><strong>What this shows:</strong> these arguments are valid because of their <strong>form</strong>, not their subject.</p>
 
 Reading:
-Here are three arguments about three different things. The one from the last slide: every member of the swim team has a locker key; Helen is on the swim team; so she has a locker key. One about animals: all whales are mammals; this blue whale is a whale; so it is a mammal. One about shapes: every square is a rectangle; this tile is a square; so it is a rectangle. Run 4A's test on each (imagine the premises true: could the conclusion still be false?) and the answer is no each time. All three are valid.
+The last slide showed that two arguments can sound nothing alike and still share a form. This slide says why that matters: whether a step is valid depends on its form, not on its subject. Here are three arguments about three different things. The one from the last slide: every member of the swim team has a locker key; Helen is on the swim team; so she has a locker key. One about animals: all whales are mammals; this blue whale is a whale; so it is a mammal. One about shapes: every square is a rectangle; this tile is a square; so it is a rectangle. Run 4A's test on each (imagine the premises true: could the conclusion still be false?) and the answer is no each time. All three are valid.
 
 Now do to each what you did on the last slide: take out the content and keep the logical words (click 1). Swim-team members, whales and squares each become A. People with a locker key, mammals and rectangles each become B. Helen, this blue whale and this tile each become x. All three arguments leave exactly the same form: all A are B; x is an A; so x is a B.
 
@@ -169,7 +169,7 @@ Note: Three clicks: the shared form, the "every time" claim, the takeaway. This 
 
 > "Every company that made it big had a charismatic founder. Our founder is charismatic. So we're going to make it big."
 
-Steps 1–3 find the form; **4** fill in new content that makes the premises plainly true; **5** is the conclusion plainly false?
+**1** Read it plainly. **2** Find the content. **3** Keep the logical words; a letter for each piece. **4** Fill in new content that makes the premises plainly true. **5** Is the conclusion plainly false?
 
 ```form
 A: companies that made it big | company that made it big
@@ -184,6 +184,8 @@ truth: true | true | false
 <p class="fragment" data-fragment-index="5"><strong>What this shows:</strong> the pitch's premises could both be true and its conclusion false, so they do not guarantee it. It does not show the start-up will fail.</p>
 
 Reading:
+This slide puts the last three slides together into one method. Finding the form gave you steps 1 to 3; "validity belongs to the form" told you why a form can be tested on its own. Steps 4 and 5 are new: they test the form by filling it with new content. The five steps are printed on the slide, and you will use them, in the same words, for the rest of the lecture.
+
 Here is a start-up's pitch to investors: "Every company that made it big had a charismatic founder. Our founder is charismatic. So we're going to make it big." (A **charismatic** person has a personality that draws people to them.) Investors hear pitches like this every day. Here is the whole **method of counterexample**, five steps, on the pitch.
 
 **Steps 1–3: find the form.** Read it plainly (step 1). The content (step 2) is two groups, companies that made it big (A) and companies with a charismatic founder (B), and one individual, the start-up (x); "our founder is charismatic" says that the start-up is one with a charismatic founder, the same group as in the first premise. Keep the logical words, every, is and so, and put in the letters (step 3): all A are B; x is a B; so x is an A.
@@ -206,7 +208,7 @@ Note: The pitch is on the slide plain before anything else. The grid's clicks re
 
 <img class="sticker" src="deck-images/u04/tea-table.png" alt="A long table laid for tea under a tree, with teacups, teapots and a top hat on one chair">
 
-The March Hare tells Alice she should say what she means.
+The March Hare tells Alice she should say what she means. Same five steps; new: the "all" is hidden.
 
 > 'I do,' Alice hastily replied; 'at least—at least I mean what I say—that's the same thing, you know.' 'Not the same thing a bit!' said the Hatter. 'You might just as well say that "I see what I eat" is the same thing as "I eat what I see"!'
 
@@ -224,7 +226,7 @@ truth: true | false
 <p class="fragment" data-fragment-index="5"><strong>What this shows:</strong> "I mean what I say" can be true while "I say what I mean" is false, so Alice's step is invalid. It does not show that she fails to say what she means.</p>
 
 Reading:
-At the Mad Hatter's tea party in *Alice in Wonderland*, the March Hare tells Alice that she should say what she means. Alice answers that she does: at least, she means what she says, and "that's the same thing". The Hatter pounces.
+This slide runs the same five steps on a real argument, from a book. What is new is that the logical word "all" is not said out loud, so finding the form means bringing it out. At the Mad Hatter's tea party in *Alice in Wonderland*, the March Hare tells Alice that she should say what she means. Alice answers that she does: at least, she means what she says, and "that's the same thing". The Hatter pounces.
 
 Find the form of Alice's step. The content is two groups: things I say and things I mean. Here the logical words are hidden. "I mean what I say" says that everything I say is something I mean; "I say what I mean" says that everything I mean is something I say. The hidden logical word is "everything", which does the job of "all". With letters (A for things I say, B for things I mean): all A are B; so all B are A. Alice has turned the premise around. The Hatter answers with the method of counterexample: keep the logical words, fill in new content (A for things I eat, B for things I see). "I see what I eat" (everything I eat is something I see) is true of anyone with their eyes open. "I eat what I see" (everything I see is something I eat) is false of everyone, unless they eat chairs and clouds. Same form, true premise, false conclusion: a counterexample to the form. So turning an "all" around is no guarantee.
 
@@ -244,6 +246,8 @@ Note: Quotation checked against Project Gutenberg ebook 11, ch. 7 "A Mad Tea-Par
 
 > "Everything with peanuts in it is banned from the bake sale. This tray of oat bars has no peanuts in it. So it's allowed."
 
+Same five steps. New: a hidden *not*. "Allowed" is "not banned", so name the content one way.
+
 ```form
 A: things with peanuts | thing with peanuts
 B: things banned from the sale | thing banned from the sale
@@ -257,7 +261,7 @@ truth: true | true | false
 <p class="fragment" data-fragment-index="5"><strong>What this shows:</strong> the premises could both be true and the oat bars still be banned (for walnuts, say), so the step is invalid. It does not show that the oat bars are banned.</p>
 
 Reading:
-At this school bake sale, children with peanut allergies make peanuts off-limits: "Everything with peanuts in it is banned from the bake sale. This tray of oat bars has no peanuts in it. So it's allowed."
+Same five steps again, on an everyday argument. What is new is step 2: the argument names one piece of content two ways ("banned" and "allowed"), and a *not* is hidden inside one of them. At this school bake sale, children with peanut allergies make peanuts off-limits: "Everything with peanuts in it is banned from the bake sale. This tray of oat bars has no peanuts in it. So it's allowed."
 
 **Steps 1–3: find the form.** The content is two groups, things with peanuts (A) and things banned from the sale (B), and one individual, the tray of oat bars (x). Step 2 does the work: each piece of content must be named the same way each time. "Has no peanuts in it" is "is not a thing with peanuts": the "no" is a logical word, *not*, and the content is the peanut group again. "Is allowed" is "is not banned": being allowed is just not being banned, so the content is the banned group again, with a *not* in front. Keep the logical words (every, is, not, so) and put in the letters: all A are B; x is not an A; so x is not a B.
 
@@ -281,6 +285,8 @@ Note: The argument is on the slide plain first; the grid's clicks reveal its col
 
 > "Every cook at this diner tastes the food while cooking. Every good chef tastes the food while cooking. So every cook at this diner is a good chef."
 
+Same five steps. New: three groups, so three letters, and no individual.
+
 ```form
 A: cooks at this diner | cook at this diner
 B: people who taste the food while cooking | person who tastes the food while cooking
@@ -294,7 +300,7 @@ truth: true | true | false
 <p class="fragment" data-fragment-index="5"><strong>What this shows:</strong> the premises could both be true and the diner's cooks still be mediocre, so the step is invalid. It does not show that the cooks are bad.</p>
 
 Reading:
-Here is an argument about a diner: "Every cook at this diner tastes the food while cooking. Every good chef tastes the food while cooking. So every cook at this diner is a good chef." It links three groups, so its form needs three letters.
+The last worked example for the method. The steps are the same; what is new is that the argument links three groups and mentions no individual, so its form needs three letters (A, B, C) and no x. Here it is: "Every cook at this diner tastes the food while cooking. Every good chef tastes the food while cooking. So every cook at this diner is a good chef."
 
 **Steps 1–3: find the form.** The content is three groups: cooks at this diner (A), people who taste the food while cooking (B; "tasters", for short) and good chefs (C); there is no individual. Keep the logical words, every, is and so, and put in the letters: all A are B; all C are B; so all A are C. Both premises put a group inside B, and the conclusion says one of those groups is inside the other.
 
@@ -335,7 +341,7 @@ Not only "all": "If it rained last night, the street is wet. The street is wet. 
 <p class="fragment" data-fragment-index="2"><strong>What this shows:</strong> the premises could both be true and the conclusion false (a street sweeper came by), so the step is invalid. The method works on "if" too.</p>
 
 Reading:
-The method of counterexample is powerful, but it has limits, and you should state them as clearly as its strength.
+You have now run the method on four arguments, and it found a counterexample every time. This slide steps back and says, as rules, what a result of the method shows and what it does not, and then shows that the method is not tied to "all". The method of counterexample is powerful, but it has limits, and you should state them as clearly as its strength.
 
 **It can show that a step is invalid.** If the same form, with other terms, carries plainly true premises to a plainly false conclusion, the form does not guarantee its conclusion, and neither does any argument with that form.
 
@@ -368,7 +374,7 @@ Q: *Peter Pan.* **Peter:** "No fairy is bigger than my hand. Tink is a fairy. So
 Q: *Looking-Glass.* **The Gnat:** "That's a Bread-and-butter-fly, and every Bread-and-butter-fly lives on weak tea with cream in it. So that one lives on weak tea with cream."
 
 Reading:
-In *Alice in Wonderland*, the Duchess's cook puts so much pepper in the soup that everyone in the kitchen sneezes. In *The Wizard of Oz*, the Lion warns his friends about the Kalidahs, monstrous beasts with bodies like bears, heads like tigers and long, sharp claws. In *Peter Pan*, Tinker Bell ("Tink") is a fairy no longer than your hand. In *Through the Looking-Glass*, a Gnat tells Alice about the insects of the Looking-Glass country, among them the Bread-and-butter-fly, whose wings are thin slices of bread-and-butter and which lives on weak tea with cream in it. Do all four before reading on. No counterexamples yet: only the form.
+This practice is steps 1 to 3 alone: finding the form, as on the swim-team slide. In *Alice in Wonderland*, the Duchess's cook puts so much pepper in the soup that everyone in the kitchen sneezes. In *The Wizard of Oz*, the Lion warns his friends about the Kalidahs, monstrous beasts with bodies like bears, heads like tigers and long, sharp claws. In *Peter Pan*, Tinker Bell ("Tink") is a fairy no longer than your hand. In *Through the Looking-Glass*, a Gnat tells Alice about the insects of the Looking-Glass country, among them the Bread-and-butter-fly, whose wings are thin slices of bread-and-butter and which lives on weak tea with cream in it. Do all four before reading on. No counterexamples yet: only the form.
 
 (1) The content: things the cook makes (A), things full of pepper (B), and the soup (x). With the content named one way: all things the cook makes are things full of pepper; this soup is a thing the cook made; so this soup is a thing full of pepper. **Form:** all A are B; x is an A; so x is a B (the swim-team form).
 
@@ -399,7 +405,7 @@ Q: *Looking-Glass.* **Humpty Dumpty:** "Every birthday present comes with a card
 Q: *Peter Pan.* **Wendy:** "Every grown-up has forgotten how to fly. Mother is a grown-up. So Mother has forgotten how to fly."
 
 Reading:
-In L. Frank Baum's *The Wonderful Wizard of Oz*, Dorothy and her friends cross a field of red poppies whose scent sends people to sleep; the Scarecrow, stuffed with straw, does not breathe and stays awake. In *Through the Looking-Glass*, Humpty Dumpty boasts of his cravat (a kind of necktie), a present from the White King and Queen that was not for his birthday. In *Peter Pan*, children can fly to Neverland, and Wendy is the oldest of the Darling children. Decide on all three before reading on.
+This practice adds steps 4 and 5: all five steps, as on the start-up, bake-sale and diner slides. In L. Frank Baum's *The Wonderful Wizard of Oz*, Dorothy and her friends cross a field of red poppies whose scent sends people to sleep; the Scarecrow, stuffed with straw, does not breathe and stays awake. In *Through the Looking-Glass*, Humpty Dumpty boasts of his cravat (a kind of necktie), a present from the White King and Queen that was not for his birthday. In *Peter Pan*, children can fly to Neverland, and Wendy is the oldest of the Darling children. Decide on all three before reading on.
 
 (1) **Invalid.** With the content named one way: all those who breathe the scent of the poppies are those who fall asleep; the Lion is one who fell asleep; so the Lion is one who breathed the scent. The form: all A are B; x is a B; so x is an A, the same form as the start-up pitch. New content: all whales are mammals; Bessie the cow is a mammal; so Bessie is a whale. Notice that the Scarecrow's conclusion may well be true (the Lion was in the poppy field). The counterexample shows only that his premises do not guarantee it: the Lion could have fallen asleep because he was tired.
 
@@ -416,9 +422,15 @@ Note: Five minutes. All three written for the course; facts recorded in `course/
 <!-- outcome: 2 teach -->
 <!-- outcome: 2 model -->
 
+<!-- .slide: class="compact" -->
+
 ```passage marks=off
 The bake-sale argument again: "Everything with peanuts is banned. The oat bars have no peanuts. So they're allowed."
 ```
+
+- **Draw** a circle per group. "All A are B": shade the part of A outside B.
+- **Place** x's mark; if the premises leave two places open, put it **on the line**.
+- **Look.** Conclusion shown: **valid**. Not shown: **invalid**, and the open side of the line is a counterexample.
 
 <p class="fragment" data-fragment-index="1"><strong>The form:</strong> all A are B; x is not an A; so x is not a B.</p>
 
@@ -430,10 +442,10 @@ premises: All A are B @3 | x is not an A @4
 so: x is not a B @5
 ```
 
-<p class="fragment" data-fragment-index="6"><strong>What this shows:</strong> the far side of the line is a tray with no peanuts that is banned anyway, so the premises leave room for the conclusion to be false. It does not show that the tray is banned.</p>
+<p class="fragment" data-fragment-index="6"><strong>What this shows:</strong> the open side of the line, a tray with no peanuts that is banned anyway, is a counterexample: invalid. It does not show the tray is banned.</p>
 
 Reading:
-The method of counterexample needs you to think of the right terms, and if you cannot think of any, nothing is shown. For arguments about groups there is a check that does not depend on luck: the **Venn diagram** from 4A. It looks at every possibility at once, so it can show that a step is valid; and when a step is invalid, it shows you where the counterexample is.
+The method of counterexample can show that a step is invalid, but never that it is valid: if you cannot think of the right new content, nothing is shown. This slide starts a new tool that fixes that, for arguments about groups, and it uses an argument you have already met, the bake-sale argument, so you can compare the two tools. The three rules for drawing and reading the diagram are on the slide: draw, place, look. For arguments about groups there is a check that does not depend on luck: the **Venn diagram** from 4A. It looks at every possibility at once, so it can show that a step is valid; and when a step is invalid, it shows you where the counterexample is.
 
 Use it after finding the form. The bake-sale argument has the form all A are B; x is not an A; so x is not a B, with A for things with peanuts, B for things banned from the sale, and x for the tray of oat bars. Now draw the form's diagram, the 4A way.
 
@@ -451,9 +463,13 @@ Note: Six clicks: the form, the two circles, the shading, the mark on the line, 
 
 <!-- outcome: 2 model -->
 
+<!-- .slide: class="compact" -->
+
 ```passage marks=off
 The start-up pitch again: "Every company that made it big had a charismatic founder. Our founder is charismatic. So we're going to make it big."
 ```
+
+Same three moves: draw, place, look. New: the second premise puts the mark inside a circle, not outside one.
 
 <p class="fragment" data-fragment-index="1"><strong>The form:</strong> all A are B; x is a B; so x is an A.</p>
 
@@ -468,7 +484,7 @@ so: x is an A @5
 <p class="fragment" data-fragment-index="6"><strong>What this shows:</strong> a company with a charismatic founder can fail to make it big, so the pitch gives investors no guarantee. It does not show that the start-up will fail.</p>
 
 Reading:
-Here is the start-up pitch from earlier: every company that made it big had a charismatic founder; our founder is charismatic; so we're going to make it big. Its form, found on the method slide, is all A are B; x is a B; so x is an A. Draw it.
+This slide practices the three moves from the last slide (draw, place, look) on a second argument you have met, the start-up pitch. The moves are the same; what changes is where the second premise puts x: inside B this time, not outside A. The method of counterexample showed the pitch invalid with whales and a cow; now the diagram reaches the same verdict and points to the counterexample. Here is the start-up pitch from earlier: every company that made it big had a charismatic founder; our founder is charismatic; so we're going to make it big. Its form, found on the method slide, is all A are B; x is a B; so x is an A. Draw it.
 
 "All companies that made it big are companies with a charismatic founder" shades the part of the made-it-big circle outside the charismatic circle (click 3). "The start-up has a charismatic founder" puts its mark inside the charismatic circle (click 4). But where inside it? Two parts are open: the overlap (made it big) and the charismatic circle alone (did not). Nothing says which, so the mark sits on the line between them.
 
@@ -491,6 +507,8 @@ Note: Six clicks: the form, the circles, the shading, the mark on the line, the 
 "No clearance item can be returned. This lamp was a clearance item. So it can't be returned."
 ```
 
+Same three moves. New: a "no" premise, and a diagram that shows the step valid.
+
 <p class="fragment" data-fragment-index="1"><strong>The form:</strong> no A are B; x is an A; so x is not a B.</p>
 
 ```venn
@@ -507,7 +525,7 @@ so: x is not a B @5
 <p class="fragment" data-fragment-index="6"><strong>What this shows:</strong> if both premises are true, the lamp cannot be returned, so anyone who disagrees has to question a premise, not the step.</p>
 
 Reading:
-The lamp argument is on the slide. First find the form. The groups are clearance items (A) and returnable items (B); the lamp is x. Keeping the logical words: no clearance items are returnable items; the lamp is a clearance item; so the lamp is not a returnable item. With letters: no A are B; x is an A; so x is not a B. The first premise is a new kind: a **"no" premise**, which says that nothing is in *both* groups.
+The last two slides drew "all" premises and found invalid steps. This slide adds two things: a new kind of premise, "no", with its own drawing rule, and the case the method of counterexample could never handle, a diagram that shows a step **valid**. The moves are the same: draw, place, look. The lamp argument is on the slide. First find the form. The groups are clearance items (A) and returnable items (B); the lamp is x. Keeping the logical words: no clearance items are returnable items; the lamp is a clearance item; so the lamp is not a returnable item. With letters: no A are B; x is an A; so x is not a B. The first premise is a new kind: a **"no" premise**, which says that nothing is in *both* groups.
 
 **Draw a circle for each group,** clearance items and returnable items. **Draw each premise.** Where would a returnable clearance item go? In the overlap. "No clearance items are returnable" says there are none, so the **overlap is shaded**: empty (click 3). This is the one new drawing rule. 4A's "all" premise shaded the part of the first circle *outside* the second; "no" shades the part they *share*. The second premise puts the lamp's mark inside the clearance circle, in a part that is not shaded. There is only one such part, the clearance circle alone, so the mark goes there, not on a line (click 4).
 
@@ -529,6 +547,8 @@ Note: Six clicks: the form, the circles, the "no" premise and its shading, the m
 "Every apprentice on this site is a union member. Every union member is covered by the accident insurance. So every apprentice is covered."
 ```
 
+Same three moves. New: three groups, so three circles.
+
 <p class="fragment" data-fragment-index="1"><strong>The form:</strong> all A are B; all B are C; so all A are C.</p>
 
 ```venn
@@ -545,7 +565,7 @@ so: All A are C @5
 <p class="fragment" data-fragment-index="6"><strong>What this shows:</strong> if both premises are true, every apprentice is covered. Any doubt has to be about a premise: is every apprentice really in the union?</p>
 
 Reading:
-Some arguments link three groups in a chain: "Every apprentice on this site is a union member. Every union member is covered by the accident insurance. So every apprentice is covered." The groups are apprentices (A), union members (B) and insured workers (C). Keeping the logical words (every, is, so), the form is: all A are B; all B are C; so all A are C.
+The diner argument needed three letters; this slide shows how the diagram handles three groups. The moves are the same (draw, place, look); what is new is a third circle, so each "all" premise now shades two parts instead of one. Some arguments link three groups in a chain: "Every apprentice on this site is a union member. Every union member is covered by the accident insurance. So every apprentice is covered." The groups are apprentices (A), union members (B) and insured workers (C). Keeping the logical words (every, is, so), the form is: all A are B; all B are C; so all A are C.
 
 With three groups, one thing could be in all three groups, in any two, in any one, or in none: eight possibilities. The diagram has a place for each (seven regions inside the circles, plus the space outside), so it still checks every possibility at once.
 
@@ -565,7 +585,7 @@ Note: Six clicks: the form, the three circles, each premise, the conclusion, the
 
 <!-- .slide: class="compact" -->
 
-"Everything with peanuts is banned. The oat bars have none. So they're allowed."
+The bake-sale argument once more, as a table of cases: "Everything with peanuts is banned. The oat bars have none. So they're allowed."
 
 <div class="world-venn">
 
@@ -592,7 +612,7 @@ numbers: on
 <p class="fragment" data-fragment-index="5"><strong>What this shows:</strong> case 3 (no peanuts, banned anyway) is left open, so the step is invalid.</p>
 
 Reading:
-There is another way to write the same check, and you will meet it again in the next unit, so here it is once. Instead of drawing regions, **list every case** in a table, called a **world table** because each case is one way the world could be. For one thing and two groups there are only four: 1. peanuts, banned; 2. peanuts, not banned; 3. no peanuts, banned; 4. no peanuts, not banned. Each case is one region of the Venn diagram, and the numbers printed in the diagram show which. For example, peanut-butter cookies are case 1, peanut brittle let in by mistake would be case 2, walnut brownies are case 3, and plain oat bars are case 4.
+This slide does not add a new verdict: it writes the Venn check you just learned in a second way, on the bake-sale argument, whose diagram you have already seen, so you can match each part of the table to the picture. You will meet this way of writing it again in the next unit, so here it is once. Instead of drawing regions, **list every case** in a table, called a **world table** because each case is one way the world could be. For one thing and two groups there are only four: 1. peanuts, banned; 2. peanuts, not banned; 3. no peanuts, banned; 4. no peanuts, not banned. Each case is one region of the Venn diagram, and the numbers printed in the diagram show which. For example, peanut-butter cookies are case 1, peanut brittle let in by mistake would be case 2, walnut brownies are case 3, and plain oat bars are case 4.
 
 **Each premise crosses out the cases it forbids.** "Everything with peanuts is banned" forbids case 2, peanuts and not banned (click 2). In the table, case 2 is struck through: that premise rules it out, and the other three cases fit it. In the diagram, region 2 is shaded. **Crossing out a case and shading its region are the same act**: both say "nothing is here". "The tray has no peanuts" forbids the cases in which the tray has peanuts, 1 and 2 (click 3). In the diagram that premise shades nothing, because it is only about the tray, but it moves the tray's mark out of the peanut circle, onto the line between regions 3 and 4: the two cases still possible.
 
@@ -630,7 +650,7 @@ Q: *Looking-Glass.* **Alice:** "Everyone who walks into this wood forgets their 
 Q: *Oz.* **Dorothy:** "No one stuffed with straw ever gets hungry. The Scarecrow is stuffed with straw. So he never gets hungry." Draw it on paper.
 
 Reading:
-In J. M. Barrie's *Peter Pan*, John is one of the three Darling children whom Peter teaches to fly; Captain Hook's pirates cannot fly, and a crocodile hunts Hook around the island. In Lewis Carroll's *Through the Looking-Glass*, Alice walks into a wood where things have no names, and inside it she cannot remember her own; a Gnat, an insect about the size of a chicken, talks with her before she goes in. In *The Wizard of Oz*, the Scarecrow, whose mouth is only painted on, tells Dorothy that he is never hungry. Decide on all three before reading on.
+This practice uses the three Venn moves (draw, place, look) on arguments with "all" and "no" premises. In J. M. Barrie's *Peter Pan*, John is one of the three Darling children whom Peter teaches to fly; Captain Hook's pirates cannot fly, and a crocodile hunts Hook around the island. In Lewis Carroll's *Through the Looking-Glass*, Alice walks into a wood where things have no names, and inside it she cannot remember her own; a Gnat, an insect about the size of a chicken, talks with her before she goes in. In *The Wizard of Oz*, the Scarecrow, whose mouth is only painted on, tells Dorothy that he is never hungry. Decide on all three before reading on.
 
 (1) **Invalid.** The form: no A are B; x is not an A; so x is a B. In the diagram the overlap is shaded (no pirate flies), and the crocodile's mark is outside the pirate circle, on the line between the flying circle alone and the space outside both. The conclusion needs the mark wholly inside the flying circle. It is on the line, so the conclusion is not shown. The open side of the line, outside both circles, is a counterexample: a creature that is neither a pirate nor a flier. It is the real crocodile, which swims.
 
@@ -647,6 +667,8 @@ Note: Six minutes. All three written for the course; facts recorded in `course/w
 <!-- outcome: 3 teach -->
 <!-- outcome: 3 model -->
 
+No form to write with letters, no groups to draw? Look for a counterexample directly: a **story** with every premise true and the conclusion false.
+
 | The argument | A story |
 |---|---|
 | "The boss's car is gone from the lot. So she must have left work." | Her brother borrowed the car at lunch. She is still at her desk. |
@@ -654,7 +676,7 @@ Note: Six minutes. All three written for the course; facts recorded in `course/w
 **Possible?** Then the step is not valid. **Surprising?** Then it may still be strong.
 
 Reading:
-Most arguments do not come with a form you can write as "all A are B". "The boss's car is gone from the lot, so she must have left work" is about a car and a person, not about groups. Its only logical words are "so" and "must": whatever link it relies on lies in its content, in what cars and workdays are like. So writing it with letters shows nothing useful, and there are no groups to draw as circles. But you can still look for a counterexample, the way 4A's test first suggested: **tell a story** in which every premise is true and the conclusion is false.
+So far every argument had a form you could write with letters, and the arguments about groups could be drawn. This slide gives the tool for everything else: a story. Most arguments do not come with a form you can write as "all A are B". "The boss's car is gone from the lot, so she must have left work" is about a car and a person, not about groups. Its only logical words are "so" and "must": whatever link it relies on lies in its content, in what cars and workdays are like. So writing it with letters shows nothing useful, and there are no groups to draw as circles. But you can still look for a counterexample, the way 4A's test first suggested: **tell a story** in which every premise is true and the conclusion is false.
 
 Here is one. Her brother borrowed the car at lunch, and she is still at her desk. The premise is true in that story (the car is gone), and the conclusion is false (she has not left). A story needs only three things: every premise true, the conclusion false, and nothing impossible. If you can tell one, the step is not a guarantee, whatever words it uses. Notice the "must": as you learned in 4A, certainty words are not reliable guides. The story shows that this "must" claims too much.
 
@@ -674,12 +696,14 @@ Note: Written for the course. The point of the slide: stories work on arguments 
 [p: I mailed the rent check across town on Monday, and today is Thursday]. {So} [c: the landlord must have it by now].
 ```
 
+The story test as three steps, to use every time.
+
 <p class="fragment" data-fragment-index="2"><strong>1. Grant the premises.</strong> Mailed Monday; it's Thursday.</p>
 <p class="fragment" data-fragment-index="3"><strong>2. Tell a story.</strong> The carrier puts it through the door of number 14, not 41.</p>
 <p class="fragment" data-fragment-index="4"><strong>3. Possible? Surprising?</strong> Possible: <strong>not valid</strong>. Fairly surprising: <strong>fairly strong</strong>.</p>
 
 Reading:
-Read the argument plainly, then mark it: one premise (two facts that work as one: the day it was mailed, and today), "so", and a conclusion with a "must".
+The last slide told one story for one argument. This slide turns that move into three steps you can use on any argument with no form: grant the premises, tell a story, then ask whether it is possible and whether it is surprising. Read the argument plainly, then mark it: one premise (two facts that work as one: the day it was mailed, and today), "so", and a conclusion with a "must".
 
 **Step 1: grant the premises.** Suppose the check really was mailed across town on Monday, and it really is Thursday.
 
@@ -706,7 +730,7 @@ Q: *Wonderland.* **The White Rabbit:** "I'm late, and the Duchess can't bear to 
 Q: *Oz.* **Dorothy:** "The Wizard promised to send me home once I'd done what he asked, and I've done it. So I'll be home in Kansas soon."
 
 Reading:
-In *Alice in Wonderland*, the White Rabbit hurries past Alice, worried that the Duchess will be savage if he has kept her waiting. In *The Wizard of Oz*, the Wizard promises to send Dorothy home to Kansas if she kills the Wicked Witch of the West, and she does. Decide on both before reading on.
+This practice uses the three story steps from the rent-check slide. In *Alice in Wonderland*, the White Rabbit hurries past Alice, worried that the Duchess will be savage if he has kept her waiting. In *The Wizard of Oz*, the Wizard promises to send Dorothy home to Kansas if she kills the Wicked Witch of the West, and she does. Decide on both before reading on.
 
 (1) **Not valid; fairly strong.** A story: the Duchess is late herself, busy with her baby, and never notices. Possible, so the step is not a guarantee. Surprising? Somewhat: the Rabbit knows the Duchess. Read as a prediction, the step is fairly strong. (It is the prediction family: from her past temper to her next one.)
 
@@ -727,6 +751,8 @@ Note: Four minutes. Both written for the course; facts recorded in `course/world
 ```passage marks=off
 "Most weekday mornings the 6:40 bus is on time, and Thursday is a weekday. So it'll probably be on time on Thursday."
 ```
+
+So far one counterexample settled the verdict. For an argument that claims only "probably", it does not.
 
 ```groups
 A: weekday mornings | weekday morning
@@ -749,7 +775,7 @@ say: Most A are B @3 | x is an A @4 | so: x is probably a B @4
 <p class="fragment" data-fragment-index="6"><strong>What this shows:</strong> the 3 late mornings are real counterexamples, and the 6:40 bus argument is still strong (17 of 20), so finding one counterexample does not make it weak.</p>
 
 Reading:
-Here is the biggest difference between the two kinds of argument in this unit. For an argument that claims a guarantee, **one counterexample settles it**: the step is invalid, and nothing more needs to be found. For an inductive argument, **a single counterexample, by itself, shows nothing about whether it is weak**, because an inductive argument always has one.
+The story slides ended on a second question, "is the story surprising?", which matters only for arguments that aim at likelihood. This slide says why. Up to now, finding one counterexample settled the verdict: invalid. Here is the biggest difference between the two kinds of argument in this unit. For an argument that claims a guarantee, **one counterexample settles it**: the step is invalid, and nothing more needs to be found. For an inductive argument, **a single counterexample, by itself, shows nothing about whether it is weak**, because an inductive argument always has one.
 
 The count picture is in 4A's style. Over the last 20 weekday mornings, the 6:40 bus came on time on 17 and was late on 3. The argument: most weekday mornings the 6:40 is on time; Thursday is a weekday morning; so it will probably be on time on Thursday. Look at the 3 dots in the left circle only. Each of them is a weekday morning when the bus was late: a case where the premise "it was a weekday morning" was true and "the bus was on time" was false. **Those 3 mornings are counterexamples.** And the argument is still strong: 17 of 20. The argument never claimed every morning; "most" and "probably" made room for the 3.
 
@@ -772,6 +798,8 @@ Note: Six clicks: the empty circles, the 17 on-time mornings, the 3 late ones wi
 >
 > Someone who has never left an English-speaking town: "Everyone I've met speaks English. So everyone speaks English."
 
+Validity belongs to the form. Does strength?
+
 <div class="fragment" data-fragment-index="1">
 
 | | The ice argument | The English argument |
@@ -785,7 +813,7 @@ Note: Six clicks: the empty circles, the 17 on-time mornings, the 3 late ones wi
 <p class="fragment" data-fragment-index="2"><strong>What this shows:</strong> the two arguments have exactly the same form, yet one is strong and the other weak, so no check of the form alone can tell strong from weak.</p>
 
 Reading:
-Here is one more difference, and it explains why this lecture's first method works only for guarantees. Fill a valid form with any terms you like, and it stays valid: that is what "validity belongs to the form" meant. Now take an inductive form, the generalization from 4A: every A I have seen was a B; so all A are B. Here it is filled in two ways.
+The last slide showed that one counterexample does not make an inductive argument weak. This slide shows the other half: sharing a form does not make two inductive arguments equally strong. Early in the lecture you learned that validity belongs to the form; the question now is whether strength does. Here is one more difference, and it explains why this lecture's first method works only for guarantees. Fill a valid form with any terms you like, and it stays valid: that is what "validity belongs to the form" meant. Now take an inductive form, the generalization from 4A: every A I have seen was a B; so all A are B. Here it is filled in two ways.
 
 First: every ice cube I have seen left in a warm room has melted, so all ice left in a warm room melts. That is **strong**. Second, from someone who has never left a small English-speaking town: everyone I have met speaks English, so everyone speaks English. That is **weak**: the people they have met are nothing like a fair sample of the world. The same form, and very different strength. What makes the difference is not the form at all. It is what you know about the content: that ice melts because of warmth, which works the same everywhere, while the language people speak depends on where they live, and your sample came from one place.
 
@@ -805,6 +833,8 @@ Note: Two clicks: the table (the shared form, the verdicts and why), then the ta
 <!-- .slide: class="compact" -->
 
 > "I mailed the check across town on Monday, and it's Thursday. So the landlord must have it."
+
+Repair: **"all"** makes it valid, but is it true? **"Most"** makes it strong.
 
 <div class="map-pair">
 <div class="fragment" data-fragment-index="1">
@@ -831,10 +861,10 @@ P + U -> C [inductive, strong]
 </div>
 </div>
 
-<p class="fragment" data-fragment-index="3"><strong>What this shows:</strong> the "all" is false (the story breaks it); the "most" allows for the story and is not challenged, so charity reads the "must" as "probably": strong.</p>
+<p class="fragment" data-fragment-index="3"><strong>What this shows:</strong> the story breaks the "all" but not the "most", so charity picks "most": strong.</p>
 
 Reading:
-Start with where the wrong-door story lands on a map. It does not deny either fact in the solid box: the check was mailed, and it is Thursday. It is a case in which the unstated premise in the dashed box is false, so it is an objection to the step, and it lands on the dashed box, where every objection to the step lands (lecture 3A).
+You now have two ways to judge a step: look for a counterexample, and, for an inductive step, ask how surprising it is. This slide shows what to do once a story has broken a step: repair it by writing in the general premise, the rule on the slide. The example is the rent-check argument from the story slides. Start with where the wrong-door story lands on a map. It does not deny either fact in the solid box: the check was mailed, and it is Thursday. It is a case in which the unstated premise in the dashed box is false, so it is an objection to the step, and it lands on the dashed box, where every objection to the step lands (lecture 3A).
 
 When a story or a counterexample breaks a step, the arguer can repair it by writing in the missing **general premise**, the claim about a whole group that would make the conclusion follow. You learned to find these in lecture 2B. Here are two repairs of the rent-check argument.
 
@@ -856,6 +886,8 @@ Note: The argument is on the slide plain first; then the "all" map, then the "mo
 
 <img class="sticker" src="deck-images/u04/repair-tools.png" alt="A screwdriver and a wrench crossed over a stitched patch on a canvas bag">
 
+Same choice, two new arguments. Ask: is the "all" premise true, and does the speaker mean it?
+
 | Argument | With "all" | True? | Charity says |
 |---|---|---|---|
 | "My library book is four days late. So I owe a late fee." | Every book returned late owes a late fee. | **Yes:** the library's rule | **"all"**: valid and sound |
@@ -864,7 +896,7 @@ Note: The argument is on the slide plain first; then the "all" map, then the "mo
 "All" for rules the speaker means. "Most" for habits and records.
 
 Reading:
-Two more arguments with a gap, and the same choice. The first: my library book is four days late, so I owe a late fee. What would make it follow? Every book returned late owes a late fee. Is that true? Here, yes: it is the library's rule, made true by the library deciding it, and the speaker means exactly that. So charity says write "all". The argument is valid, and with a true premise it is sound.
+The last slide chose "most" for the rent-check argument. This slide shows that the choice can go either way, and gives the rule for making it: ask whether the "all" premise is true and whether the speaker means it. Two more arguments with a gap, and the same choice. The first: my library book is four days late, so I owe a late fee. What would make it follow? Every book returned late owes a late fee. Is that true? Here, yes: it is the library's rule, made true by the library deciding it, and the speaker means exactly that. So charity says write "all". The argument is valid, and with a true premise it is sound.
 
 The second: our flight is with Northline, so it will leave on time. What would make it follow? Every Northline flight leaves on time. Is that true? No airline in the world can claim that; one late flight makes it false. The speaker does not mean it either, only that Northline is reliable, and would agree at once if you said "most of its flights leave on time". So charity says write "most", soften the conclusion to "probably", and judge the step strong (if Northline really is that reliable).
 
@@ -885,8 +917,10 @@ Note: Both written for the course; Northline is a made-up airline. The library r
 | Every apprentice on this site is a union member. | A **count**: the whole crew can be checked. |
 | All ice left in a warm room melts. | **Cases seen**, and the claim reaches beyond them. |
 
+A rule or a full count can back an "all". Cases seen cannot guarantee one: that step is a generalization.
+
 Reading:
-Every valid argument in this lecture has rested on a general premise: "all…" or "no…". A Venn diagram shows what follows *if* the premise is true. So where do these premises come from, and how do we know them?
+The last slide said to write "all" only when the premise can bear it. This slide asks when it can, by sorting the "all" and "no" premises from this lecture by where they come from. Every valid argument in this lecture has rested on a general premise: "all…" or "no…". A Venn diagram shows what follows *if* the premise is true. So where do these premises come from, and how do we know them?
 
 Some are made true by a decision. The store decided that clearance items cannot be returned; the library decided that late books owe a fee. You know such a premise by knowing the rule. Some are made true by counting a closed group: every apprentice on a site can be checked against the union list. But many general premises are about open groups, groups whose members are not all in front of us: every letter ever mailed, every piece of ice, every tomorrow. "All ice left in a warm room melts" is a claim about ice that nobody has seen yet. Such a premise comes from cases seen, and it reaches beyond them.
 
@@ -902,6 +936,8 @@ Note: Intro slide for the block: no diagram until this framing has been given. M
 
 <img class="sticker" src="deck-images/u04/smoking-hill.png" alt="A green hill with smoke rising from its top, and a small clay hearth with a fire in front">
 
+An older tradition also saw that a rule rests on cases seen: it states the rule with an example.
+
 | Step | In Dasgupta's words |
 |---|---|
 | **Claim** | "the hill is fiery" |
@@ -913,7 +949,7 @@ Note: Intro slide for the block: no diagram until this framing has been given. M
 <p class="credit">[@dasgupta-1922, ch. 8]</p>
 
 Reading:
-For some two thousand years, philosophers of the Nyāya school in India (the name means roughly "reasoning" or "method") taught a standard way to lay out an inference when you want to convince someone else. Their stock example is a traveler who sees smoke rising from a distant hill. The Indian historian of philosophy Surendranath Dasgupta (1887–1952), who taught at Calcutta and Cambridge, set out the five steps in English in 1922, and the table gives them in his words. ("Fiery" just means "on fire".)
+The last slide ended with Mill's point: an "all" about the world is a summary of cases seen. This slide shows the same point in a much older tradition, which wrote the cases into the argument itself. For some two thousand years, philosophers of the Nyāya school in India (the name means roughly "reasoning" or "method") taught a standard way to lay out an inference when you want to convince someone else. Their stock example is a traveler who sees smoke rising from a distant hill. The Indian historian of philosophy Surendranath Dasgupta (1887–1952), who taught at Calcutta and Cambridge, set out the five steps in English in 1922, and the table gives them in his words. ("Fiery" just means "on fire".)
 
 Look at the middle line: the rule, "where there is smoke there is fire", given *with an example*, "as in the kitchen". The Nyāya logicians did not treat the rule as a bare "all" that fell from the sky. Dasgupta explains that the rule is learned from "a large number of instances" of smoke with fire, and of no fire with no smoke [@dasgupta-1922, ch. 8]. The example in the third step reminds the listener where the rule comes from: you have seen it at every hearth.
 
@@ -941,8 +977,8 @@ Everyone reasons like this. **Hume's question:** what makes this step reasonable
 | | Hume's argument, in three steps |
 |---|---|
 | **1** | The step leans on an unstated premise: *the future will be like the past*. |
-| **2** | Thinking alone cannot prove that premise. |
-| **3** | Experience cannot prove it either, except in a circle. |
+| **2** | No **deductive** argument supports that premise. |
+| **3** | No **inductive** argument supports it either: each one already assumes it. |
 
 Q: Why do you expect the sun to rise tomorrow? Answer in one sentence.
 
@@ -953,11 +989,11 @@ David Hume (1711–1776) was a Scottish philosopher and historian, a central fig
 
 It helps to see first why this is a real question. You already know the step is not a guarantee: an inductive argument always has a counterexample. But "not a guarantee" was never a complaint. 4A said a step can be strong without being valid. Hume's question goes one level down. We say the sunrise argument is *strong*. He asks what entitles us to say so.
 
-His answer is an argument in three steps, and the next four slides take them one at a time. Step 1: the sunrise argument leans on a premise nobody says out loud, that the future will be like the past. Step 2: that premise cannot be proven by thinking alone. Step 3: it cannot be proven by experience either, because any argument from experience already uses it. After the three steps, one slide puts the whole argument in a single picture, and one more says what it shows and what it does not.
+His answer is an argument in three steps, and the next four slides take them one at a time. Step 1: the sunrise argument leans on a premise nobody says out loud, that the future will be like the past. Then he asks what argument could support that premise. 4A said there are two kinds of argument: deductive ones, which aim at a guarantee, and inductive ones, which aim at likelihood. Step 2: no deductive argument supports the premise. Step 3: no inductive argument supports it either, because every inductive argument already uses it. So the conclusion is stronger than "the future cannot be proven". It is that we have no argument of either kind, not even one that makes the premise likely. After the three steps, one slide puts the whole argument in a single picture, and one more says what it shows and what it does not.
 
 Before going on, answer the question on the slide in one sentence. Most people write something like "because it always has". Keep your answer: step 3 is about it.
 
-Note: The slide gives the argument plainly first, then the question, then the three-step road map; read the road map aloud and say "we will come back to this list". Collect two or three written answers; they return at step 3. The standard form is ours; the sun, the bread and the idea of the argument are Hume's (*Enquiry*, sect. 4; pool u04-hume-sun and u04-hume-challenge). Hume's dates and description: Wikipedia-level. Hume's portrait is not drawn: the unit's picture rule asks for half the portraits to be women or people who are not white, so the sunrise stands for him. The three steps are a teaching reconstruction of sect. 4, pt. 2: Hume's own terms ("demonstrative" reasoning for step 2, "moral" or probable reasoning for step 3) are not used with students.
+Note: The slide gives the argument plainly first, then the question, then the three-step road map; read the road map aloud and say "we will come back to this list". Collect two or three written answers; they return at step 3. The standard form is ours; the sun, the bread and the idea of the argument are Hume's (*Enquiry*, sect. 4; pool u04-hume-sun and u04-hume-challenge). Hume's dates and description: Wikipedia-level. Hume's portrait is not drawn: the unit's picture rule asks for half the portraits to be women or people who are not white, so the sunrise stands for him. The three steps are a teaching reconstruction of sect. 4, pt. 2: Hume's own terms are "demonstrative" reasoning (step 2: our deductive) and "moral" or probable reasoning (step 3: our inductive); the slides use the unit's words. Do not let the argument shrink to "induction cannot be proven": Hume's claim is that neither kind of argument gives the premise any support.
 
 ---
 
@@ -991,13 +1027,13 @@ So what carries us from the premise to the conclusion? Earlier in this lecture y
 
 Nobody says this premise out loud, because nobody doubts it. But look at what the repair has done, as repairs always do. It has moved the question. The sunrise argument is now only as good as the premise "the future will be like the past". The same premise stands behind the bread, the floor, the ice in the warm room and every other step from cases seen to a case not seen.
 
-What this shows: every argument from past cases to a new case leans on one unstated premise, that the future will be like the past. So Hume's question becomes sharper: how do we know that premise is true? There seem to be only two ways we could know anything: by thinking it through, or by experience. Steps 2 and 3 try each.
+What this shows: every argument from past cases to a new case leans on one unstated premise, that the future will be like the past. So Hume's question becomes sharper: how do we know that premise is true? What argument could support it? There are two kinds of argument, deductive and inductive. Steps 2 and 3 try each.
 
-Note: Two clicks: the table, then the takeaway. The standard form with the unstated premise is the pool's reconstruction; "uniformity of nature" is Russell's phrase from 4A. If a student brings up astronomy (the sun will one day burn out; the Earth could stop turning), welcome it: it shows the conclusion is about the world, and that even our reasons for expecting the sun to burn out rest on past cases. "The future will be like the past" is loose on purpose (like in what way?): if a student presses, say that making it exact is part of the problem, and that the argument works for any version of it. The claim that there are only two ways of knowing is Hume's own division (sect. 4, pt. 1) and is stated as "there seem to be".
+Note: Two clicks: the table, then the takeaway. The standard form with the unstated premise is the pool's reconstruction; "uniformity of nature" is Russell's phrase from 4A. If a student brings up astronomy (the sun will one day burn out; the Earth could stop turning), welcome it: it shows the conclusion is about the world, and that even our reasons for expecting the sun to burn out rest on past cases. "The future will be like the past" is loose on purpose (like in what way?): if a student presses, say that making it exact is part of the problem, and that the argument works for any version of it. That there are just two kinds of argument to try is Hume's own division (sect. 4, pt. 2: demonstrative and probable reasoning).
 
 ---
 
-## Step 2: thinking alone cannot prove it
+## Step 2: no deductive argument supports it
 
 <!-- outcome: 4 model -->
 
@@ -1011,57 +1047,62 @@ Note: Two clicks: the table, then the takeaway. The standard form with the unsta
 
 <div class="fragment" data-fragment-index="1">
 
-| Statement | Say the opposite, and… | So thinking alone… |
-|---|---|---|
-| Every square has four corners. | you contradict yourself | **can** prove it |
-| The future will be like the past. | no contradiction: you can picture things changing | **cannot** prove it |
+| A deductive argument for the premise | |
+|---|---|
+| **Premises** | everything anyone has observed so far |
+| **Conclusion** | the future will be like the past |
+| **A counterexample story** | From tomorrow, things go differently. Every observation so far stays true. |
 
 </div>
 
-<p class="fragment" data-fragment-index="2"><strong>What this shows:</strong> "the future will be like the past" is not something we can work out by thinking. If we know it, we know it from experience.</p>
+<p class="fragment" data-fragment-index="2"><strong>What this shows:</strong> a deductive argument must guarantee its conclusion, and here there is always a counterexample. So no deductive argument supports the premise.</p>
 
 Reading:
-Some things you can know just by thinking. Every square has four corners. Two plus three is five. No bachelor is married. You do not need to go and check squares. The mark of such a truth is what happens when you try to say the opposite: "this square has five corners" contradicts itself. A five-cornered square is not a square at all. You cannot even picture it.
+Try the first kind of argument. A deductive argument aims at a guarantee: if its premises are true, its conclusion cannot be false. Could there be a deductive argument for "the future will be like the past"?
 
-Now read Hume's sentence. Its words are old: "intelligible" means "makes sense", a "proposition" is a statement, and an "affirmation" is a statement that something is so. In plain words: "the sun will not rise tomorrow" makes just as much sense as "the sun will rise tomorrow", and it does not contradict itself. You can picture the dark morning easily. It would be astonishing. It is not impossible in the way a five-cornered square is impossible.
+Think about what its premises could be. Everything we know about the world comes from what has been observed so far: every sunrise, every loaf of bread, every experiment. So the best such argument would run: here is everything anyone has observed so far; so the future will be like the past. Now use this lecture's own test. Is there a counterexample, a story in which every premise is true and the conclusion false?
 
-Apply the same test to the unstated premise (click 1, second row). Say the opposite of "the future will be like the past": from tomorrow, things go differently. Bread stops feeding people; ice stops melting in warm rooms. That is wildly unlikely, we think. But it is not a contradiction. You can describe it and picture it. So the premise is not like "every square has four corners". No amount of thinking about the words "future" and "past" will prove that one resembles the other.
+Hume's sentence gives one. Its words are old: "intelligible" means "makes sense", a "proposition" is a statement, and an "affirmation" is a statement that something is so. In plain words: "the sun will not rise tomorrow" makes just as much sense as "the sun will rise tomorrow", and it does not contradict itself. Compare "this square has five corners", which does contradict itself: a five-cornered square is no square, and you cannot even picture it. A dark morning tomorrow would be astonishing, but you can picture it easily.
 
-What this shows: the unstated premise cannot be proven by thinking alone, because its opposite does not contradict itself. That leaves one way to know it. If we know that the future will be like the past, we know it from experience. Step 3 asks whether experience can do the job.
+So here is the story (click 1). From tomorrow, things go differently: the sun does not rise, bread stops feeding people, ice stops melting in warm rooms. Nothing in that story contradicts anything observed so far. Every premise stays true, and the conclusion is false. And it does not matter how much observation you pile into the premises, because the story is always about what has not been observed yet.
 
-Note: Two clicks: the table, then the takeaway. The quotation and its plain-words line come first. Quotation checked against Project Gutenberg ebook 9662, sect. 4, pt. 1, paragraph 21 (pool u04-hume-sun, checked: page; "to-morrow" as printed). The "in plain words" line is ours, on the slide because the sentence does not read cold. This is Hume's distinction between "relations of ideas" and "matters of fact"; the terms are not used with students. The square and the table are ours. If a student says "but physics proves the sun will rise", ask what the physics rests on: observations of past cases. That is step 3.
+What this shows: a deductive argument has to guarantee its conclusion, and any argument from what has been observed to "the future will be like the past" has a counterexample. So no deductive argument supports the premise. That leaves the other kind. Perhaps the premise cannot be guaranteed, but an inductive argument can at least make it likely? Step 3 asks.
+
+Note: Two clicks: the table, then the takeaway. The quotation and its plain-words line come first. Quotation checked against Project Gutenberg ebook 9662, sect. 4, pt. 1, paragraph 21 (pool u04-hume-sun, checked: page; "to-morrow" as printed). The "in plain words" line is ours, on the slide because the sentence does not read cold. Hume's own way of putting step 2 is that demonstrative reasoning can establish only what cannot be denied without contradiction, and a change in the course of nature can be denied without contradiction (sect. 4, pt. 2); the slide puts the same point as a counterexample story, the tool this lecture has taught. The square is ours. If a student says "but physics proves the sun will rise", ask what the physics rests on: observations so far. That is step 3.
 
 ---
 
-## Step 3: experience can prove it only in a circle
+## Step 3: no inductive argument supports it either
 
 <!-- outcome: 4 model -->
 
 ```passage marks=off
-"The future has been like the past every time so far. So it will be next time."
+"The future has been like the past every time so far. So it probably will be next time."
 ```
 
 ```flow dir=right
 q: Why believe the future will be like the past?        [question] @2
 a: It always has been, so far                           [fact] @3
-c: So it will be next time                              [key] @4
+c: So it probably will be next time                     [key] @4
 q -> a : because @3
 a -> c @4
-c --> q : but this step already assumes it @5
+c --> q : but every inductive step already assumes it @5
 ```
 
-<p class="fragment" data-fragment-index="6"><strong>What this shows:</strong> the argument from experience uses the very premise it is meant to prove. It gives no independent reason.</p>
+<p class="fragment" data-fragment-index="6"><strong>What this shows:</strong> the inductive argument uses the very premise it is meant to support. So it does not make that premise even likely.</p>
 
 Reading:
-Step 2 left one way to know that the future will be like the past: experience. And here is the obvious argument from experience, the one on the slide. It is very likely the sentence you wrote down three slides ago: "because it always has". Every yesterday's tomorrow turned out like its yesterday. Predictions from experience have served us well: the bread fed us, the floor held, the sun rose. So the future will be like the past next time too.
+Step 2 ruled out a guarantee. So try the second kind of argument. An inductive argument does not aim at a guarantee, only at likelihood, and that is all we wanted for the sunrise anyway. Is there an inductive argument that makes "the future will be like the past" likely? Here is the obvious one, on the slide. It is very likely the sentence you wrote down three slides ago: "because it always has". Every yesterday's tomorrow turned out like its yesterday. Predictions from experience have served us well: the bread fed us, the floor held, the sun rose. So the future will probably be like the past next time too.
 
-Follow it in the diagram. Why believe the future will be like the past (click 2)? Because it always has been, so far (click 3). So it will be next time (click 4).
+Follow it in the diagram. Why believe the future will be like the past (click 2)? Because it always has been, so far (click 3). So it probably will be next time (click 4).
 
-Now look at that last step (click 5). "It always has been so far; so it will be next time" is itself a step from past cases to a new case. And step 1 showed that every such step leans on the unstated premise that the future will be like the past. So this argument needs, as a premise, the very thing it is trying to prove. It goes in a circle. In lecture 3B's terms, no new reason has been given. Compare someone who says "you can trust me", and when asked why, answers "because I'm telling you that you can".
+Now look at that last step (click 5). "It always has been so far; so it probably will be next time" is itself an inductive step, from past cases to a new case. And step 1 showed that every such step leans on the unstated premise that the future will be like the past. So this argument needs, as a premise, the very thing it is trying to support. It goes in a circle.
+
+Notice that adding "probably" does not help. A track record makes the next case likely only if the future resembles the past, and that is the very thing in question. So the argument does not give the premise a little support, short of proof. It gives it none that does not already assume it. In lecture 3B's terms, no new reason has been given. Compare someone who says "you can trust me", and when asked why, answers "because I'm telling you that you can".
 
 The circle does not depend on how much experience you have. A million mornings of the future resembling the past are still a million past cases, and the step from them to the next case is still a step from past to future. Hume challenged anyone who thought there was a chain of reasoning from past to future to "produce that reasoning" [@hume-1748, sect. 4, pt. 2].
 
-What this shows: the argument from experience for "the future will be like the past" uses that same premise to get to its conclusion. So it gives no independent reason for it. Notice what has *not* been shown: nothing here says the premise is false, or that trusting experience is foolish.
+What this shows: the inductive argument for "the future will be like the past" uses that same premise to get to its conclusion. So it gives no independent reason for it, not a guarantee and not even a likelihood. Notice what has *not* been shown: nothing here says the premise is false, or that trusting experience is foolish.
 
 Note: Five clicks: the question, the answer, the conclusion, the dashed arrow back, the takeaway. The argument is on the slide in plain words first; it is the answer most students wrote on "Hume's question", so ask someone to read theirs out. "Produce that reasoning" is checked against Project Gutenberg ebook 9662, sect. 4, pt. 2 (pool u04-hume-challenge, checked: page); it reads cold, so it stays in the Reading without a gloss. The bread is Hume's own example in that passage (pool context). The "you can trust me" comparison is ours. Circular arguments get their own treatment in unit 11; here "goes in a circle" is used in 3B's sense only.
 
@@ -1073,10 +1114,10 @@ Note: Five clicks: the question, the answer, the conclusion, the dashed arrow ba
 
 ```flow dir=down
 s: The sun has risen every morning so far. So it will rise tomorrow.    [fact]
-p: The future will be like the past. How do we know?                    [question] @2
-e: By experience? No. That argument uses the premise itself.            [out] @4
-t: By thinking alone? No. Its opposite contradicts nothing.             [out] @3
-c: So no argument proves that the future will be like the past.         [key] @5
+p: The future will be like the past. What argument supports it?         [question] @2
+e: An inductive argument? No. Every one assumes the premise.            [out] @4
+t: A deductive argument? No. There is always a counterexample.          [out] @3
+c: So no argument, deductive or inductive, supports the premise.        [key] @5
 s -> p : leans on (step 1) @2
 p -> e : step 3 @4
 p -> t : step 2 @3
@@ -1084,22 +1125,22 @@ e, t -> c @5
 row: t e
 ```
 
-<p class="fragment" data-fragment-index="6"><strong>What this shows:</strong> Hume's argument is about what can be <strong>proven</strong>. We rely on a premise that no argument can establish without assuming it.</p>
+<p class="fragment" data-fragment-index="6"><strong>What this shows:</strong> Hume's point is not only "no guarantee". No argument of <strong>either kind</strong> supports the premise that every inductive argument leans on.</p>
 
 Reading:
 Here is the whole argument in one picture. Read it from the top.
 
-At the top is the ordinary argument: the sun has risen every morning so far, so it will rise tomorrow. Step 1 (click 2): that argument leans on an unstated premise, that the future will be like the past. The same premise stands under every prediction and every generalization from cases. So everything depends on how we know it.
+At the top is the ordinary argument: the sun has risen every morning so far, so it will rise tomorrow. Step 1 (click 2): that argument leans on an unstated premise, that the future will be like the past. The same premise stands under every prediction and every generalization from cases. So everything depends on what argument supports it.
 
-There seem to be two ways we could know it, and the picture branches. Step 2 (click 3): by thinking alone? No. A truth of that kind has an opposite that contradicts itself, and "the future will be unlike the past" contradicts nothing. Step 3 (click 4): by experience? No. Any argument from experience is a step from past cases to new ones, so it uses the premise it is supposed to prove.
+There are two kinds of argument, and the picture branches. Step 2 (click 3): a deductive argument? No. From everything observed so far, there is always a counterexample story in which the future is different. Step 3 (click 4): an inductive argument? No. Every inductive argument is a step from past cases to new ones, so it uses the premise it is supposed to support, and cannot make it even likely.
 
-Both branches are closed, and so the conclusion follows (click 5): no argument proves that the future will be like the past. This is called **Hume's problem**, or the problem of induction. Notice that Hume's own argument is one you can check with this unit's tools. It has a clear form: we could know the premise only by thinking or by experience; not by thinking; not by experience; so we have no argument for it. If you want to resist the conclusion, you have to reject one of those premises, and philosophers have tried each one. Some say there is a third way of knowing. Some say probability theory lets thinking alone do more than Hume allowed. Some say the step needs no further justification, and asking for one is a mistake. None of these answers has won general agreement, and this lecture will not pretend to settle it.
+Both branches are closed, and so the conclusion follows (click 5): no argument, deductive or inductive, supports the premise that the future will be like the past. This is called **Hume's problem**, or the problem of induction. Notice that Hume's own argument is one you can check with this unit's tools. It has a clear form: an argument for the premise would have to be deductive or inductive; no deductive argument supports it; no inductive argument supports it; so no argument does. If you want to resist the conclusion, you have to reject one of those premises, and philosophers have tried each one. Some say there is a third kind of support. Some say probability theory gives a deductive route that Hume missed. Some say the step needs no further justification, and asking for one is a mistake. None of these answers has won general agreement, and this lecture will not pretend to settle it.
 
 Hume's own view was that we cannot help making the step. Custom, or habit, carries us from the past to the future, and we could not live otherwise. He kept expecting the sunrise.
 
-What this shows: Hume's argument is about what can be proven. We rely, in every step from experience, on a premise that no argument can establish without assuming it. The next slide says what follows from that for you, and what does not.
+What this shows: Hume's conclusion is stronger than "the future cannot be proven". It is that the premise behind every inductive argument has no support from an argument of either kind: no guarantee, and no likelihood that does not assume it. The next slide says what follows from that for you, and what does not.
 
-Note: Five clicks: the unstated premise, the two closed branches one at a time, the conclusion, the takeaway. Point back to the three-step road map from "Hume's question": this is the same list as a picture. "Custom or habit" summarizes Hume's sect. 5 and is not quoted: Wikipedia-level. The list of later answers is deliberately general; do not name a winner, because there is none. "Hume's problem" is the key term (see the review slide). The gray boxes with a cross are the diagram's "ruled out" style, as in the unit 10 preview of rival explanations.
+Note: Five clicks: the unstated premise, the two closed branches one at a time, the conclusion, the takeaway. Say the conclusion carefully: not "induction can't be proven" (true of every inductive argument, and no complaint), but "neither a deductive nor an inductive argument supports the premise induction leans on". Point back to the three-step road map from "Hume's question": this is the same list as a picture. "Custom or habit" summarizes Hume's sect. 5 and is not quoted: Wikipedia-level. The list of later answers is deliberately general; do not name a winner, because there is none. "Hume's problem" is the key term (see the review slide). The gray boxes with a cross are the diagram's "ruled out" style, as in the unit 10 preview of rival explanations.
 
 ---
 
@@ -1112,7 +1153,7 @@ Note: Five clicks: the unstated premise, the two closed branches one at a time, 
 | At the very least, it shows… | It does **not** show… |
 |---|---|
 | No number of past cases **guarantees** the next. For claims about the world, **likelihood** is the right standard. | that inductive arguments are worthless. You would still not step off a roof to test gravity. |
-| Experience cannot **prove** that experience will hold. | that we should stop expecting the sun to rise. The sunrise argument is as strong as arguments get. |
+| No argument, **deductive or inductive**, supports "the future will be like the past" without assuming it. | that we should stop expecting the sun to rise. Hume never did. |
 | Strength cannot be read off the **form**. To tell strong from weak, ask about the **content**. | that all inductive arguments are equally good. A long record and one coin toss are not equally strong. |
 
 Reading:
@@ -1120,13 +1161,13 @@ Philosophers still disagree about what exactly Hume proved. It is easy to take t
 
 **No number of past cases guarantees the next.** A guarantee is the wrong thing to ask for in claims about the world: what will happen, what caused what, what is true of cases nobody has checked. The right standard is **likelihood**, which is what 4A called strength. "Science hasn't proven it" (4A's second mistake) asks for something no evidence about the world can give. But this does **not** show that inductive arguments are worthless. You would not step off a roof to test whether gravity still works, and you would be right not to.
 
-**Experience cannot prove that experience will hold.** The track record of predictions is real, but it cannot prove that the record will continue without assuming the very thing in question. That does **not** mean you should stop expecting the sun to rise. Go back to the sentence you wrote down: "because it always has". That is not a proof, and Hume shows it cannot be made into one. But it is very strong inductive evidence, and strong evidence is what claims about the world allow.
+**No argument, deductive or inductive, supports "the future will be like the past" without assuming it.** This is the heart of Hume's argument, and it says more than the first point. The first point is that there is no guarantee. This one is that we cannot even argue that the premise is *likely* without taking it for granted. That does **not** mean you should stop expecting the sun to rise. Hume never did, and he thought nobody could: habit carries us from past to future whatever philosophy says. Go back to the sentence you wrote down: "because it always has". Judged the way every inductive argument in this course is judged, taking for granted that the future will be like the past, it is as strong as evidence gets. Hume's point is about that taking-for-granted: it is something all our reasoning about the world rests on, and it cannot itself be supported by an argument.
 
 **There is no purely formal way to tell a strong inductive step from a weak one.** This third point is a lesson later philosophers drew from Hume's argument rather than words of his own. Remember "same form, different strength": "every ice cube I have seen melted in a warm room" and "everyone I have met speaks English" have exactly the same form, and one is strong and the other weak. If the step from past to future were justified by its form, every argument of that form would be equally good. It is not. What makes the ice argument strong is what we know about ice and warmth, and what makes the English argument weak is what we know about where people live. So judging an inductive step always means asking about its content. That is why the method of counterexample, which works by changing the content and keeping the form, can test validity but not strength. It is also why units 6 to 10 give you questions about content: whether a sample is like the rest (unit 6), whether a source is reliable (unit 7), whether two cases are alike where it matters (unit 8), whether something else explains a link (unit 9), whether a rival explains the facts better (unit 10).
 
 And that same point is why Hume does **not** show that all inductive arguments are equally good. The chicken's hundreds of mornings and a single coin toss are both inductive evidence, and they are nothing like equally strong. If Hume's point made every inductive argument as good as every other, it would make Ida B. Wells's careful count of the Tribune's records no better than the rumors she refuted, and that is plainly wrong. "It's all just induction" is never a reason to say "so anything goes". The question is always which inductive steps are strong, and why.
 
-Note: Read the table across, a row at a time: each thing shown is paired with the wrong lesson people draw from it. The course author wants the right-hand column made, not skipped: it stops students concluding that "it's all just induction, so anything goes". Attribution care: do not put "no formal test of strength" in Hume's mouth. Hume argued that the step from past to future cannot be shown to be reasonable by "demonstrative" reasoning or by experience without circularity; that strength is not a matter of form is what his argument shows at the very least, a lesson drawn by later philosophers (Nelson Goodman's "new riddle of induction", 1955, is the famous sharpening; do not cite it unless asked: it is not in the pool or refs). The unit list follows `course/PLAN.md`. Wells is a callback from 4A (registered with `also: ['04b']`).
+Note: Read the table across, a row at a time: each thing shown is paired with the wrong lesson people draw from it. The course author wants the right-hand column made, not skipped: it stops students concluding that "it's all just induction, so anything goes". Attribution care: do not put "no formal test of strength" in Hume's mouth. Hume argued that the step from past to future is supported neither by "demonstrative" (deductive) reasoning nor by probable (inductive) reasoning, the second because it would be circular; that strength is not a matter of form is what his argument shows at the very least, a lesson drawn by later philosophers (Nelson Goodman's "new riddle of induction", 1955, is the famous sharpening; do not cite it unless asked: it is not in the pool or refs). The unit list follows `course/PLAN.md`. Wells is a callback from 4A (registered with `also: ['04b']`).
 
 ---
 
@@ -1144,6 +1185,8 @@ Note: Read the table across, a row at a time: each thing shown is paired with th
 
 **In plain words:** however many white swans you have seen, that does not prove all swans are white.
 
+Hume: no number of cases guarantees an "all". Popper adds: one counterexample can refute it.
+
 <div class="fragment" data-fragment-index="1">
 
 | | One black swan… |
@@ -1156,7 +1199,7 @@ Note: Read the table across, a row at a time: each thing shown is paired with th
 <p class="fragment" data-fragment-index="2"><strong>What this shows:</strong> Popper's white swans can never prove "all swans are white", but one black swan can refute it; the same swan leaves "most swans are white" standing.</p>
 
 Reading:
-Karl Popper (1902–1994) was an Austrian-born philosopher of science who worked in New Zealand and then in London. In *The Logic of Scientific Discovery* (first published in German in 1934), he took Hume's point and turned it into a picture of how science works. In his sentence, "instances" means cases, and "justify" means give good enough reason for.
+Hume's argument showed, at the very least, that no number of cases guarantees an "all" about the world. This slide adds the other direction, and brings the lecture back to where it began: one counterexample can refute an "all". Karl Popper (1902–1994) was an Austrian-born philosopher of science who worked in New Zealand and then in London. In *The Logic of Scientific Discovery* (first published in German in 1934), he took Hume's point and turned it into a picture of how science works. In his sentence, "instances" means cases, and "justify" means give good enough reason for.
 
 His sentence is about the black swans you met in 4A. However many white swans you have seen, you cannot conclude with a guarantee that all swans are white: that step is a generalization, and there is always a story (a black swan on a river nobody has visited). But look at the other direction. One black swan, if it really is a swan and really is black, shows that "all swans are white" is false. That step *is* a guarantee: it is a counterexample, the idea this lecture began with. Confirming cases can pile up forever without proving an "all"; one counterexample sinks it.
 
@@ -1171,6 +1214,8 @@ Note: Two clicks: the table, then the takeaway; Popper's sentence and its plain-
 ## The unit in one chart
 
 <!-- outcome: 1, 2, 3, 4 teach -->
+
+Which tool, when: start at the top and answer each question.
 
 ```flow dir=down
 q1: Does it claim a guarantee?                                        [question]
@@ -1193,7 +1238,7 @@ repair -> truth @5
 ```
 
 Reading:
-Here is the whole lecture as one procedure. Start with 4A's test in mind: imagine the premises true; could the conclusion still be false?
+The lecture has given you four tools: the method of counterexample, the Venn diagram, the story, and, for inductive arguments, the questions "how surprising?" and "how many?", plus the repair with "all" or "most". This chart says which to use when. Here is the whole lecture as one procedure. Start with 4A's test in mind: imagine the premises true; could the conclusion still be false?
 
 If the argument claims a guarantee and has a form you can write with letters, try the **method of counterexample**: find the form (keep the logical words, put a letter for each piece of content), then fill in new content so the premises are plainly true and the conclusion plainly false. If you find such terms, the step is invalid. If you cannot, nothing is shown yet: for an argument about groups, draw the **Venn diagram**. If the conclusion is in the picture, there is no counterexample anywhere, and the step is valid; if the mark is on a line and the conclusion is not shown, the open side of the line is a counterexample. If the argument has no form, **tell a story**: if a story is possible, the step is not valid.
 
@@ -1218,7 +1263,7 @@ Q: *Peter Pan.* **Michael:** "The mermaids splashed us the last two times we swa
 Q: *Oz.* **The Scarecrow:** "Expecting things to go the way they always have has never let me down. So it never will."
 
 Reading:
-In Lewis Carroll's *Alice in Wonderland*, the Queen of Hearts's gardeners are playing cards, and Five is one of them; they are terrified of her ("Her Majesty"), because she orders heads cut off for the smallest mistake. In *Peter Pan*, the mermaids of the lagoon are unfriendly to the Darling children. In *The Wizard of Oz*, the Scarecrow spent his first days on a pole in a field of corn, and he tells Dorothy that the crows were afraid of him there, until an old crow saw that he was only stuffed with straw. Decide on all three before reading on.
+This practice mixes the lecture's tools: for each argument, use the chart to decide which tool fits before you use it. In Lewis Carroll's *Alice in Wonderland*, the Queen of Hearts's gardeners are playing cards, and Five is one of them; they are terrified of her ("Her Majesty"), because she orders heads cut off for the smallest mistake. In *Peter Pan*, the mermaids of the lagoon are unfriendly to the Darling children. In *The Wizard of Oz*, the Scarecrow spent his first days on a pole in a field of corn, and he tells Dorothy that the crows were afraid of him there, until an old crow saw that he was only stuffed with straw. Decide on all three before reading on.
 
 (1) **Valid.** About groups, with three of them: draw the Venn diagram. "Every gardener is a card" shades both parts of the gardener circle outside the card circle; "every card is afraid" shades both parts of the card circle outside the afraid circle. Every part of the gardener circle outside the afraid circle is shaded, so the conclusion is in the picture. It is the apprentice argument's chain.
 
@@ -1238,7 +1283,7 @@ Note: Six minutes. All three written for the course; facts recorded in `course/w
 - **Method of counterexample:** keep the logical words, then fill in new content.
 - **Venn diagram:** conclusion shown means **valid**; the open side of a line is a counterexample.
 - Inductive arguments always have one: ask **how surprising**, **how many**.
-- **Hume:** no number of cases guarantees the next; strength is not in the form.
+- **Hume:** no argument, deductive or inductive, supports "the future will be like the past"; strength is not in the form.
 
 Reading:
 If you remember one thing, remember the counterexample: a case in which every premise is true and the conclusion is false. Juror 8 needed only one, Wells needed only one, and one black swan was enough to sink "all swans are white". It shows that a step is invalid. It never shows that the conclusion is false, and failing to find one never shows that a step is valid.
@@ -1267,7 +1312,7 @@ Note: One minute.
 | **World table** | The Venn check written as a table, one case per row: each premise crosses out the cases it forbids. |
 | **Story** | A possible situation with the premises true and the conclusion false. For an inductive argument, ask how surprising it is. |
 | **Repair** | Writing in the general premise that makes the step follow. "All" makes it valid; the price is whether the premise is true. |
-| **Hume's problem** | Every step from past cases leans on "the future will be like the past". Thinking alone cannot prove that, and experience can prove it only in a circle. |
+| **Hume's problem** | Every step from past cases leans on "the future will be like the past". No deductive argument supports that premise, and every inductive argument already assumes it. |
 
 Reading:
 This is your glossary for the lecture, alongside the terms from 4A (valid, invalid, strong, weak, sound, deductive, inductive, Venn diagram, count picture, general premise, the six families). If you can explain each term and give an example of your own, you are ready for the unit activity.

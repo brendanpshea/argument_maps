@@ -1211,8 +1211,8 @@ parts:
               Recall the argument from experience: "Reasoning from experience
               has worked nearly every time. So it is reliable, and it will
               keep working." If this is
-              meant to prove that reasoning from experience is reliable, what
-              is wrong with it?
+              meant to show that reasoning from experience is reliable, or
+              even probably reliable, what is wrong with it?
             options:
               - text: >-
                   It goes from past cases to the future, the very kind of step
@@ -1234,14 +1234,17 @@ parts:
             explain: >-
               To show that steps from the past to the future can be trusted,
               the argument takes a step from the past to the future, so whoever doubts
-              such steps has been given no new reason. What this shows:
+              such steps has been given no new reason, not even a reason to
+              think it likely. What this shows:
               experience cannot vouch for itself without going in a circle; it
               does not show that experience is a bad guide.
 
           - prompt: >-
               The philosopher David Hume raised this problem in the 1700s:
-              a record of past success can only show that experience will keep
-              working if we already trust experience. The problem has a lesson
+              no deductive argument shows that experience will keep working
+              (a change tomorrow would contradict nothing seen so far), and an
+              inductive one, from its record of success, already trusts
+              experience. The problem has a lesson
               for judging inductive arguments. Which of the following are
               true?
             select: all
