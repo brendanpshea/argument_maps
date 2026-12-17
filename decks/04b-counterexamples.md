@@ -927,126 +927,206 @@ Note: Quotations checked against Wikisource, *A History of Indian Philosophy* vo
 
 <!-- outcome: 4 teach -->
 
+<!-- .slide: class="compact" -->
+
 <img class="sticker" src="deck-images/u04/sunrise.png" alt="An orange sun rising over low green hills">
-
-> That the sun will not rise to-morrow is no less intelligible a proposition, and implies no more contradiction than the affirmation, that it will rise.
-
-<p class="credit">David Hume [@hume-1748, sect. 4, pt. 1]</p>
-
-**In plain words:** "The sun will not rise tomorrow" makes just as much sense as "the sun will rise tomorrow". Neither contradicts itself.
-
-Q: What reason do you have to expect the sun to rise tomorrow? Write it down in one sentence.
-
-Reading:
-David Hume (1711–1776) was a Scottish philosopher and historian, a central figure of the Enlightenment in Edinburgh. In 1748, in *An Enquiry Concerning Human Understanding*, he asked a question that philosophers have argued about ever since: **what makes it reasonable to expect the future to be like the past?**
-
-His sentence uses some old words. "Intelligible" means "makes sense"; a "proposition" is a statement; an "affirmation" is a statement that something is so. So he is saying: "the sun will not rise tomorrow" makes just as much sense as "the sun will rise tomorrow", and neither one contradicts itself. You can imagine a morning with no sunrise without saying anything impossible. Compare "this square has five corners", which contradicts itself: you cannot even imagine it.
-
-Before going on, answer the question on the slide in one sentence. Most people write something like "because it always has". Keep your answer. The next three slides take it seriously, one step at a time: is the step from "always has" to "will tomorrow" a guarantee? If not, does experience back it up? And what follows?
-
-Note: Quotation checked against Project Gutenberg ebook 9662, sect. 4, pt. 1, paragraph 21 (pool u04-hume-sun, checked: page; "to-morrow" as printed). The "in plain words" line is ours, on the slide because the sentence does not read cold. Hume's dates and description: Wikipedia-level. Hume's portrait is not drawn: the unit's picture rule asks for half the portraits to be women or people who are not white, so the sunrise stands for him. Collect two or three answers to the question; they come back on the next slides. This slide and the next four replace the earlier draft's two Hume slides, which went too fast.
-
----
-
-## Is the step a guarantee? No: there is a story
-
-<!-- outcome: 4 model -->
 
 ```standard
 The sun has risen every morning so far.
 So, the sun will rise tomorrow.
 ```
 
-| A story | Does it contradict the premise? |
+Everyone reasons like this. **Hume's question:** what makes this step reasonable?
+
+| | Hume's argument, in three steps |
 |---|---|
-| Tomorrow, for the first time, the sun does not rise. | **No.** Every past morning stays exactly as it was. |
+| **1** | The step leans on an unstated premise: *the future will be like the past*. |
+| **2** | Thinking alone cannot prove that premise. |
+| **3** | Experience cannot prove it either, except in a circle. |
+
+Q: Why do you expect the sun to rise tomorrow? Answer in one sentence.
 
 Reading:
-Here is the answer most people give, set out in standard form: the sun has risen every morning so far; so it will rise tomorrow. Run this lecture's test on it. Is there a story in which the premise is true and the conclusion false?
+Here is an argument nobody doubts: the sun has risen every morning so far; so it will rise tomorrow. You make arguments like it all day without noticing. The bread you ate yesterday fed you, so today's will. The floor held when you got out of bed last week, so it will hold this morning. In 4A's terms these are predictions and generalizations: steps from cases seen to a case not yet seen. This lecture has just said where many "all" premises come from: the same kind of step.
 
-Yes. Tomorrow, for the first time, the sun does not rise. That story says nothing about any past morning: every one of them still had its sunrise. So the premise is true in the story, and the conclusion is false. And that is exactly Hume's sentence: "the sun will not rise tomorrow" contradicts nothing. However many mornings you add to the premise, ten thousand or ten million, the story still contradicts none of them, because the story is about a morning the premise does not mention.
+David Hume (1711–1776) was a Scottish philosopher and historian, a central figure of the Enlightenment in Edinburgh. In 1748, in *An Enquiry Concerning Human Understanding*, he asked a question about these steps that philosophers have argued about ever since. He did not ask whether the sun will rise. He expected it to, like everyone else. He asked: **what makes it reasonable to step from "it has always been so" to "it will be so next time"?** What is our reason?
 
-So the step from "every morning so far" to "tomorrow" is **not a guarantee**. It is a prediction, one of 4A's inductive families, and Russell's chicken was making the same step about its farmer. This much should not surprise you: it is the headline contrast from earlier in the lecture. An inductive argument always has a counterexample, and that by itself does not make it weak. Hume's real question comes next. If the step is not a guarantee, what makes it reasonable at all?
+It helps to see first why this is a real question. You already know the step is not a guarantee: an inductive argument always has a counterexample. But "not a guarantee" was never a complaint. 4A said a step can be strong without being valid. Hume's question goes one level down. We say the sunrise argument is *strong*. He asks what entitles us to say so.
 
-Note: The standard form is ours; Hume's example is the sun. The story is described as a possibility only: if a student brings up astronomy (the sun will one day burn out; the Earth could stop turning), welcome it: it shows the conclusion is about the world, not about the meanings of words. Keep the step visible: 1 premise, 1 conclusion, no unstated premise yet (that comes next).
+His answer is an argument in three steps, and the next four slides take them one at a time. Step 1: the sunrise argument leans on a premise nobody says out loud, that the future will be like the past. Step 2: that premise cannot be proven by thinking alone. Step 3: it cannot be proven by experience either, because any argument from experience already uses it. After the three steps, one slide puts the whole argument in a single picture, and one more says what it shows and what it does not.
+
+Before going on, answer the question on the slide in one sentence. Most people write something like "because it always has". Keep your answer: step 3 is about it.
+
+Note: The slide gives the argument plainly first, then the question, then the three-step road map; read the road map aloud and say "we will come back to this list". Collect two or three written answers; they return at step 3. The standard form is ours; the sun, the bread and the idea of the argument are Hume's (*Enquiry*, sect. 4; pool u04-hume-sun and u04-hume-challenge). Hume's dates and description: Wikipedia-level. Hume's portrait is not drawn: the unit's picture rule asks for half the portraits to be women or people who are not white, so the sunrise stands for him. The three steps are a teaching reconstruction of sect. 4, pt. 2: Hume's own terms ("demonstrative" reasoning for step 2, "moral" or probable reasoning for step 3) are not used with students.
 
 ---
 
-## Does experience back it up? Only in a circle
+## Step 1: the argument leans on an unstated premise
+
+<!-- outcome: 4 model -->
+
+```standard
+The sun has risen every morning so far.
+(unstated) The future will be like the past.
+So, the sun will rise tomorrow.
+```
+
+<div class="fragment" data-fragment-index="1">
+
+| | Is there a story with the premises true and the conclusion false? |
+|---|---|
+| **Without** the unstated premise | **Yes.** "Tomorrow, for the first time, the sun does not rise." Every past morning stays as it was. |
+| **With** it | **No.** But now everything rests on that premise. |
+
+</div>
+
+<p class="fragment" data-fragment-index="2"><strong>What this shows:</strong> every step from past cases to a new case leans on "the future will be like the past". So Hume asks: how do we know <em>that</em>?</p>
+
+Reading:
+Start with the argument as people give it: the sun has risen every morning so far; so it will rise tomorrow. Run this lecture's test. Is there a story in which the premise is true and the conclusion false?
+
+Yes (click 1, first row). Tomorrow, for the first time, the sun does not rise. That story says nothing about any past morning: every one of them still had its sunrise. So the premise is true in the story, and the conclusion is false. However many mornings you add to the premise, ten thousand or ten million, the story contradicts none of them, because it is about a morning the premise does not mention.
+
+So what carries us from the premise to the conclusion? Earlier in this lecture you learned to repair a gap by writing in the unstated premise. Do that here. The premise that would close the gap is something like: **the future will be like the past**. What has held so far will go on holding. Russell, in 4A's opening, called it the "uniformity of nature". With that premise written in (second row), the story is ruled out: if the future is like the past, and the past had a sunrise every morning, tomorrow has one.
+
+Nobody says this premise out loud, because nobody doubts it. But look at what the repair has done, as repairs always do. It has moved the question. The sunrise argument is now only as good as the premise "the future will be like the past". The same premise stands behind the bread, the floor, the ice in the warm room and every other step from cases seen to a case not seen.
+
+What this shows: every argument from past cases to a new case leans on one unstated premise, that the future will be like the past. So Hume's question becomes sharper: how do we know that premise is true? There seem to be only two ways we could know anything: by thinking it through, or by experience. Steps 2 and 3 try each.
+
+Note: Two clicks: the table, then the takeaway. The standard form with the unstated premise is the pool's reconstruction; "uniformity of nature" is Russell's phrase from 4A. If a student brings up astronomy (the sun will one day burn out; the Earth could stop turning), welcome it: it shows the conclusion is about the world, and that even our reasons for expecting the sun to burn out rest on past cases. "The future will be like the past" is loose on purpose (like in what way?): if a student presses, say that making it exact is part of the problem, and that the argument works for any version of it. The claim that there are only two ways of knowing is Hume's own division (sect. 4, pt. 1) and is stated as "there seem to be".
+
+---
+
+## Step 2: thinking alone cannot prove it
+
+<!-- outcome: 4 model -->
+
+<!-- .slide: class="compact" -->
+
+> That the sun will not rise to-morrow is no less intelligible a proposition, and implies no more contradiction than the affirmation, that it will rise.
+
+<p class="credit">David Hume [@hume-1748, sect. 4, pt. 1]</p>
+
+**In plain words:** "the sun will not rise tomorrow" makes sense. It does not contradict itself.
+
+<div class="fragment" data-fragment-index="1">
+
+| Statement | Say the opposite, and… | So thinking alone… |
+|---|---|---|
+| Every square has four corners. | you contradict yourself | **can** prove it |
+| The future will be like the past. | no contradiction: you can picture things changing | **cannot** prove it |
+
+</div>
+
+<p class="fragment" data-fragment-index="2"><strong>What this shows:</strong> "the future will be like the past" is not something we can work out by thinking. If we know it, we know it from experience.</p>
+
+Reading:
+Some things you can know just by thinking. Every square has four corners. Two plus three is five. No bachelor is married. You do not need to go and check squares. The mark of such a truth is what happens when you try to say the opposite: "this square has five corners" contradicts itself. A five-cornered square is not a square at all. You cannot even picture it.
+
+Now read Hume's sentence. Its words are old: "intelligible" means "makes sense", a "proposition" is a statement, and an "affirmation" is a statement that something is so. In plain words: "the sun will not rise tomorrow" makes just as much sense as "the sun will rise tomorrow", and it does not contradict itself. You can picture the dark morning easily. It would be astonishing. It is not impossible in the way a five-cornered square is impossible.
+
+Apply the same test to the unstated premise (click 1, second row). Say the opposite of "the future will be like the past": from tomorrow, things go differently. Bread stops feeding people; ice stops melting in warm rooms. That is wildly unlikely, we think. But it is not a contradiction. You can describe it and picture it. So the premise is not like "every square has four corners". No amount of thinking about the words "future" and "past" will prove that one resembles the other.
+
+What this shows: the unstated premise cannot be proven by thinking alone, because its opposite does not contradict itself. That leaves one way to know it. If we know that the future will be like the past, we know it from experience. Step 3 asks whether experience can do the job.
+
+Note: Two clicks: the table, then the takeaway. The quotation and its plain-words line come first. Quotation checked against Project Gutenberg ebook 9662, sect. 4, pt. 1, paragraph 21 (pool u04-hume-sun, checked: page; "to-morrow" as printed). The "in plain words" line is ours, on the slide because the sentence does not read cold. This is Hume's distinction between "relations of ideas" and "matters of fact"; the terms are not used with students. The square and the table are ours. If a student says "but physics proves the sun will rise", ask what the physics rests on: observations of past cases. That is step 3.
+
+---
+
+## Step 3: experience can prove it only in a circle
 
 <!-- outcome: 4 model -->
 
 ```passage marks=off
-"Going by experience has always worked before. So it will work next time."
+"The future has been like the past every time so far. So it will be next time."
 ```
 
 ```flow dir=right
-q: Why trust a step from past cases to the next case?   [question] @2
-a: Such steps have worked well in the past              [fact] @3
-c: So they will work next time                          [key] @4
+q: Why believe the future will be like the past?        [question] @2
+a: It always has been, so far                           [fact] @3
+c: So it will be next time                              [key] @4
 q -> a : because @3
 a -> c @4
-c --> q : but that is a step from past cases to the next case @5
+c --> q : but this step already assumes it @5
 ```
 
-<p class="fragment" data-fragment-index="6"><strong>What this shows:</strong> this reason is itself a step from past cases to the next case, so it cannot prove that such steps are safe. It does not show that trusting experience is unreasonable.</p>
+<p class="fragment" data-fragment-index="6"><strong>What this shows:</strong> the argument from experience uses the very premise it is meant to prove. It gives no independent reason.</p>
 
 Reading:
-Hume then asks what the step leans on. Written out, it leans on an unstated premise: **the future will be like the past** (Russell's "uniformity of nature" from 4A's opening). With that premise added, the argument would be valid. So everything hangs on it. How do we know the future will be like the past? Not by a guarantee: the last slide showed that denying it contradicts nothing. Then by experience?
+Step 2 left one way to know that the future will be like the past: experience. And here is the obvious argument from experience, the one on the slide. It is very likely the sentence you wrote down three slides ago: "because it always has". Every yesterday's tomorrow turned out like its yesterday. Predictions from experience have served us well: the bread fed us, the floor held, the sun rose. So the future will be like the past next time too.
 
-Here is the obvious answer, the one on the slide (click 2). Why trust the step from past cases to the next case? Because it has worked. Predictions from experience have served us well: the bread nourished, the floor held, the sun rose. So they will keep working (click 3).
+Follow it in the diagram. Why believe the future will be like the past (click 2)? Because it always has been, so far (click 3). So it will be next time (click 4).
 
-Now look at that last arrow (click 4). "They have worked in the past, so they will work next time" is itself a step from past cases to the next case. It is a prediction from a track record, exactly the kind of step that was in question. So the defense assumes what it was supposed to show. In lecture 3B's terms, the debate goes in a circle: no new reason has been given. Hume challenged anyone who thought there was a chain of reasoning from past to future to "produce that reasoning" [@hume-1748, sect. 4, pt. 2].
+Now look at that last step (click 5). "It always has been so far; so it will be next time" is itself a step from past cases to a new case. And step 1 showed that every such step leans on the unstated premise that the future will be like the past. So this argument needs, as a premise, the very thing it is trying to prove. It goes in a circle. In lecture 3B's terms, no new reason has been given. Compare someone who says "you can trust me", and when asked why, answers "because I'm telling you that you can".
 
-Hume's own view was that we cannot help making the step: custom, or habit, carries us from the past to the future, and we could not live otherwise. Philosophers since have offered many answers: that the step needs no further justification, that probability theory can do the work, that the question itself is confused. None has won general agreement, and this lecture will not pretend to settle it. The next two slides set out what his argument does show, and what it does not.
+The circle does not depend on how much experience you have. A million mornings of the future resembling the past are still a million past cases, and the step from them to the next case is still a step from past to future. Hume challenged anyone who thought there was a chain of reasoning from past to future to "produce that reasoning" [@hume-1748, sect. 4, pt. 2].
 
-What this shows: the defense "going by experience has always worked" is itself a step from past cases to the next case, the very kind of step it was meant to defend. So it gives no independent reason, and it cannot prove that such steps are safe. It does not show that trusting experience is unreasonable, or that anyone should stop doing it.
+What this shows: the argument from experience for "the future will be like the past" uses that same premise to get to its conclusion. So it gives no independent reason for it. Notice what has *not* been shown: nothing here says the premise is false, or that trusting experience is foolish.
 
-Note: Five clicks: the question, the answer, the conclusion, the dashed arrow back, the takeaway. The answer is on the slide plain first; it is the answer most students wrote on "Hume's question". "Produce that reasoning" is checked against Project Gutenberg ebook 9662, sect. 4, pt. 2 (pool u04-hume-challenge, checked: page); it reads cold, so it stays in the Reading without a gloss. The bread is Hume's own example in that passage (pool context). "Custom or habit" summarizes Hume's sect. 5 and is not quoted: Wikipedia-level. "The future will be like the past" is the pool's reconstruction, and "uniformity of nature" is Russell's phrase from 4A. The list of later answers is deliberately general; do not name a winner, because there is none.
+Note: Five clicks: the question, the answer, the conclusion, the dashed arrow back, the takeaway. The argument is on the slide in plain words first; it is the answer most students wrote on "Hume's question", so ask someone to read theirs out. "Produce that reasoning" is checked against Project Gutenberg ebook 9662, sect. 4, pt. 2 (pool u04-hume-challenge, checked: page); it reads cold, so it stays in the Reading without a gloss. The bread is Hume's own example in that passage (pool context). The "you can trust me" comparison is ours. Circular arguments get their own treatment in unit 11; here "goes in a circle" is used in 3B's sense only.
 
 ---
 
-## What Hume's argument shows
+## Hume's argument in one picture
 
 <!-- outcome: 4 teach -->
 
-| At the very least, it shows… | So… |
-|---|---|
-| No number of past cases **guarantees** the next. | For claims about the world, **likelihood** is the right standard. |
-| You cannot defend induction with induction. | Experience gives no proof that experience will hold. |
-| Strength cannot be read off the **form**. | To tell strong from weak, ask about the **content**. |
+```flow dir=down
+s: The sun has risen every morning so far. So it will rise tomorrow.    [fact]
+p: The future will be like the past. How do we know?                    [question] @2
+e: By experience? No. That argument uses the premise itself.            [out] @4
+t: By thinking alone? No. Its opposite contradicts nothing.             [out] @3
+c: So no argument proves that the future will be like the past.         [key] @5
+s -> p : leans on (step 1) @2
+p -> e : step 3 @4
+p -> t : step 2 @3
+e, t -> c @5
+row: t e
+```
+
+<p class="fragment" data-fragment-index="6"><strong>What this shows:</strong> Hume's argument is about what can be <strong>proven</strong>. We rely on a premise that no argument can establish without assuming it.</p>
 
 Reading:
-Philosophers still disagree about what exactly Hume proved. But at the very least, his argument shows three things, and the third is a lesson later philosophers drew from it rather than words of Hume's own.
+Here is the whole argument in one picture. Read it from the top.
 
-**No number of past cases guarantees the next.** A guarantee is the wrong thing to ask for in claims about the world: what will happen, what caused what, what is true of cases nobody has checked. The right standard is **likelihood**, which is what 4A called strength. "Science hasn't proven it" (4A's second mistake) asks for something no evidence about the world can give.
+At the top is the ordinary argument: the sun has risen every morning so far, so it will rise tomorrow. Step 1 (click 2): that argument leans on an unstated premise, that the future will be like the past. The same premise stands under every prediction and every generalization from cases. So everything depends on how we know it.
 
-**You cannot defend induction with induction.** The track record of predictions is real, but it cannot prove that the record will continue without assuming the very thing in question.
+There seem to be two ways we could know it, and the picture branches. Step 2 (click 3): by thinking alone? No. A truth of that kind has an opposite that contradicts itself, and "the future will be unlike the past" contradicts nothing. Step 3 (click 4): by experience? No. Any argument from experience is a step from past cases to new ones, so it uses the premise it is supposed to prove.
 
-**There is no purely formal way to tell a strong inductive step from a weak one.** Remember "same form, different strength": "every ice cube I have seen melted in a warm room" and "everyone I have met speaks English" have exactly the same form, and one is strong and the other weak. If the step from past to future were justified by its form, every argument of that form would be equally good. It is not. What makes the ice argument strong is what we know about ice and warmth, and what makes the English argument weak is what we know about where people live. So judging an inductive step always means asking about its content. That is why the method of counterexample, which works by changing the content and keeping the form, can test validity but not strength, and why units 6 to 10 give you questions about content: whether a sample is like the rest (unit 6), whether a source is reliable (unit 7), whether two cases are alike where it matters (unit 8), whether something else explains a link (unit 9), whether a rival explains the facts better (unit 10).
+Both branches are closed, and so the conclusion follows (click 5): no argument proves that the future will be like the past. This is called **Hume's problem**, or the problem of induction. Notice that Hume's own argument is one you can check with this unit's tools. It has a clear form: we could know the premise only by thinking or by experience; not by thinking; not by experience; so we have no argument for it. If you want to resist the conclusion, you have to reject one of those premises, and philosophers have tried each one. Some say there is a third way of knowing. Some say probability theory lets thinking alone do more than Hume allowed. Some say the step needs no further justification, and asking for one is a mistake. None of these answers has won general agreement, and this lecture will not pretend to settle it.
 
-Note: Attribution care: do not put "no formal test of strength" in Hume's mouth. Hume argued that the step from past to future cannot be shown to be reasonable by "demonstrative" reasoning or by experience without circularity; that strength is not a matter of form is what his argument shows at the very least, a lesson drawn by later philosophers (Nelson Goodman's "new riddle of induction", 1955, is the famous sharpening; do not cite it unless asked: it is not in the pool or refs). The unit list follows `course/PLAN.md`.
+Hume's own view was that we cannot help making the step. Custom, or habit, carries us from the past to the future, and we could not live otherwise. He kept expecting the sunrise.
+
+What this shows: Hume's argument is about what can be proven. We rely, in every step from experience, on a premise that no argument can establish without assuming it. The next slide says what follows from that for you, and what does not.
+
+Note: Five clicks: the unstated premise, the two closed branches one at a time, the conclusion, the takeaway. Point back to the three-step road map from "Hume's question": this is the same list as a picture. "Custom or habit" summarizes Hume's sect. 5 and is not quoted: Wikipedia-level. The list of later answers is deliberately general; do not name a winner, because there is none. "Hume's problem" is the key term (see the review slide). The gray boxes with a cross are the diagram's "ruled out" style, as in the unit 10 preview of rival explanations.
 
 ---
 
-## What it does not show
+## What Hume's argument shows, and what it does not
 
 <!-- outcome: 4 teach -->
 
-| Hume's argument does **not** show… | because… |
+<!-- .slide: class="compact" -->
+
+| At the very least, it shows… | It does **not** show… |
 |---|---|
-| that inductive arguments are worthless | you would still not step off a roof to test gravity |
-| that all inductive arguments are equally good | a long record and a single coin toss are not equally strong |
-| that we should stop expecting the sun to rise | likelihood is the right standard, and the sunrise passes it |
+| No number of past cases **guarantees** the next. For claims about the world, **likelihood** is the right standard. | that inductive arguments are worthless. You would still not step off a roof to test gravity. |
+| Experience cannot **prove** that experience will hold. | that we should stop expecting the sun to rise. The sunrise argument is as strong as arguments get. |
+| Strength cannot be read off the **form**. To tell strong from weak, ask about the **content**. | that all inductive arguments are equally good. A long record and one coin toss are not equally strong. |
 
 Reading:
-It is easy to take the wrong lesson from Hume, in either direction. So set out what does not follow.
+Philosophers still disagree about what exactly Hume proved. It is easy to take the wrong lesson from him, in either direction. So the slide sets out, side by side, what his argument shows at the very least, and what does not follow from it.
 
-His argument does **not** show that inductive arguments are worthless. You would not step off a roof to test whether gravity still works, and you would be right not to. Nor does it show that all inductive arguments are equally good. The chicken's hundreds of mornings and a single coin toss are both inductive evidence, and they are nothing like equally strong. If Hume's point made every inductive argument as good as every other, it would make Ida B. Wells's careful count of the Tribune's records no better than the rumors she refuted, and that is plainly wrong.
+**No number of past cases guarantees the next.** A guarantee is the wrong thing to ask for in claims about the world: what will happen, what caused what, what is true of cases nobody has checked. The right standard is **likelihood**, which is what 4A called strength. "Science hasn't proven it" (4A's second mistake) asks for something no evidence about the world can give. But this does **not** show that inductive arguments are worthless. You would not step off a roof to test whether gravity still works, and you would be right not to.
 
-And it does not show that you should stop expecting the sun to rise. Go back to the sentence you wrote two slides ago: "because it always has". That is not a proof, and Hume shows it cannot be made into one. But it is very strong inductive evidence, and strong evidence is what claims about the world allow. "It's all just induction" is never a reason to say "so anything goes". The question is always which inductive steps are strong, and why.
+**Experience cannot prove that experience will hold.** The track record of predictions is real, but it cannot prove that the record will continue without assuming the very thing in question. That does **not** mean you should stop expecting the sun to rise. Go back to the sentence you wrote down: "because it always has". That is not a proof, and Hume shows it cannot be made into one. But it is very strong inductive evidence, and strong evidence is what claims about the world allow.
 
-Note: Reference if short of time, but the course author wants this point made: it stops students concluding that "it's all just induction, so anything goes". Wells is a callback from 4A (registered with `also: ['04b']`).
+**There is no purely formal way to tell a strong inductive step from a weak one.** This third point is a lesson later philosophers drew from Hume's argument rather than words of his own. Remember "same form, different strength": "every ice cube I have seen melted in a warm room" and "everyone I have met speaks English" have exactly the same form, and one is strong and the other weak. If the step from past to future were justified by its form, every argument of that form would be equally good. It is not. What makes the ice argument strong is what we know about ice and warmth, and what makes the English argument weak is what we know about where people live. So judging an inductive step always means asking about its content. That is why the method of counterexample, which works by changing the content and keeping the form, can test validity but not strength. It is also why units 6 to 10 give you questions about content: whether a sample is like the rest (unit 6), whether a source is reliable (unit 7), whether two cases are alike where it matters (unit 8), whether something else explains a link (unit 9), whether a rival explains the facts better (unit 10).
+
+And that same point is why Hume does **not** show that all inductive arguments are equally good. The chicken's hundreds of mornings and a single coin toss are both inductive evidence, and they are nothing like equally strong. If Hume's point made every inductive argument as good as every other, it would make Ida B. Wells's careful count of the Tribune's records no better than the rumors she refuted, and that is plainly wrong. "It's all just induction" is never a reason to say "so anything goes". The question is always which inductive steps are strong, and why.
+
+Note: Read the table across, a row at a time: each thing shown is paired with the wrong lesson people draw from it. The course author wants the right-hand column made, not skipped: it stops students concluding that "it's all just induction, so anything goes". Attribution care: do not put "no formal test of strength" in Hume's mouth. Hume argued that the step from past to future cannot be shown to be reasonable by "demonstrative" reasoning or by experience without circularity; that strength is not a matter of form is what his argument shows at the very least, a lesson drawn by later philosophers (Nelson Goodman's "new riddle of induction", 1955, is the famous sharpening; do not cite it unless asked: it is not in the pool or refs). The unit list follows `course/PLAN.md`. Wells is a callback from 4A (registered with `also: ['04b']`).
 
 ---
 
@@ -1187,7 +1267,7 @@ Note: One minute.
 | **World table** | The Venn check written as a table, one case per row: each premise crosses out the cases it forbids. |
 | **Story** | A possible situation with the premises true and the conclusion false. For an inductive argument, ask how surprising it is. |
 | **Repair** | Writing in the general premise that makes the step follow. "All" makes it valid; the price is whether the premise is true. |
-| **Hume's problem** | No number of past cases guarantees the next; the defense "it has always worked" uses the step it defends. |
+| **Hume's problem** | Every step from past cases leans on "the future will be like the past". Thinking alone cannot prove that, and experience can prove it only in a circle. |
 
 Reading:
 This is your glossary for the lecture, alongside the terms from 4A (valid, invalid, strong, weak, sound, deductive, inductive, Venn diagram, count picture, general premise, the six families). If you can explain each term and give an example of your own, you are ready for the unit activity.
