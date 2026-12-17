@@ -22,6 +22,8 @@ Thousands of innocent people died in Lisbon. So no good and all-powerful God is 
 
 Q: What does this argument leave unsaid? Write down the claim it needs but never states.
 
+How do you find what an argument takes for granted, and decide whether it is true?
+
 Reading:
 On the morning of November 1, 1755, a great earthquake struck Lisbon, the capital of Portugal. It was All Saints' Day, a holy day, and many people were at Mass. Churches fell on the people inside them. About forty minutes later a tsunami poured into the harbor and the lower town, and candles lit for the holy day started fires that burned for days. Most of the city's buildings were destroyed. Nobody knows exactly how many died in Lisbon: careful estimates run from about ten thousand to forty thousand people.
 
@@ -29,30 +31,11 @@ News of the disaster spread across Europe, and so did an argument. Many people h
 
 People have argued about this for well over two thousand years. Long before Lisbon, the Book of Job in the Bible asked why a good man suffers. In 1779 the Scottish philosopher David Hume gave the old questions to a character called Philo: "Is he willing to prevent evil, but not able? then is he impotent. Is he able, but not willing? then is he malevolent. Is he both able and willing? whence then is evil?" [@hume-1779, part 10]. In plain words: if God wants to stop suffering but cannot, God is not all-powerful; if God can but will not, God is not good; if God both can and will, where does suffering come from?
 
+Almost nobody spells out every step of an argument. We leave out what seems too obvious to say, and usually that saves time and does no harm. But the part left unsaid is still part of the argument. If it is false, the argument fails, however true the parts you heard. "It's on sale, so buy it" takes for granted that you need the thing, and nobody had to defend that, because nobody said it.
+
 This lecture will not tell you who is right. It will show you where the argument's weight really rests. Look at it again. It has one premise and one conclusion. What does it need you to believe that it never says? Write your answer down and keep it: you will come back to it in every section.
 
 Note: Framing, for the teacher: this lecture finds what each side of the debate assumes; it does not settle whether God exists, and nothing in it should suggest that it does. Believers and non-believers have both worked on this problem for two thousand years; the deck names a serious reply from inside religious traditions and notes that believers, too, reject the claim that the earthquake was a punishment. Unit 3 maps the replies in full. Some students will have strong feelings either way; say at the start that every position in the room is welcome and that the skill is the same for all of them. Two minutes of writing, then a few answers. Good answers are some version of "a good and all-powerful God would not let that happen". The slide passage is written for the course. Facts: Wikipedia, "1755 Lisbon earthquake" (date, All Saints' Day, the tsunami about 40 minutes later, candles starting the fire, 85% of buildings destroyed, Pereira's estimate of 30,000 to 40,000 dead in Lisbon); T. D. Kendrick, *The Lisbon Earthquake* (American edition 1957), pp. 58–59 on archive.org (https://archive.org/stream/lisbonearthquake010555mbp/lisbonearthquake010555mbp_djvu.txt), for the lower estimate of 10,000 to 15,000 and for "a great many were killed in the churches … because of the big attendances at the morning Masses on All Saints' Day". Do not repeat the often-told claim that every church fell at the moment of the Elevation; it is not in these sources. Hume's sentences are checked against Project Gutenberg ebook 4583, Part X; the sentence before them, which names a Greek philosopher, is left out because the quotation starts after it. The design argument is unit 8; do not bring it in here.
-
----
-
-## Why this matters
-
-<!-- outcome: none -->
-
-| What you hear | What it takes for granted |
-|---|---|
-| "It's on sale. Buy it." | You need it. |
-| "She's a doctor, so she must be right about this." | This is a question doctors are expert in. |
-| "Nothing has gone wrong yet, so it's safe." | What hasn't gone wrong won't go wrong. |
-
-Most arguments rest on something nobody says out loud.
-
-Reading:
-Almost nobody spells out every step of an argument. We leave out what seems too obvious to say, and usually that saves time and does no harm. But the part left unsaid is still part of the argument. If it is false, the argument fails, however true the parts you heard.
-
-Look at the right-hand column. Each claim there is doing real work, and each is open to doubt. Nobody had to defend it, because nobody said it. This lecture is about finding these silent premises, saying them out loud, and then asking whether they are true. The third row comes back later in the lecture, at NASA in 1986.
-
-Note: One minute. Ask for one more row from the students' own week.
 
 ---
 

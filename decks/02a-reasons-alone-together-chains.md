@@ -12,6 +12,8 @@ Note: 75 minutes. Opening 6 · The cover test on harder cases 12 · Separate and
 
 <!-- outcome: none -->
 
+<!-- .slide: class="compact" -->
+
 <img class="sticker" src="deck-images/u02/sleeping-dog.png" alt="A stable dog asleep on straw">
 
 A racehorse has vanished. A police inspector asks Sherlock Holmes:
@@ -25,33 +27,16 @@ A racehorse has vanished. A police inspector asks Sherlock Holmes:
 
 Q: What could a dog that did nothing tell a detective? Write down your guess, and why.
 
+When one reason turns out to be false, what is left of the argument?
+
 Reading:
 Sherlock Holmes is the detective in Arthur Conan Doyle's stories, which first appeared in the 1880s and 1890s. In "Silver Blaze" (1892) the favorite for a big race disappears from a stable on Dartmoor, in the south-west of England, on the night before the stable-boy is found drugged and the trainer, John Straker, is found dead on the moor. The local police inspector, Gregory, has a suspect in custody. Holmes is more interested in something that did not happen.
 
 Write down what you think the dog's silence could show, and why. Keep what you write. By the end of the lecture you will see how Holmes's answer fits into a larger argument, built from reasons that work alone, reasons that work together, and reasons that lead to other reasons.
 
-Note: Two minutes of writing, then a few guesses. Don't give the answer; it comes in the putting-it-together section. The exchange is checked against the Project Gutenberg text of The Memoirs of Sherlock Holmes (ebook 834), "Silver Blaze"; quotation marks normalized to straight ones, speaker labels added, and "remarked Sherlock Holmes" dropped from the last line.
+Holmes's case rests on several reasons, and so do a doctor's diagnosis, a court case, a news story and a friend's advice. When you learn that one of those reasons is false, you need to know what that does to the conclusion. Sometimes nothing much changes, because the other reasons still stand. Sometimes the whole case collapses. Which one happens depends on how the reasons fit together, and that is what this lecture is about. It also tells you where to push when you disagree with someone.
 
----
-
-## Why this matters
-
-<!-- outcome: none -->
-
-Arguments that matter usually give more than one reason. Sooner or later, one of them turns out to be false.
-
-| If one reason fails and the reasons work… | What is left? |
-|---|---|
-| **separately** | the other reasons still stand |
-| **together** | the whole reason falls |
-| **in a chain** | everything resting on the broken link falls |
-
-Reading:
-A doctor's diagnosis, a court case, a news story and a friend's advice usually rest on several reasons, not one. When you learn that one of those reasons is false, you need to know what that does to the conclusion. Sometimes nothing much changes: there were other reasons, and they still stand. Sometimes the whole case collapses. Which one happens depends on how the reasons fit together, and that is what this lecture is about.
-
-The same knowledge tells you where to push when you disagree with someone. If their reasons work together, you only need to knock out one of them. If they work separately, you will have to deal with each.
-
-Note: One minute. Last lecture taught separate and shared arrows and the cover test on two-premise arguments; this lecture takes the test to harder cases, shows what a false premise does to each shape, and adds chains.
+Note: Two minutes of writing, then a few guesses. Don't give the answer; it comes in the putting-it-together section. Lecture 1A taught separate and shared arrows and the cover test on two-premise arguments; this lecture takes the test to harder cases, shows what a false premise does to each shape, and adds chains. The exchange is checked against the Project Gutenberg text of The Memoirs of Sherlock Holmes (ebook 834), "Silver Blaze"; quotation marks normalized to straight ones, speaker labels added, and "remarked Sherlock Holmes" dropped from the last line.
 
 ---
 

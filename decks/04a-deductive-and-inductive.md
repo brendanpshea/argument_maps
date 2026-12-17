@@ -4,7 +4,7 @@
 
 Unit 4: Guarantee and Likelihood
 
-Note: 75 minutes. Opening: Russell's chicken, why this matters, the roadmap 6 · The test 10 · Guarantee: arguments about groups, the Venn diagram, valid, invalid, sound 14 · Likelihood: "most", strong and weak, new information 10 · Arguments that are almost always inductive 16 · Which standard? 10 · A real case: Ida B. Wells 6 · Close 3. The deck doubles as the textbook chapter, so it is longer than you will show: slides marked "Reference" in their notes can be left for the reading. The outcomes slide shows the roadmap. Students arrive from unit 3 able to map an argument, supply an unstated premise (2B) and say where an objection lands (3A). This lecture makes 1A's first question exact. Its one big idea is a single test: imagine the premises true; could the conclusion still be false? Three answers give three verdicts: no, never (a guarantee: valid); yes, but it would be surprising (likely: strong); yes, easily (weak). Vocabulary taught: valid and invalid, strong and weak, sound, deductive and inductive (the standard an argument aims at), general premise. Not taught: cogent, figures, moods, rules, symbols; "counterexample" is named once, in passing, and lecture 4B teaches it. Students DRAW Venn diagrams here, as a paper procedure (two circles; "all" and "x is an A" premises; shading means empty; the mark on the line when the premises leave it open), and READ count pictures (dots) for "most" arguments, which are not a test of validity. 4B extends the procedure ("no" premises, three circles) and teaches the counterexample. Hume and "where does 'all' come from?" are 4B: one forward sentence only. **The Ida B. Wells case is about lynching** (the killing of Black Americans by white mobs, 1880s–1890s). The slides keep to Wells's figures and her reasoning, with no graphic detail; read the notes on the Wells slides before class, and give students a sentence of warning when you reach it. Voices: Bertrand Russell, Juvenal, Lewis Carroll, Arthur Conan Doyle (Holmes), Irving Fisher, Ida B. Wells; in the practice sets, characters from *Alice in Wonderland*, *Through the Looking-Glass*, *The Wonderful Wizard of Oz* and *Peter Pan* (all public domain as books; the films are not, and nothing is drawn from them). Made-up arguments have no speakers, and forms are named by subject (the Pier 2 form) or written out, never after a person. The names inside arguments come from the lecture's sources: Charles (Carroll's real first name) and Dora (Russell's second wife). "Irving" is kept for Fisher, and the practice-world characters (Alice, Dorothy, Wendy) appear only in the practice sets and the two Carroll worked examples.
+Note: 75 minutes. Opening: Russell's chicken, the roadmap 6 · The test 10 · Guarantee: arguments about groups, the Venn diagram, valid, invalid, sound 14 · Likelihood: "most", strong and weak, new information 10 · Arguments that are almost always inductive 16 · Which standard? 10 · A real case: Ida B. Wells 6 · Close 3. The deck doubles as the textbook chapter, so it is longer than you will show: slides marked "Reference" in their notes can be left for the reading. The outcomes slide shows the roadmap. Students arrive from unit 3 able to map an argument, supply an unstated premise (2B) and say where an objection lands (3A). This lecture makes 1A's first question exact. Its one big idea is a single test: imagine the premises true; could the conclusion still be false? Three answers give three verdicts: no, never (a guarantee: valid); yes, but it would be surprising (likely: strong); yes, easily (weak). Vocabulary taught: valid and invalid, strong and weak, sound, deductive and inductive (the standard an argument aims at), general premise. Not taught: cogent, figures, moods, rules, symbols; "counterexample" is named once, in passing, and lecture 4B teaches it. Students DRAW Venn diagrams here, as a paper procedure (two circles; "all" and "x is an A" premises; shading means empty; the mark on the line when the premises leave it open), and READ count pictures (dots) for "most" arguments, which are not a test of validity. 4B extends the procedure ("no" premises, three circles) and teaches the counterexample. Hume and "where does 'all' come from?" are 4B: one forward sentence only. **The Ida B. Wells case is about lynching** (the killing of Black Americans by white mobs, 1880s–1890s). The slides keep to Wells's figures and her reasoning, with no graphic detail; read the notes on the Wells slides before class, and give students a sentence of warning when you reach it. Voices: Bertrand Russell, Juvenal, Lewis Carroll, Arthur Conan Doyle (Holmes), Irving Fisher, Ida B. Wells; in the practice sets, characters from *Alice in Wonderland*, *Through the Looking-Glass*, *The Wonderful Wizard of Oz* and *Peter Pan* (all public domain as books; the films are not, and nothing is drawn from them). Made-up arguments have no speakers, and forms are named by subject (the Pier 2 form) or written out, never after a person. The names inside arguments come from the lecture's sources: Charles (Carroll's real first name) and Dora (Russell's second wife). "Irving" is kept for Fisher, and the practice-world characters (Alice, Dorothy, Wendy) appear only in the practice sets and the two Carroll worked examples.
 
 ---
 
@@ -20,6 +20,8 @@ Note: 75 minutes. Opening: Russell's chicken, why this matters, the roadmap 6 ·
 
 Q: Every day of its life, the chicken was fed, and it expected to be fed the next day. Was its reasoning bad? Write down your answer and one reason.
 
+When do reasons guarantee a conclusion, and when do they only make it likely?
+
 Reading:
 In 1912 the British philosopher Bertrand Russell wrote a short book called *The Problems of Philosophy*, and in its chapter on how we learn from experience he told the story of a chicken. Every morning the farmer comes with food. The chicken comes to expect him, and it is right, day after day. Then one morning the farmer comes and kills it.
 
@@ -27,30 +29,9 @@ Russell's sentence goes on, drily, to say that the chicken would have done well 
 
 So: was the chicken's reasoning bad? It was wrong in the end. But was it bad reasoning, or good reasoning that happened to fail? Write your answer down and keep it. Later in this lecture you will have the words to answer it exactly.
 
+Every day you hear reasons offered for conclusions: at work, in sport, in the news, in your group chats. Some of those reasons settle the matter. Some make the conclusion likely. Some barely touch it. This lecture gives you one question that tells them apart, and the words to say which is which. Then, when someone says "this proves it", you will be able to tell whether it does.
+
 Note: Two minutes of writing, then a few answers; do not resolve it here. It is answered on "New information: the chicken again", and the chicken returns as the example of prediction among the inductive families. Good first answers split: "bad, it died" and "fine, it had every reason". Both contain half the answer. Quotation checked against Project Gutenberg ebook 5827, ch. 6 "On Induction" (pool u04-russell-chicken, checked: page). The slide trims the sentence after "instead" (marked with "…"), because "more refined views as to the uniformity of nature" cannot be read cold; the Reading quotes that clause and glosses it. Russell (1872–1970): Wikipedia-level fact.
-
----
-
-## Why this matters
-
-<!-- outcome: none -->
-
-| What you hear | Grant the reasons. Could the conclusion still be false? |
-|---|---|
-| "Everyone on the night shift gets the overtime rate. You're on the night shift. So you'll get it." | **No.** If the reasons are true, so is the conclusion. |
-| "The team has won its last eight home games, so it'll win on Saturday." | **Yes,** but it would be a surprise. |
-| "The new coach wears lucky socks, so we'll win on Saturday." | **Yes,** easily. |
-
-Three kinds of step: each needs a different kind of checking.
-
-Reading:
-Every day you hear reasons offered for conclusions: at work, in sport, in the news, in your group chats. Some of those reasons settle the matter. Some make the conclusion likely. Some barely touch it. This lecture gives you one question that tells them apart, and the words to say which is which.
-
-Look at the three rows. In the first, if the reasons are true, the conclusion cannot be false: the only way to escape it is to doubt a reason (perhaps you are not really on the night shift). In the second, the reasons could all be true and the team still lose, but that would be a surprise. In the third, the reasons could be true and the conclusion false without anyone being surprised at all.
-
-Knowing which kind you face tells you what to do. With the first, check the reasons and you are done. With the second, take the conclusion seriously but stay ready for a surprise, and ask what else you know. With the third, look for better reasons. And when someone says "this proves it", you will be able to tell whether it does. The next slide sets out the plan.
-
-Note: One minute. Ask which row the students would bet money on, and why not the first. The first row's rule is invented for the course.
 
 ---
 

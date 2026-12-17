@@ -4,7 +4,7 @@
 
 Unit 3: Objections and Replies
 
-Note: 75 minutes. Opening: the hearing on Data 4 · What a reply can do, with one return to Lisbon 18 · Reading the marks 10 · Anticipated objections, the full exchange on Data and the three words for where a debate stands 16 · Settled and open debates: smoking, the room, the chatbot Try-it 17 · Procedure, practice and review 10. The deck doubles as the textbook chapter, so it is longer than you will show: slides marked "Reference" in their notes can be left for the reading. Students arrive from 3A able to say where an objection lands (a stated premise, or the supplied premise behind "that doesn't follow") and to spot counterfeits. The one big idea here: an objection is itself a small argument, so everything from 3A applies to it. A reply is an objection aimed at an objection, and it has a target too: the objection's own claim (say it is false: "deny it") or the objection's step (say it is true but doesn't hurt the argument: grant it, supply the premise the objection needs, test it: "it falls short"). The third honest move is to accept it and change the plan or the argument ("concede and repair"), taught as respectable, not as losing. The deck leads with these plain descriptions, which the unit activity uses, and keeps the three short labels attached to them. The map tool draws an objection to an objection as "rebuts" and marks claims "? challenged" or "✓ answered"; the lecture teaches students to read those marks as the state of the debate, not a verdict. Then: settled, open or stalled, judged by what is left standing. Threads: the hearing on Data (opens the lecture, resolved in the full-exchange block, and the first debate the words settled, open and stalled are applied to), one brief planned return to the Lisbon argument (registered with `also: [3]`, one slide), Wollstonecraft's anticipated objection, smoking and lung cancer (a debate that closed), Searle's room (one still open). Rule followed throughout: every new argument gets a context slide before its map, and each later slide adds one box, introduced in words on the slide. Voices: Mary Wollstonecraft, R. A. Fisher, Jerome Cornfield, John Searle, Daniel Dennett; in the hearing Picard, the judge Phillipa Louvois and Guinan; in a reading, Elizabeth Anscombe and C. S. Lewis; in the practice sets, crews from Star Trek, Star Wars, The Martian and Dune. Names in the made-up everyday examples come from the lecture's sources: Eliza and Fanny (Wollstonecraft's sister and her closest friend), Phillipa (the judge) and Melinda (Snodgrass, who wrote the episode); Ronald (Fisher), Jerome (Cornfield), Richard Doll and Austin Bradford Hill (the British smoking studies): four women and four men.
+Note: 75 minutes. Opening: the hearing on Data 3 · What a reply can do, with one return to Lisbon 18 · Reading the marks 10 · Anticipated objections, the full exchange on Data and the three words for where a debate stands 16 · Settled and open debates: smoking, the room, the chatbot Try-it 17 · Procedure, practice and review 10. The deck doubles as the textbook chapter, so it is longer than you will show: slides marked "Reference" in their notes can be left for the reading. Students arrive from 3A able to say where an objection lands (a stated premise, or the supplied premise behind "that doesn't follow") and to spot counterfeits. The one big idea here: an objection is itself a small argument, so everything from 3A applies to it. A reply is an objection aimed at an objection, and it has a target too: the objection's own claim (say it is false: "deny it") or the objection's step (say it is true but doesn't hurt the argument: grant it, supply the premise the objection needs, test it: "it falls short"). The third honest move is to accept it and change the plan or the argument ("concede and repair"), taught as respectable, not as losing. The deck leads with these plain descriptions, which the unit activity uses, and keeps the three short labels attached to them. The map tool draws an objection to an objection as "rebuts" and marks claims "? challenged" or "✓ answered"; the lecture teaches students to read those marks as the state of the debate, not a verdict. Then: settled, open or stalled, judged by what is left standing. Threads: the hearing on Data (opens the lecture, resolved in the full-exchange block, and the first debate the words settled, open and stalled are applied to), one brief planned return to the Lisbon argument (registered with `also: [3]`, one slide), Wollstonecraft's anticipated objection, smoking and lung cancer (a debate that closed), Searle's room (one still open). Rule followed throughout: every new argument gets a context slide before its map, and each later slide adds one box, introduced in words on the slide. Voices: Mary Wollstonecraft, R. A. Fisher, Jerome Cornfield, John Searle, Daniel Dennett; in the hearing Picard, the judge Phillipa Louvois and Guinan; in a reading, Elizabeth Anscombe and C. S. Lewis; in the practice sets, crews from Star Trek, Star Wars, The Martian and Dune. Names in the made-up everyday examples come from the lecture's sources: Eliza and Fanny (Wollstonecraft's sister and her closest friend), Phillipa (the judge) and Melinda (Snodgrass, who wrote the episode); Ronald (Fisher), Jerome (Cornfield), Richard Doll and Austin Bradford Hill (the British smoking studies): four women and four men.
 
 ---
 
@@ -20,38 +20,18 @@ Note: 75 minutes. Opening: the hearing on Data 4 · What a reply can do, with on
 **Maddox:** [p1: Data is a machine, designed and built by a man]. [p2: Whatever people make is property, not a person]. {So} [c: Data is property, and he can be taken apart for study].
 ```
 
+**This lecture's question:** once someone has objected to an argument, how do you tell whether the objection has been answered?
+
 Q: How would you answer this argument? Write down your answer, and say which part of the argument it aims at.
 
 Reading:
 In a 1989 episode of *Star Trek: The Next Generation* called "The Measure of a Man", the crew of the starship *Enterprise* face a question with no laser fight in it [@snodgrass-1989]. Data is an android, a machine built to look and act like a person, and he is an officer on the ship. A scientist wants to switch him off and take him apart, to learn how to build more like him. Data refuses, because he does not trust that he would come back the same. The scientist says Data has no right to refuse: he is a machine, and machines are property. A hearing is called to decide. You do not need to have seen the episode; everything you need is on the slide.
 
-The passage gives the scientist's side in plain words written for this course, not lines from the episode. Read it and decide how you would answer it. Lecture 3A gave you the question to ask first: where would your answer land? On the first premise, the second, or nowhere? Write your answer down and keep it. This lecture does not settle the hearing straight away. First it shows what an answer to an objection can do, and how to draw one; then it comes back to Data and builds the whole exchange, one layer at a time.
+The passage gives the scientist's side in plain words written for this course, not lines from the episode. Read it and decide how you would answer it. Lecture 3A gave you the question to ask first: where would your answer land? On the first premise, the second, or nowhere? Write your answer down and keep it. Lecture 3A was about the first move against an argument: the objection. But arguments do not stop there. Someone objects, the arguer answers back, and the objector answers that. You hear these exchanges every day, at work, at home, in sport and in the news, and it is easy to feel that whoever spoke last has won. A debate is not like that. If an objection has not been answered, it still stands, however many words came after it. So this lecture's question is: once someone has objected, how do you tell whether the objection has really been answered?
+
+This lecture does not settle the hearing straight away. First it shows what an answer to an objection can do, and how to draw one; then it comes back to Data and builds the whole exchange, one layer at a time.
 
 Note: Two minutes. Pose the question only; do not resolve it here. It is resolved from "The case against Data" to "The ruling". Collect a few answers and park them. Good answers grant P1 and aim at P2 ("being made by someone doesn't make you property"). Expect "but he has feelings": ask which box that lands on (it is a reason to doubt that he is not a person, which the hearing reaches later). Episode facts follow Wikipedia, "The Measure of a Man (Star Trek: The Next Generation)" (written by Melinda M. Snodgrass, aired February 13, 1989); nothing is quoted, because the episode is in copyright, and Data is not drawn: the sticker is a generic robot.
-
----
-
-## Why this matters
-
-<!-- outcome: none -->
-
-| What you hear, after an objection | What it does |
-|---|---|
-| "No, the tournament moved to Sunday." | Says the objection is false (**deny it**). |
-| "True, but the market opens on holidays." | Says it is true, but doesn't hurt the argument (**it falls short**). |
-| "Fair point. I'll change the plan." | Accepts it and changes the plan (**concede and repair**). |
-| "You always say that." | Nothing: the objection still **stands**. |
-
-What decides a debate is what is left standing, not who speaks last.
-
-Reading:
-Lecture 3A was about the first move against an argument: the objection. But arguments do not stop there. Someone objects, and the arguer answers back; then the objector answers that. Every day you hear these answers at work, at home, in sport and in the news, and you make them yourself.
-
-The table shows the moves this lecture is about. Some answers say the objection is false. Some say it is true, but show that it doesn't hurt the argument. Some accept it and change the plan, which is not losing: it is how arguments get better. Each move also has a short name, in bold, that you will see through the lecture. And some answers sound like answers but have nothing in them, so the objection is left exactly where it was.
-
-That last row matters most. People often feel that whoever spoke last has won. A debate is not like that. If an objection has not been answered, it still stands, however many words came after it. Once you can see what is left standing, you can tell when a question really has been settled, and when people are only going in circles.
-
-Note: One minute. Ask for an argument from the news this week where someone "had the last word" but did not answer the objection. Each row's example reappears later in the deck.
 
 ---
 
@@ -295,7 +275,7 @@ Note: Reference if short of time. Written for the course. Two maps side by side;
 
 ---
 
-## Lisbon: what the free-will reply needs
+## Lisbon: a reply and a rebuttal
 
 <!-- outcome: 1, 2 model -->
 
@@ -303,26 +283,34 @@ Note: Reference if short of time. Written for the course. Two maps side by side;
 
 **Augustine's reply (3A):** suffering is the price of a world with free creatures in it.
 
+**The critics' rebuttal:** no free creature caused the earthquake.
+
 ```argmap
 C*: No good and all-powerful God is watching over the world
 P: Thousands of innocent people died in Lisbon
 U (unstated): A good and all-powerful God would not let thousands of innocent people die like this
 O: Suffering is the price of a world with free creatures in it     @2
 OU (unstated): The deaths at Lisbon were part of that price          @2
+R: No free creature caused the earthquake                         @3
 P + U -> C
 O + OU -x U   @2
+R -x OU       @3
 ```
 
-To land on Lisbon, the free-will reply needs a premise it does not state.
+<p class="fragment" data-fragment-index="4"><strong>What this shows:</strong> the free-will reply needs a premise it does not state, and that premise is where the rebuttal lands.</p>
 
 Reading:
 In lecture 3A you placed the famous replies to the Lisbon argument, which runs: thousands of innocent people died in the earthquake of 1755, so no good and all-powerful God is watching over the world. None of the replies denied the deaths; all of them aimed at the dashed box, the premise you supplied in 2B. One was Augustine's: suffering is the price of a world with free creatures in it. A world where people can choose is better than one where they cannot, even though some choose to do harm. The two lines on the slide recall both, in plain words written for the course.
 
 Now treat that reply as you have just learned to treat any objection: as a small argument with a step. Grant it: suppose freedom really is worth its price. Could the dashed box still be true, at least for Lisbon? Yes, unless the deaths at Lisbon were part of that price. So the free-will reply needs a premise it does not say: the deaths at Lisbon were part of the price of a world with free creatures. On the map it goes in a dashed box beside the reply, and the two share the arrow.
 
-Supplying it is charity, not a trick. It is what the reply has to hold to answer the Lisbon argument at all, and Augustine did hold something like it: as 3A said, he traced even suffering from nature back to the first misuse of freedom. It is also where critics aimed. Many answered that no free creature caused the earthquake, so the dashed box is false; Augustine's followers and others have replied to that in turn, and the exchange goes on today. As in 2B and 3A, this lecture takes no side on whether God exists.
+Supplying it is charity, not a trick. It is what the reply has to hold to answer the Lisbon argument at all, and Augustine did hold something like it: as 3A said, he traced even suffering from nature back to the first misuse of freedom.
 
-Note: Two clicks; the second adds the free-will reply with its supplied premise. This is the lecture's one return to the problem of evil (registered with `also: [3]`); keep it to this slide. The two-line recap is course-written (2B's argument and 3A's reply), not a quotation; it is plain text, not a passage block, because the passage itself is 2B's. The map is 3A's ("Worked example: Augustine and Julian of Norwich") with only the free-will reply kept. Augustine is described, not quoted, after Wikipedia, "Augustinian theodicy". The critics' answer (no free creature caused the earthquake) is mentioned, not mapped. Framing as before: every position in the room is welcome.
+It is also where critics aimed (click 3). The best-known rebuttal grants that freedom is worth its price, and denies the supplied premise: no free creature caused the earthquake. Wars and murders may be the price of free choice, the critics said, but nobody chose the earthquake, so the deaths at Lisbon were not part of that price. On the map the rebuttal is an objection to an objection, and it lands on the dashed box beside the free-will reply. Look at what that does. If the rebuttal stands, the free-will reply no longer reaches the Lisbon argument, and the Lisbon argument's own supplied premise is back in play. The exchange did not stop there either: Augustine's followers and others have replied to the rebuttal in turn, and the debate goes on today. As in 2B and 3A, this lecture takes no side on whether God exists.
+
+What this shows: the free-will reply answers the Lisbon argument only with the help of a premise it does not state, that the deaths at Lisbon were part of the price of freedom. Once that premise is written down, you can see exactly where the rebuttal lands, and what a defender of the reply would have to answer next.
+
+Note: Four clicks: the free-will reply with its supplied premise (2), the critics' rebuttal (3), the takeaway (4). The rebuttal line is course-written, not a quotation; it is the standard objection that the free-will defense does not cover natural evil (Wikipedia, "Problem of evil", natural evil). "Replying to a reply" gets its own worked example later; here the rebuttal is shown so the exchange is not left looking finished. This is the lecture's one return to the problem of evil (registered with `also: [3]`); keep it to this slide. The two-line recap is course-written (2B's argument and 3A's reply), not a quotation; it is plain text, not a passage block, because the passage itself is 2B's. The map is 3A's ("Worked example: Augustine and Julian of Norwich") with only the free-will reply kept. Augustine is described, not quoted, after Wikipedia, "Augustinian theodicy". Framing as before: every position in the room is welcome.
 
 ---
 

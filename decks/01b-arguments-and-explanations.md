@@ -25,34 +25,16 @@ Vienna, 1846. The largest maternity hospital in the world has two clinics, side 
 
 Q: Nobody doubted these figures. Write down one thing that might account for the difference.
 
+The question was why. What makes an answer to "why?" a good one?
+
 Reading:
 The Vienna General Hospital gave free care to poor women giving birth and used them to train doctors and midwives. Its two clinics admitted patients on alternate days, so the women in each were much the same. Yet a woman sent to the First Clinic was about four times as likely to die of "childbed fever", an infection that set in a day or two after the birth. Women in Vienna knew it. Some gave birth in the street on the way in, to avoid the First Clinic.
 
 A 28-year-old junior doctor in the First Clinic, Ignaz Semmelweis, set out to find the reason. Write down your own guess before reading on. We will come back to his search several times, because it shows every skill in this lecture at work.
 
-Note: Two minutes of writing, then collect guesses on the board and keep them; they are used again in the block on testing explanations. The figures are approximate and follow Hempel's account, which draws on Semmelweis's own tables.
+There are two different things you can want to know about a claim: whether it is true, and why it is so. Last lecture was about the first. Semmelweis's problem was the second, and so is a mechanic's, a historian's, a doctor's, and yours whenever something goes wrong and you want to know the reason. The two are easy to confuse, because the same words do both jobs: last lecture said that "because" often marks a premise, and this lecture shows when it does not. Mixing them up leads to real mistakes. People take an account of why something happened as proof that it did happen, or an account of why someone believes a thing as proof that the belief is false.
 
----
-
-## Why this matters
-
-<!-- outcome: none -->
-
-| Is it true? | Why is it so? |
-|---|---|
-| "You should take an umbrella, **because** it's going to rain." | "The glass broke **because** it fell." |
-| An **argument**: last lecture | An **explanation**: this lecture |
-
-The same word, two different jobs.
-
-Reading:
-There are two different things you can want to know about a claim: whether it is true, and why it is so. Last lecture was about the first. Semmelweis's problem was the second, and so is a mechanic's, a historian's, a doctor's, and yours whenever something goes wrong and you want to know the reason. The two are easy to confuse, because the same words do both jobs.
-
-Last lecture we said that "because" often marks a premise, and then admitted that sometimes it does not. Nobody who says "the glass broke because it fell" is trying to persuade you that the glass broke. The pieces are on the floor. The sentence is doing a different job: it says why.
-
-Saying why is called explaining, and it is as common as arguing. Mixing the two up leads to real mistakes. People take an account of why something happened as proof that it did happen. They take an account of why someone believes a thing as proof that the belief is false. This lecture is about telling the two apart, and about what to ask of an explanation once you have found one.
-
-Note: One minute. Write "TRUE?" and "WHY?" on the board and leave them up.
+Note: Two minutes of writing, then collect guesses on the board and keep them; they are used again in the block on testing explanations. Then write "TRUE?" and "WHY?" on the board and leave them up: later slides point at them. The figures are approximate and follow Hempel's account, which draws on Semmelweis's own tables.
 
 ---
 

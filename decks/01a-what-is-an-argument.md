@@ -12,6 +12,8 @@ Note: 75 minutes. Opening 6 · Argument or not 10 · Conclusion and premises 16 
 
 <!-- outcome: none -->
 
+<img class="sticker" src="deck-images/u01/socrates.png" alt="Cartoon of Socrates">
+
 Athens, 399 BCE. Socrates, aged seventy, is on trial for his life. He tells the jury he is not afraid:
 
 > To fear death is to think you are wise when you are not, because it is to think you know what you don't know. Nobody knows whether death might be the greatest good that can happen to a person. Yet people fear it as if they knew for certain that it is the greatest evil.
@@ -20,34 +22,16 @@ Athens, 399 BCE. Socrates, aged seventy, is on trial for his life. He tells the 
 
 Q: Do you agree with him? Write down one sentence saying why, or why not.
 
+What exactly are his reasons, and are they any good?
+
 Reading:
 We begin with an argument that is about 2,400 years old and still worth arguing with. Socrates was a philosopher in Athens who spent his days asking people for the reasons behind their beliefs. At seventy he was charged with corrupting the young and tried before a jury of 501 citizens. The penalty his accusers wanted was death. In his defense speech he said that fearing death makes no sense, and he gave the reason you see here.
 
 Read it twice. Then write down whether you agree and why. Keep what you write: by the end of this lecture you will be able to say exactly which part of his reasoning you accept or reject.
 
-Note: Two minutes of writing, then a few answers. Don't resolve it. Most first answers react to the conclusion ("of course death is bad"); by the end students should be able to point at a premise. The translation is ours, simplified; compare any published version at 29a–b.
+This lecture is not about Socrates. It is about a skill he thought was the center of a good life: asking what the reasons are for a claim, and whether they are any good. He famously said that a life without that kind of examination is not worth living [@plato-apology, 38a]. You don't need to go that far to see the point. A doctor recommends a treatment, a video says a food is poisoning you, a candidate says a policy will make you safer. Most of what you believe about health, money, politics and other people came to you as somebody's claim, with or without reasons attached. We will use a few of Socrates' arguments as examples, alongside arguments from detectives, courts and current debates, because they are short, clear, and open to challenge.
 
----
-
-## Why this matters
-
-<!-- outcome: none -->
-
-<img class="sticker" src="deck-images/u01/socrates.png" alt="Cartoon of Socrates">
-
-On trial for his life, Socrates gave **reasons**. You are handed reasons all day:
-
-- A doctor recommends a treatment.
-- A video says a food is poisoning you.
-- A candidate says a policy will make you safer.
-- A friend says you should take the job.
-
-Reading:
-This lecture is not about Socrates. It is about a skill he thought was the center of a good life: asking what the reasons are for a claim, and whether they are any good. He famously said that a life without that kind of examination is not worth living [@plato-apology, 38a]. You don't need to go that far to see the point. Most of what you believe about health, money, politics and other people came to you as somebody's claim, with or without reasons attached.
-
-We will use a few of Socrates' arguments as examples today, alongside arguments from detectives, courts and current debates, because they are short, clear, and open to challenge.
-
-Note: One minute. The message for students: he is a source of examples, not the topic.
+Note: Two minutes of writing, then a few answers. Don't resolve it. The message for students: Socrates is a source of examples, not the topic. Most first answers react to the conclusion ("of course death is bad"); by the end students should be able to point at a premise. The translation is ours, simplified; compare any published version at 29a–b.
 
 ---
 

@@ -121,8 +121,6 @@ topics:
   - { id: nba-height,      unit: 4, home: 04a, match: ['\bNBA\b'] }
   - { id: bike-helmet,     unit: 4, home: 04a, match: [helmet] }
   - { id: trade-school-electrician, unit: 4, home: 04a, match: [trade school, breaker panel] }
-  - { id: night-shift-overtime, unit: 4, home: 04a, match: [night shift, overtime rate] }
-  - { id: home-games-lucky-socks, unit: 4, home: 04a, match: [lucky socks, eight home games] }
   - { id: zinc-lozenges,   unit: 4, home: 04a, match: [lozenge] }
   - { id: bike-repair-shop, unit: 4, home: 04a, match: ['bike in a day'] }
   - { id: doctor-rash,     unit: 4, home: 04a, match: ['\brash\b'] }

@@ -24,8 +24,7 @@ this order, and the build reports any outcome that lacks a step
 
 | Section | Slides | What it does |
 |---|---|---|
-| Opening argument | 1–2 | A real, interesting argument and a question about it. No background needed to follow it. |
-| Why this matters | 1 | What the lecture's skill is for, in the student's own life. |
+| Opening argument | 1–2 | A real, interesting argument and a question about it. No background needed to follow it. The slide ends with the question this lecture answers, in everyday words with no terms the lecture has yet to teach; the Reading says in a sentence or two where the skill is used. There is no separate "Why this matters" slide: a preview of the lecture's categories presupposes the lecture. |
 | What you will be able to do | 1 | Four or five outcomes, each a verb. |
 | One block per outcome | 6–8 each | Teach, model, practice, as above. |
 | Putting it together | 2–3 | One longer case that uses every outcome. |
