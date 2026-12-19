@@ -664,6 +664,90 @@ there is no individual) or `{"count":<number>,"strength":"strong"|"weak","weaken
   groups, above the diagram. See `sample-counterexample.yaml`.
 - Pattern: **same form?** Use an ordinary `task: quiz` question ("Which of these arguments has the same form as ...?") for this.
 
+### `task: counterexample` with statement forms (if, only if, or, not)
+
+When `form` is one of the statement patterns below (or `{ premises, conclusion }` written with the letters P, Q, R, S), the step is about
+whole statements instead of groups. The student's job is the same: (optionally) pick the form, then choose one statement for each
+letter so that every premise is plainly true and the conclusion plainly false, or press **No content will work: this form is valid**.
+
+| id | form | name (standard name, shown only if a lesson asks) | valid |
+|---|---|---|---|
+| `affirm-if` | If P then Q. P. So Q. | Affirming the if-part (modus ponens) | yes |
+| `deny-then` | If P then Q. Not Q. So not P. | Denying the then-part (modus tollens) | yes |
+| `affirm-then` | If P then Q. Q. So P. | Affirming the then-part (affirming the consequent) | no |
+| `deny-if` | If P then Q. Not P. So not Q. | Denying the if-part (denying the antecedent) | no |
+| `elimination` | P or Q. Not P. So Q. | Elimination (disjunctive syllogism) | yes |
+| `affirm-or` | P or Q. P. So not Q. | Affirming one option | no |
+| `chain` | If P then Q. If Q then R. So if P then R. | Chain (hypothetical syllogism) | yes |
+
+```yaml
+- task: counterexample
+  instructions: ...              # say in one sentence what "plainly true" means; steps must not depend on the lecture
+  premises: ["If it rained overnight, the playground is wet.", "The playground is wet."]
+  conclusion: So it rained overnight.
+  form: affirm-then              # a catalog id (src/statements/catalog.ts) or { premises: ["If P then Q", "Q"], conclusion: "P" }
+  find_form: true                # optional first part (1 point)
+  terms:                         # the original's statements: "statement | its denial"
+    P: it rained overnight | it did not rain overnight
+    Q: the playground is wet | the playground is not wet
+  choices:                       # the statements offered per letter, each saying whether it is TRUE in the real world
+    P:
+      - { text: "Bessie the cow is a whale", not: "Bessie the cow is not a whale", true: false }
+      - { text: "Bessie the cow is a mammal", not: "Bessie the cow is not a mammal", true: true }
+    Q:
+      - { text: "Bessie the cow is an animal", not: "Bessie the cow is not an animal", true: true }
+      - { text: "Bessie the cow is a mammal", not: "Bessie the cow is not a mammal", true: true }
+  links: [[p1, q2], [p1, q1]]    # which if-thens are plainly true: [if-part id, then-part id]. Ids are p1, p2... by place (or an `id:`)
+  hints: { form: ..., counterexample: ..., show: ... }   # optional
+  explain: ...
+```
+
+- A letter, a "not" letter and an "or" are decided by `true:` (inclusive "or"). An if-then is plainly **false** when its if-part is
+  true and its then-part false, plainly **true** only if it is in `links` (or is the contrapositive of a link), and otherwise "not
+  plainly true". `not:` (the denial) is required for a letter the form puts "not" on. A link may be written with "not " in front of
+  an id (`[p1, "not q2"]`).
+- `choices: auto` with `seed: 5` draws the statements from the term bank ("Bessie the cow is a mammal"), with true/false and links from
+  its exceptionless facts; `generate: { forms: [affirm-if, ...], seed: 3 }` draws the whole step.
+- Compile checks: an invalid form needs a working offered combination; a valid form must have none; link ids must exist and join two
+  different letters.
+- Feedback names the first problem and restates the rule for that statement ("'If P then Q' is false only when its if-part is true
+  and its then-part is false", "not plainly true: an if-then is plainly true only when its if-part really leads to its then-part").
+  After two wrong checks it names one statement of a working answer. Scoring and locking are as for group forms.
+
+### `task: cases`: the table of cases
+
+```yaml
+- task: cases
+  mode: fill                       # fill (default) or read
+  instructions: ...                # one plain sentence on "rules out" and "counterexample" (the step must stand alone)
+  terms:                           # statement | denial (the denial is how a case says the statement is false)
+    P: you pass the theory test | you do not pass
+    Q: you can book the road test | you cannot book
+  premises: ['If P then Q "If you pass the theory test, you can book the road test"', "Q"]   # optional quoted ordinary wording
+  conclusion: 'P "So you passed"'
+  hints: { cells: ..., verdict: ..., row: ... }     # optional; replace the automatic messages
+  explain: ...
+```
+
+Statement grammar as in decks: `P`, `Not P`, `If P then Q`, `P only if Q`, `P or Q` (inclusive), "not" allowed on any letter. Two
+letters give four cases, three give eight (a warning above 16 taps in fill mode; four letters is an error). The cases are listed in
+fixed order: 1 both true; 2 only the first; 3 only the second; 4 neither. Everything is computed from the statements.
+
+- **fill**: each row is a large button (case in words, with its state in words). For each premise in turn the student taps the cases it
+  rules out and presses Check; then answers "is the conclusion true in every case still possible?" (valid or invalid); if invalid,
+  taps a counterexample case. Parts: one per premise, the verdict, the counterexample (invalid only), 1 point each.
+- **read**: the finished table is shown. Parts: "which cases does premise 1 rule out?" (checkboxes), valid or invalid, the counterexample
+  case (invalid only).
+- A wrong check restates the rule in full ("'If P then Q' rules out only the case where P is true and Q is false"), says what kind of
+  slip it was (a case tapped that the premise leaves open; a case it rules out not tapped) and does not name a case; after two wrong
+  checks it names the first case off and the facts of that case. Wrong verdicts restate what valid and invalid mean; a wrong
+  counterexample says why that case is not one.
+- Under `generous` grading a passed cases step earns full credit, as venn, count, counterexample and world steps do.
+
+Play-test answers: statement counterexample `{"form":<n>,"terms":{"P":"<statement from the list>",...},"show":<n>}` (or
+`{"declare":true}`); cases `{"rules_out":{"1":[<case numbers>],"2":[...]},"verdict":"valid"|"invalid","case":<case number>}` (one call
+checks the parts in order and stops at the first wrong one). See `sample-cases.yaml`.
+
 ### `task: world`: read the cases
 
 ```yaml
@@ -706,7 +790,7 @@ NODE_PATH=/opt/node22/lib/node_modules npx tsx scripts/playtest.ts <command> ...
 line. The files are `<tmp>/playtest/<session>.jsonl` (set `PLAYTEST_DIR` to move them). A step that is complete stays complete:
 a later answer to it is not graded (use `reset`).
 
-Playable: quiz, venn, count, counterexample, world, conclusion and map steps, and evaluate steps (the answer is
+Playable: quiz, venn, count, counterexample (groups or statements), world, cases, conclusion and map steps, and evaluate steps (the answer is
 `{"1":{"type":"deductive"|"inductive","quality":"valid"|"invalid"|"strong"|"weak"},"2":{...}}`, keyed by the link numbers `show` lists;
 `quality` only when the step asks for it). Not playable: highlight claim mode and reword steps.
 
@@ -833,7 +917,7 @@ passed so far. What a passed step earns:
 | quiz step | mean of its questions' credit | mean of its questions' credit |
 | quiz question (each `classify` item and each `match` pair is one) | first wrong check free, then −0.1 each, never below 0.6 | 0.8 ^ wrong checks |
 | poll | not graded | not graded |
-| venn, count, counterexample or world step | 1 (like a map step: they are tasks you build and revise, so checking costs nothing) | weighted mean of its parts' credit |
+| venn, count, counterexample, world or cases step | 1 (like a map step: they are tasks you build and revise, so checking costs nothing) | weighted mean of its parts' credit |
 | a part of such a step (weights: venn diagram 2, verdict 1; count parts 1 each; counterexample 2 and 1; world cells 2, row 1) | (not separate: the step earns 1) | 0.8 ^ wrong checks |
 | a step passed by **Show me the map** | 0.5 | (not offered) |
 

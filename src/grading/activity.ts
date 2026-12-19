@@ -3,8 +3,10 @@ import { regionsFor } from '../groups/model';
 import { gradeVennDiagram, gradeVennVerdict, parsePlace, placeId, type VennDiagramFeedback, type VennVerdictFeedback } from '../groups/vennStep';
 import { canCheckTerms, gradeCounterexample, gradeDeclareValid, gradeShow, isCounterexample, partsOf, type CounterexampleFeedback } from '../groups/counterexampleStep';
 import { blankCells, gradeWorldCells, gradeWorldRow, isRowRight, keyCells, type WorldCellFeedback, type WorldRowFeedback } from '../groups/worldStep';
-import type { CounterexampleState, CounterexampleStepData, CountState, CountStepData, VennState, VennStepData, WorldState, WorldStepData } from '../model/types';
-import { counterexampleWeights, ESCAPE, vennWeights, worldPartWeights } from '../storage/score';
+import { complete as stmtComplete, formHint, gradeStatementCx, gradeStatementDeclare, gradeStatementShow, isStatementCounterexample, type StatementCxFeedback } from '../statements/counterexampleStep';
+import { blankCells as casesBlank, casesParts, gradeCasesColumn, gradeCasesRow, gradeCasesVerdict, isCounterRow, keyCells as casesKeyCells, type CasesFeedback } from '../statements/casesStep';
+import type { CasesState, CasesStepData, CounterexampleState, CounterexampleStepData, CountState, CountStepData, StatementCxData, VennState, VennStepData, WorldState, WorldStepData } from '../model/types';
+import { casesWeights, counterexampleWeights, ESCAPE, vennWeights, worldPartWeights } from '../storage/score';
 import { gradeQuestion, type Verdict } from './quiz';
 
 /*
@@ -381,6 +383,214 @@ export function checkWorld(d: WorldStepData, state: WorldState): WorldCheck {
       next.misses[last] += 1;
       out.row = gradeWorldRow(d, state.pick, next.misses[last] >= ESCAPE.hintAfter);
     }
+  }
+  return out;
+}
+
+
+// ---------------------------------------------------------------------------------------------
+// Counterexample, statement forms (if... then, or, not)
+
+export const emptyStatementCxState = (d: StatementCxData): CounterexampleState => ({
+  kind: 'counterexample',
+  picks: d.letters.map(() => null),
+  show: null,
+  formPick: null,
+  right: counterexampleWeights(d.valid, !!d.findForm).map(() => false),
+  misses: counterexampleWeights(d.valid, !!d.findForm).map(() => 0),
+});
+
+/** Saved state fitted to the step: picks that are not among the offered statements are dropped, and a part is right only if its answer is. */
+export function normalizeStatementCx(d: StatementCxData, state?: unknown): CounterexampleState {
+  const out = emptyStatementCxState(d);
+  const s = state as Partial<CounterexampleState> | null | undefined;
+  if (!s || s.kind !== 'counterexample') return out;
+  const P = partsOf(d);
+  d.letters.forEach((l, i) => {
+    const p = s.picks?.[i];
+    out.picks[i] = typeof p === 'string' && (d.choices[l] ?? []).some((c) => c.id === p) ? p : null;
+  });
+  const int = (v: unknown, max: number) => (typeof v === 'number' && Number.isInteger(v) && v >= 0 && v < max ? v : null);
+  out.show = d.show ? int(s.show, d.show.options.length) : null;
+  out.formPick = d.findForm ? int(s.formPick, d.findForm.options.length) : null;
+  out.right.forEach((_, i) => {
+    out.right[i] = !!s.right?.[i];
+    const m = s.misses?.[i];
+    out.misses[i] = Number.isInteger(m) && (m as number) >= 0 ? (m as number) : 0;
+  });
+  if (P.form >= 0) {
+    if (out.right[P.form]) out.formPick = d.findForm!.correct;
+    else if (out.right[P.cx]) out.right[P.cx] = false;
+  }
+  if (!d.valid) {
+    if (out.right[P.cx] && !isStatementCounterexample(d, out.picks)) out.right[P.cx] = false;
+    if (!out.right[P.cx]) out.right[P.show] = false;
+    if (out.right[P.show]) out.show = d.show!.options.findIndex((o) => o.correct);
+  }
+  return out;
+}
+
+export const counterexampleFractionStatement = (d: StatementCxData, s: CounterexampleState) => fraction(counterexampleWeights(d.valid, !!d.findForm), s.right);
+
+/** Check needs an answer to the part now open: the form, a statement for every letter, or what the counterexample shows. */
+export function canCheckStatementCx(d: StatementCxData, s: CounterexampleState): boolean {
+  const P = partsOf(d);
+  if (P.form >= 0 && !s.right[P.form]) return s.formPick !== null;
+  if (!s.right[P.cx]) return stmtComplete(d, s.picks);
+  return !d.valid && !s.right[P.show] && s.show !== null;
+}
+
+export interface StatementCxCheck {
+  state: CounterexampleState;
+  form?: { right: boolean; message?: string };
+  terms?: StatementCxFeedback;
+  show?: { right: boolean; message?: string };
+}
+
+/** As `checkCounterexample`, for statement forms: the form (with `find_form`), then the statements, then what the counterexample shows. */
+export function checkStatementCx(d: StatementCxData, state: CounterexampleState, declare = false): StatementCxCheck {
+  const next = structuredClone(state);
+  const out: StatementCxCheck = { state: next };
+  const P = partsOf(d);
+  if (P.form >= 0 && !next.right[P.form]) {
+    const pick = state.formPick;
+    if (pick === null) return { ...out, form: { right: false, message: 'Choose the form you think this argument has.' } };
+    if (pick === d.findForm!.correct) next.right[P.form] = true;
+    else {
+      next.misses[P.form] += 1;
+      const base = d.hints.form ?? 'Look at the pattern, not the topic: which statements are joined by "if... then" or "or", which are only a letter, and which have "not"? Compare each letter with the words it stands for in the argument above.';
+      out.form = { right: false, message: next.misses[P.form] >= ESCAPE.hintAfter && !d.hints.form ? `${base} ${formHint(d)}` : base };
+    }
+    return out;
+  }
+  if (!next.right[P.cx]) {
+    if (declare) {
+      const fb = gradeStatementDeclare(d);
+      if (fb.right) next.right[P.cx] = true;
+      else {
+        next.misses[P.cx] += 1;
+        out.terms = gradeStatementDeclare(d, next.misses[P.cx] >= ESCAPE.hintAfter);
+        return out;
+      }
+      out.terms = fb;
+      return out;
+    }
+    if (!stmtComplete(d, state.picks)) {
+      out.terms = gradeStatementCx(d, state.picks);
+      return out;
+    }
+    if (d.valid) {
+      out.terms = gradeStatementCx(d, state.picks);
+      return out;
+    }
+    if (gradeStatementCx(d, state.picks).right) next.right[P.cx] = true;
+    else {
+      next.misses[P.cx] += 1;
+      out.terms = gradeStatementCx(d, state.picks, next.misses[P.cx] >= ESCAPE.hintAfter);
+      return out;
+    }
+  }
+  if (!d.valid && !next.right[P.show]) {
+    const fb = gradeStatementShow(d, state.show);
+    if (state.show === null) return state.right[P.cx] ? { ...out, show: fb } : out;
+    if (fb.right) next.right[P.show] = true;
+    else {
+      next.misses[P.show] += 1;
+      out.show = gradeStatementShow(d, state.show, next.misses[P.show] >= ESCAPE.hintAfter);
+    }
+  }
+  return out;
+}
+
+// ---------------------------------------------------------------------------------------------
+// Cases
+
+export const emptyCasesState = (d: CasesStepData): CasesState => {
+  const n = casesWeights(d.mode, d.columns, d.valid).length;
+  return { kind: 'cases', cells: casesBlank(d), verdict: null, pick: null, right: new Array(n).fill(false), misses: new Array(n).fill(0) };
+};
+
+/** Saved state fitted to the step: a part that is right is shown right (its columns, verdict and case are the key), and none is right before the parts ahead of it. */
+export function normalizeCases(d: CasesStepData, state?: unknown): CasesState {
+  const out = emptyCasesState(d);
+  const s = state as Partial<CasesState> | null | undefined;
+  if (!s || s.kind !== 'cases') return out;
+  const P = casesParts(d);
+  const key = casesKeyCells(d);
+  if (Array.isArray(s.cells) && s.cells.length === key.length) out.cells = s.cells.map((c) => (c === 1 ? 1 : 0));
+  out.verdict = s.verdict === 'valid' || s.verdict === 'invalid' ? s.verdict : null;
+  out.pick = typeof s.pick === 'number' && Number.isInteger(s.pick) && s.pick >= 0 && s.pick < d.rows.length ? s.pick : null;
+  let ahead = true;
+  out.right.forEach((_, i) => {
+    out.right[i] = ahead && !!s.right?.[i];
+    if (!out.right[i]) ahead = false;
+    const m = s.misses?.[i];
+    out.misses[i] = Number.isInteger(m) && (m as number) >= 0 ? (m as number) : 0;
+  });
+  for (let i = 0; i < P.premises; i++) {
+    if (!out.right[i]) continue;
+    const col = d.mode === 'fill' ? i : 0;
+    d.rows.forEach((_, r) => (out.cells[r * d.columns + col] = key[r * d.columns + col]));
+  }
+  if (out.right[P.verdict]) out.verdict = d.valid ? 'valid' : 'invalid';
+  if (P.cx >= 0 && out.right[P.cx] && !isCounterRow(d, out.pick)) out.pick = d.counterRows[0];
+  return out;
+}
+
+export const isCasesEmpty = (s: CasesState | null | undefined) => !s || (s.cells.every((c) => c === 0) && s.verdict === null && s.pick === null && s.right.every((r) => !r) && s.misses.every((m) => m === 0));
+export const casesPassed = (s: CasesState) => s.right.length > 0 && s.right.every(Boolean);
+export const casesFraction = (d: CasesStepData, s: CasesState) => fraction(casesWeights(d.mode, d.columns, d.valid), s.right);
+
+/** The part now open: the first one not yet right (null when the step is done). */
+export const casesStage = (s: CasesState): number | null => {
+  const k = s.right.findIndex((r) => !r);
+  return k < 0 ? null : k;
+};
+
+/** Check needs something to judge in the part now open: a case marked in its column, a verdict, or a case picked. */
+export function canCheckCases(d: CasesStepData, s: CasesState): boolean {
+  const P = casesParts(d);
+  const stage = casesStage(s);
+  if (stage === null) return false;
+  if (stage < P.premises) {
+    const col = d.mode === 'fill' ? stage : 0;
+    return d.rows.some((_, r) => !!s.cells[r * d.columns + col]);
+  }
+  if (stage === P.verdict) return s.verdict !== null;
+  return s.pick !== null;
+}
+
+export interface CasesCheck {
+  state: CasesState;
+  /** What the check said about the part now open (null when it was right). */
+  feedback?: CasesFeedback & { part: 'column' | 'verdict' | 'row' };
+}
+
+/** Checks the part now open, one at a time (the premises in order, then the verdict, then the counterexample). */
+export function checkCases(d: CasesStepData, state: CasesState): CasesCheck {
+  const next = structuredClone(state);
+  const out: CasesCheck = { state: next };
+  const stage = casesStage(next);
+  if (stage === null) return out;
+  const P = casesParts(d);
+  const wrong = (part: 'column' | 'verdict' | 'row', make: (direct: boolean) => CasesFeedback) => {
+    next.misses[stage] += 1;
+    out.feedback = { ...make(next.misses[stage] >= ESCAPE.hintAfter), part };
+  };
+  if (stage < P.premises) {
+    const col = d.mode === 'fill' ? stage : 0;
+    if (gradeCasesColumn(d, state.cells, col).right) {
+      next.right[stage] = true;
+      d.rows.forEach((_, r) => (next.cells[r * d.columns + col] = casesKeyCells(d)[r * d.columns + col]));
+    } else wrong('column', (direct) => gradeCasesColumn(d, state.cells, col, direct));
+  } else if (stage === P.verdict) {
+    if (state.verdict === null) out.feedback = { ...gradeCasesVerdict(d, null), part: 'verdict' };
+    else if (gradeCasesVerdict(d, state.verdict).right) next.right[stage] = true;
+    else wrong('verdict', (direct) => gradeCasesVerdict(d, state.verdict, direct));
+  } else {
+    if (state.pick === null) out.feedback = { ...gradeCasesRow(d, null), part: 'row' };
+    else if (gradeCasesRow(d, state.pick).right) next.right[stage] = true;
+    else wrong('row', (direct) => gradeCasesRow(d, state.pick, direct));
   }
   return out;
 }

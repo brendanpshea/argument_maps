@@ -77,6 +77,9 @@ const clearedActivity = (s: ActivityState): ActivityState => {
     case 'world':
       // A world step's own given columns are filled in again when the state is fitted to the step.
       return { kind: 'world', cells: s.cells.map(() => 0), pick: null, right, misses };
+    case 'cases':
+      // A cases step's key columns are filled in again when the state is fitted to the step.
+      return { kind: 'cases', cells: s.cells.map(() => 0), verdict: null, pick: null, right, misses };
   }
 };
 
@@ -108,6 +111,7 @@ function validActivity(a: unknown): a is ActivityState {
   if (s.kind === 'venn') return Array.isArray(s.shaded) && s.shaded.every((r) => typeof r === 'string') && (s.mark === null || typeof s.mark === 'string') && (s.verdict === null || s.verdict === 'valid' || s.verdict === 'invalid');
   if (s.kind === 'count') return Array.isArray(s.picks) && s.picks.length === (s.right as unknown[]).length && s.picks.every((p) => p === null || isCount(p));
   if (s.kind === 'counterexample') return Array.isArray(s.picks) && s.picks.every((p) => p === null || typeof p === 'string') && (s.show === null || isCount(s.show)) && (s.formPick === null || isCount(s.formPick));
+  if (s.kind === 'cases') return Array.isArray(s.cells) && s.cells.every((c) => c === 0 || c === 1) && (s.verdict === null || s.verdict === 'valid' || s.verdict === 'invalid') && (s.pick === null || isCount(s.pick));
   if (s.kind === 'world') return Array.isArray(s.cells) && s.cells.every((c) => c === 0 || c === 1) && (s.pick === null || isCount(s.pick));
   return false;
 }

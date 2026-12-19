@@ -7,7 +7,7 @@ import type { LessonProgress } from './progress';
  *
  * strict    conclusion and evaluate steps: MISS_FACTOR ** (wrong checks); quiz questions likewise,
  *           each on its own; other mapping steps: 1. No escape from a stuck step.
- * generous  (the default) every mapping step: 1, however many checks. Venn, count, counterexample and world
+ * generous  (the default) every mapping step: 1, however many checks. Venn, count, counterexample, world and cases
  *           steps likewise: 1 once passed (see `activityCredit`). Quiz questions: the first wrong
  *           check is free, each later one costs GENEROUS_QUIZ.missCost, never below GENEROUS_QUIZ.floor.
  *           A stuck mapping step offers a stronger hint after ESCAPE.hintAfter wrong checks, and after
@@ -76,12 +76,25 @@ export const vennWeights = (mode: 'draw' | 'read') => (mode === 'draw' ? [2, 1] 
 export const counterexampleWeights = (valid: boolean, findForm = false) => [...(findForm ? [1] : []), ...(valid ? [2] : [2, 1])];
 /** A world step: the cells 2 and the row 1 (fill mode), or the row 1 (read mode). */
 export const worldPartWeights = (mode: 'fill' | 'read') => (mode === 'fill' ? [2, 1] : [1]);
+/**
+ * A cases step: every part is worth 1 point. The parts are one for each premise (fill mode) or one for premise 1 (read mode), then
+ * "valid or invalid", then "which case is the counterexample" (invalid arguments only).
+ */
+export const casesWeights = (mode: 'fill' | 'read', columns: number, valid: boolean) => new Array((mode === 'fill' ? columns : 1) + (valid ? 1 : 2)).fill(1) as number[];
 /** Every part of a count step is worth 1 point. */
 export const countWeights = (ask: unknown[]) => ask.map(() => 1);
 
 /** The point weights of an activity step's parts. */
-const activityWeights = (step: ScoredStep): number[] =>
-  step.task === 'venn' ? vennWeights(step.venn?.mode ?? 'draw') : step.task === 'counterexample' ? counterexampleWeights(step.counterexample?.valid ?? false, !!step.counterexample?.findForm) : step.task === 'world' ? worldPartWeights(step.world?.mode ?? 'fill') : countWeights(step.count?.ask ?? []);
+const activityWeights = (step: ScoredStep): number[] => {
+  if (step.task === 'venn') return vennWeights(step.venn?.mode ?? 'draw');
+  if (step.task === 'counterexample') {
+    const cx = step.statementCx ?? step.counterexample;
+    return counterexampleWeights(cx?.valid ?? false, !!cx?.findForm);
+  }
+  if (step.task === 'world') return worldPartWeights(step.world?.mode ?? 'fill');
+  if (step.task === 'cases') return casesWeights(step.cases?.mode ?? 'fill', step.cases?.columns ?? 1, step.cases?.valid ?? false);
+  return countWeights(step.count?.ask ?? []);
+};
 
 /**
  * Credit (0–1) a passed venn, count, counterexample or world step has earned. Strict: the weighted mean of each part's credit
@@ -95,7 +108,7 @@ export function activityCredit(weights: number[], misses: number[], grading: Gra
   return weights.reduce((n, w, i) => n + w * questionCredit(misses[i] ?? 0, grading), 0) / total;
 }
 
-type ScoredStep = { task: StepTask; questions?: Pick<Question, 'poll'>[]; venn?: { mode: 'draw' | 'read' }; count?: { ask: unknown[] }; counterexample?: { valid: boolean; findForm?: unknown }; world?: { mode: 'fill' | 'read' } };
+type ScoredStep = { task: StepTask; questions?: Pick<Question, 'poll'>[]; venn?: { mode: 'draw' | 'read' }; count?: { ask: unknown[] }; counterexample?: { valid: boolean; findForm?: unknown }; statementCx?: { valid: boolean; findForm?: unknown }; world?: { mode: 'fill' | 'read' }; cases?: { mode: 'fill' | 'read'; columns: number; valid: boolean } };
 
 /** The lesson score, 0–100: every step is worth the same, and earns credit only once passed. */
 export function lessonScore(
@@ -108,7 +121,7 @@ export function lessonScore(
   const credit = (step: (typeof lesson.steps)[number], i: number) => {
     const passed = progress.scores[i] === 1;
     if (step.task === 'quiz') return passed ? quizCredit(step.questions ?? [], progress.quiz?.[i]?.misses ?? [], grading) : 0;
-    if (step.task === 'venn' || step.task === 'count' || step.task === 'counterexample' || step.task === 'world') {
+    if (step.task === 'venn' || step.task === 'count' || step.task === 'counterexample' || step.task === 'world' || step.task === 'cases') {
       const weights = activityWeights(step);
       return passed ? activityCredit(weights, progress.activity?.[i]?.misses ?? [], grading) : 0;
     }
@@ -128,7 +141,7 @@ export function scoreFloor(lesson: { grading?: Grading; steps: ScoredStep[] }, m
     misses: lesson.steps.map(() => misses),
     quiz: lesson.steps.map((s) => (s.task === 'quiz' ? { picks: [], right: [], misses: (s.questions ?? []).map(() => misses) } : null)),
     activity: lesson.steps.map((s) =>
-      s.task === 'venn' || s.task === 'count' || s.task === 'counterexample' || s.task === 'world'
+      s.task === 'venn' || s.task === 'count' || s.task === 'counterexample' || s.task === 'world' || s.task === 'cases'
         ? ({ kind: s.task, shaded: [], picks: [], cells: [], mark: null, verdict: null, show: null, formPick: null, pick: null, right: [], misses: activityWeights(s).map(() => misses) } as unknown as ActivityState)
         : null,
     ),

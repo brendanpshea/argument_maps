@@ -1,9 +1,10 @@
 import type { Statement } from '../groups/model';
-import { chipPieces, type Piece } from '../groups/counterexampleStep';
+import { chipPieces } from '../groups/counterexampleStep';
 import type { CounterexampleStepData, TermLetter } from '../model/types';
+import type { Letter as StatementLetter } from '../statements/model';
 
 /** A term carrying its letter: the letter is always printed in the chip (colour is only a second cue). */
-export function Chip({ letter, children }: { letter: TermLetter; children?: string }) {
+export function Chip({ letter, children }: { letter: TermLetter | StatementLetter; children?: string }) {
   return (
     <span className={`chip chip-${letter}`}>
       <b className="chip-letter">{letter}</b>
@@ -13,7 +14,7 @@ export function Chip({ letter, children }: { letter: TermLetter; children?: stri
 }
 
 /** A sentence as logical words (bold: all, no, not, is, are) and chips. `compact`: chips show only their letters (the form); otherwise the term's words too. */
-export function ChipLine({ pieces, compact }: { pieces: Piece[]; compact?: boolean }) {
+export function ChipLine({ pieces, compact }: { pieces: { text: string; letter?: TermLetter | StatementLetter }[]; compact?: boolean }) {
   return (
     <>
       {pieces.map((p, i) => (p.letter ? <Chip key={i} letter={p.letter}>{compact ? undefined : p.text}</Chip> : <b key={i} className="logic-word">{p.text}</b>))}

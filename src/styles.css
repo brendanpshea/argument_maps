@@ -503,6 +503,11 @@ h3.new-tag { margin: 0; }
 .chip-B { --chip: #b5600d; --chip-bg: #fdecd8; }
 .chip-C { --chip: #2d7a34; --chip-bg: #e0f3e2; }
 .chip-x { --chip: #7a3fa0; --chip-bg: #f0e5f9; }
+/* Statement letters take the colours of A, B, C and x. */
+.chip-P { --chip: #2f66a3; --chip-bg: #e3eefb; }
+.chip-Q { --chip: #b5600d; --chip-bg: #fdecd8; }
+.chip-R { --chip: #2d7a34; --chip-bg: #e0f3e2; }
+.chip-S { --chip: #7a3fa0; --chip-bg: #f0e5f9; }
 .cx-step { display: flex; flex-direction: column; gap: 0.75rem; min-width: 0; }
 .cx-speaker { margin: 0 0 0.3rem; font-weight: 700; }
 .form-lines { padding: 0.7rem 1rem; background: #fff; border: 2px solid var(--border); border-radius: 8px; }
@@ -539,3 +544,20 @@ h3.new-tag { margin: 0; }
 .world-wrap tr[data-row='out'] .world-ruled { color: #2d3136; }
 .world-wrap .world-mark { display: none; }
 .logic-word { font-weight: 700; }
+
+/* Cases steps (task: cases): the table of cases as a list of large buttons, one row for each case. */
+.cases-step { display: flex; flex-direction: column; gap: 0.75rem; min-width: 0; }
+.cases-tip, .cases-prompt { margin: 0; }
+.cases-words { font-style: italic; color: var(--muted); }
+.cases-rows { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.5rem; }
+.cases-row-btn { display: flex; flex-direction: column; gap: 0.3rem; width: 100%; box-sizing: border-box; text-align: left; min-height: 56px; padding: 0.6rem 0.8rem; background: #fff; border: 2px solid var(--border); border-radius: 8px; font: inherit; color: inherit; line-height: 1.35; touch-action: manipulation; }
+button.cases-row-btn { cursor: pointer; }
+button.cases-row-btn:hover { background: #eef3f9; }
+button.cases-row-btn.is-pressed { background: #fff1c2; border-color: #3d434b; }
+.cases-row-btn:disabled { cursor: default; }
+.cases-row-text.is-struck { text-decoration: line-through; }
+.cases-rows li[data-row='out'] .cases-row-btn { background: #f4f4f2; color: #4a5058; }
+.cases-rows li[data-row='counter'] .cases-row-btn { background: #fff1c2; border-color: #3d434b; }
+.cases-row-status { display: flex; flex-wrap: wrap; gap: 0.15rem 0.9rem; font-size: 0.88rem; }
+.cases-status.is-strong { font-weight: 700; }
+@media (max-width: 600px) { .cases-row-btn { padding: 0.7rem 0.75rem; } }

@@ -1,0 +1,141 @@
+id: sample-cases
+title: "Sample: if, or, not and the table of cases"
+description: >-
+  A demonstration of the activities for arguments whose logical words join whole statements (if... then, or, not): find a
+  counterexample to a pattern by choosing statements, see that a valid pattern has none, then fill in and read a table of
+  cases, which checks every case at once. About 10 minutes.
+
+steps:
+  # ------------------------------------------------------------------
+  - task: counterexample
+    title: Pull out the form, then find a counterexample
+    instructions: >-
+      A statement is a whole sentence that is true or false. In this argument, the logical words are "if", "then" and
+      "not"; everything else is content. First pick the pattern: keep the logical words and put a letter in place of
+      each whole statement. Then choose one statement for each letter so that both premises are plainly true and the
+      conclusion is plainly false.
+    premises:
+      - If it rained overnight, the playground is wet.
+      - The playground is wet.
+    conclusion: So it rained overnight.
+    form: affirm-then
+    find_form: true
+    terms:
+      P: it rained overnight | it did not rain overnight
+      Q: the playground is wet | the playground is not wet
+    choices:
+      P:
+        - { text: "Bessie the cow is a whale", not: "Bessie the cow is not a whale", true: false }
+        - { text: "Bessie the cow is a mammal", not: "Bessie the cow is not a mammal", true: true }
+        - { text: "Bessie the cow is a fish", not: "Bessie the cow is not a fish", true: false }
+        - { text: "Bessie the cow is an animal", not: "Bessie the cow is not an animal", true: true }
+      Q:
+        - { text: "Bessie the cow is an animal", not: "Bessie the cow is not an animal", true: true }
+        - { text: "Bessie the cow is a bird", not: "Bessie the cow is not a bird", true: false }
+        - { text: "Bessie the cow is a mammal", not: "Bessie the cow is not a mammal", true: true }
+        - { text: "Bessie the cow is a goldfish", not: "Bessie the cow is not a goldfish", true: false }
+    links:
+      # "If Bessie is a whale, Bessie is a mammal" and so on: every whale is a mammal, every mammal an animal.
+      - [p1, q3]
+      - [p1, q1]
+      - [p2, q1]
+      - [p3, q1]
+    explain: >-
+      "If Bessie is a whale, then Bessie is a mammal" is true, and Bessie is a mammal, but Bessie is not a whale. Whatever
+      the topic, an argument with this pattern can have true premises and a false conclusion, so the pattern is invalid.
+      A true "then-part" does not tell you the "if-part" is true: other things could lead to it.
+
+  - task: cases
+    mode: fill
+    title: Fill in the table of cases
+    instructions: >-
+      A table of cases checks an argument by listing every way things could be. Each premise rules out the cases in which
+      the premise would be false. When you have taken both premises, look at the cases that are left: if the conclusion is
+      true in all of them, the argument is valid; if it is false in one, that case is a counterexample.
+    terms:
+      P: it rained overnight | it did not rain overnight
+      Q: the playground is wet | the playground is not wet
+    premises: ['If P then Q "If it rained overnight, the playground is wet"', 'Q "The playground is wet"']
+    conclusion: 'P "It rained overnight"'
+    explain: >-
+      "If P then Q" rules out only the case where P is true and Q is false. After both premises, two cases are left: it
+      rained and the playground is wet (the conclusion is true), and it did not rain and the playground is wet (the
+      conclusion is false). That second case is a counterexample, so the pattern is invalid. The table finds in one
+      table what the Bessie example found by choosing content.
+
+  - task: counterexample
+    title: Is there any counterexample?
+    instructions: >-
+      "P or Q" says that at least one of the two statements is true. Try some statements and press Check to see why they
+      do not work. If you think no choice of statements ever will, press "No content will work: this form is valid".
+    premises:
+      - Either the museum is open today or it is closed for repairs.
+      - The museum is not open today.
+    conclusion: So it is closed for repairs.
+    form: elimination
+    terms:
+      P: the museum is open today | the museum is not open today
+      Q: the museum is closed for repairs | the museum is not closed for repairs
+    choices:
+      P:
+        - { text: "Bessie the cow is a mammal", not: "Bessie the cow is not a mammal", true: true }
+        - { text: "Bessie the cow is a fish", not: "Bessie the cow is not a fish", true: false }
+        - { text: "Bessie the cow is a dog", not: "Bessie the cow is not a dog", true: false }
+      Q:
+        - { text: "Bessie the cow is an animal", not: "Bessie the cow is not an animal", true: true }
+        - { text: "Bessie the cow is a bird", not: "Bessie the cow is not a bird", true: false }
+        - { text: "Bessie the cow is a cat", not: "Bessie the cow is not a cat", true: false }
+    explain: >-
+      If "P or Q" is true and P is not, then Q has to be. The conclusion is already contained in the premises, so no
+      choice of statements can make the premises true and the conclusion false.
+
+  - task: cases
+    mode: read
+    title: Read the table of cases
+    instructions: >-
+      This table of cases is finished. Each premise rules out the cases in which it would be false, and the cases that are
+      left are the ones the premises allow. Read it, then answer the questions.
+    terms:
+      P: the museum is open today | the museum is not open today
+      Q: the museum is closed for repairs | the museum is not closed for repairs
+    premises: ['P or Q "Either the museum is open today or it is closed for repairs"', 'Not P "The museum is not open today"']
+    conclusion: 'Q "It is closed for repairs"'
+    explain: >-
+      "P or Q" rules out only the case where both are false. "Not P" rules out the cases where P is true. One case is left,
+      and the conclusion is true in it: valid.
+
+  - task: counterexample
+    title: A new argument, with statements drawn from the bank
+    instructions: >-
+      Choose a statement for each letter to make both premises plainly true and the conclusion plainly false. An if-then
+      statement is plainly true when its if-part really does lead to its then-part (it is false only when the if-part is
+      true and the then-part is false).
+    premises:
+      - If the shop is open, the lights are on.
+      - The shop is not open.
+    conclusion: So the lights are not on.
+    form: deny-if
+    terms:
+      P: the shop is open | the shop is not open
+      Q: the lights are on | the lights are not on
+    choices: auto
+    seed: 5
+    explain: >-
+      "If P then Q" says only that P without Q does not happen. When P is false, Q can still be true, so denying the if-part
+      does not show that the then-part is false.
+
+  - task: cases
+    mode: fill
+    title: Three statements, eight cases
+    instructions: >-
+      With three statements there are eight cases. Each premise rules out the cases where it would be false. Take the
+      premises one at a time, then look at the cases that are left.
+    terms:
+      P: the tickets sell out | the tickets do not sell out
+      Q: the band adds a second show | the band does not add a second show
+      R: the town needs more buses | the town does not need more buses
+    premises: ['If P then Q "If the tickets sell out, the band adds a second show"', 'If Q then R "If the band adds a second show, the town needs more buses"']
+    conclusion: 'If P then R "If the tickets sell out, the town needs more buses"'
+    explain: >-
+      Each "if" rules out the cases where its if-part is true and its then-part false. In every case left, the conclusion is
+      true, so the chain is valid.

@@ -3,6 +3,8 @@
 import type { GroupId, Names, Region, Statement } from '../groups/model';
 import type { VennBlock } from '../groups/venn';
 import type { WorldBlock, WorldRow } from '../groups/world';
+import type { CasesBlock, CasesRow } from '../statements/cases';
+import type { Key as StatementKey, Letter as StatementLetter, Statement as FormStatement } from '../statements/model';
 
 export type RelationType = 'support' | 'objection' | 'explanation';
 
@@ -80,10 +82,10 @@ export interface Mistake {
   message: string;
 }
 
-export type StepTask = 'conclusion' | 'structure' | 'reword' | 'evaluate' | 'quiz' | 'venn' | 'count' | 'counterexample' | 'world';
+export type StepTask = 'conclusion' | 'structure' | 'reword' | 'evaluate' | 'quiz' | 'venn' | 'count' | 'counterexample' | 'world' | 'cases';
 
 /** Steps with no map: the student answers questions or draws a picture. */
-export const isActivityTask = (t: StepTask) => t === 'quiz' || t === 'venn' || t === 'count' || t === 'counterexample' || t === 'world';
+export const isActivityTask = (t: StepTask) => t === 'quiz' || t === 'venn' || t === 'count' || t === 'counterexample' || t === 'world' || t === 'cases';
 
 export type InferenceType = 'deductive' | 'inductive';
 export type InferenceQuality = 'valid' | 'invalid' | 'strong' | 'weak';
@@ -287,6 +289,69 @@ export interface WorldStepData {
   hints: Record<string, string>;
 }
 
+
+/** One statement offered for a letter in a statement-form counterexample step, and whether it is true in the real world. */
+export interface StatementChoice {
+  /** "p1", "q2" ...: the letter in lower case and the place in the list, unless the author gave one. */
+  id: string;
+  /** The statement ("Bessie the cow is a whale"). */
+  text: string;
+  /** Its denial ("Bessie the cow is not a whale"); needed where the form puts "not" on the letter. */
+  not?: string;
+  /** Is the statement true? */
+  true: boolean;
+}
+
+/** A pair of statements (choice ids, "not " before one for its denial) such that "If the first then the second" is plainly true. */
+export type StatementLink = [string, string];
+
+/** A `task: counterexample` step whose form is about whole statements (if... then, or, not), as compiled. */
+export interface StatementCxData {
+  speaker?: string;
+  /** The original argument as plain sentences. */
+  premises: string[];
+  conclusion: string;
+  formPremises: FormStatement[];
+  formConclusion: FormStatement;
+  formId?: string;
+  /** The letters the form uses (P, Q, R, S in order), and so the blanks the student fills. */
+  letters: StatementLetter[];
+  /** What each letter stands for in the original argument. */
+  key: Partial<Record<StatementLetter, StatementKey>>;
+  valid: boolean;
+  /** The statements offered for each letter, in the order shown. */
+  choices: Partial<Record<StatementLetter, StatementChoice[]>>;
+  /** The if-then statements that are plainly true (by what the offered statements are about). */
+  links: StatementLink[];
+  /** One working choice for each letter (choice ids; invalid forms only). */
+  hint?: Partial<Record<StatementLetter, string>>;
+  findForm?: { options: { premises: string[]; conclusion: string }[]; correct: number };
+  show?: Question;
+  generated?: { forms: string[]; seed: number };
+  autoSeed?: number;
+  /** Author's messages: `counterexample`, `show` and `form`. */
+  hints: Record<string, string>;
+}
+
+/** A `task: cases` step as compiled: a table of cases for an argument whose logical words join statements. */
+export interface CasesStepData {
+  /** `fill`: the student crosses out the cases each premise rules out; `read`: the finished table is shown and questions are asked. */
+  mode: 'fill' | 'read';
+  block: CasesBlock;
+  letters: StatementLetter[];
+  premises: FormStatement[];
+  conclusion: FormStatement;
+  /** Every case, in order (1 = all true, last = all false), with the truth of each statement in it (the key). */
+  rows: CasesRow[];
+  /** One column for each premise. */
+  columns: number;
+  /** Cases (indexes) that are counterexamples; empty when the argument is valid. */
+  counterRows: number[];
+  valid: boolean;
+  /** Author's messages: `cells`, `verdict` and `row`. */
+  hints: Record<string, string>;
+}
+
 /** A student's work on a counterexample step: a pick per letter (a bank id, or null), the "what does it show" answer, and per-part right/misses. */
 export interface CounterexampleState {
   kind: 'counterexample';
@@ -312,7 +377,22 @@ export interface WorldState {
   misses: number[];
 }
 
-export type ActivityState = VennState | CountState | CounterexampleState | WorldState;
+/**
+ * A student's work on a cases step. `cells` is cases x premises, case by case: 1 if the student marked the case ruled out by that
+ * premise (fill mode; in read mode only the first premise's column is used). `verdict` is valid or invalid; `pick` the case chosen as
+ * the counterexample (an index). The parts, in order: one for each premise (fill) or one for premise 1 (read), the verdict, and the
+ * counterexample (invalid arguments only).
+ */
+export interface CasesState {
+  kind: 'cases';
+  cells: number[];
+  verdict: 'valid' | 'invalid' | null;
+  pick: number | null;
+  right: boolean[];
+  misses: number[];
+}
+
+export type ActivityState = VennState | CountState | CounterexampleState | WorldState | CasesState;
 
 /** When a coach instruction is done. Claim ids as in the lesson file. */
 export type CoachCondition =
@@ -354,6 +434,10 @@ export interface Step {
   counterexample?: CounterexampleStepData;
   /** World steps: the table and its key. */
   world?: WorldStepData;
+  /** Counterexample steps about statements (if... then, or, not) instead of groups: the argument, its form, the offered statements. */
+  statementCx?: StatementCxData;
+  /** Cases steps: the table of cases and its key. */
+  cases?: CasesStepData;
   /** Shown once the step is right (venn, count, counterexample, world, structure, conclusion and evaluate steps). */
   explain?: string;
   /** Conclusion and structure steps: instructions shown one at a time (empty if the step is not coached). */

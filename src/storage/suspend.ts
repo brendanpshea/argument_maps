@@ -1,7 +1,7 @@
 import { autoLayout } from '../model/layout';
 import { emptyMap, isBank, partOf, type ArgumentMap, type ClaimSource, type Evaluation, type Lesson, type MapNode, type MapRelation, type QuizState, type RelationType, type ActivityState } from '../model/types';
 import { isQuizEmpty } from '../grading/quiz';
-import { emptyCounterexampleState, emptyVennState, emptyWorldState, isCounterexampleEmpty, isCountEmpty, isVennEmpty, isWorldEmpty, normalizeCount, normalizeCounterexample, normalizeVenn, normalizeWorld } from '../grading/activity';
+import { emptyCasesState, emptyCounterexampleState, emptyStatementCxState, emptyVennState, emptyWorldState, isCasesEmpty, isCounterexampleEmpty, isCountEmpty, isVennEmpty, isWorldEmpty, normalizeCases, normalizeCount, normalizeCounterexample, normalizeStatementCx, normalizeVenn, normalizeWorld } from '../grading/activity';
 import { regionsFor } from '../groups/model';
 import { validProgress, type LessonProgress } from './progress';
 
@@ -21,7 +21,7 @@ import { validProgress, type LessonProgress } from './progress';
  * - revealed: a bitmask, bit i set when step i was passed by showing the map (0 for none). Version 2
  *   data (before this) has no such entry and decodes with nothing revealed
  * - activity: one entry per step: 0 for no work, else for a venn step [shadedMask, mark (a place id, or 0), verdict (0 none, 1 valid,
- *   2 invalid), rightMask, misses], for a count step [picks (-1 unanswered), rightMask, misses], for a counterexample step [pick index per letter (-1 none), show (-1 none), rightMask, misses, formPick (-1 none)], for a world step [cells ('0'/'1' string, '' if none), pick (-1 none), rightMask, misses]. Version 3 data (before venn and count
+ *   2 invalid), rightMask, misses], for a count step [picks (-1 unanswered), rightMask, misses], for a counterexample step [pick index per letter (-1 none), show (-1 none), rightMask, misses, formPick (-1 none)], for a world step [cells ('0'/'1' string, '' if none), pick (-1 none), rightMask, misses], for a cases step [cells ('0'/'1' string), verdict (-1 none, 0 valid, 1 invalid), pick (-1 none), rightMask, misses]; a counterexample step about statements (if... then, or, not) has the same entry as a group one, with each pick the place of the chosen statement in the letter's list. Version 3 data (before venn and count
  *   steps) has no such entry and decodes with none
  * - map: [conclusionIndex, nodes, relations, positions?], or 1 for "same as the previous map"
  * - node: [source] or [source, text]; source is an index into the lesson's claims when it is
@@ -42,8 +42,9 @@ export const SUSPEND_TARGET = 3900;
  * Version 1 (before quiz steps) had no quiz entry; it decodes to null rather than being misread.
  * Version 2 (before revealed steps) is read as having nothing revealed.
  * Version 3 (before venn and count steps) is read as having no such work.
+ * Version 4 (before cases steps and statement-form counterexample steps) has the same layout; those steps are new entries.
  */
-const VERSION = 4;
+const VERSION = 5;
 const NO_POSITIONS = 1;
 const CURRENT_MAP_ONLY = 2;
 
@@ -69,6 +70,10 @@ const evalFrom = (code: number): Evaluation | undefined => {
 const counterexampleShape = (c: NonNullable<Lesson['steps'][number]['counterexample']>) =>
   [c.formId ?? '', c.letters.map((l) => `${l}:${(c.choices[l] ?? []).join('+')}`).join(';'), c.valid ? 'v' : 'i', c.findForm ? 'f' : '', c.generated ? `g${c.generated.seed}:${c.generated.forms.join('+')}` : c.autoSeed !== undefined ? `s${c.autoSeed}` : ''].join('/');
 
+/** What fixes the meaning of a saved statement-form counterexample answer: the form, the statements offered (saved picks are positions in these lists) and any seed. */
+const statementCxShape = (c: NonNullable<Lesson['steps'][number]['statementCx']>) =>
+  [c.formId ?? '', c.letters.map((l) => `${l}:${(c.choices[l] ?? []).map((x) => x.id).join('+')}`).join(';'), c.valid ? 'v' : 'i', c.findForm ? 'f' : '', c.generated ? `g${c.generated.seed}:${c.generated.forms.join('+')}` : c.autoSeed !== undefined ? `s${c.autoSeed}` : ''].join('/');
+
 /**
  * Changes whenever the lesson's list of claims does, the number of questions or options in any quiz
  * step, or where its parts start (FNV-1a over the claim ids in order, then the quiz shape, then the parts).
@@ -80,7 +85,11 @@ export function lessonKey(lesson: Lesson): number {
   const partShape = lesson.parts.length > 1 ? [`@${lesson.parts.map((p) => p.start).join(',')}`] : [];
   // The shape of venn and count steps (only lessons with them change their key).
   const activityShape = lesson.steps.flatMap((s, i) =>
-    s.venn
+    s.cases
+      ? [`#${i}k${s.cases.mode}${s.cases.letters.join('')}${s.cases.rows.length}.${s.cases.columns}.${s.cases.counterRows.join(',')}`]
+      : s.statementCx
+        ? [`#${i}y${statementCxShape(s.statementCx)}`]
+        : s.venn
       ? [`#${i}v${s.venn.mode}${s.venn.groups.join('')}`]
       : s.count
         ? [`#${i}c${s.count.ask.join(',')}${s.count.weaken?.options.length ?? ''}`]
@@ -165,6 +174,16 @@ function encodeActivity(lesson: Lesson, state: ActivityState | null | undefined,
     if (isCountEmpty(c)) return 0;
     return [c.picks.map((p) => (p === null ? -1 : p)), mask(c.right), c.misses];
   }
+  if (s?.statementCx && state?.kind === 'counterexample') {
+    const c = normalizeStatementCx(s.statementCx, state);
+    if (isCounterexampleEmpty(c)) return 0;
+    return [s.statementCx.letters.map((l, i) => (c.picks[i] === null ? -1 : s.statementCx!.choices[l]!.findIndex((x) => x.id === c.picks[i]))), c.show ?? -1, mask(c.right), c.misses, c.formPick ?? -1];
+  }
+  if (s?.cases && state?.kind === 'cases') {
+    const c = normalizeCases(s.cases, state);
+    if (isCasesEmpty(c)) return 0;
+    return [c.cells.join(''), c.verdict === null ? -1 : c.verdict === 'valid' ? 0 : 1, c.pick ?? -1, mask(c.right), c.misses];
+  }
   if (s?.counterexample && state?.kind === 'counterexample') {
     const c = normalizeCounterexample(s.counterexample, state);
     if (isCounterexampleEmpty(c)) return 0;
@@ -201,6 +220,29 @@ function decodeActivity(lesson: Lesson, data: Json, step: number): ActivityState
     const n = s.count.ask.length;
     if (!Array.isArray(picks) || picks.length !== n || !picks.every((p) => isInt(p) && p >= -1) || !isInt(rightMask) || !Array.isArray(misses) || misses.length !== n || !misses.every((m) => isInt(m) && m >= 0)) throw new Error('count shape');
     return normalizeCount(s.count, { kind: 'count', picks: picks.map((p) => (p < 0 ? null : p)), right: unmask(rightMask, n), misses });
+  }
+  if (s?.statementCx) {
+    const [picks, show, rightMask, misses, formPick = -1] = data as [number[], number, number, number[], number?];
+    const base = emptyStatementCxState(s.statementCx);
+    const letters = s.statementCx.letters;
+    if (!Array.isArray(picks) || picks.length !== letters.length || !picks.every((p, i) => isInt(p) && p >= -1 && p < (s.statementCx!.choices[letters[i]]?.length ?? 0))) throw new Error('statement counterexample shape');
+    if (!isInt(show) || show < -1 || !isInt(rightMask) || !Array.isArray(misses) || misses.length !== base.misses.length || !misses.every((m) => isInt(m) && m >= 0)) throw new Error('statement counterexample shape');
+    return normalizeStatementCx(s.statementCx, {
+      kind: 'counterexample',
+      picks: picks.map((p, i) => (p < 0 ? null : s.statementCx!.choices[letters[i]]![p].id)),
+      show: show < 0 ? null : show,
+      formPick: formPick < 0 ? null : formPick,
+      right: unmask(rightMask, base.right.length),
+      misses,
+    });
+  }
+  if (s?.cases) {
+    const [cells, verdict, pick, rightMask, misses] = data as [string, number, number, number, number[]];
+    const base = emptyCasesState(s.cases);
+    const length = s.cases.rows.length * s.cases.columns;
+    if (typeof cells !== 'string' || cells.length !== length || !/^[01]*$/.test(cells) || ![-1, 0, 1].includes(verdict) || !isInt(pick) || pick < -1 || pick >= s.cases.rows.length) throw new Error('cases shape');
+    if (!isInt(rightMask) || !Array.isArray(misses) || misses.length !== base.misses.length || !misses.every((m) => isInt(m) && m >= 0)) throw new Error('cases shape');
+    return normalizeCases(s.cases, { kind: 'cases', cells: [...cells].map(Number), verdict: verdict < 0 ? null : verdict === 0 ? 'valid' : 'invalid', pick: pick < 0 ? null : pick, right: unmask(rightMask, base.right.length), misses });
   }
   if (s?.counterexample) {
     const [picks, show, rightMask, misses, formPick = -1] = data as [number[], number, number, number[], number?];
@@ -288,10 +330,10 @@ function decodeMap(lesson: Lesson, data: Json, withPositions: boolean): Argument
 export function decodeProgress(lesson: Lesson, data: string): LessonProgress | null {
   try {
     const parsed = JSON.parse(data) as Json[];
-    if (!Array.isArray(parsed) || (parsed[0] !== VERSION && parsed[0] !== 3 && parsed[0] !== 2)) return null;
+    if (!Array.isArray(parsed) || (parsed[0] !== VERSION && parsed[0] !== 4 && parsed[0] !== 3 && parsed[0] !== 2)) return null;
     // Version 2 has no `revealed` entry: put a 0 (nothing revealed) in its place. Versions 2 and 3 have no `activity`: none.
     const withRevealed = parsed[0] === 2 ? [...parsed.slice(0, 8), 0, ...parsed.slice(8)] : parsed;
-    const fields = parsed[0] === VERSION ? withRevealed : [...withRevealed.slice(0, 9), (withRevealed[4] as number[]).map(() => 0), ...withRevealed.slice(9)];
+    const fields = parsed[0] === VERSION || parsed[0] === 4 ? withRevealed : [...withRevealed.slice(0, 9), (withRevealed[4] as number[]).map(() => 0), ...withRevealed.slice(9)];
     const [, flags, stepIndex, completed, scores, misses, key, rawQuiz, rawRevealed, rawActivity, ...rawMaps] = fields as [number, number, number, number, number[], number[], number, Json[], number, Json[], ...Json[]];
     if (!isInt(rawRevealed) || rawRevealed < 0) return null;
     if (key !== lessonKey(lesson)) return null;

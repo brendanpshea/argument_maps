@@ -97,9 +97,10 @@ export const stepSchema = z.object({
    * `reword`: restate the claims on the finished map (answer taken from the previous structure step);
    * `evaluate`: judge the links; `quiz`: answer ordinary questions (no map);
    * `venn`: draw (or read) a Venn diagram for an argument about groups; `count`: read a count picture;
-   * `counterexample`: build a counterexample to a form with terms from a list; `world`: cross out cases in a world table (or read one).
+   * `counterexample`: build a counterexample to a form with terms from a list (or statements, for if/or/not forms); `world`: read a world table of cases;
+   * `cases`: fill in (or read) a table of cases for an argument about statements.
    */
-  task: z.enum(['conclusion', 'structure', 'reword', 'evaluate', 'quiz', 'venn', 'count', 'counterexample', 'world']).default('structure'),
+  task: z.enum(['conclusion', 'structure', 'reword', 'evaluate', 'quiz', 'venn', 'count', 'counterexample', 'world', 'cases']).default('structure'),
   instructions: z.string(),
   /** Text added to the passage at this step, if any. Claims are marked `{{id|text}}`. */
   passage: z.string().default(''),
@@ -127,7 +128,7 @@ export const stepSchema = z.object({
   mistakes: z.array(mistakeSchema).optional(),
   /** Quiz steps: the questions. Each entry is a question, a `classify` block or a `match` block; checked in compile.ts. */
   questions: z.array(z.unknown()).optional(),
-  /** Venn steps: `draw` (default) or `read`. World steps: `fill` (default) or `read`. */
+  /** Venn steps: `draw` (default) or `read`. World steps: `read`. Cases steps: `fill` (default) or `read`. */
   mode: z.enum(['draw', 'read', 'fill']).optional(),
   /** Venn and count steps: the groups, "A: plural name | singular name". */
   groups: z.record(z.string(), z.union([z.string(), z.number()]).transform(String)).optional(),
@@ -148,10 +149,20 @@ export const stepSchema = z.object({
   find_form: z.boolean().optional(),
   /** Counterexample steps: who says the argument in words. */
   speaker: z.string().optional(),
-  /** Counterexample steps: what each letter stands for in the original argument ("A: plural | singular", "x: a name"). */
+  /** Counterexample steps: what each letter stands for in the original argument ("A: plural | singular", "x: a name"; for statement forms "P: it rained | it did not rain"). Cases steps: the same, for P, Q, R and S. */
   terms: z.record(z.string(), z.union([z.string(), z.number()]).transform(String)).optional(),
   /** Counterexample steps: the offered terms per letter (term-bank ids), or `auto` (drawn from the bank by `seed`). */
-  choices: z.union([z.literal('auto'), z.record(z.string(), z.array(z.string()))]).optional(),
+  choices: z
+    .union([
+      z.literal('auto'),
+      z.record(
+        z.string(),
+        z.array(z.union([z.string(), z.object({ id: z.string().optional(), text: z.string(), not: z.string().optional(), true: z.boolean() }).strict()])),
+      ),
+    ])
+    .optional(),
+  /** Counterexample steps about statements: pairs of offered statements ids, [p1, q1], for which "if the first then the second" is plainly true. */
+  links: z.array(z.tuple([z.string(), z.string()])).optional(),
   /** Counterexample steps with `choices: auto`: the seed. */
   seed: z.number().int().optional(),
   /** Counterexample steps: draw the whole step from the term bank by seed instead of authoring it. */
@@ -164,7 +175,7 @@ export const stepSchema = z.object({
   examples: z.record(z.string(), z.string()).optional(),
   /** World steps: the words for being in / out of each group ("A: peanuts / no peanuts"). */
   cases: z.record(z.string(), z.string()).optional(),
-  /** Venn steps: messages per premise (`p1`, `p2`, ...) and `verdict`. Count steps: `count`, `strength`, `weaken`. Counterexample steps: `counterexample`, `show`, `form`. World steps: `cells`, `row`. They replace the automatic ones. */
+  /** Venn steps: messages per premise (`p1`, `p2`, ...) and `verdict`. Count steps: `count`, `strength`, `weaken`. Counterexample steps: `counterexample`, `show`, `form`. World steps: `cells`, `row`. Cases steps: `cells`, `verdict`, `row`. They replace the automatic ones. */
   hints: z.record(z.string(), z.string()).optional(),
   /** Shown once the step is right: venn, count, counterexample and world steps, and map (structure), conclusion and evaluate steps. */
   explain: z.string().optional(),
