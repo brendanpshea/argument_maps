@@ -64,6 +64,7 @@ units:
     summary: Conditionals, necessary and sufficient conditions, and the dilemmas real and false that they build.
     lectures:
       - title: "Conditionals; necessary and sufficient"
+        deck: 05a-if-then
       - title: "Dilemmas and false dilemmas"
 
   - number: 6
@@ -117,5 +118,5 @@ units:
 
 # Demonstrations of the mapping tool, not part of the course sequence.
 samples:
-  lessons: [sample-coached, butler, zoos, survey, drug-testing, social-media-ban, autumn-leaves, sample-venn, sample-counterexample]
+  lessons: [sample-coached, butler, zoos, survey, drug-testing, social-media-ban, autumn-leaves, sample-venn, sample-counterexample, sample-cases]
   decks: [arguments-and-explanations]

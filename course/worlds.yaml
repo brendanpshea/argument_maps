@@ -95,9 +95,37 @@ worlds:
       - 'Peter Pan: Peter will not grow up; the pirates are grown men.'
       - 'Oz ch. 4-5: the Scarecrow, stuffed with straw, says the one thing he is afraid of is a lighted match; the Tin Woodman is a man made entirely of tin.'
       - 'Peter Pan ch. 14: Peter imitates the crocodile''s tick so the pirates think the crocodile is near.'
-  - { unit: 5,  id: worlds-with-rules, status: agreed, quote: false,
-      includes: ['Avatar: The Last Airbender', 'Percy Jackson', 'Encanto', 'Frozen'],
-      why: 'If, only if, either-or: magic with clear rules (who can do what, and on what condition) gives clean necessary and sufficient conditions.' }
+  - unit: 5
+    id: worlds-with-rules
+    status: in use
+    quote: false
+    includes: ['Avatar: The Last Airbender', 'Percy Jackson', 'Encanto', 'Frozen']
+    why: 'If, only if, either-or: magic with clear rules (who can do what, and on what condition) gives clean necessary and sufficient conditions.'
+    # Facts the 5A passages rely on (lecture 5A: Try-its, mixed practice, Check yourself). All works are in copyright: described,
+    # never quoted, no characters drawn. Stated from general knowledge of the series, books and films, not checked against a
+    # source: check each before the deck is released. Items marked (unsure) are the ones most worth checking.
+    established:
+      - 'Avatar: some people can bend (control) one of four elements: water, earth, fire, air. Only the Avatar can learn all four; Aang is the Avatar.'
+      - 'Avatar: Sokka, Katara''s brother and Aang''s friend, cannot bend; Katara is a waterbender.'
+      - 'Avatar: firebenders lose their bending while the sun is in eclipse (the "Day of Black Sun", season 3); Zuko is a firebender.'
+      - 'Avatar: waterbenders draw strength from the moon and are strongest at the full moon.'
+      - 'Avatar: Katara travels to the Northern Water Tribe (the North Pole) to find a waterbending master (Master Pakku, season 1).'
+      - 'Avatar: Zuko''s uncle Iroh teaches that making lightning needs a calm, untroubled mind (peace inside), and Zuko fails at it while troubled. (unsure: wording of the lesson)'
+      - 'Percy Jackson: a demigod is the child of a Greek god and a mortal; Annabeth is a daughter of Athena; Clarisse is a daughter of Ares.'
+      - 'Percy Jackson: the Mist hides monsters and magic from ordinary mortals, who see something ordinary instead.'
+      - 'Percy Jackson: satyrs are half man, half goat (goat legs); Grover is a satyr.'
+      - 'Percy Jackson: celestial bronze kills monsters, which crumble to dust (and it does not harm mortals); other things can kill monsters too.'
+      - 'Percy Jackson: at Camp Half-Blood each cabin houses the children of one god; Cabin Three is Poseidon''s.'
+      - 'Percy Jackson: children of Athena are known at camp as planners and strategists (a reputation, not a magic rule). (unsure: how strongly the books say it)'
+      - 'Encanto: Madrigal children receive a magic gift at a ceremony and a magic door with their picture; Mirabel received no gift and has no door; those who married into the family (Félix, Agustín) have no gifts.'
+      - 'Encanto: Pepa''s moods change the weather; when she is upset a rain cloud forms over her head.'
+      - 'Encanto: Dolores can hear everything, even a whisper far away; cracks appear in the magic house (Casita) and Mirabel investigates; Abuela is the grandmother.'
+      - 'Encanto: Bruno sees the future in visions, which often bring bad news.'
+      - 'Frozen: Elsa has ice powers that burst out when she is frightened; she wears gloves to keep them hidden; she also makes ice on purpose when calm and happy (her ice palace).'
+      - 'Frozen: Elsa''s powers trap Arendelle in winter in midsummer; she flees to the mountains alone rather than fight; the winter ends when she ends it.'
+      - 'Frozen: Anna is Elsa''s sister; Kristoff is an ice seller who helps Anna look for Elsa.'
+      - 'Frozen: Olaf is a living snowman; at the end Elsa gives him his own little snow cloud so he can enjoy summer without melting; earlier he nearly melts beside a fire. (unsure: the fireside scene)'
+
   - { unit: 6,  id: game-worlds,    status: agreed, quote: false,
       includes: [Pokémon, Minecraft, Animal Crossing, Mario Kart],
       why: 'Generalizing: players generalize from the creatures, villagers and tracks they happen to have met; samples and populations are easy to picture.' }

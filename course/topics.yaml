@@ -12,12 +12,12 @@
 topics:
   # --- stories and sources
   - { id: socrates,        unit: 1, home: 01a, match: [Socrates, hemlock] }
-  - { id: semmelweis,      unit: 1, home: 01b, also: [10], match: [Semmelweis, childbed] }
+  - { id: semmelweis,      unit: 1, home: 01b, also: [10, '05a'], match: [Semmelweis, childbed] }
   - { id: sherlock-holmes, unit: 2, home: 02a, also: [1, '04a'], match: [Holmes, Sherlock, Watson, Silver Blaze, Straker] }
   - { id: feynman-challenger, unit: 2, home: 02b, match: [Feynman, Challenger, O-ring] }
   - { id: problem-of-evil, unit: 2, home: 02b, also: [3, 8], match: [problem of evil, 'all-powerful', theodicy] }
   - { id: design-argument, unit: 8, also: [02b], match: [Paley, watchmaker, argument from design] }
-  - { id: simpsons-bear-patrol, unit: 2, home: 02b, match: [Bear Patrol, Lisa's rock] }
+  - { id: simpsons-bear-patrol, unit: 2, home: 02b, also: ['05a'], match: [Bear Patrol, Lisa's rock] }
   - { id: lisbon-earthquake, unit: 2, home: 02b, also: [3], match: [Lisbon earthquake, earthquake, Malagrida] }
   - { id: book-of-job,     unit: 2, home: 02b, also: [3], match: [Book of Job] }
   # replies to the Lisbon argument, moved from 2B to 3A (3A reopens the argument to map them)
@@ -144,7 +144,7 @@ topics:
   - { id: knave-handwriting, unit: 4, home: 04a, match: ["Knave's handwriting", disguised it] }
   # lecture 4B: counterexamples, and where "all" comes from
   - { id: twelve-angry-men, unit: 1, home: u01, also: ['04b'], match: [Angry Men, Juror 8] }
-  - { id: alice-tea-party-say-mean, unit: 4, home: 04b, match: [mean what I say, see what I eat, tea party] }
+  - { id: alice-tea-party-say-mean, unit: 4, home: 04b, also: ['05a'], match: [mean what I say, see what I eat, tea party] }
   - { id: mill-syllogism,  unit: 4, home: 04b, match: [petitio principii, System of Logic] }
   - { id: nyaya-smoke-fire, unit: 4, home: 04b, match: ['Ny[aā]ya', Dasgupta, smoke on the hill] }
   - { id: hume-induction,  unit: 4, home: 04b, also: [7], match: [sun will not rise, produce that reasoning, "Hume's problem", Enquiry Concerning Human Understanding] }
@@ -250,9 +250,45 @@ topics:
   - { id: suffering-contrast, unit: 3, home: u03, match: [nobody ever suffered] }
   - { id: divine-hiddenness,  unit: 3, home: u03, match: [honestly looked for him] }
   - { id: gradual-replacement, unit: 3, home: u03, match: [brain made entirely of chips] }
+  # lecture 5A: if… then (Semmelweis, the Bear Patrol and the tea party are callbacks, listed above with also: ['05a'])
+  - { id: paul-resurrection, unit: 5, home: 05a, match: [Christ has (not )?risen, Corinthians] }
+  - { id: cochran-glove,   unit: 5, home: 05a, match: [Cochran, you must acquit] }
+  - { id: cahn-necessary-sufficient, unit: 5, home: 05a, match: [electoral votes, eighteen to vote] }
+  # everyday examples in 5A
+  - { id: heat-pump-grant, unit: 5, home: 05a, match: [heat pump, the grant covers] }
+  - { id: lost-luggage-scan, unit: 5, home: 05a, match: [gate scan, suitcase] }
+  - { id: water-bills-leak, unit: 5, home: 05a, match: [water bills?, leak under] }
+  - { id: law-degree,      unit: 5, home: 05a, match: [study law, law degree] }
+  - { id: theory-test,     unit: 5, home: 05a, match: [theory test] }
+  - { id: school-trip-deposits, unit: 5, home: 05a, match: [school trip, twenty families] }
+  - { id: promise-dinner,  unit: 5, home: 05a, match: [buy you dinner] }
+  - { id: snow-game-canceled, unit: 5, home: 05a, match: [game is canceled] }
+  - { id: milk-sour,       unit: 5, home: 05a, match: [milk out] }
+  - { id: cookbook-cook,   unit: 5, home: 05a, match: [cookbook] }
+  # practice items in 5A, all set in the worlds-with-rules world
+  - { id: pepa-rain-cloud, unit: 5, home: 05a, match: [Pepa] }
+  - { id: firebending-eclipse, unit: 5, home: 05a, match: [in eclipse] }
+  - { id: satyr-goat-legs, unit: 5, home: 05a, match: [satyr] }
+  - { id: arendelle-winter, unit: 5, home: 05a, match: [ends? the winter, ended the winter] }
+  - { id: dolores-hearing, unit: 5, home: 05a, match: [Dolores] }
+  - { id: mist-hides-monsters, unit: 5, home: 05a, match: ['the Mist (will )?hides?'] }
+  - { id: elsa-stayed-fought, unit: 5, home: 05a, match: [stayed and fought] }
+  - { id: avatar-many-elements, unit: 5, home: 05a, match: [more than one element] }
+  - { id: madrigal-doors-gifts, unit: 5, home: 05a, match: [magic door, born a Madrigal] }
+  - { id: celestial-bronze, unit: 5, home: 05a, match: [celestial bronze] }
+  - { id: elsa-gloves,     unit: 5, home: 05a, match: [her gloves] }
+  - { id: katara-moon-master, unit: 5, home: 05a, match: [moon is full, master waterbending] }
+  - { id: demigod-parents, unit: 5, home: 05a, match: [demigod] }
+  - { id: aang-friends,    unit: 5, home: 05a, match: ["Aang's friends"] }
+  - { id: elsa-frightened, unit: 5, home: 05a, match: [Elsa being frightened] }
+  - { id: zuko-lightning,  unit: 5, home: 05a, match: [make lightning] }
+  - { id: athena-children, unit: 5, home: 05a, match: [child of Athena] }
+  - { id: cabin-three,     unit: 5, home: 05a, match: [Cabin Three] }
+  - { id: bruno-visions,   unit: 5, home: 05a, match: ["Bruno's vision"] }
+  - { id: olaf-snow-cloud, unit: 5, home: 05a, match: [Olaf] }
   # --- fictional worlds for practice sets (see course/worlds.yaml); each is a family of works
   - { id: world-space-crews, unit: 3,  match: [Star Trek, Starfleet, Spock, Star Wars, Jedi, The Martian, Arrakis] }
-  - { id: world-classic-fantasy, unit: 4, match: [Wonderland, Mad Hatter, Cheshire, Looking-Glass, Land of Oz, Emerald City, Neverland] }
+  - { id: world-classic-fantasy, unit: 4, also: ['05a'], match: [Wonderland, Mad Hatter, Cheshire, Looking-Glass, Land of Oz, Emerald City, Neverland] }
   - { id: world-rules,       unit: 5,  match: [airbender, firebender, waterbender, earthbender, Percy Jackson, Encanto, Arendelle] }
   - { id: world-games,       unit: 6,  match: ['Pok[eé]mon', Minecraft, Animal Crossing, Mario Kart] }
   - { id: world-marvel,      unit: 7,  match: [Spider-Man, Spider-Verse, Daily Bugle, Avengers, Ms\. Marvel, X-Men] }
