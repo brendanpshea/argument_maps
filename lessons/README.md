@@ -713,6 +713,11 @@ letter so that every premise is plainly true and the conclusion plainly false, o
 - Feedback names the first problem and restates the rule for that statement ("'If P then Q' is false only when its if-part is true
   and its then-part is false", "not plainly true: an if-then is plainly true only when its if-part really leads to its then-part").
   After two wrong checks it names one statement of a working answer. Scoring and locking are as for group forms.
+  A wrong form pick is explained by comparing it with the right form (`wrongFormMessage`): "not" on the wrong part ("This argument's
+  second premise says the if-part is false ('...'). The form you picked says the then-part is false."), premise and conclusion swapped,
+  the wrong connective, or the if-part and then-part the wrong way round; the generic "look at the pattern" line is only the fallback.
+  The generated wrong options never have a conclusion that directly denies one of their premises, nor repeat one another up to swapping
+  the two sides of an "or".
 
 ### `task: cases`: the table of cases
 
@@ -738,15 +743,22 @@ fixed order: 1 both true; 2 only the first; 3 only the second; 4 neither. Everyt
   taps a counterexample case. Parts: one per premise, the verdict, the counterexample (invalid only), 1 point each.
 - **read**: the finished table is shown. Parts: "which cases does premise 1 rule out?" (checkboxes), valid or invalid, the counterexample
   case (invalid only).
-- A wrong check restates the rule in full ("'If P then Q' rules out only the case where P is true and Q is false"), says what kind of
-  slip it was (a case tapped that the premise leaves open; a case it rules out not tapped) and does not name a case; after two wrong
-  checks it names the first case off and the facts of that case. Wrong verdicts restate what valid and invalid mean; a wrong
-  counterexample says why that case is not one.
+- **Cases already struck out are "don't care".** For premise 2 and later, a case that an earlier premise already ruled out is accepted
+  tapped or not (the on-screen instruction says "cases an earlier premise already struck out can be left alone"). Only the other cases
+  are graded.
+- A wrong check names ONE case (the first that is off), gives its words, asks the teaching question and gives the one-line rule for the
+  premise's kind, without the answer. Wrongly tapped: `Look at case 3 (there is no leak, and our bills go up). Is "If there is a leak,
+  our bills go up" false in that case? An "if" is false only when its if-part is true and its then-part is false.` Missed: `Look at case
+  2 (...). Is "<premise>" true there? <rule>`. The premise is quoted in its ordinary wording when the step gives it (`"..."` after the
+  statement), otherwise as letters. After two wrong checks a hint says what the answer is for that case. Wrong verdicts restate what
+  valid and invalid mean and ask "is there one?" (a case still possible where the conclusion is false); a wrong counterexample says why
+  that case is not one.
 - Under `generous` grading a passed cases step earns full credit, as venn, count, counterexample and world steps do.
 
 Play-test answers: statement counterexample `{"form":<n>,"terms":{"P":"<statement from the list>",...},"show":<n>}` (or
 `{"declare":true}`); cases `{"rules_out":{"1":[<case numbers>],"2":[...]},"verdict":"valid"|"invalid","case":<case number>}` (one call
-checks the parts in order and stops at the first wrong one). See `sample-cases.yaml`.
+checks the parts in order and stops at the first wrong one; if the argument is valid, a `"case"` sent with a verdict is ignored, with a note,
+and the verdict is graded). See `sample-cases.yaml`.
 
 ### `task: world`: read the cases
 

@@ -1,0 +1,1185 @@
+id: u05-if-and-either-or
+title: "Activity 5: If, only if, either-or"
+description: >-
+  Find the if-part and the then-part of an "if" statement; name the four
+  patterns with "if" and show the two look-alikes invalid with new content;
+  read and fill in tables of cases; tell necessary from sufficient; use
+  elimination and spot false dilemmas; check a chain of "ifs" link by link;
+  map two leaders' either-or arguments and a villain's dilemma. Goes with
+  lectures 5A and 5B. About an hour and a half.
+
+# Practice items are set in the unit's world, worlds with rules (Avatar: The Last Airbender, Percy
+# Jackson, Encanto, Frozen). All are in copyright: described, never quoted. Every practice argument is
+# written for the course and has no speaker; facts are those recorded in course/worlds.yaml or plain
+# common knowledge of the stories (new ones are listed for worlds.yaml in the hand-off report).
+# The made-up everyday arguments (the bus, the roller coaster) have no speaker or scene.
+# Real passages (course/pool/u05.yaml, checked: page):
+#   Barack Obama, remarks at American University, August 5, 2015: pool u05-obama-iran-war. The
+#     transcript's "between agreement diplomacy or" is printed as "between … diplomacy or" (the pool
+#     notes the slip). The sanctions sentence is from the paragraph before, as the pool records.
+#   Joe Biden, remarks on Afghanistan, August 16, 2021: pool u05-biden-afghanistan-choice. The
+#     "no cease-fire" line is the pool's plain-words reconstruction (P2), labeled as not his words.
+#   The Dark Knight (2008), the two boats: pool u05-joker-ferries, described in our words, not quoted
+#     (the word "ferry" belongs to unit 4's register, so the activity says "boats").
+# No side is taken on either policy; the graded questions ask where a critic would aim, not who
+# was right. The philosophy item (the Euthyphro-shaped dialogue in the closing quiz) is written for
+# the course and quotes nobody.
+#
+# Every step says its takeaway once it is right ("What this shows: ...").
+
+parts:
+  # ------------------------------------------------------------------
+  # 1. If... then
+  # ------------------------------------------------------------------
+  - title: "If… then"
+    steps:
+      - task: quiz
+        title: The two parts of an "if"
+        instructions: >-
+          A statement that says "if… then" is called a conditional. It has two
+          parts. The if-part is the condition: the statement that comes straight
+          after the word "if". The then-part is what holds whenever the condition
+          holds. (Logic books call them the antecedent and the consequent.)
+
+          The if-part does not always come first: in "The game is off if it
+          rains", the if-part is "it rains". English also says "if" without the
+          word "if". "Every A is B" and "anyone who is A is B" mean "if something
+          is A, it is B". "Unless" means "if not": "P unless Q" is "if not Q,
+          then P". "P only if Q" means "if P, then Q": the statement after "only
+          if" is the then-part.
+
+          Most items are set in four stories whose magic follows rules: the
+          cartoon Avatar: The Last Airbender, the Percy Jackson books, and the
+          films Encanto and Frozen. You don't need to know them: each item gives
+          what you need.
+        questions:
+          - prompt: What is the if-part?
+            passage: |
+              The driver skips the stop if the bus is full.
+            options:
+              - text: the bus is full
+                correct: true
+              - text: the driver skips the stop
+                why: >-
+                  That comes first in the sentence, but which statement comes
+                  straight after the word "if"?
+            hint: Find the word "if". The if-part is the statement right after it, wherever it sits in the sentence.
+            explain: >-
+              As "if… then": if the bus is full, the driver skips the stop. The
+              then-part came first in the sentence.
+
+          - prompt: >-
+              In Encanto, the Madrigal family's children receive magic gifts, but
+              the people who married into the family have none. Say this sentence
+              as "if… then". What is its if-part?
+            passage: |
+              Everyone who married into the Madrigal family has no powers of their own.
+            options:
+              - text: someone married into the Madrigal family
+                correct: true
+              - text: someone has no powers of their own
+                why: >-
+                  Does the sentence say that anyone without powers married in? Or
+                  that anyone who married in has no gift?
+              - text: someone has powers
+                why: Where in the sentence is anyone said to have powers?
+            hint: '"Everyone who is A is B" means "if someone is A, they are B". Which group comes after "everyone who"?'
+            explain: >-
+              If someone married into the Madrigal family, they have no powers
+              of their own. The group after "everyone who" becomes the if-part.
+
+          - prompt: >-
+              In Frozen, Kristoff sells ice and drives a sled pulled by his
+              reindeer, Sven. Say this as "if… then". What is its if-part?
+            passage: |
+              Kristoff's sled will get stuck in the snow unless Sven pulls it.
+            options:
+              - text: Sven does not pull the sled
+                correct: true
+              - text: Sven pulls the sled
+                why: >-
+                  "Unless" means "if not". So the "not" goes on the statement
+                  after "unless". What does that give?
+              - text: the sled gets stuck in the snow
+                why: That is what happens when the condition holds. What is the condition?
+            hint: '"Unless" means "if not": put a "not" on the statement after "unless", and that is the if-part.'
+            explain: >-
+              If Sven does not pull the sled, it will get stuck in the snow.
+              "Unless" means "if not", and the "not" goes on what follows it.
+
+          - prompt: >-
+              In Avatar: The Last Airbender, Prince Zuko has been sent away from
+              his home, the Fire Nation. Say this as "if… then". What is its
+              if-part?
+            passage: |
+              Zuko can go home only if he captures the Avatar.
+            options:
+              - text: Zuko goes home
+                correct: true
+              - text: Zuko captures the Avatar
+                why: >-
+                  The statement after "only if" is the then-part, not the
+                  if-part. Ask what the sentence rules out: going home without
+                  having captured the Avatar.
+            hint: >-
+              "P only if Q" means "if P, then Q". The statement after "only if"
+              is the then-part.
+            explain: >-
+              If Zuko goes home, he has captured the Avatar. "Only if" says that
+              catching the Avatar is required; it does not say that catching him
+              is enough.
+
+          - prompt: Say this as "if… then". What is its then-part?
+            passage: |
+              No one rides the roller coaster without a wristband.
+            options:
+              - text: the person has a wristband
+                correct: true
+              - text: the person rides the roller coaster
+                why: >-
+                  Which does the sentence forbid: riding without a wristband, or
+                  having a wristband without riding? Which of the two must hold
+                  whenever the other does?
+            hint: >-
+              Ask what the sentence rules out. An "if" rules out only the case
+              where its if-part is true and its then-part false.
+            explain: >-
+              If someone rides the roller coaster, they have a wristband. "No
+              one… without" makes the wristband required for riding.
+
+      - task: cases
+        mode: read
+        title: What an "if" rules out
+        instructions: >-
+          A table of cases lists every way two statements could turn out: both
+          true; only the first; only the second; neither. Each case is a row.
+          (Logic books call this a truth table.)
+
+          The one rule to learn: "If P then Q" rules out exactly one case, the
+          case where P is true and Q is false. Think of a promise: "If you finish
+          early, you can leave." The promise is broken only if you finish early
+          and are not allowed to leave. If you don't finish early, nothing was
+          promised.
+
+          A premise "rules out" a case when the premise would be false in it. An
+          argument is valid when the conclusion is true in every case the
+          premises leave open. A case left open where the conclusion is false is
+          a counterexample, and then the argument is invalid.
+
+          This argument has just one premise, and its conclusion swaps the two
+          parts. The table is filled in for you. Read it, then answer. For the
+          premise, choose the cases where the "if" would be false, as the table
+          shows them.
+        terms:
+          P: the bus is full | the bus is not full
+          Q: the driver skips the stop | the driver does not skip the stop
+        premises: ['If P then Q "If the bus is full, the driver skips the stop"']
+        conclusion: 'If Q then P "So if the driver skips the stop, the bus is full"'
+        explain: >-
+          The premise rules out only case 2: a full bus, and the driver stops
+          anyway. Case 3 is left open: the bus is not full, and the driver skips
+          the stop (nobody was waiting). In that case the conclusion is false, so
+          the argument is invalid. What this shows: an "if" does not run
+          backwards. Swapping its two parts makes a new claim, which can be false
+          while the first is true.
+
+      - task: quiz
+        title: Name the pattern
+        instructions: >-
+          Most arguments with an "if" have two premises: the "if" itself, and a
+          second premise that says yes or no to one of its parts. The pattern is
+          named for what the second premise does. To affirm a statement is to say
+          it is true; to deny it is to say it is false.
+
+          Affirming the if-part (modus ponens): If P then Q. P. So Q.
+          Denying the then-part (modus tollens): If P then Q. Not Q. So not P.
+          Affirming the then-part (affirming the consequent): If P then Q. Q. So P.
+          Denying the if-part (denying the antecedent): If P then Q. Not P. So not Q.
+
+          The first two are valid: whatever the content, true premises give a
+          true conclusion. The other two are look-alikes that run the "if"
+          backwards, and they are invalid. In the next four steps you will show
+          that, one argument at a time.
+        questions:
+          - classify:
+              prompt: What does the second premise do? Name the pattern.
+              categories: [Affirming the if-part, Denying the then-part, Affirming the then-part, Denying the if-part]
+              items:
+                - text: >-
+                    In Percy Jackson, children of the sea god Poseidon can
+                    breathe underwater. If the new camper is a child of Poseidon,
+                    she can breathe underwater. She can breathe underwater. So
+                    she is a child of Poseidon.
+                  answer: Affirming the then-part
+                  hint: >-
+                    The if-part is "the new camper is a child of Poseidon". Does
+                    the second premise say yes or no, and to which part?
+                  explain: The second premise says yes to the then-part (she can breathe underwater).
+                - text: >-
+                    In Frozen, Elsa's magic has frozen the kingdom in midsummer.
+                    If Kristoff sells a lot of ice this summer, he can afford a
+                    new sled. With everything frozen, nobody is buying ice, so he
+                    won't sell a lot. So he won't get a new sled.
+                  answer: Denying the if-part
+                  hint: >-
+                    The pattern is named by what the second premise does to one
+                    part of the "if". "He won't sell a lot" matches which part,
+                    and does it say that part is true or false?
+                  explain: The second premise says no to the if-part (he won't sell a lot of ice).
+                - text: >-
+                    In Avatar, firebenders draw their strength from the sun. If
+                    the sun has set, Zuko's fire is weaker. The sun has set. So
+                    Zuko's fire is weaker.
+                  answer: Affirming the if-part
+                  hint: >-
+                    The pattern is named by what the second premise does to one
+                    part of the "if". "The sun has set" matches which part, and
+                    does it say that part is true or false?
+                  explain: The second premise says yes to the if-part (the sun has set).
+                - text: >-
+                    In Encanto, the family's magic house, Casita, has cracks
+                    appearing in its walls. If Casita were healthy, its walls
+                    would be free of cracks. Its walls are not free of cracks. So
+                    Casita is not healthy.
+                  answer: Denying the then-part
+                  hint: >-
+                    The pattern is named by what the second premise does to one
+                    part of the "if". "Its walls are not free of cracks" matches
+                    which part, and does it say that part is true or false?
+                  explain: The second premise says no to the then-part (the walls are not free of cracks).
+
+      - task: counterexample
+        title: "Show it: affirming the then-part"
+        instructions: >-
+          This is the camper argument from the last step. To show a pattern is
+          invalid, use the method of counterexample: keep the pattern, and put in
+          new content that makes every premise plainly true (anyone would agree,
+          without looking anything up) and the conclusion plainly false.
+
+          First pick the form: keep the logical words (if, then, not, so) and put
+          a letter in place of each whole statement. Then choose a statement for
+          each letter. An if-then statement is plainly true when its if-part
+          really does lead to its then-part. Bessie is a cow.
+        premises:
+          - If the new camper is a child of Poseidon, she can breathe underwater.
+          - She can breathe underwater.
+        conclusion: So she is a child of Poseidon.
+        form: affirm-then
+        find_form: true
+        terms:
+          P: the new camper is a child of Poseidon | the new camper is not a child of Poseidon
+          Q: she can breathe underwater | she cannot breathe underwater
+        choices:
+          P:
+            - { text: "Bessie the cow is a whale", not: "Bessie the cow is not a whale", true: false }
+            - { text: "Bessie the cow is a mammal", not: "Bessie the cow is not a mammal", true: true }
+            - { text: "Bessie the cow is a bird", not: "Bessie the cow is not a bird", true: false }
+            - { text: "Bessie the cow is a cow", not: "Bessie the cow is not a cow", true: true }
+          Q:
+            - { text: "Bessie the cow is a mammal", not: "Bessie the cow is not a mammal", true: true }
+            - { text: "Bessie the cow is a fish", not: "Bessie the cow is not a fish", true: false }
+            - { text: "Bessie the cow is an animal", not: "Bessie the cow is not an animal", true: true }
+            - { text: "Bessie the cow is a dog", not: "Bessie the cow is not a dog", true: false }
+        links:
+          # every whale is a mammal and an animal; every mammal, bird and cow is an animal; every cow is a mammal
+          - [p1, q1]
+          - [p1, q3]
+          - [p2, q3]
+          - [p3, q3]
+          - [p4, q1]
+          - [p4, q3]
+        hints:
+          counterexample: >-
+            Start from the conclusion, which must be plainly false: pick a P that
+            is false of Bessie. Then the second premise needs a Q that is true of
+            her. Last, check the "if": would P really lead to Q?
+        explain: >-
+          One that works: if Bessie is a whale, Bessie is a mammal (true: every
+          whale is a mammal); Bessie is a mammal (true); so Bessie is a whale
+          (false). What this shows: the then-part can come true without the
+          if-part, so breathing underwater does not prove the camper is
+          Poseidon's child. It does not show that she isn't; the premises just do
+          not settle it.
+
+      - task: counterexample
+        title: "Show it: denying the if-part"
+        instructions: >-
+          The sled argument, the second look-alike. Pick its form, then choose
+          statements that make both premises plainly true and the conclusion
+          plainly false. A statement with "not" in front of a letter is the
+          denial of that letter's statement.
+        premises:
+          - If Kristoff sells a lot of ice this summer, he can afford a new sled.
+          - He won't sell a lot of ice this summer.
+        conclusion: So he won't get a new sled.
+        form: deny-if
+        find_form: true
+        terms:
+          P: Kristoff sells a lot of ice this summer | Kristoff does not sell a lot of ice this summer
+          Q: he gets a new sled | he does not get a new sled
+        choices:
+          P:
+            - { text: "Bessie the cow is a whale", not: "Bessie the cow is not a whale", true: false }
+            - { text: "Bessie the cow is an animal", not: "Bessie the cow is not an animal", true: true }
+            - { text: "Bessie the cow is a fish", not: "Bessie the cow is not a fish", true: false }
+          Q:
+            - { text: "Bessie the cow is a bird", not: "Bessie the cow is not a bird", true: false }
+            - { text: "Bessie the cow is a mammal", not: "Bessie the cow is not a mammal", true: true }
+            - { text: "Bessie the cow is an animal", not: "Bessie the cow is not an animal", true: true }
+        links:
+          - [p1, q2]
+          - [p1, q3]
+          - [p3, q3]
+          - [p2, q3]
+        hints:
+          counterexample: >-
+            The conclusion "not Q" must be false, so Q must be true of Bessie.
+            The second premise "not P" must be true, so P must be false of her.
+            Then check that P really leads to Q.
+        explain: >-
+          Your filling keeps the "if" true, makes its if-part false and its
+          then-part true, and so the conclusion fails. One that works: if Bessie
+          is a whale, Bessie is a mammal (true); Bessie is not a whale (true); so
+          Bessie is not a mammal (false). The same kind of case, if-part false
+          and then-part true, breaks both look-alikes. What this shows: selling
+          ice is one way to a new sled, not the only way, so not selling ice
+          does not rule a new sled out.
+
+      - task: counterexample
+        title: "When no content will work"
+        instructions: >-
+          The sunset argument says yes to the if-part. Try some statements and
+          press Check to see what happens (trying costs nothing here). When you
+          are sure no choice of statements could make both premises true and the
+          conclusion false, press "No content will work: this form is valid".
+          Ask why none could exist: if the "if" is true and its if-part is true,
+          can its then-part be false?
+        premises:
+          - If the sun has set, Zuko's fire is weaker.
+          - The sun has set.
+        conclusion: So Zuko's fire is weaker.
+        form: affirm-if
+        terms:
+          P: the sun has set | the sun has not set
+          Q: Zuko's fire is weaker | Zuko's fire is not weaker
+        choices:
+          P:
+            - { text: "Bessie the cow is a cow", true: true }
+            - { text: "Bessie the cow is a whale", true: false }
+            - { text: "Bessie the cow is a mammal", true: true }
+          Q:
+            - { text: "Bessie the cow is an animal", true: true }
+            - { text: "Bessie the cow is a fish", true: false }
+            - { text: "Bessie the cow is a mammal", true: true }
+        links:
+          - [p1, q1]
+          - [p1, q3]
+          - [p2, q3]
+          - [p2, q1]
+          - [p3, q1]
+        explain: >-
+          For the conclusion Q to be false while P is true, the "if" would have
+          to be broken, and a broken "if" is a false premise. So no content can
+          give true premises and a false conclusion. What this shows: affirming
+          the if-part is valid. Whether the "if" premise is true (is a
+          firebender's fire always weaker at night?) is a separate question.
+
+      - task: counterexample
+        title: "Pick the form, then decide"
+        instructions: >-
+          The cracks argument. Pick its form. Then decide: can any statements
+          make both premises plainly true and the conclusion plainly false? If
+          you are sure none can, press "No content will work: this form is
+          valid".
+        premises:
+          - If Casita were healthy, its walls would be free of cracks.
+          - Its walls are not free of cracks.
+        conclusion: So Casita is not healthy.
+        form: deny-then
+        find_form: true
+        terms:
+          P: Casita is healthy | Casita is not healthy
+          Q: its walls are free of cracks | its walls are not free of cracks
+        choices:
+          P:
+            - { text: "Bessie the cow is a whale", not: "Bessie the cow is not a whale", true: false }
+            - { text: "Bessie the cow is a cow", not: "Bessie the cow is not a cow", true: true }
+            - { text: "Bessie the cow is a dog", not: "Bessie the cow is not a dog", true: false }
+          Q:
+            - { text: "Bessie the cow is a mammal", not: "Bessie the cow is not a mammal", true: true }
+            - { text: "Bessie the cow is a bird", not: "Bessie the cow is not a bird", true: false }
+            - { text: "Bessie the cow is an animal", not: "Bessie the cow is not an animal", true: true }
+        links:
+          - [p1, q1]
+          - [p1, q3]
+          - [p2, q1]
+          - [p2, q3]
+          - [p3, q1]
+          - [p3, q3]
+        explain: >-
+          Suppose the conclusion were false: Casita is healthy. Then, by the
+          "if", its walls would be free of cracks, and the second premise says
+          they are not. Something has to give, so true premises always bring a
+          true conclusion. What this shows: denying the then-part is valid. Of
+          the four patterns, two guarantee their conclusions: saying yes to the
+          if-part (affirming the if-part) and saying no to the then-part
+          (denying the then-part).
+
+      - task: cases
+        mode: fill
+        title: Fill in a table of cases
+        instructions: >-
+          In Encanto, Isabela's gift is making flowers bloom. Here is an
+          argument about her: "If Isabela is happy, flowers bloom around her.
+          Flowers are blooming around her. So she is happy."
+
+          Now you cross out the cases, one premise at a time.
+
+          Premise 1: an "if" is false in one case only, if-part true and
+          then-part false. Tap that case.
+
+          Premise 2 says flowers are blooming, so it rules out the cases where
+          no flowers bloom.
+
+          Then look at the cases left: is the conclusion true in every one?
+        terms:
+          P: Isabela is happy | Isabela is not happy
+          Q: flowers bloom around her | no flowers bloom around her
+        premises: ['If P then Q "If Isabela is happy, flowers bloom around her"', 'Q "Flowers are blooming around her"']
+        conclusion: 'P "So she is happy"'
+        explain: >-
+          The "if" rules out case 2; "flowers are blooming" rules out cases 2
+          and 4. Cases 1 and 3 are left, and in case 3 (not happy, flowers
+          blooming anyway) the conclusion is false: a counterexample. What this
+          shows: affirming the then-part leaves
+          open the case with the if-part false and the then-part true, the same
+          case Bessie the cow filled.
+
+      - task: quiz
+        title: Necessary or sufficient?
+        instructions: >-
+          Two more words for what an "if" says. A condition is sufficient for
+          something when it is enough: whenever you have the condition, you have
+          the thing. It is necessary when it is required: you can't have the
+          thing without it. In "if P then Q", P is sufficient for Q and Q is
+          necessary for P.
+
+          A test: to check whether A is sufficient for B, look for a case with A
+          and without B. To check whether A is necessary for B, look for a case
+          with B and without A. A condition can be one, the other, both or
+          neither.
+        questions:
+          - classify:
+              prompt: Is the first thing necessary for the second, sufficient, both, or neither?
+              categories: ["Necessary, not sufficient", "Sufficient, not necessary", Both, Neither]
+              items:
+                - text: >-
+                    Avatar: only the Avatar can learn to bend all four elements,
+                    and Aang, the Avatar, has to learn them one at a time. Being
+                    the Avatar, for being able to bend all four elements.
+                  answer: "Necessary, not sufficient"
+                  hint: Can anyone but the Avatar bend all four? Does being the Avatar give you all four at once?
+                  explain: >-
+                    Required (nobody else can), but not enough: Aang is the
+                    Avatar and still has to learn each element.
+                - text: >-
+                    Percy Jackson: Annabeth is a daughter of Athena; Clarisse is
+                    a daughter of Ares. Being a daughter of Athena, for being a
+                    daughter of a god.
+                  answer: "Sufficient, not necessary"
+                  hint: Look for a daughter of a god who is not Athena's.
+                  explain: >-
+                    Enough (Athena is a god), but not required: Clarisse is a
+                    daughter of a god, and not of Athena.
+                - text: A shape having exactly three sides, for its being a triangle.
+                  answer: Both
+                  hint: Is there a three-sided shape that is not a triangle? A triangle without three sides?
+                  explain: That is what a triangle is, so neither comes without the other ("if and only if").
+                - text: Being tall, for being good at chess.
+                  answer: Neither
+                  hint: Is there a tall person who is bad at chess? A short person who is good at it?
+                  explain: Plenty of tall people play badly, and plenty of short people play well.
+
+          - prompt: >-
+              "A student can join the climbing team only if they have done the
+              safety course. Tomas has done it, so he is on the team." What is
+              wrong with this step?
+            options:
+              - text: It treats a necessary condition (required) as if it were sufficient (enough).
+                correct: true
+              - text: It treats a sufficient condition as if it were necessary.
+                why: >-
+                  "Only if" marks the necessary side. Which is said to be
+                  required here: the safety course, or being on the team?
+              - text: Nothing; the step is valid.
+                why: >-
+                  As "if… then": if a student joins the team, they have done the
+                  course. The second premise says yes to the then-part. Which
+                  pattern is that?
+            hint: '"P only if Q" means "if P, then Q": Q is required for P, not enough for it.'
+            explain: >-
+              As "if… then": if a student joins the team, they have done the
+              safety course. Saying Tomas has done it affirms the then-part, which is
+              invalid. What this shows: a requirement is not a guarantee; there
+              may be tryouts as well.
+
+  # ------------------------------------------------------------------
+  # 2. Either-or
+  # ------------------------------------------------------------------
+  - title: Either-or
+    steps:
+      - task: cases
+        mode: fill
+        title: A table with "or"
+        instructions: >-
+          "P or Q" says that at least one of the two is true. It does not say
+          which, and it usually allows both. So "P or Q" rules out exactly one
+          case: both false. "Not P" rules out the cases where P is true.
+
+          This pattern is called elimination (disjunctive syllogism): one or the
+          other; not this one; so that one. Cross out what each premise rules
+          out, then look at what is left.
+
+          In Percy Jackson, campers are hunting a monster near their camp. The
+          argument: "Either the monster is hiding in the woods or it is down by
+          the lake. It is not in the woods. So it is down by the lake."
+        terms:
+          P: the monster is hiding in the woods | the monster is not hiding in the woods
+          Q: the monster is down by the lake | the monster is not down by the lake
+        premises: ['P or Q "Either the monster is hiding in the woods or it is down by the lake"', 'Not P "It is not in the woods"']
+        conclusion: 'Q "So it is down by the lake"'
+        explain: >-
+          "Or" rules out case 4 (neither); "not in the woods" rules out cases 1
+          and 2. Only case 3 is left, and the conclusion is true in it: valid.
+          What this shows: elimination is valid, so everything rests on the
+          either-or premise. If the monster could be somewhere else (in the
+          barn, say), the premise is false and the conclusion is not
+          guaranteed.
+
+      - task: counterexample
+        title: "A look-alike: affirming one option"
+        instructions: >-
+          Elimination denies one option. Its look-alike, affirming one option,
+          says yes to one option and concludes the other is false: P or Q. P. So
+          not Q. Since "or" usually allows both, this can fail. Pick the form,
+          then choose statements that make both premises plainly true and the
+          conclusion plainly false. In Frozen, Anna and Kristoff set off into the
+          mountains together to look for Elsa.
+        premises:
+          - Either Anna is looking for Elsa or Kristoff is.
+          - Anna is looking for Elsa.
+        conclusion: So Kristoff is not looking for her.
+        form: affirm-or
+        find_form: true
+        terms:
+          P: Anna is looking for Elsa | Anna is not looking for Elsa
+          Q: Kristoff is looking for Elsa | Kristoff is not looking for Elsa
+        choices:
+          P:
+            - { text: "Bessie the cow is a fish", not: "Bessie the cow is not a fish", true: false }
+            - { text: "Bessie the cow is a mammal", not: "Bessie the cow is not a mammal", true: true }
+            - { text: "Bessie the cow is a bird", not: "Bessie the cow is not a bird", true: false }
+          Q:
+            - { text: "Bessie the cow is a whale", not: "Bessie the cow is not a whale", true: false }
+            - { text: "Bessie the cow is a dog", not: "Bessie the cow is not a dog", true: false }
+            - { text: "Bessie the cow is an animal", not: "Bessie the cow is not an animal", true: true }
+        hints:
+          counterexample: >-
+            For the conclusion "not Q" to be false, Q must be true of Bessie. For
+            the second premise, P must be true of her too. Then "P or Q" is true
+            as well, because "or" allows both.
+        explain: >-
+          One that works: Bessie is a mammal or Bessie is an animal (true); Bessie
+          is a mammal (true); so Bessie is not an animal (false). What this
+          shows: affirming one option is invalid when both options can be true,
+          as here: Anna and Kristoff are both looking for Elsa.
+
+      - task: quiz
+        title: True either-or, or false dilemma?
+        instructions: >-
+          Elimination is valid, so an either-or argument stands or falls with its
+          either-or premise. A false dilemma is an either-or that leaves out an
+          option. To test an either-or, look for a case where neither option
+          holds. To answer a false dilemma, name the option it leaves out.
+        questions:
+          - prompt: >-
+              "Either the bakery is closed today or it has sold out of bread. It
+              isn't closed. So it has sold out of bread." Which of the following
+              are true?
+            select: all
+            options:
+              - text: The step is valid. If both premises are true, the conclusion must be true.
+                correct: true
+              - text: The premise most worth checking is the either-or.
+                correct: true
+              - text: The step is invalid, because the bakery might have bread.
+                why: >-
+                  That would make the either-or false, not the step invalid.
+                  Grant both premises: could the conclusion still be false?
+              - text: It is the look-alike, affirming one option.
+                why: Does the second premise say yes to an option, or no to one?
+            hint: >-
+              Ask two things. Suppose both premises are true: could the
+              conclusion still be false? Then ask whether the either-or itself
+              is true: could the bakery be neither closed nor sold out?
+            explain: >-
+              It is elimination, so it is valid. But the either-or leaves out an
+              option: the bakery could be open and still have bread. What this
+              shows: with elimination, judge the either-or premise.
+
+          - prompt: >-
+              In Frozen, Elsa has hidden her powers all her life. "Either Elsa
+              keeps her powers hidden or she must leave Arendelle forever." Which
+              option is left out?
+            options:
+              - text: She stays and uses her powers in the open.
+                correct: true
+              - text: She keeps her powers hidden and stays.
+                why: Is that a new option, or the first option again?
+              - text: She leaves Arendelle forever.
+                why: That is the second option. What third option is there?
+            hint: Look for a case where neither option holds.
+            explain: >-
+              Staying and using her powers openly is neither option. What this
+              shows: naming the missing option answers a false dilemma.
+
+          - prompt: >-
+              "Either we build a new parking garage downtown or the shops on Main
+              Street will all close." Which reply names a missing option?
+            options:
+              - text: The town could run a free shuttle bus from a lot outside the center.
+                correct: true
+              - text: A parking garage would cost a great deal of money.
+                why: That is a reason against the first option. Does it name a third one?
+              - text: Some of the shops are already closing.
+                why: Does that show a way for neither option to happen?
+            hint: A missing option is a case where there is no new garage and the shops do not all close.
+            explain: >-
+              A shuttle could bring shoppers in with no new garage. What this
+              shows: to answer a false dilemma you need not pick a side; you
+              show the two options are not the only ones.
+
+          - prompt: Which of these either-or statements leaves no option out?
+            options:
+              - text: In Encanto, either Mirabel received a magic gift at her ceremony or she did not.
+                correct: true
+              - text: Either Zuko captures the Avatar or he will never be happy.
+                why: Is there a case where he does not capture the Avatar and is happy anyway?
+              - text: Either Kristoff sells ice or he has no way to earn a living.
+                why: Could he earn a living some other way?
+            hint: For each one, try to describe a case where neither option holds.
+            explain: >-
+              "P or not P" has no case where neither holds: she either received
+              one or she didn't. What this shows: some either-or statements are
+              true; you find out by looking for a case where neither holds.
+
+  # ------------------------------------------------------------------
+  # 3. Chains of "ifs"
+  # ------------------------------------------------------------------
+  - title: Chains of "ifs"
+    claimMode: marked
+    rewording: none
+    steps:
+      - title: Map a chain
+        instructions: >-
+          A chain links "ifs" end to end: if P then Q; if Q then R; so if P then
+          R. The pattern is valid (hypothetical syllogism). But every link is a
+          premise, so every link needs its own reasons.
+
+          In Percy Jackson, the children of the gods train at Camp Half-Blood,
+          where a magic border keeps monsters out, and they avoid phones because
+          monsters can track the signal. Map the argument below. A map puts the
+          claims in boxes, marks the main conclusion, and draws a support arrow
+          from a reason to the claim it is a reason for. Premises that only work
+          together share one arrow: the three links of a chain do. A reason
+          given for one link gets its own arrow to that link.
+        passage: |
+          {{k1|If campers are allowed to carry phones, monsters will find the camp}}, because {{k0|monsters can track the signal of a phone used by a child of a god}}. {{k2|If monsters find the camp, they will gather at its border}}, since {{k2r|monsters hunt the children of the gods wherever they find them}}. {{k3|And if monsters gather at the border, the camp will have to close.}} So {{kc|if campers are allowed to carry phones, the camp will have to close.}}
+        strongHint: >-
+          The three "if" sentences work together on one arrow to the
+          conclusion. Two of them have a reason of their own, each on its own
+          arrow.
+        answer:
+          conclusion: kc
+          relations:
+            - { type: support, from: [k1, k2, k3], to: kc }
+            - { type: support, from: [k0], to: k1 }
+            - { type: support, from: [k2r], to: k2 }
+        mistakes:
+          - relation: { type: support, from: [k1], to: kc }
+            message: >-
+              Does the first link alone take you all the way to the camp
+              closing? In a chain, the links only work together.
+          - relation: { type: support, from: [k0], to: kc }
+            message: Is the point about phone signals a reason for the whole conclusion, or for one link?
+          - relation: { type: support, from: [k2r], to: kc }
+            message: Is the point about monsters hunting a reason for the whole conclusion, or for one link?
+          - relation: { type: support, from: [k1, k2, k3, k0], to: kc }
+            message: The phone-signal point is a reason for one link. Give it its own arrow to that link.
+          - relation: { type: support, from: [k1, k2, k3, k2r], to: kc }
+            message: The point about monsters hunting is a reason for one link. Give it its own arrow to that link.
+        explain: >-
+          What this shows: the three links work together, and two of them come
+          with reasons. The map makes it easy to see which link stands alone.
+
+      - task: quiz
+        title: Check the links
+        instructions: >-
+          A slippery slope is a chain whose links are asserted, not argued,
+          ending somewhere bad. To judge one, ask of each link: why would that
+          follow? A chain is only as likely as all its links together, so even
+          fairly likely links add up to an unlikely chain.
+        questions:
+          - prompt: In the phones argument, which link has no reason given for it?
+            options:
+              - text: If monsters gather at the border, the camp will have to close.
+                correct: true
+              - text: If campers are allowed to carry phones, monsters will find the camp.
+                why: 'Look back at the passage: a reason follows it ("because…"). On your map it had an arrow of its own.'
+              - text: If monsters find the camp, they will gather at its border.
+                why: 'Look back at the passage: a reason follows it ("since…"). On your map it had an arrow of its own.'
+            hint: On your map, which link had no arrow coming into it?
+            explain: >-
+              The other two links come with a "because" or a "since"; this one
+              comes with nothing. Why would monsters at the border make the camp
+              close? What this shows: the chain fails if any one link fails, so a
+              link with no reason is the first place to ask "why?"
+
+          - prompt: >-
+              Suppose each of the three links holds four times in five. To get
+              the chance that all three hold, multiply: four fifths of four
+              fifths is 16 in 25, and four fifths of that is 64 in 125. About how
+              likely is it that all three hold together?
+            options:
+              - text: About half the time.
+                correct: true
+              - text: Four times in five, like each link.
+                why: >-
+                  The chain needs the first link AND the second AND the third.
+                  Of the times the first holds, the second holds only four in
+                  five of those.
+              - text: Almost always, because each link is likely.
+                why: Each link can fail. Do the chances of failing add up or cancel out?
+            hint: Half of 125 is about 62. Is 64 near that?
+            explain: >-
+              64 in 125 is about half. What this shows: a long
+              chain of likely links can still be a coin toss, so every link needs
+              its reasons.
+
+      - task: cases
+        mode: read
+        title: Three statements, eight cases
+        instructions: >-
+          Here are the first two links of the phones argument as a chain, with
+          three statements: "If campers carry phones, monsters find the camp. If
+          monsters find the camp, they gather at the border. So if campers
+          carry phones, monsters gather at the border." Three statements give
+          eight cases. Read the table, then answer.
+
+          For premise 1, choose every case where campers carry phones and
+          monsters do not find the camp: an "if" is false only when its if-part
+          is true and its then-part false.
+        terms:
+          P: campers carry phones | campers do not carry phones
+          Q: monsters find the camp | monsters do not find the camp
+          R: monsters gather at the border | monsters do not gather at the border
+        premises: ['If P then Q "If campers carry phones, monsters find the camp"', 'If Q then R "If monsters find the camp, they gather at the border"']
+        conclusion: 'If P then R "So if campers carry phones, monsters gather at the border"'
+        explain: >-
+          In every case left, the conclusion is true: whenever campers carry
+          phones, monsters gather at the border. What this shows: a chain is
+          valid, so a doubtful conclusion means a doubtful link. The table
+          cannot tell you whether each link is true; that takes reasons.
+
+  # ------------------------------------------------------------------
+  # 4. Two leaders' either-ors
+  # ------------------------------------------------------------------
+  - title: "A real either-or: the Iran deal"
+    claimMode: marked
+    rewording: none
+    bank:
+      - id: ob1
+        text: Some form of war with Iran would be worse than the deal.
+      - id: ob2
+        text: The deal was announced in 2015.
+      - id: ob3
+        text: Sanctions have no effect at all.
+    steps:
+      - title: Map the Iran-deal argument
+        instructions: >-
+          In 2015, President Barack Obama defended a deal in which Iran accepted
+          limits on its nuclear program in return for the end of some sanctions
+          (penalties on trade). Some in Congress opposed it. In a speech he gave
+          the choice as an either-or. In the paragraph before, he gave a reason
+          why sanctions alone are not a third option. His conclusion is given in
+          plain words below the quotation.
+
+          An either-or argument needs an unstated premise to pick one option:
+          a claim the argument needs but does not say. The claim bank holds it,
+          with some claims the argument does not need. Map the argument: one
+          arrow from the either-or and the unstated premise, working together,
+          to the conclusion; and an arrow from the reason he gives for the
+          either-or to the either-or.
+        passage: |
+          Obama: "{{o2|Sanctions alone are not going to force Iran to completely dismantle all vestiges of its nuclear infrastructure.}} … {{o1|The choice we face is ultimately between … diplomacy or some form of war, maybe not tomorrow, maybe not 3 months from now, but soon.}}"
+
+          His conclusion, in plain words (not his): {{oc|Congress should accept the deal.}}
+        strongHint: >-
+          Two claims share one arrow to the conclusion: the either-or, and an
+          unstated premise from the bank that says which option is worse. The
+          sentence about sanctions gets its own arrow.
+        answer:
+          conclusion: oc
+          relations:
+            - { type: support, from: [o1, ob1], to: oc }
+            - { type: support, from: [o2], to: o1 }
+        mistakes:
+          - relation: { type: support, from: [o1], to: oc }
+            message: >-
+              Two options, diplomacy or war. Why pick diplomacy? What unstated
+              premise does the argument need? Look in the claim bank.
+          - relation: { type: support, from: [o2], to: oc }
+            message: >-
+              Does the sentence about sanctions bear on the conclusion directly,
+              or on his claim that there are only two choices?
+          - relation: { type: support, from: [o1, o2, ob1], to: oc }
+            message: >-
+              The sentence about sanctions is a reason for the either-or (it
+              rules out a third option). Give it its own arrow to the either-or.
+          - relation: { type: support, from: [o1, ob3], to: oc }
+            message: >-
+              Does the argument need sanctions to do nothing at all, or only
+              that they are not enough by themselves? Which bank claim says why
+              diplomacy is the option to pick?
+          - relation: { type: support, from: [o1, ob2], to: oc }
+            message: Does the date take you from "diplomacy or war" to "accept the deal"?
+        explain: >-
+          What this shows: the argument is elimination with an unstated premise
+          (war would be worse), and the speaker defends his either-or with a
+          reason. Both the either-or and that reason can now be tested.
+
+      - task: quiz
+        title: Where would a critic aim?
+        instructions: >-
+          This step does not ask whether the deal was right. It asks how the
+          argument works, and where a critic would have to aim.
+        questions:
+          - prompt: >-
+              The principle of charity: read an argument at its strongest, as far
+              as the words allow. Which reading of "some form of war, maybe not
+              tomorrow, maybe not 3 months from now, but soon" is most
+              charitable?
+            options:
+              - text: Without the deal, war would become likely before long, because nothing else would stop the program.
+                correct: true
+              - text: Without the deal, war would start the next day.
+                why: He says "maybe not tomorrow". Can war "the next day" fit those words?
+              - text: Without the deal, war is certain to follow, whatever anyone does.
+                why: '"Some form of", "maybe" and "soon" are careful words. Is "certain, whatever anyone does" what he says?'
+            hint: Take his hedges ("some form of", "maybe not tomorrow") seriously.
+            explain: >-
+              The charitable reading keeps his hedges and his reason (sanctions
+              alone won't do it). What this shows: test the argument a speaker
+              gave, not a weaker one.
+
+          - prompt: >-
+              Critics answered that a third path was open: walk away and press
+              for a tougher deal. Which claim on your map does that aim at?
+            options:
+              - text: The either-or (diplomacy or some form of war).
+                correct: true
+              - text: The unstated premise (war would be worse than the deal).
+                why: Do the critics say war would be better? Or that there was another option?
+              - text: The conclusion only, leaving the premises alone.
+                why: >-
+                  The step is elimination, which is valid. To reject the
+                  conclusion, a critic must deny a premise. Which one does a
+                  third option deny?
+            hint: Naming a third option is how you answer an either-or.
+            explain: >-
+              A third option denies the either-or. The speaker saw this coming:
+              his sentence about sanctions is there to rule one option out, so a
+              critic must also say why a tougher deal could work where sanctions
+              alone could not. What this shows: an either-or argument is only as
+              good as its list of options.
+
+          - prompt: Having seen the argument laid out, which side do you find more persuasive? (Not graded.)
+            poll: true
+            shuffle: false
+            options:
+              - text: The case for the deal
+                why: Then the claim you most need to defend is the either-or, against the "tougher deal" option.
+              - text: The critics' case
+                why: Then you owe a reason why a tougher deal could have worked where sanctions alone could not.
+              - text: I can't tell from this alone
+                why: A fair answer. Each side's key claim (two options, or three) turns on facts outside this passage.
+
+  - title: "A real either-or: leaving Afghanistan"
+    claimMode: marked
+    rewording: none
+    bank:
+      - id: bb1
+        text: Going back to fighting the Taliban would have been worse than following through on the agreement.
+      - id: bb2
+        text: The Taliban took control of Kabul in August 2021.
+    steps:
+      - title: Map the Afghanistan argument
+        instructions: >-
+          In 2021, President Joe Biden spoke just after the Taliban took control
+          of Afghanistan's capital. His predecessor had agreed to withdraw
+          American troops by May 1, 2021, and Biden explained why he did not
+          change course. This time, map it with less help: an either-or, a reason
+          for it, an unstated premise from the claim bank, and a conclusion given
+          in plain words.
+        passage: |
+          Biden: "{{b1|The choice I had to make, as your President, was either to follow through on that agreement or be prepared to go back to fighting the Taliban in the middle of the spring fighting season.}}"
+
+          His reason, in plain words from the same speech (not his words): {{b2|after May 1 there would be no cease-fire and no agreement protecting American forces.}}
+
+          His conclusion, in plain words (not his): {{bc|Withdrawing the troops was the right decision.}}
+        strongHint: >-
+          The same shape as the Iran-deal map: two claims share one arrow to the
+          conclusion, and the reason gets its own arrow.
+        answer:
+          conclusion: bc
+          relations:
+            - { type: support, from: [b1, bb1], to: bc }
+            - { type: support, from: [b2], to: b1 }
+        mistakes:
+          - relation: { type: support, from: [b1], to: bc }
+            message: Two options. What unstated premise says which one to pick? Look in the claim bank.
+          - relation: { type: support, from: [b2], to: bc }
+            message: >-
+              Is the point about no cease-fire a reason for the conclusion
+              directly, or for his claim that staying meant going back to
+              fighting?
+          - relation: { type: support, from: [b1, b2, bb1], to: bc }
+            message: The point about no cease-fire is a reason for the either-or. Give it its own arrow to the either-or.
+          - relation: { type: support, from: [b1, bb2], to: bc }
+            message: Does the fall of Kabul say which of the two options was better?
+        explain: >-
+          What this shows: like the Iran-deal argument, this is elimination with
+          an unstated premise, and its either-or comes with a reason. The second
+          option is really an "if": if the troops stayed, they would be back to
+          fighting. It is a prediction about where staying would lead, so a
+          critic can question it like any other "if".
+
+      - task: quiz
+        title: Two ways to answer
+        instructions: >-
+          An argument that gives two options, each with an "if" saying where it
+          leads, can be answered in two ways. You can deny the either-or, by
+          naming a third option. Or you can deny one of the "ifs", by saying an
+          option would not lead where the speaker says. Again, no question here
+          asks whether the decision was right.
+        questions:
+          - classify:
+              prompt: Where does each critic aim?
+              categories: [At the either-or (a third option), At the "if" (staying meant fighting)]
+              items:
+                - text: >-
+                    A small force could have stayed for a while to protect a
+                    slower, negotiated exit.
+                  answer: At the either-or (a third option)
+                  hint: Is this a new option, or a claim about where staying would lead?
+                  explain: A slower exit with a small force is neither "follow through by May 1" nor "go back to full fighting".
+                - text: >-
+                    Staying past May 1 need not have meant a return to fighting:
+                    the Taliban had reasons of their own to keep the peace a
+                    while longer.
+                  answer: At the "if" (staying meant fighting)
+                  hint: Does this add an option, or deny that staying would lead to fighting?
+                  explain: 'This denies the "if" by saying that staying would not have meant fighting.'
+
+          - prompt: Which of the following are true about answering an either-or argument?
+            select: all
+            options:
+              - text: Naming a realistic third option answers it without choosing either side.
+                correct: true
+              - text: Showing that one option would not lead where the speaker says also answers it.
+                correct: true
+              - text: If the step is valid, the conclusion must be true.
+                why: Valid means the conclusion is guaranteed IF the premises are true. Are they beyond question here?
+              - text: A speaker who gives only two options is always wrong.
+                why: Some either-ors are true. What do you look for to find out?
+            hint: Valid is not the same as true; and some either-ors leave nothing out.
+            explain: >-
+              What this shows: either-or arguments are often valid, so the
+              debate is about the premises: are there only two options, and does
+              each lead where the speaker says?
+
+  # ------------------------------------------------------------------
+  # 5. A villain's dilemma
+  # ------------------------------------------------------------------
+  - title: "A villain's dilemma"
+    claimMode: marked
+    rewording: none
+    steps:
+      - task: conclusion
+        title: Find the conclusion
+        instructions: >-
+          A dilemma is an either-or plus an "if" for each option, ending in an
+          "either way" conclusion. In the film The Dark Knight (2008), the Joker,
+          a criminal who wants to prove that people are selfish, puts bombs on two
+          crowded boats in a harbor. Each boat is given the trigger for the bomb
+          on the other boat. His argument to the passengers is given below in
+          plain words (ours, not the film's). Which claim is the conclusion?
+        passage: |
+          {{j0|Each boat holds the trigger for the bomb on the other boat.}} {{j1|Either someone on one of the boats presses a trigger before midnight, or nobody does.}} {{j2|If someone presses it, the other boat blows up.}} {{j3|If nobody presses it, both boats blow up at midnight.}} So {{jc|either way, people on these boats are going to die.}}
+        conclusionHints:
+          j0: That sets the scene. What is the argument trying to show?
+          j1: That is the either-or. What follows from it, with the two "ifs"?
+          j2: That is one of the "ifs". Where does the argument end up?
+          j3: That is one of the "ifs". Where does the argument end up?
+        explain: >-
+          What this shows: the "either way" claim is the conclusion; the either-or
+          and the two "ifs" are the premises.
+
+      - title: Map the dilemma
+        instructions: >-
+          Map it. In a dilemma, the either-or and the two "ifs" only work
+          together. The first sentence, about which boat holds which trigger,
+          only sets the scene: leave it off the map.
+        strongHint: One arrow, from three premises working together, to the conclusion.
+        answer:
+          conclusion: jc
+          relations:
+            - { type: support, from: [j1, j2, j3], to: jc }
+        mistakes:
+          - relation: { type: support, from: [j1], to: jc }
+            message: Does the either-or alone say that anyone dies? What else does it need?
+          - relation: { type: support, from: [j2, j3], to: jc }
+            message: The two "ifs" cover two options. What says those are the only options?
+          - relation: { type: support, from: [j0], to: jc }
+            message: >-
+              The sentence about which boat holds which trigger only sets the
+              scene. It is not one of the premises, so leave it off the map.
+        explain: >-
+          What this shows: the dilemma is valid: if all three premises are true,
+          people die either way. A dilemma is answered by finding a third option
+          or by denying one of its "ifs". This either-or leaves nothing out
+          (someone presses or nobody does), so the place to push is the "ifs".
+
+  # ------------------------------------------------------------------
+  # 6. Closing quiz
+  # ------------------------------------------------------------------
+  - title: Putting it together
+    steps:
+      - task: quiz
+        title: Key words
+        instructions: >-
+          A last round across the activity. First, the key words.
+        questions:
+          - match:
+              prompt: Key words from this activity
+              pairs:
+                - term: If-part
+                  meaning: "The condition in an \"if… then\" statement."
+                  hint: Does this part set the condition, or follow from it?
+                - term: Then-part
+                  meaning: What holds whenever the condition holds.
+                  hint: This part is not the condition. It is what you get once the condition holds.
+                - term: Sufficient condition
+                  meaning: "A condition that is enough: have it, and you have the other."
+                  hint: The key word is "enough". Which of the two condition words means enough?
+                - term: Necessary condition
+                  meaning: "A condition that is required: without it, you can't have the other."
+                  hint: The key word is "required". Which of the two condition words means required?
+                - term: Elimination
+                  meaning: "One or the other; not this one; so that one."
+                  hint: This is the valid either-or pattern, where one option is crossed out and the other is left.
+                - term: False dilemma
+                  meaning: An either-or that leaves out an option.
+                  hint: This names a faulty either-or premise, one with an option missing.
+                - term: Slippery slope
+                  meaning: "A chain of \"ifs\" whose links are asserted, not argued, ending somewhere bad."
+                  hint: Picture a slide downhill, one unargued step after another.
+                - term: Dilemma
+                  meaning: "An either-or plus an \"if\" for each option, ending in an \"either way\" conclusion."
+                  hint: Both options lead somewhere by an "if", and the conclusion holds either way. Nothing here says an option is missing.
+
+      - task: quiz
+        title: Check yourself
+        instructions: >-
+          Now a dilemma about what "right" means, and which patterns guarantee
+          their conclusions.
+        questions:
+          - prompt: >-
+              Read the dialogue (written for the course). What is Merrilee's
+              either-or?
+            passage: |
+              Carl: What's right is just whatever most people approve of.
+
+              Merrilee: Then tell me: do people approve of honesty because it's right, or is honesty right because they approve of it? If they approve of it because it's right, then its rightness comes first, and you still haven't said what rightness is. If it's right only because they approve, then if everyone approved of cruelty, cruelty would be right. Either way, "what most people approve of" can't be what "right" means.
+            options:
+              - text: Either people approve of honesty because it is right, or it is right because they approve of it.
+                correct: true
+              - text: Either honesty is right or cruelty is right.
+                why: Which question does Merrilee ask Carl to choose an answer to?
+              - text: Either most people approve of honesty or they don't.
+                why: Does she argue about whether people approve, or about which comes first, the approving or the rightness?
+            hint: Look for the "or" in her question.
+            explain: >-
+              Her two "ifs" follow the two options, and both end with Carl's
+              definition failing. So it is a dilemma.
+
+          - prompt: Which reply to Merrilee denies her either-or, rather than one of her "ifs"?
+            options:
+              - text: Neither comes first. Honesty is right because of what it does for people, and people approve of it because they see that.
+                correct: true
+              - text: Yes, if everyone approved of cruelty, cruelty would be right.
+                why: >-
+                  This accepts where her second "if" leads (it bites the bullet).
+                  Does it add a third option?
+              - text: Most people do approve of honesty.
+                why: Does that touch her either-or, or her "ifs" at all?
+            hint: Denying an either-or means naming a third option.
+            explain: >-
+              Whether that third option works is another question (is "what it
+              does for people" itself what "right" means?). What this shows: a
+              dilemma can be answered by a third option, or by denying one
+              of its "ifs".
+
+          - prompt: Which of these patterns are valid?
+            select: all
+            options:
+              - text: Affirming the if-part (if P then Q; P; so Q)
+                correct: true
+              - text: Denying the then-part (if P then Q; not Q; so not P)
+                correct: true
+              - text: Elimination (P or Q; not P; so Q)
+                correct: true
+              - text: Chain (if P then Q; if Q then R; so if P then R)
+                correct: true
+              - text: Affirming the then-part (if P then Q; Q; so P)
+                why: Think of the camper who can breathe underwater, or Bessie, a mammal but not a whale.
+              - text: Denying the if-part (if P then Q; not P; so not Q)
+                why: Think of Kristoff. Not selling ice does not rule out a new sled, since there are other ways to get one.
+              - text: Affirming one option (P or Q; P; so not Q)
+                why: '"Or" usually allows both. Think of Anna and Kristoff both looking for Elsa.'
+            hint: >-
+              Four of the seven are valid. For each pattern, ask: could a case
+              make its premises true and its conclusion false? If one could, the
+              pattern is invalid.
+            explain: >-
+              What this shows: four patterns guarantee their conclusions, and
+              their three look-alikes do not. A valid pattern moves the question
+              to the premises: is the "if" true, is the either-or complete, does
+              each link hold?
+
+          - prompt: Which part of this activity was hardest? (Not graded.)
+            poll: true
+            shuffle: false
+            options:
+              - text: Finding the if-part and the then-part
+                why: 'Ask what the sentence rules out: the if-part true and the then-part false. "Only if" marks the then-part; "unless" means "if not".'
+              - text: Naming the pattern
+                why: Ask what the second premise does, yes or no, and to which part.
+              - text: Choosing content for a counterexample
+                why: Start from the conclusion you want false, then make each premise true. Bessie is a mammal but not a whale.
+              - text: Tables of cases
+                why: '"If P then Q" rules out only P true and Q false; "P or Q" rules out only both false. Then look at what is left.'
+              - text: Necessary and sufficient
+                why: Sufficient is enough; necessary is required. In "if P then Q", P is sufficient and Q is necessary.
+              - text: Either-or arguments and dilemmas
+                why: The step is usually valid, so look at the premises. Is there a third option? Does each "if" hold?

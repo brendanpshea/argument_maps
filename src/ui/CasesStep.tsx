@@ -109,7 +109,7 @@ export function CasesStep({ stepIndex, data, state, feedback, showModel, onChang
 
       {col >= 0 && fill && !showModel && (
         <p className="cases-prompt" aria-live="polite">
-          <strong>{data.columns === 1 ? 'The premise' : `Premise ${col + 1}`}: {formatStatement(data.premises[col])}.</strong> Tap each case this premise rules out (a case where this premise would be false), then press Check. Tap a case again to take it back.
+          <strong>{data.columns === 1 ? 'The premise' : `Premise ${col + 1}`}: {formatStatement(data.premises[col])}.</strong> Tap each case where this premise would be false, then press Check. Tap a case again to take it back.{col > 0 && ' Cases an earlier premise already struck out can be left alone (tapping them or not makes no difference).'}
         </p>
       )}
       {col >= 0 && !fill && (

@@ -333,6 +333,32 @@ topics:
   - { id: sokka-no-bending, unit: 5, home: 05b, match: [Sokka learns to bend, no use in the war] }
   - { id: percy-expelled,  unit: 5, home: 05b, match: [expelled, expulsion] }
   - { id: bruno-tells,     unit: 5, home: 05b, match: [Bruno tells] }
+  # activity 5 (u05): real either-ors, everyday examples, and practice items set in the worlds-with-rules world
+  - { id: obama-iran-deal,    unit: 5, home: u05, match: [American University, Iran deal, vestiges, nuclear infrastructure, diplomacy or] }
+  - { id: biden-afghanistan,  unit: 5, home: u05, also: ['04a'], match: [Afghanistan, Taliban, spring fighting season] }
+  - { id: dark-knight-boats,  unit: 5, home: u05, match: [Dark Knight, Joker] }
+  - { id: bus-full-skips-stop, unit: 5, home: u05, match: [skips the stop, bus is full] }
+  - { id: roller-coaster-wristband, unit: 5, home: u05, match: [roller coaster, wristband] }
+  - { id: climbing-team-safety, unit: 5, home: u05, match: [climbing team, safety course] }
+  - { id: bakery-sold-out-bread, unit: 5, home: u05, match: [sold out of bread, bakery is closed] }
+  - { id: parking-garage-shops, unit: 5, home: u05, match: [parking garage, free shuttle] }
+  - { id: tall-chess-players, unit: 5, home: u05, match: [good at chess, tall people] }
+  - { id: three-sided-triangle, unit: 5, home: u05, match: [exactly three sides, being a triangle] }
+  - { id: bessie-the-cow,     unit: 5, home: u05, also: ['04b', '05a'], match: [Bessie the cow] }
+  - { id: poseidon-camper-breathes, unit: 5, home: u05, also: ['05a'], match: [child of Poseidon, breathe underwater] }
+  - { id: kristoff-sled,      unit: 5, home: u05, match: [new sled, sled will get stuck, Sven] }
+  - { id: zuko-sunset-fire,   unit: 5, home: u05, match: [sun has set, Zuko's fire] }
+  - { id: zuko-capture-avatar-home, unit: 5, home: u05, match: [captures the Avatar] }
+  - { id: aang-all-four-elements, unit: 5, home: u05, match: [all four elements, daughter of Athena] }
+  - { id: casita-wall-cracks, unit: 5, home: u05, match: [free of cracks, Casita were healthy] }
+  - { id: isabela-flowers,    unit: 5, home: u05, match: [Isabela] }
+  - { id: madrigal-married-in, unit: 5, home: u05, match: [married into the Madrigal] }
+  - { id: monster-woods-lake, unit: 5, home: u05, match: [hiding in the woods, down by the lake] }
+  - { id: anna-kristoff-seek-elsa, unit: 5, home: u05, match: [looking for Elsa] }
+  - { id: elsa-hidden-or-leave, unit: 5, home: u05, match: [keeps her powers hidden] }
+  - { id: mirabel-gift-ceremony, unit: 5, home: u05, match: [Mirabel received a magic gift] }
+  - { id: camp-phones-chain,  unit: 5, home: u05, match: [carry phones, allowed to carry phones, gather at (its|the) border] }
+  - { id: merrilee-carl-right, unit: 5, home: u05, also: ['05a', '05b'], match: [Merrilee] }
   # --- fictional worlds for practice sets (see course/worlds.yaml); each is a family of works
   - { id: world-space-crews, unit: 3,  match: [Star Trek, Starfleet, Spock, Star Wars, Jedi, The Martian, Arrakis] }
   - { id: world-classic-fantasy, unit: 4, also: ['05a'], match: [Wonderland, Mad Hatter, Cheshire, Looking-Glass, Land of Oz, Emerald City, Neverland] }

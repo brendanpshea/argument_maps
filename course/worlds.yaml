@@ -142,6 +142,19 @@ worlds:
       - 'Frozen: Anna''s heart is frozen by Elsa''s magic; only true love can save her; she assumes a kiss (Hans or Kristoff), but she is saved by her own act of love, throwing herself between Elsa and Hans''s sword.'
       - 'Frozen: when Elsa flees, Anna rides after her alone, leaving Hans in charge of the kingdom; Kristoff, the ice seller, helps her on the mountain.'
       - 'Frozen: Hans seems to love Anna and care for Arendelle but turns out to be after the throne.'
+      # Facts activity 5 (lessons/u05-if-and-either-or.yaml) relies on. Same status: general knowledge, not checked against a source; check before release.
+      # Already listed above and reused: Avatar bending/Aang; Annabeth (Athena) and Clarisse (Ares); Madrigal in-laws have no gift; Mirabel's lack of a gift;
+      # cracks in Casita; Kristoff the ice seller helping Anna look for Elsa; Elsa's midsummer winter; firebenders and the sun.
+      - 'Percy Jackson: children of Poseidon can breathe underwater (and are at home in the sea); Poseidon is the sea god. (unsure: how the books word the breathing ability)'
+      - 'Percy Jackson: the children of the gods train at Camp Half-Blood; a magic border keeps monsters out; demigods avoid phones because the signal can draw monsters to them. (unsure: the border and the phone rule are well established, but "they gather at the border" is only the lesson''s own chain)'
+      - 'Percy Jackson: campers hunt monsters near camp (quests and capture-the-flag in the woods; there is a lake at camp). (unsure: the lake is the canoe lake; the monster hunt is invented for the item)'
+      - 'Avatar: Zuko is a prince of the Fire Nation, banished by his father; he can go home only by capturing the Avatar (his goal in season 1).'
+      - 'Avatar: firebenders are stronger by day, with the sun, and weaker after sunset. (unsure: the series says the sun is the source of firebending; "weaker at night" is the lesson''s use of it)'
+      - 'Encanto: Isabela''s gift is making flowers bloom; she is the sister who is expected to be perfect, and flowers bloom around her when she is happy. (unsure: the "when happy" link; the lesson states it as an if-premise, not a fact)'
+      - 'Encanto: Casita is the living magic house; its walls crack when the family''s magic is failing (cracks appear in the walls).'
+      - 'Frozen: Kristoff sells ice and drives a sled pulled by his reindeer Sven; he loses his sled early on and later gets a new one.'
+      - 'Frozen: Anna and Kristoff go up into the mountains to look for Elsa; Elsa has hidden her powers all her life, and runs away when they are revealed.'
+      # The Dark Knight (2008) is outside this unit''s world: a one-off described film example (the Joker''s two boats, pool u05-joker-ferries), described in our own words, never quoted, no scene drawn.
 
   - { unit: 6,  id: game-worlds,    status: agreed, quote: false,
       includes: [Pokémon, Minecraft, Animal Crossing, Mario Kart],

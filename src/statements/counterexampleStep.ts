@@ -14,7 +14,7 @@ import { stableShuffle } from '../model/shuffle';
 import { gradeQuestion } from '../grading/quiz';
 import type { StatementChoice, StatementCxData, StatementLink } from '../model/types';
 import { parseStatementArgument, STATEMENT_FORMS, statementFormArgument, statementFormById, type StatementArgument } from './catalog';
-import { checkValidity, formatStatement, lettersIn, litsOf, lowerFirst, upperFirst, type Key, type Letter, type Lit, type Statement } from './model';
+import { checkValidity, formatStatement, lettersIn, litsOf, lowerFirst, parseStatement, upperFirst, type Key, type Letter, type Lit, type Statement } from './model';
 
 /**
  * The statement-form side of the `task: counterexample` activity step (see src/groups/counterexampleStep.ts for the group side, which
@@ -388,7 +388,9 @@ const LETTER_RE = /\b([PQRS])\b/g;
 /** The shape of an argument: its text with the letters renamed in order of first appearance, so that renamed forms compare equal. */
 const shape = (arg: StatementArgument): string => {
   const names = new Map<string, string>();
-  return [...arg.premises, arg.conclusion].map(formatStatement).join('|').replace(LETTER_RE, (m) => {
+  // "P or Q" and "Q or P" are the same statement: write the two sides in a fixed order before comparing.
+  const canon = (s: Statement): string => (s.kind === 'or' ? [formatStatement({ kind: 'lit', a: s.a }), formatStatement({ kind: 'lit', a: s.b })].sort().join(' or ') : formatStatement(s));
+  return [...arg.premises, arg.conclusion].map(canon).join('|').replace(LETTER_RE, (m) => {
     if (!names.has(m)) names.set(m, String.fromCharCode(97 + names.size));
     return names.get(m)!;
   });
@@ -402,7 +404,7 @@ const swapIn = (s: Statement, from: Letter, to: Letter): Statement => {
 const lines = (arg: StatementArgument) => ({ premises: arg.premises.map(formatStatement), conclusion: formatStatement(arg.conclusion) });
 
 /** The right form and up to three near misses: letters switched in a part, a "not" added or dropped in the conclusion, or another catalog form. */
-function formOptions(arg: StatementArgument, seed: string): StatementCxData['findForm'] | null {
+export function formOptions(arg: StatementArgument, seed: string): StatementCxData['findForm'] | null {
   const letters = lettersIn([...arg.premises, arg.conclusion]);
   const candidates: StatementArgument[] = [];
   for (let i = 0; i < letters.length; i++)
@@ -421,7 +423,9 @@ function formOptions(arg: StatementArgument, seed: string): StatementCxData['fin
     if (kept.length >= 3) break;
     const sh = shape(cand);
     const begs = cand.premises.some((p) => formatStatement(p) === formatStatement(cand.conclusion));
-    if (cand.premises.length !== arg.premises.length || begs || sh === mine || kept.some((k) => shape(k) === sh)) continue;
+    // A conclusion that is the direct denial of one of its own premises ("Q or P. Q. So not Q") is self-contradictory, not a near miss.
+    const denies = cand.conclusion.kind === 'lit' && cand.premises.some((p) => p.kind === 'lit' && p.a.letter === (cand.conclusion as { a: Lit }).a.letter && p.a.not !== (cand.conclusion as { a: Lit }).a.not);
+    if (cand.premises.length !== arg.premises.length || begs || denies || sh === mine || kept.some((k) => shape(k) === sh)) continue;
     kept.push(cand);
   }
   if (kept.length < 2) return null;
@@ -559,6 +563,72 @@ export function formHint(d: Pick<StatementCxData, 'findForm'>): string {
   const k = lines.findIndex((line, i) => f.options.some((o, j) => j !== f.correct && [...o.premises, o.conclusion][i] !== line));
   const at = k < 0 ? 0 : k;
   return `Hint: in the right form, ${at < right.premises.length ? `premise ${at + 1}` : 'the conclusion'} is "${lines[at]}".`;
+}
+
+const KIND_WORDS: Record<Statement['kind'], string> = { lit: 'a single statement (no \u201cif\u201d or \u201cor\u201d joining two)', if: 'an \u201cif ... then\u201d statement', onlyIf: 'an \u201conly if\u201d statement', or: 'an \u201cor\u201d statement' };
+const ORD = ['first', 'second', 'third', 'fourth', 'fifth'];
+
+/**
+ * Why a wrong form is wrong, by comparing the picked form with the right one line by line: premise and conclusion swapped, the wrong
+ * connective, a "not" in the wrong place, or the parts of an if the wrong way round. Uses the lesson's own statements for the letters
+ * where `key` has them. Null when no specific difference is found (the caller falls back to the generic line).
+ */
+export function wrongFormMessage(d: Pick<StatementCxData, 'findForm' | 'key'>, pick: number): string | null {
+  const f = d.findForm;
+  if (!f || !f.options[pick] || pick === f.correct) return null;
+  const read = (o: { premises: string[]; conclusion: string }) => {
+    const ps = o.premises.map(parseStatement);
+    const c = parseStatement(o.conclusion);
+    return ps.every(Boolean) && c ? { premises: ps as Statement[], conclusion: c } : null;
+  };
+  const right = read(f.options[f.correct]);
+  const mine = read(f.options[pick]);
+  if (!right || !mine || right.premises.length !== mine.premises.length) return null;
+  const rl = [...right.premises, right.conclusion];
+  const ml = [...mine.premises, mine.conclusion];
+  const same = (a: Statement, b: Statement) => formatStatement(a) === formatStatement(b);
+  const name = (i: number) => (i === right.premises.length ? 'conclusion' : right.premises.length === 1 ? 'premise' : `${ORD[i] ?? `number ${i + 1}`} premise`);
+  const said = (l: Lit) => {
+    const k = d.key[l.letter];
+    if (!k) return null;
+    return l.not ? k.denial ?? `it is not the case that ${lowerFirst(k.text)}` : k.text;
+  };
+  // The role a letter plays: the if-part or then-part of the first "if" among the premises, the first or second option of an "or".
+  const roleOf = (letter: Letter): string => {
+    for (const s of right.premises) {
+      if (s.kind === 'if' || s.kind === 'onlyIf') {
+        if (s.a.letter === letter) return s.kind === 'if' ? 'if-part' : 'first part';
+        if (s.b.letter === letter) return s.kind === 'if' ? 'then-part' : 'second part';
+      } else if (s.kind === 'or') {
+        if (s.a.letter === letter) return 'first option';
+        if (s.b.letter === letter) return 'second option';
+      }
+    }
+    return `statement ${letter}`;
+  };
+  const claim = (l: Lit) => `the ${roleOf(l.letter)} is ${l.not ? 'false' : 'true'}`;
+  // Premise 2 or a later premise swapped with the conclusion.
+  for (let k = 1; k < right.premises.length; k++) {
+    if (same(ml[k], right.conclusion) && same(ml[right.premises.length], right.premises[k]) && !same(right.premises[k], right.conclusion)) return 'Check which statement is the second premise and which is the conclusion.'.replace('second', ORD[k]);
+  }
+  for (let i = 0; i < rl.length; i++) {
+    const r = rl[i];
+    const m = ml[i];
+    if (same(r, m)) continue;
+    if (r.kind !== m.kind) return `This argument\u2019s ${name(i)} is ${KIND_WORDS[r.kind]}; the form you picked has ${KIND_WORDS[m.kind]} there. Check the logical words: which of \u201cif\u201d, \u201cor\u201d and \u201cnot\u201d does this statement use?`;
+    if (r.kind === 'lit' && m.kind === 'lit') {
+      const w = said(r.a);
+      return `This argument\u2019s ${name(i)} says ${claim(r.a)}${w ? ` (\u2018${w}\u2019)` : ''}. The form you picked says ${claim(m.a)}.`;
+    }
+    if (r.kind !== 'lit' && m.kind !== 'lit') {
+      const sameLetters = r.a.letter === m.a.letter && r.b.letter === m.b.letter;
+      if (sameLetters) return `Check the \u201cnot\u201ds in the ${name(i)}: in this argument ${[r.a, r.b].map((l) => `${l.not ? 'a \u201cnot\u201d is on' : 'there is no \u201cnot\u201d on'} the ${roleOf(l.letter)}`).join(', and ')}.`;
+      const swapped = r.a.letter === m.b.letter && r.b.letter === m.a.letter && r.a.not === m.b.not && r.b.not === m.a.not;
+      if (swapped) return r.kind === 'or' ? null : `Check which part of the ${name(i)} is the if-part and which is the then-part: the form you picked has them the other way round.`;
+      return null;
+    }
+  }
+  return null;
 }
 
 /** Ids of one working choice, in `letters` order (for the self-test and the model answer). */

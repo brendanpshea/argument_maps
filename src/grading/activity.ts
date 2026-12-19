@@ -3,7 +3,7 @@ import { regionsFor } from '../groups/model';
 import { gradeVennDiagram, gradeVennVerdict, parsePlace, placeId, type VennDiagramFeedback, type VennVerdictFeedback } from '../groups/vennStep';
 import { canCheckTerms, gradeCounterexample, gradeDeclareValid, gradeShow, isCounterexample, partsOf, type CounterexampleFeedback } from '../groups/counterexampleStep';
 import { blankCells, gradeWorldCells, gradeWorldRow, isRowRight, keyCells, type WorldCellFeedback, type WorldRowFeedback } from '../groups/worldStep';
-import { complete as stmtComplete, formHint, gradeStatementCx, gradeStatementDeclare, gradeStatementShow, isStatementCounterexample, type StatementCxFeedback } from '../statements/counterexampleStep';
+import { complete as stmtComplete, formHint, wrongFormMessage, gradeStatementCx, gradeStatementDeclare, gradeStatementShow, isStatementCounterexample, type StatementCxFeedback } from '../statements/counterexampleStep';
 import { blankCells as casesBlank, casesParts, gradeCasesColumn, gradeCasesRow, gradeCasesVerdict, isCounterRow, keyCells as casesKeyCells, type CasesFeedback } from '../statements/casesStep';
 import type { CasesState, CasesStepData, CounterexampleState, CounterexampleStepData, CountState, CountStepData, StatementCxData, VennState, VennStepData, WorldState, WorldStepData } from '../model/types';
 import { casesWeights, counterexampleWeights, ESCAPE, vennWeights, worldPartWeights } from '../storage/score';
@@ -458,7 +458,7 @@ export function checkStatementCx(d: StatementCxData, state: CounterexampleState,
     if (pick === d.findForm!.correct) next.right[P.form] = true;
     else {
       next.misses[P.form] += 1;
-      const base = d.hints.form ?? 'Look at the pattern, not the topic: which statements are joined by "if... then" or "or", which are only a letter, and which have "not"? Compare each letter with the words it stands for in the argument above.';
+      const base = d.hints.form ?? wrongFormMessage(d, pick) ?? 'Look at the pattern, not the topic: which statements are joined by "if... then" or "or", which are only a letter, and which have "not"? Compare each letter with the words it stands for in the argument above.';
       out.form = { right: false, message: next.misses[P.form] >= ESCAPE.hintAfter && !d.hints.form ? `${base} ${formHint(d)}` : base };
     }
     return out;

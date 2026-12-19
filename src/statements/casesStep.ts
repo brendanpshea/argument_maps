@@ -115,7 +115,6 @@ export function meaning(s: Statement, key: Partial<Record<Letter, Key>>): string
 // ---------------------------------------------------------------------------------------------
 // The key
 
-const ordinalPremise = (col: number, n: number) => (n === 1 ? 'The premise' : `Premise ${col + 1}`);
 
 /** 1 if premise `col` rules the case out (it is false in it), else 0. */
 export const cellKey = (d: Pick<CasesStepData, 'rows'>, row: number, col: number): 0 | 1 => (d.rows[row].premises[col] ? 0 : 1);
@@ -141,35 +140,40 @@ export interface CasesFeedback {
   focus?: number;
 }
 
+/** Cases an EARLIER premise already rules out: for a later premise they are "don't care" (tapped or not, both are accepted). */
+export const struckBefore = (d: Pick<CasesStepData, 'rows'>, col: number): number[] => d.rows.flatMap((r, i) => (r.premises.slice(0, col).some((p) => !p) ? [i] : []));
+
+/** The one-line rule for when a statement of this kind is false (for a message). */
+export function falseRuleLine(s: Statement): string {
+  switch (s.kind) {
+    case 'if': return 'An \u201cif\u201d is false only when its if-part is true and its then-part is false.';
+    case 'onlyIf': return 'An \u201conly if\u201d statement is false only when the part before \u201conly if\u201d is true and the part after it is false.';
+    case 'or': return 'An \u201cor\u201d is false only when both of its parts are false.';
+    case 'lit': return s.a.not ? 'A \u201cnot\u201d statement is false exactly where the thing it denies is the case.' : 'A plain statement is false exactly where it says otherwise.';
+  }
+}
+
 /**
- * Is the crossing out of premise `col` right? If not, the message restates in full what that kind of statement rules out and says
- * what kind of slip it is (a case tapped that the premise leaves open, or a case it rules out not tapped), without naming a case.
- * `direct` (after two wrong checks) names the first case that is off, with the facts of that case.
+ * Is the crossing out of premise `col` right? Cases that an earlier premise already ruled out are "don't care": tapped or not, they are
+ * accepted (the instruction says they can be left alone). If the crossing out is wrong, the message names ONE case (the first that is
+ * off) with its words, asks the teaching question for the kind of slip (is the premise false there? / true there?) and gives the
+ * one-line rule for that kind of statement, without saying the answer. `direct` (after two wrong checks) adds the answer for that case.
  */
 export function gradeCasesColumn(d: CasesStepData, cells: number[], col: number, direct = false): CasesFeedback {
+  const dontCare = new Set(struckBefore(d, col));
   const off: { row: number; over: boolean }[] = [];
   d.rows.forEach((_, row) => {
+    if (dontCare.has(row)) return;
     const tapped = !!cells[row * d.columns + col];
     if (tapped !== !!cellKey(d, row, col)) off.push({ row, over: tapped });
   });
   if (!off.length) return { right: true };
   const s = d.premises[col];
-  const lead = `${ordinalPremise(col, d.columns)} says \u201c${formatStatement(s)}\u201d (${meaning(s, d.block.key)}). ${ruleText(s)}`;
-  const over = off.some((o) => o.over);
-  const under = off.some((o) => !o.over);
-  const slip =
-    over && under
-      ? 'Some case you tapped is not ruled out by this premise, and a case it does rule out is not tapped.'
-      : over
-        ? 'You tapped a case that this premise does not rule out.'
-        : 'A case that this premise rules out is not tapped yet.';
-  const look = d.mode === 'read' ? 'Read the table\u2019s column for this premise again.' : 'Go through the cases one at a time and ask of each: is this the case just described?';
-  let message = d.hints.cells ?? `${lead} ${slip} ${look}`;
   const first = off[0];
-  if (direct && !d.hints.cells) {
-    const r = d.rows[first.row];
-    message += ` Hint: look at Case ${first.row + 1}, where ${caseFacts(d.letters, r.case)}: ${first.over ? 'the premise is true there, so it does not rule that case out' : 'the premise is false there, so it rules that case out'}.`;
-  }
+  const said = d.block.premises[col]?.text?.replace(/[.!?]+$/, '') || formatStatement(s);
+  const ask = first.over ? `Is \u201c${said}\u201d false in that case?` : `Is \u201c${said}\u201d true there?`;
+  let message = d.hints.cells ?? `Look at case ${first.row + 1} (${rowWords(d, first.row)}). ${ask} ${falseRuleLine(s)}`;
+  if (direct && !d.hints.cells) message += first.over ? ' Hint: it is true there, so this premise does not rule that case out: take the tap back.' : ' Hint: it is false there, so this premise rules that case out: tap it.';
   return { right: false, message, focus: direct ? first.row : undefined };
 }
 
@@ -183,12 +187,12 @@ export function gradeCasesVerdict(d: CasesStepData, verdict: 'valid' | 'invalid'
   if (d.valid) {
     return {
       right: false,
-      message: `${rule} Look only at the cases that are still possible, one at a time, and read the conclusion in each: is it ever false?${direct ? ` Hint: ${open.length === 1 ? 'one case is' : `${open.length} cases are`} still possible (${open.map((i) => `Case ${i + 1}`).join(', ')}), and the conclusion is true in ${open.length === 1 ? 'it' : 'each of them'}.` : ''}`,
+      message: `${rule} Look only at the cases that are still possible, one at a time, and read the conclusion in each. A step is invalid only when some case is still possible and makes the conclusion false: is there one?${direct ? ` Hint: ${open.length === 1 ? 'one case is' : `${open.length} cases are`} still possible (${open.map((i) => `Case ${i + 1}`).join(', ')}), and the conclusion is true in ${open.length === 1 ? 'it' : 'each of them'}.` : ''}`,
     };
   }
   return {
     right: false,
-    message: `${rule} Look only at the cases that are still possible, one at a time, and read the conclusion in each: is it true in every one?${direct ? ` Hint: look at Case ${d.counterRows[0] + 1}.` : ''}`,
+    message: `${rule} Look only at the cases that are still possible, one at a time, and read the conclusion in each. A step is invalid when some case is still possible and makes the conclusion false: is there one?${direct ? ` Hint: look at Case ${d.counterRows[0] + 1}.` : ''}`,
   };
 }
 
@@ -200,7 +204,7 @@ export function gradeCasesRow(d: CasesStepData, pick: number | null, direct = fa
   if (pick === null) return { right: false, message: 'Choose a case.' };
   if (isCounterRow(d, pick)) return { right: true };
   if (d.hints.row) return { right: false, message: d.hints.row };
-  const rule = 'A counterexample is a case the premises leave open where the conclusion is false.';
+  const rule = 'A counterexample is a case the premises leave open where the conclusion is false: the premises are all true there and the conclusion is false.';
   const r: CasesRow = d.rows[pick];
   const n = pick + 1;
   if (r.kind === 'out') {
@@ -219,7 +223,7 @@ export function casesHint(d: CasesStepData, s: { right: boolean[] }): string {
   const P = casesParts(d);
   const stage = s.right.findIndex((r) => !r);
   if (stage < 0) return '';
-  if (stage < P.premises) return d.mode === 'fill' ? 'Tap the cases this premise rules out, then check.' : 'Choose the cases that premise 1 rules out, then check.';
+  if (stage < P.premises) return d.mode === 'fill' ? 'Tap the cases where this premise is false, then check.' : 'Choose the cases that premise 1 rules out, then check.';
   if (stage === P.verdict) return 'Answer valid or invalid to check.';
   return 'Tap the counterexample case to check.';
 }

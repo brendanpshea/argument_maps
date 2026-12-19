@@ -8,8 +8,8 @@ import { scoreFloor } from '../storage/score';
 import { decodeProgress, encodeProgress } from '../storage/suspend';
 import { compileLesson } from '../lesson/compile';
 import { STATEMENT_FORMS, statementFormArgument, statementFormIsValid } from './catalog';
-import { buildCasesStep, casesParts, gradeCasesColumn, gradeCasesRow, gradeCasesVerdict, ruleText } from './casesStep';
-import { buildStatementCxStep, gradeStatementCx, offeredPicks, statementKeyAnswer } from './counterexampleStep';
+import { buildCasesStep, casesParts, gradeCasesColumn, gradeCasesRow, gradeCasesVerdict, ruledOutBy, ruleText } from './casesStep';
+import { buildStatementCxStep, gradeStatementCx, formOptions, offeredPicks, statementKeyAnswer, wrongFormMessage } from './counterexampleStep';
 import { parseStatement } from './model';
 
 const sample = (): Lesson => compileLesson(readFileSync(join(__dirname, '../../lessons/sample-cases.yaml'), 'utf8'), 'sample-cases.yaml');
@@ -113,12 +113,30 @@ describe('cases step', () => {
     cells[2] = 1; // case 2: right
     const first = gradeCasesColumn(d, cells, 0);
     expect(first.right).toBe(false);
-    expect(first.message).toMatch(/rules out only the case where P is true and Q is false/);
-    expect(first.message).toMatch(/You tapped a case that this premise does not rule out/);
+    expect(first.message).toBe('Look at case 1 (it rained overnight, and the playground is wet). Is \u201cIf it rained overnight, the playground is wet\u201d false in that case? An \u201cif\u201d is false only when its if-part is true and its then-part is false.');
     expect(first.message).not.toMatch(/Hint/);
-    expect(gradeCasesColumn(d, cells, 0, true).message).toMatch(/Hint: look at Case 1/);
-    expect(gradeCasesVerdict(d, 'valid').message).toMatch(/valid when the conclusion is true in every case/);
+    expect(gradeCasesColumn(d, cells, 0, true).message).toMatch(/Hint: it is true there/);
+    // a missed case: asks whether the premise is true there
+    const missed = emptyCasesState(d).cells;
+    expect(gradeCasesColumn(d, missed, 0).message).toMatch(/^Look at case 2 \(.*\)\. Is \u201cIf it rained overnight, the playground is wet\u201d true there\? An \u201cif\u201d is false only when/);
+    expect(gradeCasesVerdict(d, 'valid').message).toMatch(/invalid when some case is still possible and makes the conclusion false: is there one\?/);
     expect(gradeCasesRow(d, 3).message).toMatch(/ruled out by premise 2/);
+  });
+  it('cases an earlier premise already struck out are "don\'t care" for later premises', () => {
+    const d = fill();
+    const struck = ruledOutBy(d, 0);
+    expect(struck).toEqual([1]);
+    const key = ruledOutBy(d, 1);
+    expect(key).toEqual([1, 3]);
+    for (const extra of [[], struck]) {
+      const cells = emptyCasesState(d).cells;
+      for (const r of [...key.filter((k) => !struck.includes(k)), ...extra]) cells[r * d.columns + 1] = 1;
+      expect(gradeCasesColumn(d, cells, 1).right, `tapped ${extra}`).toBe(true);
+    }
+    const bad = emptyCasesState(d).cells;
+    bad[3 * d.columns + 1] = 1;
+    bad[0 * d.columns + 1] = 1;
+    expect(gradeCasesColumn(d, bad, 1).message).toMatch(/^Look at case 1 /);
   });
   it('plays through in order and counts misses per part', () => {
     const d = fill();
@@ -149,6 +167,47 @@ describe('cases step', () => {
     expect(buildCasesStep({ ...base, premises: ['If P then T'] }).error).toMatch(/cannot read/);
     expect(buildCasesStep({ ...base, hints: { nope: 'x' } }).error).toMatch(/hints/);
     expect(buildCasesStep({ ...base, terms: { P: 'a | n', Q: 'b | n', R: 'c | n', S: 'd | n' }, premises: ['If P then Q', 'If R then S'], conclusion: 'P' }).error).toMatch(/at most three/);
+  });
+});
+
+describe('wrong form feedback', () => {
+  const key = { P: { text: 'it rained overnight', denial: 'it did not rain overnight' }, Q: { text: 'the playground is wet', denial: 'the playground is not wet' } };
+  const mk = (right: [string[], string], ...wrong: [string[], string][]) => ({ key, findForm: { correct: 0, options: [right, ...wrong].map(([premises, conclusion]) => ({ premises, conclusion })) } });
+  it('names the not in the wrong place, with the lesson\u2019s own words', () => {
+    const f = mk([['If P then Q', 'Not P'], 'Not Q'], [['If P then Q', 'Not Q'], 'Not Q']);
+    expect(wrongFormMessage(f, 1)).toBe('This argument\u2019s second premise says the if-part is false (\u2018it did not rain overnight\u2019). The form you picked says the then-part is false.');
+  });
+  it('spots premise and conclusion swapped, and the wrong connective', () => {
+    expect(wrongFormMessage(mk([['If P then Q', 'Q'], 'P'], [['If P then Q', 'P'], 'Q']), 1)).toBe('Check which statement is the second premise and which is the conclusion.');
+    expect(wrongFormMessage(mk([['P or Q', 'Not P'], 'Q'], [['If P then Q', 'Not P'], 'Q']), 1)).toMatch(/first premise is an \u201cor\u201d statement; the form you picked has an \u201cif ... then\u201d statement/);
+  });
+  it('is null when the right form is picked or nothing specific differs', () => {
+    expect(wrongFormMessage(mk([['If P then Q', 'Q'], 'P'], [['If Q then P', 'Q'], 'P']), 0)).toBeNull();
+    expect(wrongFormMessage(mk([['If P then Q', 'Q'], 'P'], [['If Q then P', 'Q'], 'P']), 1)).toMatch(/if-part and which is the then-part/);
+  });
+  it('the sample step gives a specific message through the grader', () => {
+    const data = sample().steps[0].statementCx!;
+    const msgs = data.findForm!.options.map((_, k) => (k === data.findForm!.correct ? null : checkStatementCx(data, { ...emptyStatementCxState(data), formPick: k }).form?.message));
+    expect(msgs.filter(Boolean).length).toBe(3);
+    for (const m of msgs) if (m) expect(m).not.toMatch(/^Look at the pattern/);
+  });
+  it('generated near-miss forms never contradict themselves or repeat up to swapping an "or"', () => {
+    const canon = (t: string) => t.replace(/^(\w+) or (\w+)$/, (_m, x: string, y: string) => [x, y].sort().join(' or '));
+    for (const f of STATEMENT_FORMS) {
+      for (const seed of ['a', 'b', 'c', 'd', 'e', 'f']) {
+        const o = formOptions(statementFormArgument(f), seed);
+        expect(o, f.id).not.toBeNull();
+        const seen = new Set<string>();
+        for (const opt of o!.options) {
+          const lines = [...opt.premises, opt.conclusion];
+          const key = lines.map(canon).join('|');
+          expect(seen.has(key), `${f.id} duplicate ${key}`).toBe(false);
+          seen.add(key);
+          const c = parseStatement(opt.conclusion)!;
+          if (c.kind === 'lit') for (const p of opt.premises.map((x) => parseStatement(x)!)) if (p.kind === 'lit') expect(p.a.letter === c.a.letter && p.a.not !== c.a.not, `${f.id}: ${lines.join('. ')}`).toBe(false);
+        }
+      }
+    }
   });
 });
 

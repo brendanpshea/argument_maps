@@ -488,6 +488,7 @@ function renderCounterexample(step: Step): string[] {
   out.push('', `${d.findForm ? 'QUESTION 2: ' : ''}CHOOSE A TERM FOR EACH LETTER${differentNote(d) ? ` (${differentNote(d)})` : ''}, to make a new argument with the same form: every premise plainly true and the conclusion plainly false.`);
   for (const l of d.letters) out.push(`  ${l}: ${(d.choices[l] ?? []).map((id) => termLabel(l, id)).join(' | ')}`);
   out.push('  Or, if you are sure no terms can work: {"declare": true}  (the button "No terms will work: this form is valid"; it is a final answer, wrong if some terms do work)');
+  if (d.valid) out.push('  You can also try terms as often as you like: {"terms":{...}} is checked and costs nothing for a valid form (it only shows what happens); only {"declare":true} is a final answer.');
   if (!d.valid) out.push('', `${d.findForm ? 'QUESTION 3' : 'QUESTION 2'} (once your counterexample is right): ${d.show!.prompt}`, ...d.show!.options.map((o, i) => `  ${i + 1}) ${o.text}`));
   const shape = [...(d.findForm ? ['"form":<option number>'] : []), `"terms":{${d.letters.map((l) => `"${l}":"<term from the list>"`).join(',')}}`, ...(d.valid ? [] : ['"show":<option number>'])];
   out.push('', 'ANSWER FORMAT', 'Answer the parts open now (a part you have got right is locked); terms are named as in the lists.', `  (the shape only, not an answer: {${shape.join(',')}}${d.valid ? '; or {"declare":true}' : ''})`);
@@ -595,6 +596,7 @@ function renderStatementCx(step: Step): string[] {
   out.push('  (An if-then statement is plainly true when its if-part really does lead to its then-part; it is false only when the if-part is true and the then-part false.)');
   for (const l of d.letters) out.push(`  ${l}: ${(d.choices[l] ?? []).map((c) => c.text).join(' | ')}`);
   out.push('  Or, if you are sure no statements can work: {"declare": true}  (the button "No content will work: this form is valid"; it is a final answer, wrong if some statements do work)');
+  if (d.valid) out.push('  You can also try terms as often as you like: {"terms":{...}} is checked and costs nothing for a valid form (it only shows what happens); only {"declare":true} is a final answer.');
   if (!d.valid) out.push('', `${d.findForm ? 'QUESTION 3' : 'QUESTION 2'} (once your counterexample is right): ${d.show!.prompt}`, ...d.show!.options.map((o, i) => `  ${i + 1}) ${o.text}`));
   const shape = [...(d.findForm ? ['"form":<option number>'] : []), `"terms":{${d.letters.map((l) => `"${l}":"<statement from the list>"`).join(',')}}`, ...(d.valid ? [] : ['"show":<option number>'])];
   out.push('', 'ANSWER FORMAT', 'Answer the parts open now (a part you have got right is locked); statements are named by their exact words in the lists.', `  (the shape only, not an answer: {${shape.join(',')}}${d.valid ? '; or {"declare":true}' : ''})`);
@@ -701,7 +703,7 @@ function renderCases(step: Step): string[] {
   out.push(...casesTableText(step));
   if (d.mode === 'fill') {
     out.push('', 'WHAT YOU DO, IN ORDER (one part at a time; a part you have got right is locked)');
-    d.premises.forEach((p, k) => out.push(`  Part ${k + 1}: tap every case that ${d.columns === 1 ? 'the premise' : `premise ${k + 1}`} (${formatStatement(p)}) rules out`));
+    d.premises.forEach((p, k) => out.push(`  Part ${k + 1}: tap every case where ${d.columns === 1 ? 'the premise' : `premise ${k + 1}`} (${formatStatement(p)}) is false${k > 0 ? ' (cases an earlier premise already struck out can be left alone: either way is accepted)' : ''}`));
     out.push(`  Part ${P.verdict + 1}: look only at the cases still possible: is the conclusion true in every one of them (valid), or false in some (invalid)?`, '  Then, only if the argument is invalid: tap a counterexample case (this question appears after a right verdict).');
   } else {
     out.push('', `QUESTION 1: Which cases does ${d.columns === 1 ? 'the premise' : 'premise 1'} (${formatStatement(d.premises[0])}) rule out? Choose all that apply.`, `QUESTION 2: Look only at the cases still possible. Is the conclusion true in every one of them (valid) or false in some (invalid)?`, 'QUESTION 3 (appears once an invalid verdict is right): which case is a counterexample?');
@@ -721,6 +723,7 @@ function answerCases(lesson: Lesson, i: number, raw: unknown, prior: ActivitySta
   const lines: string[] = [];
   const locked: string[] = [];
   const supplied = { rules: new Set<number>(), verdict: false, pick: false };
+  let ignoredCase = false;
   if (a.rules_out !== undefined) {
     const ro = a.rules_out;
     if (!ro || typeof ro !== 'object' || Array.isArray(ro)) return fail('"rules_out" is an object keyed by premise number, e.g. {"1":[2,3]}.');
@@ -749,9 +752,12 @@ function answerCases(lesson: Lesson, i: number, raw: unknown, prior: ActivitySta
   if (a.case !== undefined) {
     const c = Number(a.case) - 1;
     if (!Number.isInteger(c) || c < 0 || c >= d.rows.length) return fail(`"case" is a case number, 1 to ${d.rows.length}.`);
-    if (P.cx < 0) return fail('This argument has no counterexample question: the question appears only after a right "invalid" verdict.');
-    if (state.right[P.cx]) locked.push('the counterexample');
-    else {
+    if (P.cx < 0) {
+      // A valid argument has no counterexample question. With a verdict in the same answer, grade the verdict and ignore "case".
+      if (a.verdict === undefined) return fail('This argument has no counterexample question (the question appears only when the argument is invalid). Answer {"verdict":"valid"|"invalid"} instead.');
+      ignoredCase = true;
+    } else if (state.right[P.cx]) locked.push('the counterexample');
+    else if (!ignoredCase) {
       state.pick = c;
       supplied.pick = true;
     }
@@ -776,6 +782,7 @@ function answerCases(lesson: Lesson, i: number, raw: unknown, prior: ActivitySta
   const names = [...Array.from({ length: P.premises }, (_, k) => (d.mode === 'read' ? 'Cases that premise 1 rules out' : `Premise ${k + 1}`)), 'Valid or invalid', ...(P.cx >= 0 ? ['Counterexample case'] : [])];
   const status = names.map((n, k) => `${n}: ${state.right[k] ? '✓ right (locked)' : '✗ not right yet'}`);
   if (locked.length) lines.push(`Not changed (already right and locked): ${locked.join(', ')}. What you sent for ${locked.length === 1 ? 'it was' : 'them was'} ignored.`);
+  if (ignoredCase) lines.push('Note: "case" was ignored, because this argument is valid and has no counterexample question.');
   const extra: string[] = [];
   if (state.right.slice(0, P.premises).some(Boolean) && d.mode === 'fill') extra.push('', 'THE TABLE NOW', ...casesTableText(lesson.steps[i], state));
   if (passed) extra.push('', casesVerdictLine(d), ...(lesson.steps[i].explain ? [lesson.steps[i].explain!] : []));

@@ -67,6 +67,7 @@ units:
         deck: 05a-if-then
       - title: "Dilemmas and false dilemmas"
         deck: 05b-either-or
+    activity: u05-if-and-either-or
 
   - number: 6
     title: Generalizing
