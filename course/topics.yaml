@@ -11,21 +11,21 @@
 # phrases (case-insensitive; regular expressions allowed) that identify the topic.
 topics:
   # --- stories and sources
-  - { id: socrates,        unit: 1, home: 01a, match: [Socrates, hemlock] }
+  - { id: socrates,        unit: 1, home: 01a, also: ['05b'], match: [Socrates, hemlock] }
   - { id: semmelweis,      unit: 1, home: 01b, also: [10, '05a'], match: [Semmelweis, childbed] }
-  - { id: sherlock-holmes, unit: 2, home: 02a, also: [1, '04a'], match: [Holmes, Sherlock, Watson, Silver Blaze, Straker] }
+  - { id: sherlock-holmes, unit: 2, home: 02a, also: [1, '04a', '05b'], match: [Holmes, Sherlock, Watson, Silver Blaze, Straker] }
   - { id: feynman-challenger, unit: 2, home: 02b, match: [Feynman, Challenger, O-ring] }
-  - { id: problem-of-evil, unit: 2, home: 02b, also: [3, 8], match: [problem of evil, 'all-powerful', theodicy] }
+  - { id: problem-of-evil, unit: 2, home: 02b, also: [3, 8, '05b'], match: [problem of evil, 'all-powerful', theodicy] }
   - { id: design-argument, unit: 8, also: [02b], match: [Paley, watchmaker, argument from design] }
   - { id: simpsons-bear-patrol, unit: 2, home: 02b, also: ['05a'], match: [Bear Patrol, Lisa's rock] }
-  - { id: lisbon-earthquake, unit: 2, home: 02b, also: [3], match: [Lisbon earthquake, earthquake, Malagrida] }
-  - { id: book-of-job,     unit: 2, home: 02b, also: [3], match: [Book of Job] }
+  - { id: lisbon-earthquake, unit: 2, home: 02b, also: [3, '05b'], match: [Lisbon earthquake, earthquake, Malagrida] }
+  - { id: book-of-job,     unit: 2, home: 02b, also: [3, '05b'], match: [Book of Job] }
   # replies to the Lisbon argument, moved from 2B to 3A (3A reopens the argument to map them)
   - { id: job-whirlwind-eliphaz, unit: 3, home: 03a, also: ['03b'], match: [whirlwind, Eliphaz] }
   - { id: voltaire-lisbon-poem, unit: 2, home: 02b, also: [3], match: [Voltaire] }
   - { id: voltaire-candide, unit: 3, home: 03a, also: ['03b'], match: [Candide, Pangloss] }
-  - { id: augustine-free-will, unit: 3, home: 03a, also: ['03b'], match: [Augustine] }
-  - { id: julian-of-norwich, unit: 3, home: 03a, also: ['03b'], match: [Julian of Norwich, all shall be well] }
+  - { id: augustine-free-will, unit: 3, home: 03a, also: ['03b', '05b'], match: [Augustine] }
+  - { id: julian-of-norwich, unit: 3, home: 03a, also: ['03b', '05b'], match: [Julian of Norwich, all shall be well] }
   - { id: twain-little-bessie, unit: 3, match: [Little Bessie, Mark Twain] }
   - { id: wiesel-trial-of-god, unit: 2, home: 02b, also: [3], match: [Wiesel, Trial of God] }
   - { id: marilyn-adams,   unit: 3, home: 03a, also: ['03b'], match: [McCord Adams] }
@@ -286,6 +286,53 @@ topics:
   - { id: cabin-three,     unit: 5, home: 05a, match: [Cabin Three] }
   - { id: bruno-visions,   unit: 5, home: 05a, match: ["Bruno's vision"] }
   - { id: olaf-snow-cloud, unit: 5, home: 05a, match: [Olaf] }
+  # lecture 5B: either-or (Holmes, Socrates, Lisbon, Job, Augustine and Julian are callbacks, listed above with also: ['05b'])
+  - { id: euthyphro,       unit: 5, home: 05b, also: [u05], match: [Euthyphro, holy because] }
+  - { id: cahn-divine-command, unit: 5, home: 05b, match: ["because of God's command"] }
+  - { id: bush-with-us,    unit: 5, home: 05b, match: [with the terrorists, 'with us or against us'] }
+  - { id: thatcher-tina,   unit: 5, home: 05b, match: [Thatcher, no alternative] }
+  - { id: machiavelli-loved-feared, unit: 5, home: 05b, match: [Machiavelli, loved or feared, feared or loved] }
+  - { id: office-michael-scott, unit: 5, home: 05b, match: [Michael Scott] }
+  - { id: nothing-to-hide, unit: 5, home: 05b, match: [nothing to hide, Eric Schmidt, Snowden] }
+  - { id: eisenhower-dominoes, unit: 5, home: 05b, match: [Eisenhower, domino] }
+  - { id: johnson-servant-lies, unit: 5, home: 05b, match: [Samuel Johnson, nice distinguishers] }
+  - { id: salmon-suitors,  unit: 5, home: 05b, match: [marry A, suitors?] }
+  - { id: marbury-v-madison, unit: 5, home: 05b, match: [Marbury, no middle ground] }
+  - { id: hume-three-questions, unit: 2, home: 02b, also: ['05b'], match: [whence then is evil, "Hume's three questions"] }
+  - { id: kushner-finite-god, unit: 5, home: 05b, match: [Kushner, When Bad Things Happen] }
+  - { id: al-ashari,       unit: 5, home: 05b, match: ["Ash'ari", Ockham] }
+  # everyday examples in 5B
+  - { id: car-battery-starter, unit: 5, home: 05b, match: [starter has failed] }
+  - { id: flu-or-strep,    unit: 5, home: 05b, match: [strep] }
+  - { id: delivery-riders-status, unit: 5, home: 05b, match: [delivery riders?, self-employed] }
+  - { id: wedding-flight,  unit: 5, home: 05b, match: [miss the wedding] }
+  - { id: bus-routes-fares, unit: 5, home: 05b, match: [bus routes] }
+  - { id: farmland-homes,  unit: 5, home: 05b, match: [farmland outside town, green belt] }
+  - { id: championship-season, unit: 5, home: 05b, match: [win the championship] }
+  - { id: rents-school-chain, unit: 5, home: 05b, match: [if rents rise, the school loses students] }
+  - { id: ticket-demand-pricing, unit: 5, home: 05b, match: [rise with demand, demand pricing, dynamic pricing] }
+  - { id: energy-drinks-ban, unit: 5, home: 05b, match: [energy drinks?] }
+  - { id: leisure-center-budget, unit: 5, home: 05b, match: [leisure center] }
+  - { id: package-mail-room, unit: 5, home: 05b, match: [mail room] }
+  - { id: pie-judges,      unit: 5, home: 05b, match: [best pie] }
+  # practice items in 5B, all set in the worlds-with-rules world
+  - { id: bruno-inside-casita, unit: 5, home: 05b, match: [hiding inside Casita, inside the walls] }
+  - { id: zeus-master-bolt, unit: 5, home: 05b, match: [master bolt] }
+  - { id: katara-healing,  unit: 5, home: 05b, match: [heal with water, heal wounds] }
+  - { id: anna-true-love,  unit: 5, home: 05b, match: [only by true love, only true love] }
+  - { id: casita-saved,    unit: 5, home: 05b, match: [save Casita] }
+  - { id: aang-ready-comet, unit: 5, home: 05b, match: [ready before the comet] }
+  - { id: oracle-prophecy, unit: 5, home: 05b, match: [Oracle] }
+  - { id: anna-mountain-slope, unit: 5, home: 05b, match: [goes up the mountain] }
+  - { id: comet-firebenders, unit: 5, home: 05b, match: [comet multiplies] }
+  - { id: camilo-shapes,   unit: 5, home: 05b, match: [Camilo] }
+  - { id: zuko-azula-choice, unit: 5, home: 05b, match: [Azula] }
+  - { id: medusa-statues,  unit: 5, home: 05b, match: [Aunty Em, Medusa] }
+  - { id: luisa-strength,  unit: 5, home: 05b, match: [Luisa] }
+  - { id: hans-throne,     unit: 5, home: 05b, match: [the throne, its throne] }
+  - { id: sokka-no-bending, unit: 5, home: 05b, match: [Sokka learns to bend, no use in the war] }
+  - { id: percy-expelled,  unit: 5, home: 05b, match: [expelled, expulsion] }
+  - { id: bruno-tells,     unit: 5, home: 05b, match: [Bruno tells] }
   # --- fictional worlds for practice sets (see course/worlds.yaml); each is a family of works
   - { id: world-space-crews, unit: 3,  match: [Star Trek, Starfleet, Spock, Star Wars, Jedi, The Martian, Arrakis] }
   - { id: world-classic-fantasy, unit: 4, also: ['05a'], match: [Wonderland, Mad Hatter, Cheshire, Looking-Glass, Land of Oz, Emerald City, Neverland] }

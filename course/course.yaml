@@ -66,6 +66,7 @@ units:
       - title: "Conditionals; necessary and sufficient"
         deck: 05a-if-then
       - title: "Dilemmas and false dilemmas"
+        deck: 05b-either-or
 
   - number: 6
     title: Generalizing

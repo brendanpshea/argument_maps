@@ -125,6 +125,23 @@ worlds:
       - 'Frozen: Elsa''s powers trap Arendelle in winter in midsummer; she flees to the mountains alone rather than fight; the winter ends when she ends it.'
       - 'Frozen: Anna is Elsa''s sister; Kristoff is an ice seller who helps Anna look for Elsa.'
       - 'Frozen: Olaf is a living snowman; at the end Elsa gives him his own little snow cloud so he can enjoy summer without melting; earlier he nearly melts beside a fire. (unsure: the fireside scene)'
+      # Facts the 5B passages rely on (lecture 5B: Try-its, mixed practice, Check yourself). Same status: general knowledge, check before release.
+      - 'Encanto: Bruno vanished years ago and the family will not talk about him; in fact he never left, and has been living inside the walls of Casita, the magic (living) house.'
+      - 'Encanto: Mirabel, the one grandchild with no gift, brings the family back together when Casita cracks and falls, and helps rebuild it.'
+      - 'Encanto: Camilo, Mirabel''s cousin, can change his shape to look like anyone.'
+      - 'Encanto: Luisa has great strength and carries every heavy load she is given, afraid of what happens if she stops.'
+      - 'Encanto: the town blames Bruno for the trouble his visions foresee; at the end the family welcomes him back.'
+      - 'Percy Jackson: in the first book Zeus''s master bolt has been stolen (Percy is accused).'
+      - 'Percy Jackson: the Oracle gives prophecies in riddling lines, which come true in ways the heroes do not expect.'
+      - 'Percy Jackson: in the first book Percy and his friends stop at "Aunty Em''s" garden-statue shop; the lifelike statues are people turned to stone, and Aunty Em is Medusa.'
+      - 'Percy Jackson: Percy has been expelled from several schools before he learns why trouble follows him. (unsure: the number; the books say six in six years, from memory)'
+      - 'Avatar: at the North Pole Katara learns to heal wounds with water as well as to fight with it.'
+      - 'Avatar: Sozin''s Comet comes at the end of summer and makes firebenders, the Fire Lord included, far stronger while it passes; Aang must face the Fire Lord before it arrives.'
+      - 'Avatar: Zuko''s father is the Fire Lord, his uncle Iroh is his guide, his sister Azula serves their father; at Ba Sing Se (end of season 2) Zuko sides with Azula, betraying Iroh, and later joins Aang; for a time he wanders on his own.'
+      - 'Avatar: Sokka cannot bend but fights with a boomerang and later a sword, invents things, and plans the attack on the Fire Nation.'
+      - 'Frozen: Anna''s heart is frozen by Elsa''s magic; only true love can save her; she assumes a kiss (Hans or Kristoff), but she is saved by her own act of love, throwing herself between Elsa and Hans''s sword.'
+      - 'Frozen: when Elsa flees, Anna rides after her alone, leaving Hans in charge of the kingdom; Kristoff, the ice seller, helps her on the mountain.'
+      - 'Frozen: Hans seems to love Anna and care for Arendelle but turns out to be after the throne.'
 
   - { unit: 6,  id: game-worlds,    status: agreed, quote: false,
       includes: [Pokémon, Minecraft, Animal Crossing, Mario Kart],
