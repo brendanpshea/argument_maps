@@ -185,6 +185,10 @@ cite.ref { font-style: normal; }
 .chapter .world-table tr[data-row='counter'] .world-concl-cell { font-weight: 700; }
 .chapter .world-verdict { display: block; width: fit-content; margin: 0.6rem auto 0; font-weight: 700; padding: 0 0.8em; border: 2px solid #3d434b; border-radius: 1em; }
 .chapter .world-invalid { border-style: dashed; }
+/* Table of cases (```cases): the world table's classes; the letters of its statements are listed under it. */
+.chapter figure.cases .cases-form { font-weight: 700; }
+.chapter figure.cases .cases-key { display: block; margin-top: 0.2rem; }
+
 /* A world table and its Venn diagram side by side (stacked on a narrow page). */
 .chapter .world-venn { display: flex; flex-wrap: wrap; gap: 0.9rem; align-items: center; }
 .chapter .world-venn > p { display: contents; }
@@ -197,6 +201,10 @@ cite.ref { font-style: normal; }
 .chapter .chip-B { --chip: #b5600d; --chip-bg: #fdecd8; }
 .chapter .chip-C { --chip: #2d7a34; --chip-bg: #e0f3e2; }
 .chapter .chip-x { --chip: #7a3fa0; --chip-bg: #f0e5f9; }
+.chapter .chip-P { --chip: #2f66a3; --chip-bg: #e3eefb; }
+.chapter .chip-Q { --chip: #b5600d; --chip-bg: #fdecd8; }
+.chapter .chip-R { --chip: #2d7a34; --chip-bg: #e0f3e2; }
+.chapter .chip-S { --chip: #7a3fa0; --chip-bg: #f0e5f9; }
 .chapter .chip-blank { display: none; }
 .chapter .form-slot { display: inline; }
 .chapter figure.form-grid { margin: 0.8rem 0; overflow-x: auto; }

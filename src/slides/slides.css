@@ -239,6 +239,13 @@ cite.ref { font-style: normal; }
 .reveal .slides section figure.world .world-verdict { display: inline-block; margin: 0.4em 0 0; font-size: 0.62em; font-weight: 700; padding: 0.05em 0.8em; border: 2px solid #3d434b; border-radius: 1em; }
 .reveal .slides section figure.world .world-invalid { border-style: dashed; }
 
+/* Table of cases (```cases) reuses the world table's classes; the letters of its statements are listed under it. */
+.reveal .slides section figure.cases .cases-form { font-weight: 700; }
+.reveal .slides section figure.cases-many table { font-size: 0.5em; }
+.reveal .slides section figure.cases-many th, .reveal .slides section figure.cases-many td { padding: 0.08em 0.5em; }
+.reveal .slides section figure.cases .cases-key { display: block; margin-top: 0.15em; }
+.reveal .slides section figure.cases .chip { font-size: 0.85em; }
+
 /* A world table and the Venn diagram of the same argument, side by side (the cases are numbered the same way): wrap the two blocks
    in <div class="world-venn">. */
 .reveal .world-venn { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 0.8em; align-items: center; }
@@ -253,6 +260,10 @@ cite.ref { font-style: normal; }
 .reveal .chip-B { --chip: #b5600d; --chip-bg: #fdecd8; }
 .reveal .chip-C { --chip: #2d7a34; --chip-bg: #e0f3e2; }
 .reveal .chip-x { --chip: #7a3fa0; --chip-bg: #f0e5f9; }
+.reveal .chip-P { --chip: #2f66a3; --chip-bg: #e3eefb; }
+.reveal .chip-Q { --chip: #b5600d; --chip-bg: #fdecd8; }
+.reveal .chip-R { --chip: #2d7a34; --chip-bg: #e0f3e2; }
+.reveal .chip-S { --chip: #7a3fa0; --chip-bg: #f0e5f9; }
 .reveal .chip-blank { min-width: 1.4em; border-style: dashed; background: #fff; --chip: #8a9099; }
 .reveal .form-slot { display: inline-grid; vertical-align: baseline; }
 .reveal .form-slot > * { grid-area: 1 / 1; }

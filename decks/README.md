@@ -309,6 +309,65 @@ quotation and a one-line takeaway. The chapter page and the handout show the fin
 does not match, an unreadable statement) appear on the
 slide and in `npm run check:decks`, with the slide number.
 
+**Forms about statements.** When the letter lines are `P:`, `Q:`, `R:`, `S:` the same block draws a form whose letters stand for
+whole **statements**, joined by if... then, only if, or and not (mixing with `A:`/`B:`/`x:` is a deck error; the parser is
+`src/statements/formBlock.ts`). The three columns, the clicks, `blanks:`, `reveal:` and the "a counterexample to the form" note work
+as above, and `words:` is still an error. The chip for a statement carries its letter (P blue, Q orange, R green, S purple, the same
+colours as A, B, C, x); a statement with "not" on it shows "not P" in its chip.
+
+````markdown
+```form
+P: it rained | it did not rain
+Q: the street is wet | the street is not wet
+form: If P then Q | Q | so: P
+tidy: If [P: it rained], then [Q: the street is wet] | [Q: The street is wet] | So [P: it rained]
+new: P: Bessie is a whale / Bessie is not a whale | Q: Bessie is a mammal / Bessie is not a mammal
+truth: true | true | false
+```
+````
+
+| Line | Meaning |
+|---|---|
+| `P: it rained \| it did not rain` | A letter, the statement it stands for, then its denial. The denial is required only when the form (or `new:`) puts "not" on that letter, because the chip then shows the denial. Every letter used must be named and every letter named must be used. |
+| `form: If P then Q \| Q \| so: P` | Premises, then a last `so:` conclusion. Forms: `P`, `Not P`, `If P then Q`, `P only if Q` (same truth conditions as `If P then Q`), `P or Q` (inclusive); "not" may go on any letter (`If P then not Q`, `Not P or Q`, `If not P then Q`). At most three letters. |
+| `tidy: …` | Optional. One sentence per statement, each statement marked `[P: the words that say it]`; the unmarked words (if, then, only if, or, not, so, either) are highlighted. Mark a negated letter with its denial's words (`[P: it did not rain]`); its chip is labelled "not P". |
+| `new: P: a / not a \| Q: …` | Optional last column: each letter's new statement, a slash, its denial (needed only for letters with "not"). |
+| `truth: true \| true \| false` | With `new:`, a tag for each new sentence. |
+
+### Tables of cases (statements)
+
+A `cases` block is the check for whether any counterexample exists when the logical words join **statements** (if, only if, or,
+not): the counterpart of a `world` table, in the same look. It is computed; nothing is placed. Parser and drawing:
+`src/statements/cases.ts`.
+
+````markdown
+```cases
+P: you pass the theory test | you do not pass
+Q: you can book the road test | you cannot book
+premises: If P then Q "If you pass the theory test, you can book the road test" @1 | Q @2
+so: P @3
+```
+````
+
+| Line | Meaning |
+|---|---|
+| `P:`, `Q:`, `R:` `<statement> \| <denial>` | The letters and what they stand for. The denial is always required: the rows say what a case is when a statement is false. Every letter used must be named, and every named letter used. Two letters give 4 cases, three give 8; four is a deck error (show an argument map instead). |
+| `premises: If P then Q "…" @1 \| Q @2` | The premises, in the same grammar as the `form` block (`P`, `Not P`, `If P then Q`, `P only if Q`, `P or Q`, with "not" on any letter). A quoted ordinary wording goes under the header. `@n` reveals the column on click n; without them everything shows at once. |
+| `so: P @3` | The conclusion; its column is filled only for cases still possible: "true" or "false: a counterexample" (that row is outlined). |
+| `verdict: off` | No counterexample wording, outline or verdict line (a Try-it slide). |
+| `rule: on` | One premise only (no `so:`): shows that column alone, with no "Still possible?" or conclusion column and no verdict, for the slide that teaches what a single statement rules out. |
+
+Rows are numbered, in a fixed order: 1 both true; 2 P true, Q false; 3 P false, Q true; 4 both false (three letters extend the
+pattern: eight cases, a little smaller so they fit). Each case is written in words from the letter lines, "1 · you pass the theory
+test, and you can book the road test" (the first word is lower-cased only when it is a common sentence-starter such as "You" or
+"The"; a name like "Bessie" keeps its capital). A premise's column says "fits" or "ruled out", and the cases it rules out are struck
+through (a line plus grey plus the words, never colour alone). "If P then Q" and "P only if Q" rule out only the case where P is
+true and Q false; "P or Q" rules out only the case where both are false ("or" is inclusive); "Not P" rules out the cases where P is
+true. The letters are listed under the table as chips. The verdict line is computed ("The conclusion is true in every case the
+premises leave open: valid" or "…false in a case the premises leave open: invalid"). Errors (an unreadable statement, a letter used but
+not named, a missing denial, a fourth letter) appear on the slide and in `npm run check:decks` with the slide number. The table
+fits a 1280x720 slide under a heading and about two lines of text; the chapter page and the handout show the final state.
+
 ### World tables (cases, crossing out, and a truth table)
 
 A `world` block shows the test for validity as a table of **cases**: each row is one way things could be, named in words.

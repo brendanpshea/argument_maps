@@ -11,8 +11,10 @@ import { esc, inline } from './text';
 import { parseGroups } from '../groups/block';
 import { renderGroupsFigure } from '../groups/draw';
 import { parseVenn, renderVennFigure } from '../groups/venn';
-import { parseForm, renderFormFigure } from '../groups/formBlock';
+import { parseForm, renderFormFigure, type FormBlock } from '../groups/formBlock';
 import { parseWorld, renderWorldFigure } from '../groups/world';
+import { isStatementForm, parseStatementForm, renderStatementFormFigure, type StatementFormBlock } from '../statements/formBlock';
+import { parseCases, renderCasesFigure } from '../statements/cases';
 
 /** One ```argmap or ```flow block in a deck, numbered from 1 in the order they appear (one sequence for both). */
 export interface DeckDiagram {
@@ -156,6 +158,7 @@ const GROUPS_FENCE = /^```groups(?![\w-])[ \t]*([^\n]*)\n([\s\S]*?)^```[ \t]*$/g
 const VENN_FENCE = /^```venn(?![\w-])[ \t]*([^\n]*)\n([\s\S]*?)^```[ \t]*$/gm;
 
 const FORM_FENCE = /^```form(?![\w-])[ \t]*([^\n]*)\n([\s\S]*?)^```[ \t]*$/gm;
+const CASES_FENCE = /^```cases(?![\w-])[ \t]*([^\n]*)\n([\s\S]*?)^```[ \t]*$/gm;
 const WORLD_FENCE = /^```world(?![\w-])[ \t]*([^\n]*)\n([\s\S]*?)^```[ \t]*$/gm;
 
 const PASSAGE_FENCE = /^```passage(?![\w-])[ \t]*([^\n]*)\n([\s\S]*?)^```[ \t]*$/gm;
@@ -307,7 +310,9 @@ export function buildDeck(
     const index = ++formCount;
     const problems: string[] = [];
     if (info.trim()) problems.push(`unknown option "${info.trim()}" (a form block has no options on its first line)`);
-    const { block, errors: found } = parseForm(body);
+    // A form about statements (letters P, Q, R, S) is read by src/statements; the group form (A, B, C, x) by src/groups.
+    const statementForm = isStatementForm(body);
+    const { block, errors: found } = statementForm ? parseStatementForm(body) : parseForm(body);
     problems.push(...found);
     if (!block || problems.length) {
       const slide = slideAt(withWorld, offset);
@@ -315,10 +320,26 @@ export function buildDeck(
       const list = problems.map((e) => `<li>${esc(e)}</li>`).join('');
       return `\n<div class="argmap-error"><strong>Form grid ${index} has errors:</strong><ul>${list}</ul></div>\n`;
     }
-    return `\n${renderFormFigure(block)}\n`;
+    return `\n${statementForm ? renderStatementFormFigure(block as StatementFormBlock) : renderFormFigure(block as FormBlock)}\n`;
+  });
+  // ```cases tables (src/statements/cases): the table of cases for arguments whose logical words join statements.
+  let casesCount = 0;
+  const withCases = withForm.replace(CASES_FENCE, (_, info: string, body: string, offset: number) => {
+    const index = ++casesCount;
+    const problems: string[] = [];
+    if (info.trim()) problems.push(`unknown option "${info.trim()}" (a cases block has no options on its first line)`);
+    const { block, errors: found } = parseCases(body);
+    problems.push(...found);
+    if (!block || problems.length) {
+      const slide = slideAt(withForm, offset);
+      for (const message of problems) errors.push({ slide, message: `cases table ${index}: ${message}` });
+      const list = problems.map((e) => `<li>${esc(e)}</li>`).join('');
+      return `\n<div class="argmap-error"><strong>Cases table ${index} has errors:</strong><ul>${list}</ul></div>\n`;
+    }
+    return `\n${renderCasesFigure(block)}\n`;
   });
   const diagrams: DeckDiagram[] = [];
-  const withDiagrams = withForm.replace(FENCE, (_, type: 'argmap' | 'flow', info: string, body: string) => {
+  const withDiagrams = withCases.replace(FENCE, (_, type: 'argmap' | 'flow', info: string, body: string) => {
     const index = diagrams.length + 1;
     const options = parseOptions(info);
     let result: { diagram?: Diagram; chart?: FlowChart; errors: string[] };
