@@ -253,8 +253,8 @@ topics:
   # lecture 5A: four operators and a first tree (Semmelweis and Bessie the cow are callbacks, listed with also: ['05a'];
   # the island itself is unit 5's practice world, below)
   - { id: island-goro-lighthouse, unit: 5, home: 05a, match: [has no lighthouse] }
-  - { id: island-amara-both-fibbers, unit: 5, home: 05a, also: ['05b'], match: ['Bo and I are both (Fibbers|knaves)', Neither Bo nor I] }
-  - { id: island-chidi-or-dalia, unit: 5, home: 05a, also: ['05b'], match: ['I am a (Fibber|knave) OR Dalia is a (Candid|knight)'] }
+  - { id: island-amara-both-fibbers, unit: 5, home: 05a, also: ['05b'], match: ['Bo (\*\*)?and(\*\*)? I are (\*\*)?both(\*\*)? (Fibbers|knaves)', Neither Bo nor I] }
+  - { id: island-chidi-or-dalia, unit: 5, home: 05a, also: ['05b'], match: ['I am a (Fibber|knave) (\*\*)?OR(\*\*)? Dalia is a (Candid|knight)'] }
   - { id: island-emeka-if-farah, unit: 5, home: 05a, also: ['05b'], match: ['IF I am a (Candid|knight) THEN Farah is a (Candid|knight)'] }
   - { id: island-farah-goro, unit: 5, home: 05a, match: ['Farah:\*\* "Goro is a (Fibber|knave)'] }
   - { id: island-hana-and, unit: 5, home: 05a, match: ['I am a (Fibber|knave) AND Goro is a (Candid|knight)'] }
@@ -277,16 +277,14 @@ topics:
   - { id: rent-paid-lights, unit: 5, home: 05a, match: [rent is paid] }
   - { id: bus-late-missed, unit: 5, home: 05a, match: [bus is late or I missed it] }
   - { id: rent-late-fee,   unit: 5, home: 05a, match: ['\$50 fee'] }
-  - { id: red-light-cars,  unit: 5, home: 05a, match: [light is red, the cars stop] }
   - { id: street-cleaner-converse, unit: 5, home: 05a, match: [street cleaner, street gets wet] }
   - { id: grade-a-passed,  unit: 5, home: 05a, match: [got an A, you passed] }
   - { id: meter-flashes-red, unit: 5, home: 05a, match: [meter flashes red] }
-  - { id: plant-wilts,     unit: 5, home: 05a, match: [plant wilts] }
   - { id: onions-garlic,   unit: 5, home: 05a, match: [onions or garlic] }
   - { id: bus-train-late,  unit: 5, home: 05a, match: [train is late] }
   - { id: cat-inside-yard, unit: 5, home: 05a, match: [cat is inside] }
   - { id: chicago-illinois, unit: 5, home: 05a, match: [live in Chicago, live in Illinois] }
-  - { id: alarm-door-refund, unit: 5, home: 05a, match: [alarm sounds if the door, refund if the flight] }
+  - { id: alarm-door-refund, unit: 5, home: 05a, match: [alarm sounds if the door] }
   - { id: car-gas-lease,   unit: 5, home: 05a, match: [gas in the tank, credit check] }
   - { id: pizza-wings,     unit: 5, home: 05a, match: [the wings] }
   - { id: gym-pool-neither, unit: 5, home: 05a, match: [nor the pool] }

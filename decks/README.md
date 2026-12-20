@@ -423,6 +423,8 @@ blanks: 5, 6
 | `stop: n` | End after n rule applications, with no verdict (for rule slides: `lines: P AND Q` with `stop: 1`). |
 | `verdict: off` | No verdict line and no OPEN marks. `rule: off` hides the "from n" notes. |
 | `blanks: 5, 6` | These lines are drawn as empty boxes until the last click (for "your turn" slides). |
+| `key: show` | Draws the letter key as a definition list (see "Key and step captions" below). Needs letter lines. |
+| `step: text` / `step 3: text` | A caption tied to one reveal step of the tree (see below). Repeatable. |
 
 The starting lines are on screen at once. Then **one rule application a click**: the used line gets its check mark, the new lines
 appear on every open path below it with a small "from 3" note, and a path that closes gets CLOSED with the two clashing lines
@@ -431,6 +433,55 @@ a formula and its negation; it is OPEN when it is not closed and every compound 
 
 The seven rules: `NOT NOT A` gives `A`; `A AND B` stacks `A`, `B`; `A OR B` branches `A` | `B`; `IF A THEN B` branches `NOT A` | `B`;
 `NOT (A AND B)` branches `NOT A` | `NOT B`; `NOT (A OR B)` stacks `NOT A`, `NOT B`; `NOT (IF A THEN B)` stacks `A`, `NOT B`.
+
+#### Key and step captions (`key: show`, `step:`)
+
+Opt-in. Without either line a tree slide is drawn exactly as before. With either, the block becomes two columns: on the left
+(about 45%) the key and, under it, the captions; on the right the tree with its verdict. The tree is sized for the narrower column.
+
+````markdown
+```tree
+P: my suitcase was loaded | my suitcase was not loaded
+Q: the plane was heavy | the plane was not heavy
+premises: IF P THEN Q "If loaded, then heavy" | NOT Q "Not heavy"
+so: NOT P
+key: show
+step: Suppose the premises are true and the conclusion is false: line 3 says P is true.
+step: Line 3 has a double NOT, so we can strip both and write P.
+step: Line 1 is an IF: either NOT P is true or Q is true. The path splits in two.
+step: Each arm clashes with a line above: the tree is closed, so the argument is valid.
+```
+````
+
+- `key: show` shows each letter line as a row: the letter in bold, in the colour the tree uses for that letter, then the statement
+  (the part before the `|`; the denial is not shown). Letters are in the order written. It is an error with no letter lines.
+- `step: text` is a plain-text caption (no markup, no arrows). `step 3: text` ties it to click 3. Unnumbered captions take the next
+  click after the previous caption; the first one takes the first reveal state (below). Captions must be in increasing click order,
+  one caption to a click; a click with no caption keeps the previous caption as the current one. A caption for a click the tree does not
+  have is a build error that says which clicks it has ("step 9 has no click: this tree has clicks 0 to 4 (click 4 is the last)").
+- A caption appears on the same click as the tree step it describes. The current caption is at full strength; earlier ones stay
+  visible but dimmed (printing shows all at full strength). Space for every caption is reserved, so nothing jumps.
+
+**Which click shows what** (click 0 is the slide as it first appears):
+
+| Click | Shows |
+|---|---|
+| 0 | The starting lines, unless `start: click` (then nothing of the tree). |
+| with `start: click` | Click 1: the premises (a `lines:` tree: all the lines); for an argument, click 2: the NOT-conclusion line. Rule clicks then start after that. |
+| next, one per rule | One rule application: the used line is checked, its new lines appear on every open path below it, and any path that closes gets CLOSED with the clashing lines outlined, all on that same click. |
+| last | The verdict and counterexample, and the answers to `blanks:`. Only if the verdict is on or there are `blanks:`. |
+
+So the number of rule clicks is the number of rule applications. `order:` changes which line is broken down on each click, not how
+many clicks there are (the engine finishes the tree after the `order:` lines). `stop: n` ends the rules after n clicks and, with
+the verdict off (as `stop:` implies), there is no last click. `verdict: off` removes the last click unless `blanks:` is given.
+`blanks:` adds the last click. For the example above (no `start: click`, two rules, then the verdict): clicks 0 to 3.
+
+The **first unnumbered caption** is click 0 when the starting lines are on screen from the start (no `start: click`), and click 1
+when `start: click` is used. To caption the empty slide before `start: click`, write `step 0: text` first.
+
+In the chapter pages there are no clicks, so the pieces stack: the key, then the tree, then the
+captions as an ordinary numbered list, all showing. A screen reader gets the captions (in order) and the finished tree, and the
+drawn columns are hidden from it.
 
 Layout: a real tree, branches side by side, drawn in HTML so the type stays large. The size is chosen from the tree's estimated
 width and height and shrinks in steps only when it must (`lg` for a tree of about six lines under a two-line passage, `md` for a

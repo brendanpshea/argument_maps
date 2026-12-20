@@ -233,6 +233,16 @@ cite.ref { font-style: normal; }
 .chapter figure.tree .tv-invalid .tv-line { border-style: dashed; }
 .chapter figure.tree .tv-cx { display: block; margin-top: 0.3em; font-size: 0.85em; }
 .chapter figure.tree .tv-letters { font-weight: 700; margin-left: 0.4em; }
+/* Key and step captions (no clicks on a page): key, then the tree, then the captions as a numbered list. */
+.chapter figure.tree.tree-split { display: flex; flex-direction: column; text-align: left; font-size: 1rem; }
+.chapter figure.tree .tkey { order: 1; margin: 0 0 0.5rem; padding: 0; font-size: 0.95rem; }
+.chapter figure.tree .tkey-row { display: grid; grid-template-columns: 1.4em 1fr; column-gap: 0.4em; margin: 0.1rem 0; }
+.chapter figure.tree .tkey dt { font-weight: 800; }
+.chapter figure.tree .tkey dd { margin: 0; }
+.chapter figure.tree.tree-split .tree-main { order: 2; text-align: center; font-size: 1.15rem; }
+.chapter figure.tree .tsteps { order: 3; margin: 0.5rem 0 0; padding-left: 1.6rem; font-size: 0.95rem; list-style: decimal; }
+.chapter figure.tree .tsteps .tcap { margin: 0.2rem 0; }
+.chapter figure.tree .tsteps .tcap::marker { font-weight: 800; }
 
 /* A world table and its Venn diagram side by side (stacked on a narrow page). */
 .chapter .world-venn { display: flex; flex-wrap: wrap; gap: 0.9rem; align-items: center; }

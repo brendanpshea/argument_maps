@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { buildDeck } from '../diagram/deck';
 import { reportDeck } from '../diagram/deckReport';
-import { growTree, parseTree, renderTreeFigure, treeSize, treeExtent } from './treeBlock';
+import { growTree, lastClick, parseTree, renderTreeFigure, treeSize, treeExtent } from './treeBlock';
 import { parseTruthTable, renderTruthTableFigure } from './truthTableBlock';
 import { paths, verdict } from './tree';
 
@@ -57,6 +57,53 @@ mark: IF P THEN Q: 2`;
 });
 
 describe('tree block', () => {
+  describe('key: show and step captions', () => {
+    const MT = `P: my suitcase was loaded | my suitcase was not loaded
+Q: the plane was heavy
+premises: IF P THEN Q | NOT Q
+so: NOT P`;
+    it('draws the key as a definition list, one row a letter, with only the statement', () => {
+      const html = renderTreeFigure(tree(`${MT}\nkey: show`));
+      expect(html).toContain('<dl class="tkey">');
+      expect(html).toContain('<dt class="lt lt-P">P</dt><dd>my suitcase was loaded</dd>');
+      expect(html).toContain('<dt class="lt lt-Q">Q</dt><dd>the plane was heavy</dd>');
+      expect(html).not.toContain('was not loaded</dd>');
+      expect(html).toContain('tree-split');
+      expect(renderTreeFigure(tree(MT))).not.toContain('tree-split');
+      expect(parseTree('lines: P\nkey: show').errors.join()).toMatch(/letter line/);
+      expect(parseTree(`${MT}\nkey: maybe`).errors.join()).toMatch(/key:/);
+    });
+    it('numbers captions from the first reveal state and ties each to its click', () => {
+      // No start: click: the starting lines are the state before any click, so the first caption is click 0.
+      const b = tree(`${MT}\nstep: We assume the opposite.\nstep: Break down line 1.\nstep: Q clashes with NOT Q.\nstep: Every path closed.`);
+      expect(b.captions.map((c) => c.click)).toEqual([0, 1, 2, 3]);
+      expect(lastClick(b, growTree(b).tree)).toBe(3);
+      const html = renderTreeFigure(b);
+      expect(html).toContain('<li class="tcap">We assume the opposite.</li>');
+      expect(html).toContain('<li class="tcap fragment" data-fragment-index="3">Every path closed.</li>');
+      expect(html).toContain('class="tverdict tv-valid fragment" data-fragment-index="3"');
+      expect(html).toContain('<ol class="visually-hidden" aria-label="Steps">');
+      // start: click shifts everything: the first caption goes with click 1.
+      const s = tree(`${MT}\nstart: click\nstep: One\nstep: Two`);
+      expect(s.captions.map((c) => c.click)).toEqual([1, 2]);
+      expect(lastClick(s, growTree(s).tree)).toBe(5);
+    });
+    it('lets a number skip clicks, counts stop:, blanks: and verdict: off, and rejects a click that does not exist', () => {
+      const b = tree(`${MT}\nstep: A\nstep 3: B`);
+      expect(b.captions.map((c) => c.click)).toEqual([0, 3]);
+      expect(tree('lines: P AND Q\nstop: 1\nstep 1: Break it down').captions[0].click).toBe(1);
+      expect(parseTree('lines: P AND Q\nstop: 1\nstep 2: too far').errors.join()).toMatch(/step 2 has no click/);
+      const off = 'premises: IF P THEN Q | P\nso: Q\nverdict: off';
+      expect(lastClick(tree(off), growTree(tree(off)).tree)).toBe(1);
+      expect(parseTree(`${off}\nstep 2: no verdict click`).errors.join()).toMatch(/clicks 0 to 1/);
+      const blanks = 'premises: IF P THEN Q | P\nso: Q\nverdict: off\nblanks: 4';
+      expect(lastClick(tree(blanks), growTree(tree(blanks)).tree)).toBe(2);
+      expect(parseTree(`${MT}\nstep: A\nstep 0: B`).errors.join()).toMatch(/click order/);
+      expect(parseTree(`${MT}\nstep:`).errors.join()).toMatch(/no text/);
+      const html = renderTreeFigure(tree(`${MT}\nstep: A`));
+      expect(html).not.toMatch(/[→∨¬∧]/);
+    });
+  });
   it('grows an argument tree and draws the verdict and the counterexample in words and letters', () => {
     const b = tree(LEAK);
     expect(verdict(growTree(b).tree)!.valid).toBe(false);

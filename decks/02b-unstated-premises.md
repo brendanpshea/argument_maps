@@ -772,7 +772,7 @@ P5 + U2 -> C   @6
 Step 6: which premise, stated or unstated, is weakest?
 
 Reading:
-Here is the passage built into a map, one step per click: the chain, the shared arrow, the first gap, then the separate reason and its own gap. The chain runs up the left: doctors are booked up, so a sick child waits days; that, together with the same-day pharmacist, means faster treatment if pharmacists could prescribe. P2 and P3 share an arrow, because neither alone says anything about getting treated sooner.
+Here is the passage built into a map, one step at a time: the chain, the shared arrow, the first gap, then the separate reason and its own gap. The chain runs up the left: doctors are booked up, so a sick child waits days; that, together with the same-day pharmacist, means faster treatment if pharmacists could prescribe. P2 and P3 share an arrow, because neither alone says anything about getting treated sooner.
 
 Now step 4: look for gaps, one arrow at a time. The top-left arrow jumps from a fact (children would be treated sooner) to a *should* (let pharmacists prescribe). The unstated premise U1 closes it, and the parent would accept it. The training reason has its own arrow: cover the whole chain and it is still some reason. But it has a gap too. Knowing how medicines work is not the same as knowing what is wrong with a patient, so the step needs U2.
 

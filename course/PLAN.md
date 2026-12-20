@@ -13,7 +13,11 @@ names (modus ponens and so on).
 ## What a lecture deck contains
 
 A deck stands in for a textbook chapter: online students read it in Perusall
-with the reading text under each slide. Forty slides is the ceiling.
+with the reading text under each slide. Forty slides is the target and 45 the ceiling.
+
+**Writers work from `course/WRITING.md`**, which gives the teaching sequence for every new
+idea, what belongs on the slide face, the one format for each kind of thing, and the reader test
+a deck must pass before the instructor sees it. Where a line below disagrees with it, the guide wins.
 
 **A deck is built from its outcomes outward.** Each outcome gets a block, in
 this order, and the build reports any outcome that lacks a step
@@ -66,8 +70,8 @@ Rules:
   our own, in plain modern English, with the standard passage numbers.
 - **One look for each thing.** Standard form is always a `standard` block; a passage to be
   analyzed is always a `passage` block, read as plain text first with its structure on a click.
-  Don't hand-format either. A worked example shows the passage and the result, not a commentary
-  on the slide: the commentary goes in the Reading.
+  Don't hand-format either. A worked example shows the passage, the steps (as the block's own
+  step captions where it has them) and the result; fuller commentary goes in the Reading.
 - **Names in made-up examples** come from that lecture's own sources and examples (1A: Austen,
   Plato, Conan Doyle; 1B: Dickens), never from a stock list of generic names, and each lecture
   uses an even mix of men's and women's names.
@@ -82,8 +86,9 @@ Rules:
 - **One move per slide.** A slide does one thing a teacher can point at: state a fact, show a
   quotation, compare two things, build one map. If a slide introduces a case AND quotes someone
   AND gives a reply AND tests it, split it, or reveal it a step at a time.
-- **Slides are not busy.** A slide is its table, map, passage or quotation plus at most one
-  sentence under it; everything else goes in the Reading. The deck check warns when the
+- **Slides are not busy, but they are complete.** A slide is one visual (table, map, passage,
+  cards, tree) plus the words a student needs to follow it: the definition, the reason, the steps.
+  The Reading deepens; it never holds the only explanation. When a face gets crowded, split the slide. The deck check warns when the
   commentary under a visual passes about 26 words, a text-only slide passes 70, or any slide passes 120.
 - **Charity runs through every unit.** The principle of charity (restate or fill in an argument
   at its strongest and most sensible, as far as the text allows, in words the author would accept)
@@ -265,6 +270,7 @@ fallacy is taught beside the good form it imitates.
 |---|---|---|
 | 1. Pull candidates from the argument pool; choose the story, the worked examples, the current case | Main session | A one-page outline for both lectures and the activity |
 | 2. Write lecture A and lecture B, with readings and notes | Main session | `decks/NNa-….md`, `decks/NNb-….md` |
+| 2b. Reader test (see `course/WRITING.md`, section 7): two readers given only the slide faces, one weak student and one careful student who also checks accuracy; fix what they find; weak reader once more | Helpers, then main session | A deck a slides-only student can follow |
 | 3. Write the activity | Main session | `lessons/uNN-….yaml` |
 | 4. Check: every quotation against its source; slides for overflow and shrunken maps (`npm run check:slides`); the activity played end to end in a browser | Helper | A list of problems, fixed before merge |
 | 5. Picture sheet prompt (a fenced block that can be pasted into an image generator as it stands, plus the 2×2 and single-picture versions; a table of wanted pictures is not enough: see `decks/images/u02-prompts.md`); cut and place the pictures once generated | Main session writes the prompt; instructor generates; script cuts | `decks/images/uNN-prompts.md`, `public/deck-images/uNN/` |
@@ -307,3 +313,5 @@ debate returns in units 1, 8 and 9).
 **Say the point plainly, and connect the examples.** An example never carries a rule by itself. Before a run of examples, state the idea they teach on the slide face in plain declarative words (a definition, a rule, or a short how-to in bullets). When one example follows another, one line says what is the same and what is new. The Reading opens by saying what the slide teaches and how it follows from the last one. A named thinker's argument is taught as an argument: its steps listed first, one slide a step, then the whole in one diagram.
 
 **English first, takeaway last.** Every slide that analyzes an argument with a visual (form grid, Venn diagram, table of cases, count picture, map, flow chart) has three parts on its face, in this order. First the argument in plain English, as a person would say it, with the speaker named and one clause of context, visible from the start and shown once (a quoted line or a passage, never repeated inside the visual). Then the breakdown, one thing per click. Last, on the final click, a line beginning **What this shows:** that says in one plain sentence what has been shown about this argument and what follows (and, where the verdict is "invalid", what it does not show); the slide's Reading ends with the same takeaway.
+
+**Never narrate the clicks.** Slides may reveal things click by click, but student-facing text (the slide face and the Reading) never says "click 1", "on the last click" or "click by click": it uses order words (first, next, then) or names the thing itself. Click references belong only in speaker Notes. **Arguments are boxed.** An English argument that a slide goes on to put into letters, test or judge sits in its own `passage` box, with its logical words in bold where the unit is about those words (unit 5: if, then, or, not, and), never run into a paragraph.

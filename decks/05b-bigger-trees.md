@@ -84,7 +84,9 @@ Note: The one review slide. Ask "stack or branch?" for each rule before pointing
 
 <!-- outcome: 1 teach -->
 
-> "If rents rise, families move away. If families move away, the school loses students. So if rents rise, the school loses students."
+```passage marks=off
+"**If** rents rise, families move away. **If** families move away, the school loses students. So **if** rents rise, the school loses students."
+```
 
 **P**: rents rise. **Q**: families move away. **R**: the school loses students.
 
@@ -150,7 +152,7 @@ This is the first new rule. Start with the English. Each sentence on the slide d
 
 Now the table, which says the same thing exactly. NOT flips the AND column. P AND Q is true only in row 1, where both parts are true. So NOT (P AND Q) is false in row 1 and **true in rows 2, 3 and 4** (in bold). In each of those rows, at least one part is false: Q in row 2, P in row 3, both in row 4.
 
-More than one row means more than one way for the line to be true, so the path **branches** (click 1). On the left, NOT P: that side covers every world where P is false (rows 3 and 4). On the right, NOT Q: every world where Q is false (rows 2 and 4). Between them they cover all three true rows, and nothing else.
+More than one row means more than one way for the line to be true, so the path **branches**. On the left, NOT P: that side covers every world where P is false (rows 3 and 4). On the right, NOT Q: every world where Q is false (rows 2 and 4). Between them they cover all three true rows, and nothing else.
 
 The rule: **NOT (P AND Q) branches: NOT P on one side, NOT Q on the other.** Compare the AND rule from 5A. A true AND stacks, because there is only one way for both to be true. A false AND branches, because there are several ways for "both" to fail.
 
@@ -199,7 +201,7 @@ The second new rule is for a NOT in front of an OR. Again, start with the Englis
 
 The table agrees. P OR Q is false in one row only, row 4, where both parts are false. NOT flips it, so NOT (P OR Q) is **true in row 4 only** (in bold).
 
-One row means one way to be true: P false and Q false. So write both on the same path, one under the other (click 1): NOT P, then NOT Q. That is a **stack**.
+One row means one way to be true: P false and Q false. So write both on the same path, one under the other: NOT P, then NOT Q. That is a **stack**.
 
 The rule: **NOT (P OR Q) stacks: NOT P, then NOT Q.** Notice the mirror image of the last slide. NOT in front of an AND branches; NOT in front of an OR stacks. The tables explain it: AND was true in one row, so NOT AND is true in three; OR was false in one row, so NOT OR is true in only one.
 
@@ -248,7 +250,7 @@ The last new rule is for a NOT in front of an IF. In 5A you met IF…THEN throug
 
 The table says the same. IF P THEN Q is false in one row only: **row 2**, P true and Q false. So NOT (IF P THEN Q) is **true in row 2 only** (in bold).
 
-One row, one way: P is true and Q is false. Stack them (click 1): P, then NOT Q. Notice that P comes out **without** a NOT. That surprises people, because the IF rule from 5A puts NOT in front of P. But think of the broken promise again: to break it, the antecedent must happen.
+One row, one way: P is true and Q is false. Stack them: P, then NOT Q. Notice that P comes out **without** a NOT. That surprises people, because the IF rule from 5A puts NOT in front of P. But think of the broken promise again: to break it, the antecedent must happen.
 
 The rule: **NOT (IF P THEN Q) stacks: P, then NOT Q.** You will use it every time an argument's conclusion is an IF, as in the rent argument.
 
@@ -331,17 +333,41 @@ Note: Five minutes. All written for the course (item 4 checked by hand: seven li
 
 <!-- .slide: class="compact" -->
 
-**The form:** P OR Q. NOT P. So Q.
+**The form**, then three examples, line by line:
 
-**In words:** one or the other; not this one; so that one.
+<div class="standard-pair">
+
+```standard
+P OR Q
+NOT P
+So, Q
+```
+
+```standard
+My keys are in my coat **or** in the car.
+They're **not** in my coat.
+So, they're in the car.
+```
+
+</div>
+
+<div class="standard-pair">
+
+```standard
+The flight leaves from Terminal A **or** Terminal B.
+The board says **not** Terminal A.
+So, it's Terminal B.
+```
+
+```standard
+The final is on Saturday **or** Sunday.
+The league says **not** Saturday.
+So, it's Sunday.
+```
+
+</div>
 
 **Why it is valid:** P OR Q says at least one of the two is true. NOT P removes one. The only one left is Q.
-
-| | P OR Q | NOT P | So Q |
-|---|---|---|---|
-| **1** | My keys are in my coat or in the car. | They're not in my coat. | So they're in the car. |
-| **2** | The flight leaves from Terminal A or Terminal B. | The board says not Terminal A. | So it's Terminal B. |
-| **3** | The final is on Saturday or Sunday. | The league says not Saturday. | So it's Sunday. |
 
 Reading:
 This slide names the first new form. **Disjunctive syllogism** has two premises. The first is an OR statement, which logicians call a **disjunction** (that is where "disjunctive" comes from); "syllogism" is an old word for an argument with two premises. The second premise says one of the two options is false. The conclusion says the other one is true. In letters: **P OR Q; NOT P; so Q.**
@@ -363,19 +389,9 @@ Note: A teach slide: the form, the reason, three examples. All three examples wr
 
 <!-- .slide: class="compact" -->
 
-> "My keys are in my coat or in the car. They're not in my coat. So they're in the car."
-
-<div class="map-pair">
-<div>
-
-**P**: my keys are in my coat. **Q**: my keys are in the car.
-
-1. Lines 1 and 2: the premises. Line 3: NOT the conclusion, NOT Q.
-2. Line 1, an OR, branches: P on the left, Q on the right.
-3. Left: P clashes with NOT P (line 2). Right: Q clashes with NOT Q (line 3). Both CLOSED.
-
-</div>
-<div>
+```passage marks=off
+"My keys are in my coat **or** in the car. They're **not** in my coat. So they're in the car."
+```
 
 ```tree
 P: my keys are in my coat | my keys are not in my coat
@@ -383,10 +399,12 @@ Q: my keys are in the car | my keys are not in the car
 premises: P OR Q | NOT P
 so: Q
 start: click
+key: show
+step: Premises: the keys are in the coat or the car, and not in the coat.
+step: Suppose the conclusion is false: NOT Q, the keys are not in the car.
+step: Line 1 branches: P on the left, Q on the right. Both sides clash: CLOSED.
+step: Every path is closed, so no such world exists.
 ```
-
-</div>
-</div>
 
 <p class="fragment" data-fragment-index="5"><strong>What this shows:</strong> every path closes, so the keys argument, and every disjunctive syllogism, is valid.</p>
 
@@ -395,9 +413,9 @@ The last slide gave the reason disjunctive syllogism is valid. This slide checks
 
 **The key.** P stands for "my keys are in my coat" and Q for "my keys are in the car". The first premise is P OR Q; "they're not in my coat" is NOT P; the conclusion is Q.
 
-**Step 1** (click 1): line 1, P OR Q; line 2, NOT P. **Step 2** (click 2): line 3, NOT Q. These lines describe the world we are looking for: the keys are in the coat or the car, they are not in the coat, and they are not in the car.
+**Step 1**: line 1, P OR Q; line 2, NOT P. **Step 2**: line 3, NOT Q. These lines describe the world we are looking for: the keys are in the coat or the car, they are not in the coat, and they are not in the car.
 
-**Step 3** (click 3). Only line 1 can be broken down. It is an OR, true in more than one way, so it branches: P on the left, Q on the right. The left path holds P and, on line 2, NOT P: CLOSED. The right path holds Q and, on line 3, NOT Q: CLOSED. **Every path is closed** (click 4): there is no such world.
+**Step 3**. Only line 1 can be broken down. It is an OR, true in more than one way, so it branches: P on the left, Q on the right. The left path holds P and, on line 2, NOT P: CLOSED. The right path holds Q and, on line 3, NOT Q: CLOSED. **Every path is closed**: there is no such world.
 
 What this shows: every path closes, so the keys argument is valid: if both premises are true, the keys are in the car. The tree never used anything about keys, coats or cars, only the form, so every argument of this form is valid too.
 
@@ -411,17 +429,41 @@ Note: Five clicks: premises, NOT the conclusion, the OR branch, the verdict, the
 
 <!-- .slide: class="compact" -->
 
-**The form:** P OR Q. P. So NOT Q.
+**The form**, then three examples, line by line:
 
-**Why it is invalid:** **OR allows both.** Learning that one option is true tells you nothing about the other.
+<div class="standard-pair">
 
-| | P OR Q | P | So NOT Q |
-|---|---|---|---|
-| **1** | The printer is out of paper or it's jammed. | It's out of paper. | So it isn't jammed. |
-| **2** | The job needs a degree or two years' experience. | She has a degree. | So she has no experience. |
-| **3** | The soup needs more salt or more pepper. | It needs salt. | So it doesn't need pepper. |
+```standard
+P OR Q
+P
+So, NOT Q
+```
 
-Each is tempting, but each could have **both**: the printer can be out of paper **and** jammed. Then both premises are true and the conclusion is false. This form has no standard name.
+```standard
+The printer is out of paper **or** it's jammed.
+It's out of paper.
+So, it **isn't** jammed.
+```
+
+</div>
+
+<div class="standard-pair">
+
+```standard
+The job needs a degree **or** two years' experience.
+She has a degree.
+So, she has **no** experience.
+```
+
+```standard
+The soup needs more salt **or** more pepper.
+It needs salt.
+So, it **doesn't** need pepper.
+```
+
+</div>
+
+**Why it is invalid:** **OR allows both.** The printer can be out of paper **and** jammed: then both premises are true and the conclusion is false. This form has no standard name.
 
 Reading:
 Disjunctive syllogism says **no** to one option. This slide shows the argument that imitates it by saying **yes** to one option, and explains why that fails. In letters: **P OR Q; P; so NOT Q.**
@@ -443,22 +485,9 @@ Note: A teach slide: the form, the reason, three examples, all written for the c
 
 <!-- .slide: class="compact" -->
 
-> "The printer is out of paper or it's jammed. It's out of paper. So it isn't jammed."
-
-<div class="map-pair">
-<div>
-
-**P**: the printer is out of paper.
-
-**Q**: the printer is jammed.
-
-1. Lines 1 and 2: the premises. Line 3: NOT the conclusion, NOT NOT Q.
-2. Line 3 stacks first: Q.
-3. Line 1 branches: P on the left, Q on the right.
-4. No path holds a statement and its NOT: both stay **OPEN**. Read off: P is T, Q is T.
-
-</div>
-<div>
+```passage marks=off
+"The printer is out of paper **or** it's jammed. It's out of paper. So it **isn't** jammed."
+```
 
 ```tree
 P: the printer is out of paper | the printer is not out of paper
@@ -466,10 +495,13 @@ Q: the printer is jammed | the printer is not jammed
 premises: P OR Q | P
 so: NOT Q
 start: click
+key: show
+step: Premises: out of paper or jammed, and out of paper.
+step: Suppose the conclusion is false: NOT NOT Q.
+step: Line 3 stacks first: NOT NOT Q gives Q.
+step: Line 1 branches: P on the left, Q on the right. No clash.
+step: Both paths stay OPEN: the printer can be out of paper and jammed.
 ```
-
-</div>
-</div>
 
 <p class="fragment" data-fragment-index="6"><strong>What this shows:</strong> a path stays open: invalid. The open path is the world where the printer is out of paper <em>and</em> jammed.</p>
 
@@ -478,7 +510,7 @@ This slide checks the look-alike with a tree, on the printer argument, and shows
 
 **The key.** P stands for "the printer is out of paper" and Q for "the printer is jammed". The premises are P OR Q and P; the conclusion is NOT Q.
 
-**Step 1** (click 1): lines 1 and 2. **Step 2** (click 2): NOT in front of the conclusion. The conclusion is NOT Q, so line 3 is **NOT NOT Q**. **Step 3**: stack before you branch. First the double NOT (click 3): line 4, Q. Then the OR (click 4): P on the left, Q on the right. Now look for a statement and its NOT on one path. The left path holds P OR Q, P, NOT NOT Q, Q and P: no clash. The right path holds the same, with Q again: no clash either. Nothing is left to break down, so both paths are **OPEN** (click 5), and the argument is **invalid**.
+**Step 1**: lines 1 and 2. **Step 2**: NOT in front of the conclusion. The conclusion is NOT Q, so line 3 is **NOT NOT Q**. **Step 3**: stack before you branch. First the double NOT: line 4, Q. Then the OR: P on the left, Q on the right. Now look for a statement and its NOT on one path. The left path holds P OR Q, P, NOT NOT Q, Q and P: no clash. The right path holds the same, with Q again: no clash either. Nothing is left to break down, so both paths are **OPEN**, and the argument is **invalid**.
 
 **Read the counterexample** off an open path: P and Q both stand alone, so both are T. The printer is out of paper, **and** it is jammed. That is row 1 of the OR table, the row where OR allows both.
 
@@ -494,15 +526,41 @@ Note: Six clicks: premises, NOT the conclusion (a double NOT), NOT NOT Q to Q, t
 
 <!-- .slide: class="compact" -->
 
-**The form:** IF P THEN Q. IF Q THEN R. So IF P THEN R.
+**The form**, then three examples, line by line:
+
+<div class="standard-pair">
+
+```standard
+IF P THEN Q
+IF Q THEN R
+So, IF P THEN R
+```
+
+```standard
+**If** rents rise, families move away.
+**If** families move away, the school loses students.
+So, **if** rents rise, the school loses students.
+```
+
+</div>
+
+<div class="standard-pair">
+
+```standard
+**If** I miss the 7:40 bus, I'm late for my shift.
+**If** I'm late, I lose my bonus.
+So, **if** I miss the bus, I lose my bonus.
+```
+
+```standard
+**If** you water a cactus daily, its roots rot.
+**If** its roots rot, it dies.
+So, **if** you water it daily, it dies.
+```
+
+</div>
 
 **Why it is valid:** the links hook together. If P is true, the first IF gives Q, and the second gives R.
-
-| | IF P THEN Q | IF Q THEN R | So IF P THEN R |
-|---|---|---|---|
-| **1** | If rents rise, families move away. | If families move away, the school loses students. | So if rents rise, the school loses students. |
-| **2** | If I miss the 7:40 bus, I'm late for my shift. | If I'm late, I lose my bonus. | So if I miss the bus, I lose my bonus. |
-| **3** | If you water a cactus daily, its roots rot. | If its roots rot, it dies. | So if you water it daily, it dies. |
 
 Reading:
 This slide names the second new form. **Hypothetical syllogism** has two IF premises and an IF conclusion. ("Hypothetical" is an old word for an IF statement, so the name means "a two-premise argument made of IFs".) In letters: **IF P THEN Q; IF Q THEN R; so IF P THEN R.**
@@ -526,23 +584,9 @@ Note: A teach slide: the form, the reason, three examples. The rent argument is 
 
 <!-- .slide: class="compact" -->
 
-> "If rents rise, families move away. If families move away, the school loses students. So if rents rise, the school loses students."
-
-<div class="map-pair">
-<div>
-
-**P**: rents rise.
-
-**Q**: families move away.
-
-**R**: the school loses students.
-
-1. Line 3, **NOT (IF P THEN R)**, stacks first: P, NOT R.
-2. Line 1 branches: NOT P clashes with P; Q goes on.
-3. Line 2: NOT Q clashes with Q; R clashes with NOT R. All CLOSED.
-
-</div>
-<div>
+```passage marks=off
+"**If** rents rise, families move away. **If** families move away, the school loses students. So **if** rents rise, the school loses students."
+```
 
 ```tree
 P: rents rise | rents do not rise
@@ -551,19 +595,23 @@ R: the school loses students | the school does not lose students
 premises: IF P THEN Q | IF Q THEN R
 so: IF P THEN R
 start: click
+key: show
+step: Premises: the two IF lines.
+step: Suppose the conclusion is false: NOT (IF P THEN R).
+step: Line 3 stacks first: P, then NOT R.
+step: Line 1 branches: NOT P clashes with P and closes; Q goes on.
+step: Line 2 branches: NOT Q and R both clash. All CLOSED.
+step: Every path is closed, so the argument is valid.
 ```
-
-</div>
-</div>
 
 <p class="fragment" data-fragment-index="7"><strong>What this shows:</strong> every path closes: the rent argument, and every hypothetical syllogism, is valid.</p>
 
 Reading:
 This slide grows the tree that was stuck at the start of the lecture, now that the NOT IF rule is in hand.
 
-**Step 1** (click 1): lines 1 and 2, the premises. **Step 2** (click 2): NOT in front of the whole conclusion, line 3, **NOT (IF P THEN R)**. In words, the world we are looking for: both links hold, rents rise, and yet the school does *not* lose students.
+**Step 1**: lines 1 and 2, the premises. **Step 2**: NOT in front of the whole conclusion, line 3, **NOT (IF P THEN R)**. In words, the world we are looking for: both links hold, rents rise, and yet the school does *not* lose students.
 
-**Step 3.** Three lines can be broken down. Follow the procedure. **Stack first:** line 3 is a NOT IF, which stacks (click 3): P, then NOT R, lines 4 and 5. **Then branch, choosing a line with a side that closes at once.** Line 1, IF P THEN Q, branches into NOT P and Q, and NOT P clashes with P on line 4. So line 1 (click 4): the left path closes; Q stays open. Then line 2, on the open path only (click 5): NOT Q closes against Q, and R closes against NOT R on line 5. **Every path is closed** (click 6): valid.
+**Step 3.** Three lines can be broken down. Follow the procedure. **Stack first:** line 3 is a NOT IF, which stacks: P, then NOT R, lines 4 and 5. **Then branch, choosing a line with a side that closes at once.** Line 1, IF P THEN Q, branches into NOT P and Q, and NOT P clashes with P on line 4. So line 1: the left path closes; Q stays open. Then line 2, on the open path only: NOT Q closes against Q, and R closes against NOT R on line 5. **Every path is closed**: valid.
 
 Had you branched on line 1 before stacking line 3, the tree would still close, but P and NOT R would have to be written twice, once on each path: eleven lines instead of nine. The order changes the size, never the verdict.
 
@@ -618,8 +666,8 @@ Do: For each IF, ask "Why would that follow?"
 
 | The chain | The links | Verdict |
 |---|---|---|
-| "If they ban energy drinks, soft drinks are next; then chips; then they'll search our lunchboxes." | No reasons. Energy drinks are banned for caffeine; chips have none. | **fallacy** |
-| "If you skip oil changes for a year, the oil breaks down. If it breaks down, the engine wears out faster." | Each link has a reason: oil lasts months, not years; it is there to stop wear. | **good chain** |
+| "If they ban energy drinks, soft drinks are next;<br>then chips;<br>then they'll search our lunchboxes." | No reasons. Energy drinks are banned for caffeine; chips have none. | **fallacy** |
+| "If you skip oil changes for a year, the oil breaks down.<br>If it breaks down, the engine wears out faster." | Each link has a reason: oil lasts months, not years; it is there to stop wear. | **good chain** |
 | Eisenhower, 1954, on Southeast Asia: with dominoes, the last one goes over with "the certainty that it will go over very quickly" [@eisenhower-1954] | No reason is given for any link in this passage: each is a claim about a different country, and the dominoes picture stands in for evidence. | **as stated, a slippery slope fallacy** |
 
 Reading:
@@ -644,13 +692,25 @@ Note: Read the table a row at a time; ask the test question aloud for each link 
 
 <!-- .slide: class="compact" -->
 
-Do: Write a key, grow the tree, and say valid or invalid. If the form has a name, give it. If invalid, give the counterexample in words.
+Do: Write a key, grow the tree, say valid or invalid, and name the form. If invalid, give a counterexample.
 
-Q: **Item 1.** *On the island.* "If the lighthouse keeper falls asleep, the lamp goes out. If the lamp goes out, the fishing boats stay in harbor. So if the keeper falls asleep, the boats stay in harbor."
+```passage marks=off
+"**If** the lighthouse keeper falls asleep, the lamp goes out. **If** the lamp goes out, the fishing boats stay in harbor. So **if** the keeper falls asleep, the boats stay in harbor."
+```
 
-Q: **Item 2.** *On the island.* "If the café runs out of coffee, it closes early. If it closes early, the harbor square is quiet by noon. So if the square is quiet by noon, the café ran out of coffee."
+Q: **Item 1.** On the island.
 
-Q: **Item 3.** Amara says, "Bo and I are both knaves." As 5A showed, she is a knave, so her sentence is false. Key: **A**, Amara is a knight; **B**, Bo is a knight. Her sentence in letters is NOT A AND NOT B, so "it is false" is **NOT (NOT A AND NOT B)**. Grow the tree for the lines **NOT A** and **NOT (NOT A AND NOT B)**. What kind is Bo?
+```passage marks=off
+"**If** the café runs out of coffee, it closes early. **If** it closes early, the harbor square is quiet by noon. So **if** the square is quiet by noon, the café ran out of coffee."
+```
+
+Q: **Item 2.** On the island.
+
+```passage marks=off
+Amara says, "Bo and I are **both** knaves."
+```
+
+Q: **Item 3.** Amara is a knave, so her sentence is false. Key: **A**, Amara is a knight; **B**, Bo is a knight. Tree for **NOT A** and **NOT (NOT A AND NOT B)**: what kind is Bo?
 
 Reading:
 This practice uses the new rules and the "which line first" procedure on two chains set on the island, one valid and one not, and then on one of 5A's puzzles. Grow each tree before reading on.
@@ -677,9 +737,9 @@ Note: Six minutes. Both written for the course and checked with the tree engine 
 
 | The argument | Valid? | Premises true? | Sound? |
 |---|---|---|---|
-| The Pacific or the Atlantic is the largest ocean. The Atlantic isn't. So the Pacific is. | yes | yes | **yes** |
-| Australia's capital is Sydney or Melbourne. It isn't Melbourne. So it's Sydney. | yes | no: it's Canberra | **no** |
-| If a shape is a square, it has four sides. This long rectangle has four sides. So it's a square. | no | yes | **no** |
+| The Pacific or the Atlantic is the largest ocean.<br>The Atlantic isn't.<br>So the Pacific is. | yes | yes | **yes** |
+| Australia's capital is Sydney or Melbourne.<br>It isn't Melbourne.<br>So it's Sydney. | yes | no: it's Canberra | **no** |
+| If a shape is a square, it has four sides.<br>This long rectangle has four sides.<br>So it's a square. | no | yes | **no** |
 
 Reading:
 This slide is the hinge of the lecture. It separates two questions that every argument raises, and says which one a tree can answer.
@@ -732,18 +792,47 @@ Note: Go back to the answers collected at the start: whoever wrote "every possib
 
 <!-- .slide: class="compact" -->
 
-**The form:** P OR Q. IF P THEN R. IF Q THEN S. So R OR S.
+**The form**, then three examples, line by line:
+
+<div class="standard-pair">
+
+```standard
+P OR Q
+IF P THEN R
+IF Q THEN S
+So, R OR S
+```
+
+```standard
+I must marry A **or** B.
+**If** I marry A, then I'll be poor.
+**If** I marry B, then I'll be bored.
+So, I'll be poor **or** bored.
+```
+
+</div>
+
+<div class="standard-pair">
+
+```standard
+I'll take the camp job **or** the café job.
+**If** the camp job, I learn to sail.
+**If** the café job, I save money.
+So, I'll learn to sail **or** save money.
+```
+
+```standard
+We take the highway **or** the back road.
+**If** the highway, we're late (roadwork).
+**If** the back road, we're late (tractors).
+So, we're late.
+```
+
+</div>
 
 **Why it is valid:** whichever option is true, its IF carries you to its result. So one of the results comes.
 
-In logic, "dilemma" means only this form; in everyday speech it means any hard choice.
-
-> If I marry A, then I'll be poor. If I marry B, then I'll be bored. I must marry A or B. Therefore, I'll be poor or bored.
-
-<p class="credit">An example made up by Merrilee Salmon [@salmon-2013, ch. 8]</p>
-
-- "I'll take the camp job or the café job. If the camp job, I learn to sail. If the café job, I save money. So I'll learn to sail or save money."
-- "We take the highway or the back road. If the highway, we're late (roadwork). If the back road, we're late (tractors). So we're late."
+<p class="credit">Example 1: Merrilee Salmon [@salmon-2013, ch. 8], premises reordered</p>
 
 Reading:
 This slide names the third new form, which puts IF together with OR. A **dilemma** has an OR premise, an IF for each option, and a conclusion that one of the results will come. In letters: **P OR Q; IF P THEN R; IF Q THEN S; so R OR S.** (Its full name is **constructive dilemma**; this course says "dilemma" for short.) In everyday speech "dilemma" means a hard choice; in logic it names this form, whether the results are good or bad.
@@ -765,19 +854,9 @@ Note: A teach slide: the form, the reason, three examples. Salmon's words as giv
 
 <!-- .slide: class="compact" -->
 
-<div class="map-pair">
-<div>
-
-The suitors argument. **P**: I marry A. **Q**: I marry B. **R**: I'll be poor. **S**: I'll be bored.
-
-1. Lines 1 to 3: premises. Line 4: NOT (R OR S).
-2. Line 4 stacks first: NOT R, NOT S.
-3. Line 2 branches: R clashes with NOT R and closes; NOT P goes on.
-4. Line 1: P clashes with NOT P; Q goes on.
-5. Line 3: NOT Q clashes with Q; S clashes with NOT S. All CLOSED.
-
-</div>
-<div>
+```passage marks=off
+I must marry A **or** B. **If** A, I'll be poor. **If** B, I'll be bored. So I'll be poor **or** bored.
+```
 
 ```tree
 P: I marry A | I do not marry A
@@ -788,19 +867,24 @@ premises: P OR Q | IF P THEN R | IF Q THEN S
 so: R OR S
 order: 4, 2, 1, 3
 start: click
+key: show
+step: Premises: the OR and the two IF lines.
+step: Suppose the conclusion is false: NOT (R OR S).
+step: Line 4 stacks first: NOT R, then NOT S.
+step: Line 2 branches: R clashes with NOT R; NOT P goes on.
+step: Line 1 branches: P clashes with NOT P; Q goes on.
+step: Line 3 branches: NOT Q and S both clash. All CLOSED.
+step: Every path is closed, so the argument is valid.
 ```
 
-</div>
-</div>
-
-<p class="fragment" data-fragment-index="8"><strong>What this shows:</strong> every path closes: the suitors argument, and every dilemma, is valid.</p>
+<p class="fragment" data-fragment-index="8"><strong>What this shows:</strong> every path closes: valid.</p>
 
 Reading:
-This slide tests the suitors argument with the longest tree so far, one rule a click. The steps are the ones you know; what matters here is the order, because three lines branch.
+This slide tests the suitors argument with the longest tree so far, one rule at a time. The steps are the ones you know; what matters here is the order, because three lines branch.
 
-**Step 1** (click 1): lines 1 to 3, the premises. **Step 2** (click 2): line 4, NOT (R OR S), "neither poor nor bored". That is the world we are looking for: she marries one of them, and is neither poor nor bored.
+**Step 1**: lines 1 to 3, the premises. **Step 2**: line 4, NOT (R OR S), "neither poor nor bored". That is the world we are looking for: she marries one of them, and is neither poor nor bored.
 
-**Step 3.** **Stack first:** line 4 is a NOT OR, which stacks (click 3): NOT R and NOT S, lines 5 and 6. **Then branch, choosing a line with a side that closes at once.** Line 2, IF P THEN R, branches into NOT P and R, and R clashes with NOT R on line 5. So line 2 (click 4): the right path closes. On the left, NOT P is still open. Next, line 1 (click 5): P closes against NOT P; Q stays open. Last, line 3 (click 6): NOT Q closes against Q, and S closes against NOT S on line 6. **Every path is closed** (click 7): valid.
+**Step 3.** **Stack first:** line 4 is a NOT OR, which stacks: NOT R and NOT S, lines 5 and 6. **Then branch, choosing a line with a side that closes at once.** Line 2, IF P THEN R, branches into NOT P and R, and R clashes with NOT R on line 5. So line 2: the right path closes. On the left, NOT P is still open. Next, line 1: P closes against NOT P; Q stays open. Last, line 3: NOT Q closes against Q, and S closes against NOT S on line 6. **Every path is closed**: valid.
 
 Had you broken down line 1 first, the tree would still close, but the two IF lines would then have to be broken down under both branches, and the tree would be larger. The order changes the size, never the verdict.
 
@@ -900,7 +984,7 @@ This slide runs the false-dilemma test on one of the most famous OR sentences of
 
 **The argument.** A sentence like this is meant to be used in a disjunctive syllogism. Either a nation is with us or it is with the terrorists (P OR Q); this nation is not with us (NOT P); so it is with the terrorists (Q). The second premise and the conclusion are unstated: the listener is meant to apply the OR to any nation that holds back. The form is valid, as the keys tree showed. So everything rests on the OR premise.
 
-**The test** (click 1): could both be false? Name the case. A nation could be **neutral**, as some countries have been for centuries. Or it could be firmly against the terrorists and still disagree with some of the methods used against them. In either case the nation is neither "with us", in the sense of joining in, nor "with the terrorists". So, read literally, the OR premise is false, and the argument does not show that a nation holding back is on the terrorists' side.
+**The test**: could both be false? Name the case. A nation could be **neutral**, as some countries have been for centuries. Or it could be firmly against the terrorists and still disagree with some of the methods used against them. In either case the nation is neither "with us", in the sense of joining in, nor "with the terrorists". So, read literally, the OR premise is false, and the argument does not show that a nation holding back is on the terrorists' side.
 
 **Charity** (lecture 1A). The very next sentence of the speech narrows the claim: "From this day forward, any nation that continues to harbor or support terrorism will be regarded by the United States as a hostile regime." Read with that sentence, the OR may be a statement of policy (the United States will treat harboring terrorists as taking a side) rather than a claim that no middle position exists. That narrower claim is not a false dilemma. Which reading is fairer is a judgment about the speech; the skill is to see that the two readings make different claims.
 
@@ -918,9 +1002,21 @@ Note: Two clicks: the case named, then the takeaway. Quotation checked for the f
 
 Do: Grow the tree and say whether it is valid. Then say which premise you would doubt, and run the test: "could both be false?" or "why would that follow?"
 
-Q: *On the island.* "The treasure map is in the lighthouse or in the café. It isn't in the lighthouse. So it's in the café." (In fact, Goro hid it under the ferry dock.)
+*Item 1, on the island* (in fact, Goro hid the map under the ferry dock):
 
-Q: *On the island.* "If the ferry lets one dog aboard, soon every passenger will bring a pet. If every passenger brings a pet, the ferry will turn into a floating zoo. So if the ferry lets one dog aboard, it will turn into a floating zoo."
+```passage marks=off
+"The treasure map is in the lighthouse **or** in the café. It isn't in the lighthouse. So it's in the café."
+```
+
+Q: **Item 1.** Valid? Which premise would you doubt?
+
+*Item 2, on the island:*
+
+```passage marks=off
+"**If** the ferry lets one dog aboard, soon every passenger will bring a pet. **If** every passenger brings a pet, the ferry will turn into a floating zoo. So **if** the ferry lets one dog aboard, it will turn into a floating zoo."
+```
+
+Q: **Item 2.** Valid? Which premise would you doubt?
 
 Reading:
 This practice asks both of the lecture's questions, in order: first the tree (is it valid?), then the premises (is it sound?). Do both items before reading on.
@@ -1155,39 +1251,33 @@ Note: Two tables: the key and the five lines. Read the key aloud, then the lines
 
 <!-- .slide: class="compact" -->
 
-<div class="map-pair">
-<div>
-
-1. Line 5 is NOT the conclusion: NOT NOT D. Two NOTs cancel: D.
-2. Line 2: NOT D clashes with D, since option one means "not the definition". NOT H goes on.
-3. Line 1: H clashes with NOT H. L goes on.
-4. Line 3: NOT L clashes with L; A clashes with premise 4, NOT A. All CLOSED.
-
-<p class="fragment" data-fragment-index="8"><strong>What this shows:</strong> valid. To keep Euthyphro's answer, deny a premise.</p>
-
-</div>
-<div>
-
 ```tree
 H: the gods love the holy because it is holy | the gods do not love the holy because it is holy
 L: things are holy because the gods love them | things are not holy because the gods love them
-D: "what the gods love" is the definition of holy | "what the gods love" is not the definition of holy
+D: "what the gods love" defines holy | "what the gods love" is not the definition of holy
 A: anything the gods loved would be holy | not just anything the gods loved would be holy
 premises: H OR L | IF H THEN NOT D | IF L THEN A | NOT A
 so: NOT D
 order: 5, 2, 1, 3
 start: click
+key: show
+step: Premises: lines 1 to 4.
+step: Suppose the conclusion is false: NOT NOT D.
+step: Line 5 stacks first: two NOTs cancel, giving D.
+step: Line 2 branches: NOT D clashes with D; NOT H goes on.
+step: Line 1 branches: H clashes with NOT H; L goes on.
+step: Line 3 branches: NOT L and A both clash. All CLOSED.
+step: Every path is closed, so the argument is valid.
 ```
 
-</div>
-</div>
+<p class="fragment" data-fragment-index="8"><strong>What this shows:</strong> valid. To keep Euthyphro's answer, deny a premise.</p>
 
 Reading:
-This slide tests the whole Euthyphro argument with a tree, one rule a click, using the five lines from the last slide.
+This slide tests the whole Euthyphro argument with a tree, one rule at a time, using the five lines from the last slide.
 
-**Step 1** (click 1): lines 1 to 4, the premises. **Step 2** (click 2): line 5, NOT in front of the conclusion. The conclusion is NOT D, so line 5 is **NOT NOT D**. The world we are looking for: all four premises are true, and yet "what the gods love" *is* the definition of holy.
+**Step 1**: lines 1 to 4, the premises. **Step 2**: line 5, NOT in front of the conclusion. The conclusion is NOT D, so line 5 is **NOT NOT D**. The world we are looking for: all four premises are true, and yet "what the gods love" *is* the definition of holy.
 
-**Step 3.** **Stack first:** the double NOT (click 3), line 6, D. **Then branch, choosing a line with a side that closes at once.** Line 2, IF H THEN NOT D, branches into NOT H and NOT D, and NOT D clashes at once with D. So line 2 (click 4): the right path closes. Then line 1, H OR L (click 5): H closes against NOT H; L stays open. Last, line 3, IF L THEN A (click 6): NOT L closes against L, and A closes against NOT A on line 4. **Every path is closed** (click 7).
+**Step 3.** **Stack first:** the double NOT, line 6, D. **Then branch, choosing a line with a side that closes at once.** Line 2, IF H THEN NOT D, branches into NOT H and NOT D, and NOT D clashes at once with D. So line 2: the right path closes. Then line 1, H OR L: H closes against NOT H; L stays open. Last, line 3, IF L THEN A: NOT L closes against L, and A closes against NOT A on line 4. **Every path is closed**.
 
 Look at what each path says. The path that closed at once is option one leading where premise 2 says: H gives NOT D, but we supposed D. The path through L is option two, closed off by premises 3 and 4. Every way the supposed world could go ends in a contradiction. Notice too that this tree has the same shape as the suitors tree: an OR, two IFs, and a line that closes the last branch.
 
@@ -1293,9 +1383,21 @@ Note: Leave the chart up for the mixed practice and Check yourself. Run one argu
 
 Do: Use the chart. Write a key, grow a tree, and give a verdict; then answer the question.
 
-Q: **Item 1.** Emeka says, "IF I am a knight THEN Farah is a knight." Suppose he is a knave: then his sentence is false. Key: **E**, Emeka is a knight; **F**, Farah is a knight. Grow the tree for **NOT E** and **NOT (IF E THEN F)**. What kind is Emeka?
+*Item 1, a puzzle.* Suppose Emeka is a knave: then his sentence is false.
 
-Q: **Item 2.** *On the island.* "Goro takes the cliff path or the beach path. If he takes the cliff path, he meets the goats. If he takes the beach path, he gets wet feet. So he meets the goats or gets wet feet." Valid? Then answer it both ways: between the horns, and by a horn.
+```passage marks=off
+Emeka says, "**If** I am a knight **then** Farah is a knight."
+```
+
+Q: **Item 1.** Key: **E**, Emeka is a knight; **F**, Farah is a knight. Grow the tree for **NOT E** and **NOT (IF E THEN F)**. What kind is Emeka?
+
+*Item 2, on the island:*
+
+```passage marks=off
+"Goro takes the cliff path **or** the beach path. **If** he takes the cliff path, he meets the goats. **If** he takes the beach path, he gets wet feet. So he meets the goats **or** gets wet feet."
+```
+
+Q: **Item 2.** Valid? Then answer it both ways: between the horns, and by a horn.
 
 Reading:
 This practice mixes the lecture's tools: a puzzle tree with a new rule, and a dilemma. Use the chart to decide what to do before you do it. Do both before reading on.
@@ -1318,7 +1420,13 @@ Note: Six minutes. Item 1 is bank puzzle 4 (Emeka), checked with the tree engine
 
 Do: Use the four numbered premises of the Euthyphro argument.
 
-Q: **Item 1.** A defender of Euthyphro says: "The gods love what is holy because it is holy. That is exactly why their love is a perfect guide: whatever they love is holy. So 'what the gods love' still tells us what holiness is." Which numbered premise does this deny? How might Socrates answer?
+A defender of Euthyphro says:
+
+```passage marks=off
+"The gods love what is holy because it is holy. That is exactly why their love is a perfect guide: whatever they love is holy. So 'what the gods love' still tells us what holiness is."
+```
+
+Q: **Item 1.** Which numbered premise does this deny? How might Socrates answer?
 
 Reading:
 This practice places one more reply to Socrates on a numbered premise. Decide before reading on.
@@ -1385,11 +1493,23 @@ Note: Reference.
 
 Q: Grow a tree. Can these two lines both be true? **NOT (IF P THEN Q)** and **NOT (P AND NOT Q)**.
 
-Q: *On the island.* Test it with a tree and name its form: "If the kites are flying, the wind is up. If the wind is up, the ferry leaves late. So if the kites are flying, the ferry leaves late."
+```passage marks=off
+"**If** the kites are flying, the wind is up. **If** the wind is up, the ferry leaves late. So **if** the kites are flying, the ferry leaves late."
+```
 
-Q: "You either join a gym or you'll never get fit. You won't join a gym. So you'll never get fit." Its tree closes. Is it sound? Name the fault, and the case that shows it.
+Q: On the island. Test it with a tree and name its form.
 
-Q: A reply to Socrates: "If the gods had loved cruelty, cruelty would have been holy. That is hard to accept, but it is true." Which numbered premise of the Euthyphro argument does it deny?
+```passage marks=off
+"You **either** join a gym **or** you'll never get fit. You **won't** join a gym. So you'll never get fit."
+```
+
+Q: Its tree closes. Is it sound? Name the fault, and the case that shows it.
+
+```passage marks=off
+"**If** the gods had loved cruelty, cruelty would have been holy. That is hard to accept, but it is true."
+```
+
+Q: A reply to Socrates. Which numbered premise of the Euthyphro argument does it deny?
 
 Reading:
 Answers. One question for each outcome, in order.

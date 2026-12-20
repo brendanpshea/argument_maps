@@ -31,6 +31,10 @@ export interface TreeBlock {
   verdict: boolean;
   rule: boolean;
   blanks: number[];
+  /** `key: show`: the letters drawn as a definition list beside the tree. */
+  showKey: boolean;
+  /** Captions for the tree's reveal steps (click 0 is the state before any click), in click order. */
+  captions: { click: number; text: string }[];
 }
 
 const numbers = (text: string): number[] | null => {
@@ -53,6 +57,8 @@ export function parseTree(source: string): { block?: TreeBlock; errors: string[]
   let startOnClick = false;
   let verdictOn: boolean | undefined;
   let rule = true;
+  let showKey = false;
+  const rawCaptions: { click?: number; text: string; where: string }[] = [];
 
   const readList = (text: string, where: string): TreeBlock['start'] => {
     const out: TreeBlock['start'] = [];
@@ -88,6 +94,14 @@ export function parseTree(source: string): { block?: TreeBlock; errors: string[]
     } else if ((m = line.match(/^lines\s*:\s*(.*)$/i))) {
       if (lines) errors.push(`${where}: only one "lines:" line`);
       else lines = readList(m[1], where);
+    } else if ((m = line.match(/^key\s*:\s*(.*)$/i))) {
+      const v = m[1].trim().toLowerCase();
+      if (v === 'show') showKey = true;
+      else if (v === 'off' || v === 'hide') showKey = false;
+      else errors.push(`${where}: "key:" is "show" (or leave the line out)`);
+    } else if ((m = line.match(/^step(?:\s+(\d+))?\s*:\s*(.*)$/i))) {
+      if (!m[2].trim()) errors.push(`${where}: this step caption has no text`);
+      else rawCaptions.push({ click: m[1] === undefined ? undefined : Number(m[1]), text: m[2].trim(), where });
     } else if ((m = line.match(/^(order|blanks)\s*:\s*(.*)$/i))) {
       const nums = numbers(m[2]);
       if (!nums) errors.push(`${where}: "${m[1].toLowerCase()}:" is a list of line numbers, like "${m[1].toLowerCase()}: 1, 3"`);
@@ -102,7 +116,7 @@ export function parseTree(source: string): { block?: TreeBlock; errors: string[]
       if (v !== 'on' && v !== 'off') errors.push(`${where}: "${m[1].toLowerCase()}:" is "on" or "off"`);
       else if (m[1].toLowerCase() === 'verdict') verdictOn = v === 'on';
       else rule = v === 'on';
-    } else errors.push(`${where}: expected a letter line ("P: words | denial"), "premises: IF P THEN Q | Q", "so: P", "lines: …", "order: 1, 2", "blanks: 5", "start: click", "stop: 2", "verdict: off" or "rule: off", got "${raw.trim()}"`);
+    } else errors.push(`${where}: expected a letter line ("P: words | denial"), "premises: IF P THEN Q | Q", "so: P", "lines: …", "order: 1, 2", "blanks: 5", "start: click", "stop: 2", "verdict: off", "rule: off", "key: show", "step: caption" or "step 3: caption", got "${raw.trim()}"`);
   });
 
   if (premises && lines) errors.push('give either "premises:" with "so:" (an argument) or "lines:" (starting lines), not both');
@@ -127,6 +141,8 @@ export function parseTree(source: string): { block?: TreeBlock; errors: string[]
     verdict: verdictOn ?? stop === undefined,
     rule,
     blanks,
+    showKey,
+    captions: [],
   };
 
   // Build once to check everything the author wrote against the real tree.
@@ -136,6 +152,18 @@ export function parseTree(source: string): { block?: TreeBlock; errors: string[]
   for (const b of blanks) if (b > tree.lines.length) errors.push(`"blanks:" names line ${b}, but the tree has only ${tree.lines.length} lines`);
   const used = new Set(start.flatMap((s) => formulaLetters(s.formula)));
   for (const l of used) if (block.verdict && Object.keys(key).length && !key[l]) errors.push(`the tree uses ${l}, which has no "${l}: words" line (add one for every letter, or none at all)`);
+  if (showKey && !Object.keys(key).length) errors.push('"key: show" needs at least one letter line like "P: words | denial"');
+  const last = lastClick(block, tree);
+  let next = block.startOnClick ? 1 : 0;
+  let prev = -1;
+  for (const c of rawCaptions) {
+    const click = c.click ?? next;
+    if (click > last) errors.push(`${c.where}: step ${click} has no click: this tree has clicks ${block.startOnClick ? 1 : 0} to ${last}${last === 0 ? '' : ` (click ${last} is the last)`}`);
+    else if (click <= prev) errors.push(`${c.where}: step ${click} comes after step ${prev}; captions go in click order, one to a click`);
+    else block.captions.push({ click, text: c.text });
+    prev = Math.max(prev, click);
+    next = click + 1;
+  }
   if (errors.length) return { errors };
   return { block, errors };
 }
@@ -173,6 +201,12 @@ interface Schedule {
   last: number;
   /** The click on which each leaf's CLOSED or OPEN mark appears. */
   end: Map<number, number>;
+}
+
+/** The last click that shows anything: the verdict (or the blanks' answers), else the last rule. */
+export function lastClick(block: TreeBlock, tree: Tree): number {
+  const { appear, last, end } = schedule(block, tree);
+  return Math.max(last, ...appear, ...end.values());
 }
 
 function schedule(block: TreeBlock, tree: Tree): Schedule {
@@ -251,9 +285,13 @@ export function treeExtent(tree: Tree): { width: number; height: number } {
   return { width: wide(1), height: rows * 1.25 + splits * 0.6 + 2.2 + (open ? 2 : 0) };
 }
 
-export function treeSize(tree: Tree): (typeof TREE_SIZES)[number]['name'] {
+/** The share of the room a tree has when it sits in the right-hand column beside the key and captions. */
+const SPLIT_WIDTH = 0.56;
+
+export function treeSize(tree: Tree, split = false): (typeof TREE_SIZES)[number]['name'] {
   const { width, height } = treeExtent(tree);
-  return (TREE_SIZES.find((s) => width * s.scale <= ROOM.width && height * s.scale <= ROOM.height) ?? TREE_SIZES[TREE_SIZES.length - 1]).name;
+  const room = split ? ROOM.width * SPLIT_WIDTH : ROOM.width;
+  return (TREE_SIZES.find((s) => width * s.scale <= room && height * s.scale <= ROOM.height) ?? TREE_SIZES[TREE_SIZES.length - 1]).name;
 }
 
 export function renderTreeFigure(block: TreeBlock): string {
@@ -326,9 +364,21 @@ export function renderTreeFigure(block: TreeBlock): string {
     verdictHtml = `<div ${cls(`tverdict ${v.valid ? 'tv-valid' : 'tv-invalid'}`, final)}><p class="tv-line">${text}</p>${cxHtml}</div>`;
   }
 
-  const size = treeSize(tree);
+  const split = block.showKey || block.captions.length > 0;
+  const size = treeSize(tree, split);
   const wide = ps.length > 1 ? ' tree-wide' : '';
-  return `<figure class="argmap tree tree-${size}${wide}" role="group" aria-label="Truth tree"><div class="tree-body" aria-hidden="true"><div class="tn">${nodeHtml(1)}</div></div>${verdictHtml}${outline(block, tree)}</figure>`;
+  const treeHtml = `<div class="tree-body" aria-hidden="true"><div class="tn">${nodeHtml(1)}</div></div>${verdictHtml}`;
+  if (!split) return `<figure class="argmap tree tree-${size}${wide}" role="group" aria-label="Truth tree">${treeHtml}${outline(block, tree)}</figure>`;
+  // Two columns on a slide (key, then captions, on the left; tree and verdict on the right); stacked in the chapter and on a phone.
+  const keyHtml = block.showKey
+    ? `<dl class="tkey">${Object.entries(block.key)
+        .map(([l, k]) => `<div class="tkey-row"><dt class="lt lt-${l}">${l}</dt><dd>${esc(k.text)}</dd></div>`)
+        .join('')}</dl>`
+    : '';
+  const capsHtml = block.captions.length
+    ? `<ol class="tsteps" aria-hidden="true">${block.captions.map((c) => `<li ${cls('tcap', c.click)}>${esc(c.text)}</li>`).join('')}</ol>`
+    : '';
+  return `<figure class="argmap tree tree-split tree-${size}${wide}${block.showKey ? ' tree-keyed' : ''}${capsHtml ? ' tree-captioned' : ''}" role="group" aria-label="Truth tree">${keyHtml}${capsHtml}<div class="tree-main">${treeHtml}</div>${outline(block, tree)}</figure>`;
 }
 
 /** The tree as a nested list for a screen reader (the drawn tree is hidden from it), final state. */
@@ -349,6 +399,7 @@ function outline(block: TreeBlock, tree: Tree): string {
     } else html += `<ul${kids.length > 1 ? ' aria-label="The path splits in two"' : ''}>${kids.map((k) => `<li>${item(k)}</li>`).join('')}</ul>`;
     return html;
   };
-  return `<ul class="visually-hidden"><li>${item(1)}</li></ul>`;
+  const steps = block.captions.length ? `<ol class="visually-hidden" aria-label="Steps">${block.captions.map((c) => `<li>${esc(c.text)}</li>`).join('')}</ol>` : '';
+  return `${steps}<ul class="visually-hidden"><li>${item(1)}</li></ul>`;
 }
 
