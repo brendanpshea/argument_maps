@@ -916,7 +916,7 @@ function renderTree(step: Step): string[] {
   const out: string[] = ['', d.argument ? 'THE ARGUMENT, AS A TRUTH TREE: the premises, then NOT the conclusion (suppose the premises true and the conclusion false)' : 'THE STARTING LINES (a truth tree for a list of statements)'];
   for (const l of d.letters) if (d.key[l]) out.push(`  ${l} stands for: ${d.key[l].text}${d.key[l].denial ? `  (F: ${d.key[l].denial})` : ''}`);
   out.push(...treeText(view.tree, view.marks, new Map(d.words.flatMap((w, k) => (w ? [[k + 1, `   [${w}]`] as [number, string]] : [])))));
-  out.push('', `RULES (the rule card${d.rules === 'basic' ? ', lecture 5A: four rules' : ': seven rules'}; a rule is the operator's truth table read two ways)`);
+  out.push('', `RULES (the rule card${d.rules === 'basic' ? ': four rules' : ': seven rules'}; a rule is the operator's truth table read two ways)`);
   for (const r of d.rules === 'basic' ? BASIC_RULES : ALL_RULES) out.push(`  ${RULE_NAMES[r]}`);
   out.push('  Stack (one way): the lines go one under the other. Branch (more than one way): the path splits. A path is CLOSED when it holds a statement and the same statement with NOT in front.');
   out.push('', d.mode === 'guided' ? 'MODE: guided. The app chooses the line to break down (stack before you branch) and says why; you choose what it becomes.' : 'MODE: own. You choose the line to break down, and what it becomes. Any correct order is accepted.');
@@ -995,6 +995,14 @@ function answerTree(lesson: Lesson, i: number, raw: unknown, prior: ActivityStat
     if (treePassed(state)) {
       lines.push('(the step is finished: the remaining actions were not used)');
       break;
+    }
+    if (a.t === 'nothing') {
+      // The app skips the closing question when the last rule closes nothing new: "nothing" there is a harmless no-op, not a wrong attempt.
+      const v = viewTree(d, state);
+      if (v.phase !== 'close' && v.finished && !v.closable.length) {
+        lines.push('(Nothing closes there, as you say: the app skips that question here, so there was nothing to press.)');
+        continue;
+      }
     }
     const out = actTree(d, state, a);
     const changed = JSON.stringify(out.state) !== JSON.stringify(state);

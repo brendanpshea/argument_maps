@@ -130,6 +130,8 @@ export function operatorRule(g: Formula): string {
   }
 }
 
+const parts = (g: Formula): Formula[] => (g.kind === 'letter' ? [] : g.kind === 'not' ? [g.a] : [g.a, g.b]);
+
 /** What the immediate parts of a formula are in a row: "there, P is T and NOT Q is F". */
 function partsIn(g: Formula, a: Assignment): string {
   if (g.kind === 'letter') return '';
@@ -156,7 +158,8 @@ export function gradeTableColumn(d: TableStepData, cells: number[], c: number, d
   const g = d.columns[c];
   const a = assignmentOf(d.letters, d.rows[wrong]);
   const row = `Row ${wrong + 1}: ${rowFacts(d.letters, d.rows[wrong])}.`;
-  const sub = partsIn(g, a);
+  // The row already says the value of every letter: only parts that are more than a letter need saying.
+  const sub = parts(g).every((x) => x.kind === 'letter') ? '' : partsIn(g, a);
   let message = `${row} ${sub ? `${sub} ` : ''}Is ${formatFormula(g)} true there? ${operatorRule(g)}`;
   if (direct) message += ` Hint: it is ${TF(d.answers[c][wrong])} there.`;
   return { right: false, message, focus: direct ? wrong : undefined };

@@ -17,7 +17,7 @@ topics:
   - { id: feynman-challenger, unit: 2, home: 02b, match: [Feynman, Challenger, O-ring] }
   - { id: problem-of-evil, unit: 2, home: 02b, also: [3, 8, '05b'], match: [problem of evil, 'all-powerful', theodicy] }
   - { id: design-argument, unit: 8, also: [02b], match: [Paley, watchmaker, argument from design] }
-  - { id: simpsons-bear-patrol, unit: 2, home: 02b, also: ['05a'], match: [Bear Patrol, Lisa's rock] }
+  - { id: simpsons-bear-patrol, unit: 2, home: 02b, match: [Bear Patrol, Lisa's rock] }
   - { id: lisbon-earthquake, unit: 2, home: 02b, also: [3, '05b'], match: [Lisbon earthquake, earthquake, Malagrida] }
   - { id: book-of-job,     unit: 2, home: 02b, also: [3, '05b'], match: [Book of Job] }
   # replies to the Lisbon argument, moved from 2B to 3A (3A reopens the argument to map them)
@@ -117,7 +117,7 @@ topics:
   - { id: irving-fisher-1929, unit: 4, home: 04a, match: [Irving Fisher, permanently high plateau] }
   - { id: crypto-recovers, unit: 4, home: 04a, match: [crypto] }
   # everyday examples in 4A
-  - { id: island-ferry,    unit: 4, home: 04a, match: ['\bferr(y|ies)\b', Pier 2, westerly gale] }
+  - { id: island-ferry,    unit: 4, home: 04a, also: [5], match: ['\bferr(y|ies)\b', Pier 2, westerly gale] }
   - { id: nba-height,      unit: 4, home: 04a, match: ['\bNBA\b'] }
   - { id: bike-helmet,     unit: 4, home: 04a, match: [helmet] }
   - { id: trade-school-electrician, unit: 4, home: 04a, match: [trade school, breaker panel] }
@@ -250,119 +250,68 @@ topics:
   - { id: suffering-contrast, unit: 3, home: u03, match: [nobody ever suffered] }
   - { id: divine-hiddenness,  unit: 3, home: u03, match: [honestly looked for him] }
   - { id: gradual-replacement, unit: 3, home: u03, match: [brain made entirely of chips] }
-  # lecture 5A: if… then (Semmelweis, the Bear Patrol and the tea party are callbacks, listed above with also: ['05a'])
-  - { id: paul-resurrection, unit: 5, home: 05a, match: [Christ has (not )?risen, Corinthians] }
-  - { id: cochran-glove,   unit: 5, home: 05a, match: [Cochran, you must acquit] }
-  - { id: cahn-necessary-sufficient, unit: 5, home: 05a, match: [electoral votes, eighteen to vote] }
+  # lecture 5A: four operators and a first tree (Semmelweis, the tea party and Bessie the cow are callbacks, listed with also: ['05a'];
+  # the island itself is unit 5's practice world, below)
+  - { id: island-i-am-a-fibber, unit: 5, home: 05a, match: ['"I am a Fibber\."'] }
+  - { id: island-amara-both-fibbers, unit: 5, home: 05a, also: ['05b'], match: [Bo and I are both Fibbers, Neither Bo nor I] }
+  - { id: island-chidi-or-dalia, unit: 5, home: 05a, also: ['05b'], match: [I am a Fibber OR Dalia is a Candid] }
+  - { id: island-emeka-if-farah, unit: 5, home: 05a, also: ['05b'], match: [IF I am a Candid THEN Farah is a Candid] }
+  - { id: island-farah-goro, unit: 5, home: 05a, match: ['Farah:\*\* "Goro is a Fibber'] }
+  - { id: island-hana-and, unit: 5, home: 05a, match: [I am a Fibber AND Goro is a Candid] }
+  - { id: island-emeka-or, unit: 5, home: 05a, match: [I am a Fibber OR Goro is a Fibber] }
+  - { id: promise-help-move, unit: 5, home: 05a, also: [u05], match: [help me move] }
+  - { id: wason-four-cards, unit: 5, home: 05a, also: [u05], match: [Wason, four cards, 'A, K, 4'] }
+  - { id: drinking-age-cards, unit: 5, home: 05a, also: [u05], match: [drinks? beer, drinking beer] }
+  - { id: carroll-tortoise, unit: 5, home: 05a, match: [Tortoise, Achilles] }
+  - { id: ladd-franklin,   unit: 5, home: 05a, also: ['05b'], match: [Ladd-Franklin] }
+  - { id: bessie-the-cow,  unit: 4, home: 04b, also: ['05a'], match: [Bessie the cow] }
   # everyday examples in 5A
   - { id: heat-pump-grant, unit: 5, home: 05a, match: [heat pump, the grant covers] }
   - { id: lost-luggage-scan, unit: 5, home: 05a, match: [gate scan, suitcase] }
   - { id: water-bills-leak, unit: 5, home: 05a, match: [water bills?, leak under] }
   - { id: law-degree,      unit: 5, home: 05a, match: [study law, law degree] }
-  - { id: theory-test,     unit: 5, home: 05a, match: [theory test] }
-  - { id: school-trip-deposits, unit: 5, home: 05a, match: [school trip, twenty families] }
-  - { id: promise-dinner,  unit: 5, home: 05a, match: [buy you dinner] }
-  - { id: snow-game-canceled, unit: 5, home: 05a, match: [game is canceled] }
-  - { id: milk-sour,       unit: 5, home: 05a, match: [milk out] }
-  - { id: cookbook-cook,   unit: 5, home: 05a, match: [cookbook] }
-  # practice items in 5A, all set in the worlds-with-rules world
-  - { id: pepa-rain-cloud, unit: 5, home: 05a, match: [Pepa] }
-  - { id: firebending-eclipse, unit: 5, home: 05a, match: [in eclipse] }
-  - { id: satyr-goat-legs, unit: 5, home: 05a, match: [satyr] }
-  - { id: arendelle-winter, unit: 5, home: 05a, match: [ends? the winter, ended the winter] }
-  - { id: dolores-hearing, unit: 5, home: 05a, match: [Dolores] }
-  - { id: mist-hides-monsters, unit: 5, home: 05a, match: ['the Mist (will )?hides?'] }
-  - { id: elsa-stayed-fought, unit: 5, home: 05a, match: [stayed and fought] }
-  - { id: avatar-many-elements, unit: 5, home: 05a, match: [more than one element] }
-  - { id: madrigal-doors-gifts, unit: 5, home: 05a, match: [magic door, born a Madrigal] }
-  - { id: celestial-bronze, unit: 5, home: 05a, match: [celestial bronze] }
-  - { id: elsa-gloves,     unit: 5, home: 05a, match: [her gloves] }
-  - { id: katara-moon-master, unit: 5, home: 05a, match: [moon is full, master waterbending] }
-  - { id: demigod-parents, unit: 5, home: 05a, match: [demigod] }
-  - { id: aang-friends,    unit: 5, home: 05a, match: ["Aang's friends"] }
-  - { id: elsa-frightened, unit: 5, home: 05a, match: [Elsa being frightened] }
-  - { id: zuko-lightning,  unit: 5, home: 05a, match: [make lightning] }
-  - { id: athena-children, unit: 5, home: 05a, match: [child of Athena] }
-  - { id: cabin-three,     unit: 5, home: 05a, match: [Cabin Three] }
-  - { id: bruno-visions,   unit: 5, home: 05a, match: ["Bruno's vision"] }
-  - { id: olaf-snow-cloud, unit: 5, home: 05a, match: [Olaf] }
-  # lecture 5B: either-or (Holmes, Socrates, Lisbon, Job, Augustine and Julian are callbacks, listed above with also: ['05b'])
+  - { id: lamp-dark-ferry-calm, unit: 5, home: 05a, match: [lamp goes on, sea is calm, market is shut] }
+  # practice items in 5A (Try-its and Check yourself; island items are set on Candor Island)
+  - { id: soup-onions,     unit: 5, home: 05a, match: [onions are soft] }
+  - { id: bakery-cafe-open, unit: 5, home: 05a, match: [nor the café] }
+  - { id: bus-bell,        unit: 5, home: 05a, match: [rings the bell] }
+  - { id: bo-amara-chidi-but, unit: 5, home: 05a, match: [but Chidi is a Candid] }
+  - { id: ferry-horn,      unit: 5, home: 05a, match: [horn sounds twice, horn didn't sound] }
+  - { id: goats-cabbages,  unit: 5, home: 05a, match: [cabbages] }
+  - { id: bakery-oven-bun, unit: 5, home: 05a, match: [oven isn't broken] }
+  - { id: kite-contest,    unit: 5, home: 05a, match: [kite contest] }
+  # lecture 5B: bigger trees, dilemmas and the Euthyphro (Holmes, Socrates, Lisbon, Job, Augustine and Julian are callbacks,
+  # listed above with also: ['05b']). Kept from the first 5B for reuse; the rest of the first version's entries were removed.
   - { id: euthyphro,       unit: 5, home: 05b, also: [u05], match: [Euthyphro, holy because] }
   - { id: cahn-divine-command, unit: 5, home: 05b, match: ["because of God's command"] }
   - { id: bush-with-us,    unit: 5, home: 05b, match: [with the terrorists, 'with us or against us'] }
-  - { id: thatcher-tina,   unit: 5, home: 05b, match: [Thatcher, no alternative] }
-  - { id: machiavelli-loved-feared, unit: 5, home: 05b, match: [Machiavelli, loved or feared, feared or loved] }
-  - { id: office-michael-scott, unit: 5, home: 05b, match: [Michael Scott] }
   - { id: nothing-to-hide, unit: 5, home: 05b, match: [nothing to hide, Eric Schmidt, Snowden] }
   - { id: eisenhower-dominoes, unit: 5, home: 05b, match: [Eisenhower, domino] }
-  - { id: johnson-servant-lies, unit: 5, home: 05b, match: [Samuel Johnson, nice distinguishers] }
-  - { id: salmon-suitors,  unit: 5, home: 05b, match: [marry A, suitors?] }
-  - { id: marbury-v-madison, unit: 5, home: 05b, match: [Marbury, no middle ground] }
+  - { id: salmon-suitors,  unit: 5, home: 05b, match: [marry A, suitors?, Merrilee] }
   - { id: hume-three-questions, unit: 2, home: 02b, also: ['05b'], match: [whence then is evil, "Hume's three questions"] }
   - { id: kushner-finite-god, unit: 5, home: 05b, match: [Kushner, When Bad Things Happen] }
   - { id: al-ashari,       unit: 5, home: 05b, match: ["Ash'ari", Ockham] }
-  # everyday examples in 5B
-  - { id: car-battery-starter, unit: 5, home: 05b, match: [starter has failed] }
-  - { id: flu-or-strep,    unit: 5, home: 05b, match: [strep] }
-  - { id: delivery-riders-status, unit: 5, home: 05b, match: [delivery riders?, self-employed] }
-  - { id: wedding-flight,  unit: 5, home: 05b, match: [miss the wedding] }
-  - { id: bus-routes-fares, unit: 5, home: 05b, match: [bus routes] }
-  - { id: farmland-homes,  unit: 5, home: 05b, match: [farmland outside town, green belt] }
-  - { id: championship-season, unit: 5, home: 05b, match: [win the championship] }
   - { id: rents-school-chain, unit: 5, home: 05b, match: [if rents rise, the school loses students] }
-  - { id: ticket-demand-pricing, unit: 5, home: 05b, match: [rise with demand, demand pricing, dynamic pricing] }
   - { id: energy-drinks-ban, unit: 5, home: 05b, match: [energy drinks?] }
-  - { id: leisure-center-budget, unit: 5, home: 05b, match: [leisure center] }
-  - { id: package-mail-room, unit: 5, home: 05b, match: [mail room] }
-  - { id: pie-judges,      unit: 5, home: 05b, match: [best pie] }
-  # practice items in 5B, all set in the worlds-with-rules world
-  - { id: bruno-inside-casita, unit: 5, home: 05b, match: [hiding inside Casita, inside the walls] }
-  - { id: zeus-master-bolt, unit: 5, home: 05b, match: [master bolt] }
-  - { id: katara-healing,  unit: 5, home: 05b, match: [heal with water, heal wounds] }
-  - { id: anna-true-love,  unit: 5, home: 05b, match: [only by true love, only true love] }
-  - { id: casita-saved,    unit: 5, home: 05b, match: [save Casita] }
-  - { id: aang-ready-comet, unit: 5, home: 05b, match: [ready before the comet] }
-  - { id: oracle-prophecy, unit: 5, home: 05b, match: [Oracle] }
-  - { id: anna-mountain-slope, unit: 5, home: 05b, match: [goes up the mountain] }
-  - { id: comet-firebenders, unit: 5, home: 05b, match: [comet multiplies] }
-  - { id: camilo-shapes,   unit: 5, home: 05b, match: [Camilo] }
-  - { id: zuko-azula-choice, unit: 5, home: 05b, match: [Azula] }
-  - { id: medusa-statues,  unit: 5, home: 05b, match: [Aunty Em, Medusa] }
-  - { id: luisa-strength,  unit: 5, home: 05b, match: [Luisa] }
-  - { id: hans-throne,     unit: 5, home: 05b, match: [the throne, its throne] }
-  - { id: sokka-no-bending, unit: 5, home: 05b, match: [Sokka learns to bend, no use in the war] }
-  - { id: percy-expelled,  unit: 5, home: 05b, match: [expelled, expulsion] }
-  - { id: bruno-tells,     unit: 5, home: 05b, match: [Bruno tells] }
-  # activity 5 (u05): real either-ors, everyday examples, and practice items set in the worlds-with-rules world
+  # everyday examples and island items new in the second 5B (bigger trees)
+  - { id: keys-coat-car,   unit: 5, home: 05b, match: [keys are in my coat, in my coat or in the car] }
+  - { id: printer-paper-jam, unit: 5, home: 05b, match: [printer, out of paper] }
+  - { id: bakery-storerooms, unit: 5, home: 05b, match: [storerooms?, holds buns] }
+  - { id: lighthouse-keeper-asleep, unit: 5, home: 05b, match: [keeper falls asleep, fishing boats] }
+  - { id: cafe-coffee-square, unit: 5, home: 05b, match: [runs out of coffee, ran out of coffee] }
+  - { id: treasure-map-dock, unit: 5, home: 05b, match: [treasure map] }
+  - { id: ferry-dog-zoo,   unit: 5, home: 05b, match: [floating zoo, one dog aboard] }
+  - { id: goro-cliff-beach, unit: 5, home: 05b, match: [cliff path, beach path, wet feet] }
+  - { id: euthyphro-defender-guide, unit: 5, home: 05b, match: [perfect guide] }
+  - { id: kites-wind-ferry, unit: 5, home: 05b, match: [kites are flying] }
+  - { id: gym-get-fit,     unit: 5, home: 05b, match: [join a gym, get fit] }
+  - { id: pie-judges,      unit: 5, home: 05b, match: [best pie, pie contest] }
+  # activity 5 (u05): kept from the first activity for reuse
   - { id: obama-iran-deal,    unit: 5, home: u05, match: [American University, Iran deal, vestiges, nuclear infrastructure, diplomacy or] }
-  - { id: biden-afghanistan,  unit: 5, home: u05, also: ['04a'], match: [Afghanistan, Taliban, spring fighting season] }
-  - { id: dark-knight-boats,  unit: 5, home: u05, match: [Dark Knight, Joker] }
-  - { id: bus-full-skips-stop, unit: 5, home: u05, match: [skips the stop, bus is full] }
-  - { id: roller-coaster-wristband, unit: 5, home: u05, match: [roller coaster, wristband] }
-  - { id: climbing-team-safety, unit: 5, home: u05, match: [climbing team, safety course] }
-  - { id: bakery-sold-out-bread, unit: 5, home: u05, match: [sold out of bread, bakery is closed] }
-  - { id: parking-garage-shops, unit: 5, home: u05, match: [parking garage, free shuttle] }
-  - { id: tall-chess-players, unit: 5, home: u05, match: [good at chess, tall people] }
-  - { id: three-sided-triangle, unit: 5, home: u05, match: [exactly three sides, being a triangle] }
-  - { id: bessie-the-cow,     unit: 5, home: u05, also: ['04b', '05a'], match: [Bessie the cow] }
-  - { id: poseidon-camper-breathes, unit: 5, home: u05, also: ['05a'], match: [child of Poseidon, breathe underwater] }
-  - { id: kristoff-sled,      unit: 5, home: u05, match: [new sled, sled will get stuck, Sven] }
-  - { id: zuko-sunset-fire,   unit: 5, home: u05, match: [sun has set, Zuko's fire] }
-  - { id: zuko-capture-avatar-home, unit: 5, home: u05, match: [captures the Avatar] }
-  - { id: aang-all-four-elements, unit: 5, home: u05, match: [all four elements, daughter of Athena] }
-  - { id: casita-wall-cracks, unit: 5, home: u05, match: [free of cracks, Casita were healthy] }
-  - { id: isabela-flowers,    unit: 5, home: u05, match: [Isabela] }
-  - { id: madrigal-married-in, unit: 5, home: u05, match: [married into the Madrigal] }
-  - { id: monster-woods-lake, unit: 5, home: u05, match: [hiding in the woods, down by the lake] }
-  - { id: anna-kristoff-seek-elsa, unit: 5, home: u05, match: [looking for Elsa] }
-  - { id: elsa-hidden-or-leave, unit: 5, home: u05, match: [keeps her powers hidden] }
-  - { id: mirabel-gift-ceremony, unit: 5, home: u05, match: [Mirabel received a magic gift] }
-  - { id: camp-phones-chain,  unit: 5, home: u05, match: [carry phones, allowed to carry phones, gather at (its|the) border] }
-  - { id: merrilee-carl-right, unit: 5, home: u05, also: ['05a', '05b'], match: [Merrilee] }
   # --- fictional worlds for practice sets (see course/worlds.yaml); each is a family of works
   - { id: world-space-crews, unit: 3,  match: [Star Trek, Starfleet, Spock, Star Wars, Jedi, The Martian, Arrakis] }
   - { id: world-classic-fantasy, unit: 4, also: ['05a'], match: [Wonderland, Mad Hatter, Cheshire, Looking-Glass, Land of Oz, Emerald City, Neverland] }
-  - { id: world-rules,       unit: 5,  match: [airbender, firebender, waterbender, earthbender, Percy Jackson, Encanto, Arendelle] }
+  - { id: world-candor-island, unit: 5, match: [Candor Island, '\bFibbers?\b'] }
   - { id: world-games,       unit: 6,  match: ['Pok[eé]mon', Minecraft, Animal Crossing, Mario Kart] }
   - { id: world-marvel,      unit: 7,  match: [Spider-Man, Spider-Verse, Daily Bugle, Avengers, Ms\. Marvel, X-Men] }
   - { id: world-animal-fables, unit: 8, match: [Zootopia, Animal Farm, Aesop, Lion King] }

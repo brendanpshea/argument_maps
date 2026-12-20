@@ -367,7 +367,7 @@ Note: The column appears on click 1; the marked row is the one false row. The na
 
 <!-- outcome: 1 practice -->
 
-IMAGE: Four playing-card-sized cards lying on a wooden table, showing A, K, 4 and 7, flat cartoon style | generate (u05 picture sheet): four-cards.png
+IMAGE: Four blank cards lying in a row on a wooden table, a hand about to turn one over, flat cartoon style | generate (u05 picture sheet): four-cards.png
 
 Each card has a letter on one side and a number on the other. The rule:
 

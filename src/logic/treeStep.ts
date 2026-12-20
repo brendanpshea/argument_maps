@@ -1,4 +1,4 @@
-import { evaluate, formatFormula, isCompound, negate, parseFormula, type Formula } from './formula';
+import { evaluate, formatFormula, isCompound, negate, parseFormula, sameFormula, type Formula } from './formula';
 import { readLetterLine, splitQuoted, type LetterKey } from './html';
 import { apply, applicable, clashOn, counterexample, lineOf, nextLine, paths, ruleOf, startTree, verdict, whyNot, type Path, type RuleName, type Tree } from './tree';
 import { ESCAPE, treeWeights } from '../storage/score';
@@ -374,6 +374,31 @@ const onePiece = 'That keeps only one of the two pieces.';
 
 const hashOf = (s: string) => [...s].reduce((h, ch) => (Math.imul(h, 31) + ch.charCodeAt(0)) >>> 0, 7);
 
+/**
+ * What is wrong with a chosen option, said exactly: compared with the right result piece by piece. Parts may themselves hold NOTs, so
+ * "a NOT is missing" is said about a named piece, never about "both NOTs".
+ */
+export function diagnoseOption(f: Formula, right: ResultOption, shape: 'stack' | 'branch', lines: Formula[]): string {
+  // The pieces of the un-negated rule: NOT (A AND B) picked as if it were A AND B.
+  const inner = f.kind === 'not' && f.a.kind !== 'not' && f.a.kind !== 'letter' ? ruleOf(f.a) : null;
+  const core = f.kind === 'not' ? f.a : f;
+  if (inner && inner.shape === shape && inner.results.length === lines.length && inner.results.every((g, i) => sameFormula(g, lines[i]))) {
+    return `Those pieces, ${lines.map(fmt).join(' and ')}, belong to the rule for ${piece(core)} itself, not for NOT ${piece(core)}.`;
+  }
+  const notes: string[] = [];
+  if (shape !== right.shape) notes.push(shape === 'stack' ? stackLead : branchLead);
+  if (lines.length !== right.lines.length) notes.push(onePiece);
+  else
+    lines.forEach((c, i) => {
+      const r = right.lines[i];
+      if (sameFormula(c, r)) return;
+      if (r.kind === 'not' && sameFormula(r.a, c)) notes.push(`The piece ${fmt(c)} needs a NOT in front.`);
+      else if (c.kind === 'not' && sameFormula(c.a, r)) notes.push(`The piece ${fmt(c)} has an extra NOT.`);
+      else notes.push(`The piece ${fmt(c)} is not what the rule gives for that place.`);
+    });
+  return notes.join(' ') || 'That is not the result of this rule.';
+}
+
 /** The right result and its look-alikes for line n, in a fixed order that does not always put the right one first. */
 export function resultOptions(tree: Tree, n: number): { options: ResultOption[]; correct: number } {
   const f = lineOf(tree, n).formula;
@@ -385,7 +410,11 @@ export function resultOptions(tree: Tree, n: number): { options: ResultOption[];
   const right: ResultOption = { shape: rule.shape, lines: rule.results, why: '' };
   const L = fmt(f);
   const ask = `So what are the ways for ${L} to be true? Is there only one way (stack), or more than one (branch)?`;
-  const wrong = (shape: 'stack' | 'branch', lines: Formula[], lead: string): ResultOption => ({ shape, lines, why: `${lead} ${fact} ${ask}` });
+  const wrong = (shape: 'stack' | 'branch', lines: Formula[], lead: string): ResultOption => ({
+    shape,
+    lines,
+    why: `${rule.rule === 'NOT_NOT' ? lead : diagnoseOption(f, right, shape, lines)} ${fact} ${ask}`,
+  });
   let d: ResultOption[] = [];
   switch (rule.rule) {
     case 'NOT_NOT':

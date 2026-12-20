@@ -96,65 +96,24 @@ worlds:
       - 'Oz ch. 4-5: the Scarecrow, stuffed with straw, says the one thing he is afraid of is a lighted match; the Tin Woodman is a man made entirely of tin.'
       - 'Peter Pan ch. 14: Peter imitates the crocodile''s tick so the pirates think the crocodile is near.'
   - unit: 5
-    id: worlds-with-rules
+    id: candor-island
     status: in use
     quote: false
-    includes: ['Avatar: The Last Airbender', 'Percy Jackson', 'Encanto', 'Frozen']
-    why: 'If, only if, either-or: magic with clear rules (who can do what, and on what condition) gives clean necessary and sufficient conditions.'
-    # Facts the 5A passages rely on (lecture 5A: Try-its, mixed practice, Check yourself). All works are in copyright: described,
-    # never quoted, no characters drawn. Stated from general knowledge of the series, books and films, not checked against a
-    # source: check each before the deck is released. Items marked (unsure) are the ones most worth checking.
+    includes: ['Candor Island (written for the course)']
+    why: 'NOT, AND, OR, IF: truth-teller-and-liar puzzles, door signs and inscribed chests make the four operators matter, and solving one ("suppose she is a Candid…") is the move a truth tree writes down. The genre is old and was made famous by Raymond Smullyan; none of his puzzles or wording is used.'
+    # Written for the course, so there is nothing to quote and no copyright question; the islanders may be drawn (they are ours).
+    # The full puzzle bank, with every answer checked by trying all the cases, is course/outlines/u05-island.md. The names were approved
+    # as proposed in the outline. Set-up for students: every islander is a Candid,
+    # who says only true things, or a Fibber, who says only false things, and you cannot tell them apart by looking.
     established:
-      - 'Avatar: some people can bend (control) one of four elements: water, earth, fire, air. Only the Avatar can learn all four; Aang is the Avatar.'
-      - 'Avatar: Sokka, Katara''s brother and Aang''s friend, cannot bend; Katara is a waterbender.'
-      - 'Avatar: firebenders lose their bending while the sun is in eclipse (the "Day of Black Sun", season 3); Zuko is a firebender.'
-      - 'Avatar: waterbenders draw strength from the moon and are strongest at the full moon.'
-      - 'Avatar: Katara travels to the Northern Water Tribe (the North Pole) to find a waterbending master (Master Pakku, season 1).'
-      - 'Avatar: Zuko''s uncle Iroh teaches that making lightning needs a calm, untroubled mind (peace inside), and Zuko fails at it while troubled. (unsure: wording of the lesson)'
-      - 'Percy Jackson: a demigod is the child of a Greek god and a mortal; Annabeth is a daughter of Athena; Clarisse is a daughter of Ares.'
-      - 'Percy Jackson: the Mist hides monsters and magic from ordinary mortals, who see something ordinary instead.'
-      - 'Percy Jackson: satyrs are half man, half goat (goat legs); Grover is a satyr.'
-      - 'Percy Jackson: celestial bronze kills monsters, which crumble to dust (and it does not harm mortals); other things can kill monsters too.'
-      - 'Percy Jackson: at Camp Half-Blood each cabin houses the children of one god; Cabin Three is Poseidon''s.'
-      - 'Percy Jackson: children of Athena are known at camp as planners and strategists (a reputation, not a magic rule). (unsure: how strongly the books say it)'
-      - 'Encanto: Madrigal children receive a magic gift at a ceremony and a magic door with their picture; Mirabel received no gift and has no door; those who married into the family (Félix, Agustín) have no gifts.'
-      - 'Encanto: Pepa''s moods change the weather; when she is upset a rain cloud forms over her head.'
-      - 'Encanto: Dolores can hear everything, even a whisper far away; cracks appear in the magic house (Casita) and Mirabel investigates; Abuela is the grandmother.'
-      - 'Encanto: Bruno sees the future in visions, which often bring bad news.'
-      - 'Frozen: Elsa has ice powers that burst out when she is frightened; she wears gloves to keep them hidden; she also makes ice on purpose when calm and happy (her ice palace).'
-      - 'Frozen: Elsa''s powers trap Arendelle in winter in midsummer; she flees to the mountains alone rather than fight; the winter ends when she ends it.'
-      - 'Frozen: Anna is Elsa''s sister; Kristoff is an ice seller who helps Anna look for Elsa.'
-      - 'Frozen: Olaf is a living snowman; at the end Elsa gives him his own little snow cloud so he can enjoy summer without melting; earlier he nearly melts beside a fire. (unsure: the fireside scene)'
-      # Facts the 5B passages rely on (lecture 5B: Try-its, mixed practice, Check yourself). Same status: general knowledge, check before release.
-      - 'Encanto: Bruno vanished years ago and the family will not talk about him; in fact he never left, and has been living inside the walls of Casita, the magic (living) house.'
-      - 'Encanto: Mirabel, the one grandchild with no gift, brings the family back together when Casita cracks and falls, and helps rebuild it.'
-      - 'Encanto: Camilo, Mirabel''s cousin, can change his shape to look like anyone.'
-      - 'Encanto: Luisa has great strength and carries every heavy load she is given, afraid of what happens if she stops.'
-      - 'Encanto: the town blames Bruno for the trouble his visions foresee; at the end the family welcomes him back.'
-      - 'Percy Jackson: in the first book Zeus''s master bolt has been stolen (Percy is accused).'
-      - 'Percy Jackson: the Oracle gives prophecies in riddling lines, which come true in ways the heroes do not expect.'
-      - 'Percy Jackson: in the first book Percy and his friends stop at "Aunty Em''s" garden-statue shop; the lifelike statues are people turned to stone, and Aunty Em is Medusa.'
-      - 'Percy Jackson: Percy has been expelled from several schools before he learns why trouble follows him. (unsure: the number; the books say six in six years, from memory)'
-      - 'Avatar: at the North Pole Katara learns to heal wounds with water as well as to fight with it.'
-      - 'Avatar: Sozin''s Comet comes at the end of summer and makes firebenders, the Fire Lord included, far stronger while it passes; Aang must face the Fire Lord before it arrives.'
-      - 'Avatar: Zuko''s father is the Fire Lord, his uncle Iroh is his guide, his sister Azula serves their father; at Ba Sing Se (end of season 2) Zuko sides with Azula, betraying Iroh, and later joins Aang; for a time he wanders on his own.'
-      - 'Avatar: Sokka cannot bend but fights with a boomerang and later a sword, invents things, and plans the attack on the Fire Nation.'
-      - 'Frozen: Anna''s heart is frozen by Elsa''s magic; only true love can save her; she assumes a kiss (Hans or Kristoff), but she is saved by her own act of love, throwing herself between Elsa and Hans''s sword.'
-      - 'Frozen: when Elsa flees, Anna rides after her alone, leaving Hans in charge of the kingdom; Kristoff, the ice seller, helps her on the mountain.'
-      - 'Frozen: Hans seems to love Anna and care for Arendelle but turns out to be after the throne.'
-      # Facts activity 5 (lessons/u05-if-and-either-or.yaml) relies on. Same status: general knowledge, not checked against a source; check before release.
-      # Already listed above and reused: Avatar bending/Aang; Annabeth (Athena) and Clarisse (Ares); Madrigal in-laws have no gift; Mirabel's lack of a gift;
-      # cracks in Casita; Kristoff the ice seller helping Anna look for Elsa; Elsa's midsummer winter; firebenders and the sun.
-      - 'Percy Jackson: children of Poseidon can breathe underwater (and are at home in the sea); Poseidon is the sea god. (unsure: how the books word the breathing ability)'
-      - 'Percy Jackson: the children of the gods train at Camp Half-Blood; a magic border keeps monsters out; demigods avoid phones because the signal can draw monsters to them. (unsure: the border and the phone rule are well established, but "they gather at the border" is only the lesson''s own chain)'
-      - 'Percy Jackson: campers hunt monsters near camp (quests and capture-the-flag in the woods; there is a lake at camp). (unsure: the lake is the canoe lake; the monster hunt is invented for the item)'
-      - 'Avatar: Zuko is a prince of the Fire Nation, banished by his father; he can go home only by capturing the Avatar (his goal in season 1).'
-      - 'Avatar: firebenders are stronger by day, with the sun, and weaker after sunset. (unsure: the series says the sun is the source of firebending; "weaker at night" is the lesson''s use of it)'
-      - 'Encanto: Isabela''s gift is making flowers bloom; she is the sister who is expected to be perfect, and flowers bloom around her when she is happy. (unsure: the "when happy" link; the lesson states it as an if-premise, not a fact)'
-      - 'Encanto: Casita is the living magic house; its walls crack when the family''s magic is failing (cracks appear in the walls).'
-      - 'Frozen: Kristoff sells ice and drives a sled pulled by his reindeer Sven; he loses his sled early on and later gets a new one.'
-      - 'Frozen: Anna and Kristoff go up into the mountains to look for Elsa; Elsa has hidden her powers all her life, and runs away when they are revealed.'
-      # The Dark Knight (2008) is outside this unit''s world: a one-off described film example (the Joker''s two boats, pool u05-joker-ferries), described in our own words, never quoted, no scene drawn.
+      - 'The rule: every islander is a Candid (says only true things) or a Fibber (says only false things); you cannot tell them apart by looking. Visitors are neither and can say anything.'
+      - 'The cast, used evenly: Amara, Bo, Chidi, Dalia, Emeka, Farah, Goro, Hana (four women: Amara, Dalia, Farah, Hana; four men: Bo, Chidi, Emeka, Goro).'
+      - 'Fixtures: a ferry with a dock and a horn, a market (with a square and, on market days, goats about), a lighthouse with a keeper, a bakery famous for one bun, a café.'
+      - 'Kinds fixed by lecture 5A (keep later puzzles consistent with them where possible; bank puzzle 12 as written would make Dalia a Fibber, so change its names if used): Amara, Goro and Hana are Fibbers; Bo, Chidi, Dalia, Emeka and Farah are Candids.'
+      - '5A puzzles: a stranger says "I am a Fibber" (no islander can); Amara: "Bo and I are both Fibbers"; Chidi: "I am a Fibber OR Dalia is a Candid"; Farah: "Goro is a Fibber"; Hana: "I am a Fibber AND Goro is a Candid"; Emeka: "I am a Fibber OR Goro is a Fibber"; Emeka: "IF I am a Candid THEN Farah is a Candid"; Bo: "Amara is a Fibber, but Chidi is a Candid".'
+      - '5B (bigger trees): Dalia works at the bakery; behind it are two storerooms, room 1 empty and room 2 holding the buns (bank puzzle 14). Island arguments in 5B: the lighthouse keeper, the lamp and the fishing boats; the café, the coffee and the quiet harbor square; one dog on the ferry and the floating zoo; Goro, the cliff path (goats) and the beach path (wet feet); the kites, the wind and the late ferry; the treasure map, which is in neither the lighthouse nor the café (Goro hid it under the ferry dock). Emeka''s IF puzzle and Amara''s false AND are grown as trees.'
+      - 'Activity 5 (u05-not-and-or-if): the lighthouse keeper''s promise about a lost cat; four bakery boxes and the rule "IF a box holds the famous bun THEN it was packed today"; the red flag, the bakery line, the dark harbor and market day (guided trees); a bun taken from the bakery windowsill by a seagull or a goat; painting the boat; the tide, the causeway and the late mail; a goat in the café garden (slippery slope); two doors on the old pier, where Hana (Fibber) and Farah (Candid) painted the signs, the treasure is behind the left door and a goat behind the right; Chidi and the early or noon boat (dilemma).'
+      - '5A arguments set on the island: the ferry horn and leaving early (modus tollens); the goats and the cabbages (affirming the consequent); Farah, the kite contest and the party at the lighthouse (denying the antecedent); the bakery, the famous bun and the oven.'
 
   - { unit: 6,  id: game-worlds,    status: agreed, quote: false,
       includes: [Pokémon, Minecraft, Animal Crossing, Mario Kart],

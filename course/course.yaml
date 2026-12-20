@@ -64,7 +64,10 @@ units:
     summary: Four small words with exact meanings, truth tables that define them, and truth trees that test an argument.
     lectures:
       - title: "Four operators and a first tree"
+        deck: 05a-four-operators
       - title: "Bigger trees, dilemmas and the Euthyphro"
+        deck: 05b-bigger-trees
+    activity: u05-not-and-or-if
 
   - number: 6
     title: Generalizing
@@ -117,5 +120,5 @@ units:
 
 # Demonstrations of the mapping tool, not part of the course sequence.
 samples:
-  lessons: [sample-coached, butler, zoos, survey, drug-testing, social-media-ban, autumn-leaves, sample-venn, sample-counterexample, sample-cases]
+  lessons: [sample-coached, butler, zoos, survey, drug-testing, social-media-ban, autumn-leaves, sample-venn, sample-counterexample, sample-cases, sample-trees]
   decks: [arguments-and-explanations]

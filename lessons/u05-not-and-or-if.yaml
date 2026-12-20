@@ -1,0 +1,1279 @@
+id: u05-not-and-or-if
+title: "Activity 5: NOT, AND, OR, IF"
+description: >-
+  Solve puzzles on Candor Island by supposing; fill in the truth tables for
+  AND, OR and IF…THEN; test an IF rule with four boxes; put English into
+  operators; grow truth trees, first guided and then on your own, and name the
+  forms you find (modus ponens, modus tollens, affirming the consequent,
+  denying the antecedent, disjunctive syllogism, hypothetical syllogism, the
+  dilemma); answer slippery slopes and false dilemmas; and test the Euthyphro
+  argument. Goes with lectures 5A and 5B. About an hour and a half.
+
+# Practice is set on Candor Island (course/worlds.yaml, unit 5), written for the course. The island's
+# fixed kinds are kept: Amara, Goro and Hana are Fibbers; Bo, Chidi, Dalia, Emeka and Farah are
+# Candids. Every puzzle here was checked by trying all the cases (the report lists them); none is
+# taken from the lecture, and none from Smullyan.
+# The everyday island arguments for the guided trees, disjunctive syllogism, the chain and the
+# dilemma are the ones reserved for the activity at the end of course/outlines/u05-island.md.
+# Everyday arguments elsewhere (the forms quiz) have no speaker and are written for the course.
+# Real passage (course/pool/u05.yaml, checked: page), carried over from the first activity:
+#   Barack Obama, remarks at American University, August 5, 2015: pool u05-obama-iran-war. The
+#   transcript's "between agreement diplomacy or" is printed as "between … diplomacy or" (the pool
+#   notes the slip). The sanctions sentence is from the paragraph before, as the pool records.
+# The Euthyphro argument is the outline's (letters H, L, D, A); its premises and the three replies
+# are put in our own words, and nobody is quoted. No side is taken on the Iran deal.
+#
+# The activity stands on its own: every operator, rule, test and name is stated in the step that
+# first uses it. Every step says its takeaway once it is right ("What this shows: ...").
+
+parts:
+  # ------------------------------------------------------------------
+  # 1. Candor Island: NOT and AND, by supposing
+  # ------------------------------------------------------------------
+  - title: Candor Island
+    steps:
+      - task: quiz
+        title: "Suppose, follow, look for a contradiction"
+        instructions: >-
+          Welcome to Candor Island. Every islander is a Candid, who says only
+          true things, or a Fibber, who says only false things. You can't tell
+          them apart by looking.
+
+          To solve a puzzle here, suppose the speaker is a Candid and follow
+          what that forces. Then suppose a Fibber and do the same. A
+          supposition that leads to a contradiction (something and its
+          opposite, both at once) can't be right. If both suppositions survive,
+          the honest answer is "can't tell".
+
+          The first operator is NOT. NOT flips a statement: if "Amara is a
+          Candid" is true, then NOT (Amara is a Candid) is false, and the other
+          way round. On the island, NOT a Candid means a Fibber.
+        questions:
+          - prompt: 'Bo says: "I am a Candid." What can you tell about Bo?'
+            options:
+              - text: "Can't tell: either kind could say it."
+                correct: true
+              - text: Bo is a Candid.
+                why: >-
+                  Suppose Bo is a Fibber. Then his sentence is false, so he is
+                  not a Candid. Is that a contradiction, or does it fit?
+              - text: Bo is a Fibber.
+                why: >-
+                  Suppose Bo is a Candid. Then his sentence is true, and he is
+                  a Candid. Is anything contradicted?
+              - text: No islander could say this.
+                why: Try each supposition in turn. Does either one lead to a contradiction?
+            hint: Suppose each kind in turn, and look for a contradiction.
+            explain: >-
+              Suppose Bo is a Candid: his sentence is true, which fits. Suppose
+              he is a Fibber: his sentence is false, so he is not a Candid,
+              which also fits. Neither supposition breaks. What this shows: a
+              puzzle can leave something open, and "can't tell" is then the
+              right answer.
+
+          - prompt: 'Dalia says: "Amara is a Fibber." What can you tell?'
+            options:
+              - text: They are different kinds, but you can't tell which is which.
+                correct: true
+              - text: Dalia is a Candid and Amara is a Fibber.
+                why: >-
+                  That is one possibility. Now suppose Dalia is a Fibber: her
+                  sentence is false. What does that make Amara? Is there a
+                  contradiction?
+              - text: Both are Fibbers.
+                why: >-
+                  If Dalia is a Fibber, her sentence is false, so "Amara is a
+                  Fibber" is false. What is Amara, then?
+              - text: Both are Candids.
+                why: If Dalia is a Candid, her sentence is true. What is Amara, then?
+            hint: Suppose Dalia is a Candid, then suppose she is a Fibber. What is Amara each time?
+            explain: >-
+              Suppose Dalia is a Candid: her sentence is true, so Amara is a
+              Fibber. Suppose Dalia is a Fibber: her sentence is false, so
+              Amara is NOT a Fibber, which means a Candid. Both suppositions
+              work, and in each the two are different kinds. What this shows:
+              NOT flips the sentence, so a Fibber's "Amara is a Fibber" tells
+              you Amara is a Candid.
+
+          - classify:
+              prompt: Could an islander say this? (Remember that NOT a Candid means a Fibber.)
+              categories: ["Yes, an islander could say it", "No islander could say it"]
+              items:
+                - text: I am not a Candid.
+                  answer: "No islander could say it"
+                  hint: >-
+                    Suppose a Candid says it: would it be true? Suppose a Fibber
+                    says it: would it be false?
+                  explain: >-
+                    NOT a Candid is a Fibber. A Candid saying it would be saying
+                    something false, and a Fibber saying it would be saying
+                    something true. Neither can.
+                - text: I am not a Fibber.
+                  answer: "Yes, an islander could say it"
+                  hint: Try a Candid saying it (is it true?), then a Fibber (is it false?).
+                  explain: >-
+                    A Candid says it truly. A Fibber says it falsely, since he
+                    is a Fibber. Either kind could say it.
+                - text: Bo is not a Fibber.
+                  answer: "Yes, an islander could say it"
+                  hint: This sentence is about Bo, not the speaker. Could a Candid say it? Could a Fibber?
+                  explain: >-
+                    A Candid could say it if Bo is a Candid, and a Fibber could
+                    say it if Bo is a Fibber. Nothing stops anyone.
+
+      - task: quiz
+        title: AND, by supposing
+        instructions: >-
+          The second operator is AND. "P AND Q" makes two claims at once, so it
+          is true only when both parts are true. If even one part is false, the
+          whole AND is false. In English, "and", "both" and "but" usually do
+          the work of AND.
+
+          This puzzle has two speakers. Use the same move: suppose, follow,
+          look for a contradiction.
+        questions:
+          - prompt: >-
+              Emeka says: "Goro is a Fibber." Goro says: "Emeka and I are both
+              Candids." What kinds are they?
+            options:
+              - text: Emeka is a Candid and Goro is a Fibber.
+                correct: true
+              - text: Both are Candids.
+                why: If both are Candids, Emeka's sentence is true. What does it say about Goro?
+              - text: Emeka is a Fibber and Goro is a Candid.
+                why: >-
+                  Then Goro's sentence is true, so both parts of his AND are
+                  true. What does the first part say about Emeka?
+              - text: Both are Fibbers.
+                why: >-
+                  Then Emeka's sentence is false, so "Goro is a Fibber" is
+                  false. Does that fit with Goro being a Fibber?
+            hint: Start with Goro. Suppose he is a Candid, and follow what his AND forces.
+            explain: >-
+              Suppose Goro is a Candid. Then his AND is true, so Emeka is a
+              Candid too, and Emeka's "Goro is a Fibber" is true: a
+              contradiction. So Goro is a Fibber, which makes Emeka's sentence
+              true, so Emeka is a Candid. Goro's AND is false, as a Fibber's
+              must be, because one part of it ("I am a Candid") is false. What
+              this shows: one false part is enough to make an AND false.
+
+          - prompt: Which of these are true about AND?
+            select: all
+            options:
+              - text: P AND Q is true only when P and Q are both true.
+                correct: true
+              - text: One false part is enough to make an AND false.
+                correct: true
+              - text: '"Bo is a Candid, but Amara is a Fibber" is an AND.'
+                correct: true
+              - text: An AND is true if at least one of its parts is true.
+                why: >-
+                  Take "Bo is a Candid AND Amara is a Fibber". Suppose Bo is a
+                  Candid and Amara is a Candid. One part is true. Has the AND
+                  claimed both things correctly?
+            hint: An AND makes two claims. When is the pair of claims true?
+            explain: >-
+              AND needs both parts. "But" adds a note of contrast, and it still
+              claims both parts. What this shows: AND is true in only one case,
+              when both parts are true.
+
+  # ------------------------------------------------------------------
+  # 2. Truth tables: AND, OR, IF...THEN
+  # ------------------------------------------------------------------
+  - title: Truth tables
+    steps:
+      - task: table
+        title: The tables for AND and OR
+        instructions: >-
+          A truth table gives an operator's exact meaning. Each row is one way
+          things could be. With two statements there are four rows, always in
+          this order: both true; P true and Q false; P false and Q true; both
+          false. T means true and F means false.
+
+          AND is true only when both parts are true. OR is true when at least
+          one part is true, and that includes both: in this course OR allows
+          both. So an OR is false only when both parts are false.
+
+          Two islanders were each asked to bring buns to the beach picnic. Fill
+          in the AND column, then the OR column. Tap a cell once for T, again
+          for F.
+        terms:
+          P: Chidi brings buns | Chidi does not bring buns
+          Q: Farah brings buns | Farah does not bring buns
+        columns: [P AND Q, P OR Q]
+        explain: >-
+          P AND Q is T in one row only, row 1. P OR Q is F in one row only, row
+          4, when nobody brings buns. In row 1 both bring buns, and the OR is
+          still true. What this shows: AND is true in exactly one row; OR is
+          false in exactly one row.
+
+      - task: quiz
+        title: Puzzles with the tables
+        instructions: >-
+          Three islanders speak, one after another. Start from one fact: Emeka
+          is a Candid. Use what you know about the tables: AND is true in one
+          row only (both parts true), and OR is false in one row only (both
+          parts false).
+        questions:
+          - prompt: 'Emeka says: "Hana is a Fibber." What is Hana?'
+            options:
+              - text: A Fibber.
+                correct: true
+              - text: A Candid.
+                why: Emeka is a Candid, so what he says is true. What did he say?
+              - text: Can't tell.
+                why: You know what kind Emeka is. Does that settle whether his sentence is true?
+            explain: Emeka is a Candid, so his sentence is true. Hana is a Fibber.
+
+          - prompt: >-
+              Hana says: "Bo is a Fibber OR Dalia is a Fibber." Hana is a
+              Fibber, so her sentence is false. What follows?
+            options:
+              - text: Bo and Dalia are both Candids.
+                correct: true
+              - text: At least one of them is a Candid.
+                why: >-
+                  True, but you can say more. An OR is false in only one row.
+                  What does that row say about both parts?
+              - text: Bo and Dalia are both Fibbers.
+                why: Then her sentence would be true. Can a Fibber say something true?
+              - text: Can't tell.
+                why: Her OR is false, and an OR is false in exactly one row. Which row?
+            hint: In which row of the table is an OR false?
+            explain: >-
+              Her OR is false, and an OR is false in only one row: both parts
+              false. So "Bo is a Fibber" is false and "Dalia is a Fibber" is
+              false. Both are Candids.
+
+          - prompt: 'Dalia says: "Goro is a Fibber AND Amara is a Fibber." What follows?'
+            options:
+              - text: Goro and Amara are both Fibbers.
+                correct: true
+              - text: At least one of them is a Fibber, but you can't tell which.
+                why: >-
+                  Dalia is a Candid (from the last question), so her AND is
+                  true. In how many rows is an AND true, and what does that row
+                  say?
+              - text: Can't tell.
+                why: What kind is Dalia? Then is her AND true or false?
+            hint: You found Dalia's kind in the last question. Is her AND true or false?
+            explain: >-
+              Dalia is a Candid (we found that in the last question), so her
+              AND is true, and an AND is true in only
+              one row: both parts true. Goro and Amara are both Fibbers. What
+              this shows: a table is a tool for puzzles. A false OR and a true
+              AND each pin down both parts.
+
+      - task: table
+        title: IF…THEN, from a promise
+        instructions: >-
+          The fourth operator is IF…THEN, and a promise is the easiest way in.
+          The lighthouse keeper tells two children: "IF you find my lost cat by
+          Sunday, THEN I'll take you up to the top of the lighthouse."
+
+          Each row is one way things could turn out. Ask of each row: has the
+          keeper broken the promise? If not, the promise counts as true (T); if
+          it is broken, it is false (F). Only one kind of case breaks a
+          promise. (If the children don't find the cat, did the keeper promise
+          anything about that case?) Two names you will need: the part after
+          IF (here P) is the antecedent, and the part after THEN (here Q) is
+          the consequent.
+        terms:
+          P: the children find the cat by Sunday | the children do not find the cat by Sunday
+          Q: the keeper takes them up the lighthouse | the keeper does not take them up the lighthouse
+        columns: [IF P THEN Q]
+        explain: >-
+          The promise is broken only in row 2: the cat is found and there is no
+          trip up the lighthouse. In rows 3 and 4 the cat isn't found, so the
+          promise can't be broken; the keeper might take them up anyway, out of
+          kindness. What this shows:
+          IF P THEN Q is false in one row only, when the antecedent is true and
+          the consequent false.
+
+      - task: quiz
+        title: Four boxes at the bakery
+        instructions: >-
+          The IF table has one false row: antecedent true and consequent false.
+          That row is the only way to break an IF rule. This puzzle tests
+          whether you can use that.
+
+          The island bakery has a rule: "IF a box holds the famous bun, THEN
+          it was packed today." Every box has a label on its lid saying what is
+          inside, and the packing day stamped on its bottom. Four boxes sit on
+          the counter; you can see the top of two and the bottom of two.
+
+          Box 1: the lid says "famous bun". Box 2: the lid says "plain roll".
+          Box 3: the bottom says "packed today". Box 4: the bottom says "packed
+          yesterday".
+        questions:
+          - prompt: First, which kind of box would break the rule, if it turned up?
+            options:
+              - text: A famous bun packed yesterday.
+                correct: true
+              - text: A plain roll packed today.
+                why: The antecedent ("holds the famous bun") is false here. Can an IF be broken when its antecedent is false?
+              - text: A famous bun packed today.
+                why: This box obeys the rule, since the famous bun was packed today. Which box would break it?
+              - text: A plain roll packed yesterday.
+                why: The rule says nothing about plain rolls. Is its antecedent true here?
+            explain: >-
+              Only antecedent true and consequent false breaks an IF: a famous
+              bun that was not packed today.
+
+          - prompt: >-
+              Which boxes must you turn over to find out whether the rule has
+              been broken? Turn only the ones you need.
+            select: all
+            shuffle: false
+            options:
+              - text: Box 1 (famous bun)
+                correct: true
+              - text: Box 2 (plain roll)
+                why: >-
+                  The rule says nothing about plain rolls. If a plain roll was
+                  packed last week, is the rule broken?
+              - text: Box 3 (packed today)
+                why: >-
+                  Suppose box 3 holds a plain roll packed today. Does that break
+                  "IF famous bun THEN packed today"? The rule never said that
+                  only famous buns are packed today.
+              - text: Box 4 (packed yesterday)
+                correct: true
+            hint: Which boxes could turn out to be a famous bun that was NOT packed today?
+            explain: >-
+              Box 1 could have "yesterday" on its bottom, and box 4 could have
+              "famous bun" on its lid: either would be the one false row. Boxes
+              2 and 3 can't break the rule, whatever is on their other side.
+              A puzzle of this kind was made famous by the psychologist Peter
+              Wason in the 1960s, and in his version most people chose wrongly.
+              The usual slip here is box 3, which checks the rule backwards, as
+              if it said "IF packed today THEN famous bun". What this shows: to test an IF, look only for
+              its one false row.
+
+  # ------------------------------------------------------------------
+  # 3. English into operators
+  # ------------------------------------------------------------------
+  - title: English into operators
+    steps:
+      - task: quiz
+        title: Put it into operators
+        instructions: >-
+          To work with a sentence, give each plain statement a capital letter,
+          with a key that says what it stands for. Then write the sentence with
+          NOT, AND, OR, IF…THEN. Parentheses group: NOT (P AND Q) means "not
+          both", while in NOT P AND Q the NOT goes with P alone.
+
+          English often says IF without saying it plainly. "Q if P" is IF P
+          THEN Q: the part straight after "if" is the antecedent, wherever it
+          sits. "P only if Q" is IF P THEN Q: the part after "only if" is the
+          consequent, because the sentence says Q is required for P. "P unless
+          Q" is IF NOT Q THEN P: "unless" means "if not". And "neither P nor Q"
+          is NOT (P OR Q).
+        questions:
+          - prompt: "Key: D, Hana dances at the harvest party; F, the fiddler comes. Which is right?"
+            passage: |
+              Hana dances at the harvest party only if the fiddler comes.
+            options:
+              - text: IF D THEN F
+                correct: true
+              - text: IF F THEN D
+                why: The part after "only if" is the consequent. Which statement comes after "only if"?
+              - text: D AND F
+                why: Does the sentence say both are true right now, or that one requires the other?
+              - text: IF NOT F THEN D
+                why: Would Hana dance with no fiddler there? What does "only if" rule out?
+            hint: Ask what the sentence rules out. An IF rules out only antecedent true with consequent false.
+            explain: >-
+              IF D THEN F rules out one case: Hana dancing with no fiddler. It
+              doesn't say the fiddler always gets her dancing. The fiddler is
+              necessary (Hana can't dance without him), but not sufficient (his
+              coming does not by itself make her dance).
+
+          - prompt: "Key: G, the goats stay in their pen; O, the gate is open. Which is right?"
+            passage: |
+              The goats stay in their pen unless the gate is open.
+            options:
+              - text: IF NOT O THEN G
+                correct: true
+              - text: IF O THEN NOT G
+                why: >-
+                  Does the sentence say what happens when the gate IS open?
+                  "Unless" means "if not": put NOT on the part after "unless".
+              - text: IF G THEN NOT O
+                why: Which part goes with "unless"? Put NOT on it, and make that the antecedent.
+              - text: NOT O AND G
+                why: Does the sentence say the gate is closed right now, or what happens when it is?
+            hint: '"Unless" means "if not". The part after "unless", with NOT in front, is the antecedent.'
+            explain: >-
+              IF NOT O THEN G: if the gate is not open, the goats stay in. The
+              sentence says nothing about what the goats do when the gate is
+              open (they might stay put out of laziness).
+
+          - prompt: "Key: C, Chidi ate the last bun; H, Hana ate the last bun. Which is right?"
+            passage: |
+              Neither Chidi nor Hana ate the last bun.
+            options:
+              - text: NOT (C OR H)
+                correct: true
+              - text: NOT C OR H
+                why: Here the NOT covers only C. Does the sentence deny something about Hana too?
+              - text: NOT (C AND H)
+                why: >-
+                  That says "not both". Would it be true if Chidi ate the bun
+                  and Hana didn't? Would "neither" be?
+              - text: C OR H
+                why: Does the sentence say one of them ate it, or that neither did?
+            hint: '"Neither… nor" denies that at least one of them did it.'
+            explain: >-
+              NOT (C OR H): it is not the case that at least one of them ate
+              it. (NOT C AND NOT H would say the same thing.)
+
+          - prompt: "Key: E, Emeka won the sandcastle prize; F, Farah won the sandcastle prize. Which is right?"
+            passage: |
+              Emeka and Farah didn't both win the sandcastle prize.
+            options:
+              - text: NOT (E AND F)
+                correct: true
+              - text: NOT E AND NOT F
+                why: >-
+                  That says neither won. Would "didn't both win" be true if
+                  Emeka won and Farah didn't? Would "neither won"?
+              - text: NOT E AND F
+                why: Here the NOT covers only E. Does the sentence say Farah won?
+              - text: NOT (E OR F)
+                why: That is "neither won". Is that what "didn't both" says?
+            hint: '"Not both" puts NOT in front of the whole AND, in parentheses.'
+            explain: >-
+              NOT (E AND F) is false only when both won. "Not both" and
+              "neither" are different: if just one of them won, "not both" is
+              true and "neither" is false.
+
+          - prompt: "Key: K, the café is open; B, the bakery is open. Which is right?"
+            passage: |
+              The café is open, but the bakery is closed.
+            options:
+              - text: K AND NOT B
+                correct: true
+              - text: IF K THEN NOT B
+                why: Does "but" say that one thing depends on the other, or that both are so?
+              - text: NOT (K AND B)
+                why: That says only "not both are open". Does the sentence say more than that?
+              - text: K OR NOT B
+                why: Does the sentence claim only one of the two, or both?
+            hint: '"But" works like AND: it claims both parts.'
+            explain: >-
+              "But" adds contrast and claims both parts: the café is open, AND
+              the bakery is not. What this shows: find the plain statements,
+              give each a letter, then let the English tell you which operator
+              goes where, with parentheses around anything a NOT covers as a
+              whole.
+
+  # ------------------------------------------------------------------
+  # 4. Truth trees: the four basic rules and the four forms with IF
+  # ------------------------------------------------------------------
+  - title: Growing trees
+    steps:
+      - task: quiz
+        title: Stack or branch?
+        instructions: >-
+          A truth tree breaks statements into smaller pieces. Each rule comes
+          from a table, by one question: in how many rows is the statement
+          true? One row: there is only one way for it to be true, so write the
+          pieces one under the other. That is a stack. More than one row: the
+          path splits, one way on each side. That is a branch.
+
+          AND is true in one row (both parts T), so P AND Q stacks: P, then Q.
+          OR is true in three rows, so P OR Q branches: P on one side, Q on the
+          other. IF…THEN is false in one row only (P T, Q F), so it is true
+          whenever P is false or Q is true: IF P THEN Q branches, NOT P on one
+          side, Q on the other. And NOT NOT P becomes P: two flips cancel.
+
+          A line is broken down by its main operator, the one outside every
+          parenthesis. A path is CLOSED when it holds a statement and the same
+          statement with NOT in front: that combination is impossible.
+        questions:
+          - classify:
+              prompt: What does each line do?
+              categories: ["Stack", "Branch", "Two NOTs cancel"]
+              items:
+                - text: M AND NOT K
+                  answer: "Stack"
+                  hint: The main operator is AND. In how many rows is an AND true?
+                  explain: "AND is true in one row: stack M, then NOT K."
+                - text: NOT W OR J
+                  answer: "Branch"
+                  hint: The main operator is OR. In how many rows is an OR true?
+                  explain: "OR is true in three rows: branch, NOT W on one side and J on the other."
+                - text: IF G THEN H
+                  answer: "Branch"
+                  hint: An IF is false in one row. So in how many rows is it true?
+                  explain: "IF…THEN is true in three rows: branch, NOT G on one side and H on the other."
+                - text: NOT NOT D
+                  answer: "Two NOTs cancel"
+                  hint: How many NOTs are in front of D, and what do two flips do?
+                  explain: Two flips put D back where it started. Write D underneath.
+                - text: IF A THEN (B AND C)
+                  answer: "Branch"
+                  hint: Which operator is outside the parentheses?
+                  explain: >-
+                    The main operator is IF…THEN, outside the parentheses, so
+                    the line branches first: NOT A on one side, B AND C on the
+                    other. The AND gets its own turn later.
+
+          - prompt: What does IF A THEN NOT C become?
+            options:
+              - text: "Branch: NOT A on one side, NOT C on the other"
+                correct: true
+              - text: "Branch: A on one side, NOT C on the other"
+                why: An IF is true when its antecedent is false or its consequent is true. Is "A" the antecedent being false?
+              - text: "Stack: NOT A, then NOT C"
+                why: Is an IF true in only one row? One row stacks; more than one branches.
+              - text: "Branch: NOT A on one side, C on the other"
+                why: The consequent here is NOT C. The rule copies the consequent just as it is, NOT and all.
+            hint: NOT in front of the antecedent on one side; the consequent, just as it is, on the other.
+            explain: >-
+              NOT A on one side, and the consequent, NOT C, on the other. The
+              rule adds a NOT to the antecedent only.
+
+          - classify:
+              prompt: Is the path closed?
+              categories: ["Closed", "Not closed"]
+              items:
+                - text: "A path holds: P, NOT Q, Q"
+                  answer: "Closed"
+                  hint: Is there a statement and the same statement with NOT in front?
+                  explain: Q and NOT Q can't both be true. One clash is enough.
+                - text: "A path holds: NOT P, Q, NOT R"
+                  answer: "Not closed"
+                  hint: Look for a letter that appears both with and without NOT.
+                  explain: Each letter appears once, so nothing clashes.
+                - text: "A path holds: S, NOT K, NOT S"
+                  answer: "Closed"
+                  hint: Is there a statement and the same statement with NOT in front?
+                  explain: S and NOT S clash.
+
+      - task: tree
+        title: "A first tree, guided: the red flag"
+        mode: guided
+        rules: basic
+        instructions: >-
+          Now the method. A tree tests an argument by looking for a
+          counterexample: a case where every premise is true and the
+          conclusion false. Three steps. (1) Write the premises. (2) Write NOT
+          in front of the conclusion; together, these lines say "premises
+          true, conclusion false". (3) Break lines down until every path is
+          CLOSED or nothing is left. If every path closes, no counterexample is
+          possible, so the argument is valid. If a path stays OPEN, it is
+          invalid.
+
+          Here the app picks the line; you choose what it becomes, then close
+          the paths. The argument: "If the red flag is up, the ferry stays in
+          port. The red flag is up. So the ferry stays in port."
+        terms:
+          R: the red flag is up | the red flag is not up
+          S: the ferry stays in port | the ferry does not stay in port
+        premises:
+          - 'IF R THEN S "If the red flag is up, the ferry stays in port"'
+          - 'R "The red flag is up"'
+        conclusion: 'S "So the ferry stays in port"'
+        explain: >-
+          Both paths closed: NOT R clashes with R, and S clashes with NOT S. So
+          there is no way for both premises to be true and the conclusion
+          false: the argument is valid. This form, IF P THEN Q; P; so Q, is
+          called modus ponens (Latin, roughly "the way of putting forward"):
+          put forward the antecedent, and the consequent follows.
+
+      - task: tree
+        title: "Guided: the bakery line"
+        mode: guided
+        rules: basic
+        instructions: >-
+          Same three steps. New: the conclusion already has a NOT, so step 2
+          gives NOT NOT B. Two NOTs cancel, so NOT NOT B becomes B. The app
+          does that line first: stack before you branch, because stacking
+          adds lines without splitting the path.
+
+          The argument: "If the bakery has buns left, there's a line outside.
+          There's no line outside. So the bakery has no buns left."
+        terms:
+          B: the bakery has buns left | the bakery has no buns left
+          L: there is a line outside | there is no line outside
+        premises:
+          - 'IF B THEN L "If the bakery has buns left, there''s a line outside"'
+          - 'NOT L "There''s no line outside"'
+        conclusion: 'NOT B "So the bakery has no buns left"'
+        explain: >-
+          Every path closed, so the argument is valid. This form, IF P THEN Q;
+          NOT Q; so NOT P, is called modus tollens ("the way of taking away"):
+          take away the consequent, and the antecedent goes with it.
+
+      - task: tree
+        title: "Guided: the dark harbor"
+        mode: guided
+        rules: basic
+        instructions: >-
+          Same three steps. This time watch for a path with no contradiction.
+          When nothing is left to break down and a path holds no statement
+          together with its NOT, it stays OPEN, and the argument is invalid.
+          An open path is a counterexample: read the single letters on it and
+          give T or F for each.
+
+          The argument: "If the lighthouse lamp is broken, the harbor is dark.
+          The harbor is dark. So the lamp is broken."
+        terms:
+          B: the lighthouse lamp is broken | the lighthouse lamp is not broken
+          D: the harbor is dark | the harbor is not dark
+        premises:
+          - 'IF B THEN D "If the lighthouse lamp is broken, the harbor is dark"'
+          - 'D "The harbor is dark"'
+        conclusion: 'B "So the lamp is broken"'
+        explain: >-
+          A path stayed open with NOT B and D: the lamp is not broken, and the
+          harbor is dark anyway (a power cut across the island, say). Premises
+          true, conclusion false: a counterexample, so the argument is invalid.
+          This form, IF P THEN Q; Q; so P, is called affirming the consequent.
+          It runs the IF backwards. It does not show that the lamp is fine,
+          only that a dark harbor cannot prove it broken.
+
+      - task: tree
+        title: "Guided: market day"
+        mode: guided
+        rules: basic
+        instructions: >-
+          One more guided tree. Remember that a letter on its own on an open path means T, and a
+          letter with NOT means F.
+
+          The argument: "If it is market day, the square is crowded. It is not
+          market day. So the square is not crowded."
+        terms:
+          M: it is market day | it is not market day
+          C: the square is crowded | the square is not crowded
+        premises:
+          - 'IF M THEN C "If it is market day, the square is crowded"'
+          - 'NOT M "It is not market day"'
+        conclusion: 'NOT C "So the square is not crowded"'
+        explain: >-
+          A path stayed open: it is not market day, and the square is crowded
+          anyway (a wedding, say). So the argument is invalid. This form, IF P
+          THEN Q; NOT P; so NOT Q, is called denying the antecedent. Like
+          affirming the consequent, it runs the IF backwards, as if market day
+          were the only thing that could fill the square.
+
+      - task: quiz
+        title: Four forms, four names
+        instructions: >-
+          You have grown a tree for each of the four common forms with IF. Each
+          starts from IF P THEN Q; what differs is the second premise.
+
+          Modus ponens: P, so Q (valid). Modus tollens: NOT Q, so NOT P
+          (valid). Affirming the consequent: Q, so P (invalid). Denying the
+          antecedent: NOT P, so NOT Q (invalid).
+
+          To name one, find the IF premise and its antecedent (the part after
+          "if", wherever it sits), then ask what the other premise does: says
+          the antecedent is true, says the consequent is false, says the
+          consequent is true, or says the antecedent is false.
+        questions:
+          - classify:
+              prompt: Name the form.
+              categories: ["Modus ponens", "Modus tollens", "Affirming the consequent", "Denying the antecedent"]
+              items:
+                - text: >-
+                    If the dough has risen, the bread will be fluffy. The dough
+                    has risen. So the bread will be fluffy.
+                  answer: "Modus ponens"
+                  hint: The second premise repeats one part of the IF. Which part?
+                  explain: The second premise says the antecedent is true, and the conclusion is the consequent.
+                - text: >-
+                    If the pond froze last night, the ducks are standing on the
+                    bank. The ducks aren't on the bank. So the pond didn't
+                    freeze.
+                  answer: "Modus tollens"
+                  hint: The second premise denies one part of the IF. Which part?
+                  explain: The second premise denies the consequent, and the conclusion denies the antecedent.
+                - text: >-
+                    If the cat knocked over the plant, there's soil on the rug.
+                    There's soil on the rug. So the cat knocked over the plant.
+                  answer: "Affirming the consequent"
+                  hint: Is "there's soil on the rug" the antecedent or the consequent?
+                  explain: >-
+                    It affirms the consequent and concludes the antecedent:
+                    backwards. Something else might have spilled the soil.
+                - text: >-
+                    If a film wins the top prize, it sells out. This film didn't
+                    win the top prize. So it won't sell out.
+                  answer: "Denying the antecedent"
+                  hint: Is "wins the top prize" the antecedent or the consequent?
+                  explain: >-
+                    It denies the antecedent and concludes the consequent is
+                    false: backwards. A film can sell out without a prize.
+                - text: >-
+                    The concert will be called off if the singer has a cold.
+                    The concert wasn't called off. So the singer doesn't have a
+                    cold.
+                  answer: "Modus tollens"
+                  hint: Find the part straight after "if". That is the antecedent, even in the middle of the sentence.
+                  explain: >-
+                    As IF…THEN: IF the singer has a cold THEN the concert is
+                    called off. The second premise denies the consequent, so
+                    this is modus tollens.
+
+          - prompt: Which of these are true?
+            select: all
+            options:
+              - text: Modus ponens and modus tollens are valid.
+                correct: true
+              - text: The two invalid forms treat IF P THEN Q as if it also said IF Q THEN P.
+                correct: true
+              - text: An argument in an invalid form must have a false conclusion.
+                why: >-
+                  The cat might really have knocked over the plant. Invalid means the
+                  premises don't guarantee the conclusion, not that it is false.
+              - text: An argument whose second premise denies something is invalid.
+                why: Modus tollens denies the consequent. Did its tree close?
+            hint: Valid and invalid are about whether the premises guarantee the conclusion.
+            explain: >-
+              What this shows: you cannot tell valid from invalid by whether
+              the second premise affirms or denies. Modus ponens affirms and
+              modus tollens denies, and both are valid; the two invalid forms
+              run the IF backwards. When in doubt, grow the tree.
+
+  # ------------------------------------------------------------------
+  # 5. Three more rules; OR arguments and chains
+  # ------------------------------------------------------------------
+  - title: More rules, more forms
+    steps:
+      - task: quiz
+        title: NOT in front of a compound
+        instructions: >-
+          So far every conclusion was a letter or NOT a letter. When a
+          conclusion is bigger, step 2 puts NOT in front of the whole thing, in
+          parentheses, and you need three more rules. They come from the same
+          tables, by the same question: in how many rows is the line true?
+
+          NOT (P AND Q) is true when P AND Q is false: three rows. More than
+          one way, so it branches: NOT P on one side, NOT Q on the other. ("Not
+          both" means at least one is false.)
+
+          NOT (P OR Q) is true when P OR Q is false: one row, both F. So it
+          stacks: NOT P, then NOT Q. ("Neither… nor".)
+
+          NOT (IF P THEN Q) is true when IF P THEN Q is false: one row, P T and
+          Q F. So it stacks: P, then NOT Q.
+        questions:
+          - prompt: What does NOT (K OR M) become?
+            options:
+              - text: "Stack: NOT K, then NOT M"
+                correct: true
+              - text: "Branch: NOT K on one side, NOT M on the other"
+                why: In how many rows is K OR M false? One row means one way, and one way stacks.
+              - text: "Stack: K, then M"
+                why: The line says the OR is false. When is an OR false?
+              - text: "Branch: K on one side, M on the other"
+                why: That is the rule for a true OR. This line says the OR is false.
+            explain: An OR is false in one row only, both parts F, so NOT (K OR M) stacks NOT K and NOT M.
+
+          - prompt: What does NOT (G AND H) become?
+            options:
+              - text: "Branch: NOT G on one side, NOT H on the other"
+                correct: true
+              - text: "Stack: NOT G, then NOT H"
+                why: >-
+                  That says both are false. But "not both" is also true when
+                  only G is false. In how many rows is G AND H false?
+              - text: "Branch: G on one side, H on the other"
+                why: The line says the AND is false. What makes an AND false?
+            explain: An AND is false in three rows, whenever at least one part is false, so NOT (G AND H) branches.
+
+          - prompt: What does NOT (IF R THEN W) become?
+            options:
+              - text: "Stack: R, then NOT W"
+                correct: true
+              - text: "Stack: NOT R, then NOT W"
+                why: An IF is false in one row only. Is the antecedent T or F in that row?
+              - text: "Branch: R on one side, NOT W on the other"
+                why: An IF is false in one row only. One row means one way. Stack or branch?
+              - text: "Branch: NOT R on one side, W on the other"
+                why: That is the rule for a true IF. This line says the IF is false.
+            explain: An IF is false only when the antecedent is T and the consequent F, so NOT (IF R THEN W) stacks R and NOT W.
+
+          - classify:
+              prompt: All seven rules. Stack or branch?
+              categories: ["Stack", "Branch"]
+              items:
+                - text: P AND Q
+                  answer: "Stack"
+                  hint: An AND needs both parts true. How many rows is that?
+                  explain: P AND Q is true in one row only, both parts T, so it stacks P, then Q.
+                - text: P OR Q
+                  answer: "Branch"
+                  hint: An OR is false only when both parts are F. So in how many of the four rows is it true?
+                  explain: P OR Q is true in three rows, so it branches, P on one side and Q on the other.
+                - text: IF P THEN Q
+                  answer: "Branch"
+                  hint: An IF is false in one row. True in how many?
+                  explain: IF P THEN Q is true in three rows, so it branches, NOT P on one side and Q on the other.
+                - text: NOT (P AND Q)
+                  answer: "Branch"
+                  hint: An AND is false in how many rows? That is where this line is true.
+                  explain: P AND Q is false in three rows, so NOT (P AND Q) is true in three, and it branches, NOT P on one side and NOT Q on the other.
+                - text: NOT (P OR Q)
+                  answer: "Stack"
+                  hint: An OR is false in how many rows? That is where this line is true.
+                  explain: P OR Q is false in one row only, both parts F, so NOT (P OR Q) stacks NOT P, then NOT Q.
+                - text: NOT (IF P THEN Q)
+                  answer: "Stack"
+                  hint: An IF is false in how many rows?
+                  explain: >-
+                    The whole pattern: AND, NOT OR and NOT IF stack (each is
+                    true in one row); OR, IF and NOT AND branch (each is true in
+                    three rows). Plus NOT NOT P, which becomes P.
+
+      - task: tree
+        title: "Your own tree: the bun thief"
+        mode: own
+        rules: basic
+        instructions: >-
+          From here you choose the line to break down yourself. Tap a line with
+          an operator in it; a single letter, or NOT and a letter, has nothing
+          to break down. Any order works, and stacking first keeps the tree
+          small. The rule card is one tap away.
+
+          Someone has taken a famous bun from the bakery windowsill. The
+          argument: "The bun was taken by a seagull or by a goat. It wasn't a
+          seagull. So it was a goat."
+        terms:
+          S: a seagull took the bun | a seagull did not take the bun
+          G: a goat took the bun | a goat did not take the bun
+        premises:
+          - 'S OR G "The bun was taken by a seagull or by a goat"'
+          - 'NOT S "It wasn''t a seagull"'
+        conclusion: 'G "So it was a goat"'
+        explain: >-
+          Both paths closed: valid. This form, P OR Q; NOT P; so Q, is called
+          disjunctive syllogism (a disjunction is an OR statement; a syllogism
+          is an old name for a two-premise argument). Rule out one option, and
+          the other is left.
+
+      - task: tree
+        title: "Your own tree: painting the boat"
+        mode: own
+        rules: basic
+        instructions: >-
+          This one looks like the last, but the second premise says one option
+          IS true, and the conclusion rules out the other. Remember that OR
+          allows both. If a path stays open, give the counterexample.
+
+          The argument: "Emeka will paint the boat or Dalia will. Emeka is
+          painting it. So Dalia isn't."
+        terms:
+          E: Emeka paints the boat | Emeka does not paint the boat
+          D: Dalia paints the boat | Dalia does not paint the boat
+        premises:
+          - 'E OR D "Emeka will paint the boat or Dalia will"'
+          - 'E "Emeka is painting it"'
+        conclusion: 'NOT D "So Dalia isn''t"'
+        explain: >-
+          The paths stay open: Emeka and Dalia both paint the boat. Both
+          premises are true and the conclusion is false, so the argument is
+          invalid. The form "P OR Q; P; so NOT Q" is invalid because OR allows
+          both parts to be true, and the open path is exactly that case, with
+          both true. The argument would work only if OR meant "one or the other
+          but not both", and that is not what OR means. This look-alike of
+          disjunctive syllogism has no standard name. If someone does mean
+          "not both", it has to be said as a premise: NOT (E AND D).
+
+      - task: tree
+        title: "Your own tree: the tide and the mail"
+        mode: own
+        instructions: >-
+          The conclusion here is itself an IF, so step 2 gives NOT (IF H THEN
+          M). Use the new rule: an IF is false in one row only, antecedent T
+          and consequent F, so NOT (IF H THEN M) stacks H, then NOT M. Stack
+          before you branch: break down that line first, then the two IF
+          premises. This tree is longer than the guided ones, so take it one
+          line at a time.
+
+          The argument: "If the tide is high, the causeway is under water. If
+          the causeway is under water, the mail is late. So if the tide is
+          high, the mail is late."
+        terms:
+          H: the tide is high | the tide is not high
+          C: the causeway is under water | the causeway is not under water
+          M: the mail is late | the mail is not late
+        premises:
+          - 'IF H THEN C "If the tide is high, the causeway is under water"'
+          - 'IF C THEN M "If the causeway is under water, the mail is late"'
+        conclusion: 'IF H THEN M "So if the tide is high, the mail is late"'
+        explain: >-
+          Every path closed: valid. This form, IF P THEN Q; IF Q THEN R; so IF
+          P THEN R, is called hypothetical syllogism ("hypothetical" is an old
+          word for an IF statement): a chain of IFs. A valid chain is still
+          only as strong as its weakest link, as the next step shows.
+
+      - task: quiz
+        title: Valid, but is it sound?
+        instructions: >-
+          A closed tree shows that an argument is valid: IF the premises are
+          true, the conclusion must be. It does not show that the premises are
+          true. An argument that is valid and has all true premises is called
+          sound. So once a tree closes, the next question is: could a premise
+          be false?
+
+          A slippery slope argument is a chain of IFs that ends somewhere
+          terrible. Its form, hypothetical syllogism, is valid, so its weak
+          spot is always a link: an IF given with no reason to believe it.
+        questions:
+          - prompt: Which link is given with no reason at all?
+            passage: |
+              If the café lets one goat into its garden, soon the whole herd will want in. If the whole herd comes in, they'll eat the tablecloths, since goats chew anything made of cloth. If they eat the tablecloths, the café will have to close, since new tablecloths cost more than it earns in a month. So if the café lets one goat in, it will have to close.
+            options:
+              - text: If one goat gets in, the whole herd will want in.
+                correct: true
+              - text: If the herd comes in, they'll eat the tablecloths.
+                why: Look at the end of that sentence. Is a reason given for it?
+              - text: If they eat the tablecloths, the café will have to close.
+                why: Look at the end of that sentence. Is a reason given for it?
+            hint: Two of the links come with a "since…". Which one doesn't?
+            explain: >-
+              The link from one goat to the whole herd is just asserted: nothing is said about why one
+              goat would bring the herd. That is the usual weak spot of a
+              slippery slope. The chain is valid, but a chain with one unsupported
+              link gives no good reason for its conclusion.
+
+          - prompt: Is the goat argument valid?
+            options:
+              - text: >-
+                  Yes: it is a chain of IFs (hypothetical syllogism), so if
+                  every link were true, the conclusion would be true too.
+                correct: true
+              - text: No, because the first link is doubtful.
+                why: >-
+                  Valid is about whether the conclusion follows IF the premises
+                  are true. Does a doubtful premise change whether it follows?
+              - text: No, because goats don't really close cafés.
+                why: Valid is not about whether the conclusion is true. Suppose every link were true. Could the conclusion be false?
+            hint: Valid means the conclusion follows IF the premises are true, whether or not they are.
+            explain: Valid, and probably not sound. Its form is fine; the link from one goat to the whole herd is the problem.
+
+          - prompt: Which of these are true?
+            select: all
+            options:
+              - text: A closed tree shows that an argument is valid.
+                correct: true
+              - text: A valid argument can have a false premise.
+                correct: true
+              - text: A valid argument with all true premises is called sound.
+                correct: true
+              - text: A closed tree shows that the conclusion is true.
+                why: >-
+                  A tree supposes the premises true; it never checks whether
+                  they are. What does it show, then?
+            hint: Keep apart two questions. Does it follow? Are the premises true?
+            explain: >-
+              What this shows: a tree answers only the first question (does it
+              follow?). To reject the conclusion of a valid argument, you must
+              show that a premise is false.
+
+  # ------------------------------------------------------------------
+  # 6. A door puzzle, a dilemma, false dilemmas
+  # ------------------------------------------------------------------
+  - title: Puzzles and dilemmas
+    steps:
+      - task: tree
+        title: Two doors on the old pier
+        mode: own
+        instructions: >-
+          A puzzle, solved by a tree. Two doors stand at the end of the old
+          pier, each with a sign. Hana, a Fibber, painted the sign on the left
+          door: "The treasure is not behind this door, and there is a goat
+          behind the other door." Farah, a Candid, painted the sign on the right
+          door: "There is a goat behind this door."
+
+          Where is the treasure? Guess: behind the left door. Test the guess as
+          an argument. Hana's sign is false, so it goes in with NOT in front;
+          Farah's sign is true; the conclusion is the guess. If every path
+          closes, the answer is forced. One tip: NOT NOT L and NOT L clash
+          directly, because one is the NOT of the other, so you can close that
+          path without first rewriting NOT NOT L as L.
+        terms:
+          L: the treasure is behind the left door | the treasure is not behind the left door
+          G: there is a goat behind the right door | there is no goat behind the right door
+        premises:
+          - 'NOT (NOT L AND G) "Hana''s sign is false"'
+          - 'G "Farah''s sign is true: there is a goat behind the right door"'
+        conclusion: 'L "So the treasure is behind the left door"'
+        explain: >-
+          Every path closes, so the treasure must be behind the left door. In
+          words: Hana's sign is false, so its two parts are not both true.
+          Farah's sign is true, so the goat part IS true. So the other part,
+          "the treasure is not behind this door", must be false. The tree did
+          the "suppose" move for you, and checked every case.
+
+      - task: tree
+        title: "Chidi's dilemma"
+        mode: own
+        instructions: >-
+          A dilemma: two options, each leading somewhere. The argument: "Chidi
+          takes the early boat to the mainland or the noon boat. If he takes
+          the early boat, he misses breakfast. If he takes the noon boat, he
+          misses the concert. So he misses breakfast or he misses the
+          concert."
+
+          This is the longest tree yet. Step 2 gives NOT (B OR C): an OR is
+          false in one row only, both parts F, so it stacks NOT B, then NOT C.
+          Stack before you branch.
+        terms:
+          E: Chidi takes the early boat | Chidi does not take the early boat
+          N: Chidi takes the noon boat | Chidi does not take the noon boat
+          B: Chidi misses breakfast | Chidi does not miss breakfast
+          C: Chidi misses the concert | Chidi does not miss the concert
+        premises:
+          - 'E OR N "Chidi takes the early boat or the noon boat"'
+          - 'IF E THEN B "If he takes the early boat, he misses breakfast"'
+          - 'IF N THEN C "If he takes the noon boat, he misses the concert"'
+        conclusion: 'B OR C "So he misses breakfast or he misses the concert"'
+        explain: >-
+          Every path closed: valid. This form, P OR Q; IF P THEN R; IF Q THEN
+          S; so R OR S, is called a dilemma (in full, a constructive dilemma).
+          The two IFs are its "horns": whichever option Chidi takes, one horn
+          gets him, IF the premises are true.
+
+      - task: quiz
+        title: Valid, so which premise?
+        instructions: >-
+          A valid argument can still be answered, by showing that a premise is
+          false. A dilemma can be answered two ways. Going between the horns
+          denies the OR, by finding a third option. Taking it by a horn denies
+          one of the IFs.
+
+          An OR premise that leaves out a real option is a false dilemma. The
+          argument can be valid (P OR Q; NOT Q; so P is disjunctive syllogism),
+          and still fail, because its OR is false: the case where both parts
+          are F really can happen.
+        questions:
+          - prompt: Which reply to Chidi's dilemma goes between the horns?
+            options:
+              - text: Bo could sail him across in his fishing boat at nine.
+                correct: true
+              - text: The early boat has a snack bar that serves breakfast.
+                why: >-
+                  That denies one IF: "If he takes the early boat, he misses
+                  breakfast". Denying an IF is taking the dilemma by a horn.
+              - text: The concert has been moved to the evening.
+                why: Which premise does that deny, the OR or an IF?
+            hint: Going between the horns means a third option, so the OR premise is false.
+            explain: >-
+              A ride at nine is a third option, so "the early boat or the noon
+              boat" is false. The other two replies each deny one IF: they take
+              the dilemma by a horn.
+
+          - prompt: >-
+              Which premise does this reply deny? "The early boat has a snack
+              bar that serves breakfast."
+            options:
+              - text: If he takes the early boat, he misses breakfast.
+                correct: true
+              - text: Chidi takes the early boat or the noon boat.
+                why: Does the reply say there is a third option?
+              - text: If he takes the noon boat, he misses the concert.
+                why: Is the reply about the noon boat?
+            explain: It says he can take the early boat and still have breakfast. Antecedent true, consequent false, so that IF is false.
+
+          - prompt: What is the best reply to this argument?
+            passage: |
+              Either the market bans goats, or the market will be ruined. The market must not be ruined. So the market bans goats.
+            options:
+              - text: "There's a third option: a fence around the vegetable stalls, and the goats can stay."
+                correct: true
+              - text: The argument is invalid.
+                why: >-
+                  Its form is P OR Q; NOT Q; so P: disjunctive syllogism, which
+                  is valid. If it fails, where else can the problem be?
+              - text: The market should be ruined.
+                why: That denies the second premise, but is it a reasonable thing to believe? Is there a better target?
+            hint: The form is valid. Look at the OR premise. Is there an option it leaves out?
+            explain: >-
+              A fence is a third option, so the OR premise is false: a false
+              dilemma. The step from the premises is fine; the list of options
+              is not.
+
+          - prompt: >-
+              In 2015, President Barack Obama defended a deal in which Iran
+              accepted limits on its nuclear program in return for the end of
+              some sanctions (penalties on trade). In a speech he gave the
+              choice as an OR. His argument, in plain words (not his): the deal
+              OR war; war should be avoided; so the deal. The principle of
+              charity says to read an argument at its strongest, as far as the
+              words allow. Which reading of his words is most charitable?
+            passage: |
+              Obama: "Sanctions alone are not going to force Iran to completely dismantle all vestiges of its nuclear infrastructure. … The choice we face is ultimately between … diplomacy or some form of war, maybe not tomorrow, maybe not 3 months from now, but soon."
+            options:
+              - text: Without the deal, war would become likely before long, because nothing else would stop the program.
+                correct: true
+              - text: Without the deal, war would start the next day.
+                why: He says "maybe not tomorrow". Can war the next day fit those words?
+              - text: Without the deal, war is certain to follow, whatever anyone does.
+                why: '"Some form of", "maybe" and "soon" are careful words. Is "certain, whatever anyone does" what he says?'
+            hint: Take his hedges ("some form of", "maybe not tomorrow") seriously, and his reason about sanctions.
+            explain: >-
+              The charitable reading keeps his hedges and his reason (sanctions
+              alone won't do it). Test the argument a speaker gave, not a
+              weaker one.
+
+          - prompt: >-
+              Critics answered that a third path was open: walk away and press
+              for a tougher deal. Which premise does that deny?
+            options:
+              - text: "The OR: diplomacy or some form of war."
+                correct: true
+              - text: War should be avoided.
+                why: Do the critics say war would be better? Or that there was another option?
+              - text: "None: it shows that the argument is invalid."
+                why: >-
+                  The form is disjunctive syllogism, and its tree closes. To
+                  reject the conclusion of a valid argument, a critic must deny
+                  a premise. Which one does a third option deny?
+            hint: Naming a third option is how you answer an OR premise.
+            explain: >-
+              A third option denies the OR, which would make it a false
+              dilemma. The speaker saw this coming: his sentence about
+              sanctions is there to rule out one third option, so a critic must
+              also say why a tougher deal could work where sanctions alone
+              could not. What this shows: an argument built on OR is only as
+              good as its list of options. (This step takes no side on the
+              deal.)
+
+  # ------------------------------------------------------------------
+  # 7. The Euthyphro, and a closing review
+  # ------------------------------------------------------------------
+  - title: The Euthyphro
+    steps:
+      - task: tree
+        title: The Euthyphro's tree
+        mode: own
+        done: 2
+        instructions: >-
+          In Plato's dialogue Euthyphro, written about 2,400 years ago, a man
+          named Euthyphro says that the holy is what the gods love. He is asked
+          a famous question: do the gods love the holy because it is holy, or
+          is it holy because the gods love it? Either answer makes trouble for
+          his definition. The argument, in plain words:
+
+          (1) The gods love the holy because it is holy, OR it is holy because
+          the gods love it. (2) IF the gods love it because it is holy, THEN
+          "what the gods love" is NOT the definition of holy: the holiness
+          comes first, and their love follows it. (3) IF it is holy because the
+          gods love it, THEN anything the gods loved would be holy, even
+          cruelty. (4) It is NOT so that anything the gods loved would be holy,
+          even cruelty. So "what the gods love" is NOT the definition of holy.
+
+          Two lines are already broken down for you: NOT NOT D (it gives D) and
+          H OR L (it branches). Two IF lines are left. Finish the tree.
+        terms:
+          H: the gods love the holy because it is holy | the gods do not love the holy because it is holy
+          L: the holy is holy because the gods love it | the holy is not holy because the gods love it
+          D: '"what the gods love" is the definition of holy | "what the gods love" is not the definition of holy'
+          A: anything the gods loved would be holy, even cruelty | not just anything the gods loved would be holy
+        premises:
+          - 'H OR L "The gods love the holy because it is holy, or it is holy because they love it"'
+          - 'IF H THEN NOT D "If they love it because it is holy, their love is not the definition"'
+          - 'IF L THEN A "If it is holy because they love it, anything they loved would be holy, even cruelty"'
+          - 'NOT A "Not just anything they loved would be holy"'
+        conclusion: 'NOT D "So their love is not the definition of holy"'
+        explain: >-
+          Every path closes: the argument is valid. So someone who wants to
+          keep Euthyphro's definition cannot simply reject the conclusion. They
+          must say which premise is false, and that is where every famous reply
+          aims.
+
+      - task: quiz
+        title: Check yourself
+        instructions: >-
+          A last round: replies to the Euthyphro, then the key terms of the
+          unit.
+        questions:
+          - classify:
+              prompt: >-
+                Philosophers have been answering this argument for centuries,
+                and each answer below rejects exactly one premise of the tree
+                you just grew: (1) the OR; (2) the first IF; (3) the second IF;
+                (4) the NOT. Which premise does each answer reject? (One premise
+                is rejected by none of these.)
+              categories: ["Premise 1", "Premise 2", "Premise 3", "Premise 4"]
+              items:
+                - text: >-
+                    Yes: if the gods loved cruelty, cruelty would be holy.
+                    Whatever they love is holy, and that's that.
+                  answer: "Premise 4"
+                  hint: This reply accepts the hard result. Which premise said that result is false?
+                  explain: >-
+                    It accepts what premise 4 denies. Logicians call this
+                    "biting the bullet" (accepting a hard result rather than
+                    giving up the view).
+                - text: >-
+                    The holy is holy because the gods love it, but that does not
+                    mean anything they loved would be holy: the gods are good by
+                    nature, and could never love cruelty.
+                  answer: "Premise 3"
+                  hint: The reply grants "holy because the gods love it". Which IF starts from that, and does the reply accept where it leads?
+                  explain: >-
+                    It grants the antecedent of premise 3 and denies its
+                    consequent, so it says that IF is false. It takes the
+                    dilemma by a horn (denies one of the IFs).
+                - text: >-
+                    Neither: the holy is not one thing and the gods' love
+                    another, one causing the other. The holy is just the gods'
+                    own goodness.
+                  answer: "Premise 1"
+                  hint: Does the reply pick one of the two options, or reject both?
+                  explain: >-
+                    It rejects both options, so it denies the OR: it goes
+                    between the horns (denies the OR by finding a third option).
+
+          - match:
+              prompt: Name each form.
+              pairs:
+                - { term: Modus ponens, meaning: "IF P THEN Q. P. So Q.", hint: "Is the second premise the part after IF, said to be true? Is the conclusion the part after THEN?" }
+                - { term: Modus tollens, meaning: "IF P THEN Q. NOT Q. So NOT P.", hint: "Is the second premise the part after THEN, said to be false? What does the conclusion say about the part after IF?" }
+                - { term: Affirming the consequent, meaning: "IF P THEN Q. Q. So P.", hint: "Is the second premise the part after THEN, said to be true? Which part does the conclusion then claim?" }
+                - { term: Denying the antecedent, meaning: "IF P THEN Q. NOT P. So NOT Q.", hint: "Is the second premise the part after IF, said to be false? Which part does the conclusion then deny?" }
+                - { term: Disjunctive syllogism, meaning: "P OR Q. NOT P. So Q.", hint: "This one has an OR, not an IF. What does the second premise do to one side of the OR?" }
+                - { term: Hypothetical syllogism, meaning: "IF P THEN Q. IF Q THEN R. So IF P THEN R.", hint: "There is no OR here. How do the two IFs link up: what does the first end with, and the second start with?" }
+                - { term: Dilemma, meaning: "P OR Q. IF P THEN R. IF Q THEN S. So R OR S.", hint: "There is one OR and two IFs. How do the IFs start from the two sides of the OR?" }
+              hint: Look at the second premise, or at how the IFs and ORs link up.
+              explain: Modus ponens, modus tollens, disjunctive syllogism, hypothetical syllogism and the dilemma are valid; the other two run an IF backwards.
+
+          - match:
+              prompt: Key terms for trees and tables.
+              pairs:
+                - { term: Antecedent, meaning: "In IF P THEN Q, the part P.", hint: "Is this the part after IF or the part after THEN?" }
+                - { term: Consequent, meaning: "In IF P THEN Q, the part Q.", hint: "Is this the part after IF or the part after THEN?" }
+                - { term: Stack, meaning: "Pieces written one under the other, because the line is true in only one way.", hint: "Think of a line true in only one row. Do its pieces go on one path or split into two?" }
+                - { term: Branch, meaning: "The path splits, because the line is true in more than one way.", hint: "Think of a line true in more than one row. Do its pieces stay on one path or split?" }
+                - { term: Closed path, meaning: "A path that holds a statement and the same statement with NOT in front.", hint: "Does this path end with a clash, or without one?" }
+                - { term: Open path, meaning: "A finished path with no contradiction; it gives a counterexample.", hint: "This path is finished and nothing clashes on it. What does it give you?" }
+                - { term: Sound, meaning: "Valid, with every premise true.", hint: "This asks for more than a form that follows. It also asks about the premises." }
+                - { term: False dilemma, meaning: "An OR premise that leaves out a real option.", hint: "The OR is false because a real option is missing. What word describes such an argument?" }
+              hint: Read each meaning and ask which word it defines.
+              explain: >-
+                What this shows: tables define the operators, trees test
+                arguments, and a closed tree settles validity but never the
+                truth of the premises.
+
+          - prompt: Which part of this activity was hardest? (Not graded.)
+            poll: true
+            shuffle: false
+            options:
+              - text: The island puzzles
+                why: Suppose each kind in turn. A Candid's sentence goes in as it is; a Fibber's goes in with NOT in front.
+              - text: Filling in the tables
+                why: "Three facts rebuild the card: AND is true in one row, OR is false in one row, IF…THEN is false in one row."
+              - text: Putting English into operators
+                why: '"Only if": what follows is the consequent. "Unless": if not. "Neither… nor": NOT (P OR Q).'
+              - text: Growing trees
+                why: Ask how many rows make the line true. One row stacks; more than one branches. Stack before you branch.
+              - text: Naming the forms
+                why: Find the IF premise, then ask what the other premise does to its antecedent or consequent.
+              - text: Finding the premise to doubt
+                why: A closed tree means the argument is valid, so look for a false OR (a third option) or a false IF (a link with no reason).

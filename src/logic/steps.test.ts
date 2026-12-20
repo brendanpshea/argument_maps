@@ -6,10 +6,10 @@ import type { Lesson, TableStepData, TreeState, TreeStepData } from '../model/ty
 import { freshProgress, validProgress } from '../storage/progress';
 import { scoreFloor, lessonScore } from '../storage/score';
 import { decodeProgress, encodeProgress } from '../storage/suspend';
-import { f } from './formula';
+import { f, formatFormula } from './formula';
 import { buildTableStep, checkTable, emptyTableState, gradeTableColumn, normalizeTable, tableFraction, tablePassed } from './tableStep';
 import { apply, paths, startTree } from './tree';
-import { actTree, buildTreeStep, emptyTreeState, finishedView, modelActions, normalizeTree, resultOptions, ruleFact, rulesNeeded, treeFraction, treeParts, treePassed, viewTree, whyChosen, type TreeAction } from './treeStep';
+import { diagnoseOption, actTree, buildTreeStep, emptyTreeState, finishedView, modelActions, normalizeTree, resultOptions, ruleFact, rulesNeeded, treeFraction, treeParts, treePassed, viewTree, whyChosen, type TreeAction } from './treeStep';
 
 const sample = (): Lesson => compileLesson(readFileSync(join(__dirname, '../../lessons/sample-trees.yaml'), 'utf8'), 'sample-trees.yaml');
 const err = (src: string) => {
@@ -31,6 +31,14 @@ const tree = (input: Parameters<typeof buildTreeStep>[0]): TreeStepData => {
 const run = (d: TreeStepData, actions: TreeAction[], from: TreeState = emptyTreeState(d)) => actions.reduce((s, a) => actTree(d, s, a).state, from);
 
 describe('table step', () => {
+  it('a wrong row is said once, then the question and the operator rule', () => {
+    const d = table(['P AND Q', 'P OR Q']);
+    for (const c of [0, 1]) {
+      const m = gradeTableColumn(d, [1, 1, 1, 1, 2, 2, 2, 2], c).message!;
+      expect(m.match(/P is T/g)).toHaveLength(1);
+      expect(m).toMatch(/^Row \d: P is [TF] and Q is [TF]\. Is P (AND|OR) Q true there\? An (AND|OR)/);
+    }
+  });
   it('builds rows in the fixed order with the key from the formulas', () => {
     const d = table(['IF P THEN Q']);
     expect(d.rows).toEqual([[true, true], [true, false], [false, true], [false, false]]);
@@ -141,6 +149,35 @@ describe('tree step: the cycle', () => {
     const t = startTree([f('IF P THEN Q')]);
     const { options } = resultOptions(t, 1);
     expect(options.some((o) => /two ways for it to be true/.test(o.why) && /IF P THEN Q is false only when P is T and Q is F/.test(o.why))).toBe(true);
+  });
+  it('a wrong option is diagnosed piece by piece, even when the parts hold NOTs', () => {
+    const whys = (text: string) => {
+      const { options, correct } = resultOptions(startTree([f(text)]), 1);
+      return options.filter((_, i) => i !== correct).map((o) => ({ at: `${o.shape}:${o.lines.map((l) => formatFormula(l)).join('|')}`, why: o.why }));
+    };
+    const one = (text: string, at: string) => whys(text).find((w) => w.at === at)!.why;
+    // Right is NOT NOT L | NOT G; the pick NOT L | G lost a NOT on each piece, not "both NOTs".
+    const a = one('NOT (NOT L AND G)', 'branch:NOT L|G');
+    expect(a).toContain('The piece NOT L needs a NOT in front.');
+    expect(a).toContain('The piece G needs a NOT in front.');
+    expect(a).not.toMatch(/drops both NOTs/);
+    // NOT (P OR NOT Q) stacks NOT P, NOT NOT Q.
+    expect(one('NOT (P OR NOT Q)', 'stack:P|NOT Q')).toMatch(/The piece P needs a NOT in front\. The piece NOT Q needs a NOT in front\./);
+    expect(one('NOT (P OR NOT Q)', 'stack:NOT P|NOT Q')).toMatch(/^The piece NOT Q needs a NOT in front\. NOT is true/);
+    expect(one('NOT (P OR NOT Q)', 'branch:NOT P|NOT NOT Q')).toMatch(/^That splits the path.*\? ?|^That splits the path, which says one way or the other\. NOT is true/);
+    // IF NOT P THEN Q branches NOT NOT P | Q.
+    expect(one('IF NOT P THEN Q', 'stack:NOT NOT P|Q')).toMatch(/one under the other/);
+    expect(one('IF NOT P THEN Q', 'branch:NOT NOT P|NOT Q')).toMatch(/^The piece NOT Q has an extra NOT\./);
+    expect(one('IF NOT P THEN Q', 'branch:NOT P|Q')).toMatch(/two ways for it to be true/);
+    // NOT (IF P THEN NOT Q) stacks P, NOT NOT Q.
+    expect(one('NOT (IF P THEN NOT Q)', 'stack:P|NOT Q')).toMatch(/^The piece NOT Q needs a NOT in front\./);
+    expect(one('NOT (IF P THEN NOT Q)', 'branch:P|NOT NOT Q')).toMatch(/^That splits the path/);
+    expect(one('NOT (NOT P AND Q)', 'branch:NOT P|Q')).toMatch(/The piece NOT P needs a NOT in front\. The piece Q needs a NOT in front\./);
+    // Pieces that are right but belong to the un-negated rule.
+    const ff = f('NOT (NOT P AND Q)');
+    const r = resultOptions(startTree([ff]), 1);
+    expect(diagnoseOption(ff, r.options[r.correct], 'stack', [f('NOT P'), f('Q')])).toMatch(/belong to the rule for \(NOT P AND Q\) itself, not for NOT \(NOT P AND Q\)/);
+    for (const text of ['NOT (NOT P AND Q)', 'NOT (P OR NOT Q)', 'IF NOT P THEN Q', 'NOT (IF P THEN NOT Q)']) for (const w of whys(text)) expect(w.why, `${text} ${w.at}`).not.toMatch(/drops both NOTs/);
   });
   it('a wrong result is a miss and teaches; a right result is explained and written on the path', () => {
     const d = mp();
