@@ -151,22 +151,22 @@ Note: Four clicks: the marks, then the three steps. This is the step-by-step mod
 
 Do: Imagine the premises true. Could the conclusion still be false? Answer: no, never; yes, but it would be surprising; or yes, easily.
 
-Q: *Through the Looking-Glass.* **Alice:** "Every flower in this garden can talk. This daisy grows in this garden. So this daisy can talk."
+Q: Alice says, "Every flower in this garden can talk. This daisy grows in this garden. So this daisy can talk."
 
-Q: *The Wizard of Oz.* **The Tin Woodman:** "It has rained every afternoon this week, and the sky is clouding over again. So it will rain this afternoon. I had better keep my oilcan close."
+Q: The Tin Woodman says, "It has rained every afternoon this week, and the sky is clouding over again. So it will rain this afternoon. I had better keep my oilcan close."
 
-Q: *Peter Pan.* **Michael:** "Nana is a dog, and she is very good at looking after children. The crocodile is an animal too. So it would be good at looking after children."
+Q: Michael says, "Nana is a dog, and she is very good at looking after children. The crocodile is an animal too. So it would be good at looking after children."
 
 Reading:
 You have seen the test run on the three ferry arguments and done step by step on the gale argument. Now run it yourself: on each argument below, grant the premises, look for a story in which the conclusion is false, and ask whether that story is possible and whether it is surprising.
 
 From this unit on, the practice arguments are set in four old books you may know from films: Lewis Carroll's *Alice's Adventures in Wonderland* (1865) and *Through the Looking-Glass* (1871), L. Frank Baum's *The Wonderful Wizard of Oz* (1900) and J. M. Barrie's *Peter Pan* (the play 1904, the novel 1911). You do not need to have read them. Each item gives what little set-up it needs. In these stories flowers talk and scarecrows walk, which is useful: you cannot judge the arguments by what you already believe, so you have to look at the step. The arguments are written for this course. Answer all three before reading on.
 
-(1) **No, never: a guarantee (valid).** In the looking-glass garden, Alice meets flowers that talk. Grant that every flower in the garden can talk and that the daisy grows there. A story where this daisy cannot talk would make one of those premises false.
+The first is a guarantee (**valid**): no, never. In the looking-glass garden, Alice meets flowers that talk. Grant that every flower in the garden can talk and that the daisy grows there. A story where this daisy cannot talk would make one of those premises false.
 
-(2) **Yes, but it would be surprising: likely (strong).** The Tin Woodman is made of tin, and rain rusts his joints, so he carries an oilcan. A week of afternoon rain and clouds gathering make rain likely, but the clouds could blow over. A dry afternoon would be a surprise, not a contradiction. (Notice that he says "it will rain", with no "probably". The slide "Indicator words: a one-way guide" comes back to that.)
+The second is likely (**strong**): yes, but it would be surprising. The Tin Woodman is made of tin, and rain rusts his joints, so he carries an oilcan. A week of afternoon rain and clouds gathering make rain likely, but the clouds could blow over. A dry afternoon would be a surprise, not a contradiction. (Notice that he says "it will rain", with no "probably". The slide "Indicator words: a one-way guide" comes back to that.)
 
-(3) **Yes, easily: weak.** Nana is the Darling family's dog, who looks after the children. That she is good with children says almost nothing about a crocodile, which is also an animal and also hungry.
+The third is **weak**: yes, easily. Nana is the Darling family's dog, who looks after the children. That she is good with children says almost nothing about a crocodile, which is also an animal and also hungry.
 
 Next: a closer look at the first verdict, the guarantee.
 
@@ -235,11 +235,11 @@ so: x is a B @4
 Reading:
 The last slide drew one premise. A whole argument needs only two more moves: draw the other premises the same way, then look to see whether the conclusion is already in the picture. If it is, the premises force it, and the argument is valid. Here is the whole procedure, run on the Pier 2 argument from earlier: every ferry on the winter timetable leaves from Pier 2; the 7:10 is on the winter timetable; so the 7:10 leaves from Pier 2. Copy the three steps down. You can run them on paper on any argument of this kind.
 
-**Step 1: draw a circle for each group, overlapping.** Two groups: winter ferries, and ferries from Pier 2.
+First, draw a circle for each group, overlapping. Two groups: winter ferries, and ferries from Pier 2.
 
-**Step 2: draw each premise, one at a time.** The first premise is an "all": every winter ferry leaves from Pier 2. Shade the part of the winter circle outside the Pier 2 circle, because the premise says nobody is there. The second premise is about one thing: the 7:10 is a winter ferry. One thing gets one mark, a **diamond**, with its name beside it. It goes inside the winter circle, in a part that is not shaded. There is only one such part: the overlap, which is inside the Pier 2 circle too. The premises leave the 7:10 nowhere else to go. (If they left it a choice of two areas, the mark would go on the line between them. The next argument needs that.)
+Next, draw each premise, one at a time. The first premise is an "all": every winter ferry leaves from Pier 2. Shade the part of the winter circle outside the Pier 2 circle, because the premise says nobody is there. The second premise is about one thing: the 7:10 is a winter ferry. One thing gets one mark, a **diamond**, with its name beside it. It goes inside the winter circle, in a part that is not shaded. There is only one such part: the overlap, which is inside the Pier 2 circle too. The premises leave the 7:10 nowhere else to go. (If they left it a choice of two areas, the mark would go on the line between them. The next argument needs that.)
 
-**Step 3: look.** The conclusion is "the 7:10 is a ferry from Pier 2". Is that already in the picture? Yes: the diamond is inside the Pier 2 circle. You drew only the premises, and the conclusion came with them. That is what **valid** means: if the premises are true, the conclusion cannot be false. It is the lecture's test, done with a pencil. This pattern is the argument's **form** (its pattern, whatever groups it is about): all A are B; x is an A; so x is a B. Arguments with this form are always valid, whatever the groups are: the premises force the mark inside the second circle. The next argument looks very like it, and is not.
+Last, look. The conclusion is "the 7:10 is a ferry from Pier 2". Is that already in the picture? Yes: the diamond is inside the Pier 2 circle. You drew only the premises, and the conclusion came with them. That is what **valid** means: if the premises are true, the conclusion cannot be false. It is the lecture's test, done with a pencil. This pattern is the argument's **form** (its pattern, whatever groups it is about): all A are B; x is an A; so x is a B. Arguments with this form are always valid, whatever the groups are: the premises force the mark inside the second circle. The next argument looks very like it, and is not.
 
 What this shows: if the two premises are true, the 7:10 must leave from Pier 2; there is no way for them to be true and the conclusion false. The argument is valid. Whether the 7:10 really leaves from Pier 2 now depends only on whether the premises are true.
 
@@ -304,9 +304,9 @@ so: x is an A @4
 Reading:
 This slide settles the question the last slide left open: does the Pigeon's argument have the Pier 2 argument's guarantee? The steps are exactly the ones you used on the Pier 2 argument. The only difference is where the premise about one thing puts its mark, and that difference decides the verdict. Here is the Pigeon's argument as a Venn diagram, with Alice standing in for "little girls". Run the same three steps.
 
-**Step 1:** two circles, overlapping: serpents, and creatures that eat eggs. **Step 2:** the first premise, "all serpents eat eggs", says that no serpent is outside the egg-eater circle, so shade that part of the serpent circle. The second premise, "Alice eats eggs", puts her mark inside the egg-eater circle, in a part that is not shaded. But now there are *two* such parts: the overlap (egg-eaters that are serpents) and the egg-eater circle alone (egg-eaters that are not serpents: foxes, crows, people). The premises do not say which one Alice is in. So the mark goes **on the line** between them. A mark on the line means: *the premises leave this open*. Alice is on one side or the other, and nothing we have been told decides which.
+First, draw two overlapping circles: serpents, and creatures that eat eggs. Next, draw the premises. The first premise, "all serpents eat eggs", says that no serpent is outside the egg-eater circle, so shade that part of the serpent circle. The second premise, "Alice eats eggs", puts her mark inside the egg-eater circle, in a part that is not shaded. But now there are *two* such parts: the overlap (egg-eaters that are serpents) and the egg-eater circle alone (egg-eaters that are not serpents: foxes, crows, people). The premises do not say which one Alice is in. So the mark goes **on the line** between them. A mark on the line means: *the premises leave this open*. Alice is on one side or the other, and nothing we have been told decides which.
 
-**Step 3: look**. The conclusion is "Alice is a serpent". Is it in the picture? For that, the mark would have to be wholly inside the serpent circle. It is not: it is on the line. The conclusion is not shown, so the step is **invalid**: the argument aimed at a guarantee and does not give one.
+Last, look. The conclusion is "Alice is a serpent". Is it in the picture? For that, the mark would have to be wholly inside the serpent circle. It is not: it is on the line. The conclusion is not shown, so the step is **invalid**: the argument aimed at a guarantee and does not give one.
 
 Look at the far side of that line, the egg-eaters that are not serpents. That open possibility is the kind of story the test looks for: a world in which all serpents eat eggs, Alice eats eggs, and Alice is not a serpent. Both premises true, the conclusion false. The Pier 2 premises forced the 7:10's mark inside the second circle; the Pigeon's leave Alice's mark on the line. That is the whole difference between the two forms. Carroll, who taught mathematics at Oxford and wrote books on logic, knew exactly what he was doing: in one of them he calls a closely related form a trick that "looks uncommonly LIKE" good reasoning [@carroll-1886, ch. 1]. You will meet it in newspapers and arguments every week ("all thieves wear gloves, and he wears gloves…").
 
@@ -354,7 +354,7 @@ Note: Quotation checked against Project Gutenberg ebook 4763: premises ch. 2 sec
 
 <!-- .slide: class="compact" -->
 
-Q: *The Wizard of Oz.* **The Tin Woodman:** "Everyone who lives in the Emerald City wears green spectacles. The Guardian of the Gates wears green spectacles. So he lives in the Emerald City." Read the diagram. Is the conclusion shown? Is the step valid?
+Q: The Tin Woodman says, "Everyone who lives in the Emerald City wears green spectacles. The Guardian of the Gates wears green spectacles. So he lives in the Emerald City." Read the diagram. Is the conclusion shown? Is the step valid?
 
 ```venn
 A: people who live in the Emerald City | person who lives in the Emerald City
@@ -365,16 +365,16 @@ so: x is an A
 verdict: off
 ```
 
-Q: *Peter Pan.* **Wendy:** "Every child who flies to Neverland has been sprinkled with fairy dust. John is flying to Neverland. So John has been sprinkled with fairy dust." Draw the diagram on paper. Valid or invalid?
+Q: Wendy says, "Every child who flies to Neverland has been sprinkled with fairy dust. John is flying to Neverland. So John has been sprinkled with fairy dust." Draw the diagram on paper. Valid or invalid?
 
 Reading:
 You have seen the diagram drawn twice: once where the premises force the mark inside the second circle (the Pier 2 argument), and once where they leave it on the line (the Pigeon's). Both items below have one of those two forms. For each, draw or read the diagram, and look for the conclusion in the picture.
 
 In Baum's book, everyone in the Emerald City wears green spectacles, locked on by the Guardian of the Gates, and visitors wear them too. In Barrie's, Peter Pan teaches the Darling children (Wendy and her brothers John and Michael) to fly to Neverland, an island far away, and they cannot fly until he blows fairy dust on them. Decide on both before reading on.
 
-(1) **Invalid.** Read the diagram the way you would draw it. The first premise shaded the part of the Emerald City circle outside the spectacles circle: no one lives in the city without green spectacles. The second premise put the Guardian's mark in the spectacles circle, and since the premises do not say whether he lives in the city, the mark sits on the line of the city circle. The conclusion, "he lives in the Emerald City", would need the mark wholly inside the city circle. It is not shown: the step is invalid. Same form as the Pigeon's argument. The far side of the line is the open possibility: a spectacle-wearer who does not live in the city, as visitors such as Dorothy and the Scarecrow do.
+In the first, the step is **invalid**. Read the diagram the way you would draw it. The first premise shaded the part of the Emerald City circle outside the spectacles circle: no one lives in the city without green spectacles. The second premise put the Guardian's mark in the spectacles circle, and since the premises do not say whether he lives in the city, the mark sits on the line of the city circle. The conclusion, "he lives in the Emerald City", would need the mark wholly inside the city circle. It is not shown: the step is invalid. Same form as the Pigeon's argument. The far side of the line is the open possibility: a spectacle-wearer who does not live in the city, as visitors such as Dorothy and the Scarecrow do.
 
-(2) **Valid.** Your drawing: two overlapping circles, children who fly to Neverland and children sprinkled with fairy dust. The first premise shades the part of the Neverland circle outside the fairy-dust circle. The second premise puts John's mark in the Neverland circle, and the only part of it not shaded is the overlap, so the mark goes there, inside the fairy-dust circle too. Look: the conclusion, "John has been sprinkled with fairy dust", is already in the picture. Same form as the Pier 2 argument.
+In the second, the step is **valid**. Your drawing: two overlapping circles, children who fly to Neverland and children sprinkled with fairy dust. The first premise shades the part of the Neverland circle outside the fairy-dust circle. The second premise puts John's mark in the Neverland circle, and the only part of it not shaded is the overlap, so the mark goes there, inside the fairy-dust circle too. Look: the conclusion, "John has been sprinkled with fairy dust", is already in the picture. Same form as the Pier 2 argument.
 
 Next: change one word, "all", and you need a different kind of picture.
 
@@ -526,18 +526,18 @@ Note: This resolves the opening question; collect a few of the answers students 
 
 Do: Imagine the premises true. Is it strong or weak? Picture the count if it helps.
 
-Q: *The Wizard of Oz.* **Dorothy:** "Most of the people in Munchkin Country are kind to strangers. The woman in the blue house is a Munchkin. So she will probably let us rest here tonight."
+Q: Dorothy says, "Most of the people in Munchkin Country are kind to strangers. The woman in the blue house is a Munchkin. So she will probably let us rest here tonight."
 
-Q: *Peter Pan.* **Captain Hook:** "Most of the Lost Boys dress in bearskins. That figure moving in the trees is dressed in bearskins. So it is probably a Lost Boy."
+Q: Captain Hook says, "Most of the Lost Boys dress in bearskins. That figure moving in the trees is dressed in bearskins. So it is probably a Lost Boy."
 
 Reading:
 Both items below are "most" arguments with a "probably", like the gale and NBA arguments. For each, ask which group the one case is put in, and picture the count for that group: is the conclusion's group most of it, or only a small part?
 
 In Baum's book, the Munchkins are the small, friendly people of the blue eastern country where Dorothy's house lands. In Barrie's, the Lost Boys are the boys who live with Peter Pan on Neverland, and Captain Hook is the pirate who hunts them; the island also has its wild animals, bears among them. Decide on both before reading on.
 
-(1) **Strong.** It has the gale argument's shape: most of a group (Munchkins) are kind to strangers; this woman is in the group; so she probably is. In a count picture, most of the dots in the Munchkin circle would sit in its overlap with the circle of people who are kind to strangers, and her diamond would be in the Munchkin circle. She could be one of the unkind few, but that would be a surprise. How strong depends on how big "most" is, and on anything else Dorothy knows about this woman.
+The first is **strong**. It has the gale argument's shape: most of a group (Munchkins) are kind to strangers; this woman is in the group; so she probably is. In a count picture, most of the dots in the Munchkin circle would sit in its overlap with the circle of people who are kind to strangers, and her diamond would be in the Munchkin circle. She could be one of the unkind few, but that would be a surprise. How strong depends on how big "most" is, and on anything else Dorothy knows about this woman.
 
-(2) **Weak.** It has the NBA argument's shape: most of a group (Lost Boys) are in a second group (things dressed in bearskins); this figure is in the second group; so it is probably in the first. But in a count picture the bearskin circle would hold far more than Lost Boys. Every bear on the island is "dressed in bearskins", for a start. The figure could easily be something else. Hook's "probably" does not make the step strong.
+The second is **weak**. It has the NBA argument's shape: most of a group (Lost Boys) are in a second group (things dressed in bearskins); this figure is in the second group; so it is probably in the first. But in a count picture the bearskin circle would hold far more than Lost Boys. Every bear on the island is "dressed in bearskins", for a start. The figure could easily be something else. Hook's "probably" does not make the step strong.
 
 You now have all three verdicts. Next: arguments that you will meet far more often than arguments about groups, and that almost never give a guarantee.
 
@@ -768,22 +768,22 @@ Note: The table keeps to three rows on purpose; the other families have their ow
 
 Do: Name the family. Then say what the conclusion claims that the premises do not.
 
-Q: *Alice in Wonderland.* **Alice:** "Every bottle and every cake I've tried in Wonderland has changed my size. So everything you can eat or drink here changes your size."
+Q: Alice says, "Every bottle and every cake I've tried in Wonderland has changed my size. So everything you can eat or drink here changes your size."
 
-Q: *Peter Pan.* **Michael:** "Peter says the crocodile that follows Captain Hook once swallowed a clock. Peter knows everything about Neverland. So it swallowed a clock."
+Q: Michael says, "Peter says the crocodile that follows Captain Hook once swallowed a clock. Peter knows everything about Neverland. So it swallowed a clock."
 
-Q: *The Wizard of Oz.* **The Scarecrow:** "A bucket of water melted the Wicked Witch of the West. The Wicked Witch of the East was her sister, and just as wicked. So water would have melted her too."
+Q: The Scarecrow says, "A bucket of water melted the Wicked Witch of the West. The Wicked Witch of the East was her sister, and just as wicked. So water would have melted her too."
 
 Reading:
 This practice set uses the family slides directly. For each argument, ask what the premises are about (cases seen, a source's words, one similar case) and which way the conclusion goes beyond them; the answer names the family.
 
 In *Alice in Wonderland*, Alice keeps finding things labeled "Drink me" or "Eat me" that make her grow or shrink. In *Peter Pan*, a crocodile follows Hook everywhere, ticking. In *The Wizard of Oz*, Dorothy's house lands on the Wicked Witch of the East, and later Dorothy throws a bucket of water over her sister, the Wicked Witch of the West, who melts away. The arguments are written for the course. Decide on all three before reading on.
 
-(1) **Generalization.** It goes beyond the things Alice has tried, to everything in Wonderland she has not tried. It leans on the premise that the things she has tried are like the rest.
+The first is a **generalization**. It goes beyond the things Alice has tried, to everything in Wonderland she has not tried. It leans on the premise that the things she has tried are like the rest.
 
-(2) **Authority and testimony.** It goes beyond what Peter said, to what is so. It leans on the premise that Peter is reliable about this. (Peter is a boy who forgets things and tells tales, so that premise deserves a hard look.)
+The second is **authority and testimony**. It goes beyond what Peter said, to what is so. It leans on the premise that Peter is reliable about this. (Peter is a boy who forgets things and tells tales, so that premise deserves a hard look.)
 
-(3) **Analogy.** It goes beyond one case (the Witch of the West) to a different case (her sister). It leans on the premise that the two are alike in the way that matters, which wickedness and being sisters may not be. Water melted one witch; nobody tried it on the other.
+The third is an **analogy**. It goes beyond one case (the Witch of the West) to a different case (her sister). It leans on the premise that the two are alike in the way that matters, which wickedness and being sisters may not be. Water melted one witch; nobody tried it on the other.
 
 Next: what an argument is *trying* to do, and how much its words tell you.
 
@@ -927,22 +927,22 @@ Note: Written for the course. This is the outline's "dashed box: all or most?" t
 
 Do: Which standard does each argument aim at, guarantee or likelihood? Does its wording settle that? Then judge it by its standard.
 
-Q: *The Wizard of Oz.* **The Cowardly Lion:** "Every time I've roared, the other beasts have run away. So they will definitely run away this time."
+Q: The Cowardly Lion says, "Every time I've roared, the other beasts have run away. So they will definitely run away this time."
 
-Q: *Peter Pan.* **Wendy:** "The Lost Boys usually have their supper at six, and it's past seven. So they've probably eaten by now."
+Q: Wendy says, "The Lost Boys usually have their supper at six, and it's past seven. So they've probably eaten by now."
 
-Q: *Through the Looking-Glass.* **Alice:** "Every pawn that reaches the eighth square becomes a queen. I'm a pawn, and I've reached the eighth square. So I must be a queen now."
+Q: Alice says, "Every pawn that reaches the eighth square becomes a queen. I'm a pawn, and I've reached the eighth square. So I must be a queen now."
 
 Reading:
 This practice set puts the last four slides together. For each argument: decide which standard it aims at (a hedge settles it; a certainty word does not, so run the test and ask which family it is), then judge it by that standard.
 
 In *The Wizard of Oz*, the Lion says that he is a coward at heart, but learned long ago that if he roared loudly, other animals ran away. In *Peter Pan*, Wendy becomes a mother to the Lost Boys and keeps their house. In *Through the Looking-Glass*, the country is laid out like a chessboard, and Alice plays as a pawn who will become a queen when she reaches the eighth square. Decide on all three before reading on.
 
-(1) **Likelihood, despite "definitely".** The certainty word does not settle it. Apply the test: could every past roar have worked and this one fail? Yes. It is a prediction from a track record, so it is inductive. Read charitably, it aims at likelihood, and it is fairly strong: many roars, all successful. But "definitely" claims more than it can deliver, the chicken's mistake.
+The first aims at likelihood, despite "definitely". The certainty word does not settle it. Apply the test: could every past roar have worked and this one fail? Yes. It is a prediction from a track record, so it is inductive. Read charitably, it aims at likelihood, and it is fairly strong: many roars, all successful. But "definitely" claims more than it can deliver, the chicken's mistake.
 
-(2) **Likelihood, and the wording settles it.** "Usually" and "probably" are hedges: Wendy is claiming likelihood, and no more. Judged as inductive, it is strong, though the boys may have been out on an adventure.
+The second aims at likelihood, and the wording settles it. "Usually" and "probably" are hedges: Wendy is claiming likelihood, and no more. Judged as inductive, it is strong, though the boys may have been out on an adventure.
 
-(3) **A guarantee, and the step delivers one.** "Must" is a certainty word, so it settles nothing alone. Apply the test: if every pawn that reaches the eighth square becomes a queen, and Alice is a pawn on the eighth square, she cannot fail to be a queen. Same form as the Pier 2 argument: deductive and valid. Here "must" is exactly right.
+The third aims at a guarantee, and the step delivers one. "Must" is a certainty word, so it settles nothing alone. Apply the test: if every pawn that reaches the eighth square becomes a queen, and Alice is a pawn on the eighth square, she cannot fail to be a queen. Same form as the Pier 2 argument: deductive and valid. Here "must" is exactly right.
 
 Next, a real case, in which a careful count overturned a claim that almost everyone repeated.
 
@@ -1009,7 +1009,7 @@ Note: Three minutes. Quotation checked against Project Gutenberg ebook 14975, *S
 
 The answer to the last slide's question, as a map: a generalization from the Tribune's cases.
 
-**Wells's argument, in plain words:** only a third of the 728 people killed by mobs were even accused of rape, so lynching is not mostly a punishment for rape.
+**In plain words:** only a third of the 728 people killed by mobs were even accused of rape, so lynching is not mostly a punishment for rape.
 
 ```argmap
 C*: Lynching is not mostly a punishment for rape
@@ -1122,23 +1122,23 @@ Note: Reference. "Counterexample" is named in the takeaways' reading but taught 
 
 <!-- .slide: class="compact" -->
 
-Q: *Alice in Wonderland.* Imagine the premises true: could the conclusion be false? Give the verdict. **The Duchess:** "Everyone who plays croquet with the Queen is in danger of losing their head. You are playing croquet with the Queen. So you are in danger of losing your head."
+Q: Imagine the premises true: could the conclusion be false? Give the verdict. The Duchess says, "Everyone who plays croquet with the Queen is in danger of losing their head. You are playing croquet with the Queen. So you are in danger of losing your head."
 
-Q: *Peter Pan.* Valid or invalid? Draw its Venn diagram to check. **Smee:** "All of Captain Hook's crew carry cutlasses. Starkey carries a cutlass. So Starkey is one of Hook's crew."
+Q: Valid or invalid? Draw its Venn diagram to check. Smee says, "All of Captain Hook's crew carry cutlasses. Starkey carries a cutlass. So Starkey is one of Hook's crew."
 
-Q: *The Wizard of Oz.* Name the family, and say what the conclusion claims that the premises do not. **The Scarecrow:** "Everyone in the Emerald City says Oz is the greatest wizard in the world. So he is."
+Q: Name the family, and say what the conclusion claims that the premises do not. The Scarecrow says, "Everyone in the Emerald City says Oz is the greatest wizard in the world. So he is."
 
-Q: *Alice in Wonderland.* Which standard does it aim at? Does "proves" settle that? Judge it by its standard. **The King of Hearts:** "The letter isn't in the Knave's handwriting. That proves he disguised it. He is certainly guilty."
+Q: Which standard does it aim at? Does "proves" settle that? Judge it by its standard. The King of Hearts says, "The letter isn't in the Knave's handwriting. That proves he disguised it. He is certainly guilty."
 
 Reading:
 Answers. All four are written for the course. In *Alice in Wonderland* the Queen of Hearts orders heads cut off at the slightest offense, and at the end the Knave of Hearts is tried for stealing her tarts. In *Peter Pan*, Starkey is one of Hook's pirates. In *The Wizard of Oz*, the great Oz turns out to be an ordinary man from Omaha, hiding behind a screen.
 
-(1) **No, never: valid.** If everyone who plays croquet with the Queen is in danger, and you are playing, you are in danger. Same form as the Pier 2 argument: the part of the croquet circle outside the danger circle is shaded, so your mark is forced into the overlap, and the conclusion is in the picture. The only way out is to doubt a premise.
+The first is **valid**: no, never. If everyone who plays croquet with the Queen is in danger, and you are playing, you are in danger. Same form as the Pier 2 argument: the part of the croquet circle outside the danger circle is shaded, so your mark is forced into the overlap, and the conclusion is in the picture. The only way out is to doubt a premise.
 
-(2) **Invalid,** though its conclusion happens to be true. Same form as the Pigeon's argument. Your diagram: the part of the Hook's-crew circle outside the cutlass circle is shaded; Starkey's mark goes in the cutlass circle, on the line of the crew circle, because the premises do not say which side he is on. The conclusion is not shown. The open side of the line is a cutlass-carrier who is not one of Hook's crew.
+The second is **invalid**, though its conclusion happens to be true. Same form as the Pigeon's argument. Your diagram: the part of the Hook's-crew circle outside the cutlass circle is shaded; Starkey's mark goes in the cutlass circle, on the line of the crew circle, because the premises do not say which side he is on. The conclusion is not shown. The open side of the line is a cutlass-carrier who is not one of Hook's crew.
 
-(3) **Authority and testimony.** It goes beyond what everyone says to what is so, and leans on the premise that the people of the Emerald City are reliable about this. They were not: none of them had seen behind the screen. Being widely repeated is not the same as being reliable, a point unit 7 develops.
+The third is **authority and testimony**. It goes beyond what everyone says to what is so, and leans on the premise that the people of the Emerald City are reliable about this. They were not: none of them had seen behind the screen. Being widely repeated is not the same as being reliable, a point unit 7 develops.
 
-(4) **Likelihood, whatever the King says.** "Proves" and "certainly" are certainty words, so they settle nothing. Apply the test: could the letter be in someone else's hand and the Knave be innocent? Easily: the obvious explanation is that someone else wrote it. It is an argument to the best explanation, so it is inductive, and read charitably as aiming at likelihood, it is **weak**: "he disguised it" is one explanation among many, and not the best.
+The fourth aims at likelihood, whatever the King says. "Proves" and "certainly" are certainty words, so they settle nothing. Apply the test: could the letter be in someone else's hand and the Knave be innocent? Easily: the obvious explanation is that someone else wrote it. It is an argument to the best explanation, so it is inductive, and read charitably as aiming at likelihood, it is **weak**: "he disguised it" is one explanation among many, and not the best.
 
 Note: Five minutes at the end of class, or leave for the reading. One question per outcome, in order. Facts recorded in `course/worlds.yaml` (the Queen's croquet and her orders, Wonderland ch. 8; the trial and the letter, chs. 11–12; Starkey, Peter Pan; the Wizard as a humbug from Omaha, Oz ch. 15). Carroll's King really does argue that the letter's strange hand shows the Knave disguised it; the line here is our paraphrase, not a quotation.

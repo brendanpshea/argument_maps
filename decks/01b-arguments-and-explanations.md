@@ -189,7 +189,7 @@ A fan, years later, in a debate that never ends:
 
 > Jordan is the greatest player of all time. He reached the finals six times and won all six.
 
-**Explanation, then argument.** Nobody doubts that Jordan succeeded. Plenty of people doubt that he is the greatest.
+Nobody doubts that Jordan succeeded. Plenty of people doubt that he is the greatest.
 
 Reading:
 Two passages about the same man. In the first, Jordan takes his success as a known fact, which in 1997 it certainly was. He is not trying to convince anyone that he succeeded. He says what produced it: an explanation, and a surprising one.
@@ -237,7 +237,7 @@ From a school newsletter:
 | an argument | using a bus schedule to prove a fall the registers already show | No |
 | an explanation | saying why attendance fell | **Yes** |
 
-**Charity:** take the reading that makes best sense of what the author is doing.
+Take the reading that makes best sense of what the author is doing: that is **charity**.
 
 Reading:
 Sometimes the doubt test has nothing to go on. You don't know who wrote this, or what the readers already knew. Read as an argument, it has the writer trying to convince you of a fact the club registers already record, using the bus schedule as evidence. That is a strange thing to do. Read as an explanation, it says why the clubs emptied, which is just what a newsletter would want to say.
@@ -498,7 +498,7 @@ X2: When water enters a crack, the lime dissolves and hardens again, sealing the
 X1 + X2 => E
 ```
 
-**One shared arrow:** the lime explains nothing unless you know what it does. The remark about modern concrete is left off.
+The two explaining claims share one arrow: the lime explains nothing unless you know what it does. The remark about modern concrete is left off.
 
 Reading:
 The two explaining claims are linked. Cover the second, and "the Romans mixed in quicklime" does not tell you why the concrete lasted. Cover the first, and the account of what lime does is not about Roman concrete at all.
@@ -844,9 +844,9 @@ Note: Ten minutes, or set as the reading. The passage is written for the course;
 <!-- outcome: none -->
 
 - An **argument** says a claim is true. An **explanation** says why an accepted fact is so.
-- **Doubt test:** is the main claim treated as doubtful or as known? If unclear, read with **charity**.
-- **Explanandum:** the fact. **Explanans:** what explains it.
-- **Two questions:** is the fact real, and is this the right explanation?
+- The **doubt test**: is the main claim doubtful or known? If unclear, use **charity**.
+- The **explanandum** is the fact; the **explanans** explains it.
+- Ask the **two questions**: is the fact real? Is this the right explanation?
 - Explaining a belief never shows it false. Explaining its **evidence** can remove a reason.
 
 Reading:

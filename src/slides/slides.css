@@ -213,6 +213,11 @@ cite.ref { font-style: normal; }
 /* A single line of commentary under a stacked map is a caption: centered, not half a column. */
 .reveal .argmap-stack-text:has(> :only-child) { columns: 1; text-align: center; font-size: 0.75em; }
 
+/* One practice item: the argument's box with its question joined underneath: <div class="q-item">…</div>. */
+.reveal .q-item { margin: 0.7em 0; }
+.reveal .q-item > :is(.passage, .standard-form) { width: 100%; max-width: none; margin: 0; border-radius: 6px 6px 0 0; }
+.reveal .q-item > p.question { margin: 0; border-radius: 0 0 6px 6px; border-top: 1px solid #c9d8ea; }
+
 /* Two maps (each with its passage, if any) side by side: <div class="map-pair"><div>…</div><div>…</div></div>. */
 .reveal .map-pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1em; align-items: start; }
 

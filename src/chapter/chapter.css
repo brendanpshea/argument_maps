@@ -125,6 +125,10 @@ body { margin: 0; background: var(--ch-bg); color: var(--ch-text); font: 1.0625r
 .chapter .standard-pair { display: flex; flex-wrap: wrap; gap: 0.9rem; align-items: stretch; }
 .chapter .standard-pair .standard-form { flex: 1 1 15rem; }
 
+.chapter .q-item { margin: 1rem 0; break-inside: avoid; }
+.chapter .q-item > :is(.passage, .standard-form) { margin: 0; border-radius: 6px 6px 0 0; }
+.chapter .q-item > p.question { margin: 0; border-radius: 0 0 6px 6px; }
+
 /* ---- Marked passages: every mark is on. Tag text, underline style and weight differ, not only colour. ---- */
 .chapter .passage { margin: 0 0 0.9rem; padding: 0.5rem 1rem; line-height: 1.85; background: #fbf9f4; border-left: 6px solid #8a8f98; border-radius: 6px; font-family: var(--ch-sans); }
 .chapter .passage p { margin: 0.3rem 0; }

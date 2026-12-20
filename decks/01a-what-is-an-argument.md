@@ -430,7 +430,7 @@ Note: "So," before the conclusion is our convention; some books use three dots o
 
 <!-- outcome: 3 teach -->
 
-1. **Find the conclusion.** Write it last, after "So,".
+1. **Find the conclusion** and write it last, after "So,".
 2. **List each reason** above it, one per line.
 3. Make every line a **full sentence that stands alone**.
 4. Turn **questions and commands** into statements.
@@ -878,11 +878,11 @@ Note: Ten minutes, or set as the reading. Our translation compresses a long pass
 
 <!-- outcome: none -->
 
-- **Argument:** premises offered as reasons for a conclusion. No reason, no argument.
-- **Find the conclusion first:** what am I being asked to believe or do?
-- **Standard form:** premises, a line, the conclusion, restated by the **principle of charity**: the strongest fair reading.
+- An **argument** is premises offered as reasons for a conclusion. No reason, no argument.
+- Find the **conclusion** first.
+- Restate it in **standard form**: premises, a line, the conclusion, with the **principle of charity**: the strongest fair reading.
 - **A map** shows whether premises work separately or together.
-- **Two questions, in order:** would the premises support the conclusion? Are they true?
+- Ask the **two questions**, in order: would the premises support the conclusion? Are they true?
 
 Reading:
 If you remember one thing, remember the order of work: find the conclusion, find the reasons, set them out, and only then judge. Most bad criticism of arguments comes from skipping straight to the last step.

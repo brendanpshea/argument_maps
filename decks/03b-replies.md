@@ -14,13 +14,13 @@ Note: 75 minutes. Opening: the hearing on Data 3 · What a reply can do, with on
 
 <img class="sticker" src="deck-images/extra/android-witness.png" alt="A cartoon android with a smooth silver face, in a plain blue uniform, sitting upright in a wooden witness chair with its hands folded">
 
-*Star Trek: The Next Generation.* A scientist, Maddox, wants to take apart Data, an android officer, to learn how to build more. A hearing must decide whether Data can refuse.
+In *Star Trek: The Next Generation*, a scientist, Maddox, wants to take apart Data, an android officer, to learn how to build more. A hearing must decide whether Data can refuse.
 
 ```passage
 **Maddox:** [p1: Data is a machine, designed and built by a man]. [p2: Whatever people make is property, not a person]. {So} [c: Data is property, and he can be taken apart for study].
 ```
 
-**This lecture's question:** once someone has objected to an argument, how do you tell whether the objection has been answered?
+This lecture asks: once someone has objected to an argument, how do you tell whether the objection has been answered?
 
 Q: How would you answer this argument? Write down your answer, and say which part of the argument it aims at.
 
@@ -279,11 +279,11 @@ Note: Reference if short of time. Written for the course. Two maps side by side;
 
 <!-- outcome: 1, 2 model -->
 
-**The Lisbon argument (2B):** thousands of innocent people died in the 1755 earthquake, so no good and all-powerful God is watching over the world.
+The **Lisbon argument** (2B) is that thousands of innocent people died in the 1755 earthquake, so no good and all-powerful God is watching over the world.
 
-**Augustine's reply (3A):** suffering is the price of a world with free creatures in it.
+**Augustine's reply** (3A) is that suffering is the price of a world with free creatures in it.
 
-**The critics' rebuttal:** no free creature caused the earthquake.
+The critics' **rebuttal** is that no free creature caused the earthquake.
 
 ```argmap
 C*: No good and all-powerful God is watching over the world
@@ -322,11 +322,11 @@ Note: Four clicks: the free-will reply with its supplied premise (2), the critic
 
 Do: Does each last reply say the objection is false (deny it), say it is true but doesn't hurt the argument (falls short), or accept it and change the plan (concede and repair)?
 
-Q: *The Martian.* **Johanssen:** "The new course gets us home a month sooner, so let's take it." **Beck:** "It passes too close to the sun for our heat shields." **Johanssen:** "It stays farther out than our last mission did, and the shields held then."
+Q: **Johanssen:** "The new course gets us home a month sooner, so let's take it." **Beck:** "It passes too close to the sun for our heat shields." **Johanssen:** "It stays farther out than our last mission did, and the shields held then."
 
-Q: *Dune.* **Leto:** "Keep the old crews on the spice harvesters: they know the desert best." **Thufir:** "Until last month they worked for our enemies." **Leto:** "True, but they were paid to harvest, not to fight, and we pay better."
+Q: **Leto:** "Keep the old crews on the spice harvesters: they know the desert best." **Thufir:** "Until last month they worked for our enemies." **Leto:** "True, but they were paid to harvest, not to fight, and we pay better."
 
-Q: *Star Wars.* **Padmé:** "Hold the peace talks here on Naboo: it's neutral ground, with room for every delegation." **Bail:** "Two delegations refuse to travel this far." **Padmé:** "Then those two join by hologram."
+Q: **Padmé:** "Hold the peace talks here on Naboo: it's neutral ground, with room for every delegation." **Bail:** "Two delegations refuse to travel this far." **Padmé:** "Then those two join by hologram."
 
 Reading:
 Three exchanges, three different stories, each written for this course. Decide on all three before reading on.
@@ -345,7 +345,7 @@ Note: Five minutes. All three are written for the course and describe the storie
 
 <!-- outcome: 2 teach -->
 
-> **? CHALLENGED**: an objection to this box still stands. **✓ ANSWERED**: every objection to it has been rebutted.
+> A box marked **? CHALLENGED** has an objection that still stands. A box marked **✓ ANSWERED** has had every objection to it rebutted.
 
 | The marks tell you | The marks do not tell you |
 |---|---|
@@ -448,9 +448,9 @@ Note: Four clicks: the argument's marks; Eliza's objection and its supplied prem
 
 Do: Map each exchange, replies included. Which boxes end up challenged, and which answered?
 
-Q: *Star Trek.* **Sulu:** "The ion storm ahead is drifting away from us, so we can hold our course." **Chekov:** "The sensors show it turning back toward us." **Sulu:** "That reading came from the faulty sensor. The two working ones show it drifting away."
+Q: **Sulu:** "The ion storm ahead is drifting away from us, so we can hold our course." **Chekov:** "The sensors show it turning back toward us." **Sulu:** "That reading came from the faulty sensor. The two working ones show it drifting away."
 
-Q: *The Martian.* **Teddy:** "We should tell the press tonight that the rescue plan is approved: the flight team signed off on it." **Annie:** "They signed off on the first half only. The second half is still being checked." **Teddy:** "Annie, you worry about everything."
+Q: **Teddy:** "We should tell the press tonight that the rescue plan is approved: the flight team signed off on it." **Annie:** "They signed off on the first half only. The second half is still being checked." **Teddy:** "Annie, you worry about everything."
 
 Reading:
 Draw both maps before reading on.
@@ -1109,20 +1109,20 @@ Note: Four clicks. Written for the course; the step-by-step model for the proced
 
 Do: Is each debate settled, open or stalled? What is left standing?
 
-Q: *Dune.* **Duncan:** "Your stillsuit is torn at the knee, so it won't keep you alive out in the desert." **Paul:** "It's fine." **Duncan:** "It's torn."
+Q: **Duncan:** "Your stillsuit is torn at the knee, so it won't keep you alive out in the desert." **Paul:** "It's fine." **Duncan:** "It's torn."
 
-Q: *The Martian.* **Vogel:** "The water recycler has failed, so we must ration water." **Beck:** "It hasn't failed. The tank is full: I checked it by hand twice." **Vogel:** "You're right. I was reading the spare gauge, and it's broken too."
+Q: **Vogel:** "The water recycler has failed, so we must ration water." **Beck:** "It hasn't failed. The tank is full: I checked it by hand twice." **Vogel:** "You're right. I was reading the spare gauge, and it's broken too."
 
-Q: *Star Trek.* **Seven:** "The Doctor is a program, so he cannot truly care about his patients." **Chakotay:** "He has risked his own program to save them, again and again." **Seven:** "A program can be written to risk itself." **Chakotay:** "Then how could anyone show they care, except by what they do?"
+Q: **Seven:** "The Doctor is a program, so he cannot truly care about his patients." **Chakotay:** "He has risked his own program to save them, again and again." **Seven:** "A program can be written to risk itself." **Chakotay:** "Then how could anyone show they care, except by what they do?"
 
 Reading:
 Use the procedure: map, check each move, read what is left standing. Decide on all three before reading on.
 
-(1) **Stalled.** Duncan's argument rests on a stated premise, that the suit is torn. Paul's "It's fine" is a bare denial: it gives no reason, so it gets no arrow, and Duncan's repeat adds nothing either. Nothing has been objected to with a reason, so nothing has changed since Duncan spoke. What it needs is a look at the knee.
+(1) This one is **stalled**. Duncan's argument rests on a stated premise, that the suit is torn. Paul's "It's fine" is a bare denial: it gives no reason, so it gets no arrow, and Duncan's repeat adds nothing either. Nothing has been objected to with a reason, so nothing has changed since Duncan spoke. What it needs is a look at the knee.
 
-(2) **Settled.** Beck's reply lands on Vogel's premise that the recycler has failed, with a reason (two checks by hand). Vogel concedes, and gives a reason of his own for his mistake. Nothing is left in dispute. Notice that a debate can be settled against the person who started it.
+(2) This one is **settled**. Beck's reply lands on Vogel's premise that the recycler has failed, with a reason (two checks by hand). Vogel concedes, and gives a reason of his own for his mistake. Nothing is left in dispute. Notice that a debate can be settled against the person who started it.
 
-(3) **Open.** Chakotay objects to the step of Seven's argument (supply "a program cannot truly care"): the Doctor's actions are those of someone who cares. Seven replies that a program could be written to act that way. Chakotay's last move says Seven's reply falls short: it needs "what someone does shows nothing about caring", which would mean we could never tell that anyone cares. Nobody has answered that yet, and each move has added a new reason. The debate is open, much like the one about Data.
+(3) This one is **open**. Chakotay objects to the step of Seven's argument (supply "a program cannot truly care"): the Doctor's actions are those of someone who cares. Seven replies that a program could be written to act that way. Chakotay's last move says Seven's reply falls short: it needs "what someone does shows nothing about caring", which would mean we could never tell that anyone cares. Nobody has answered that yet, and each move has added a new reason. The debate is open, much like the one about Data.
 
 Note: Six minutes. All three are written for the course; nothing is quoted. A stillsuit is the *Dune* desert suit that recycles the body's water; Vogel and Beck are *Hermes* crew in *The Martian*; Seven of Nine is a crew member, Chakotay the first officer, and the Doctor the ship's holographic physician in *Star Trek: Voyager*.
 
@@ -1174,11 +1174,11 @@ Note: Reference.
 
 <!-- .slide: class="compact" -->
 
-Q: *Star Wars.* What does the reply do? Which boxes end up challenged, and which answered? **Cassian:** "Land behind the moon: their sensors can't see past it." **Jyn:** "They built a sensor station there last month." **Cassian:** "Our raid destroyed it last week."
+Q: What does the reply do? Which boxes end up challenged, and which answered? **Cassian:** "Land behind the moon: their sensors can't see past it." **Jyn:** "They built a sensor station there last month." **Cassian:** "Our raid destroyed it last week."
 
-Q: *The Martian.* Map the whole exchange. **Mitch:** "Tell the crew Watney is alive: they have a right to know." **Teddy:** "It could distract them in the riskiest part of the flight." **Mitch:** "That ends Friday. We tell them Saturday."
+Q: Map the whole exchange. **Mitch:** "Tell the crew Watney is alive: they have a right to know." **Teddy:** "It could distract them in the riskiest part of the flight." **Mitch:** "That ends Friday. We tell them Saturday."
 
-Q: *Star Trek.* Is this debate settled, open or stalled? What is left standing? **Sisko:** "The colony sent a distress call, so we must answer." **Kira:** "It uses a code retired ten years ago." **Sisko:** "Remote colonies still use old codes." **Kira:** "Then why does it repeat every eleven seconds, like a recording?"
+Q: Is this debate settled, open or stalled? What is left standing? **Sisko:** "The colony sent a distress call, so we must answer." **Kira:** "It uses a code retired ten years ago." **Sisko:** "Remote colonies still use old codes." **Kira:** "Then why does it repeat every eleven seconds, like a recording?"
 
 Reading:
 Answers. All three are written for the course; nothing is quoted.
@@ -1187,7 +1187,7 @@ Answers. All three are written for the course; nothing is quoted.
 
 (2) Mitch's argument: the crew have a right to know, so tell them Watney is alive. Teddy's objection lands on the step (supply "it is right to tell them now"): the news could distract them at a dangerous time. Mitch **concedes and repairs**: he narrows the conclusion to "tell them Saturday". The repair is a new argument (they have a right to know, and by Saturday the news cannot distract them, so tell them Saturday), and Teddy's objection has nothing left to aim at in it.
 
-(3) **Open.** Kira's first objection doubts the premise that the colony is really calling. Sisko's reply says it falls short (an old code does not mean a fake call, because distant colonies use old codes). But Kira's new objection lands on the same premise with a new reason, and nobody has answered it yet. Something stands, and new reasons are still coming.
+(3) This one is **open**. Kira's first objection doubts the premise that the colony is really calling. Sisko's reply says it falls short (an old code does not mean a fake call, because distant colonies use old codes). But Kira's new objection lands on the same premise with a new reason, and nobody has answered it yet. Something stands, and new reasons are still coming.
 
 Note: Five minutes at the end of class, or leave for the reading. Question 1 covers outcomes 1 and 2, question 2 outcome 3, question 3 outcome 4. Teddy and Mitch are NASA officials in *The Martian*; whether to tell the crew is part of the story, the words are ours. Sisko commands the space station in *Star Trek: Deep Space Nine*, and Kira is his first officer.
 

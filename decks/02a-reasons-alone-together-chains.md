@@ -443,7 +443,7 @@ Note: If a student drew one shared arrow for Mill, ask them to cover P2 and read
 <div style="display: flex; gap: 1em; align-items: flex-start;">
 <div style="flex: 1; min-width: 0;">
 
-**Weaker reading:** one shared arrow
+The weaker reading: one shared arrow
 
 ```argmap
 C*: Silas should not run his horse on Tuesday
@@ -455,7 +455,7 @@ P1 + P2 -> C
 </div>
 <div style="flex: 1; min-width: 0;">
 
-**Stronger reading:** two arrows
+The stronger reading: two arrows
 
 ```argmap
 C*: Silas should not run his horse on Tuesday
@@ -985,11 +985,11 @@ Note: If students drew A and B on one shared arrow, ask: with the dog covered, i
 
 <!-- outcome: none -->
 
-- **Cover test,** premise by premise: even a weak reason alone gets its own arrow.
-- A failed **separate** reason leaves the others standing. A failed **shared** premise takes the whole arrow.
+- The **cover test**, premise by premise: a weak reason alone gets its own arrow.
+- A failed **separate** reason leaves the others standing; a failed **shared** premise takes the arrow.
 - An **intermediate conclusion** is argued for, then used as a premise: a **chain**, as strong as its weakest link.
-- Shape unclear? **Charity:** map the stronger reading.
-- Map long arguments **from the top down**, level by level.
+- Shape unclear? Use **charity** and map the stronger reading.
+- Map long arguments **from the top down**.
 
 Reading:
 If you remember one thing, remember to ask of every premise: what happens to the conclusion if this one is false? The shape of the map answers that question, and it tells you where to push when you disagree.

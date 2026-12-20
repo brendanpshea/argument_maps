@@ -102,6 +102,10 @@ O -x C
 Wrap them in `<div class="map-pair">` with each map (and its passage, if it has one) in its own
 inner `<div>`, leaving a blank line after each opening tag and before each closing tag.
 
+A practice item about an argument: wrap the `passage` (or `standard`) block and its one `Q:` in
+`<div class="q-item">` … `</div>` (blank lines inside, as with `map-pair`). The box and the question
+are drawn as one card. Do not add "Item 1": the question numbers itself.
+
 ### How a map slide is laid out
 
 You don't choose a layout. When the text on a slide would squeeze its map, the slide tries two

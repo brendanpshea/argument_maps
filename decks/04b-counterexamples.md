@@ -113,11 +113,11 @@ blanks: on
 Reading:
 The last slide defined a counterexample. To find one, you first need to see an argument's **form**, and this slide teaches how, in three steps that are printed on the slide. An argument's sentences are made of two kinds of words. **Logical words** carry the structure: words such as *all*, *every*, *no*, *not*, *is*, *are* and *so* (and, in the next unit, *if*, *or* and *and*). **Content** words say what the argument is about. The form is what you get when you keep the logical words and put a letter in place of each piece of content. In everyday speech the form is often hidden, and finding it takes three steps, which you will use all through this lecture. Take this one: "Every member of the swim team has a locker key. Helen is on the swim team. So she has a locker key."
 
-**Step 1: read the argument plainly.** Say what it claims, in order: a premise about the whole swim team, a premise about Helen, and a conclusion about Helen.
+First, read the argument plainly: say what it claims, in order: a premise about the whole swim team, a premise about Helen, and a conclusion about Helen.
 
-**Step 2: find the content**: the groups and the things the argument is about, here two groups (swim-team members, and people with a locker key) and one individual (Helen). This is where the work is, because the speaker may name the same content in different ways. "On the swim team" and "member of the swim team" are the same group; "has a locker key" and "someone with a locker key" are the same group too. Choose one name for each, and use it every time. In the grid's first column, each piece of content is a coloured chip, named one way.
+Second, find the content: the groups and the things the argument is about, here two groups (swim-team members, and people with a locker key) and one individual (Helen). This is where the work is, because the speaker may name the same content in different ways. "On the swim team" and "member of the swim team" are the same group; "has a locker key" and "someone with a locker key" are the same group too. Choose one name for each, and use it every time. In the grid's first column, each piece of content is a coloured chip, named one way.
 
-**Step 3: keep the logical words, and put a letter for each piece of content.** In that same column, "Logical words marked", the logical words are highlighted: *every*, *is*, *so*. In the next column they stay exactly where they are, and each piece of content becomes a letter: A for swim-team members, B for people with a locker key, x for Helen. What is left is the form: all A are B; x is an A; so x is a B. The letters are only labels for the blanks where content used to be; the one rule is that the same content gets the same letter wherever it appears. One more thing: the same logical word can be said several ways. "Every", "any", "whoever" and "everything that" all do the job of "all"; "none" and "nothing that" do the job of "no". So in the form we write each one a single way: "every swim-team member" becomes "all A".
+Third, keep the logical words, and put a letter for each piece of content. In that same column, "Logical words marked", the logical words are highlighted: *every*, *is*, *so*. In the next column they stay exactly where they are, and each piece of content becomes a letter: A for swim-team members, B for people with a locker key, x for Helen. What is left is the form: all A are B; x is an A; so x is a B. The letters are only labels for the blanks where content used to be; the one rule is that the same content gets the same letter wherever it appears. One more thing: the same logical word can be said several ways. "Every", "any", "whoever" and "everything that" all do the job of "all"; "none" and "nothing that" do the job of "no". So in the form we write each one a single way: "every swim-team member" becomes "all A".
 
 Now look at the table under the grid: "I got the lunch special, and soup comes free with it. So my soup is free." It sounds nothing like the swim team. But take the steps. The content is two groups, people who order the lunch special (A) and people who get free soup (B), and one individual, the speaker (x). "My soup is free" is "I get free soup", named the same way as in the premise. Keep the logical words, put in the letters: I am one who ordered the special; everyone who orders the special gets free soup; so I get free soup. That is x is an A; all A are B; so x is a B: the **same form**, with the premises in the other order. (The order of the premises never matters.) Arguments that sound quite different can share a form. The next slide says why that matters.
 
@@ -188,11 +188,11 @@ This slide puts the last three slides together into one method. Finding the form
 
 Here is a start-up's pitch to investors: "Every company that made it big had a charismatic founder. Our founder is charismatic. So we're going to make it big." (A **charismatic** person has a personality that draws people to them.) Investors hear pitches like this every day. Here is the whole **method of counterexample**, five steps, on the pitch.
 
-**Steps 1–3: find the form.** Read it plainly (step 1). The content (step 2) is two groups, companies that made it big (A) and companies with a charismatic founder (B), and one individual, the start-up (x); "our founder is charismatic" says that the start-up is one with a charismatic founder, the same group as in the first premise. Keep the logical words, every, is and so, and put in the letters (step 3): all A are B; x is a B; so x is an A.
+Steps 1–3 find the form. Read it plainly (step 1). The content (step 2) is two groups, companies that made it big (A) and companies with a charismatic founder (B), and one individual, the start-up (x); "our founder is charismatic" says that the start-up is one with a charismatic founder, the same group as in the first premise. Keep the logical words, every, is and so, and put in the letters (step 3): all A are B; x is a B; so x is an A.
 
-**Step 4: fill in new content that makes the premises plainly true.** Keep the logical words; change the content. Choose groups everyone knows, and a premise with no exceptions. A: whales. B: mammals. x: Bessie the cow. All whales are mammals: true. Bessie the cow is a mammal: true. (Avoid premises with exceptions. "Every dog has four legs" would not do: a three-legged dog makes it false.)
+For step 4, fill in new content that makes the premises plainly true. Keep the logical words; change the content. Choose groups everyone knows, and a premise with no exceptions. A: whales. B: mammals. x: Bessie the cow. All whales are mammals: true. Bessie the cow is a mammal: true. (Avoid premises with exceptions. "Every dog has four legs" would not do: a three-legged dog makes it false.)
 
-**Step 5: is the conclusion plainly false?** "So Bessie the cow is a whale." Nobody believes that. Then the filling is a **counterexample to the form**: the form has carried true premises to a false conclusion, so it gives no guarantee, and the pitch's step, which has the same form, is **invalid**. In ordinary talk the method sounds like this: "That's like saying a cow is a whale because they're both mammals." It is one of the oldest moves in argument, and it needs no diagram, only a parallel case anyone can see is wrong.
+For step 5, ask whether the conclusion is plainly false. "So Bessie the cow is a whale." Nobody believes that. Then the filling is a **counterexample to the form**: the form has carried true premises to a false conclusion, so it gives no guarantee, and the pitch's step, which has the same form, is **invalid**. In ordinary talk the method sounds like this: "That's like saying a cow is a whale because they're both mammals." It is one of the oldest moves in argument, and it needs no diagram, only a parallel case anyone can see is wrong.
 
 What this shows: the pitch's premises could both be true and its conclusion false, so they do not guarantee that the start-up will make it big: the step is invalid. It does not show that the start-up will fail. Plenty of companies with charismatic founders do make it big; the premises just cannot promise it.
 
@@ -263,11 +263,11 @@ truth: true | true | false
 Reading:
 Same five steps again, on an everyday argument. What is new is step 2: the argument names one piece of content two ways ("banned" and "allowed"), and a *not* is hidden inside one of them. At this school bake sale, children with peanut allergies make peanuts off-limits: "Everything with peanuts in it is banned from the bake sale. This tray of oat bars has no peanuts in it. So it's allowed."
 
-**Steps 1–3: find the form.** The content is two groups, things with peanuts (A) and things banned from the sale (B), and one individual, the tray of oat bars (x). Step 2 does the work: each piece of content must be named the same way each time. "Has no peanuts in it" is "is not a thing with peanuts": the "no" is a logical word, *not*, and the content is the peanut group again. "Is allowed" is "is not banned": being allowed is just not being banned, so the content is the banned group again, with a *not* in front. Keep the logical words (every, is, not, so) and put in the letters: all A are B; x is not an A; so x is not a B.
+Steps 1–3 find the form. The content is two groups, things with peanuts (A) and things banned from the sale (B), and one individual, the tray of oat bars (x). Step 2 does the work: each piece of content must be named the same way each time. "Has no peanuts in it" is "is not a thing with peanuts": the "no" is a logical word, *not*, and the content is the peanut group again. "Is allowed" is "is not banned": being allowed is just not being banned, so the content is the banned group again, with a *not* in front. Keep the logical words (every, is, not, so) and put in the letters: all A are B; x is not an A; so x is not a B.
 
-**Step 4: fill in new content** that makes both premises plainly true. A: cats. B: animals. x: this dog. All cats are animals: true. This dog is not a cat: true.
+For step 4, fill in new content that makes both premises plainly true. A: cats. B: animals. x: this dog. All cats are animals: true. This dog is not a cat: true.
 
-**Step 5: is the conclusion plainly false?** "So this dog is not an animal." Yes. The form has carried true premises to a false conclusion: a counterexample to the form, so the step is **invalid**. Said the ordinary way: "that's like saying a dog isn't an animal because it isn't a cat."
+For step 5, ask whether the conclusion is plainly false. "So this dog is not an animal." Yes. The form has carried true premises to a false conclusion: a counterexample to the form, so the step is **invalid**. Said the ordinary way: "that's like saying a dog isn't an animal because it isn't a cat."
 
 Now go back to the bake sale. The counterexample to the form points to a story about the oat bars themselves: they could be banned for some other reason, such as a nut other than peanuts, or no ingredient label. But the method shows only *that* the step can fail. It does not show that the oat bars are banned. They may be fine. This argument comes back as a Venn diagram.
 
@@ -302,11 +302,11 @@ truth: true | true | false
 Reading:
 The last worked example for the method. The steps are the same; what is new is that the argument links three groups and mentions no individual, so its form needs three letters (A, B, C) and no x. Here it is: "Every cook at this diner tastes the food while cooking. Every good chef tastes the food while cooking. So every cook at this diner is a good chef."
 
-**Steps 1–3: find the form.** The content is three groups: cooks at this diner (A), people who taste the food while cooking (B; "tasters", for short) and good chefs (C); there is no individual. Keep the logical words, every, is and so, and put in the letters: all A are B; all C are B; so all A are C. Both premises put a group inside B, and the conclusion says one of those groups is inside the other.
+Steps 1–3 find the form. The content is three groups: cooks at this diner (A), people who taste the food while cooking (B; "tasters", for short) and good chefs (C); there is no individual. Keep the logical words, every, is and so, and put in the letters: all A are B; all C are B; so all A are C. Both premises put a group inside B, and the conclusion says one of those groups is inside the other.
 
-**Step 4: fill in new content** that makes both premises plainly true. A: cows. B: mammals. C: whales. All cows are mammals; all whales are mammals. Both true, no exceptions.
+For step 4, fill in new content that makes both premises plainly true. A: cows. B: mammals. C: whales. All cows are mammals; all whales are mammals. Both true, no exceptions.
 
-**Step 5: is the conclusion plainly false?** "So all cows are whales." Yes. So the form is no guarantee, and the step is **invalid**. Being in the same big group (mammals; people who taste as they cook) does not put two groups inside each other. Plenty of mediocre cooks taste their food too.
+For step 5, ask whether the conclusion is plainly false. "So all cows are whales." Yes. So the form is no guarantee, and the step is **invalid**. Being in the same big group (mammals; people who taste as they cook) does not put two groups inside each other. Plenty of mediocre cooks taste their food too.
 
 The same filling worked for the start-up pitch, with small changes. That is normal: a handful of well-known groups (whales, cows, mammals; squares, rectangles; cats, dogs, animals) will make a counterexample to almost any invalid form. Keep them in your pocket.
 
@@ -365,26 +365,26 @@ Note: The "if" example is shown plain first; then its form and new content (one 
 
 Do: Find the content, named the same way each time. Keep the logical words; write a letter for each piece of content. Then say which two arguments share a form.
 
-Q: *Wonderland.* **Alice:** "Everything the Duchess's cook makes is full of pepper. This soup was made by the cook. So it's full of pepper."
+Q: Alice says, "Everything the Duchess's cook makes is full of pepper. This soup was made by the cook. So it's full of pepper."
 
-Q: *Oz.* **The Lion:** "Every Kalidah has long, sharp claws. That beast has long, sharp claws. So it's a Kalidah."
+Q: The Lion says, "Every Kalidah has long, sharp claws. That beast has long, sharp claws. So it's a Kalidah."
 
-Q: *Peter Pan.* **Peter:** "No fairy is bigger than my hand. Tink is a fairy. So she isn't bigger than my hand."
+Q: Peter says, "No fairy is bigger than my hand. Tink is a fairy. So she isn't bigger than my hand."
 
-Q: *Looking-Glass.* **The Gnat:** "That's a Bread-and-butter-fly, and every Bread-and-butter-fly lives on weak tea with cream in it. So that one lives on weak tea with cream."
+Q: The Gnat says, "That's a Bread-and-butter-fly, and every Bread-and-butter-fly lives on weak tea with cream in it. So that one lives on weak tea with cream."
 
 Reading:
 This practice is steps 1 to 3 alone: finding the form, as on the swim-team slide. In *Alice in Wonderland*, the Duchess's cook puts so much pepper in the soup that everyone in the kitchen sneezes. In *The Wizard of Oz*, the Lion warns his friends about the Kalidahs, monstrous beasts with bodies like bears, heads like tigers and long, sharp claws. In *Peter Pan*, Tinker Bell ("Tink") is a fairy no longer than your hand. In *Through the Looking-Glass*, a Gnat tells Alice about the insects of the Looking-Glass country, among them the Bread-and-butter-fly, whose wings are thin slices of bread-and-butter and which lives on weak tea with cream in it. Do all four before reading on. No counterexamples yet: only the form.
 
-(1) The content: things the cook makes (A), things full of pepper (B), and the soup (x). With the content named one way: all things the cook makes are things full of pepper; this soup is a thing the cook made; so this soup is a thing full of pepper. **Form:** all A are B; x is an A; so x is a B (the swim-team form).
+(1) The content: things the cook makes (A), things full of pepper (B), and the soup (x). With the content named one way: all things the cook makes are things full of pepper; this soup is a thing the cook made; so this soup is a thing full of pepper. The form is all A are B; x is an A; so x is a B (the swim-team form).
 
-(2) The content: Kalidahs (A), beasts with long, sharp claws (B), and that beast (x). With the content named one way: all Kalidahs are beasts with long, sharp claws; that beast is a beast with long, sharp claws; so that beast is a Kalidah. **Form:** all A are B; x is a B; so x is an A.
+(2) The content: Kalidahs (A), beasts with long, sharp claws (B), and that beast (x). With the content named one way: all Kalidahs are beasts with long, sharp claws; that beast is a beast with long, sharp claws; so that beast is a Kalidah. The form is all A are B; x is a B; so x is an A.
 
-(3) The content: fairies (A), things bigger than Peter's hand (B), and Tink (x). The logical words are *no*, *is*, *not* and *so*: "isn't bigger than my hand" is "is not a thing bigger than my hand", with the *not* kept. With the content named one way: no fairies are things bigger than Peter's hand; Tink is a fairy; so Tink is not a thing bigger than Peter's hand. **Form:** no A are B; x is an A; so x is not a B.
+(3) The content: fairies (A), things bigger than Peter's hand (B), and Tink (x). The logical words are *no*, *is*, *not* and *so*: "isn't bigger than my hand" is "is not a thing bigger than my hand", with the *not* kept. With the content named one way: no fairies are things bigger than Peter's hand; Tink is a fairy; so Tink is not a thing bigger than Peter's hand. The form is no A are B; x is an A; so x is not a B.
 
-(4) The content: Bread-and-butter-flies (A), things that live on weak tea with cream (B), and that insect (x). With the content named one way: that insect is a Bread-and-butter-fly; all Bread-and-butter-flies are things that live on weak tea with cream; so that insect is a thing that lives on weak tea with cream. **Form:** x is an A; all A are B; so x is a B.
+(4) The content: Bread-and-butter-flies (A), things that live on weak tea with cream (B), and that insect (x). With the content named one way: that insect is a Bread-and-butter-fly; all Bread-and-butter-flies are things that live on weak tea with cream; so that insect is a thing that lives on weak tea with cream. The form is x is an A; all A are B; so x is a B.
 
-**Items 1 and 4 share a form** (all A are B; x is an A; so x is a B), even though item 4 gives its premises in the other order (the order never matters). Notice that items 2 and 4 are both about creatures and sound alike, yet their forms differ: the form is in the logical words that link the content, not in what the argument is about. The next slide asks you to break invalid forms like item 2's.
+Arguments 1 and 4 share a form (all A are B; x is an A; so x is a B), even though argument 4 gives its premises in the other order (the order never matters). Notice that arguments 2 and 4 are both about creatures and sound alike, yet their forms differ: the form is in the logical words that link the content, not in what the argument is about. The next slide asks you to break invalid forms like argument 2's.
 
 Note: Five minutes. All four written for the course; facts recorded in `course/worlds.yaml` (the pepper, Wonderland ch. 6; the Kalidahs, Oz ch. 7; Tink's size, Peter Pan ch. 3; the Bread-and-butter-fly, Looking-Glass ch. 3). No counterexample building on this slide: the point is steps 1–3 alone. Watch the logical words in item 3 ("no" and "isn't": both kept, as *no* and *not*) and the order in item 4. "Everything", "every" and "no" are said several ways; in the form each is written one way.
 
@@ -398,20 +398,20 @@ Note: Five minutes. All four written for the course; facts recorded in `course/w
 
 Do: Use the five steps. Read it plainly; find the content; keep the logical words and write the form with letters; fill in new content that makes the premises plainly true; is the conclusion plainly false? If nothing works, say what that shows.
 
-Q: *Oz.* **The Scarecrow:** "Everyone who breathes the scent of these poppies falls asleep. The Lion has fallen asleep. So he has breathed their scent."
+Q: The Scarecrow says, "Everyone who breathes the scent of these poppies falls asleep. The Lion has fallen asleep. So he has breathed their scent."
 
-Q: *Looking-Glass.* **Humpty Dumpty:** "Every birthday present comes with a card. This cravat was not a birthday present. So it came without a card."
+Q: Humpty Dumpty says, "Every birthday present comes with a card. This cravat was not a birthday present. So it came without a card."
 
-Q: *Peter Pan.* **Wendy:** "Every grown-up has forgotten how to fly. Mother is a grown-up. So Mother has forgotten how to fly."
+Q: Wendy says, "Every grown-up has forgotten how to fly. Mother is a grown-up. So Mother has forgotten how to fly."
 
 Reading:
 This practice adds steps 4 and 5: all five steps, as on the start-up, bake-sale and diner slides. In L. Frank Baum's *The Wonderful Wizard of Oz*, Dorothy and her friends cross a field of red poppies whose scent sends people to sleep; the Scarecrow, stuffed with straw, does not breathe and stays awake. In *Through the Looking-Glass*, Humpty Dumpty boasts of his cravat (a kind of necktie), a present from the White King and Queen that was not for his birthday. In *Peter Pan*, children can fly to Neverland, and Wendy is the oldest of the Darling children. Decide on all three before reading on.
 
-(1) **Invalid.** With the content named one way: all those who breathe the scent of the poppies are those who fall asleep; the Lion is one who fell asleep; so the Lion is one who breathed the scent. The form: all A are B; x is a B; so x is an A, the same form as the start-up pitch. New content: all whales are mammals; Bessie the cow is a mammal; so Bessie is a whale. Notice that the Scarecrow's conclusion may well be true (the Lion was in the poppy field). The counterexample shows only that his premises do not guarantee it: the Lion could have fallen asleep because he was tired.
+(1) The step is **invalid**. With the content named one way: all those who breathe the scent of the poppies are those who fall asleep; the Lion is one who fell asleep; so the Lion is one who breathed the scent. The form: all A are B; x is a B; so x is an A, the same form as the start-up pitch. New content: all whales are mammals; Bessie the cow is a mammal; so Bessie is a whale. Notice that the Scarecrow's conclusion may well be true (the Lion was in the poppy field). The counterexample shows only that his premises do not guarantee it: the Lion could have fallen asleep because he was tired.
 
-(2) **Invalid.** With the content named one way ("came without a card" is "is not a thing that comes with a card"): all birthday presents are things that come with a card; the cravat is not a birthday present; so the cravat is not a thing that comes with a card. The form: all A are B; x is not an A; so x is not a B, the bake-sale form. New content: all cats are animals; my goldfish is not a cat; so my goldfish is not an animal.
+(2) The step is **invalid**. With the content named one way ("came without a card" is "is not a thing that comes with a card"): all birthday presents are things that come with a card; the cravat is not a birthday present; so the cravat is not a thing that comes with a card. The form: all A are B; x is not an A; so x is not a B, the bake-sale form. New content: all cats are animals; my goldfish is not a cat; so my goldfish is not an animal.
 
-(3) **No new content works.** The form: all A are B; x is an A; so x is a B. Every filling with true premises has a true conclusion. That alone proves nothing, but the Venn diagram, next, does: once the part of the grown-up circle outside the forgetters' circle is shaded, Mother's mark is forced into the overlap, and there is no line for it to sit on. **Valid.** (Whether the first premise is true is another question.)
+(3) No new content works. The form: all A are B; x is an A; so x is a B. Every filling with true premises has a true conclusion. That alone proves nothing, but the Venn diagram, next, does: once the part of the grown-up circle outside the forgetters' circle is shaded, Mother's mark is forced into the overlap, and there is no line for it to sit on. The step is **valid**. (Whether the first premise is true is another question.)
 
 Note: Five minutes. All three written for the course; facts recorded in `course/worlds.yaml` (the poppy field, Oz ch. 8; Humpty Dumpty's cravat as an un-birthday present, Looking-Glass ch. 6; grown-ups forget how to fly, Peter Pan ch. 17). Item 3 is there to make students say "no counterexample found shows nothing yet"; the Venn diagram on the next slides is the check that settles it.
 
@@ -430,9 +430,9 @@ The bake-sale argument again: "Everything with peanuts is banned. The oat bars h
 
 - **Draw** a circle per group. "All A are B": shade the part of A outside B.
 - **Place** x's mark; if the premises leave two places open, put it **on the line**.
-- **Look.** Conclusion shown: **valid**. Not shown: **invalid**, and the open side of the line is a counterexample.
+- Conclusion **shown**: **valid**. Not shown: **invalid**, and the open side of the line is a counterexample.
 
-<p class="fragment" data-fragment-index="1"><strong>The form:</strong> all A are B; x is not an A; so x is not a B.</p>
+<p class="fragment" data-fragment-index="1">The <strong>form</strong> is all A are B; x is not an A; so x is not a B.</p>
 
 ```venn
 A: things with peanuts | thing with peanuts
@@ -449,9 +449,9 @@ The method of counterexample can show that a step is invalid, but never that it 
 
 Use it after finding the form. The bake-sale argument has the form all A are B; x is not an A; so x is not a B, with A for things with peanuts, B for things banned from the sale, and x for the tray of oat bars. Now draw the form's diagram, the 4A way.
 
-**Draw a circle for each group,** overlapping, inside a frame that stands for everything else. **Draw each premise.** "All things with peanuts are banned" says there is nothing in the peanut circle outside the banned circle, so that part is shaded: empty. "The tray has no peanuts" puts the tray's mark outside the peanut circle. That leaves two places it could be: inside the banned circle (banned without peanuts) or outside both circles (neither). The premises do not say which, so the mark sits **on the line** between them, as in 4A.
+First, draw a circle for each group, overlapping, inside a frame that stands for everything else. Next, draw each premise. "All things with peanuts are banned" says there is nothing in the peanut circle outside the banned circle, so that part is shaded: empty. "The tray has no peanuts" puts the tray's mark outside the peanut circle. That leaves two places it could be: inside the banned circle (banned without peanuts) or outside both circles (neither). The premises do not say which, so the mark sits **on the line** between them, as in 4A.
 
-**Look.** The conclusion is "the tray is not banned". For it to be shown, the mark would have to be wholly outside the banned circle. It is on the line, so the conclusion is not shown: **invalid**. And the diagram tells you more. The far side of the line, inside the banned circle, is a place the premises leave open where the conclusion is false: a tray with no peanuts that is banned anyway. That is a **counterexample**, read straight off the picture. Turn it into a story: the oat bars have walnuts in them, or no ingredient label. **Whenever the mark ends up on a line and the conclusion is not shown, the open side of the line is a counterexample.**
+Last, look at the conclusion, "the tray is not banned". For it to be shown, the mark would have to be wholly outside the banned circle. It is on the line, so the conclusion is not shown: **invalid**. And the diagram tells you more. The far side of the line, inside the banned circle, is a place the premises leave open where the conclusion is false: a tray with no peanuts that is banned anyway. That is a **counterexample**, read straight off the picture. Turn it into a story: the oat bars have walnuts in them, or no ingredient label. **Whenever the mark ends up on a line and the conclusion is not shown, the open side of the line is a counterexample.**
 
 What this shows: the far side of the line is a place the premises leave open, a tray with no peanuts that is banned anyway, so the premises do not guarantee that the tray is allowed. The diagram has found the same verdict as the cats and dogs, invalid, without anyone having to think of new content. It does not show that the tray is banned.
 
@@ -471,7 +471,7 @@ The start-up pitch again: "Every company that made it big had a charismatic foun
 
 Same three moves: draw, place, look. New: the second premise puts the mark inside a circle, not outside one.
 
-<p class="fragment" data-fragment-index="1"><strong>The form:</strong> all A are B; x is a B; so x is an A.</p>
+<p class="fragment" data-fragment-index="1">The <strong>form</strong> is all A are B; x is a B; so x is an A.</p>
 
 ```venn
 A: companies that made it big | company that made it big
@@ -509,7 +509,7 @@ Note: Six clicks: the form, the circles, the shading, the mark on the line, the 
 
 Same three moves. New: a "no" premise, and a diagram that shows the step valid.
 
-<p class="fragment" data-fragment-index="1"><strong>The form:</strong> no A are B; x is an A; so x is not a B.</p>
+<p class="fragment" data-fragment-index="1">The <strong>form</strong> is no A are B; x is an A; so x is not a B.</p>
 
 ```venn
 A: clearance items | clearance item
@@ -519,17 +519,17 @@ premises: No A are B @3 | x is an A @4
 so: x is not a B @5
 ```
 
-<p class="fragment" data-fragment-index="3"><strong>"No A are B":</strong> shade the overlap. Nothing is in both groups.</p>
-<p class="fragment" data-fragment-index="4"><strong>"x is an A":</strong> A has one unshaded part, so the mark goes there.</p>
-<p class="fragment" data-fragment-index="5"><strong>Look.</strong> The conclusion is in the picture. <strong>Valid.</strong></p>
+<p class="fragment" data-fragment-index="3">For <strong>"No A are B"</strong>, shade the overlap. Nothing is in both groups.</p>
+<p class="fragment" data-fragment-index="4">For <strong>"x is an A"</strong>, A has one unshaded part, so the mark goes there.</p>
+<p class="fragment" data-fragment-index="5">Look: the conclusion is in the picture. <strong>Valid.</strong></p>
 <p class="fragment" data-fragment-index="6"><strong>What this shows:</strong> if both premises are true, the lamp cannot be returned, so anyone who disagrees has to question a premise, not the step.</p>
 
 Reading:
 The last two slides drew "all" premises and found invalid steps. This slide adds two things: a new kind of premise, "no", with its own drawing rule, and the case the method of counterexample could never handle, a diagram that shows a step **valid**. The moves are the same: draw, place, look. The lamp argument is on the slide. First find the form. The groups are clearance items (A) and returnable items (B); the lamp is x. Keeping the logical words: no clearance items are returnable items; the lamp is a clearance item; so the lamp is not a returnable item. With letters: no A are B; x is an A; so x is not a B. The first premise is a new kind: a **"no" premise**, which says that nothing is in *both* groups.
 
-**Draw a circle for each group,** clearance items and returnable items. **Draw each premise.** Where would a returnable clearance item go? In the overlap. "No clearance items are returnable" says there are none, so the **overlap is shaded**: empty. This is the one new drawing rule. 4A's "all" premise shaded the part of the first circle *outside* the second; "no" shades the part they *share*. The second premise puts the lamp's mark inside the clearance circle, in a part that is not shaded. There is only one such part, the clearance circle alone, so the mark goes there, not on a line.
+First, draw a circle for each group, clearance items and returnable items. Next, draw each premise. Where would a returnable clearance item go? In the overlap. "No clearance items are returnable" says there are none, so the **overlap is shaded**: empty. This is the one new drawing rule. 4A's "all" premise shaded the part of the first circle *outside* the second; "no" shades the part they *share*. The second premise puts the lamp's mark inside the clearance circle, in a part that is not shaded. There is only one such part, the clearance circle alone, so the mark goes there, not on a line.
 
-**Look.** The conclusion is "the lamp is not a returnable item". The mark is wholly outside the returnable circle, so the conclusion is in the picture: **valid**. There is no open side of a line, so there is nowhere for a counterexample to be. Since the diagram checks every possibility at once, there is **no counterexample to find**. This is what the method of counterexample could never show. If you want to argue with the conclusion, you have to argue with a premise: perhaps the store's rule has an exception.
+Last, look at the conclusion, "the lamp is not a returnable item". The mark is wholly outside the returnable circle, so the conclusion is in the picture: **valid**. There is no open side of a line, so there is nowhere for a counterexample to be. Since the diagram checks every possibility at once, there is **no counterexample to find**. This is what the method of counterexample could never show. If you want to argue with the conclusion, you have to argue with a premise: perhaps the store's rule has an exception.
 
 What this shows: if both premises are true, the lamp cannot be returned; there is no counterexample anywhere to find. That does not make the conclusion true. It means that the only way to argue is with a premise: is the store's rule really without exceptions, and was the lamp really a clearance item?
 
@@ -549,7 +549,7 @@ Note: Six clicks: the form, the circles, the "no" premise and its shading, the m
 
 Same three moves. New: three groups, so three circles.
 
-<p class="fragment" data-fragment-index="1"><strong>The form:</strong> all A are B; all B are C; so all A are C.</p>
+<p class="fragment" data-fragment-index="1">The <strong>form</strong> is all A are B; all B are C; so all A are C.</p>
 
 ```venn
 A: apprentices | apprentice
@@ -569,9 +569,9 @@ The diner argument needed three letters; this slide shows how the diagram handle
 
 With three groups, one thing could be in all three groups, in any two, in any one, or in none: eight possibilities. The diagram has a place for each (seven regions inside the circles, plus the space outside), so it still checks every possibility at once.
 
-**Draw three circles,** overlapping so that every combination has a place: apprentices, union members, insured workers. **Draw each premise.** "All apprentices are union members" says that no apprentice is outside the union circle. With three circles, the apprentice circle has *two* parts outside the union circle: one inside the insured circle and one outside it. Shade both. That is the one new habit: shade *every* part the premise says is empty. "All union members are insured workers" shades every part of the union circle outside the insured circle, again two parts.
+First, draw three circles, overlapping so that every combination has a place: apprentices, union members, insured workers. Next, draw each premise. "All apprentices are union members" says that no apprentice is outside the union circle. With three circles, the apprentice circle has *two* parts outside the union circle: one inside the insured circle and one outside it. Shade both. That is the one new habit: shade *every* part the premise says is empty. "All union members are insured workers" shades every part of the union circle outside the insured circle, again two parts.
 
-**Look.** The conclusion needs every part of the apprentice circle outside the insured circle to be shaded. There are two such parts, and both are shaded, one by each premise. So the conclusion is in the picture: **valid**. Neither premise alone was enough: each shaded half of what the conclusion needs. Compare the diner argument, where both premises pointed *into* the same group: that form was invalid. Here the groups are linked end to end.
+Last, look at the picture. The conclusion needs every part of the apprentice circle outside the insured circle to be shaded. There are two such parts, and both are shaded, one by each premise. So the conclusion is in the picture: **valid**. Neither premise alone was enough: each shaded half of what the conclusion needs. Compare the diner argument, where both premises pointed *into* the same group: that form was invalid. Here the groups are linked end to end.
 
 What this shows: if both premises are true, every apprentice is covered; there is no counterexample to find. So an apprentice who wants to be sure should check the premises, not the step: is every apprentice on the site really a union member, and does the insurance really cover every member?
 
@@ -634,7 +634,7 @@ Note: Five clicks: the empty table and diagram, each premise, the conclusion, th
 
 Do: Find the form, then use a Venn diagram. Is the conclusion shown? If not, read a counterexample off the open side of the line.
 
-Q: *Peter Pan.* **John:** "No pirate can fly. The crocodile is not a pirate. So the crocodile can fly." Read the diagram.
+Q: John says, "No pirate can fly. The crocodile is not a pirate. So the crocodile can fly." Read the diagram.
 
 ```venn
 A: pirates | pirate
@@ -645,18 +645,18 @@ so: x is a B
 verdict: off
 ```
 
-Q: *Looking-Glass.* **Alice:** "Everyone who walks into this wood forgets their name. The Gnat has stayed outside it. So the Gnat remembers his name." Draw it on paper.
+Q: Alice says, "Everyone who walks into this wood forgets their name. The Gnat has stayed outside it. So the Gnat remembers his name." Draw it on paper.
 
-Q: *Oz.* **Dorothy:** "No one stuffed with straw ever gets hungry. The Scarecrow is stuffed with straw. So he never gets hungry." Draw it on paper.
+Q: Dorothy says, "No one stuffed with straw ever gets hungry. The Scarecrow is stuffed with straw. So he never gets hungry." Draw it on paper.
 
 Reading:
 This practice uses the three Venn moves (draw, place, look) on arguments with "all" and "no" premises. In J. M. Barrie's *Peter Pan*, John is one of the three Darling children whom Peter teaches to fly; Captain Hook's pirates cannot fly, and a crocodile hunts Hook around the island. In Lewis Carroll's *Through the Looking-Glass*, Alice walks into a wood where things have no names, and inside it she cannot remember her own; a Gnat, an insect about the size of a chicken, talks with her before she goes in. In *The Wizard of Oz*, the Scarecrow, whose mouth is only painted on, tells Dorothy that he is never hungry. Decide on all three before reading on.
 
-(1) **Invalid.** The form: no A are B; x is not an A; so x is a B. In the diagram the overlap is shaded (no pirate flies), and the crocodile's mark is outside the pirate circle, on the line between the flying circle alone and the space outside both. The conclusion needs the mark wholly inside the flying circle. It is on the line, so the conclusion is not shown. The open side of the line, outside both circles, is a counterexample: a creature that is neither a pirate nor a flier. It is the real crocodile, which swims.
+(1) The step is **invalid**. The form: no A are B; x is not an A; so x is a B. In the diagram the overlap is shaded (no pirate flies), and the crocodile's mark is outside the pirate circle, on the line between the flying circle alone and the space outside both. The conclusion needs the mark wholly inside the flying circle. It is on the line, so the conclusion is not shown. The open side of the line, outside both circles, is a counterexample: a creature that is neither a pirate nor a flier. It is the real crocodile, which swims.
 
-(2) **Invalid.** Let A be "those who walk into the wood" and B "those who forget their names"; x is the Gnat. "Has stayed outside" is "is not one who walks into the wood", and "remembers his name" is "is not one who forgets". Keeping the logical words: all A are B; the Gnat is not an A; so the Gnat is not a B. It is the bake-sale form. Shade the part of A outside B; the Gnat's mark goes outside A, on the line of the B circle. The conclusion needs it wholly outside B, so it is not shown. The open side of the line, inside B, is a counterexample: the Gnat forgets his name without entering the wood, for some other reason.
+(2) The step is **invalid**. Let A be "those who walk into the wood" and B "those who forget their names"; x is the Gnat. "Has stayed outside" is "is not one who walks into the wood", and "remembers his name" is "is not one who forgets". Keeping the logical words: all A are B; the Gnat is not an A; so the Gnat is not a B. It is the bake-sale form. Shade the part of A outside B; the Gnat's mark goes outside A, on the line of the B circle. The conclusion needs it wholly outside B, so it is not shown. The open side of the line, inside B, is a counterexample: the Gnat forgets his name without entering the wood, for some other reason.
 
-(3) **Valid.** Let A be "those stuffed with straw" and B "those who get hungry"; x is the Scarecrow. Keeping the logical words: no A are B; the Scarecrow is an A; so the Scarecrow is not a B. It is the lamp argument's form. Shade the overlap; the mark goes in the one unshaded part of the straw circle, wholly outside the hungry circle. The conclusion is in the picture, and there is no line for it to sit on: no counterexample.
+(3) The step is **valid**. Let A be "those stuffed with straw" and B "those who get hungry"; x is the Scarecrow. Keeping the logical words: no A are B; the Scarecrow is an A; so the Scarecrow is not a B. It is the lamp argument's form. Shade the overlap; the mark goes in the one unshaded part of the straw circle, wholly outside the hungry circle. The conclusion is in the picture, and there is no line for it to sit on: no counterexample.
 
 Note: Six minutes. All three written for the course; facts recorded in `course/worlds.yaml` (pirates cannot fly, the crocodile, Peter Pan; the wood where things have no names and the Gnat, Looking-Glass ch. 3; the Scarecrow is never hungry, Oz ch. 3). The diagram's verdict is off on purpose: students judge it. Items 2 and 3 are drawn on paper: check that they shade the right part (the part of A outside B for "all"; the overlap for "no") and that the Gnat's mark sits on the line.
 
@@ -705,11 +705,11 @@ The story test as three steps, to use every time.
 Reading:
 The last slide told one story for one argument. This slide turns that move into three steps you can use on any argument with no form: grant the premises, tell a story, then ask whether it is possible and whether it is surprising. Read the argument plainly, then mark it: one premise (two facts that work as one: the day it was mailed, and today), "so", and a conclusion with a "must".
 
-**Step 1: grant the premises.** Suppose the check really was mailed across town on Monday, and it really is Thursday.
+First, grant the premises. Suppose the check really was mailed across town on Monday, and it really is Thursday.
 
-**Step 2: tell a story** in which both are true and the conclusion is false. Here is one: the letter carrier misreads the address and puts the envelope through the door of number 14 instead of 41, where it sits under a pile of flyers. Check it: mailed Monday, true; today is Thursday, true; the landlord has the check, false.
+Next, tell a story in which both are true and the conclusion is false. Here is one: the letter carrier misreads the address and puts the envelope through the door of number 14 instead of 41, where it sits under a pile of flyers. Check it: mailed Monday, true; today is Thursday, true; the landlord has the check, false.
 
-**Step 3: ask two questions about the story.** Is it possible? Yes: nothing in it contradicts either premise. So the step is **not valid**, and the "must" claims more than the premises give. Is the story surprising? Fairly: most cross-town letters arrive within three days, though not all. So, read as aiming at likelihood (which, for a prediction about the mail, it should be), the argument is **fairly strong**.
+Last, ask two questions about the story. Is it possible? Yes: nothing in it contradicts either premise. So the step is **not valid**, and the "must" claims more than the premises give. Is the story surprising? Fairly: most cross-town letters arrive within three days, though not all. So, read as aiming at likelihood (which, for a prediction about the mail, it should be), the argument is **fairly strong**.
 
 You could tell other stories: the post office is closed for a holiday, the check fell behind a sorting machine. You need only one to show that the step is not a guarantee. The repair slides, later, put this story on a map.
 
@@ -725,16 +725,16 @@ Note: Four clicks: the marks, then the three steps. Written for the course. This
 
 Do: Tell a story in which the premises are true and the conclusion false. Is it possible? Would it be surprising? So: valid, strong or weak?
 
-Q: *Wonderland.* **The White Rabbit:** "I'm late, and the Duchess can't bear to be kept waiting. So she'll be savage with me."
+Q: The White Rabbit says, "I'm late, and the Duchess can't bear to be kept waiting. So she'll be savage with me."
 
-Q: *Oz.* **Dorothy:** "The Wizard promised to send me home once I'd done what he asked, and I've done it. So I'll be home in Kansas soon."
+Q: Dorothy says, "The Wizard promised to send me home once I'd done what he asked, and I've done it. So I'll be home in Kansas soon."
 
 Reading:
 This practice uses the three story steps from the rent-check slide. In *Alice in Wonderland*, the White Rabbit hurries past Alice, worried that the Duchess will be savage if he has kept her waiting. In *The Wizard of Oz*, the Wizard promises to send Dorothy home to Kansas if she kills the Wicked Witch of the West, and she does. Decide on both before reading on.
 
-(1) **Not valid; fairly strong.** A story: the Duchess is late herself, busy with her baby, and never notices. Possible, so the step is not a guarantee. Surprising? Somewhat: the Rabbit knows the Duchess. Read as a prediction, the step is fairly strong. (It is the prediction family: from her past temper to her next one.)
+(1) The step is not valid, but it is fairly strong. A story: the Duchess is late herself, busy with her baby, and never notices. Possible, so the step is not a guarantee. Surprising? Somewhat: the Rabbit knows the Duchess. Read as a prediction, the step is fairly strong. (It is the prediction family: from her past temper to her next one.)
 
-(2) **Not valid; weak.** A story: the Wizard has no magic at all, or his way home fails. Possible, and in fact it is roughly what happens: the Wizard turns out to be an ordinary man, and his balloon floats away before Dorothy can climb in. Is the story surprising? Not very. The argument leans on an unstated premise, that the Wizard can and will keep his promise, and nothing in the premises supports it. It is the authority family. Weak.
+(2) The step is not valid, and it is weak. A story: the Wizard has no magic at all, or his way home fails. Possible, and in fact it is roughly what happens: the Wizard turns out to be an ordinary man, and his balloon floats away before Dorothy can climb in. Is the story surprising? Not very. The argument leans on an unstated premise, that the Wizard can and will keep his promise, and nothing in the premises supports it. It is the authority family. Weak.
 
 Notice that in both cases you found a story, and yet the verdicts differ. The next slide is about why.
 
@@ -972,7 +972,7 @@ The sun has risen every morning so far.
 So, the sun will rise tomorrow.
 ```
 
-Everyone reasons like this. **Hume's question:** what makes this step reasonable?
+Everyone reasons like this, but what makes this step reasonable? That is **Hume's question**.
 
 | | Hume's argument, in three steps |
 |---|---|
@@ -1256,20 +1256,20 @@ Note: Five clicks. Leave the chart up for the mixed practice and the Check yours
 
 Do: Use the chart. Judge the step, and if it has a gap, write in the general premise.
 
-Q: *Wonderland.* **Five:** "Every gardener here is a card from the royal pack. Every card in the royal pack is afraid of Her Majesty. So every gardener here is afraid of Her Majesty."
+Q: Five says, "Every gardener here is a card from the royal pack. Every card in the royal pack is afraid of Her Majesty. So every gardener here is afraid of Her Majesty."
 
-Q: *Peter Pan.* **Michael:** "The mermaids splashed us the last two times we swam in the lagoon. So they'll splash us tomorrow."
+Q: Michael says, "The mermaids splashed us the last two times we swam in the lagoon. So they'll splash us tomorrow."
 
-Q: *Oz.* **The Scarecrow:** "Expecting things to go the way they always have has never let me down. So it never will."
+Q: The Scarecrow says, "Expecting things to go the way they always have has never let me down. So it never will."
 
 Reading:
 This practice mixes the lecture's tools: for each argument, use the chart to decide which tool fits before you use it. In Lewis Carroll's *Alice in Wonderland*, the Queen of Hearts's gardeners are playing cards, and Five is one of them; they are terrified of her ("Her Majesty"), because she orders heads cut off for the smallest mistake. In *Peter Pan*, the mermaids of the lagoon are unfriendly to the Darling children. In *The Wizard of Oz*, the Scarecrow spent his first days on a pole in a field of corn, and he tells Dorothy that the crows were afraid of him there, until an old crow saw that he was only stuffed with straw. Decide on all three before reading on.
 
-(1) **Valid.** About groups, with three of them: draw the Venn diagram. "Every gardener is a card" shades both parts of the gardener circle outside the card circle; "every card is afraid" shades both parts of the card circle outside the afraid circle. Every part of the gardener circle outside the afraid circle is shaded, so the conclusion is in the picture. It is the apprentice argument's chain.
+(1) The step is **valid**. It is about groups, with three of them: draw the Venn diagram. "Every gardener is a card" shades both parts of the gardener circle outside the card circle; "every card is afraid" shades both parts of the card circle outside the afraid circle. Every part of the gardener circle outside the afraid circle is shaded, so the conclusion is in the picture. It is the apprentice argument's chain.
 
-(2) **Not valid; weak.** No form to fill in: tell a story. The mermaids are busy elsewhere tomorrow. Possible, and not very surprising after only two swims: a prediction from a short record. The gap: "the mermaids always (or usually) do what they did the last two times". Charity gives "usually", and even that premise is shaky.
+(2) The step is not valid, and it is weak. There is no form to fill in: tell a story. The mermaids are busy elsewhere tomorrow. Possible, and not very surprising after only two swims: a prediction from a short record. The gap: "the mermaids always (or usually) do what they did the last two times". Charity gives "usually", and even that premise is shaky.
 
-(3) **Hume's circle.** The premise is a track record: expecting the usual has worked so far. The conclusion is a prediction that it will keep working. That is the very step the argument is about, so it gives no reason that does not already assume what it claims. It is still evidence of a sort (a long record), but the "never" claims a guarantee no record can give. And the Scarecrow, of all people, should know better: his crows stopped behaving the way they always had.
+(3) This is Hume's circle. The premise is a track record: expecting the usual has worked so far. The conclusion is a prediction that it will keep working. That is the very step the argument is about, so it gives no reason that does not already assume what it claims. It is still evidence of a sort (a long record), but the "never" claims a guarantee no record can give. And the Scarecrow, of all people, should know better: his crows stopped behaving the way they always had.
 
 Note: Six minutes. All three written for the course; facts recorded in `course/worlds.yaml` (the card gardeners, Wonderland ch. 8; the unfriendly mermaids, Peter Pan ch. 8; the Scarecrow and the crows, Oz ch. 3). Item 3 is the unit's philosophy-themed practice item; the activity will have another. The method of counterexample was practiced alone earlier; any of the Try-it items can be rerun here if time allows.
 
@@ -1280,10 +1280,10 @@ Note: Six minutes. All three written for the course; facts recorded in `course/w
 <!-- outcome: none -->
 
 - A **counterexample** (premises true, conclusion false) shows **invalid**, never valid.
-- **Method of counterexample:** keep the logical words, then fill in new content.
-- **Venn diagram:** conclusion shown means **valid**; the open side of a line is a counterexample.
+- The **method of counterexample** keeps the logical words, then fills in new content.
+- In a **Venn diagram**, conclusion shown means **valid**; the open side of a line is a counterexample.
 - Inductive arguments always have one: ask **how surprising**, **how many**.
-- **Hume:** no argument, deductive or inductive, supports "the future will be like the past"; strength is not in the form.
+- No argument, deductive or inductive, supports "the future will be like the past" (**Hume's problem**), and strength is not in the form.
 
 Reading:
 If you remember one thing, remember the counterexample: a case in which every premise is true and the conclusion is false. Juror 8 needed only one, Wells needed only one, and one black swan was enough to sink "all swans are white". It shows that a step is invalid. It never shows that the conclusion is false, and failing to find one never shows that a step is valid.
@@ -1327,24 +1327,48 @@ Note: Reference.
 
 <!-- .slide: class="compact" -->
 
-Q: *Wonderland.* Find its form and give a counterexample to it. **The Cheshire Cat:** "Everyone who is mad grins. You are grinning, Alice. So you are mad."
+<div class="q-item">
 
-Q: *Oz.* Draw its Venn diagram on paper. Is the conclusion shown? If not, read off a counterexample. **The Tin Woodman:** "No Hammer-Head has arms. The Scarecrow is not a Hammer-Head. So he has arms."
+```passage marks=off
+The Cheshire Cat says, "Everyone who is mad grins. You are grinning, Alice. So you are mad."
+```
 
-Q: *Looking-Glass.* Tell a story. Does one story show the step is weak? Then repair it with "all" and with "most". **Alice:** "The White Knight made this gadget himself. So it won't work."
+Q: Find its form and give a counterexample to it.
 
-Q: *Wonderland.* Is this a guarantee? If he defends it with "my predictions about the clock have always come true", what is wrong? **The Hatter:** "Every time I've looked at the clock since March, it has said six o'clock. So it always will."
+</div>
+
+<div class="q-item">
+
+```passage marks=off
+The Tin Woodman says, "No Hammer-Head has arms. The Scarecrow is not a Hammer-Head. So he has arms."
+```
+
+Q: Draw its Venn diagram. Does it settle the conclusion? If not, name a counterexample.
+
+</div>
+
+<div class="q-item">
+
+```passage marks=off
+Alice says, "The White Knight made this gadget himself. So it won't work."
+```
+
+Q: Tell a story. Does it show the step is weak? Then repair it with "all" and "most".
+
+</div>
+
+Q: The Hatter says, "Every time I've looked at the clock since March, it has said six o'clock. So it always will." Is this a guarantee? What is wrong with the defense "my clock predictions have always come true"?
 
 Reading:
 Answers. All four are written for the course. In *Alice in Wonderland*, the Cheshire Cat grins and fades away, and the Hatter has quarreled with Time, so that it is always six o'clock, always tea-time. In *The Wizard of Oz*, the Hammer-Heads are short, flat-headed creatures with no arms who guard a hill on the way south. In *Through the Looking-Glass*, the White Knight is a kindly, clumsy inventor who keeps falling off his horse.
 
-(1) **Invalid.** With the content named one way: all those who are mad are those who grin; Alice is one who grins; so Alice is one who is mad. The form: all A are B; x is a B; so x is an A. New content: every whale is a mammal; Bessie the cow is a mammal; so Bessie is a whale. True premises, false conclusion: a counterexample to the form. (Alice might be grinning because the Cat is funny.)
+(1) The step is **invalid**. With the content named one way: all those who are mad are those who grin; Alice is one who grins; so Alice is one who is mad. The form: all A are B; x is a B; so x is an A. New content: every whale is a mammal; Bessie the cow is a mammal; so Bessie is a whale. True premises, false conclusion: a counterexample to the form. (Alice might be grinning because the Cat is funny.)
 
-(2) **Invalid,** though its conclusion happens to be true. The form: no A are B; x is not an A; so x is a B, with A for Hammer-Heads, B for those with arms, and x for the Scarecrow. "No Hammer-Head has arms" shades the overlap. "The Scarecrow is not a Hammer-Head" puts his mark outside the Hammer-Head circle, on the line between the arms circle alone and the space outside both. The conclusion needs the mark wholly inside the arms circle, so it is not shown. The open side of the line, outside both circles, is a counterexample: something that is neither a Hammer-Head nor armed (a snake, say).
+(2) The step is **invalid**, though its conclusion happens to be true. The form: no A are B; x is not an A; so x is a B, with A for Hammer-Heads, B for those with arms, and x for the Scarecrow. "No Hammer-Head has arms" shades the overlap. "The Scarecrow is not a Hammer-Head" puts his mark outside the Hammer-Head circle, on the line between the arms circle alone and the space outside both. The conclusion needs the mark wholly inside the arms circle, so it is not shown. The open side of the line, outside both circles, is a counterexample: something that is neither a Hammer-Head nor armed (a snake, say).
 
-(3) **Not valid, and one story does not show it weak.** A story: this one gadget happens to work. Possible, so the step is not a guarantee. But it is an inductive argument from the White Knight's record, and it always has a story; the question is how surprising it would be, given how many of his inventions fail. **"All":** everything the White Knight makes fails. Valid, but the premise is a bold claim about every gadget. **"Most":** most of what he makes fails. Alice would accept this, and the step is fairly strong on what she has seen. Charity gives "most", with "probably won't work".
+(3) The step is not valid, but one story does not show it weak. A story: this one gadget happens to work. Possible, so the step is not a guarantee. But it is an inductive argument from the White Knight's record, and it always has a story; the question is how surprising it would be, given how many of his inventions fail. Repaired with "all", the premise is that everything the White Knight makes fails: valid, but a bold claim about every gadget. Repaired with "most", the premise is that most of what he makes fails: Alice would accept this, and the step is fairly strong on what she has seen. Charity gives "most", with "probably won't work".
 
-(4) **Not a guarantee, and the defense goes in a circle.** A story: tomorrow Time forgives him and the clock moves on. It contradicts no past look at the clock. Defending the prediction with "my predictions have always come true" is a step from a track record to the next case, the very kind of step in question: Hume's circle. Does Hume's point make his prediction unreasonable? No: it shows only that no record guarantees the future. Whether the Hatter's prediction is strong depends on what he knows about why the clock stopped, a question about content, not form.
+(4) The step is not a guarantee, and the defense goes in a circle. A story: tomorrow Time forgives him and the clock moves on. It contradicts no past look at the clock. Defending the prediction with "my predictions have always come true" is a step from a track record to the next case, the very kind of step in question: Hume's circle. Does Hume's point make his prediction unreasonable? No: it shows only that no record guarantees the future. Whether the Hatter's prediction is strong depends on what he knows about why the clock stopped, a question about content, not form.
 
 Note: Five minutes at the end of class, or leave for the reading. One question per outcome, in order. Facts recorded in `course/worlds.yaml` (the Cheshire Cat's grin, Wonderland ch. 6; the Hatter's quarrel with Time, Wonderland ch. 7; the Hammer-Heads, Oz ch. 23; the White Knight's inventions and falls, Looking-Glass ch. 8). The Cat's and the Hatter's lines are ours: Carroll's Cat argues differently ("you must be, or you wouldn't have come here"), and the Hatter's quarrel is described, not quoted.
 

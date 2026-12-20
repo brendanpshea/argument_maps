@@ -184,9 +184,9 @@ Note: Four clicks: the marks, the stated boxes, the dashed box and arrow, the ob
 
 Do: Map each argument and add the objection to it.
 
-Q: *Star Wars.* **Rey:** "Unkar pays more for engine parts than any other trader here, and he pays on the spot. So I should sell this one to him." **Finn:** "A trader down the road paid twice Unkar's price last week."
+Q: **Rey:** "Unkar pays more for engine parts than any other trader here, and he pays on the spot. So I should sell this one to him." **Finn:** "A trader down the road paid twice Unkar's price last week."
 
-Q: *The Martian.* NASA is rushing a supply rocket to a stranded astronaut. **Kapoor:** "The rocket has passed every safety test, and the launch window closes in two weeks. So we can launch on schedule." **Park:** "It hasn't passed every test. The final inspection was skipped."
+Q: NASA is rushing a supply rocket to a stranded astronaut. **Kapoor:** "The rocket has passed every safety test, and the launch window closes in two weeks. So we can launch on schedule." **Park:** "It hasn't passed every test. The final inspection was skipped."
 
 Reading:
 From this unit on, the practice arguments are set in stories about space crews: *Star Trek*, *Star Wars*, *The Martian* and *Dune*. You do not need to have seen any of them. Each item gives you what little set-up it needs, and the arguments themselves are written for this course, not taken from the films or books.
@@ -370,7 +370,7 @@ Note: Four clicks: the marks, the stated boxes, the dashed box and arrow, the ob
 
 Do: Each objection says, in effect, "that doesn't follow". Supply the missing premise that would make the conclusion follow, then map the argument with the objection aimed at that premise.
 
-Q: *Star Trek: Voyager.* **Kim:** "This shortcut through space cut ten years off the last ship's trip home. So it will cut ten years off ours." **Janeway:** "That ship was a third our size. A passage that carried it might tear us apart."
+Q: **Kim:** "This shortcut through space cut ten years off the last ship's trip home. So it will cut ten years off ours." **Janeway:** "That ship was a third our size. A passage that carried it might tear us apart."
 
 Q: **Mary:** "I have lived my whole life in a black-and-white room, but I have learned every physical fact about how people see color. So I know all there is to know about seeing red." **Frank:** "When you walk out and see a red rose for the first time, you will learn something new: what red looks like."
 
@@ -393,9 +393,9 @@ Note: Five minutes. The Voyager exchange is written for the course; Voyager is d
 
 Do: For each exchange, say whether the objection aims at a stated premise or at the step. How can you tell?
 
-Q: *Star Trek.* **Scotty:** "The engines were fully repaired this morning, so we can outrun the warship chasing us." **Uhura:** "The repair log shows only half the damaged parts were replaced."
+Q: **Scotty:** "The engines were fully repaired this morning, so we can outrun the warship chasing us." **Uhura:** "The repair log shows only half the damaged parts were replaced."
 
-Q: *Dune.* **Stilgar:** "Paul beat one of our best fighters in a fair knife fight. So he is fit to lead us." **Chani:** "Winning one fight shows he can fight, not that he can lead."
+Q: **Stilgar:** "Paul beat one of our best fighters in a fair knife fight. So he is fit to lead us." **Chani:** "Winning one fight shows he can fight, not that he can lead."
 
 Reading:
 You have now seen both kinds of objection worked through. Here the task is only to tell them apart. Decide on both before reading on.
@@ -813,9 +813,9 @@ Note: Reference if short of time, but it is the clearest statement of the rule: 
 
 Do: For each exchange, does a premise rest on the first speaker's word? Is the reply a fair objection or an ad hominem? If fair, which box does it hit?
 
-Q: *The Martian.* **Purnell:** "My figures show the ship can swing around Earth and reach Mars again with fuel to spare. So the crew can go back for the stranded astronaut." **A manager:** "Purnell? He sleeps at his desk and forgets what day it is."
+Q: **Purnell:** "My figures show the ship can swing around Earth and reach Mars again with fuel to spare. So the crew can go back for the stranded astronaut." **A manager:** "Purnell? He sleeps at his desk and forgets what day it is."
 
-Q: *Star Wars.* **Finn:** "I worked at that base before I deserted, and I know how to turn off its shields. So I can get us in." **Han Solo:** "You worked there cleaning floors."
+Q: **Finn:** "I worked at that base before I deserted, and I know how to turn off its shields. So I can get us in." **Han Solo:** "You worked there cleaning floors."
 
 Reading:
 Use the test from "Attacking the speaker: when is it ad hominem?". Answer both before reading on.
@@ -926,11 +926,11 @@ Note: Four clicks. The cousin's box is drawn unattached on purpose. Some student
 
 Do: For each exchange, does the objection aim at a premise, at the step, or nowhere? If at the step, supply the missing premise it aims at.
 
-Q: *Star Trek.* **Spock:** "Every test shows the landing party carries no infection, so they can leave quarantine." **McCoy:** "These tests find only germs we already know, and nothing on that planet is known to us."
+Q: **Spock:** "Every test shows the landing party carries no infection, so they can leave quarantine." **McCoy:** "These tests find only germs we already know, and nothing on that planet is known to us."
 
-Q: *Dune.* **Jessica:** "The desert people know the deep desert, and there are far more of them than anyone has counted. So the Duke should make them his allies." **An officer:** "She belongs to a secret sisterhood. They always have their own plans."
+Q: **Jessica:** "The desert people know the deep desert, and there are far more of them than anyone has counted. So the Duke should make them his allies." **An officer:** "She belongs to a secret sisterhood. They always have their own plans."
 
-Q: *Star Wars.* **Leia:** "This droid has saved our lives many times, and he chose to stay with us when he could have left. So he should be treated as crew, not sold." **A trader:** "He didn't choose anything. He's a machine following orders."
+Q: **Leia:** "This droid has saved our lives many times, and he chose to stay with us when he could have left. So he should be treated as crew, not sold." **A trader:** "He didn't choose anything. He's a machine following orders."
 
 Reading:
 Three arguments from three different stories. Decide on all three before reading on.
@@ -1043,13 +1043,13 @@ Note: Reference.
 
 Do: Where does each objection land: a premise, the step, or nowhere? Map the second and third.
 
-Q: *Dune.* **Paul:** "No worm has come near camp in three days, so it's safe to cross the sand tonight." **Chani:** "Worms come to any steady rhythm on the sand."
+Q: **Paul:** "No worm has come near camp in three days, so it's safe to cross the sand tonight." **Chani:** "Worms come to any steady rhythm on the sand."
 
-Q: *Star Wars.* **Poe:** "Their gun needs ten minutes to recharge. Our bombers reach it in eight. So we hit it first." **Rose:** "Last battle it fired twice in four minutes."
+Q: **Poe:** "Their gun needs ten minutes to recharge. Our bombers reach it in eight. So we hit it first." **Rose:** "Last battle it fired twice in four minutes."
 
-Q: *The Martian.* **NASA's chief:** "Watney has survived on Mars for months, so he can survive a few months more." **A spokesperson:** "His food runs out first."
+Q: **NASA's chief:** "Watney has survived on Mars for months, so he can survive a few months more." **A spokesperson:** "His food runs out first."
 
-Q: *Star Trek.* **The ambassador:** "The treaty allows inspections, and both sides lose ships every year. So we should sign." **An officer:** "Your family trades with the Klingons."
+Q: **The ambassador:** "The treaty allows inspections, and both sides lose ships every year. So we should sign." **An officer:** "Your family trades with the Klingons."
 
 Reading:
 Answers. All four are written for the course; in *Dune*, giant sandworms are drawn by rhythmic footsteps on the sand.

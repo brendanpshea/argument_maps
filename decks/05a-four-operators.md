@@ -18,7 +18,7 @@ Note: 75 minutes. Knights and knaves, the harder puzzle, outcomes, why four word
 
 Everyone on Candor Island is a **knight**, who says only true things, or a **knave**, who says only false things.
 
-You step off the ferry beside the lighthouse.
+<div class="q-item">
 
 ```passage marks=off
 **Goro:** "This island has no lighthouse."
@@ -26,7 +26,9 @@ You step off the ferry beside the lighthouse.
 **Farah:** "Goro is a knave."
 ```
 
-Q: Which kind of islander is each speaker?
+Q: You step off the ferry beside the lighthouse. Which kind of islander is each speaker?
+
+</div>
 
 <p class="fragment">You can see the lighthouse, so Goro's sentence is false: <strong>Goro is a knave</strong>. So Farah's sentence is true: <strong>Farah is a knight</strong>.</p>
 
@@ -51,13 +53,15 @@ Note: Three minutes. Let students answer before each click. The island, its rule
 
 <img class="sticker" src="deck-images/u05/look-alikes.png" alt="Two knights in identical armor on a dock, waving: there is no telling them apart">
 
-Now there is nothing to check by looking. Amara and Bo look exactly alike, as knights and knaves always do.
+<div class="q-item">
 
 ```passage marks=off
-**Amara:** "Bo **and** I are **both** knaves."
+Amara says, "Bo **and** I are **both** knaves."
 ```
 
-Q: Which kind is each of them? Write down your answers and your reasons.
+Q: The two of them look exactly alike, as knights and knaves always do, so looking will not help. Which kind is each of them? Write down your answers and your reasons.
+
+</div>
 
 Guessing is easy. Being **sure** is harder.
 
@@ -107,7 +111,7 @@ Many arguments stand or fall on four small words: **not**, **and**, **or**, **if
 
 Unit 4 tested words about groups (all, some, no) with circles. These four join **whole statements**.
 
-**The plan:** define each word exactly, with a table; then test arguments with a tree. This lecture tests the milk argument; the other two need rules from the next lecture.
+The plan is to define each word exactly, with a table, and then test arguments with a tree. This lecture tests the milk argument; the other two need rules from the next lecture.
 
 Reading:
 This slide says why the lecture spends so long on four little words. Look at the three arguments. Whether each conclusion follows has nothing to do with milk, packages or blenders. It depends on how the small words join the statements: "if… then", "or", "not", "and". Swap in different content and keep those words, and the conclusion follows just as well, or just as badly.
@@ -155,7 +159,7 @@ Note: A rule slide: the definition, examples, non-examples, the reason. If asked
 
 A **letter** stands for a whole statement. A **key** says which statement each letter stands for.
 
-**Why:** a long sentence becomes one letter, and with the content out of the way you can see the pattern of the small words that join statements (as with groups in unit 4).
+A long sentence becomes one letter, and with the content out of the way you can see the pattern of the small words that join statements (as with groups in unit 4).
 
 | Key | English | With letters |
 |---|---|---|
@@ -189,7 +193,7 @@ Before you know whether a statement is true, both are possible. A **possible wor
 - One statement gives **2** possible worlds: it is true (**T**) or false (**F**).
 - Two statements give **4**: each of the 2 ways for the first goes with each of the 2 ways for the second.
 
-**R**: it rains today. **C**: the game is canceled.
+Let **R** be "it rains today" and **C** be "the game is canceled."
 
 | Row | R | C | This possible world, in words |
 |:---:|:---:|:---:|---|
@@ -255,7 +259,7 @@ Note: Ask "if the store is open, is 'the store is not open' true?" before the cl
 | "It's sunny but cold." *("but" works as AND)* | it's sunny; it's cold |
 | "Bo is a knight and Farah is a knight." | Bo is a knight; Farah is a knight |
 
-**R**: the rent is paid. **L**: the lights are on.
+Let **R** be "the rent is paid" and **L** be "the lights are on."
 
 | Row | R | L | R AND L |
 |:---:|:---:|:---:|:---:|
@@ -282,7 +286,7 @@ Note: Say the slogan aloud: "AND is true in one row." If students object that "b
 <!-- outcome: 1 teach -->
 
 ```passage marks=off
-**Amara:** "Bo **and** I are **both** knaves."
+Amara says, "Bo **and** I are **both** knaves."
 ```
 
 Nothing can be checked by looking. But one fact helps: a knight's sentence is true, and a knave's is false. So **an islander is a knight exactly when what they said is true.**
@@ -291,12 +295,12 @@ Nothing can be checked by looking. But one fact helps: a knight's sentence is tr
 
 1. **Suppose** an answer (say, "Amara is a knight").
 2. **Follow** what it forces (then her sentence is true).
-3. **Look for a contradiction.** A **contradiction** is a statement and its NOT, both true at once. That cannot happen, so the supposition that led to it is false.
+3. **Look for a contradiction**, a statement and its NOT, both true at once. That cannot happen, so the supposition that led to it is false.
 
 Reading:
 This slide names the move that the whole unit is built on, and the next slide uses it to solve Amara's puzzle. The puzzle was hard because nothing could be checked by looking. But one fact about the island helps. A knight's sentences are all true and a knave's are all false, so an islander is a knight exactly when what they said is true. That lets us reason without looking: if we suppose Amara is a knight, we may treat her sentence as true; if we suppose she is a knave, we may treat it as false.
 
-The move has three steps. **Suppose** an answer. **Follow** what it forces, using the meanings of the small words. **Look for a contradiction**: a statement and its NOT, both true at once, such as "Amara is a knight" and "Amara is a knave". Nothing can be both, so if a supposition leads to a contradiction, the supposition is false, and the other answer must be right.
+The move has three steps. **Suppose** an answer. **Follow** what it forces, using the meanings of the small words. **Look for a contradiction**, which is a statement and its NOT, both true at once, such as "Amara is a knight" and "Amara is a knave". Nothing can be both, so if a supposition leads to a contradiction, the supposition is false, and the other answer must be right.
 
 Note: Go back to the answers collected on "A harder puzzle". Board: "SUPPOSE. FOLLOW. CONTRADICTION?" Leave it up all lecture: a tree is this move written down.
 
@@ -307,7 +311,7 @@ Note: Go back to the answers collected on "A harder puzzle". Board: "SUPPOSE. FO
 <!-- outcome: 1 model -->
 
 ```passage marks=off
-**Amara:** "Bo **and** I are **both** knaves."
+Amara says, "Bo **and** I are **both** knaves."
 ```
 
 Her sentence is an **AND** of two parts: "Amara is a knave" AND "Bo is a knave".
@@ -326,9 +330,9 @@ Her sentence is an **AND** of two parts: "Amara is a knave" AND "Bo is a knave".
 Reading:
 This slide solves the harder puzzle from the start of the lecture with the move from the last slide and the meaning of AND. Amara's sentence makes two claims joined by AND: "Amara is a knave" and "Bo is a knave".
 
-**Suppose Amara is a knight**. Then her sentence is true. It is an AND, so both parts are true: she is a knave, and Bo is a knave. But we supposed she is a knight. Contradiction. So she is not a knight: **Amara is a knave**.
+Suppose Amara is a knight. Then her sentence is true. It is an AND, so both parts are true: she is a knave, and Bo is a knave. But we supposed she is a knight. Contradiction. So she is not a knight: **Amara is a knave**.
 
-**So Amara is a knave** (second row). Then her sentence is false. An AND is false when at least one part is false. Her own part, "I am a knave", is true: we just found that out. So the false part must be the other one, "Bo is a knave". Bo is not a knave: **Bo is a knight**. In the AND table, with P for "Amara is a knave" and Q for "Bo is a knave", this is row 2: P true, Q false, so the AND is false, as a knave's sentence must be.
+In the second row, Amara is a knave. Then her sentence is false. An AND is false when at least one part is false. Her own part, "I am a knave", is true: we just found that out. So the false part must be the other one, "Bo is a knave". Bo is not a knave: **Bo is a knight**. In the AND table, with P for "Amara is a knave" and Q for "Bo is a knave", this is row 2: P true, Q false, so the AND is false, as a knave's sentence must be.
 
 What this shows: Amara is a knave and Bo is a knight. Her AND was false because one of its parts was false, and one false part is enough to make an AND false.
 
@@ -350,7 +354,7 @@ Note: Bank puzzle 2, checked by trying all four cases. Amara and Bo stay this wa
 | "The bus is late or I missed it." | the bus is late; I missed it |
 | "Chidi is a knight or Dalia is a knight." | Chidi is a knight; Dalia is a knight |
 
-**L**: the bus is late. **M**: I missed it.
+Let **L** be "the bus is late" and **M** be "I missed it."
 
 | Row | L | M | L OR M |
 |:---:|:---:|:---:|:---:|
@@ -377,7 +381,7 @@ Note: Slogan: "OR is false in one row." The exclusive "or" is said in words here
 <!-- outcome: 1 model -->
 
 ```passage marks=off
-**Chidi:** "I am a knave **OR** Dalia is a knight."
+Chidi says, "I am a knave **OR** Dalia is a knight."
 ```
 
 Same move. New: an OR is false only when **both** parts are false.
@@ -396,9 +400,9 @@ Same move. New: an OR is false only when **both** parts are false.
 Reading:
 This slide uses the same move on a puzzle with OR. What is new is the meaning of OR: it is false only when both parts are false, and true when at least one part is true.
 
-**Suppose Chidi is a knave**. Then his sentence is false, so both of its parts are false. The first part, "I am a knave", is false, which means Chidi is not a knave: he is a knight. That contradicts the supposition. So **Chidi is a knight**.
+Suppose Chidi is a knave. Then his sentence is false, so both of its parts are false. The first part, "I am a knave", is false, which means Chidi is not a knave: he is a knight. That contradicts the supposition. So **Chidi is a knight**.
 
-**So Chidi is a knight** (second row). Then his sentence is true, so at least one part is true. The first part, "I am a knave", is false, because he is a knight. So the true part must be the second one: **Dalia is a knight**.
+In the second row, Chidi is a knight. Then his sentence is true, so at least one part is true. The first part, "I am a knave", is false, because he is a knight. So the true part must be the second one: **Dalia is a knight**.
 
 Compare Amara's puzzle. There, one false part was enough to make her AND false. Here, one true part is enough to make Chidi's OR true, and it takes two false parts to make it false. AND and OR are mirror images.
 
@@ -423,11 +427,11 @@ Q: **Bo:** "Hana is a knave." (Use your answer to the first puzzle.)
 Reading:
 This practice uses the "suppose" move with NOT, AND and OR, as on the last few slides. Do all three before reading on.
 
-(1) **Hana is a knave, and Goro is a knave.** Suppose Hana is a knight: then her AND is true, so both parts are true, and the first part says she is a knave. Contradiction. So Hana is a knave, and her sentence is false: at least one part is false. The first part, "I am a knave", is true. So the second part is the false one: Goro is not a knight. He is a knave, which agrees with the lighthouse puzzle.
+In the first puzzle, **Hana is a knave, and Goro is a knave**. Suppose Hana is a knight: then her AND is true, so both parts are true, and the first part says she is a knave. Contradiction. So Hana is a knave, and her sentence is false: at least one part is false. The first part, "I am a knave", is true. So the second part is the false one: Goro is not a knight. He is a knave, which agrees with the lighthouse puzzle.
 
-(2) **Emeka is a knight, and Goro is a knave.** Suppose Emeka is a knave: then his OR is false, so both parts are false, including "I am a knave". Contradiction. So Emeka is a knight, and his OR is true. Its first part is false, so its second part is true: Goro is a knave. This is Chidi's puzzle with new names.
+In the second, **Emeka is a knight, and Goro is a knave**. Suppose Emeka is a knave: then his OR is false, so both parts are false, including "I am a knave". Contradiction. So Emeka is a knight, and his OR is true. Its first part is false, so its second part is true: Goro is a knave. This is Chidi's puzzle with new names.
 
-(3) **Bo is a knight.** From puzzle 1, Hana is a knave, so Bo's sentence is true, and only a knight says true things. (On its own, without puzzle 1, Bo's sentence would leave both possibilities open: suppose he is a knight, and Hana is a knave; suppose he is a knave, and Hana is a knight. Neither supposition contradicts itself. A puzzle can leave something open, and that is worth noticing.)
+In the third, **Bo is a knight**. From puzzle 1, Hana is a knave, so Bo's sentence is true, and only a knight says true things. (On its own, without puzzle 1, Bo's sentence would leave both possibilities open: suppose he is a knight, and Hana is a knave; suppose he is a knave, and Hana is a knight. Neither supposition contradicts itself. A puzzle can leave something open, and that is worth noticing.)
 
 Note: Five minutes. Puzzles 1 and 2 carried over from the first 5A with the new names; puzzle 3 new. All checked by trying the four cases; all fit the island's fixed facts. Watch puzzle 1: students stop at "Hana is a knave" and forget to use the false AND.
 
@@ -457,7 +461,7 @@ Q: In which rows is the promise broken? Decide before you go on.
 Reading:
 The fourth operator, IF…THEN, is the one people find hardest, so this slide comes at it through something everyone understands: a promise. A friend says, "IF you help me move on Saturday, THEN I'll buy you pizza." There are four possible worlds, the same four as in every two-letter table. For each, decide whether your friend broke the promise.
 
-**Row 1:** you help, and you get pizza. The promise is kept. **Row 2:** you help, and there is no pizza. The promise is broken: you did your part and your friend did not. **Row 3:** you do not help, and your friend buys you pizza anyway. Broken? No: your friend said what would happen *if* you helped, and said nothing about what would happen if you did not. Buying pizza anyway is generous, not dishonest. **Row 4:** you do not help, and there is no pizza. Not broken either; nobody expected pizza.
+In row 1, you help, and you get pizza. The promise is kept. In row 2, you help, and there is no pizza. The promise is broken: you did your part and your friend did not. In row 3, you do not help, and your friend buys you pizza anyway. Broken? No: your friend said what would happen *if* you helped, and said nothing about what would happen if you did not. Buying pizza anyway is generous, not dishonest. In row 4, you do not help, and there is no pizza. Not broken either; nobody expected pizza.
 
 So the promise is broken in exactly one row: when the IF-part happens and the THEN-part does not. **This is the rule we use for every IF…THEN in this course:** it is false only in that one row. In the other three rows nobody can call your friend a liar, so the statement counts as true. Rows 3 and 4 feel strange to some people at first, because nothing much happened in them. But "not broken" is the only sensible verdict there, and "not false" means true.
 
@@ -478,7 +482,7 @@ An IF, read row by row:
 
 - "If it rains, the game is canceled."
 
-**P**: it rains. **Q**: the game is canceled.
+Let **P** be "it rains" and **Q** be "the game is canceled."
 
 | Row | P | Q | IF P THEN Q | In words |
 |:---:|:---:|:---:|:---:|---|
@@ -526,7 +530,7 @@ Swapping the two parts of an IF gives its **converse**. The converse of IF P THE
 | "If you got an A, you passed." | "If you passed, you got an A." | No: you got a B. |
 | "If you live in Chicago, you live in Illinois." | "If you live in Illinois, you live in Chicago." | No: you live in Springfield, Illinois. |
 
-**P**: it rains. **Q**: the street gets wet.
+Let **P** be "it rains" and **Q** be "the street gets wet."
 
 | Row | P | Q | IF P THEN Q | IF Q THEN P |
 |:---:|:---:|:---:|:---:|:---:|
@@ -595,7 +599,7 @@ Key: **P** the pizza arrived; **W** the wings arrived; **B** the bus is late; **
 Reading:
 When a sentence has more than one operator, you need to know which operator applies to what. This slide gives the two rules that settle it.
 
-**NOT applies only to what comes right after it.** In NOT P AND W, the NOT goes with P alone: "the pizza didn't arrive, but the wings did". **Parentheses group.** To put a NOT in front of a bigger piece, put the piece in parentheses: NOT (P AND W) says "not both arrived", which leaves open which one is missing. Same letters, same operators, different grouping, different statement: if the pizza came and the wings did not, the second sentence is true and the first is false.
+A **NOT** applies only to what comes right after it. In NOT P AND W, the NOT goes with P alone: "the pizza didn't arrive, but the wings did". **Parentheses** group. To put a NOT in front of a bigger piece, put the piece in parentheses: NOT (P AND W) says "not both arrived", which leaves open which one is missing. Same letters, same operators, different grouping, different statement: if the pizza came and the wings did not, the second sentence is true and the first is false.
 
 The third row puts a NOT in front of an OR: "It's not true that the bus is late or the train is late" denies the whole OR, so it says neither is late: NOT (B OR R).
 
@@ -655,24 +659,24 @@ Q: "The oven is hot if the light is on."
 
 Q: "You can board only if you have a ticket."
 
-Q: *Candor Island.* "Neither Hana nor Amara is a knight."
+Q: "Neither Hana nor Amara is a knight."
 
 Q: "The meeting is on Monday or on Tuesday, but not both."
 
 Reading:
 This practice uses the last few slides: the four operators, "if" and "only if", parentheses, and the four-step recipe. Write a key first, then the sentence. Other letters are fine, as long as your key says what they stand for. Do all six before reading on.
 
-(1) Key: L, the library is open today. **NOT L.** The key gives the plain statement; the NOT is written as an operator.
+For the first sentence, use the key L, the library is open today. The translation is **NOT L**. The key gives the plain statement; the NOT is written as an operator.
 
-(2) Key: D, the dog has been fed; C, the cat has been fed. **D AND NOT C.** "But" works as AND, and the NOT goes on C alone.
+For the second, use the keys D, the dog has been fed, and C, the cat has been fed. The translation is **D AND NOT C**. "But" works as AND, and the NOT goes on C alone.
 
-(3) Key: H, the oven is hot; L, the light is on. **IF L THEN H.** The part right after "if" is the antecedent, even though it comes second.
+For the third, use the keys H, the oven is hot, and L, the light is on. The translation is **IF L THEN H**. The part right after "if" is the antecedent, even though it comes second.
 
-(4) Key: B, you board; K, you have a ticket. **IF B THEN K.** The part right after "only if" is the consequent. A ticket is required for boarding, not enough for it (you might still miss the flight).
+For the fourth, use the keys B, you board, and K, you have a ticket. The translation is **IF B THEN K**. The part right after "only if" is the consequent. A ticket is required for boarding, not enough for it (you might still miss the flight).
 
-(5) Key: H, Hana is a knight; A, Amara is a knight. **NOT (H OR A).** "Neither… nor" is NOT in front of an OR. (It is also true: both are knaves.)
+For the fifth, use the keys H, Hana is a knight, and A, Amara is a knight. The translation is **NOT (H OR A)**. "Neither… nor" is NOT in front of an OR. (It is also true: both are knaves.)
 
-(6) Key: M, the meeting is on Monday; U, the meeting is on Tuesday. **(M OR U) AND NOT (M AND U).** "At least one, and not both." The main operator is the AND.
+For the sixth, use the keys M, the meeting is on Monday, and U, the meeting is on Tuesday. The translation is **(M OR U) AND NOT (M AND U)**. "At least one, and not both." The main operator is the AND.
 
 Note: Five minutes. All written for the course. Items 4 and 6 are the ones to watch.
 
@@ -684,7 +688,7 @@ Note: Five minutes. All written for the course. Items 4 and 6 are the ones to wa
 
 <!-- .slide: class="compact" -->
 
-**Valid:** no possible world makes every premise true and the conclusion false (a **counterexample**).
+**Valid** means no possible world has true premises and a false conclusion (a **counterexample**).
 
 ```standard
 **If** it rains, the game is canceled.
@@ -692,7 +696,7 @@ It rains.
 So, the game is canceled.
 ```
 
-**R**: it rains. **C**: the game is canceled.
+Let **R** be "it rains" and **C** be "the game is canceled."
 
 | Row | R | C | Premise: IF R THEN C | Premise: R | Conclusion: C |
 |:---:|:---:|:---:|:---:|:---:|:---:|
@@ -778,16 +782,16 @@ Note: Reference table; point at each part on the tree. The OR rule itself is tau
 5. Look along each path. A statement and its NOT on the same path? Mark it **CLOSED** and stop work on it.
 6. Repeat until every path is CLOSED or nothing is left to break down. Paths left are **OPEN**.
 
-**Why it works:** each path is one way the lines on it could all be true. A stack says "all of these". A branch says "one way or the other": each side is a separate possibility, never both at once.
+Each path is one way the lines on it could all be true. A stack says "all of these". A branch says "one way or the other": each side is a separate possibility, never both at once.
 
 Reading:
 This slide gives the whole procedure in six steps, so that every tree in the unit is grown the same way. The next four slides give the rules used in step 3, one for each kind of line.
 
-**Step 1:** write the starting lines, numbered. **Step 2:** pick a line to break down. A single letter (such as P) or a **NOT-letter** (the word NOT in front of a single letter, such as NOT P) cannot be broken down any further. In this lecture every other line has a rule; lines with NOT in front of a parenthesis, such as NOT (P AND Q), get their rules in the next lecture. If there is a choice, take a line that stacks before one that branches, because stacked lines are written once and then sit above every later branch, instead of being copied onto each side. The verdict comes out the same either way; the tree is just smaller.
+First, write the starting lines, numbered. Second, pick a line to break down. A single letter (such as P) or a **NOT-letter** (the word NOT in front of a single letter, such as NOT P) cannot be broken down any further. In this lecture every other line has a rule; lines with NOT in front of a parenthesis, such as NOT (P AND Q), get their rules in the next lecture. If there is a choice, take a line that stacks before one that branches, because stacked lines are written once and then sit above every later branch, instead of being copied onto each side. The verdict comes out the same either way; the tree is just smaller.
 
-**Step 3:** apply the rule for the line's **main operator**, the one outside every parenthesis (never pick an operator out of the middle of a line). Write the result at the bottom of every open path that runs through that line, because the line is true on each of those paths. **Step 4:** check the line off. **Step 5:** look along each path for a statement and its NOT; if you find one, mark the path CLOSED and stop working on it. **Step 6:** repeat until every path is closed or there is nothing left to break down. Every path that is left is OPEN.
+Third, apply the rule for the line's **main operator**, the one outside every parenthesis (never pick an operator out of the middle of a line). Write the result at the bottom of every open path that runs through that line, because the line is true on each of those paths. Fourth, check the line off. Fifth, look along each path for a statement and its NOT; if you find one, mark the path CLOSED and stop working on it. Sixth, repeat until every path is closed or there is nothing left to break down. Every path that is left is OPEN.
 
-**Why it works.** Each path is one way that all the lines on it could be true together. A stack says that every line in it is true at once. A branch says there is more than one way for a line to be true, so the tree follows each way separately, one per side. It never claims both sides are true together. If every path closes, every way has failed: the starting lines cannot all be true. If a path stays open, it is a way they can all be true.
+Each path is one way that all the lines on it could be true together. A stack says that every line in it is true at once. A branch says there is more than one way for a line to be true, so the tree follows each way separately, one per side. It never claims both sides are true together. If every path closes, every way has failed: the starting lines cannot all be true. If a path stays open, it is a way they can all be true.
 
 Note: Board the six steps in short form.
 
@@ -882,7 +886,7 @@ step: It branches: NOT R on the left, C on the right. Only the antecedent gets a
 <p class="fragment"><strong>What this shows:</strong> Left (NOT R) allows rows 3, 4; Right (C) allows rows 1, 3. Row 2 is on neither.</p>
 
 Reading:
-This is the hardest rule, so take it slowly. **In which rows is IF P THEN Q true?** Rows 1, 3 and 4: every row except row 2. More than one way, so it branches. But what goes on each side?
+This is the hardest rule, so take it slowly. In which rows is IF P THEN Q true? Rows 1, 3 and 4: every row except row 2. More than one way, so it branches. But what goes on each side?
 
 Look at what the true rows have in common. In rows 3 and 4, the antecedent P is false. In rows 1 and 3, the consequent Q is true. Every true row has at least one of those: P false, or Q true. The only row with neither is row 2, the one false row. So a true IF P THEN Q means: **NOT P, or Q.** The tree branches with NOT P on one side and Q on the other.
 
@@ -937,8 +941,8 @@ Note: One rule, one click.
 "The store **or** the bakery is open. The store is **not** open."
 ```
 
-- **CLOSED:** a path holding a statement and its NOT (S and NOT S, or NOT S and NOT NOT S): impossible. Two different statements ("the store is open", "the bakery is not open") never close a path.
-- **Reading an OPEN path:** a letter alone is **T**; a NOT-letter is **F**; a letter not on the path could be either. That is one possible world (one row).
+- A path is **CLOSED** when it holds a statement and its NOT (S and NOT S, or NOT S and NOT NOT S): that is impossible. Two different statements ("the store is open", "the bakery is not open") never close a path.
+- On an **OPEN** path, a letter alone is **T**; a NOT-letter is **F**; a letter not on the path could be either. That is one possible world (one row).
 
 ```tree
 S: the store is open | the store is not open
@@ -955,9 +959,9 @@ step: The B side stays OPEN. Read it: B is T, S is F.
 Reading:
 This slide says exactly when a path closes, and how to read a path that stays open.
 
-**Closing.** A path closes when it holds a statement and its NOT: S and NOT S, or NOT S and NOT NOT S (the second is the NOT of the first). Those two lines cannot both be true in any possible world, so the path describes something impossible. Be careful about what counts: "the store is open" and "the bakery is not open" are about different things (S and NOT B), and both could be true. Two letters that are simply different never close a path. Only the same statement, once with a NOT and once without, does.
+A path closes when it holds a statement and its NOT: S and NOT S, or NOT S and NOT NOT S (the second is the NOT of the first). Those two lines cannot both be true in any possible world, so the path describes something impossible. Be careful about what counts: "the store is open" and "the bakery is not open" are about different things (S and NOT B), and both could be true. Two letters that are simply different never close a path. Only the same statement, once with a NOT and once without, does.
 
-**Reading an open path.** An open path is a possible world in which every line on it is true. To say which world, look only at the single letters and NOT-letters on the path. A letter on its own is true (T); a letter with NOT in front is false (F). If some letter does not appear on the path at all, the path says nothing about it: it could be either, and both choices give a world where the lines are true. Together those values are one possible world, which is one row of a table.
+An open path is a possible world in which every line on it is true. To say which world, look only at the single letters and NOT-letters on the path. A letter on its own is true (T); a letter with NOT in front is false (F). If some letter does not appear on the path at all, the path says nothing about it: it could be either, and both choices give a world where the lines are true. Together those values are one possible world, which is one row of a table.
 
 The tree on the slide shows both. Its starting lines are "The store or the bakery is open" (S OR B) and "The store is not open" (NOT S). Line 1 branches: S on the left, B on the right. The left path holds S and NOT S: CLOSED. The right path holds B and NOT S, with no contradiction and nothing left to break down: OPEN. Reading it: B is T and S is F. In words: the store is shut and the bakery is open. That is the one world where both starting lines are true.
 
@@ -993,9 +997,9 @@ step: One path is OPEN: N is T, P is F, C is F.
 Reading:
 This slide grows a whole tree from start to finish, using the procedure and all three kinds of step: a stack, a branch, and closing. It asks whether some lines can all be true, which is a different question from testing an argument (that comes on the next slides, and needs one extra step). The question is whether two plans can both be true together: "If we order pizza, we'll use the coupon", and "We won't use the coupon, and we'll order pizza or noodles". With the key on the slide, line 1 is IF P THEN C. Line 2 is NOT C AND (P OR N): its main operator is the AND, which joins "we won't use the coupon" to "we'll order pizza or noodles".
 
-**Stack before you branch**. Line 2 is an AND, so it goes first. It stacks its two parts, NOT C (line 3) and P OR N (line 4), and is checked off. **Then the IF**. Line 1 branches: NOT P on the left, C on the right. The right path now holds C and, on line 3, NOT C: CLOSED. The left path is still open. **Then the OR**. Line 4 is broken down at the bottom of every *open* path through it, which is only the left one (nothing more is ever written under a closed path). It branches: P and N. The P side holds P and, just above, NOT P: CLOSED. The N side holds N, NOT P, NOT C: no statement with its NOT.
+Stack before you branch. Line 2 is an AND, so it goes first. It stacks its two parts, NOT C (line 3) and P OR N (line 4), and is checked off. Next comes the IF. Line 1 branches: NOT P on the left, C on the right. The right path now holds C and, on line 3, NOT C: CLOSED. The left path is still open. Next comes the OR. Line 4 is broken down at the bottom of every *open* path through it, which is only the left one (nothing more is ever written under a closed path). It branches: P and N. The P side holds P and, just above, NOT P: CLOSED. The N side holds N, NOT P, NOT C: no statement with its NOT.
 
-**The verdict**. One path is OPEN, so the two lines can both be true. Read the single letters and NOT-letters on the open path: NOT C, NOT P and N. In words: we do not use the coupon, we do not order pizza, and we order noodles. The tree has found the only way both plans fit together.
+One path is OPEN, so the two lines can both be true. Read the single letters and NOT-letters on the open path: NOT C, NOT P and N. In words: we do not use the coupon, we do not order pizza, and we order noodles. The tree has found the only way both plans fit together.
 
 What this shows: one path stays open, so both lines can be true, and the open path says how: noodles, and no coupon.
 
@@ -1011,7 +1015,7 @@ Note: Four clicks of the tree, then the takeaway. Ask before each click: "which 
 2. Write **NOT the conclusion**.
 3. **Break down** the lines, as on "How to grow a tree".
 
-**Why NOT the conclusion?** Together, these lines say: every premise is true, and the conclusion is false. That is a counterexample. The tree searches for a world where it happens.
+Writing NOT the conclusion matters: together, these lines say that every premise is true and the conclusion is false. That is a counterexample. The tree searches for a world where it happens.
 
 | When the tree is finished | It means | Verdict |
 |---|---|---|
@@ -1021,7 +1025,7 @@ Note: Four clicks of the tree, then the takeaway. Ask before each click: "which 
 Reading:
 You can now grow a tree. This slide turns the tree into a test for arguments, in three steps that you will use, in the same words, for the rest of the unit.
 
-The idea comes straight from "What validity requires". An argument is invalid if there is a counterexample, a possible world in which every premise is true and the conclusion is false; it is valid if there is none. So to test an argument, **suppose there is a counterexample**, and follow what that forces. That is the "suppose" move again. **Step 1:** write the premises, one per line: we suppose they are true. **Step 2:** write NOT in front of the conclusion: we suppose the conclusion is false. Together, these lines describe a counterexample. **Step 3:** break the lines down with the rules until every path is closed or nothing is left.
+The idea comes straight from "What validity requires". An argument is invalid if there is a counterexample, a possible world in which every premise is true and the conclusion is false; it is valid if there is none. So to test an argument, **suppose there is a counterexample**, and follow what that forces. That is the "suppose" move again. First, write the premises, one per line: we suppose they are true. Next, write NOT in front of the conclusion: we suppose the conclusion is false. Together, these lines describe a counterexample. Last, break the lines down with the rules until every path is closed or nothing is left.
 
 Then read the result. If **every path is CLOSED**, the supposed counterexample has failed every way it could go: there is no possible world where the premises are true and the conclusion false, so the argument is **valid**. If **a path is left OPEN**, that path describes a possible world where every premise is true and the conclusion is false: a counterexample, so the argument is **invalid**. You can read the counterexample straight off the open path, as you will see.
 
@@ -1109,7 +1113,7 @@ So, what she says is true.
 
 </div>
 
-**Modus ponens:** you affirm (say true) the antecedent, and the consequent follows. Valid.
+In **modus ponens** you affirm (say true) the antecedent, and the consequent follows. Valid.
 
 Reading:
 This is the first of four named forms of argument with IF, and the simplest. **Modus ponens** has two premises, IF P THEN Q and P, and the conclusion Q. The second premise affirms (says true) the antecedent of the first, and the conclusion is its consequent. The first card is the form; the other three are arguments with that form.
@@ -1151,9 +1155,9 @@ step: Every path is CLOSED: no counterexample, so valid.
 Reading:
 This is the first worked example of the three-step test, on the rain argument, one rule at a time. The key: R stands for "it rains" and C for "the game is canceled". The premises are IF R THEN C and R; the conclusion is C.
 
-**Step 1: the premises**. Line 1, IF R THEN C; line 2, R. **Step 2: NOT the conclusion**. Line 3, NOT C. These three lines suppose a counterexample: the IF holds, it rains, and the game is not canceled.
+First, the premises: line 1, IF R THEN C; line 2, R. Next, NOT the conclusion: line 3, NOT C. These three lines suppose a counterexample: the IF holds, it rains, and the game is not canceled.
 
-**Step 3: break lines down**. Lines 2 and 3 are a letter and a NOT-letter, so only line 1 can be broken down. It is an IF…THEN, so it branches: NOT R on the left, C on the right. The left path holds NOT R and, on line 2, R: CLOSED. The right path holds C and, on line 3, NOT C: CLOSED. **Every path is closed**: the supposed counterexample is impossible, so the argument is **valid**.
+Last, break lines down. Lines 2 and 3 are a letter and a NOT-letter, so only line 1 can be broken down. It is an IF…THEN, so it branches: NOT R on the left, C on the right. The left path holds NOT R and, on line 2, R: CLOSED. The right path holds C and, on line 3, NOT C: CLOSED. Every path is closed, so the supposed counterexample is impossible and the argument is **valid**.
 
 This matches the table on "What validity requires", which found no counterexample to the same argument by looking at every row. The tree found the same answer by following the supposition. And since the tree looked only at the form, every argument of the form modus ponens, including the milk and Farah arguments on the last slide, is valid too.
 
@@ -1203,7 +1207,7 @@ So, the bun **isn't** sold out.
 
 </div>
 
-**Modus tollens:** you deny (say false) the consequent, and the antecedent goes too. Valid.
+In **modus tollens** you deny (say false) the consequent, and the antecedent goes too. Valid.
 
 Reading:
 The second form also starts from IF P THEN Q, but its second premise denies the consequent: NOT Q. Its conclusion denies the antecedent: NOT P. This is **modus tollens**, Latin for roughly "the way of taking away": take away the consequent, and the antecedent goes with it.
@@ -1246,9 +1250,9 @@ step: Every path is CLOSED: valid.
 Reading:
 The steps are the same as for modus ponens; what is new is that the conclusion already has a NOT in it, so step 2 makes a double NOT, and the NOT NOT rule gets used. The key: P stands for "my suitcase was loaded onto my flight" and Q for "the app shows a gate scan". The premises are IF P THEN Q and NOT Q; the conclusion is NOT P.
 
-**Step 1**: line 1, IF P THEN Q; line 2, NOT Q. **Step 2**: NOT in front of the conclusion. The conclusion is NOT P, so line 3 is **NOT NOT P**.
+First, line 1, IF P THEN Q; line 2, NOT Q. Next, NOT in front of the conclusion. The conclusion is NOT P, so line 3 is **NOT NOT P**.
 
-**Step 3.** Two lines can be broken down. **Stack before you branch**: the double NOT first. NOT NOT P gives P, line 4. Then the IF…THEN: NOT P on the left, Q on the right. The left path holds NOT P, which clashes with P on line 4 (and with NOT NOT P on line 3): CLOSED. The right path holds Q, which clashes with NOT Q on line 2: CLOSED. **Every path is closed**: valid.
+Last, two lines can be broken down. **Stack before you branch**, so the double NOT goes first. NOT NOT P gives P, line 4. Then the IF…THEN: NOT P on the left, Q on the right. The left path holds NOT P, which clashes with P on line 4 (and with NOT NOT P on line 3): CLOSED. The right path holds Q, which clashes with NOT Q on line 2: CLOSED. Every path is closed, so the argument is **valid**.
 
 What this shows: every path closes, so the lost-bag argument is valid. If both premises are true, the suitcase was not on this flight, so the search should start where it was last scanned.
 
@@ -1294,7 +1298,7 @@ So, Bo won.
 
 </div>
 
-**Affirming the consequent:** you affirm the consequent and conclude the antecedent. Invalid (the next slide shows why).
+In **affirming the consequent** you affirm the consequent and conclude the antecedent. Invalid (the next slide shows why).
 
 Reading:
 The third form starts from IF P THEN Q again, but its second premise affirms the consequent, Q, and it concludes the antecedent, P. It is called **affirming the consequent**, because that is what its second premise does. Unlike the first two forms, it is **invalid**.
@@ -1336,9 +1340,9 @@ step: Both paths are OPEN: invalid. No leak, and the bills rise anyway.
 Reading:
 The first two forms were valid. This one is not, and the tree shows it in a new way: a path that stays **open**. The key: P stands for "there is a leak under our road" and Q for "all our water bills go up".
 
-**Step 1**: line 1, IF P THEN Q; line 2, Q. **Step 2**: line 3, NOT P. **Step 3**: the IF…THEN branches, NOT P on the left, Q on the right. Now look for contradictions. The left path holds Q, NOT P and NOT P: no statement with its NOT. The right path holds Q, NOT P and Q: none either. Nothing is left to break down. So both paths are **OPEN**: the supposed counterexample is possible, and the argument is **invalid**.
+First, line 1, IF P THEN Q; line 2, Q. Next, line 3, NOT P. Last, the IF…THEN branches, NOT P on the left, Q on the right. Now look for contradictions. The left path holds Q, NOT P and NOT P: no statement with its NOT. The right path holds Q, NOT P and Q: none either. Nothing is left to break down. So both paths are **OPEN**: the supposed counterexample is possible, and the argument is **invalid**.
 
-**Reading the open path**, as on "Closing a path, and reading an open one". An open path is a possible world in which every line on it is true. Read only the single letters and NOT-letters on it: a letter on its own is T, a NOT-letter is F. Here the path holds NOT P and Q, so P is F and Q is T. In words: there is no leak, and all the water bills go up anyway. That is row 3 of the table. In row 3 the first premise, IF P THEN Q, is T (its antecedent is false); the second premise, Q, is T; and the conclusion, P, is F. Every premise true and the conclusion false: a counterexample, found by the tree without listing the rows.
+Read the open path as on "Closing a path, and reading an open one". An open path is a possible world in which every line on it is true. Read only the single letters and NOT-letters on it: a letter on its own is T, a NOT-letter is F. Here the path holds NOT P and Q, so P is F and Q is T. In words: there is no leak, and all the water bills go up anyway. That is row 3 of the table. In row 3 the first premise, IF P THEN Q, is T (its antecedent is false); the second premise, Q, is T; and the conclusion, P, is F. Every premise true and the conclusion false: a counterexample, found by the tree without listing the rows.
 
 What this shows: a path stays open, so the water-bill argument is invalid: the premises could both be true with no leak at all. That does not show there is no leak. Calling the water company is still sensible; the bills alone cannot prove it.
 
@@ -1389,7 +1393,7 @@ The fourth form starts from IF P THEN Q, denies the antecedent (NOT P), and conc
 
 Read the cards, and look for another road to the consequent: a history graduate may still get a well-paid job. The premises can be true and the conclusion false. The same argument is then tested with a tree. The key: P stands for "I study law" and Q for "I get a well-paid job". The premises are IF P THEN Q and NOT P; the conclusion is NOT Q.
 
-**Step 1**: line 1, IF P THEN Q; line 2, NOT P. **Step 2**: the conclusion is NOT Q, so line 3 is NOT NOT Q. **Step 3.** Stack before you branch: NOT NOT Q gives Q, line 4. Then the IF…THEN branches: NOT P on the left, Q on the right. The left path holds NOT P, Q and NOT P: no contradiction. The right path holds NOT P, Q and Q: none either. Both paths are **OPEN**, so the argument is **invalid**.
+First, line 1, IF P THEN Q; line 2, NOT P. Next, the conclusion is NOT Q, so line 3 is NOT NOT Q. Last, stack before you branch: NOT NOT Q gives Q, line 4. Then the IF…THEN branches: NOT P on the left, Q on the right. The left path holds NOT P, Q and NOT P: no contradiction. The right path holds NOT P, Q and Q: none either. Both paths are **OPEN**, so the argument is **invalid**.
 
 The counterexample, read off either open path: NOT P and Q, so P is F and Q is T. In words: I do not study law, and I get a well-paid job anyway, as a history graduate who goes into teaching, publishing or business might. That is row 3 again, the same kind of world that broke affirming the consequent.
 
@@ -1431,20 +1435,28 @@ Note: Board: "TWO VALID, TWO INVALID; ROW 3 BREAKS BOTH INVALID ONES." Carroll's
 
 Do: Write a key. Name the form. Then grow the tree, say valid or invalid, and if invalid give the counterexample in words.
 
-Q: *Candor Island.* "If the ferry horn sounds twice, the ferry is leaving early. It isn't leaving early. So the horn didn't sound twice."
+Q: "If the ferry horn sounds twice, the ferry is leaving early. It isn't leaving early. So the horn didn't sound twice."
 
-Q: *Candor Island.* "If the goats got into the market, the cabbages are gone. The cabbages are gone. So the goats got into the market."
+Q: "If the goats got into the market, the cabbages are gone. The cabbages are gone. So the goats got into the market."
 
-Q: *Optional challenge.* **Emeka:** "IF I am a knight THEN Farah is a knight." Key: **E**: Emeka is a knight. **R**: Farah is a knight. Work out what each of them is. (Hint: when is an IF…THEN false?)
+<div class="q-item">
+
+```passage marks=off
+Emeka says, "IF I am a knight THEN Farah is a knight."
+```
+
+Q: As an optional challenge, let **E** be "Emeka is a knight" and **R** be "Farah is a knight", and work out what each of them is. (Hint: when is an IF…THEN false?)
+
+</div>
 
 Reading:
 This practice is your own trees, with nothing filled in: name the form, then use the three steps. The last item is a puzzle that uses the IF table. Do all three before reading on.
 
-(1) **Modus tollens: valid.** Key: H, the ferry horn sounds twice; E, the ferry is leaving early. Premises IF H THEN E and NOT E; NOT the conclusion: NOT NOT H. Stack before you branch: NOT NOT H gives H. Then IF H THEN E branches: NOT H (closes against H) and E (closes against NOT E). Every path is closed.
+The first is **modus tollens**, so it is valid. Key: H, the ferry horn sounds twice; E, the ferry is leaving early. Premises IF H THEN E and NOT E; NOT the conclusion: NOT NOT H. Stack before you branch: NOT NOT H gives H. Then IF H THEN E branches: NOT H (closes against H) and E (closes against NOT E). Every path is closed.
 
-(2) **Affirming the consequent: invalid.** Key: G, the goats got into the market; C, the cabbages are gone. Premises IF G THEN C and C; NOT the conclusion: NOT G. IF G THEN C branches: NOT G and C. Neither path holds a statement and its NOT, so both are open. The counterexample: G is F and C is T. The goats did not get in, and the cabbages are gone anyway (a cook bought them all, perhaps).
+The second is **affirming the consequent**, so it is invalid. Key: G, the goats got into the market; C, the cabbages are gone. Premises IF G THEN C and C; NOT the conclusion: NOT G. IF G THEN C branches: NOT G and C. Neither path holds a statement and its NOT, so both are open. The counterexample: G is F and C is T. The goats did not get in, and the cabbages are gone anyway (a cook bought them all, perhaps).
 
-(3) *Optional.* **Both are knights** (E is T, R is T). Suppose Emeka is a knave. Then his sentence is false. An IF…THEN is false in one row only: the antecedent true and the consequent false. So "I am a knight" would be true: Emeka is a knight. Contradiction. So Emeka is a knight, and his sentence is true. Its antecedent, "I am a knight", is true, so by modus ponens its consequent is true too: Farah is a knight. That agrees with the lighthouse puzzle. (Lecture 5B grows the "knave" half as a tree, with a rule for a NOT in front of an IF.)
+In the optional challenge, **both are knights** (E is T, R is T). Suppose Emeka is a knave. Then his sentence is false. An IF…THEN is false in one row only: the antecedent true and the consequent false. So "I am a knight" would be true: Emeka is a knight. Contradiction. So Emeka is a knight, and his sentence is true. Its antecedent, "I am a knight", is true, so by modus ponens its consequent is true too: Farah is a knight. That agrees with the lighthouse puzzle. (Lecture 5B grows the "knave" half as a tree, with a rule for a NOT in front of an IF.)
 
 Note: Eight minutes. Items 1 and 2 carried over from the first 5A. Item 3 is bank puzzle 4, checked by trying all four cases (only "both knights" fits). Students who say "Emeka is a knight because the sentence starts with that" have guessed, not shown.
 
@@ -1457,7 +1469,7 @@ Note: Eight minutes. Items 1 and 2 carried over from the first 5A. Item 3 is ban
 - Each **row** of a truth table is one possible world. **NOT** flips; **AND** is true in one row; **OR** and **IF…THEN** are false in one row.
 - **IF P THEN Q** is not its converse, IF Q THEN P.
 - A **truth tree** is "suppose, follow, look for a contradiction", written down.
-- **Test:** premises; NOT the conclusion; break down. All closed: **valid**. One open: **invalid**, and the open path is a counterexample.
+- To test an argument, write the premises, then NOT the conclusion, and break down. All closed: **valid**. One open: **invalid**, and the open path is a counterexample.
 - **Modus ponens**, **modus tollens**: valid. **Affirming the consequent**, **denying the antecedent**: invalid.
 
 Reading:
@@ -1505,24 +1517,24 @@ Note: Reference.
 
 <!-- .slide: class="compact" -->
 
-Q: *Candor Island.* Goro is a knave and Chidi is a knight. True or false? (a) Goro is a knight OR Chidi is a knight. (b) Goro is a knight AND Chidi is a knight. (c) IF Goro is a knight THEN Chidi is a knave.
+Q: Goro is a knave and Chidi is a knight. True or false? (a) Goro is a knight OR Chidi is a knight. (b) Goro is a knight AND Chidi is a knight. (c) IF Goro is a knight THEN Chidi is a knave.
 
 Q: Write a key, then put it into operators: "The bakery sells its famous bun only if the oven isn't broken."
 
 Q: Grow a tree for these two lines. Can they both be true? **IF P THEN Q** and **P AND NOT Q**.
 
-Q: *At the lighthouse.* Which named pattern is this, and is it valid? Check it by supposing a counterexample. "If Farah won the kite contest, there's a party at the lighthouse. Farah didn't win. So there's no party."
+Q: Which named pattern is this, and is it valid? Check it by supposing a counterexample. "If Farah won the kite contest, there's a party at the lighthouse. Farah didn't win. So there's no party."
 
 Reading:
 Answers. One question for each outcome, in order.
 
-(1) Let G be "Goro is a knight" (F) and C be "Chidi is a knight" (T). (a) **True**: an OR needs only one true part, and C is true (row 3). (b) **False**: an AND needs both parts true, and G is false (row 3). (c) **True**: an IF…THEN is false only when its antecedent is true and its consequent false, and here the antecedent, "Goro is a knight", is false. (The consequent, "Chidi is a knave", is NOT C, which is false too, so this is row 4 of the IF table.) This is the row people find odd, so check it against the IF table.
+For the first question, let G be "Goro is a knight" (F) and C be "Chidi is a knight" (T). Part (a) is **true**: an OR needs only one true part, and C is true (row 3). Part (b) is **false**: an AND needs both parts true, and G is false (row 3). Part (c) is **true**: an IF…THEN is false only when its antecedent is true and its consequent false, and here the antecedent, "Goro is a knight", is false. (The consequent, "Chidi is a knave", is NOT C, which is false too, so this is row 4 of the IF table.) This is the row people find odd, so check it against the IF table.
 
-(2) Key: S, the bakery sells its famous bun; O, the oven is broken. **IF S THEN NOT O.** The part after "only if" is the consequent, and "isn't broken" is NOT O.
+For the second, use the keys S, the bakery sells its famous bun, and O, the oven is broken. The translation is **IF S THEN NOT O**. The part after "only if" is the consequent, and "isn't broken" is NOT O.
 
-(3) **No, they cannot both be true.** Stack before you branch: P AND NOT Q gives P and NOT Q. Then IF P THEN Q branches: NOT P (closes against P) and Q (closes against NOT Q). Every path is closed. (P AND NOT Q describes the one row that makes the IF false: the promise broken.)
+For the third, the answer is **no, they cannot both be true**. Stack before you branch: P AND NOT Q gives P and NOT Q. Then IF P THEN Q branches: NOT P (closes against P) and Q (closes against NOT Q). Every path is closed. (P AND NOT Q describes the one row that makes the IF false: the promise broken.)
 
-(4) **Denying the antecedent: invalid.** Key: W, Farah won the kite contest; L, there is a party at the lighthouse. Premises IF W THEN L and NOT W; NOT the conclusion: NOT NOT L, which gives L. IF W THEN L branches: NOT W and L. Both paths are open. The counterexample: W is F and L is T. Farah did not win, and there is a party at the lighthouse anyway (for the keeper's birthday, say).
+The fourth is **denying the antecedent**, so it is invalid. Key: W, Farah won the kite contest; L, there is a party at the lighthouse. Premises IF W THEN L and NOT W; NOT the conclusion: NOT NOT L, which gives L. IF W THEN L branches: NOT W and L. Both paths are open. The counterexample: W is F and L is T. Farah did not win, and there is a party at the lighthouse anyway (for the keeper's birthday, say).
 
 Then the unit activity, "NOT, AND, OR, IF", described on "What to take away".
 

@@ -1,3 +1,4 @@
+import { countLabels } from './deck';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
@@ -442,5 +443,21 @@ describe('standard form and intermediate conclusions', () => {
     const { paragraphs, errors } = parsePassage('[p: A], so [ic: B], so [c: C].');
     expect(errors).toEqual([]);
     expect(paragraphs[0].filter((p) => 'kind' in p).map((p) => ('kind' in p ? p.kind : ''))).toEqual(['premise', 'intermediate', 'conclusion']);
+  });
+});
+
+describe('countLabels', () => {
+  it('counts a tag stuck in front of a sentence', () => {
+    expect(countLabels('**Why:** a long sentence becomes one letter.')).toBe(1);
+    expect(countLabels('- **CLOSED:** a path holding a statement and its NOT.')).toBe(1);
+    expect(countLabels('*Item 1, a puzzle.* Suppose Emeka is a knave.')).toBe(1);
+    expect(countLabels('**Row 1:** kept. **Row 2:** broken.')).toBe(2);
+    expect(countLabels('Q: **Item 1.** Valid?')).toBe(1);
+  });
+  it('leaves key terms, fixed lines, speakers and tables alone', () => {
+    expect(countLabels('A path is **CLOSED** when it holds a statement and its NOT.')).toBe(0);
+    expect(countLabels('**What this shows:** the form is valid.')).toBe(0);
+    expect(countLabels('**Goro:** "This island has no lighthouse."')).toBe(0);
+    expect(countLabels('| **Line** | a numbered statement |')).toBe(0);
   });
 });

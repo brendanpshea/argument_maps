@@ -88,12 +88,21 @@ Use the same format for the same kind of thing in every lecture. Do not hand-for
 | An argument form | a `standard` block in letters, with its examples as `standard` blocks beside or below it, line matching line. Never a sentence ("from P and Q conclude R") and never table rows read left to right. |
 | A letter key | a short list, one letter per row (`key: show` in a `tree` block; a two-column list elsewhere). Never a run-on sentence. The key gives the plain statement, with no NOT in it. T and F are never key letters. |
 | A tree, map, Venn diagram or table built in steps | the block's own step-by-step reveal with its step captions, so the words appear with the step they describe. Captions say what happened and why ("Line 1 branches: NOT P on the left, Q on the right"). |
-| A definition | bold term, then the definition, on the face; listed again on "Review: key terms". |
+| A definition | a sentence on the face with the term in bold inside it at first use ("A **contradiction** is a statement and its NOT"); listed again on "Review: key terms". |
 | Several example sentences (not arguments) | a short bulleted list of quoted sentences. |
 | A procedure | a numbered list on a text slide. |
 | A real quotation | the quotation block with its credit line, and "In plain words:" under it when it does not read cold. |
 | The takeaway of a worked slide | last line, **What this shows:** |
-| A question for the student | `Q:`; a shared task `Do:`; items numbered; everything needed to answer is printed on the slide; answers with reasons in the Reading. |
+| A question for the student | `Q:`; a shared task `Do:`. Questions number themselves (Q1, Q2…), so never add "Item 1" or a title for the item. Everything needed to answer is printed on the slide; answers with reasons in the Reading. |
+| A question about an argument or passage | `<div class="q-item">` around the `passage` (or `standard`) block and its one `Q:`, so the box and the question form one card. The setup goes in the question's own sentences, not in a separate line above the box. |
+
+**No run-in labels.** Do not start a sentence or bullet with a tag and a colon ("**Why:** …",
+"**Step 3:** …", "**CLOSED:** a path holding…", "*Item 1, a puzzle.*"). The tag is usually
+unnecessary: write the sentence, and put the key term inside it, in bold at its first use ("A path is
+**CLOSED** when it holds a statement and its NOT"). Steps are a numbered list. This holds on the face
+and in the Reading. Three things are not labels: the fixed takeaway line "**What this shows:**", the
+fixed "In plain words:" under a quotation, and a speaker's name before quoted speech in a dialogue
+(for one speaker, write "Goro says, …" in the box). `npm run check:decks` warns about the rest.
 
 Unit-specific notation (for example unit 5's capitals for NOT, AND, OR, IF…THEN, and no other
 symbols) is fixed in that unit's outline and used without exception.

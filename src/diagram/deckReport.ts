@@ -106,6 +106,9 @@ export function reportDeck(deck: Deck): { rows: OutcomeRow[]; problems: DeckProb
   // Busy slides: a slide is read in a few seconds; the detail belongs in the Reading.
   for (const slide of slides) {
     if (slide.generated) continue;
+    if (slide.labels) {
+      problems.push({ level: 'warning', slide: slide.index, message: `${slide.labels} run-in label${slide.labels === 1 ? '' : 's'} ("**Label:** text") on the slide or in its Reading: write a sentence with the key term inside it` });
+    }
     if (slide.wordsBelow > MAX_WORDS_BELOW_VISUAL) {
       problems.push({ level: 'warning', slide: slide.index, message: `${slide.wordsBelow} words of commentary under the visual (keep it to one sentence, about ${MAX_WORDS_BELOW_VISUAL} words; the rest goes in the Reading)` });
     }
