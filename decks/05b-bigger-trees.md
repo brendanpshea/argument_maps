@@ -4,7 +4,7 @@
 
 Unit 5: NOT, AND, OR, IF
 
-Note: 75 minutes. Holmes, the outcomes, the review slide 5 · disjunctive syllogism and its look-alike 6 · the three NOT rules, the card of seven, Try-it 12 · hypothetical syllogism, stack before you branch, the chain and the slippery slope, Try-it 11 · the two doors (the breather) 4 · the dilemma and its tree, valid is not sound, the two ways to answer, false dilemmas, "nothing to hide", Try-it 15 · the Euthyphro: setting, question, letters, two steps, the tree, what it shows, the replies 15 · Lisbon, what trees cannot do, the chart, mixed practice, close 7. The deck doubles as the textbook chapter, so it is longer than you will show: slides marked "Reference" in their notes can be left for the reading. Students arrive from 5A with: the four operators (NOT, AND, OR, IF…THEN) in capitals, each defined by its truth table (AND true in one row; OR false in one row; IF…THEN false in one row); letters for whole statements with a key every time; parentheses; antecedent and consequent; the four tree rules (AND stacks; OR branches; IF…THEN branches NOT P · Q; NOT NOT P gives P); a path that holds a statement and its NOT is CLOSED, a finished path with no contradiction is OPEN; the three-step test (premises; NOT the conclusion; break down) and the habit "stack before you branch"; "suppose, follow, look for a contradiction"; modus ponens, modus tollens, affirming the consequent, denying the antecedent; Candor Island, where knights say only true things and knaves only false ones. 5B uses all of this and re-teaches it only on "Where we are". New in 5B: the three NOT rules (each read off its table, as in 5A), disjunctive syllogism, hypothetical syllogism and the dilemma (each named after its tree), and the hinge of the lecture: **a closed tree shows the form is valid; whether the premises are true is a separate question that no tree can answer.** False dilemmas (an OR premise that is false) and slippery slopes (a chain of IF premises nobody argued for) are the two ways it goes wrong in real arguments. The Euthyphro is the lecture's big example, taught as an argument: its steps listed, one slide a step, then the whole as one tree, then what it shows and what it does not, then the replies matched to the line each one denies. Everyday arguments have no speaker and are referred to by subject (the keys argument, the printer argument, the rent argument, the suitors argument); island puzzles keep their names, and the island's facts stay as 5A fixed them (`course/worlds.yaml`): Amara, Goro and Hana are knaves; Bo, Chidi, Dalia, Emeka and Farah are knights. Voices: Arthur Conan Doyle (Holmes, callback from 2A), Merrilee Salmon, George W. Bush, Eric Schmidt, Edward Snowden, Dwight Eisenhower, Plato's Socrates and Euthyphro, Steven Cahn, al-Ash'ari and William of Ockham (Reading), David Hume (callback), Julian of Norwich and Rabbi Harold Kushner (callbacks), the island cast. Living people are quoted, never drawn. The deck takes no side on any policy or on whether God exists.
+Note: 75 minutes. Holmes, outcomes, where we are 4 · a conclusion with an operator in it, the three NOT rules, the card of seven and which line first, Try-it 14 · disjunctive syllogism and its tree, the look-alike and its tree 8 · hypothetical syllogism and its tree, slippery slopes, three chains, Try-it 12 · valid versus sound, Holmes answered 5 · the dilemma and its tree, the horns, false dilemmas, "with us or with the terrorists", Try-it 12 · the Euthyphro, ten slides 15 · chart, mixed practice, close 5. The deck doubles as the textbook chapter, so it is longer than you will show: slides marked "Reference" in their notes can be left for the reading. Students arrive from 5A with: statements, letters and a key; truth-table rows as the possible worlds (two letters, four numbered rows, TT, TF, FT, FF); the tables for NOT, AND, OR, IF…THEN; antecedent, consequent; parentheses and main operator; valid = no possible world where every premise is true and the conclusion false; a truth tree as an organized search for such a world (lines, "from n", check marks, path, branch, stack, CLOSED, OPEN); four rules; the three-step test; "stack before you branch"; what an argument form is; modus ponens, modus tollens, affirming the consequent, denying the antecedent, each as form + three examples, then its tree. The island: knights say only true things, knaves only false things; Amara, Goro and Hana are knaves; Bo, Chidi, Dalia, Emeka and Farah are knights (`course/worlds.yaml`). New in 5B: the three NOT rules (each with English, then its table, then the rule); which line to break down first; disjunctive syllogism, its invalid look-alike, hypothetical syllogism and the dilemma (each as form + reason + three examples, THEN its tree); slippery slopes and false dilemmas (definition, a test, three examples each); valid versus sound, which answers the Holmes opener; the Euthyphro step by step. The hinge: **a closed tree shows the form is valid; whether the premises are true is a separate question no tree answers.** Everyday arguments have no speaker and are referred to by subject. Voices: Arthur Conan Doyle (Holmes, callback from 2A), Merrilee Salmon, George W. Bush, Dwight Eisenhower, Plato's Socrates and Euthyphro, Steven Cahn, al-Ash'ari and William of Ockham, the island cast. Living people are quoted, never drawn. The deck takes no side on any policy or on whether God exists.
 
 ---
 
@@ -18,20 +18,20 @@ Note: 75 minutes. Holmes, the outcomes, the review slide 5 · disjunctive syllog
 
 <p class="credit">Sherlock Holmes [@doyle-sign-four, ch. 6]</p>
 
-**In plain words:** rule out all but one; what is left is true.
+**In plain words:** list every possibility; rule out all but one; the one left must be true.
 
-Q: What must be true for this to work?
+People reason this way every day: a mechanic checks the battery, then the starter; you check your coat, then the car.
 
-When can you trust the one possibility left standing?
+Q: When can you trust the one possibility left standing?
 
 Reading:
-You met Sherlock Holmes in lecture 2A, the detective who solved a case from a dog that did nothing in the night. In *The Sign of the Four* (1890), Holmes says this sentence to his friend Dr. Watson while they work out how a stranger got into a locked room. He is proud of the method, and it is a good one: list the possibilities, rule out the ones that cannot be true, and whatever is left is the answer, however strange it looks.
+You met Sherlock Holmes in lecture 2A, the detective who solved a case from a dog that did nothing in the night. In *The Sign of the Four* (1890), Holmes says this sentence to his friend Dr. Watson while they work out how a crime was committed. He is proud of the method, and it is a good one. It has three moves: **list** the possibilities, **rule out** the ones that cannot be true, and **accept** whatever is left, however strange it looks.
 
 People reason this way all the time. A doctor rules out one cause of a fever after another. A mechanic tests the battery, then the starter. Someone hunting for their keys checks the coat, then the car. Each is saying: it is this one or that one; it is not this one; so it is that one.
 
-Before reading on, answer the question on the slide. What must be true for Holmes's method to work? Most people's first answer is about being careful when ruling things out, and that matters. But there is a second thing, easier to miss, and by the middle of this lecture you will be able to say exactly what it is. Along the way you will learn three more tree rules, grow the biggest trees of the unit, and test one of the most famous arguments in philosophy.
+Before reading on, answer the question on the slide in a sentence. When can you trust the one possibility left standing? Most people's first answer is about being careful when ruling things out, and that matters. But there is a second condition, easier to miss. About halfway through this lecture you will be able to say exactly what both conditions are, and why no amount of care in the ruling out can make up for missing the second. Along the way you will learn three more tree rules, meet four new argument forms, and test one of the most famous arguments in philosophy.
 
-Note: Two minutes of writing; collect a few answers and keep them for "Valid is not sound", which answers the question. Good answers: "every possibility has to be on the list" (the OR premise must be true: the point of the lecture) and "each one ruled out really has to be impossible" (the NOT premise must be true). Quotation as given in pool `u05-holmes-eliminate` (checked: page, against Wikiquote's "Sherlock Holmes" page, which gives *The Sign of the Four*, chap. 6, p. 111; Project Gutenberg ebook 2097 holds the text). That he says it while working out how someone entered a locked room: from memory: check against ch. 6. Holmes is a callback from 2A, registered with `also: ['05b']`; the magnifying glass is the unit 2 sticker. The lecture's question is in everyday words on purpose: no "valid", no "OR premise" yet.
+Note: Two minutes of writing; collect a few answers and keep them for "Holmes, answered". Good answers: "every possibility has to be on the list" (the OR premise must be true: the point of the lecture) and "each one ruled out really has to be impossible" (the NOT premise must be true). Quotation as given in pool `u05-holmes-eliminate` (checked: page, against Wikiquote's "Sherlock Holmes" page, which gives *The Sign of the Four*, chap. 6, p. 111; Project Gutenberg ebook 2097 holds the text). Holmes is a callback from 2A, registered with `also: ['05b']`; the magnifying glass is the unit 2 sticker. The lecture's question is in everyday words on purpose.
 
 ---
 
@@ -40,54 +40,323 @@ Note: Two minutes of writing; collect a few answers and keep them for "Valid is 
 <!-- outcomes -->
 <!-- outcome: none -->
 
-1. **Grow** bigger trees with all seven rules, stacking before you branch.
-2. **Test** disjunctive syllogism, hypothetical syllogism and a dilemma, and name them.
-3. **Judge** premises: say what a closed tree does not show, and spot a false dilemma or a slippery slope.
-4. **Analyze** the Euthyphro: set it out, test it, and say which premise a reply denies.
-
-```flow dir=right
-p1: Three more rules
-p2: Forms with OR and chains of IF
-p3: Valid is not sound
-p4: The Euthyphro
-p1 -> p2 -> p3 -> p4
-```
+1. **Grow** bigger trees, with three new rules for NOT in front of AND, OR and IF.
+2. **Test** four common argument patterns with OR and chains of IF, and know their names.
+3. **Judge** whether the premises are true, as well as whether the step is good, and spot two common mistakes in premises.
+4. **Analyze** a famous argument by Plato, step by step, and say where each reply to it lands.
 
 Reading:
-These four outcomes are what the lecture is for. Lecture 5A gave you four tree rules and tested arguments whose conclusions were a single letter, or NOT a letter. This lecture adds **three more rules**, for a NOT in front of an AND, an OR or an IF, and each one is read off a table you already know, just as in 5A. With all seven you can test bigger arguments: three common forms get their standard names, **disjunctive syllogism**, **hypothetical syllogism** and the **dilemma**, each named after you have grown its tree.
+These four outcomes are what the lecture is for. Lecture 5A gave you four tree rules and tested arguments whose conclusions were a single letter, or NOT a letter. This lecture first adds **three more rules**, for a NOT in front of an AND, an OR or an IF, and a way to decide which line of a big tree to break down first. With all seven rules you can test four more argument forms, three of them valid and common enough to have standard names: **disjunctive syllogism**, **hypothetical syllogism** and the **dilemma**.
 
-Then comes the most important idea of the lecture. A tree that closes tells you the argument is **valid**: if the premises are true, the conclusion must be. It does not tell you whether the premises *are* true. Two famous ways for a valid argument to go wrong, the **false dilemma** and the **slippery slope**, are both about premises, not about the step. Last, you put everything together on one of the most famous arguments in philosophy, from Plato's dialogue the *Euthyphro*: you set it out in letters, grow its tree, and see where each reply to it lands. As always, you see each idea first, then worked examples, and only then a question to try alone.
+Then comes the most important idea of the lecture. A tree that closes tells you an argument is **valid**: if the premises are true, the conclusion must be. It does not tell you whether the premises *are* true. Two common faults, the **false dilemma** and the **slippery slope fallacy**, are both faults in premises, not in the step, and you will learn a test for each. Last, you put everything together on an argument from Plato's dialogue the *Euthyphro*: you set it out step by step, grow its tree, and see where each reply to it lands. As always, each idea comes first, then worked examples, and only then a question to try alone.
 
-Note: Thirty seconds. Point at the road map. The outcome locator at the foot of each slide shows which outcome it serves.
+Note: Thirty seconds. The outcome locator at the foot of each slide shows which outcome it serves.
 
 ---
 
 ## Where we are
 
 <!-- outcome: 1 teach -->
-<!-- outcome: 2 teach -->
 
-| A line on a path | What it becomes | Why (from the table) |
-|---|---|---|
-| **P AND Q** | stack: P, Q | true in one row |
-| **P OR Q** | branch: P · Q | true in three rows |
-| **IF P THEN Q** | branch: NOT P · Q | false in one row |
-| **NOT NOT P** | P | two flips cancel |
+**Valid** means: there is no possible world where every premise is true and the conclusion is false. A **truth tree** searches for such a world.
 
-**The test:** premises; NOT the conclusion; break down. All CLOSED: **valid**. One OPEN: **invalid**, a counterexample.
+| A line on a path | What it becomes |
+|---|---|
+| **P AND Q** | stack: P, then Q |
+| **P OR Q** | branch: P on one side, Q on the other |
+| **IF P THEN Q** | branch: NOT P on one side, Q on the other |
+| **NOT NOT P** | P |
+
+**The test:** (1) premises; (2) NOT the conclusion; (3) break down. All paths CLOSED: valid. A path OPEN: invalid, and it is a counterexample.
 
 Reading:
-This slide gathers, in one place, everything from lecture 5A that this lecture uses: the four tree rules and the three-step test. Nothing on it is new, so use it as a check. If any line puzzles you, look back at 5A before going on.
+This slide gathers what you need from lecture 5A, so that you can check yourself before going on. Nothing on it is new.
 
-**The rules.** Each rule comes from the operator's truth table, by asking: in how many rows is this line true? **P AND Q** is true in one row only, both parts true, so there is one way for it to be true: write both parts on the path, one under the other, a **stack**. **P OR Q** is true in three rows, so there is more than one way: the path splits, a **branch**, with P on one side and Q on the other. **IF P THEN Q** is false in one row only, P true and Q false, so it is true whenever P is false or Q is true: a branch, NOT P on one side, Q on the other. And **NOT NOT P** is just P.
+**Valid.** An argument is valid when there is no possible world (no row of a truth table, no way things could be) in which every premise is true and the conclusion is false. A tree is an organized search for such a world. **Step 1** writes the premises, one per line. **Step 2** writes NOT in front of the conclusion. Together these lines describe the world we are looking for: premises true, conclusion false. **Step 3** breaks the lines down with the rules. A path that holds a statement and its NOT is impossible, so it is marked **CLOSED**. If every path closes, there is no such world, and the argument is **valid**. If a path is finished and still **OPEN**, it describes such a world, a counterexample: the letters standing alone on it are T, and the letters with NOT in front are F.
 
-**The test.** A tree tests an argument by looking for a counterexample: a case where every premise is true and the conclusion is false. That is the "suppose" move from the island puzzles: suppose there is a counterexample, follow what it forces, and look for a contradiction. Step 1 writes the premises; step 2 writes NOT in front of the conclusion; step 3 breaks lines down until every path is **CLOSED** (it holds a statement and its NOT) or there is nothing left to break down. If every path closes, there is no counterexample, and the argument is **valid**. If a path stays **OPEN**, the single letters on it describe a counterexample, and the argument is **invalid**. And one habit: **stack before you branch**.
+**The four rules.** Each comes from a truth table, by asking: in how many rows is this line true? **P AND Q** is true in one row only, so there is one way for it to be true: write both parts on the path, one under the other (a **stack**). **P OR Q** is true in three rows, so the path splits (a **branch**). **IF P THEN Q** is false only when P is true and Q is false, so it is true when P is false or when Q is true: a branch, NOT P on one side and Q on the other. **NOT NOT P** is just P. And one habit: **stack before you branch**.
 
-Note: The one review slide the outline allows. Ask for a show of hands on each rule ("stack or branch?") before you point at it. Board: "SUPPOSE. FOLLOW. CONTRADICTION?" and "1 PREMISES. 2 NOT THE CONCLUSION. 3 BREAK DOWN." as in 5A.
+Note: The one review slide. Ask "stack or branch?" for each rule before pointing at it. Board: "1 PREMISES. 2 NOT THE CONCLUSION. 3 BREAK DOWN." as in 5A.
 
 ---
 
-## Worked tree: disjunctive syllogism
+## A conclusion with an operator in it
+
+<!-- outcome: 1 teach -->
+
+> "If rents rise, families move away. If families move away, the school loses students. So if rents rise, the school loses students."
+
+**P**: rents rise. **Q**: families move away. **R**: the school loses students.
+
+Step 2 writes **NOT (IF P THEN R)**. None of the four rules fits that line.
+
+| Conclusion | Step 2 writes | A rule is needed for |
+|---|---|---|
+| P AND Q | NOT (P AND Q) | "not both" |
+| P OR Q | NOT (P OR Q) | "neither… nor" |
+| IF P THEN Q | NOT (IF P THEN Q) | "the IF is false" |
+
+Each new rule comes from a table: **in how many rows is the line true?**
+
+Reading:
+Every argument you tested in 5A had a conclusion that was a single letter, like Q, or NOT a letter, like NOT P. Step 2 then gave NOT Q or NOT NOT P, and the four rules were enough. This slide shows an ordinary argument for which they are not enough, and says how the lecture will fix that.
+
+Read the rent argument plainly first. A town's rents are climbing, and someone worries about the local school. The conclusion is itself an IF statement: if rents rise, the school loses students. With the key on the slide, the conclusion is IF P THEN R. Step 2 puts NOT in front of the **whole** conclusion, in parentheses: **NOT (IF P THEN R)**, "it is false that if rents rise, the school loses students". Look at the four rules. The NOT NOT rule needs two NOTs. The IF rule is for an IF statement, but this line is not an IF statement: its main operator, the one outside the parentheses, is NOT. So no rule applies, and the tree is stuck.
+
+The same happens whenever a conclusion has AND, OR or IF as its main operator, and also whenever a premise says "not both", "neither… nor", or that an IF is false. So there are three new kinds of line, shown in the table. Each needs a rule, and each rule comes from a table you already know, asked the same question as in 5A: **in how many rows is this line true?** One row: there is one way for it to be true, so **stack**. More than one row: **branch**. The next three slides take the three lines in turn. The rent argument comes back once all seven rules are in hand.
+
+Note: A motivating slide: an ordinary argument, then the line with no rule. Ask "which rule from 5A applies to NOT (IF P THEN R)?" and let students find that none does. The rent chain is carried over from the first 5B (written for the course; registered as `rents-school-chain`); it returns as the first example of hypothetical syllogism.
+
+---
+
+## NOT (P AND Q): "not both"
+
+<!-- outcome: 1 teach -->
+<!-- outcome: 1 model -->
+
+<!-- .slide: class="compact" -->
+
+- "The bank and the library are not both open today."
+- "You can't get both the student discount and the senior discount."
+- "Amara and Bo are not both knights."
+
+**What it says:** at least one part is false, and we are not told which.
+
+**Why branch:** it is true in more than one row (2, 3, 4), so there is more than one way for it to be true. Branch: NOT P on one side, NOT Q on the other.
+
+<div class="map-pair">
+<div>
+
+| Row | P | Q | P AND Q | NOT (P AND Q) |
+|---|---|---|---|---|
+| 1 | T | T | T | F |
+| 2 | T | F | F | **T** |
+| 3 | F | T | F | **T** |
+| 4 | F | F | F | **T** |
+
+</div>
+<div>
+
+```tree
+lines: NOT (P AND Q)
+stop: 1
+```
+
+</div>
+</div>
+
+Reading:
+This is the first new rule. Start with the English. Each sentence on the slide denies that two things are **both** true. "The bank and the library are not both open today": in the first sentence, P is "the bank is open" and Q is "the library is open", and the sentence is NOT (P AND Q). It does not say that both are closed. It says that at least one of them is closed, and it does not tell you which. Perhaps the bank is closed and the library open; perhaps the other way round; perhaps both are closed. The discount rule is the same: you may get one, or neither, but not both. And "Amara and Bo are not both knights" leaves open which of them is the knave, or whether both are.
+
+Now the table, which says the same thing exactly. NOT flips the AND column. P AND Q is true only in row 1, where both parts are true. So NOT (P AND Q) is false in row 1 and **true in rows 2, 3 and 4** (in bold). In each of those rows, at least one part is false: Q in row 2, P in row 3, both in row 4.
+
+More than one row means more than one way for the line to be true, so the path **branches** (click 1). On the left, NOT P: that side covers every world where P is false (rows 3 and 4). On the right, NOT Q: every world where Q is false (rows 2 and 4). Between them they cover all three true rows, and nothing else.
+
+The rule: **NOT (P AND Q) branches: NOT P on one side, NOT Q on the other.** Compare the AND rule from 5A. A true AND stacks, because there is only one way for both to be true. A false AND branches, because there are several ways for "both" to fail.
+
+Note: English first, then what it says, then the table, then the tree on click 1. The common slip is to stack NOT P and NOT Q ("not both" read as "neither"): send students back to row 2, where only one part is false. The bank-and-library and discount sentences are written for the course; Amara and Bo are 5A's (registered there with `also: ['05b']`).
+
+---
+
+## NOT (P OR Q): "neither… nor"
+
+<!-- outcome: 1 teach -->
+<!-- outcome: 1 model -->
+
+<!-- .slide: class="compact" -->
+
+- "Neither the bus nor the train is running this morning."
+- "I have neither cash nor a card on me."
+- "Neither Goro nor Hana is a knight."
+
+**What it says:** both parts are false.
+
+**Why stack:** it is true in only one row (row 4), so there is one way for it to be true. Stack: NOT P, then NOT Q.
+
+<div class="map-pair">
+<div>
+
+| Row | P | Q | P OR Q | NOT (P OR Q) |
+|---|---|---|---|---|
+| 1 | T | T | T | F |
+| 2 | T | F | T | F |
+| 3 | F | T | T | F |
+| 4 | F | F | F | **T** |
+
+</div>
+<div>
+
+```tree
+lines: NOT (P OR Q)
+stop: 1
+```
+
+</div>
+</div>
+
+Reading:
+The second new rule is for a NOT in front of an OR. Again, start with the English. "Neither the bus nor the train is running this morning" says that it is not the case that at least one of them is running. With P for "the bus is running" and Q for "the train is running", that is NOT (P OR Q). There is only one way for it to be true: the bus is not running, **and** the train is not running. "I have neither cash nor a card" says you have no cash and no card. "Neither Goro nor Hana is a knight" says both of them are knaves. (You met "neither… nor" as NOT (P OR Q) on 5A's parentheses slide.)
+
+The table agrees. P OR Q is false in one row only, row 4, where both parts are false. NOT flips it, so NOT (P OR Q) is **true in row 4 only** (in bold).
+
+One row means one way to be true: P false and Q false. So write both on the same path, one under the other (click 1): NOT P, then NOT Q. That is a **stack**.
+
+The rule: **NOT (P OR Q) stacks: NOT P, then NOT Q.** Notice the mirror image of the last slide. NOT in front of an AND branches; NOT in front of an OR stacks. The tables explain it: AND was true in one row, so NOT AND is true in three; OR was false in one row, so NOT OR is true in only one.
+
+Note: English first, then the table, then the tree on click 1. Say the pair aloud: "NOT AND branches; NOT OR stacks." The bus-and-train and cash-and-card sentences are written for the course. Goro and Hana are knaves as 5A fixed them, so the island sentence is true. De Morgan's laws are not named (the outline leaves them out).
+
+---
+
+## NOT (IF P THEN Q): "the IF is false"
+
+<!-- outcome: 1 teach -->
+<!-- outcome: 1 model -->
+
+<!-- .slide: class="compact" -->
+
+- The sign said, "If you pay, you get in." It was false: you paid, and you didn't get in.
+- "If you order by noon, it ships today." It was false: you ordered at ten; it shipped Friday.
+- Emeka's "IF I am a knight THEN Farah is a knight", if it were false.
+
+**What it says:** the promise is broken: P true **and** Q false.
+
+**Why stack, and why no NOT on P:** an IF is false in only one row (row 2), where P is true and Q is false. One way, so stack: P, then NOT Q.
+
+<div class="map-pair">
+<div>
+
+| Row | P | Q | IF P THEN Q | NOT (IF P THEN Q) |
+|---|---|---|---|---|
+| 1 | T | T | T | F |
+| 2 | T | F | F | **T** |
+| 3 | F | T | T | F |
+| 4 | F | F | T | F |
+
+</div>
+<div>
+
+```tree
+lines: NOT (IF P THEN Q)
+stop: 1
+```
+
+</div>
+</div>
+
+Reading:
+The last new rule is for a NOT in front of an IF. In 5A you met IF…THEN through a promise, and the question "when is the promise broken?" That question is this rule. A sign at a gate says "If you pay, you get in." When is the sign's IF false? Only when you **paid** (the antecedent is true) and **did not get in** (the consequent is false). If you never paid, the sign has not been broken, whatever happened. The online store's promise, "if you order by noon, it ships today", is broken only if you ordered by noon and it did not ship that day. And if Emeka's sentence were false, Emeka would have to be a knight while Farah was not.
+
+The table says the same. IF P THEN Q is false in one row only: **row 2**, P true and Q false. So NOT (IF P THEN Q) is **true in row 2 only** (in bold).
+
+One row, one way: P is true and Q is false. Stack them (click 1): P, then NOT Q. Notice that P comes out **without** a NOT. That surprises people, because the IF rule from 5A puts NOT in front of P. But think of the broken promise again: to break it, the antecedent must happen.
+
+The rule: **NOT (IF P THEN Q) stacks: P, then NOT Q.** You will use it every time an argument's conclusion is an IF, as in the rent argument.
+
+One caution about English. People sometimes say "It's not true that if you water this plant, it will flower" to mean only "watering does not guarantee flowers". In this course, NOT (IF P THEN Q) always means the stronger thing: in this world, P is true and Q is false.
+
+Note: English first, then the table, then the tree on click 1. The common slip is to write NOT P (by analogy with the IF rule) or to branch: send students back to the gate ("what has to happen for the sign to be false?"). The gate sign and the shipping promise are written for the course. Emeka is a knight in 5A; the slide says "if it were false", and the Emeka item on mixed practice uses exactly this supposition.
+
+---
+
+## All seven rules, and which line first
+
+<!-- outcome: 1 teach -->
+
+<!-- .slide: class="compact" -->
+
+| **Stack** (one way to be true) | **Branch** (more than one way; · splits the path) |
+|---|---|
+| **P AND Q**: P, Q | **P OR Q**: P · Q |
+| **NOT (P OR Q)**: NOT P, NOT Q | **IF P THEN Q**: NOT P · Q |
+| **NOT (IF P THEN Q)**: P, NOT Q | **NOT (P AND Q)**: NOT P · NOT Q |
+| **NOT NOT P**: P | |
+
+**Which line first?**
+
+1. Break down every line that **stacks** first.
+2. Then **branch**. Choose a line with a side that **clashes** at once: the new line is the NOT of a line already on that path, or the reverse. That side closes.
+3. Any order gives the same verdict. A good order gives a smaller tree.
+
+*Example:* the path holds NOT R. Branch IF P THEN R first: its side R clashes with NOT R and closes.
+
+Reading:
+This slide gathers all seven rules into one card, and gives a short procedure for choosing the order in which to use them. The card is the reference for the rest of the unit; you do not need to memorize it, because each line can be rebuilt from its table by asking in how many rows it is true. The left column **stacks**: the new lines go one under the other on the same path. The right column **branches**: the path splits (the dot, ·, separates the two sides). Notice the pairs. AND stacks and NOT AND branches; OR branches and NOT OR stacks; IF branches and NOT IF stacks. A NOT in front of a compound moves it to the other column.
+
+**Which line first?** Big trees have several lines that could be broken down, and the order matters for the size of the tree, though never for the verdict.
+
+**First, stack.** A stack adds lines without splitting the path. Anything written high up on a path is shared by every branch made below it, so a stack written early is written once. A stack written after a branch has to be written again on every path.
+
+**Then branch, choosing well.** Among the lines that branch, look for one where one side will **close at once**: where one of the two new lines is the NOT of a line already on the path (or a line whose NOT is already there). Breaking that line down ends one path immediately, so only one path goes on. For example, if a path already holds NOT R, the line IF P THEN R is a good choice: its right side, R, closes at once.
+
+**The verdict never depends on the order.** If one order closes every path, every order does. The habit only keeps the tree small and easy to read. You will see it used on the four biggest trees in this lecture.
+
+Note: Reference card: students should copy it or keep the slide open; the activity has it one tap away. Ask two quick questions: "NOT (A OR B): stack or branch?" (stack) and "NOT (A AND B)?" (branch). Then the order: "a path holds NOT R; which is the better branch, IF P THEN R or P OR Q?" (the IF: one side closes at once). This replaces the first 5B's two-tree comparison.
+
+---
+
+## Try it: stack or branch?
+
+<!-- outcome: 1 practice -->
+
+<!-- .slide: class="compact" -->
+
+Do: For items 1 to 3, say which rule applies, whether it stacks or branches, and what goes underneath.
+
+Q: **Item 1.** NOT (C OR D)
+
+Q: **Item 2.** NOT (IF R THEN S)
+
+Q: **Item 3.** NOT (NOT P AND Q)
+
+Q: **Item 4.** A path holds line 1, IF A THEN B; line 2, A OR C; line 3, NOT (B OR C). Which line do you break down first? Which next, and why? Does every path close?
+
+Reading:
+This practice uses the three new rules one line at a time, then the "which line first" procedure. If you are unsure, read the rule off the card. Do all four before reading on.
+
+(1) **NOT OR: stack.** Write NOT C, and under it NOT D. "Neither C nor D."
+
+(2) **NOT IF: stack.** Write R, and under it NOT S. The antecedent comes out without a NOT: a false IF has its antecedent true and its consequent false.
+
+(3) **NOT AND: branch.** On one side, NOT in front of the first part: NOT NOT P. On the other, NOT Q. The first part already had a NOT, so the new line is a double NOT, which you would then turn into P.
+
+(4) **Line 3 first**, because it stacks: NOT B, then NOT C. Now both other lines branch, and each has a side that closes at once. Line 1 branches into NOT A and B, and B clashes with NOT B. Line 2 branches into A and C, and C clashes with NOT C. Say you take line 1: the B side closes. On the NOT A side, break down line 2: A closes against NOT A, and C closes against NOT C. **Every path closes.** (Taking line 2 first works just as well, and gives a tree of the same size.)
+
+Note: Five minutes. All written for the course (item 4 checked by hand: seven lines after the stack, every path closed). Item 3 is the one to watch: students may drop the inner NOT and write P instead of NOT NOT P, which is harmless, or write NOT P, which is wrong. Amara's puzzle, which used to be item 5 here, is now on "Try it: two chains", so that each Try-it has at most two kinds of task.
+
+---
+
+## Disjunctive syllogism
+
+<!-- outcome: 2 teach -->
+
+<!-- .slide: class="compact" -->
+
+**The form:** P OR Q. NOT P. So Q.
+
+**In words:** one or the other; not this one; so that one.
+
+**Why it is valid:** P OR Q says at least one of the two is true. NOT P removes one. The only one left is Q.
+
+| | P OR Q | NOT P | So Q |
+|---|---|---|---|
+| **1** | My keys are in my coat or in the car. | They're not in my coat. | So they're in the car. |
+| **2** | The flight leaves from Terminal A or Terminal B. | The board says not Terminal A. | So it's Terminal B. |
+| **3** | The final is on Saturday or Sunday. | The league says not Saturday. | So it's Sunday. |
+
+Reading:
+This slide names the first new form. **Disjunctive syllogism** has two premises. The first is an OR statement, which logicians call a **disjunction** (that is where "disjunctive" comes from); "syllogism" is an old word for an argument with two premises. The second premise says one of the two options is false. The conclusion says the other one is true. In letters: **P OR Q; NOT P; so Q.**
+
+**Why it is valid.** Think of the possible worlds. P OR Q rules out only the world where both P and Q are false. NOT P rules out the worlds where P is true. The only world left has P false and Q true, and in it the conclusion, Q, is true. There is no world where both premises are true and Q is false. That is exactly what valid means.
+
+**Three examples.** Someone late for work is sure the keys are in one of two places, checks the coat, and concludes they are in the car. A traveler knows the flight leaves from one of two terminals, reads on the board that it is not A, and heads for B. A fan knows the final is on one of the two weekend days, reads that it is not Saturday, and plans for Sunday. The content changes; the form, OR, then NOT one option, then the other option, stays the same. (The order of the options does not matter: "P OR Q; NOT Q; so P" is the same form with the letters swapped.)
+
+This is also Holmes's method at its smallest: a list of two possibilities, one ruled out, and the one left accepted. The next slide checks the form with a tree, on the keys argument.
+
+Note: A teach slide: the form, the reason, three examples. All three examples written for the course (the keys argument is registered as `keys-coat-car`). Ask before the next slide: "Can you think of a fourth example from your own week?" The name is given with the form, as the instructor asked; the tree comes next as the check.
+
+---
+
+## Disjunctive syllogism: the tree
 
 <!-- outcome: 2 model -->
 <!-- outcome: 1 model -->
@@ -96,9 +365,17 @@ Note: The one review slide the outline allows. Ask for a show of hands on each r
 
 > "My keys are in my coat or in the car. They're not in my coat. So they're in the car."
 
-Holmes's method at its smallest: two possibilities; rule one out.
+<div class="map-pair">
+<div>
 
 **P**: my keys are in my coat. **Q**: my keys are in the car.
+
+1. Lines 1 and 2: the premises. Line 3: NOT the conclusion, NOT Q.
+2. Line 1, an OR, branches: P on the left, Q on the right.
+3. Left: P clashes with NOT P (line 2). Right: Q clashes with NOT Q (line 3). Both CLOSED.
+
+</div>
+<div>
 
 ```tree
 P: my keys are in my coat | my keys are not in my coat
@@ -108,42 +385,77 @@ so: Q
 start: click
 ```
 
-<p class="fragment" data-fragment-index="5"><strong>What this shows:</strong> every path closes, so the keys argument is valid. Its form, P OR Q; NOT P; so Q, is called <strong>disjunctive syllogism</strong>.</p>
+</div>
+</div>
+
+<p class="fragment" data-fragment-index="5"><strong>What this shows:</strong> every path closes, so the keys argument, and every disjunctive syllogism, is valid.</p>
 
 Reading:
-This slide tests Holmes's method on the smallest argument that uses it, with the three steps from 5A. Someone is late for work and hunting for their keys. They are sure the keys are in one of two places, they check the coat, and they reason. Read it plainly first: an OR premise, a premise that rules out one option, and a conclusion that the other option is the true one.
+The last slide gave the reason disjunctive syllogism is valid. This slide checks it with the three steps from 5A, on the keys argument.
 
 **The key.** P stands for "my keys are in my coat" and Q for "my keys are in the car". The first premise is P OR Q; "they're not in my coat" is NOT P; the conclusion is Q.
 
-**Step 1** (click 1): line 1, P OR Q; line 2, NOT P. **Step 2** (click 2): line 3, NOT Q. These lines suppose a counterexample: the keys are in the coat or the car, they are not in the coat, and they are not in the car.
+**Step 1** (click 1): line 1, P OR Q; line 2, NOT P. **Step 2** (click 2): line 3, NOT Q. These lines describe the world we are looking for: the keys are in the coat or the car, they are not in the coat, and they are not in the car.
 
-**Step 3** (click 3). Only line 1 can be broken down. It is an OR, true in more than one way, so it branches: P on the left, Q on the right. The left path holds P and, on line 2, NOT P: CLOSED. The right path holds Q and, on line 3, NOT Q: CLOSED. **Every path is closed** (click 4): the supposed counterexample is impossible, and the argument is **valid**.
+**Step 3** (click 3). Only line 1 can be broken down. It is an OR, true in more than one way, so it branches: P on the left, Q on the right. The left path holds P and, on line 2, NOT P: CLOSED. The right path holds Q and, on line 3, NOT Q: CLOSED. **Every path is closed** (click 4): there is no such world.
 
-**The name** (last click). P OR Q; NOT P; so Q is called **disjunctive syllogism**. "Disjunctive" comes from **disjunction**, the logician's word for an OR statement (5A); "syllogism" is an old word for an argument with two premises. In plain words: one or the other; not this one; so that one.
+What this shows: every path closes, so the keys argument is valid: if both premises are true, the keys are in the car. The tree never used anything about keys, coats or cars, only the form, so every argument of this form is valid too.
 
-What this shows: every path closes, so the keys argument is valid: if both premises are true, the keys are in the car. That is why Holmes's method works when it works. When it fails, the fault must be in a premise, and the lecture comes back to which one.
-
-Note: Five clicks: premises, NOT the conclusion, the OR branch, the verdict, then the takeaway with the form's name. Written for the course (a new everyday argument; the first 5B's car-battery example was dropped). Name the form only after the verdict, as the instructor asked. Ask before click 3: "which line can be broken down, and does it stack or branch?"
+Note: Five clicks: premises, NOT the conclusion, the OR branch, the verdict, the takeaway. Ask before click 3: "which line can be broken down, and does it stack or branch?"
 
 ---
 
 ## A look-alike that fails
+
+<!-- outcome: 2 teach -->
+
+<!-- .slide: class="compact" -->
+
+**The form:** P OR Q. P. So NOT Q.
+
+**Why it is invalid:** **OR allows both.** Learning that one option is true tells you nothing about the other.
+
+| | P OR Q | P | So NOT Q |
+|---|---|---|---|
+| **1** | The printer is out of paper or it's jammed. | It's out of paper. | So it isn't jammed. |
+| **2** | The job needs a degree or two years' experience. | She has a degree. | So she has no experience. |
+| **3** | The soup needs more salt or more pepper. | It needs salt. | So it doesn't need pepper. |
+
+Each is tempting, but each could have **both**: the printer can be out of paper **and** jammed. Then both premises are true and the conclusion is false. This form has no standard name.
+
+Reading:
+Disjunctive syllogism says **no** to one option. This slide shows the argument that imitates it by saying **yes** to one option, and explains why that fails. In letters: **P OR Q; P; so NOT Q.**
+
+**Why it is invalid.** Go back to the OR table from 5A. P OR Q is true in rows 1, 2 and 3, and row 1 is the world where **both** P and Q are true. In this course, as in most English, **OR allows both**. So the premises, P OR Q and P, are both true in row 1, and in row 1 the conclusion, NOT Q, is false. That world is a counterexample, and the argument is invalid.
+
+**Three tempting cases.** The office printer has stopped; someone finds the tray empty and decides that at least it isn't jammed. But a printer can be out of paper and jammed at once; a jam is often why someone opens the tray in the first place. A job ad asks for a degree or two years' experience; an applicant has a degree, and someone concludes she has no experience. But many people have both. A cook tastes the soup and decides it needs salt, so it must not need pepper. It might need both. Each argument sounds reasonable because we often hear "or" as "one or the other, but not both". The words do not say that.
+
+**When it would be valid.** If a speaker really means "not both", that is an extra premise: NOT (P AND Q). With it written in, the argument is valid. Without it, the form is invalid. This form has **no standard name**; remember it by what goes wrong: it treats OR as if it ruled out both.
+
+Note: A teach slide: the form, the reason, three examples, all written for the course (the printer is registered as `printer-paper-jam`). The outline asks that the look-alike get no invented name; say plainly that it has none. Put the keys and printer arguments side by side on the board: "no to one option" closes, "yes to one option" does not.
+
+---
+
+## The look-alike: the tree
 
 <!-- outcome: 2 model -->
 <!-- outcome: 1 model -->
 
 <!-- .slide: class="compact" -->
 
-> "Either the printer is out of paper or it's jammed. It's out of paper. So it isn't jammed."
+> "The printer is out of paper or it's jammed. It's out of paper. So it isn't jammed."
 
 <div class="map-pair">
 <div>
 
-Same three steps. New: the second premise says **yes** to one option, and OR allows both.
-
 **P**: the printer is out of paper.
 
 **Q**: the printer is jammed.
+
+1. Lines 1 and 2: the premises. Line 3: NOT the conclusion, NOT NOT Q.
+2. Line 3 stacks first: Q.
+3. Line 1 branches: P on the left, Q on the right.
+4. No path holds a statement and its NOT: both stay **OPEN**. Read off: P is T, Q is T.
 
 </div>
 <div>
@@ -159,221 +471,55 @@ start: click
 </div>
 </div>
 
-<p class="fragment" data-fragment-index="6"><strong>What this shows:</strong> a path stays open: invalid. A printer can be out of paper <em>and</em> jammed. This look-alike has no standard name.</p>
+<p class="fragment" data-fragment-index="6"><strong>What this shows:</strong> a path stays open: invalid. The open path is the world where the printer is out of paper <em>and</em> jammed.</p>
 
 Reading:
-Disjunctive syllogism says *no* to one option. This slide shows the argument that imitates it by saying *yes* to one option, and the tree shows why it fails. The steps are the same as on the last slide. An office printer has stopped; someone opens the tray, finds it empty, and concludes that at least the printer isn't jammed.
+This slide checks the look-alike with a tree, on the printer argument, and shows the counterexample the last slide described.
 
 **The key.** P stands for "the printer is out of paper" and Q for "the printer is jammed". The premises are P OR Q and P; the conclusion is NOT Q.
 
-**Step 1** (click 1): lines 1 and 2. **Step 2** (click 2): NOT in front of the conclusion. The conclusion is NOT Q, so line 3 is **NOT NOT Q**. **Step 3**: stack before you branch. First the double NOT (click 3): line 4, Q. Then the OR (click 4): P on the left, Q on the right. Look for contradictions. The left path holds P, P, NOT NOT Q, Q and P: no statement with its NOT. The right path holds the same, with Q again: none either. Nothing is left to break down, so both paths are **OPEN** (click 5), and the argument is **invalid**.
+**Step 1** (click 1): lines 1 and 2. **Step 2** (click 2): NOT in front of the conclusion. The conclusion is NOT Q, so line 3 is **NOT NOT Q**. **Step 3**: stack before you branch. First the double NOT (click 3): line 4, Q. Then the OR (click 4): P on the left, Q on the right. Now look for a statement and its NOT on one path. The left path holds P OR Q, P, NOT NOT Q, Q and P: no clash. The right path holds the same, with Q again: no clash either. Nothing is left to break down, so both paths are **OPEN** (click 5), and the argument is **invalid**.
 
-Read the counterexample off an open path: P and Q, both true. The printer is out of paper, *and* it is jammed. That is not far-fetched: a jam is a common reason for someone to open the tray in the first place. The OR table says why the case is allowed: P OR Q is true in row 1, where both parts are true. **OR allows both**, so learning that one option is true tells you nothing about the other.
-
-This form has **no standard name**. Remember it by what goes wrong: it treats OR as if it meant "one or the other, but not both". If a speaker really does mean "not both", that is a second premise, NOT (P AND Q), and with it written in, the argument would be valid.
+**Read the counterexample** off an open path: P and Q both stand alone, so both are T. The printer is out of paper, **and** it is jammed. That is row 1 of the OR table, the row where OR allows both.
 
 What this shows: a path stays open, so the printer argument is invalid: the tray can be empty and the paper jammed at once. It does not show that the printer is jammed, only that an empty tray cannot rule a jam out.
 
-Note: Six clicks: premises, NOT the conclusion (a double NOT), NOT NOT Q to Q, the OR branch, both paths OPEN with the verdict and the counterexample in words, then the takeaway. Written for the course. The outline asks that the look-alike get no invented name; say plainly that it has none. Compare with the keys tree side by side if students confuse the two: "no to one" closes, "yes to one" does not.
+Note: Six clicks: premises, NOT the conclusion (a double NOT), NOT NOT Q to Q, the OR branch, both paths OPEN with the counterexample, then the takeaway.
 
 ---
 
-## When the conclusion is not a single letter
+## Hypothetical syllogism
 
-<!-- outcome: 1 teach -->
+<!-- outcome: 2 teach -->
 
-Step 2 puts NOT in front of the **whole** conclusion. When the conclusion is a compound, that gives a line with no rule yet.
+<!-- .slide: class="compact" -->
 
-| The conclusion | Step 2 writes | In English |
-|---|---|---|
-| P AND Q | **NOT (P AND Q)** | not both |
-| P OR Q | **NOT (P OR Q)** | neither… nor |
-| IF P THEN Q | **NOT (IF P THEN Q)** | the IF is broken |
+**The form:** IF P THEN Q. IF Q THEN R. So IF P THEN R.
 
-Three more rules, read off the same tables: **in how many rows is the line true?**
+**Why it is valid:** the links hook together. If P is true, the first IF gives Q, and the second gives R.
+
+| | IF P THEN Q | IF Q THEN R | So IF P THEN R |
+|---|---|---|---|
+| **1** | If rents rise, families move away. | If families move away, the school loses students. | So if rents rise, the school loses students. |
+| **2** | If I miss the 7:40 bus, I'm late for my shift. | If I'm late, I lose my bonus. | So if I miss the bus, I lose my bonus. |
+| **3** | If you water a cactus daily, its roots rot. | If its roots rot, it dies. | So if you water it daily, it dies. |
 
 Reading:
-Every argument tested so far had a conclusion that was a single letter (Q) or NOT a letter (NOT P), so step 2 gave NOT Q or NOT NOT P, and 5A's rules were enough. This slide says what happens when the conclusion is itself a compound, and how this lecture will deal with it.
+This slide names the second new form. **Hypothetical syllogism** has two IF premises and an IF conclusion. ("Hypothetical" is an old word for an IF statement, so the name means "a two-premise argument made of IFs".) In letters: **IF P THEN Q; IF Q THEN R; so IF P THEN R.**
 
-Suppose the conclusion is "IF the tide is high THEN the mail is late". Step 2 writes NOT in front of the whole thing, in parentheses: **NOT (IF P THEN R)**. None of the four rules from 5A applies to that line. The same goes for a conclusion with AND or OR. So there are three new kinds of line, one for each operator, and each needs a rule. The English column says what each one means. NOT (P AND Q) says "not both". NOT (P OR Q) says "neither… nor", as you saw on 5A's parentheses slide. NOT (IF P THEN Q) says the IF statement is false, which is to say it is broken: the promise not kept.
+**What to look for.** The two premises form a **chain**: the consequent of the first IF (Q) is the antecedent of the second. The conclusion joins the first antecedent (P) to the last consequent (R), skipping the middle link.
 
-The good news is that there is nothing new to memorize. Each rule comes from a table you already have, read in the same way as in 5A: **in how many rows is this line true?** One row: there is one way for it to be true, so stack. More than one row: branch. The next three slides do this for each line in turn.
+**Why it is valid.** Take any world where both premises are true and P is true. The first premise then gives Q, and the second premise then gives R. So in every world where the premises are true, P never comes without R, and that is just what IF P THEN R says. There is no world where the premises are true and the conclusion is false.
 
-Note: A rule slide: the idea, a table, the question that produces the rules. The tide example is the bank's hypothetical syllogism (`u05-island.md`), named here only in the Reading. Ask "which rule from 5A applies to NOT (IF P THEN R)?" and let students find that none does.
+**Three examples.** The rent argument from earlier in the lecture: rising rents push families out, and families leaving empties the school, so rising rents empty the school. A worker who catches an early bus: missing it means being late, and being late costs the week's bonus, so missing the bus costs the bonus. A gardener's warning: daily watering rots a cactus's roots, and rotten roots kill it, so daily watering kills it. In each, the middle statement (families move away; I'm late; its roots rot) appears twice and disappears from the conclusion.
 
----
+Chains can be longer than two links, with the same idea: each consequent hooks onto the next antecedent. The next slide checks the form with a tree, which needs the new NOT IF rule.
 
-## Rule: NOT (P AND Q) branches
-
-<!-- outcome: 1 teach -->
-<!-- outcome: 1 model -->
-
-**NOT (P AND Q) is true in three rows**: whenever at least one part is false. More than one way, so **branch**: NOT P on one side, NOT Q on the other.
-
-<div class="map-pair">
-<div>
-
-```truthtable
-columns: NOT (P AND Q)
-mark: NOT (P AND Q): 2, 3, 4
-```
-
-</div>
-<div>
-
-```tree
-lines: NOT (P AND Q)
-stop: 1
-```
-
-</div>
-</div>
-
-Reading:
-This is the first of the three new rules, read off its table exactly as 5A's rules were. The line is NOT (P AND Q), "not both". Ask of the table: **in which rows is it true?** NOT flips the AND column. AND was true only in row 1, so NOT (P AND Q) is true in rows 2, 3 and 4, marked on the slide. In every one of them, at least one part is false: P is false, or Q is false, or both.
-
-More than one way to be true means the path **splits** (click 1): NOT P on one side, NOT Q on the other. The left side covers every row where P is false (rows 3 and 4); the right side covers every row where Q is false (rows 2 and 4). Between them they cover all three true rows, just as the two sides of an OR branch did.
-
-Compare the AND rule from 5A. A true AND stacks, because there is one way for both to be true. A false AND branches, because there are several ways for "both" to fail: the first fails, or the second does. "Not both of us will be there" leaves open which one is missing.
-
-The rule in one sentence: **NOT (P AND Q) branches: NOT P on one side, NOT Q on the other.** It finishes a puzzle from 5A. Amara said "Bo and I are both knaves"; she turned out to be a knave, so her sentence is false, and to work out Bo from a false AND you need exactly this rule. You will grow that tree yourself in a few slides.
-
-Note: The rule sentence comes first; the tree grows on click 1. Ask "how many rows make NOT (P AND Q) true?" before the click. The common slip is to stack NOT P and NOT Q ("not both" read as "neither"): send students back to row 2, where only one part is false.
+Note: A teach slide: the form, the reason, three examples. The rent argument is carried over (registered as `rents-school-chain`); the bus-and-bonus and cactus chains are written for the course. Point at the repeated middle statement in each row.
 
 ---
 
-## Rule: NOT (P OR Q) stacks
-
-<!-- outcome: 1 teach -->
-<!-- outcome: 1 model -->
-
-**NOT (P OR Q) is true in one row**: both parts false. One way, so **stack**: NOT P, then NOT Q.
-
-<div class="map-pair">
-<div>
-
-```truthtable
-columns: NOT (P OR Q)
-mark: NOT (P OR Q): 4
-```
-
-</div>
-<div>
-
-```tree
-lines: NOT (P OR Q)
-stop: 1
-```
-
-</div>
-</div>
-
-Reading:
-Same question of the next line: in which rows is **NOT (P OR Q)** true? The OR column was false in one row only, row 4, where both parts are false. NOT flips it, so NOT (P OR Q) is true in **row 4 only**, marked on the slide.
-
-One row means one way to be true: P is false and Q is false. So write both underneath, on the same path, one under the other (click 1): NOT P, then NOT Q. That is a **stack**.
-
-This is the logic of "neither… nor". "Neither the ferry nor the mail boat is running" says that it is not the case that at least one of them is running: NOT (F OR M). There is only one way for that to be true: the ferry is stopped, and the mail boat is stopped. Notice the mirror image of the last slide: NOT in front of an AND branches, and NOT in front of an OR stacks. The tables explain it: AND was true in one row, so NOT AND is true in three; OR was false in one row, so NOT OR is true in one.
-
-The rule in one sentence: **NOT (P OR Q) stacks: NOT P, then NOT Q.**
-
-Note: The rule sentence comes first; the tree grows on click 1. Say the pair aloud: "NOT AND branches; NOT OR stacks." The ferry sentence is written for the course. De Morgan's laws are not named (the outline leaves them out).
-
----
-
-## Rule: NOT (IF P THEN Q) stacks
-
-<!-- outcome: 1 teach -->
-<!-- outcome: 1 model -->
-
-**NOT (IF P THEN Q) is true in one row**: P true, Q false, the broken promise. One way, so **stack**: P, then NOT Q.
-
-<div class="map-pair">
-<div>
-
-```truthtable
-columns: NOT (IF P THEN Q)
-mark: NOT (IF P THEN Q): 2
-```
-
-</div>
-<div>
-
-```tree
-lines: NOT (IF P THEN Q)
-stop: 1
-```
-
-</div>
-</div>
-
-Reading:
-The last new rule is for a NOT in front of an IF, and it comes from the most important row in the unit. **IF P THEN Q** is false in one row only: row 2, where P (the antecedent) is true and Q (the consequent) is false. So NOT (IF P THEN Q) is true in **row 2 only**, marked on the slide.
-
-One row, one way: P is true and Q is false. Stack them (click 1): P, then NOT Q. Notice that the P comes out *without* a NOT. That surprises people, but think of the moving-day promise from 5A, with pizza as the reward. To say the promise was **broken** is to say two things: you did your part, and there was no pizza. The antecedent happened; the consequent did not.
-
-The rule in one sentence: **NOT (IF P THEN Q) stacks: P, then NOT Q.** You will use it every time an argument's conclusion is an IF, which is the next kind of argument in this lecture.
-
-Note: The rule sentence comes first; the tree grows on click 1. The common slip is to write NOT P (by analogy with the IF rule) or to branch: send students back to the promise ("what has to happen for the promise to be broken?"). The promise is 5A's (registered there, with `also: [u05]`; recalled here in the Reading only).
-
----
-
-## All seven rules on one card
-
-<!-- outcome: 1 teach -->
-
-| **Stack** (true one way) | **Branch** (true more than one way) |
-|---|---|
-| **P AND Q**: P, Q | **P OR Q**: P · Q |
-| **NOT (P OR Q)**: NOT P, NOT Q | **IF P THEN Q**: NOT P · Q |
-| **NOT (IF P THEN Q)**: P, NOT Q | **NOT (P AND Q)**: NOT P · NOT Q |
-| **NOT NOT P**: P | |
-
-A path with a statement and its NOT: **CLOSED**. And the habit: **stack before you branch.**
-
-Reading:
-This slide gathers all seven rules into one card, the reference you will use for the rest of the unit. They are sorted into two columns by the question behind every rule: is the line true in one way, or in more than one? The left column **stacks**: the new lines go one under the other on the same path. The right column **branches**: the path splits, and each side is a possibility to be followed on its own.
-
-You do not need to memorize the card. Each line can be rebuilt in a few seconds from the four tables: ask in how many rows the line is true, and what those rows have in common. Notice the pairs. AND stacks and NOT AND branches. OR branches and NOT OR stacks. IF branches and NOT IF stacks. Putting NOT in front of a compound switches it from one column to the other. The odd one out is NOT NOT P, which is a stack of one line.
-
-Two things go with the card. **Closing:** a path that holds a statement and its NOT is impossible, so mark it CLOSED and stop working on it. **The habit:** when a tree has a line that stacks and a line that branches, break down the stacking one first. A stack adds lines without splitting the path, so everything it writes is carried down every branch you make later. The verdict will be the same either way; the tree will be smaller. A slide coming up shows the difference.
-
-Note: Reference: students should copy the card or keep the slide open; the activity has it one tap away. Ask two quick questions from it: "NOT (A OR B): stack or branch?" (stack) and "NOT (A AND B)?" (branch). The pairs (NOT switches column) are a memory aid, not a rule to learn.
-
----
-
-## Try it: stack or branch?
-
-<!-- outcome: 1 practice -->
-
-Do: For each line, say which rule applies, whether it stacks or branches, and what goes underneath.
-
-Q: NOT (C OR D)
-
-Q: NOT (IF R THEN S)
-
-Q: NOT (NOT P AND Q)
-
-**Key for the last item:** A, Amara is a knight; B, Bo is a knight.
-
-Q: Amara's puzzle, second half: she is a knave, so her sentence is false. Grow the tree for **NOT A** and **NOT (NOT A AND NOT B)**. What kind is Bo?
-
-Reading:
-This practice uses the three new rules, one line at a time, and then a whole small tree. If you are unsure, read the rule off the card: in how many rows is the line true? Do all four before reading on.
-
-(1) **NOT OR: stack.** Write NOT C, and under it NOT D. "Neither C nor D."
-
-(2) **NOT IF: stack.** Write R, and under it NOT S. The antecedent comes out without a NOT: a broken IF has its antecedent true and its consequent false.
-
-(3) **NOT AND: branch.** On one side, NOT in front of the first part: NOT NOT P. On the other, NOT Q. The first part already had a NOT, so the new line is a double NOT, which you would then turn into P.
-
-(4) **Bo is a knight.** Line 1, NOT A; line 2, NOT (NOT A AND NOT B). Line 2 is a NOT in front of an AND, so it branches: NOT NOT A on the left, NOT NOT B on the right. The left path holds NOT NOT A and, on line 1, NOT A: CLOSED. The right path has NOT NOT B, which becomes B, and nothing clashes: OPEN. The open path says A is F and B is T: Amara is a knave and Bo is a knight. That is the answer 5A reached in words, now grown as a tree, and the half 5A said would need a rule from this lecture.
-
-Note: Five minutes. Items 1–3 written for the course; item 3 is the one to watch (students drop the inner NOT, writing P instead of NOT NOT P, which is harmless, or write NOT P, which is wrong). Item 4 is bank puzzle 2's second half (`u05-island.md`, "From puzzle to tree"), checked with the tree engine: one closed path, one open path with A false, B true. Amara and Bo stay as 5A fixed them.
-
----
-
-## Worked tree: hypothetical syllogism
+## Hypothetical syllogism: the tree
 
 <!-- outcome: 2 model -->
 <!-- outcome: 1 model -->
@@ -385,13 +531,15 @@ Note: Five minutes. Items 1–3 written for the course; item 3 is the one to wat
 <div class="map-pair">
 <div>
 
-Same three steps. New: the conclusion is an IF, so line 3 is **NOT (IF P THEN R)**, and it stacks.
-
 **P**: rents rise.
 
 **Q**: families move away.
 
 **R**: the school loses students.
+
+1. Line 3, **NOT (IF P THEN R)**, stacks first: P, NOT R.
+2. Line 1 branches: NOT P clashes with P; Q goes on.
+3. Line 2: NOT Q clashes with Q; R clashes with NOT R. All CLOSED.
 
 </div>
 <div>
@@ -408,218 +556,228 @@ start: click
 </div>
 </div>
 
-<p class="fragment" data-fragment-index="7"><strong>What this shows:</strong> every path closes: valid. This form is called <strong>hypothetical syllogism</strong>.</p>
+<p class="fragment" data-fragment-index="7"><strong>What this shows:</strong> every path closes: the rent argument, and every hypothetical syllogism, is valid.</p>
 
 Reading:
-This slide grows the first tree that needs a new rule, on an argument about a town whose rents are climbing. Read it plainly first. It is a **chain**: the consequent of the first IF ("families move away") is the antecedent of the second, so the two links hook together, and the conclusion joins the first antecedent to the last consequent.
+This slide grows the tree that was stuck at the start of the lecture, now that the NOT IF rule is in hand.
 
-**The key.** P, rents rise; Q, families move away; R, the school loses students. The premises are IF P THEN Q and IF Q THEN R; the conclusion is IF P THEN R.
+**Step 1** (click 1): lines 1 and 2, the premises. **Step 2** (click 2): NOT in front of the whole conclusion, line 3, **NOT (IF P THEN R)**. In words, the world we are looking for: both links hold, rents rise, and yet the school does *not* lose students.
 
-**Step 1** (click 1): lines 1 and 2. **Step 2** (click 2): NOT in front of the whole conclusion, line 3, **NOT (IF P THEN R)**. In words, the supposed counterexample: rents rise, and the school does *not* lose students.
+**Step 3.** Three lines can be broken down. Follow the procedure. **Stack first:** line 3 is a NOT IF, which stacks (click 3): P, then NOT R, lines 4 and 5. **Then branch, choosing a line with a side that closes at once.** Line 1, IF P THEN Q, branches into NOT P and Q, and NOT P clashes with P on line 4. So line 1 (click 4): the left path closes; Q stays open. Then line 2, on the open path only (click 5): NOT Q closes against Q, and R closes against NOT R on line 5. **Every path is closed** (click 6): valid.
 
-**Step 3.** Three lines can be broken down. Stack before you branch: line 3 is a NOT IF, which stacks (click 3): P, then NOT R, lines 4 and 5. Then line 1 branches (click 4): NOT P on the left, which closes against P on line 4; Q on the right. Then line 2, on the open path only (click 5): NOT Q, which closes against Q; and R, which closes against NOT R on line 5. **Every path is closed** (click 6): valid.
+Had you branched on line 1 before stacking line 3, the tree would still close, but P and NOT R would have to be written twice, once on each path: eleven lines instead of nine. The order changes the size, never the verdict.
 
-**The name** (last click). IF P THEN Q; IF Q THEN R; so IF P THEN R is called **hypothetical syllogism**. "Hypothetical" is an old word for a conditional, an IF statement, so the name means "a two-premise argument made of IFs". In plain words: a chain of IFs carries you from the first antecedent to the last consequent.
+What this shows: every path closes, so the rent argument is valid: if both links are true, rising rents mean the school loses students. Whether the links *are* true is another question, and the next slide takes it up.
 
-What this shows: every path closes, so the rent argument is valid: if both links are true, rising rents mean the school loses students. Whether the links *are* true is another matter, and two slides from now that question takes over.
-
-Note: Seven clicks: premises, NOT the conclusion, the NOT IF stack, two branches, the verdict, the takeaway with the form's name. The rent chain is carried over from the first 5B (written for the course; registered as `rents-school-chain`). The tree order is the engine's own (stack first, then line 1, then line 2): nine lines, the tidiest possible. The outline puts "Stack before you branch" before this slide; it comes after, so that the next slide can compare two orders of a tree students have just seen instead of introducing a new argument (see the report).
+Note: Seven clicks: premises, NOT the conclusion, the NOT IF stack, two branches, the verdict, the takeaway. The engine's own order (stack first, then line 1, then line 2) gives nine lines; branching first gives eleven (checked with the tree engine for the first 5B). The one-sentence comparison replaces the first 5B's two-tree slide.
 
 ---
 
-## Stack before you branch
-
-<!-- outcome: 1 model -->
-
-<!-- .slide: class="compact" -->
-
-<div class="map-pair">
-<div>
-
-**Stack first:** 3, then 1, 2
-
-```tree
-premises: IF P THEN Q | IF Q THEN R
-so: IF P THEN R
-```
-
-</div>
-<div>
-
-**Branch first:** 1, then 3, 2
-
-```tree
-premises: IF P THEN Q | IF Q THEN R
-so: IF P THEN R
-order: 1, 3, 2
-```
-
-</div>
-</div>
-
-<p class="fragment" data-fragment-index="5"><strong>What this shows:</strong> the same verdict, valid; but 9 lines against 11.</p>
-
-Reading:
-5A gave you one habit, and this slide shows why it is worth having. The two trees test the same argument, the rent argument from the last slide, with the same rules. The only difference is the order in which the lines are broken down.
-
-**On the left, stack first** (clicks 1 to 3). Line 3, the NOT IF, stacks first: P and NOT R go onto the path once, near the top. Then the two IFs branch, and the new lines meet P and NOT R straight away, so paths close as soon as they open. Nine lines.
-
-**On the right, branch first.** Line 1 branches at once: NOT P | Q. Only then is line 3 broken down, and now its stack has to be written at the bottom of *both* paths: P and NOT R on the left (where P closes against NOT P), and P and NOT R again on the right. Then line 2 branches and closes. Eleven lines. Had line 2 also branched before the stack, there would have been four paths and fifteen lines, with P and NOT R written four times over.
-
-**Both trees close** (click 4). The verdict is the same, **valid**, and it always will be: the order in which you apply the rules never changes the verdict, only the size of the tree. So the habit is about tidiness, not correctness. Stack before you branch, because a stack written early is carried down every branch you make later, and a stack written late must be copied onto every path.
-
-A second habit helps with big trees: when you have several lines that branch, pick the one whose branches will close soonest, the one with a side that clashes with a line already on the path. You will see that habit at work on the two biggest trees of the lecture.
-
-What this shows: the same argument grown in two orders gives the same verdict, valid, but stacking first gives a tree of nine lines and branching first a tree of eleven (fifteen, if both IFs branch before the stack). Stack before you branch.
-
-Note: Both trees grow together, one rule a click; the verdicts appear on click 4 and the takeaway on click 5. The right tree uses `order: 1, 3, 2` rather than the bushiest order (1, 2, 3: fifteen lines, four paths), which does not fit beside the tidy tree at a readable size; the Reading mentions it. The letters are the rent argument's (P rents rise, Q families move away, R the school loses students), given on the last slide; the trees have no key lines so that they stay large. Say plainly: the order never changes the verdict. The second habit (branch the line that closes soonest) is the one used for the dilemma and the Euthyphro trees.
-
----
-
-## A chain is only as good as its links
+## Slippery slopes
 
 <!-- outcome: 3 teach -->
+
+<img class="sticker" src="deck-images/u05/dominoes.png" alt="A long row of dominoes, the first one tipping onto the next">
+
+A **slippery slope argument** says: one step will lead to the next, and the next, to something bad; so don't take the first step. It is a chain of IFs.
+
+A chain is valid, so it is only as good as **each** IF.
+
+A **fallacy** is a common pattern of bad reasoning. It is a **slippery slope fallacy** when the IF premises are **asserted**: stated with no reason given.
+
+**The test:** for each IF, ask **"Why would that follow?"** If there is no good answer, the chain breaks there.
+
+Not every chain is a mistake: a chain whose links are each argued can be a good argument.
+
+Reading:
+The rent tree closed, so the rent argument is valid. This slide says what that does and does not buy you, and names the most common way a chain of IFs goes wrong in real arguments.
+
+**The definition.** A **slippery slope argument** warns against a first step by claiming it leads, link by link, to something bad: if we do A, then B will follow; if B, then C; if C, then D; D is terrible; so we must not do A. Its core is a chain of IF premises, a long hypothetical syllogism. Like the dominoes in the picture, each step is supposed to knock over the next.
+
+**What the tree says, and what it doesn't.** The chain is valid. So if every link is true, the conclusion follows. But that also means the argument is **only as good as its weakest link**: if a single IF is false, the chain breaks there and the conclusion is left unsupported. Each IF is a premise, and each needs its own reason.
+
+**The fallacy.** A slippery slope becomes a **slippery slope fallacy** when the links are asserted, not argued: they are said as if they were obvious, and no reason is given why one step would really lead to the next. That is a fault in the premises, not in the step, so no tree will find it.
+
+**The test.** Go through the chain one IF at a time and ask: **why would that follow?** If the answer is a real reason (evidence, a rule, a mechanism, what has happened before), the link holds. If the only answer is "it just would", the chain breaks there.
+
+**Not every chain is a mistake.** Some first steps really do make the next ones likely, and an argument that shows why, link by link, is a good argument. The next slide puts three chains side by side.
+
+One more thing makes long chains risky even when every link is fairly likely: likelihood shrinks along a chain. Four links that each hold four times in five all hold together only about two times in five.
+
+Note: A teach slide: the definition, the test, and the warning that not every chain is a fallacy. "Slippery slope argument" names the form; "slippery slope fallacy" names the fault; the deck keeps the two apart everywhere. The arithmetic: 0.8 to the fourth is 0.41; say "four in five, four times over" rather than using a symbol, and note the independence assumption if asked.
+
+---
+
+## Three chains
+
 <!-- outcome: 3 model -->
 
 <!-- .slide: class="compact" -->
 
-IMAGE: A long row of dominoes, the first one tipping onto the next, flat cartoon style | generate (u05 picture sheet): dominoes.png
+Do: For each IF, ask "Why would that follow?"
 
-- A chain is **valid**, so it is only as good as **each IF**.
-- A **slippery slope** is a chain whose IF premises nobody argued for.
-- Ask of each link: **why would that follow?**
-
-| The chain | Its links |
-|---|---|
-| "If we let them ban energy drinks today, it'll be soft drinks next semester, then chips, then they'll be searching our lunchboxes." | three IFs, no reasons |
-| Eisenhower, 1954: the last domino falls with "the certainty that it will go over very quickly" [@eisenhower-1954] | an IF per country, none argued |
+| The chain | The links | Verdict |
+|---|---|---|
+| "If they ban energy drinks, soft drinks are next; then chips; then they'll search our lunchboxes." | No reasons. Energy drinks are banned for caffeine; chips have none. | **fallacy** |
+| "If you skip oil changes for a year, the oil breaks down. If it breaks down, the engine wears out faster." | Each link has a reason: oil lasts months, not years; it is there to stop wear. | **good chain** |
+| Eisenhower, 1954, on Southeast Asia: with dominoes, the last one goes over with "the certainty that it will go over very quickly" [@eisenhower-1954] | No reason is given for any link in this passage: each is a claim about a different country, and the dominoes picture stands in for evidence. | **as stated, a slippery slope fallacy** |
 
 Reading:
-The rent tree closed, so the rent argument is valid. This slide says what that does and does not buy you, and names the most common way a chain of IFs goes wrong. Because a hypothetical syllogism is valid, the only way its conclusion can fail is for a link to be false. So a chain is only as good as its links: **each IF is a premise, and each needs its own reason.** Does every rise in rent drive families away? Many stay and pay more. Does every family that leaves cost the school a student? A waiting list might fill the place.
+This slide runs the test on three chains, one a clear fallacy, one a good argument of the same form, and one from public life.
 
-A **slippery slope** is a chain whose IF premises nobody argued for, usually ending somewhere bad: one step will lead to another, and another, so we must not take the first. The tree has nothing against it; the form is valid. What is wrong is that each IF is said as if it were obvious. So the test is to ask of each link: **why would that follow?**
+**The energy drinks.** A student speaking against a school's plan to ban energy drinks says: if they ban energy drinks, soft drinks will be next; if soft drinks, then chips; if chips, they will search our lunchboxes. Ask of the first link: why would banning energy drinks lead to banning soft drinks? No reason is given, and there is a reason against it: energy drinks are singled out for their high caffeine, which chips do not share, so the reason for the first ban gives no reason for the later ones. The links are asserted, not argued: a **slippery slope fallacy**.
 
-**The energy drinks.** A student speaking against a school's plan to ban energy drinks on site says: if they ban energy drinks, soft drinks will be next; if soft drinks, then chips; if chips, they will search our lunchboxes. Three IFs, and not one reason. Energy drinks are usually singled out for their caffeine, which soft drinks and chips do not share, so the reason for the first ban gives no reason for the second.
+**The oil change.** If you skip oil changes for a year, the oil breaks down; if the oil breaks down, the engine wears out faster; so if you skip oil changes for a year, the engine wears out faster. Ask "why would that follow?" of each link and there is an answer: engine oil is made to last a few months of driving, not a year, and its job is to keep the moving parts from grinding on each other. The chain has the same form as the energy-drink chain, and it is a **good argument**: not every slippery slope argument is a fallacy.
 
-**The dominoes.** In April 1954, asked why Indochina (today Vietnam, Laos and Cambodia) mattered to the United States, President Dwight D. Eisenhower described a row of dominoes: "You knock over the first one, and what will happen to the last one is the certainty that it will go over very quickly." As an argument, it is a chain: if one country falls to communism, its neighbor will; if that one falls, the next will; and so on. The picture makes every link look certain, because dominoes always knock each other over. But countries are not dominoes, and each link was a separate claim about a separate country. In 1975 Vietnam, Laos and Cambodia came under communist rule; the countries beyond them did not [@wiki-domino-theory]. Historians still argue about why. Either way, each link needed its own evidence.
+**The dominoes.** In April 1954, asked why Indochina (today Vietnam, Laos and Cambodia) mattered to the United States, President Dwight D. Eisenhower described a row of dominoes: "You knock over the first one, and what will happen to the last one is the certainty that it will go over very quickly." As an argument it is a chain: if one country comes under communist rule, its neighbor will; if that one does, the next will; and so on. The picture makes every link look certain, because dominoes always knock each other over. But countries are not dominoes, and each link was a separate claim about a separate country, needing its own evidence. In 1975 Vietnam, Laos and Cambodia came under communist rule; the countries beyond them did not [@wiki-domino-theory]. Historians still argue about why, and about whether the policy the theory supported helped. The skill here is not to settle that. As stated in this passage, the links are asserted, with no reason given for any of them, so the passage commits the slippery slope fallacy. Whether better reasons existed for some links is a separate historical question; an argument that gave them would be a different, stronger argument.
 
-Not every slope is a mistake. Some first steps really do make the next ones likely, and an argument that says why is not a fallacy. One more thing makes long chains risky even when every link is fairly likely: likelihood shrinks along a chain. Four links that each hold four times in five come together only about two times in five.
+What this shows: the same valid form can carry a fallacy or a good argument. What decides it is whether each IF has a reason behind it.
 
-What this shows: a valid chain is no stronger than its weakest IF. A slippery slope is a chain whose links are asserted, not argued, so the tree's verdict tells you nothing about whether to believe it.
-
-Note: A rule slide in bullets, then the two carried-over examples in one table. The energy-drink passage is pool `u05-cw-energy-drinks-slope` (course-written; the school council is left to the Reading). Eisenhower's words as given in pool `u05-eisenhower-domino` (checked: page, against Wikiquote's "Dwight D. Eisenhower", which cites the press conference of April 7, 1954; re-fetched 2026-12-19 for the first 5B); the slide quotes the end of the sentence, the Reading the whole. That the question was why Indochina mattered is from the pool's context. "What happened" was verified for the first 5B by fetching Wikipedia, "Domino theory" (2026-12-19): communist rule in South Vietnam, Laos and Cambodia in 1975; the debate over whether US intervention prevented a wider effect. "The countries beyond them did not" (Thailand, Indonesia): from memory: check. The arithmetic: 0.8 to the fourth is 0.41; say "four in five of four in five" rather than using a symbol, and note the independence assumption if asked. No side is taken on the Vietnam War. The dominoes are a wanted picture.
+Note: Read the table a row at a time; ask the test question aloud for each link before revealing the verdict in words. The energy-drink passage is pool `u05-cw-energy-drinks-slope` (course-written). The oil-change chain is written for the course. Eisenhower's words as given in pool `u05-eisenhower-domino` (checked: page, against Wikiquote's "Dwight D. Eisenhower", which cites the press conference of April 7, 1954); the slide quotes the end of the sentence, the Reading the whole. "What happened" was verified for the first 5B against Wikipedia, "Domino theory" (2026-12-19). "The countries beyond them did not" (Thailand, Indonesia): from memory: check. No side is taken on the Vietnam War.
 
 ---
 
-## Try it: two trees
+## Try it: grow the trees
 
 <!-- outcome: 2 practice -->
 <!-- outcome: 1 practice -->
 
+<!-- .slide: class="compact" -->
+
 Do: Write a key, grow the tree, and say valid or invalid. If the form has a name, give it. If invalid, give the counterexample in words.
 
-Q: *Candor Island.* "If the lighthouse keeper falls asleep, the lamp goes out. If the lamp goes out, the fishing boats stay in harbor. So if the keeper falls asleep, the boats stay in harbor."
+Q: **Item 1.** *On the island.* "If the lighthouse keeper falls asleep, the lamp goes out. If the lamp goes out, the fishing boats stay in harbor. So if the keeper falls asleep, the boats stay in harbor."
 
-Q: *Candor Island.* "If the café runs out of coffee, it closes early. If it closes early, the harbor square is quiet by noon. So if the square is quiet by noon, the café ran out of coffee."
+Q: **Item 2.** *On the island.* "If the café runs out of coffee, it closes early. If it closes early, the harbor square is quiet by noon. So if the square is quiet by noon, the café ran out of coffee."
+
+Q: **Item 3.** Amara says, "Bo and I are both knaves." As 5A showed, she is a knave, so her sentence is false. Key: **A**, Amara is a knight; **B**, Bo is a knight. Her sentence in letters is NOT A AND NOT B, so "it is false" is **NOT (NOT A AND NOT B)**. Grow the tree for the lines **NOT A** and **NOT (NOT A AND NOT B)**. What kind is Bo?
 
 Reading:
-This practice uses the new rules on two chains set on the island, one valid and one not. Grow each tree before reading on, stacking before you branch.
+This practice uses the new rules and the "which line first" procedure on two chains set on the island, one valid and one not, and then on one of 5A's puzzles. Grow each tree before reading on.
 
 (1) **Valid: hypothetical syllogism.** Key: K, the lighthouse keeper falls asleep; L, the lamp goes out; B, the fishing boats stay in harbor. Premises IF K THEN L and IF L THEN B; NOT the conclusion: NOT (IF K THEN B). Stack it first: K, NOT B. Then IF K THEN L branches: NOT K (closes against K) and L. Then IF L THEN B branches under L: NOT L (closes against L) and B (closes against NOT B). Every path is closed. The rent tree again, with new content.
 
 (2) **Invalid.** Key: C, the café runs out of coffee; E, it closes early; Q, the harbor square is quiet by noon. Premises IF C THEN E and IF E THEN Q; the conclusion runs the chain **backwards**: IF Q THEN C. NOT the conclusion stacks Q and NOT C. Then IF C THEN E branches: NOT C, which clashes with nothing, and E. Then IF E THEN Q branches on both paths. Three of the four paths stay open. One counterexample, read off the leftmost open path: Q true, C false, E false. The square is quiet by noon, the café did not run out of coffee, and it did not close early: everyone went to watch the ferry race, say. Like affirming the consequent in 5A, this argument runs IF backwards. It has no name of its own.
 
-Note: Six minutes. Both written for the course and checked with the tree engine (1: nine lines, every path closed; 2: eleven lines, three open paths, one closed). In item 2 accept any open path's counterexample: one has E true (the café closed early for another reason, and the square was quiet anyway). Both use the new NOT IF rule.
+(3) **Bo is a knight.** Line 1, NOT A; line 2, NOT (NOT A AND NOT B). Line 2 is a NOT in front of an AND, so it branches: NOT NOT A on the left, NOT NOT B on the right. The left path holds NOT NOT A and, on line 1, NOT A: CLOSED. The right path has NOT NOT B, which becomes B, and nothing clashes: OPEN. The open path says A is F and B is T: Amara is a knave and Bo is a knight. That is the answer 5A reached in words, now grown as a tree.
+
+Note: Six minutes. Both written for the course and checked with the tree engine (1: nine lines, every path closed; 2: eleven lines, three open paths, one closed). In item 2 accept any open path's counterexample: one has E true (the café closed early for another reason, and the square was quiet anyway).
 
 ---
 
-## Two doors
+## Valid versus sound
 
-<!-- outcome: 1 model -->
+<!-- outcome: 3 teach -->
 
 <!-- .slide: class="compact" -->
 
-Two storerooms, each with buns or nothing. **Dalia**, a knight: "The signs are both true or both false."
+**Valid:** there is no possible world where every premise is true and the conclusion false. A closed tree shows this.
 
-| Door 1 | "At least one of these rooms holds buns." | **A OR B** |
-|---|---|---|
-| Door 2 | "Room 1 is empty." | **NOT A** |
+**Sound:** valid **and** every premise is actually true. Only a sound argument proves its conclusion. No tree can show it.
 
-**A**: room 1 holds buns. **B**: room 2 holds buns.
-
-<div class="map-pair">
-<div>
-
-```tree
-lines: NOT (A OR B) "both false?" | NOT NOT A
-verdict: off
-```
-
-</div>
-<div>
-
-```tree
-lines: A OR B "both true" | NOT A
-```
-
-</div>
-</div>
-
-<p class="fragment" data-fragment-index="3"><strong>What this shows:</strong> "both false" closes, so both are true: the buns are in room 2.</p>
+| The argument | Valid? | Premises true? | Sound? |
+|---|---|---|---|
+| The Pacific or the Atlantic is the largest ocean. The Atlantic isn't. So the Pacific is. | yes | yes | **yes** |
+| Australia's capital is Sydney or Melbourne. It isn't Melbourne. So it's Sydney. | yes | no: it's Canberra | **no** |
+| If a shape is a square, it has four sides. This long rectangle has four sides. So it's a square. | no | yes | **no** |
 
 Reading:
-Time for a breather: a puzzle on Candor Island, solved with two small trees. Behind the island's famous bakery are two storerooms. Each holds buns or is empty. Each door has a sign. Dalia, who works at the bakery and is a knight (so what she says is true), tells you that the two signs are both true or both false. Sign 1 says: "At least one of these rooms holds buns." Sign 2 says: "Room 1 is empty." Where are the buns? Try it before reading on.
+This slide is the hinge of the lecture. It separates two questions that every argument raises, and says which one a tree can answer.
 
-**The key.** A stands for "room 1 holds buns" and B for "room 2 holds buns". Sign 1 says A OR B; sign 2 says NOT A.
+**Valid** is about the step. An argument is valid when there is no possible world where every premise is true and the conclusion false. A tree checks that, and nothing else: it looks at the form, never at the world. When every path closes, the tree has shown: **IF the premises are true, THEN the conclusion is true.**
 
-**Suppose both signs are false** (left tree). Then NOT in front of each: NOT (A OR B), and NOT NOT A. Stack before you branch: the NOT OR stacks (click 1), giving NOT A and NOT B. Now the path holds NOT A and, on line 2, NOT NOT A: CLOSED. Both signs cannot be false.
+**Sound** adds a second condition. An argument is **sound** when it is valid **and** all its premises are actually true. You met the word in unit 4. Only a sound argument proves its conclusion, because only then are the premises true and the step guaranteed. No tree can show that an argument is sound, because whether a premise is true is a fact about the world: you check it with evidence, facts and judgment. That is the order from lecture 1A, support before truth: first ask whether the premises would support the conclusion, then whether they are true.
 
-**So both signs are true** (right tree), since Dalia said they are both true or both false. Then A OR B, and NOT A. The OR branches (click 1): A, which closes against NOT A; and B, which clashes with nothing. One path is OPEN (click 2), and it says A is false and B is true: room 1 is empty and room 2 holds the buns.
+**Three arguments.** The first is a disjunctive syllogism: valid. Its premises are true (the Pacific is the largest ocean), so it is **sound**, and its conclusion is proved. The second is also a disjunctive syllogism, so it is just as valid. But its OR premise is false: Australia's capital is Canberra, which is not on the list. So it is **not sound**, and its conclusion is false. Notice what happened: a valid argument led to a false conclusion, and the fault was a premise that left out the true answer. The third has plainly true premises (every square has four sides; a long rectangle has four sides) and a false conclusion (a long rectangle is not a square). It is affirming the consequent, the invalid form from 5A, so it is **not sound** either: true premises cannot rescue a bad step.
 
-Notice that the right tree is a disjunctive syllogism. Sign 1 says the buns are in room 1 or room 2; sign 2 rules out room 1; so room 2. And notice what the left tree did: it supposed something, followed it, and found a contradiction, the move from the very first island puzzle. The puzzle is solved by two suppositions, one that fails and one that does not.
+What this shows: valid and sound are different. A closed tree shows valid, never sound; a valid argument with a false premise can have a false conclusion.
 
-What this shows: supposing both signs false leads to a contradiction, so by Dalia's word both are true, and the open path says where the buns are: room 2.
-
-Note: Four minutes, the midpoint breather. Bank puzzle 14 ("Two storerooms", `u05-island.md`), with the baker named as Dalia, a knight as 5A fixed her (recorded in `course/worlds.yaml`); checked by trying all four cases (only "room 1 empty, room 2 buns" makes the two signs agree) and by the tree engine. Both trees grow together: one rule on click 1, the right tree's verdict on click 2, the takeaway on click 3. The left tree has `verdict: off` so that the slide fits; its CLOSED mark is the verdict (say "these lines cannot all be true"). The right tree's verdict reads "can all be true" with A is F, B is T under the open path (the trees have no letter lines, to keep the verdict to one line; the key is on the slide). The outline calls this slide "Two doors". The picture of two doors with blank signs was planned here but left off: the slide needs the room; the bank's two-door puzzle (13) is the same shape as Amara's tree on the Try-it, so the storerooms are used instead.
+Note: Say the definition of sound twice. Then read the three rows; ask for each "valid? premises true?" before pointing at the answers. All three arguments written for the course; check the facts aloud (the Pacific is the largest ocean; Canberra is Australia's capital).
 
 ---
 
-## A dilemma
+## Holmes, answered
+
+<!-- outcome: 3 model -->
+
+<img class="sticker" src="deck-images/u02/magnifying-glass.png" alt="A magnifying glass beside a muddy boot print">
+
+Holmes's method is **disjunctive syllogism** with a longer list: it's this one, or that one, or another; not this one; not that one; so it's the one left. It is **valid**.
+
+| For the answer to be true | which premise |
+|---|---|
+| Every thing ruled out really is impossible. | each NOT premise |
+| **The true answer was on the list.** | the OR premise |
+
+<p class="fragment" data-fragment-index="1"><strong>What this shows:</strong> ruling out works only if the true answer was on the list. If it was missing, careful ruling out still leaves a wrong answer standing.</p>
+
+Reading:
+Go back to the question at the start of the lecture: when can you trust the one possibility left standing? You can now answer it exactly.
+
+Holmes's method is disjunctive syllogism with a longer list: it is this one, or that one, or another; it is not this one; it is not that one; so it is the one left. The form is valid, as the keys tree showed. So if the premises are true, the conclusion is true. The question is therefore not about the step at all. It is about the premises, and there are two kinds.
+
+**The NOT premises.** Each possibility Holmes rules out must really be impossible. If he wrongly rules out the true answer, his conclusion will be false. This is the condition most people name first: be careful when ruling out.
+
+**The OR premise.** The list must contain the true answer. Holmes rarely says this premise aloud, which is why it is easy to miss. If the real explanation was never on the list, ruling out everything else will still leave something standing, and it will be wrong, however careful the ruling out was. That is the Australia argument on the last slide: Canberra was not on the list, so ruling out Melbourne "proved" Sydney.
+
+What this shows: Holmes's method finds the truth only when the true answer was on the list and each ruled-out option really is impossible. The step is never the problem; the premises are.
+
+Note: Go back to the answers collected at the start: whoever wrote "every possibility has to be on the list" has stated the click. A longer OR (P OR Q OR R) is not drawn as a tree in this course; the slide only says the method is the same form with a longer list. Next: the dilemma, and the false dilemma, which is this same fault with two options.
+
+---
+
+## The dilemma
 
 <!-- outcome: 2 teach -->
 
-- A **dilemma** has an OR premise, an IF for each option, and a conclusion that holds "either way".
-- Its form: **P OR Q. IF P THEN R. IF Q THEN S. So R OR S.**
+<!-- .slide: class="compact" -->
+
+**The form:** P OR Q. IF P THEN R. IF Q THEN S. So R OR S.
+
+**Why it is valid:** whichever option is true, its IF carries you to its result. So one of the results comes.
+
+In logic, "dilemma" means only this form; in everyday speech it means any hard choice.
 
 > If I marry A, then I'll be poor. If I marry B, then I'll be bored. I must marry A or B. Therefore, I'll be poor or bored.
 
 <p class="credit">An example made up by Merrilee Salmon [@salmon-2013, ch. 8]</p>
 
-| Key | | | |
-|---|---|---|---|
-| **P**: I marry A | **Q**: I marry B | **R**: I'll be poor | **S**: I'll be bored |
+- "I'll take the camp job or the café job. If the camp job, I learn to sail. If the café job, I save money. So I'll learn to sail or save money."
+- "We take the highway or the back road. If the highway, we're late (roadwork). If the back road, we're late (tractors). So we're late."
 
 Reading:
-The last block was about chains of IFs; this one puts IF together with OR. A **dilemma** is an argument with an OR premise, an IF for each option, and a conclusion that follows "either way". Its form, with four letters: P OR Q; IF P THEN R; IF Q THEN S; so R OR S. When both IFs lead to the same place, the conclusion is simply that place: P OR Q; IF P THEN R; IF Q THEN R; so R. In everyday speech "dilemma" means a hard choice; in logic it names this pattern.
+This slide names the third new form, which puts IF together with OR. A **dilemma** has an OR premise, an IF for each option, and a conclusion that one of the results will come. In letters: **P OR Q; IF P THEN R; IF Q THEN S; so R OR S.** (Its full name is **constructive dilemma**; this course says "dilemma" for short.) In everyday speech "dilemma" means a hard choice; in logic it names this form, whether the results are good or bad.
 
-The philosopher Merrilee Salmon, in her logic textbook, makes up a simple example. A young woman has two proposals of marriage, one from a charming suitor with no money and one from a rich suitor who is dull. She reasons: if I marry A, I'll be poor; if I marry B, I'll be bored; I must marry A or B; so I'll be poor or bored.
+**Why it is valid.** Take any world where all three premises are true. By the OR premise, P is true or Q is true. If P is true, the first IF gives R. If Q is true, the second IF gives S. Either way, at least one of R and S is true, which is what R OR S says. Notice that the conclusion is **R OR S**, not "R and S": you end up with one of the results, and the argument does not say which.
 
-**The key.** P, I marry A; Q, I marry B; R, I'll be poor; S, I'll be bored. The suitors argument, in operators: P OR Q; IF P THEN R; IF Q THEN S; so R OR S. (Salmon puts the OR premise third; in the tree it goes first, so that the line numbers match the form.)
+**Three examples.** The philosopher Merrilee Salmon, in her logic textbook, makes up a gloomy one. A young woman has two proposals of marriage, one from a charming suitor with no money and one from a rich suitor who is dull. She reasons: if I marry A, I'll be poor; if I marry B, I'll be bored; I must marry A or B; so I'll be poor or bored. (Salmon puts the OR premise third; in letters it goes first.) The second example is cheerful, which shows the form is not only for bad news: a student choosing a summer job will learn to sail or save money. The third has **both IFs leading to the same result**: whichever road the family takes, they will be late. When R and S are the same statement, the conclusion "late OR late" is simply "late". In letters: P OR Q; IF P THEN R; IF Q THEN R; so R.
 
-Is it valid? Think of it as two roads. Whichever option is true, its IF carries you to its result, so one of the results must come. The next slide checks that with a tree, the biggest one so far.
+The next slide checks the form with the biggest tree so far.
 
-Note: A rule slide: two bullets, then the example and its key. Salmon's words as given in pool `u05-salmon-suitors` (checked: text, against Salmon, 6th ed., ch. 8, section on false dilemmas). It is first person because it is Salmon's made-up example, quoted; practice items stay in the third person. Salmon is a living philosopher: quoted, not drawn. Carried over from the first 5B.
+Note: A teach slide: the form, the reason, three examples. Salmon's words as given in pool `u05-salmon-suitors` (checked: text, against Salmon, 6th ed., ch. 8, section on false dilemmas). It is first person because it is Salmon's made-up example, quoted. The summer-job and highway examples are written for the course. Salmon is a living philosopher: quoted, not drawn.
 
 ---
 
-## The dilemma's tree
+## The dilemma: the tree
 
 <!-- outcome: 2 model -->
 <!-- outcome: 1 model -->
 
 <!-- .slide: class="compact" -->
 
+<div class="map-pair">
+<div>
+
 The suitors argument. **P**: I marry A. **Q**: I marry B. **R**: I'll be poor. **S**: I'll be bored.
+
+1. Lines 1 to 3: premises. Line 4: NOT (R OR S).
+2. Line 4 stacks first: NOT R, NOT S.
+3. Line 2 branches: R clashes with NOT R and closes; NOT P goes on.
+4. Line 1: P clashes with NOT P; Q goes on.
+5. Line 3: NOT Q clashes with Q; S clashes with NOT S. All CLOSED.
+
+</div>
+<div>
 
 ```tree
 P: I marry A | I do not marry A
@@ -632,55 +790,23 @@ order: 4, 2, 1, 3
 start: click
 ```
 
-<p class="fragment" data-fragment-index="8"><strong>What this shows:</strong> every path closes: valid. P OR Q; IF P THEN R; IF Q THEN S; so R OR S is called a <strong>dilemma</strong> (in full, a <strong>constructive dilemma</strong>).</p>
+</div>
+</div>
+
+<p class="fragment" data-fragment-index="8"><strong>What this shows:</strong> every path closes: the suitors argument, and every dilemma, is valid.</p>
 
 Reading:
-This slide tests the suitors argument from the last slide with the longest tree so far, one rule a click. The steps are the ones you know; what is new is choosing the order, because there are three lines that branch.
+This slide tests the suitors argument with the longest tree so far, one rule a click. The steps are the ones you know; what matters here is the order, because three lines branch.
 
-**Step 1** (click 1): lines 1 to 3, the premises. **Step 2** (click 2): line 4, NOT (R OR S), "neither poor nor bored". That is the supposed counterexample: she marries one of them and is neither poor nor bored.
+**Step 1** (click 1): lines 1 to 3, the premises. **Step 2** (click 2): line 4, NOT (R OR S), "neither poor nor bored". That is the world we are looking for: she marries one of them, and is neither poor nor bored.
 
-**Step 3.** Stack before you branch. Line 4 is a NOT OR, which stacks (click 3): NOT R and NOT S, lines 5 and 6. Now three lines branch: 1, 2 and 3. Which first? Pick the one whose branches close soonest. Line 2, IF P THEN R, branches into NOT P and R, and R clashes at once with NOT R on line 5. So break down line 2 (click 4): the right path closes. On the left, NOT P is still open. Next, line 1 (click 5): P closes against NOT P; Q stays open. Last, line 3 (click 6): NOT Q closes against Q, and S closes against NOT S on line 6. **Every path is closed** (click 7): valid.
+**Step 3.** **Stack first:** line 4 is a NOT OR, which stacks (click 3): NOT R and NOT S, lines 5 and 6. **Then branch, choosing a line with a side that closes at once.** Line 2, IF P THEN R, branches into NOT P and R, and R clashes with NOT R on line 5. So line 2 (click 4): the right path closes. On the left, NOT P is still open. Next, line 1 (click 5): P closes against NOT P; Q stays open. Last, line 3 (click 6): NOT Q closes against Q, and S closes against NOT S on line 6. **Every path is closed** (click 7): valid.
 
-**The name** (last click). P OR Q; IF P THEN R; IF Q THEN S; so R OR S is called a **dilemma**, or in full a **constructive dilemma**. In plain words: one of two things will happen; each leads somewhere; so you will end up in one of those places.
+Had you broken down line 1 first, the tree would still close, but the two IF lines would then have to be broken down under both branches, and the tree would be larger. The order changes the size, never the verdict.
 
-If you had broken down line 1 first, the tree would still close, but it would have more lines, because the IF lines would then have to be written under both branches. The order changes the size, never the verdict.
+What this shows: every path closes, so the suitors argument is valid: if its three premises are true, she will be poor or bored. That leaves the question no tree can answer: are the premises true?
 
-What this shows: every path closes, so the suitors argument is valid: if its three premises are true, she will be poor or bored. That leaves one question the tree cannot answer: are the premises true?
-
-Note: Eight clicks: premises, NOT the conclusion, the stack, three branches, the verdict, the takeaway with the form's name. The `order:` (4, then 2, 1, 3) gives the smallest tree, twelve lines and four paths (checked against every order with the tree engine: other orders give 14 to 26 lines). Point at each closing as it happens. "Constructive dilemma" is the full standard name; the course uses "dilemma" for short.
-
----
-
-## Valid is not sound
-
-<!-- outcome: 3 teach -->
-
-**A closed tree says:** IF the premises are true, THEN the conclusion is true. **It cannot say** whether the premises are true.
-
-| The question | Who answers it |
-|---|---|
-| Could the premises be true and the conclusion false? (**valid?**) | the tree |
-| Are the premises true? (if so, and valid: **sound**) | you: facts, evidence, judgment |
-
-| Two ways a valid argument goes wrong | |
-|---|---|
-| **False dilemma** | a false OR premise: the both-F row really happens |
-| **Slippery slope** | a chain of IF premises that nobody argued for |
-
-<p class="fragment" data-fragment-index="1"><strong>Holmes, answered:</strong> his method is valid, so it works only if the true answer is on his list: the OR premise.</p>
-
-Reading:
-This slide is the hinge of the lecture, and it says something about trees that is easy to forget. A tree looks for a counterexample: a case where the premises are true and the conclusion is false. When every path closes, there is no such case, and the argument is **valid**. That means: **IF the premises are true, THEN the conclusion is true.** It does not mean the premises are true. A tree never looks at the world; it looks only at the form.
-
-Unit 4 had a word for an argument that passes both tests: **sound**, meaning valid *and* with true premises. Only a sound argument proves its conclusion. The tree answers the first question, about the step. You answer the second, about the premises, with facts, evidence and judgment. That is the order from lecture 1A, support before truth: first ask whether the premises would support the conclusion, then whether they are true.
-
-So in real arguments with valid forms, the trouble is in a premise, and two kinds of false premise are so common that they have names. A **false dilemma** is an argument whose OR premise is false. An OR is false in one row only, where both parts are false, so an OR premise is false exactly when that row really happens: when there is a case the speaker's list left out. A **slippery slope**, as you saw two slides back, is a chain of IFs that nobody argued for.
-
-Now go back to Holmes and the sentence you wrote at the start (click 1). His method is disjunctive syllogism, and the tree showed it is valid. So it cannot lead from true premises to a false answer. But it rests on a premise he rarely says aloud: that the true answer is somewhere on his list. If the real explanation was never on the list, ruling out everything else will leave something standing, and it will be wrong. Holmes's method is only as good as its OR premise.
-
-What this shows: a closed tree shows that an argument is valid, never that it is sound. Whether the premises are true is a separate question, and false dilemmas and slippery slopes are both answers to it.
-
-Note: The hinge of the lecture: say the first sentence twice. Go back to the Holmes answers from the opening: whoever wrote "every possibility has to be on the list" has stated the click. "Sound" is from unit 4 (glossary of 5A). The two tables are the slide; everything else is in the Reading.
+Note: Eight clicks: premises, NOT the conclusion, the stack, three branches, the verdict, the takeaway. The `order:` (4, then 2, 1, 3) gives the smallest tree, twelve lines and four paths (checked against every order with the tree engine for the first 5B). Point at each closing as it happens.
 
 ---
 
@@ -689,29 +815,35 @@ Note: The hinge of the lecture: say the first sentence twice. Go back to the Hol
 <!-- outcome: 3 teach -->
 <!-- outcome: 3 model -->
 
-IMAGE: A bull's head seen from the front, with two long curved horns and an open space between them, flat cartoon style | generate (u05 picture sheet): bull-horns.png
+<img class="sticker" src="deck-images/u05/bull-horns.png" alt="A bull's head seen from the front, with two long curved horns">
 
-The tree closes, so answer a dilemma by **denying a premise**.
+A dilemma is pictured as a bull: each option is a **horn**, and either one gores you.
+
+The tree closed, so **if every premise is true, the conclusion is true**. To reject the conclusion, you must deny a premise.
 
 | Way | What you deny | The suitors |
 |---|---|---|
-| **Go between the horns** | the OR (line 1): name another option | marry neither; wait for a third |
-| **Take it by a horn** | one IF (line 2 or 3) | A won't stay poor; B is quiet, not dull |
+| **Go between the horns** | the OR: name a third option | marry neither; wait for a third |
+| **Take it by a horn** | one IF | A won't stay poor; B is quiet, not dull |
 
-<p class="fragment" data-fragment-index="1"><strong>What this shows:</strong> the suitors argument is valid but not sound: its OR premise is false.</p>
+<p class="fragment" data-fragment-index="1"><strong>What this shows:</strong> "marry neither" is a third option, so the OR premise "I must marry A or B" is false: the argument is valid but not sound.</p>
 
 Reading:
-The suitors tree closed, so the suitors argument is valid. This slide gives the two ways to answer a valid dilemma, both of them by denying a premise. The old names come from imagining a dilemma as a bull with two horns: whichever option you take, you get gored.
+The suitors tree closed, so the suitors argument is valid. This slide says how anyone can still answer it, and why there are only two ways.
 
-**Go between the horns.** Deny the OR premise, line 1: name an option that is neither of the two, so that you need not take either horn. That is the row where both parts are F, and if it really can happen, the OR premise is false: a false dilemma. Salmon's own comment on her example is exactly this: the young woman can choose not to marry either suitor. She could also wait for a third.
+**The bull.** An old picture treats a dilemma as a charging bull. The two options are its two horns: grab either one, and you are gored (poor, or bored). The names for the answers come from that picture.
 
-**Take it by a horn.** Grant the OR, and deny one of the IFs, line 2 or line 3: show that one option does not lead where the dilemma says. If she marries A, will she really be poor? Perhaps A has a career ahead of him. If she marries B, will she really be bored? Perhaps B is quiet, not dull. Denying either IF breaks the "either way".
+**Why only a premise can be denied.** The tree has shown that there is no possible world where all the premises are true and the conclusion is false. So complaining that the conclusion "doesn't follow" is no answer at all: it does follow. If you want to reject the conclusion, you must say that at least one premise is false. In a dilemma, the premises are the OR and the two IFs, so there are exactly two kinds of answer.
 
-Those are the only two ways. If the OR premise is true and both IFs are true, the conclusion follows, and you must accept it. Complaining about the step does nothing, because the tree has shown the step is valid. That is why a good dilemma, one whose OR premise lists every option and whose IFs are true, is such a strong argument.
+**Go between the horns.** Deny the OR premise: name an option that is neither of the two, so that you need not take either horn. Salmon's own comment on her example is exactly this: the young woman can choose not to marry either suitor. She could also wait for a third.
+
+**Take it by a horn.** Grant the OR, and deny one of the IFs: show that one option does not lead where the dilemma says. If she marries A, will she really be poor? Perhaps A has a career ahead of him. If she marries B, will she really be bored? Perhaps B is quiet, not dull.
+
+If the OR premise is true and both IFs are true, the conclusion follows, and you must accept it. That is why a good dilemma, one whose OR lists every option and whose IFs are true, is such a strong argument.
 
 What this shows: the suitors argument is valid but not sound. Its OR premise, "I must marry A or B", is false, because she can marry neither, and its IFs are open to doubt too.
 
-Note: The table is the slide; the takeaway on one click. Salmon's comment that "She can choose not to marry either suitor" is in pool `u05-salmon-suitors` (checked: text); "A has a career ahead" and "B is quiet" are ours. The horn names are traditional ("the horns of a dilemma"). Carried over from the first 5B, recast with line numbers. The bull's horns are a wanted picture.
+Note: The table is the slide; the takeaway on one click. Salmon's comment that "She can choose not to marry either suitor" is in pool `u05-salmon-suitors` (checked: text); "A has a career ahead" and "B is quiet" are ours. The horn names are traditional ("the horns of a dilemma").
 
 ---
 
@@ -722,87 +854,59 @@ Note: The table is the slide; the takeaway on one click. Salmon's comment that "
 
 <!-- .slide: class="compact" -->
 
-A **false dilemma** has a false OR premise: the **both-F** row really happens. President George W. Bush to Congress, September 20, 2001:
+A **false dilemma** is an argument resting on a false OR premise: **both options can be false**, because the list leaves out a case.
 
-> Every nation, in every region, now has a decision to make: Either you are with us, or you are with the terrorists.
+**The test:** could both be false? **Name the case.** Not every either-or fails: some lists are complete.
 
-<p class="credit">[@bush-2001]</p>
-
-<div class="map-pair">
-<div>
-
-```truthtable
-P: a nation is with us
-Q: a nation is with the terrorists
-columns: P OR Q
-mark: P OR Q: 4
-```
-
-</div>
-<div>
-
-<p class="fragment" data-fragment-index="1"><strong>Row 4, both F:</strong> a neutral nation; a nation against the terrorists that disputes the methods.</p>
-
-</div>
-</div>
-
-<p class="fragment" data-fragment-index="2"><strong>What this shows:</strong> read literally, the OR is false: "not with us" does not give "with the terrorists".</p>
+| The OR premise | Could both be false? | Verdict |
+|---|---|---|
+| "Either we buy the priciest car seat, or we don't care about our baby's safety." | Yes: a cheaper seat that passes the same tests. | **false dilemma** |
+| "The building leaves every package at the front door or in the mailroom." | No: by the building's rule, there is nowhere else. | **a real either-or** |
+| "Either you are with us, or you are with the terrorists." | The next slide asks. | ? |
 
 Reading:
-"Valid is not sound" named the false dilemma. This slide shows how to answer one, on one of the most famous OR sentences of recent times. On September 20, 2001, nine days after the attacks on New York and Washington, President George W. Bush spoke to Congress and the nation, and turned to the rest of the world: every nation had a decision to make. "Either you are with us, or you are with the terrorists."
+"Valid versus sound" showed that a valid argument goes wrong only through a false premise. When the false premise is an OR, the argument has a name. A **false dilemma** is an argument that rests on an OR premise that is false. An OR is false in only one row of its table, the row where **both** parts are false. So an OR premise is false exactly when that world really can happen: when the list of options leaves out a case.
 
-A sentence like this is meant to be used in an argument, and the argument is disjunctive syllogism. Either a nation is with us or it is with the terrorists (P OR Q); this nation is not with us (NOT P); so it is with the terrorists (Q). The second premise and the conclusion are unstated: the listener is meant to apply the OR to any nation that holds back. The tree for that form closes, as you saw on the keys argument. So everything rests on the OR premise.
+**The test** follows from that. Ask: **could both options be false? Try to name the case.** If you can name a real case where neither option holds, the OR premise is false, and any argument resting on it is a false dilemma. If you cannot, because the two options really do cover everything, the OR premise may be true.
 
-Test it with the table. An OR is false in one row: row 4, both parts false. Does that row really happen (click 1)? A nation could be **neutral**, as some countries have been for centuries. Or it could be firmly against the terrorists and still disagree with some of the methods used against them. In either case the nation is neither "with us", in the sense of joining in, nor "with the terrorists". So, read literally, the OR premise is false, and the argument does not show that a nation holding back is on the terrorists' side.
+**Three examples.** A salesperson in a baby store says: either you buy the most expensive car seat, or you don't care about your baby's safety. The argument it invites is disjunctive syllogism: you care about safety, so buy the expensive seat. Name the case where both options are false: a parent who buys a cheaper seat that passes the same safety tests, and cares a great deal. So the OR is false: a **false dilemma**. Second, a building that has a rule for deliveries: every package is left at the front door or in the mailroom. It isn't at the door, so it's in the mailroom. Could both be false? Not if the rule is followed: those are the only two places. That is **a real either-or**, and the disjunctive syllogism built on it is sound (if the rule really is followed). Third, a famous sentence from public life, which the next slide examines.
 
-Charity matters here (lecture 1A). The very next sentence of the speech narrows the claim: "From this day forward, any nation that continues to harbor or support terrorism will be regarded by the United States as a hostile regime." Read with that sentence, the OR may be a statement of policy (the United States will treat harboring terrorists as taking a side) rather than a claim that no middle position exists. That narrower claim is not a false dilemma. Which reading is fairer is a judgment about the speech; the skill is to see that the two readings make different claims.
+**Not every either-or is false.** Sometimes there really are only two options: a coin lands heads or tails; a light is on or off. The test is not "is there an OR?" but "could both be false?"
 
-What this shows: the argument from "with us or with the terrorists" is valid, but its OR premise, read literally, is false: row 4 happens. Naming the nations in row 4 answers the argument. It does not show that the policy was right or wrong.
-
-Note: Two clicks: row 4 named, then the takeaway. Context first, in one line. Quotation checked for the first 5B by fetching the American Presidency Project transcript (https://www.presidency.ucsb.edu/documents/address-before-joint-session-the-congress-the-united-states-response-the-terrorist-attacks, 2026-12-19), which has the comma after "us", the lead-in "Every nation, in every region, now has a decision to make" and the following sentence about any nation that "continues to harbor or support terrorism"; Wikiquote (pool `u05-bush-with-us`, checked: page) has the same words without the comma. No side is taken on the policy; say so if asked. "Some countries neutral for centuries" (Switzerland) is general knowledge. President Bush is living: quoted, not drawn.
+Note: A teach slide: the definition, the test, two examples, and the third as a lead-in. The car-seat and package examples are written for the course. Bush's sentence is shown here once, worked on the next slide.
 
 ---
 
-## "Nothing to hide"
+## "With us, or with the terrorists"
 
 <!-- outcome: 3 model -->
 
 <!-- .slide: class="compact" -->
 
-Same test. New: the OR hides inside an IF. December 2009, Eric Schmidt, then head of Google:
+President George W. Bush to Congress, September 20, 2001, nine days after the attacks:
 
-> If you have something that you don't want anyone to know, maybe you shouldn't be doing it in the first place.
+> Every nation, in every region, now has a decision to make: Either you are with us, or you are with the terrorists.
 
-<p class="credit">[@schmidt-2009]</p>
+<p class="credit">[@bush-2001]</p>
 
-<div class="fragment" data-fragment-index="1">
+**P**: a nation is with us. **Q**: a nation is with the terrorists. The argument it invites: P OR Q; NOT P; so Q.
 
-| The hidden OR | You are doing something wrong OR you have no need for privacy. |
-|---|---|
-| **Both F** | private, and not wrong: medical records, your pay, a diary |
+<p class="fragment" data-fragment-index="1"><strong>Could both be false?</strong> A neutral nation. A nation against the terrorists that rejects some of the methods used against them.</p>
 
-</div>
-
-<div class="fragment" data-fragment-index="2">
-
-> Arguing that you don't care about the right to privacy because you have nothing to hide is no different than saying you don't care about free speech because you have nothing to say.
-
-<p class="credit">Edward Snowden, 2015 [@snowden-2015]</p>
-
-</div>
+<p class="fragment" data-fragment-index="2"><strong>What this shows:</strong> read literally, the OR premise is false, so the argument is a false dilemma. Read as a statement of policy, it is a narrower claim.</p>
 
 Reading:
-The last slide tested an OR that was said out loud. This one finds an OR hidden inside an IF. In December 2009, Eric Schmidt, then the chief executive of Google, was asked in a television interview whether people should trust the company with their information. His answer is a famous version of a common argument: if you have nothing to hide, you have nothing to fear from being watched.
+This slide runs the false-dilemma test on one of the most famous OR sentences of recent times. On September 20, 2001, nine days after the attacks on New York and Washington, President George W. Bush spoke to Congress and the nation, and turned to the rest of the world: every nation had a decision to make. "Either you are with us, or you are with the terrorists."
 
-Read it charitably first: "maybe you shouldn't be doing it" is softened with "maybe", so put it as: if you want to keep something private, you are probably doing something wrong. What would make that true? An OR behind it (click 1): **either you are doing something wrong, OR you have no need for privacy.** Anyone who accepts that OR will reason by disjunctive syllogism: you do need privacy, so you must be doing something wrong.
+**The argument.** A sentence like this is meant to be used in a disjunctive syllogism. Either a nation is with us or it is with the terrorists (P OR Q); this nation is not with us (NOT P); so it is with the terrorists (Q). The second premise and the conclusion are unstated: the listener is meant to apply the OR to any nation that holds back. The form is valid, as the keys tree showed. So everything rests on the OR premise.
 
-Now the test. Is there a case in row 4, both parts false: you are doing nothing wrong, and you still need privacy? Plenty. Your medical records, your pay, a diary, the password to your bank, the plans for a surprise party: all private, none wrong. So the OR premise is false, and the argument built on it is a false dilemma.
+**The test** (click 1): could both be false? Name the case. A nation could be **neutral**, as some countries have been for centuries. Or it could be firmly against the terrorists and still disagree with some of the methods used against them. In either case the nation is neither "with us", in the sense of joining in, nor "with the terrorists". So, read literally, the OR premise is false, and the argument does not show that a nation holding back is on the terrorists' side.
 
-Edward Snowden, the former government contractor who in 2013 made public secret documents about American surveillance, answered the "nothing to hide" argument in 2015 with a parallel (click 2). In plain words: saying you don't need privacy because you have nothing to hide is like saying you don't need free speech because you have nothing to say. Someone with nothing to say today still needs free speech, to read what others say, or to speak tomorrow. Snowden keeps the shape of the reasoning, changes the content, and reaches a plainly false conclusion: unit 4's method of counterexample, used in a public debate. Both arguments rest on the same general premise, that if you have no use for a right right now, you don't need it, and his case shows that premise is false.
+**Charity** (lecture 1A). The very next sentence of the speech narrows the claim: "From this day forward, any nation that continues to harbor or support terrorism will be regarded by the United States as a hostile regime." Read with that sentence, the OR may be a statement of policy (the United States will treat harboring terrorists as taking a side) rather than a claim that no middle position exists. That narrower claim is not a false dilemma. Which reading is fairer is a judgment about the speech; the skill is to see that the two readings make different claims.
 
-What this shows: the "nothing to hide" argument rests on a hidden OR, doing wrong or no need for privacy, whose row 4 is full of ordinary private, innocent things. Naming one answers it. It does not settle what rules a company or a government should follow.
+What this shows: the argument from "with us or with the terrorists" is valid, but its OR premise, read literally, is false: both options can be false. Naming such a nation answers the argument. It does not show that the policy was right or wrong.
 
-Note: Two clicks: the hidden OR and its row 4, then Snowden's reply. Schmidt's words as given in pool `u05-schmidt-nothing-to-hide` (checked: page, against Wikiquote, "Eric Schmidt", which cites a CNBC interview of December 3, 2009, as quoted in the Huffington Post; re-fetched 2026-12-19 for the first 5B). Snowden's words as given in pool `u05-snowden-nothing-to-say` (checked: page, against Wikiquote, "Edward Snowden", which cites a Reddit "Ask Me Anything" of May 21, 2015). He was answering the argument in general, not Schmidt by name: do not say he was replying to Schmidt. The rows and the charitable reading are ours. Both are living: quoted, not drawn. No side is taken on surveillance policy. Carried over from the first 5B and shortened to one slide, as the outline asks; there is no separate takeaway line on the face, because the slide is already at its word limit (the takeaway is the Reading's last paragraph).
+Note: Two clicks: the case named, then the takeaway. Quotation checked for the first 5B against the American Presidency Project transcript (2026-12-19), which has the comma after "us", the lead-in "Every nation, in every region, now has a decision to make" and the following sentence about any nation that "continues to harbor or support terrorism"; Wikiquote (pool `u05-bush-with-us`, checked: page) has the same words without the comma. No side is taken on the policy; say so if asked. "Some countries neutral for centuries" (Switzerland) is general knowledge. President Bush is living: quoted, not drawn. The first 5B's "nothing to hide" slide (Schmidt, Snowden) was cut: it needed an IF-to-OR step the course does not teach.
 
 ---
 
@@ -812,50 +916,80 @@ Note: Two clicks: the hidden OR and its row 4, then Snowden's reply. Schmidt's w
 
 <!-- .slide: class="compact" -->
 
-Do: Grow the tree and say whether it is valid. Then say which premise you would doubt, and why.
+Do: Grow the tree and say whether it is valid. Then say which premise you would doubt, and run the test: "could both be false?" or "why would that follow?"
 
-Q: *Candor Island.* "The treasure map is in the lighthouse or in the café. It isn't in the lighthouse. So it's in the café." (In fact, Goro hid it under the ferry dock.)
+Q: *On the island.* "The treasure map is in the lighthouse or in the café. It isn't in the lighthouse. So it's in the café." (In fact, Goro hid it under the ferry dock.)
 
-Q: *Candor Island.* "If the ferry lets one dog aboard, soon every passenger will bring a pet. If every passenger brings a pet, the ferry will turn into a floating zoo. So if the ferry lets one dog aboard, it will turn into a floating zoo."
+Q: *On the island.* "If the ferry lets one dog aboard, soon every passenger will bring a pet. If every passenger brings a pet, the ferry will turn into a floating zoo. So if the ferry lets one dog aboard, it will turn into a floating zoo."
 
 Reading:
 This practice asks both of the lecture's questions, in order: first the tree (is it valid?), then the premises (is it sound?). Do both items before reading on.
 
-(1) **Valid, not sound: a false dilemma.** Key: L, the treasure map is in the lighthouse; C, it is in the café. Premises L OR C and NOT L; NOT the conclusion: NOT C. L OR C branches: L (closes against NOT L) and C (closes against NOT C). Valid: it is disjunctive syllogism. But the OR premise is false. The map is under the ferry dock, so it is in neither place: row 4 of the OR table, both parts false, really happened. So the argument is valid and its conclusion is false, which is exactly what a false premise allows. Holmes's method, with the true answer missing from the list.
+(1) **Valid, not sound: a false dilemma.** Key: L, the treasure map is in the lighthouse; C, it is in the café. Premises L OR C and NOT L; NOT the conclusion: NOT C. L OR C branches: L (closes against NOT L) and C (closes against NOT C). Valid: it is disjunctive syllogism. But run the test on the OR premise: could both be false? Yes, and the case is named on the slide: the map is under the ferry dock, in neither place. So the OR premise is false, the argument is not sound, and its conclusion is false. Holmes's method, with the true answer missing from the list.
 
-(2) **Valid; doubt the first link: a slippery slope.** Key: D, the ferry lets one dog aboard; P, every passenger brings a pet; Z, the ferry turns into a floating zoo. The tree is the rent tree with new letters: NOT (IF D THEN Z) stacks D and NOT Z, and the two IFs branch and close. Hypothetical syllogism, valid. But why would one dog lead every passenger to bring a pet? Nothing is said. The first link is asserted, not argued, and the second is an exaggeration ("a floating zoo"). A slippery slope.
+(2) **Valid; a slippery slope fallacy.** Key: D, the ferry lets one dog aboard; P, every passenger brings a pet; Z, the ferry turns into a floating zoo. The tree is the rent tree with new letters: NOT (IF D THEN Z) stacks D and NOT Z, and the two IFs branch and close. Hypothetical syllogism, valid. Now ask of the first link: why would one dog lead every passenger to bring a pet? Nothing is said, and there is no obvious reason. The first link is asserted, not argued, and the second is an exaggeration ("a floating zoo"). A slippery slope fallacy.
 
-Note: Five minutes. Both written for the course and checked with the tree engine. Item 1 is the bank's disjunctive syllogism (`u05-island.md`, "Everyday island arguments"), with the café for the bank's bakery and a fact added so that its OR premise is false (recorded in `course/worlds.yaml`): the point is that a valid argument with a false premise can have a false conclusion. Item 2: accept doubts about either link, with a reason.
+Note: Five minutes. Both written for the course and checked with the tree engine. Item 1 is the bank's disjunctive syllogism (`u05-island.md`), with the café for the bakery and a fact added so that its OR premise is false (recorded in `course/worlds.yaml`). Item 2: accept doubts about either link, with a reason.
 
 ---
 
 ## The Euthyphro: the setting
 
-<!-- outcome: 4 model -->
+<!-- outcome: 4 teach -->
 
-<!-- .slide: class="compact" -->
+<img class="sticker" src="deck-images/u05/euthyphro-steps.png" alt="An older bald bearded man and a younger bearded man in Greek robes talking in front of a columned building">
 
-IMAGE: Two men in ancient Greek robes talking on the steps of a columned court building, one older and snub-nosed, one younger and confident, flat cartoon style | generate (u05 picture sheet): euthyphro-steps.png
-
-Athens, 399 BC, outside the court.
+Athens, 399 BC, outside the court. In a dialogue by Plato, the philosopher Socrates meets Euthyphro, a man who claims to know all about the gods. (To **prosecute** someone is to bring a case against them in court.)
 
 | | |
 |---|---|
-| **Socrates** | is there to answer a charge of impiety: not honoring the city's gods. |
-| **Euthyphro** | is there to prosecute his own father for a farm worker's death, and is sure that this is the holy thing to do. |
+| **Socrates** | is there to answer a charge of not honoring the city's gods. |
+| **Euthyphro** | is there to prosecute his own father, and is sure it is the **holy** thing to do. |
+| **Holy** | what is right in the eyes of the gods (some translations say "pious"). |
 | **Socrates asks** | What is holiness? |
 | **Euthyphro answers** | **The holy is what the gods love.** |
 
 Reading:
-This slide begins the most famous dilemma in philosophy, from a short dialogue by Plato called the *Euthyphro*, and the rest of the lecture uses everything you have learned on it. You met Socrates in lecture 1A: the Athenian philosopher who was tried and put to death in 399 BC. This dialogue is set just before his trial.
+The rest of the lecture uses everything you have learned on one of the most famous arguments in philosophy, from a short dialogue by Plato called the *Euthyphro*. You met Socrates in lecture 1A: the Athenian philosopher who was tried and put to death in 399 BC. This dialogue is set just before his trial.
 
-Socrates meets a man named Euthyphro outside the court. Socrates is there because he has been charged with impiety, not honoring the city's gods (and with corrupting the young). Euthyphro is there on astonishing business: he is prosecuting his own father. A farm worker of theirs had killed a servant in a drunken quarrel; Euthyphro's father tied the man up, threw him into a ditch, and sent to Athens to ask what to do, and the man died of cold and hunger before the answer came. Euthyphro's family is furious with him. But he is sure that he knows what holiness is, and that prosecuting his father is the holy thing to do.
+Socrates meets a man named Euthyphro outside the court. Socrates is there because he has been charged with **impiety**, that is, with not honoring the city's gods (and with corrupting the young). Euthyphro is there on astonishing business: he is prosecuting his own father. A farm worker of theirs had killed a servant in a drunken quarrel; Euthyphro's father tied the man up, threw him into a ditch, and sent to Athens to ask what to do, and the man died of cold and hunger before the answer came. Euthyphro's family is furious with him. But he is sure that he knows what holiness is, and that prosecuting his father is the holy thing to do.
 
-Socrates, who is about to be tried for a crime against the gods, says he would very much like to learn what holiness is, then. Euthyphro tries several answers. The one that matters here comes after Socrates points out that the gods disagree among themselves: **the holy is what the gods love**, meaning what all of them love. ("Holy" here means what is right in the eyes of the gods; some translations say "pious".)
+**Holy**, in this dialogue, means what is right in the eyes of the gods: the kind of action the gods approve of. Some translations say "pious". Socrates, who is about to be tried for a crime against the gods, says he would very much like to learn what holiness is, then. Euthyphro tries several answers. The one that matters here comes after Socrates points out that the gods disagree among themselves: **the holy is what the gods love**, meaning what all of them love.
 
-It sounds like a reasonable definition. Many people today, in many religions, would say something close to it: what is good is what God approves. The next slide gives Socrates' question about it, and lists the argument behind the question.
+It sounds like a reasonable answer. Many people today, in many religions, would say something close to it: what is good is what God approves. The next slide says what kind of answer Socrates wants, because the whole argument turns on it.
 
-Note: Reference for the setting if time is short; the next slide is the one to show. The scene does work here: a man prosecuting his father in the name of holiness, talking to a man about to be tried for impiety, is what drives the dialogue. Facts checked for the first 5B by fetching Project Gutenberg ebook 1642 (Jowett's translation, 2026-12-19): the scene is "the Porch of the King Archon"; the dead man "worked for us as a field labourer on our farm in Naxos", killed a servant "in a fit of drunken passion", was bound and thrown into a ditch, and died "before the messenger returned from the diviner"; Euthyphro's revised definition "what all the gods love is pious and holy". The date 399 BC and the charges against Socrates are from 1A. The picture is wanted: two long-dead men, Socrates drawn as in unit 1. Registered with `also: ['05b']` on the Socrates topic.
+Note: The scene does work here: a man prosecuting his father in the name of holiness, talking to a man about to be tried for impiety, is what drives the dialogue. Facts checked for the first 5B against Project Gutenberg ebook 1642 (Jowett's translation, 2026-12-19): the scene is "the Porch of the King Archon"; the dead man "worked for us as a field labourer on our farm in Naxos", killed a servant "in a fit of drunken passion", was bound and thrown into a ditch, and died "before the messenger returned from the diviner"; Euthyphro's revised definition "what all the gods love is pious and holy". The date and the charges are from 1A. Registered with `also: ['05b']` on the Socrates topic.
+
+---
+
+## What a definition is
+
+<!-- outcome: 4 teach -->
+
+<!-- .slide: class="compact" -->
+
+A **definition** says what **makes** a thing that kind of thing, not just something true of it.
+
+| | Definition | True of it, but not a definition |
+|---|---|---|
+| **Triangle** | a shape with three straight sides | often found on road signs |
+| **Grandmother** | a mother of one of your parents | often over fifty |
+
+**The pie contest.** A pie wins first prize. Two questions:
+
+- Did the judges give it the prize **because it was the best pie**?
+- Or is it the best pie **because the judges gave it the prize**?
+
+Reading:
+Socrates asked Euthyphro what holiness **is**. He wanted a **definition**, and the argument turns on what that means. A definition says what **makes** a thing the kind of thing it is. "A triangle is a shape with three straight sides" is a definition: having three straight sides is what makes a shape a triangle. "Triangles are often found on road signs" is true, but it is not a definition: being on a road sign is not what makes something a triangle, and plenty of triangles are on no sign at all. In the same way, a grandmother is a mother of one of your parents; that she is often over fifty is true of many grandmothers, but it is not what makes her one.
+
+So a statement can be **true of** every holy thing without saying what **makes** a thing holy. Socrates will argue that "what the gods love" is at best that kind of statement.
+
+**The pie contest** makes his question concrete. At a county fair, one pie wins first prize. Ask: did the judges give it the prize **because it was the best pie**? Then something about the pie itself (the crust, the filling, the balance of sweet and sharp) made it best, and the judges were responding to that. "The pie the judges chose" picks out the best pie, if the judges are good, but it does not say what makes a pie good. Or is it the best pie **because the judges gave it the prize**? Then there is nothing about the pie that makes it best; it is "best" just because they chose it, and if they had chosen a burnt one, the burnt one would have been "best".
+
+Most people answer the pie question at once: the judges chose it because it was best. Keep the pie in mind. The next slide asks Euthyphro the same question about the gods and holiness.
+
+Note: A teach slide: what a definition is, two contrasts, then the pie contest on the slide (it was in a Reading in the first 5B). Ask the class the pie question and take a show of hands before moving on. The triangle and grandmother are written for the course; the pie judges are carried over (registered as `pie-judges`).
 
 ---
 
@@ -863,33 +997,122 @@ Note: Reference for the setting if time is short; the next slide is the one to s
 
 <!-- outcome: 4 teach -->
 
-<!-- .slide: class="compact" -->
-
 <img class="sticker" src="deck-images/u01/socrates.png" alt="Cartoon of Socrates">
 
 > Is the holy loved by the gods because it is holy? Or is it holy because it is loved by the gods?
 
 <p class="credit">Plato, <em>Euthyphro</em> [@plato-euthyphro, 10a, Jowett's translation, put in modern English]</p>
 
-**In plain words:** do the gods love holy things because they are holy already? Or does their love make them holy?
-
-| | Socrates' argument, in four steps |
+| Option one | Option two |
 |---|---|
-| **1** | One OR the other: loved because holy, OR holy because loved. |
-| **2** | IF loved because holy, THEN "what the gods love" is not the definition. |
-| **3** | IF holy because loved, THEN anything they loved would be holy. But not just anything would be. |
-| **4** | So "what the gods love" is not the definition of holy. |
+| The gods love holy things **because they are holy already**. Something about the actions makes them holy, and the gods see it. | Things are holy **because the gods love them**. The gods' love is what makes them holy; nothing else does. |
+| Like judges who pick the best pie. | Like a pie that is "best" because it was picked. |
 
 Reading:
-The last slide gave Euthyphro's definition: the holy is what the gods love. This slide gives Socrates' famous question about it, and lists the argument behind the question in four steps, so that you can follow it one step at a time.
+The last slide asked a question about a pie contest. Socrates asks the same question about holiness, and it is one of the most famous questions in philosophy: is the holy loved by the gods because it is holy, or is it holy because it is loved by the gods?
 
-Socrates asks: is the holy loved by the gods because it is holy, or is it holy because it is loved by the gods? In plain words: when the gods love something holy, is it holy already, so that they love it *for* being holy? Or is it their love that *makes* it holy, so that it would not be holy if they did not love it?
+**Option one: the gods love holy things because they are holy.** Being holy comes first. Something about a holy action, its fairness or its kindness, say, makes it holy, and the gods, being wise, see that and love it. That is like judges who give the prize to the best pie because it is the best.
 
-That is an OR, and it is step 1. Steps 2 and 3 take each option in turn and say where it leads: an IF for each, the shape of the dilemmas you have just seen. Step 3 adds one more premise, that not just anything would be holy. Step 4 is the conclusion: "what the gods love" cannot be the definition of holy. The next slide writes the four steps in letters and operators, ready for a tree; the two slides after it take steps 2 and 3 one at a time.
+**Option two: things are holy because the gods love them.** The gods' love comes first, and it is what makes things holy. There is nothing about the action itself that makes it holy; it is holy simply because the gods love it, and if they loved something else, that would be holy instead. That is like a pie that is "best" only because the judges picked it.
 
-Before reading on, decide which option you would choose. Do the gods (or does God) love what is good because it is good? Or is it good because they love it? Keep your answer: each step is about one of them.
+Socrates' question is an OR: one option or the other. Before reading on, decide which you would choose. Do the gods (or does God) love what is good because it is good? Or is it good because they love it? The next two slides take the options one at a time and show where each leads.
 
-Note: The quotation and its plain-words line come first, then the four-step road map; read it aloud and say "we will come back to this list". Translation ours, in plain modern English, from Jowett's ("whether the pious or holy is beloved by the gods because it is holy, or holy because it is beloved of the gods", Project Gutenberg ebook 1642, checked: page, pool `u05-plato-euthyphro`); credited, as the instructor asked, as "Jowett's translation, put in modern English". The Stephanus number 10a: from memory and Wikipedia's "Euthyphro dilemma" (fetched 2026-12-19 for the first 5B, which gives 10a): check against a Stephanus edition. The four steps are a teaching reconstruction (the outline's lines in words); "Step: IF holy because loved" says how close step 3 is to Plato's own text. Socrates' sticker is unit 1's.
+Note: The quotation first, then the two options in plain words side by side, each tied to the pie. Translation ours, in plain modern English, from Jowett's ("whether the pious or holy is beloved by the gods because it is holy, or holy because it is beloved of the gods", Project Gutenberg ebook 1642, checked: page, pool `u05-plato-euthyphro`). The Stephanus number 10a: from memory and Wikipedia's "Euthyphro dilemma" (fetched 2026-12-19 for the first 5B): check against a Stephanus edition. Socrates' sticker is unit 1's.
+
+---
+
+## Option one: loved because it is holy
+
+<!-- outcome: 4 model -->
+
+<!-- .slide: class="compact" -->
+
+1. Suppose the gods love holy things **because they are holy**.
+2. Then something about the actions makes them holy **first**, and the gods' love comes **after**, as a response.
+3. So being loved cannot be what makes them holy, just as the judges' choice is not what makes the best pie good. "What the gods love" is only true **of** holy things.
+
+> When I asked you what holiness is, you told me something that happens to it, that the gods love it, and not what it is.
+
+<p class="credit">Socrates to Euthyphro [@plato-euthyphro, 11a, Jowett's translation, put in modern English]</p>
+
+**In plain words:** being loved by the gods is something holy things have, not what holiness is.
+
+<p class="fragment" data-fragment-index="1"><strong>What this shows:</strong> on option one, "what the gods love" is not the definition of holy, just as "the pie the judges picked" is not what makes a pie good.</p>
+
+Reading:
+This slide follows option one to where it leads. Suppose the gods love holy things **because they are holy**. Then being holy comes first, and the gods' love comes after, as a response to it.
+
+What follows for Euthyphro's answer? Recall what a definition is: it says what **makes** a thing the kind of thing it is. If the gods love holy things because they are holy, then something else makes them holy: something the gods see in them and love them for. "What the gods love" does not say what that is. It tells you something **true of** holy things (the gods love them), but not what makes them holy. It is like "the pie the judges picked": it picks out the best pie, if the judges are good, without telling you what makes a pie good.
+
+In Plato's dialogue, Euthyphro chooses this option at once: of course the gods love the holy because it is holy. And Socrates draws exactly this conclusion. In plain words, he says: you told me something that happens to holiness, that the gods love it, and not what holiness is. So Euthyphro's answer fails as a definition, and he has to start again.
+
+What this shows: on option one, "what the gods love" names something that happens to holy things, and not what holiness is. So if option one is true, "what the gods love" is not the definition of holy.
+
+Note: The statement first, then Plato's words and the plain-words line, then the takeaway on one click. Translation ours, from Jowett's "when I ask you what is the essence of holiness, to offer an attribute only, and not the essence--the attribute of being loved by all the gods" (Project Gutenberg ebook 1642, fetched 2026-12-19 for the first 5B); the passage number 11a: from memory and Wikipedia ("11ab"): check. That Euthyphro chooses this option is in the text (Jowett: "It is loved because it is holy, not holy because it is loved?" "Yes."). This step is Plato's own.
+
+---
+
+## Option two: holy because the gods love it
+
+<!-- outcome: 4 model -->
+
+<!-- .slide: class="compact" -->
+
+If things are holy **because the gods love them**, anything the gods loved would be holy, even cruelty. A modern version says "right" and "God" where Plato says "holy" and "the gods":
+
+> If actions are right because of God's command, then anything God commands would be right. Had God commanded adultery, stealing, and murder, then adultery, stealing, and murder would be right …
+
+<p class="credit">Steven M. Cahn [@cahn-2018]</p>
+
+**In plain words:** if God's command makes things right, then whatever God commanded would be right, even murder.
+
+Euthyphro cannot accept this: he has already said the gods love holy things **because** they are holy, and he would not call cruelty holy.
+
+<p class="fragment" data-fragment-index="1"><strong>What this shows:</strong> on option two, anything the gods loved would be holy; but not just anything would be holy, so most people, Euthyphro included, reject option two.</p>
+
+Reading:
+This slide follows option two. Suppose things are holy **because the gods love them**. Then the gods' love is not a response to anything in the action; it is what makes the action holy. So whatever they loved would be holy, just because they loved it, even cruelty for its own sake. That is like the pie that is "best" only because it was picked: if the judges had picked a burnt pie, the burnt pie would be "best".
+
+The modern philosopher Steven Cahn puts the point for readers who believe in one God. His version talks of what is **right** and of **God's** commands, where Plato talks of what is **holy** and what **the gods** love; the question is the same. In plain words: if God's command is what makes an action right, then whatever God commanded would be right. Had God commanded murder, murder would be right. He goes on: "surely an unsettling and to many an unacceptable conclusion".
+
+So option two leads to a result most people reject: **not just anything would be holy**, whoever loved it. Cruelty for its own sake would not become holy because someone powerful loved it. Someone who wants to keep option two must accept the result instead, and say that whatever the gods (or God) loved really would be holy. A later slide shows who has said that.
+
+**What is Plato's and what is modern.** In the dialogue, Socrates sets option two aside a little differently. Euthyphro has already agreed that the gods love the holy *because it is holy*, so option two contradicts what he has just said. The "anything at all, even cruelty" version is how later thinkers, such as Cahn, press option two, and it is the version this lecture uses.
+
+What this shows: on option two, anything the gods loved would be holy, even cruelty. Most people, Euthyphro included, reject that.
+
+Note: The statement first, then Cahn's quotation and the plain-words line, then the takeaway on one click. Cahn's sentences as given in pool `u05-cahn-divine-command` (checked: text, against the course copy of Cahn, *Exploring Philosophy*, 6th ed.; the pool gives a line number, not a page: add the page before release). Accuracy: in Plato the second option is rejected because Euthyphro has already granted the first and because "dear to the gods is dear because loved" (Jowett, ebook 1642, checked 2026-12-19 for the first 5B); the "anything God commanded" form is the modern development (Wikipedia, "Euthyphro dilemma", fetched 2026-12-19). Say so in class.
+
+---
+
+## The argument, step by step
+
+<!-- outcome: 4 model -->
+
+<!-- .slide: class="compact" -->
+
+```standard
+Either the gods love the holy because it is holy, or things are holy because the gods love them.
+If the gods love the holy because it is holy, then "what the gods love" is not the definition of holy.
+If things are holy because the gods love them, then anything the gods loved would be holy, even cruelty.
+Not just anything the gods loved would be holy.
+So, "what the gods love" is not the definition of holy.
+```
+
+Premise 1 is Socrates' question; premise 2 is Plato's step; premises 3 and 4 are the modern version of option two.
+
+Reading:
+The last three slides took Socrates' argument one piece at a time. This slide puts the whole argument in standard form, one premise to a line, so that it can be tested.
+
+**Premise 1** is Socrates' question, turned into a claim: one option or the other is true. **Premise 2** is option one and where it leads: if the gods love the holy because it is holy, then "what the gods love" is not the definition of holy. **Premise 3** is option two and where it leads: if things are holy because the gods love them, then anything the gods loved would be holy, even cruelty. **Premise 4** rejects that result: not just anything the gods loved would be holy. The **conclusion** is that Euthyphro's answer fails: "what the gods love" is not the definition of holy.
+
+Notice that option two needs two premises, not one: premise 3 says where it leads, and premise 4 says that place is unacceptable. Keeping them apart matters, because a reply can accept one and deny the other.
+
+**What is Plato's.** Premise 1 is Socrates' question in the dialogue, and premise 2 is the step Socrates takes there (option one slide). Premises 3 and 4 are the modern way of pressing option two (option two slide), which this course uses because it is clearer than Plato's own route. So the argument on this slide is a **reconstruction**: Plato's argument in its main lines, with one step put in the modern way.
+
+Look at the shape: an OR, and an IF for each option, like a dilemma. But premise 4 then denies where option two leads, so instead of ending "one result or the other", the argument shuts one road and walks down the other. The next slide puts it in letters.
+
+Note: The standard block: four premises and the conclusion, each premise separate (the first 5B hid premises 3 and 4 in one step). Read it aloud, pointing back at the option slides. Say plainly which parts are Plato's and which the modern reconstruction.
 
 ---
 
@@ -906,118 +1129,41 @@ Note: The quotation and its plain-words line come first, then the four-step road
 | **D** | "What the gods love" is the **definition** of holy. |
 | **A** | **Anything** the gods loved would be holy, even cruelty. |
 
-| Line | In operators | Step |
-|---|---|---|
-| **1** | H OR L | 1 |
-| **2** | IF H THEN NOT D | 2 |
-| **3** | IF L THEN A | 3 |
-| **4** | NOT A | 3 |
-| **So** | NOT D | 4 |
-
-Reading:
-This slide does to Socrates' argument what you did to every argument in this unit: a key, then the lines in operators. It needs four letters. **H** stands for "the gods love the holy because it is holy" (the first option). **L** stands for "things are holy because the gods love them" (the second option). **D** stands for "'what the gods love' is the definition of holy": Euthyphro's claim, the one under attack. **A** stands for "anything the gods loved would be holy, even cruelty".
-
-Now the lines. **Line 1** is step 1, the OR: H OR L. **Line 2** is step 2: IF H THEN NOT D, if the gods love the holy because it is holy, then "what the gods love" is not its definition. **Line 3** is step 3's IF: IF L THEN A, if holiness comes from the gods' love, then anything they loved would be holy. **Line 4** is the extra premise in step 3: NOT A, not just anything would be holy, whoever loved it. And the conclusion, step 4: **NOT D**.
-
-Notice the shape. Lines 1, 2 and 3 are the shape of a dilemma: an OR, and an IF for each option. But line 4 then denies where the second option leads. So the argument does not end "either way"; it shuts one road and walks down the other. You might already see how it goes: lines 3 and 4 rule out L (modus tollens); line 1 then leaves H (disjunctive syllogism); and line 2 turns H into NOT D (modus ponens). A tree will check all of that at once.
-
-Before the tree, the next two slides look at lines 2 and 3, the two IFs, because they are what someone who wants to keep Euthyphro's definition will attack.
-
-Note: Two tables: the key and the five lines. Read the key aloud, then the lines, pointing back at the four steps on the last slide ("the same list, in letters"). The letters and lines are the outline's (checked there: the tree closes with the four 5A rules). The three named forms in the Reading are a preview, not a requirement.
-
----
-
-## Step: IF the gods love it because it is holy
-
-<!-- outcome: 4 model -->
-
-<!-- .slide: class="compact" -->
-
-Line 2: **IF H THEN NOT D**.
-
-| If the gods love it **because it is holy** | |
+| Premise | In letters |
 |---|---|
-| **What comes first** | being holy |
-| **What follows** | the gods' love |
-| **So "what the gods love"** | is true **of** holy things, not what makes them holy |
-
-> When I asked you what holiness is, you told me something that happens to it, that the gods love it, and not what it is.
-
-<p class="credit">Socrates to Euthyphro [@plato-euthyphro, 11a, Jowett's translation, put in modern English]</p>
-
-**In plain words:** being loved is something holy things have, not what holiness is.
-
-<p class="fragment" data-fragment-index="1"><strong>What this shows:</strong> on this option, "what the gods love" is a sign of holiness, not its definition: IF H THEN NOT D.</p>
+| **1** | H OR L |
+| **2** | IF H THEN NOT D |
+| **3** | IF L THEN A |
+| **4** | NOT A |
+| **So** | NOT D |
 
 Reading:
-The last slide wrote the argument in five lines. This slide is line 2, the IF for the first option, and why Socrates thinks it is true. Suppose the gods love holy things **because they are holy**. Then being holy comes first, and the gods' love comes after, as a response to it.
+This slide does to the Euthyphro argument what you have done to every argument in this unit: a key, then the lines with operators. It needs four letters. **H** stands for "the gods love the holy because it is holy" (option one). **L** stands for "things are holy because the gods love them" (option two). **D** stands for "'what the gods love' is the definition of holy": Euthyphro's answer, the claim under attack. **A** stands for "anything the gods loved would be holy, even cruelty".
 
-What follows for Euthyphro's definition? A definition is supposed to say what makes a thing what it is. If the gods love holy things because they are holy, then something else makes them holy, something the gods see in them and love them for. "What the gods love" does not say what that is. It tells you something true of holy things (the gods love them), but not what makes them holy. Compare a pie contest whose judges always pick the best pie. "The pie the judges picked" tells you which pie is best, if the judges are good. It does not tell you what makes a pie good: the crust, the filling, the balance of sweet and sharp. Those are what the judges were looking for.
+Now the premises, in the same order as the last slide. **Premise 1**, the OR: H OR L. **Premise 2**: IF H THEN NOT D. **Premise 3**: IF L THEN A. **Premise 4**: NOT A. And the conclusion: **NOT D**.
 
-In Plato's dialogue, Euthyphro chooses this option at once: of course the gods love the holy because it is holy. And Socrates draws exactly this conclusion. In plain words, he says: you told me something that happens to holiness, that the gods love it, and not what holiness is. So Euthyphro has to start again.
+You might already see how it goes, using forms you know. Premises 3 and 4 rule out L (modus tollens, from 5A). Premise 1 then leaves H (disjunctive syllogism). And premise 2 turns H into NOT D (modus ponens). A tree checks all of that at once.
 
-What this shows: on the first option, "what the gods love" names something that happens to holy things, a sign of holiness, and not what holiness is. That is line 2: IF H THEN NOT D.
-
-Note: The table first, then the quotation and its plain-words line, then the takeaway on one click. Translation ours, from Jowett's "when I ask you what is the essence of holiness, to offer an attribute only, and not the essence--the attribute of being loved by all the gods" (Project Gutenberg ebook 1642, fetched 2026-12-19 for the first 5B); the passage number 11a: from memory and Wikipedia ("11ab"): check. That Euthyphro chooses this option is in the text (Jowett: "It is loved because it is holy, not holy because it is loved?" "Yes."). The pie judges are ours, carried over.
+Note: Two tables: the key and the five lines. Read the key aloud, then the lines, pointing back at the standard form ("the same list, in letters"). The letters and lines are the outline's (checked there: the tree closes with the four 5A rules).
 
 ---
 
-## Step: IF it is holy because the gods love it
-
-<!-- outcome: 4 model -->
-
-<!-- .slide: class="compact" -->
-
-Lines 3 and 4: **IF L THEN A**, and **NOT A**.
-
-> If actions are right because of God's command, then anything God commands would be right. Had God commanded adultery, stealing, and murder, then adultery, stealing, and murder would be right …
-
-<p class="credit">Steven M. Cahn, a modern version of step 3 [@cahn-2018]</p>
-
-**In plain words:** if God's command makes things right, anything God commanded would be right, even murder.
-
-<div class="fragment" data-fragment-index="1">
-
-| **Line 3** | IF holy because the gods love it, THEN anything they loved would be holy, even cruelty. |
-|---|---|
-| **Line 4** | NOT just anything would be holy. |
-
-</div>
-
-<p class="fragment" data-fragment-index="2"><strong>What this shows:</strong> on this option holiness has no reason behind it, and most people reject that.</p>
-
-Reading:
-Line 2 dealt with the first option. This slide is lines 3 and 4, about the second option: suppose things are holy **because the gods love them**. Then the gods' love is not a response to anything; it is what makes things holy. Whatever they loved would be holy, just because they loved it.
-
-The modern philosopher Steven Cahn puts the point for readers who believe in one God. In plain words: if God's command is what makes an action right, then whatever God commanded would be right. Had God commanded murder, murder would be right. He goes on: "surely an unsettling and to many an unacceptable conclusion".
-
-Set out the step (click 1). **Line 3:** IF things are holy because the gods love them, THEN anything they loved would be holy, even cruelty. **Line 4:** not just anything would be holy, whoever loved it: cruelty for its own sake would not become holy because someone powerful loved it. Line 4 is the premise someone who wants to keep this option will attack. They can accept the result instead, and say that whatever God commanded really would be right. That is taking this horn, and slide "Three replies, three premises" says who has done it.
-
-How close is this to Plato? In the dialogue, Socrates gets to the same place a little differently. Euthyphro has already agreed that the gods love the holy *because it is holy*, so the second option contradicts what he has just said; and Socrates adds that being loved is something the gods do to a thing, not what it is. The "anything at all" version is how later thinkers, such as Cahn, press the second option, and it is the version these lines use.
-
-What this shows: on the second option, the gods' love has no reason behind it, and anything they loved would be holy (line 3). Most people, Euthyphro included, reject that (line 4).
-
-Note: Two clicks: the two lines, the takeaway. The quotation and its plain-words line come first. Cahn's sentences as given in pool `u05-cahn-divine-command` (checked: text, against the course copy of Cahn, *Exploring Philosophy*, 6th ed.; the pool gives a line number, not a page: add the page before release). Accuracy, as the instructor asked: in Plato the second option is rejected because Euthyphro has already granted the first and because "dear to the gods is dear because loved" (Jowett, ebook 1642, checked 2026-12-19 for the first 5B); the "anything God commanded" form is the modern development (Wikipedia, "Euthyphro dilemma", fetched 2026-12-19, "Anything goes"). Say so in class.
-
----
-
-## The Euthyphro's tree
+## The Euthyphro: the tree
 
 <!-- outcome: 4 model -->
 <!-- outcome: 1 model -->
 
+<!-- .slide: class="compact" -->
+
 <div class="map-pair">
 <div>
 
-**H**: loved because holy.
+1. Line 5 is NOT the conclusion: NOT NOT D. Two NOTs cancel: D.
+2. Line 2: NOT D clashes with D, since option one means "not the definition". NOT H goes on.
+3. Line 1: H clashes with NOT H. L goes on.
+4. Line 3: NOT L clashes with L; A clashes with premise 4, NOT A. All CLOSED.
 
-**L**: holy because loved.
-
-**D**: "what the gods love" defines holy.
-
-**A**: anything they loved would be holy, even cruelty.
-
-<p class="fragment" data-fragment-index="8"><strong>What this shows:</strong><br>the argument is valid.<br>To keep the definition,<br>deny a premise.</p>
+<p class="fragment" data-fragment-index="8"><strong>What this shows:</strong> valid. To keep Euthyphro's answer, deny a premise.</p>
 
 </div>
 <div>
@@ -1037,17 +1183,17 @@ start: click
 </div>
 
 Reading:
-This slide tests the whole of Socrates' argument with a tree, one rule a click, using the five lines from "The argument in letters". It is the biggest tree of the unit, and it closes using only the rules from 5A.
+This slide tests the whole Euthyphro argument with a tree, one rule a click, using the five lines from the last slide.
 
-**Step 1** (click 1): lines 1 to 4, the premises. **Step 2** (click 2): line 5, NOT in front of the conclusion. The conclusion is NOT D, so line 5 is **NOT NOT D**. The supposed counterexample: all four premises are true, and yet "what the gods love" *is* the definition of holy.
+**Step 1** (click 1): lines 1 to 4, the premises. **Step 2** (click 2): line 5, NOT in front of the conclusion. The conclusion is NOT D, so line 5 is **NOT NOT D**. The world we are looking for: all four premises are true, and yet "what the gods love" *is* the definition of holy.
 
-**Step 3.** Stack before you branch: the double NOT first (click 3), line 6, D. Now three lines branch: 1, 2 and 3. Which first? The one whose branches close soonest. Line 2, IF H THEN NOT D, branches into NOT H and NOT D, and NOT D clashes at once with D. So line 2 (click 4): the right path closes. Then line 1, H OR L (click 5): H closes against NOT H; L stays open. Last, line 3, IF L THEN A (click 6): NOT L closes against L, and A closes against NOT A on line 4. **Every path is closed** (click 7).
+**Step 3.** **Stack first:** the double NOT (click 3), line 6, D. **Then branch, choosing a line with a side that closes at once.** Line 2, IF H THEN NOT D, branches into NOT H and NOT D, and NOT D clashes at once with D. So line 2 (click 4): the right path closes. Then line 1, H OR L (click 5): H closes against NOT H; L stays open. Last, line 3, IF L THEN A (click 6): NOT L closes against L, and A closes against NOT A on line 4. **Every path is closed** (click 7).
 
-Look at what each path says. The path that closed at once is the first option leading where line 2 says: H gives NOT D, but we supposed D. The path through L is the second option, closed off by lines 3 and 4. Every way the supposed counterexample could go ends in a contradiction. Notice too that this tree has the same shape as the suitors tree: an OR, two IFs, and a line that closes the last branch.
+Look at what each path says. The path that closed at once is option one leading where premise 2 says: H gives NOT D, but we supposed D. The path through L is option two, closed off by premises 3 and 4. Every way the supposed world could go ends in a contradiction. Notice too that this tree has the same shape as the suitors tree: an OR, two IFs, and a line that closes the last branch.
 
-What this shows: every path closes, so Socrates' argument is **valid**. If all four premises are true, "what the gods love" is not the definition of holy. So anyone who wants to keep Euthyphro's definition cannot fault the step; they must deny one of the four premises.
+What this shows: every path closes, so the Euthyphro argument is **valid**. If all four premises are true, "what the gods love" is not the definition of holy. So anyone who wants to keep Euthyphro's answer cannot fault the step; they must deny a premise.
 
-Note: Eight clicks: premises, NOT the conclusion, NOT NOT D to D, three branches, the verdict, the takeaway. The `order:` (5, then 2, 1, 3) was chosen by trying every order with the tree engine: stacking first and then branching the line that closes soonest gives twelve lines and four paths (the smallest that stacks first; skipping the double NOT gives eleven, but breaks the habit). The English argument and the key are on the three slides before; the short key on this slide is for reading the tree. The outline's letters and lines (checked there).
+Note: Eight clicks: premises, NOT the conclusion, NOT NOT D to D, three branches, the verdict, the takeaway. The `order:` (5, then 2, 1, 3) was chosen by trying every order with the tree engine for the first 5B: stacking first and then branching the line that closes soonest gives twelve lines and four paths. The short key on the slide is for reading the tree; the full key is on the last slide.
 
 ---
 
@@ -1059,112 +1205,53 @@ Note: Eight clicks: premises, NOT the conclusion, NOT NOT D to D, three branches
 
 | It shows | It does **not** show |
 |---|---|
-| Socrates' argument is **valid**: if all four premises are true, "what the gods love" is not the definition of holy. | that the premises **are** true: that is for you to judge. |
-| To keep Euthyphro's definition, you must **deny a premise**. | that there are no gods: it is about a definition. |
+| The argument is **valid**: if all four premises are true, "what the gods love" is not the definition of holy. | that the premises **are** true: that is for you to judge. |
+| To keep Euthyphro's answer, you must **deny a premise** (or accept the conclusion). | that there are no gods: the argument is about a definition. |
 | | that believers have no account of goodness: only that this one, put this simply, will not do. |
 
 Reading:
-The last slide showed that Socrates' argument is valid. This slide says what that verdict shows, and what it does not, in the way you met for Hume's argument in lecture 4B.
+The last slide showed that the Euthyphro argument is valid. This slide says what that verdict shows, and what it does not, in the way you met for Hume's argument in lecture 4B.
 
-**What it shows.** The step is valid: if lines 1 to 4 are true, the conclusion is true, and "what the gods love" cannot be the definition of holy. So the argument cannot be answered by complaining that the conclusion "doesn't follow". It is answered, if at all, at a premise, exactly like any dilemma.
+**What it shows.** The step is valid: if premises 1 to 4 are true, the conclusion is true, and "what the gods love" is not the definition of holy. So the argument cannot be answered by saying the conclusion "doesn't follow". As with any dilemma, there are only two honest responses: deny a premise, or accept the conclusion.
 
-**What it does not show.** First, a closed tree never shows that the premises are true; that is the lesson of "Valid is not sound". Whether the gods' love really must go one way or the other (line 1), or whether not just anything would be holy (line 4), are questions for you, not for the tree. Second, the argument is about a definition, not about whether gods exist. Socrates himself was a religious man in his way, and nothing here says otherwise. Third, it does not show that believers have no account of goodness. It shows only that this one account, "the holy is what the gods love", put this simply, will not do.
+**What it does not show.** First, a closed tree never shows that the premises are true; that is the lesson of "Valid versus sound". Whether there really are only the two options (premise 1), or whether not just anything would be holy (premise 4), are questions for you, not for the tree. Second, the argument is about a definition, not about whether gods exist. Socrates was on trial for impiety, but nothing in this argument says there are no gods. Third, it does not show that believers have no account of goodness. It shows only that this one account, "the holy is what the gods love", put this simply, will not do as a definition.
 
-That leaves a clear question for anyone who wants to keep Euthyphro's definition: which premise will you deny? The next slide shows the answers people have actually given.
+That leaves a clear question for anyone who likes Euthyphro's answer: which premise will you deny, or will you accept the conclusion? The next slide shows the answers people have actually given.
 
-Note: Read the table across. This is the "shows / does not show" slide of the 4B Hume model, carried over from the first 5B and recast around the tree. That Socrates was "a religious man in his way" is a summary of 1A's picture: from memory: check or drop. The deck takes no side; every position in the room is welcome.
+Note: Read the table across. This is the "shows / does not show" slide of the 4B Hume model, recast around the tree. The deck takes no side; every position in the room is welcome.
 
 ---
 
-## Three replies, three premises
+## Answering Socrates
 
 <!-- outcome: 4 model -->
 
 <!-- .slide: class="compact" -->
 
-Each reply to Socrates denies one numbered line.
+Two replies deny a premise. A third accepts the conclusion. Later thinkers ask Socrates' question about **God** and what is **right**.
 
-| The reply | Which line it denies |
+| The reply | What it does |
 |---|---|
-| Goodness is God's own **nature**: neither a standard outside God, nor arbitrary. | **Line 1**, H OR L: a third option (between the horns) |
-| Whatever God commanded **would** be right: al-Ash'ari; William of Ockham. | **Line 4**, NOT A (takes the second horn) |
-| Right does not depend on any command; God commands it **because** it is right. | **None**: accepts NOT D (takes the first horn) |
+| Goodness is God's own **nature**: not a standard outside God, and not an arbitrary choice. | denies **premise 1**: a third option (goes between the horns) |
+| Whatever God commanded **would** be right. (al-Ash'ari, a Muslim theologian, about 900; William of Ockham, an English Christian philosopher, 1300s) | denies **premise 4** (takes option two by the horn) |
+| Right does not depend on any command; God commands it **because** it is right. | denies nothing: **accepts the conclusion** and looks for a definition elsewhere |
 
-<p class="fragment" data-fragment-index="1"><strong>What this shows:</strong> serious thinkers answer Socrates in different ways, and the numbered lines show exactly where each answer lands.</p>
-
-Reading:
-The last slide ended with a question: to keep Euthyphro's definition, which premise will you deny? This slide gives three answers that have actually been defended, and places each one on a numbered line. It is the "two ways to answer a dilemma", applied for real.
-
-**Between the horns: deny line 1.** Many religious thinkers deny the OR. They say God's commands are good because they come from God's own nature, which is goodness itself. Then goodness is not a standard outside God, which God must follow (the first option), and not an arbitrary choice either (the second). That is a third option, so H OR L is false. Critics answer that the dilemma comes back one level down: is God's nature good because of what it is like, or is it called good because it is God's?
-
-**Take the second horn: deny line 4.** Some accept that anything God commanded would be right. Al-Ash'ari, a Muslim theologian of the tenth century, and later the Christian philosopher William of Ockham are known for this view: there is no standard of right and wrong apart from God's will, so if God commanded cruelty, cruelty would be right. They deny line 4 and keep the definition, accepting the cost that Cahn called "unsettling".
-
-**Take the first horn: deny nothing.** Others accept the first option and its result. Right and wrong do not depend on anyone's commands, God's included; God commands what is right because it is right. These thinkers grant every premise, and so they accept the conclusion: "what God commands" is not the definition of right. They are not refuting Socrates; they agree with him, and look for the definition somewhere else.
-
-This lecture takes no side. What it gives you is a way to see where each answer lands: on the OR, on one of the IFs, on the extra premise, or nowhere, by accepting the conclusion.
-
-What this shows: the replies to the Euthyphro differ in which numbered line they deny. One denies the OR, one denies line 4, and one denies nothing and accepts the conclusion.
-
-Note: Read the table a row at a time; the takeaway on one click. The deck takes no side. The replies follow Wikipedia, "Euthyphro dilemma" (fetched 2026-12-19 for the first 5B): the "God's nature" response ("God is identical to the ultimate standard for goodness", after Robert Adams and others) and the objection that the dilemma resurfaces (Wes Morriston); al-Ash'ari "got rid of the whole problem by denying the existence of objective values" (Hourani, as quoted there); Ockham's voluntarism; modern philosophers who take the first horn. Al-Ash'ari's dates (874–936) are from Wikipedia's article on him (fetched 2026-12-19). The outline's title is kept, though the third reply denies no line: it is the honest place for the first-horn view, and the Try-it at the end asks about a reply that denies line 2. Carried over, recast as "which line?".
-
----
-
-## Lisbon again
-
-<!-- outcome: 4 model -->
-
-<!-- .slide: class="compact" -->
-
-<img class="sticker" src="deck-images/u02/lisbon-ruins.png" alt="The ruined stone front of a church, its roof fallen in, with smoke rising behind it">
-
-Hume's three questions as a dilemma with three options (lecture 2B):
-
-| The line | Where the replies land |
-|---|---|
-| God is unable OR unwilling OR both able and willing to stop suffering. | Nobody denies it: it covers every case. |
-| IF unable, THEN not all-powerful. IF unwilling, THEN not good. | These follow from the words. |
-| IF able and willing, THEN there is no suffering. | Job, Augustine and Julian of Norwich (3A) deny this IF. |
-| So God is not both all-powerful and good. | Rabbi Harold Kushner (1981) accepts it. |
-
-<p class="fragment" data-fragment-index="1"><strong>What this shows:</strong> the replies in 3A all take the dilemma by one horn, the third IF.</p>
+<p class="fragment" data-fragment-index="1"><strong>What this shows:</strong> serious thinkers answer Socrates in different ways, and the numbered premises show exactly where each answer lands.</p>
 
 Reading:
-The Euthyphro is a dilemma about a definition. This slide goes back to an argument you have met twice before, the Lisbon argument from lecture 2B, and shows that it too is a dilemma, this time with three options instead of two. It is the unit's link back to units 2 and 3.
+The last slide ended with a question: to keep Euthyphro's answer, which premise will you deny? This slide gives three answers that have actually been defended, and places each one. Most of them come from later thinkers who believe in one God, so, like Cahn, they ask Socrates' question about **God** and what is **right**: is it right because God commands it, or does God command it because it is right? The structure is the same.
 
-In 2B you read David Hume's three questions, which he put in the mouth of a character called Philo: "Is he willing to prevent evil, but not able? then is he impotent. Is he able, but not willing? then is he malevolent. Is he both able and willing? whence then is evil?" [@hume-1779, part 10]. ("Impotent" means powerless; "malevolent" means wishing harm; "whence" means "from where".) Set out, it is an OR with three options, an IF for each, and a premise nobody denies, that there is suffering (thousands died at Lisbon). The conclusion: God is not both all-powerful and good.
+**Deny premise 1 (between the horns).** Many religious thinkers deny the OR. They say God's commands are good because they come from God's own nature, which is goodness itself. Then goodness is not a standard outside God, which God must follow (option one), and not an arbitrary choice either (option two). That is a third option, so premise 1 is false. Critics answer that the question comes back one level down: is God's nature good because of what it is like, or is it called good just because it is God's?
 
-Now ask the dilemma questions of each line. **The OR**: unable, or unwilling, or both able and willing. Nobody denies it: with OR allowing both, it covers every case, including a God neither able nor willing. **The first two IFs** follow from the meaning of the words. **The third IF**: if God is both able and willing to prevent suffering, there would be none. This is where the replies you placed in 3A land. The Book of Job says we cannot see God's reasons; Augustine says suffering is the price of a world with free creatures; Julian of Norwich says that in the end all shall be well. Each is a way of saying that God could be able and willing and still allow suffering, for a reason. Each takes the dilemma by that horn. In 3B you saw critics defend the IF against Augustine: nobody chose the earthquake.
+**Deny premise 4 (take option two by the horn).** Some accept that anything God commanded would be right. Al-Ash'ari, a Muslim theologian of the tenth century, and later the Christian philosopher William of Ockham are known for this view: there is no standard of right and wrong apart from God's will, so if God commanded cruelty, cruelty would be right. They deny premise 4 and keep the definition, accepting the cost that Cahn called "unsettling".
 
-And some accept the conclusion. Rabbi Harold Kushner, in his 1981 book *When Bad Things Happen to Good People*, argued that God is good but not all-powerful: God does not send suffering, and cannot always prevent it. As in 2B and 3A, this lecture takes no side.
+**Deny nothing: accept the conclusion.** Others accept option one and its result. Right and wrong do not depend on anyone's commands, God's included; God commands what is right because it is right. These thinkers grant every premise, and so they accept the conclusion: "what God commands" is not the definition of right. They are not refuting Socrates; they agree with him, and look for the definition somewhere else.
 
-What this shows: Hume's questions make a dilemma with three options and an IF for each. The replies in 3A all deny the same IF, the third; some, like Kushner, accept the conclusion instead.
+This lecture takes no side. What it gives you is a way to see where each answer lands: on the OR, on a premise about a result, or nowhere, by accepting the conclusion.
 
-Note: One slide only; one click for the takeaway. Hume's words are in the Reading, as in 2B (pool `u05-hume-epicurus`, checked: page, Project Gutenberg ebook 4583, Part 10); the slide has our setting-out in operators. Hume's Philo credits the questions to Epicurus; 2B left the name out, and so does this slide. The 3A replies and their wording are 3A's (Job, Augustine, Julian); the critics' rebuttal of Augustine is 3B's. Kushner verified for the first 5B by fetching Wikipedia, "When Bad Things Happen to Good People" (2026-12-19): 1981, Conservative rabbi, "God is benevolent but not all-powerful". A three-option OR has no tree here (a tree would need an OR inside an OR, which the course does not draw). Lisbon, Job, Augustine and Julian are callbacks registered with `also: ['05b']`. Every position in the room is welcome.
+What this shows: the replies to the Euthyphro differ in where they land. One denies premise 1, one denies premise 4, and one denies nothing and accepts the conclusion.
 
----
-
-## What trees cannot do
-
-<!-- outcome: 3 teach -->
-
-| A tree cannot… | For example | Use instead |
-|---|---|---|
-| look inside a statement: "all", "no", "some" | All whales are mammals. | a Venn diagram (unit 4) |
-| say whether a premise is **true** | "I must marry A or B." | facts, evidence, judgment |
-| weigh "probably" | It has rained every day this week, so it will rain tomorrow. | strength (unit 4) |
-
-Reading:
-Trees are powerful, and this slide says plainly where their power stops, so that you do not ask one to do a job it cannot do. A tree works with the four operators, NOT, AND, OR and IF…THEN, joining whole statements. Three things are outside it.
-
-**What is inside a statement.** A letter stands for a whole statement, so a tree cannot see the words "all", "no" or "some" inside it. "All whales are mammals; Moby is a whale; so Moby is a mammal" is valid, but in letters it is P; Q; so R, and the tree stays open. For arguments about groups, unit 4's Venn diagram is the tool.
-
-**Whether a premise is true.** This is the lesson of the whole middle of the lecture. A tree tests the step, never the premises. "I must marry A or B" is false, and no tree will tell you so; you need to know about the world.
-
-**"Probably".** Every operator has a table of T and F. "Probably" does not: a weather forecast based on a week of rain is not true or false in the way an AND is. Inductive arguments are judged by strength, as in unit 4, and units 6 to 10 give you questions for judging it.
-
-So a tree answers one question exactly: could these premises be true and this conclusion false? That question matters in every argument, and for the rest it is one tool among several.
-
-Note: Text and a table. This is the outline's "What trees cannot do"; it is the counterpart of 4B's "What the method can and cannot show". The whale example deliberately recalls 4B's Bessie the cow without naming her (her topic is not registered for 5B). Reference, if short of time.
+Note: Read the table a row at a time; the takeaway on one click. The deck takes no side. The replies follow Wikipedia, "Euthyphro dilemma" (fetched 2026-12-19 for the first 5B): the "God's nature" response (after Robert Adams and others) and the objection that the dilemma resurfaces (Wes Morriston); al-Ash'ari's denial of objective values (Hourani, as quoted there); Ockham's voluntarism; modern philosophers who take the first horn. Al-Ash'ari's dates (874–936) are from Wikipedia's article on him (fetched 2026-12-19). The first 5B said "each reply denies a numbered line" while its third reply denied none; this version calls the third reply what it is. The mixed practice asks about a reply that denies premise 2.
 
 ---
 
@@ -1172,62 +1259,73 @@ Note: Text and a table. This is the outline's "What trees cannot do"; it is the 
 
 <!-- outcome: 1, 2, 3, 4 teach -->
 
-```flow dir=down
-a: The argument in plain English
-b: A key, and the lines in operators                    @1
-c: Tree: premises; NOT the conclusion; break down       [question] @2
-v: Every path CLOSED: VALID                              [key] @3
-i: A path OPEN: INVALID. Read off the counterexample    [out] @3
-s: Are the premises true? An OR with a real row 4? An IF with no reason?    [question] @4
-r: To answer it: deny a premise (between the horns, or by a horn)          [fact] @5
-a -> b @1
-b -> c @2
-c -> v @3
-c -> i @3
-v -> s @4
-s -> r @5
-row: v i
-```
+<!-- .slide: class="compact" -->
+
+| Step | What you do |
+|---|---|
+| **1. Read** | Put the argument in plain English, charitably: in its strongest sensible version. |
+| **2. Key** | A letter for each plain statement; write the lines with NOT, AND, OR, IF…THEN. |
+| **3. Tree** | Premises; NOT the conclusion; break down, stacking first. |
+| **4. Verdict** | All paths CLOSED: valid. A path OPEN: invalid; read off the counterexample. |
+| **5. Premises** | If valid, are the premises true? An OR: could both be false? An IF: why would that follow? |
+| **6. Answer** | To reject a valid argument's conclusion, deny a premise. |
+
+**A tree cannot:** see inside "all" and "some" (unit 4's Venn diagram); say whether a premise is true; weigh "probably" (unit 4's strength).
 
 Reading:
-This chart puts the whole unit's method in order, so that you can take any argument made with NOT, AND, OR and IF from start to finish. Follow it from the top.
+This chart puts the unit's method in order, so that you can take any argument made with NOT, AND, OR and IF from start to finish.
 
-**Start with the argument in plain English**, as a person would say it. Read it charitably: give it the best version its author would accept. **Then write a key**, a letter for each plain statement, and put the argument into operators (click 1), with parentheses wherever a NOT or another operator covers more than one letter.
+**Read it charitably** first: the best version its author would accept. **Write a key**, a letter for each plain statement, and put the argument into operators, with parentheses wherever a NOT or another operator covers more than one letter. **Grow the tree**: premises; NOT the conclusion; break lines down, stacking before you branch and then branching first on a line with a side that closes at once. **Read the verdict.** Every path closed: valid. A path open: invalid, and the open path is a counterexample you can say in words. If you like, name the form: modus ponens, modus tollens, disjunctive syllogism, hypothetical syllogism, dilemma, or one of the invalid look-alikes.
 
-**Then grow the tree** (click 2): premises; NOT the conclusion; break lines down, stacking before you branch, and branching first the line that closes soonest. **Read the verdict** (click 3). Every path closed: **valid**. A path open: **invalid**, and the letters on the open path are a counterexample you can say in words. If you like, name the form: modus ponens, modus tollens, disjunctive syllogism, hypothetical syllogism, dilemma, or one of the invalid look-alikes.
+**If it is valid, the tree's work is done, and yours begins.** Are the premises true? For any OR, ask: could both options be false? Name the case; if you can, it is a false dilemma. For any IF, especially in a chain, ask: why would that follow? If there is no reason, it may be a slippery slope fallacy. **To answer a valid argument**, you must deny a premise: for a dilemma, go between the horns (deny the OR) or take it by a horn (deny an IF).
 
-**If it is valid, the tree's work is done, and yours begins** (click 4). Are the premises true? Look hard at any OR: does its row 4, both parts false, really happen? If so, it is a false dilemma. Look hard at any IF, especially in a chain: has anyone given a reason for it? If not, it may be a slippery slope. **To answer a valid argument** (click 5), you must deny a premise: for a dilemma, go between the horns (deny the OR) or take it by a horn (deny an IF).
+**What a tree cannot do.** A letter stands for a whole statement, so a tree cannot see the words "all", "no" or "some" inside it: "All whales are mammals; this animal is a whale; so it is a mammal" is valid, but in letters it is P; Q; so R, and the tree stays open. For arguments about groups, unit 4's Venn diagram is the tool. A tree tests the step, never the premises: "I must marry A or B" is false, and no tree will tell you so. And every operator has a table of T and F, but "probably" does not, so inductive arguments are judged by strength, as in unit 4.
 
-Note: Five clicks. Leave the chart up for the mixed practice and Check yourself. Run one argument through it aloud (the suitors argument works well: key, tree, closed, then the OR premise is false).
+Note: Leave the chart up for the mixed practice and Check yourself. Run one argument through it aloud (the suitors argument works well: key, tree, closed, then the OR premise is false). The first 5B's "What trees cannot do" slide is folded into the last line and the Reading.
 
 ---
 
 ## Try it: mixed practice
 
-<!-- outcome: 1, 2, 3, 4 practice -->
+<!-- outcome: 1, 2, 3 practice -->
 
 <!-- .slide: class="compact" -->
 
-Do: Use the chart. Write a key, grow a tree, and give a verdict; then judge the premises or answer the question.
+Do: Use the chart. Write a key, grow a tree, and give a verdict; then answer the question.
 
-**Key for the first item:** E, Emeka is a knight; F, Farah is a knight.
+Q: **Item 1.** Emeka says, "IF I am a knight THEN Farah is a knight." Suppose he is a knave: then his sentence is false. Key: **E**, Emeka is a knight; **F**, Farah is a knight. Grow the tree for **NOT E** and **NOT (IF E THEN F)**. What kind is Emeka?
 
-Q: Emeka's IF puzzle from 5A: suppose he is a knave, so his sentence is false. Grow the tree for **NOT E** and **NOT (IF E THEN F)**. What kind is Emeka?
-
-Q: *Candor Island.* "Goro takes the cliff path or the beach path. If he takes the cliff path, he meets the goats. If he takes the beach path, he gets wet feet. So he meets the goats or gets wet feet." Valid? Then answer it both ways.
-
-Q: A defender of Euthyphro says: "The gods love what is holy because it is holy. That is exactly why their love is a perfect guide: whatever they love is holy. So 'what the gods love' still tells us what holiness is." Which numbered line does this deny? How might Socrates answer?
+Q: **Item 2.** *On the island.* "Goro takes the cliff path or the beach path. If he takes the cliff path, he meets the goats. If he takes the beach path, he gets wet feet. So he meets the goats or gets wet feet." Valid? Then answer it both ways: between the horns, and by a horn.
 
 Reading:
-This practice mixes the lecture's tools: a puzzle tree with a new rule, a dilemma, and a reply to the Euthyphro. Use the chart to decide what to do before you do it. Do all three before reading on.
+This practice mixes the lecture's tools: a puzzle tree with a new rule, and a dilemma. Use the chart to decide what to do before you do it. Do both before reading on.
 
-(1) **Emeka is a knight.** Key: E, Emeka is a knight; F, Farah is a knight. Line 2 is a NOT IF, which stacks: E, then NOT F. Now the path holds E and, on line 1, NOT E: CLOSED. So the supposition that Emeka is a knave fails, and he is a knight. Then his sentence is true, and its antecedent is true, so by modus ponens Farah is a knight too. This is 5A's challenge puzzle, and the half that 5A said needed a rule from this lecture.
+(1) **Emeka is a knight.** Line 2 is a NOT IF, which stacks: E, then NOT F. Now the path holds E and, on line 1, NOT E: CLOSED. So the supposition that Emeka is a knave fails, and he is a knight. Then his sentence is true, and its antecedent is true, so by modus ponens Farah is a knight too. This is 5A's challenge puzzle, finished with this lecture's NOT IF rule.
 
-(2) **Valid: a dilemma.** Key: C, Goro takes the cliff path; B, he takes the beach path; G, he meets the goats; W, he gets wet feet. The tree is the suitors tree with new letters: NOT (G OR W) stacks NOT G and NOT W; the IFs and the OR branch; every path closes. Now answer it. **Between the horns:** deny the OR. He could stay home, or take the road. **By a horn:** deny an IF. If the tide is out, the beach path is dry, so the beach path does not mean wet feet.
+(2) **Valid: a dilemma.** Key: C, Goro takes the cliff path; B, he takes the beach path; G, he meets the goats; W, he gets wet feet. The tree is the suitors tree with new letters: NOT (G OR W) stacks NOT G and NOT W; the IFs and the OR branch; every path closes. Now answer it. **Between the horns:** deny the OR. Could both be false? He could stay home, or take the road. **By a horn:** deny an IF. If the tide is out, the beach path is dry, so the beach path does not mean wet feet.
 
-(3) **Line 2, IF H THEN NOT D.** The defender grants the first option (H) but says that "what the gods love" can still be the definition. Socrates' answer is the pie contest: a perfect guide to something is not the same as what that thing is. "The pie the judges picked" may always point to the best pie without saying what makes a pie good. If the defender only means that the gods' love is a reliable sign of holiness, Socrates can agree, and still say Euthyphro has not told him what holiness *is*.
+Note: Six minutes. Item 1 is bank puzzle 4 (Emeka), checked with the tree engine (the stack closes at once). Item 2 is the bank's dilemma (`u05-island.md`, "Everyday island arguments"), with the bank's answers between the horns (he stays home) and by a horn (the tide is out). Split from the Euthyphro item so that each Try-it has at most two kinds of task.
 
-Note: Eight minutes. Item 1 is bank puzzle 4 (Emeka), checked with the tree engine (the stack closes at once); 5A held it back as a challenge and said its knave half needs this lecture's NOT IF rule. Item 2 is the bank's dilemma (`u05-island.md`, "Everyday island arguments"), with the bank's answers between the horns (he stays home) and by a horn (the tide is out). Item 3 is written for the course; it is the one reply not on "Three replies, three premises", so that every numbered line of the Euthyphro is placed somewhere in the lecture.
+---
+
+## Try it: answering Socrates
+
+<!-- outcome: 4 practice -->
+
+<!-- .slide: class="compact" -->
+
+<img class="sticker" src="deck-images/u01/socrates.png" alt="Cartoon of Socrates">
+
+Do: Use the four numbered premises of the Euthyphro argument.
+
+Q: **Item 1.** A defender of Euthyphro says: "The gods love what is holy because it is holy. That is exactly why their love is a perfect guide: whatever they love is holy. So 'what the gods love' still tells us what holiness is." Which numbered premise does this deny? How might Socrates answer?
+
+Reading:
+This practice places one more reply to Socrates on a numbered premise. Decide before reading on.
+
+**Premise 2, IF H THEN NOT D.** The defender grants option one (H) but says that "what the gods love" can still be the definition. Socrates' answer is the pie contest: a perfect guide to something is not the same as what makes it that thing. "The pie the judges picked" may always point to the best pie without saying what makes a pie good. If the defender only means that the gods' love is a reliable sign of holiness, Socrates can agree, and still say Euthyphro has not told him what makes a thing holy.
+
+Note: Three minutes. Written for the course; it is the one reply not on "Answering Socrates", so that every premise of the Euthyphro is placed somewhere in the lecture.
 
 ---
 
@@ -1235,18 +1333,18 @@ Note: Eight minutes. Item 1 is bank puzzle 4 (Emeka), checked with the tree engi
 
 <!-- outcome: none -->
 
-- **Seven rules**, read off the tables. **Stack before you branch.**
-- **Disjunctive syllogism**, **hypothetical syllogism** and the **dilemma** are valid.
+- **Seven rules**, read off the tables. Stack first; then branch.
+- **Disjunctive syllogism**, **hypothetical syllogism** and the **dilemma** are valid. "P OR Q; P; so NOT Q" is not: OR allows both.
 - A closed tree shows **valid**, never **sound**.
-- A **false dilemma** has a false OR premise; a **slippery slope** has IF premises nobody argued for.
-- The **Euthyphro** is valid; each reply denies a numbered line.
+- **False dilemma:** could both be false? **Slippery slope:** why would that follow?
+- The **Euthyphro** is valid: to keep Euthyphro's answer, deny a premise.
 
 Reading:
 If you remember one thing, remember the hinge of the lecture: a tree tells you whether an argument is valid, and nothing about whether its premises are true. Holmes's method, disjunctive syllogism, is valid; it gives the right answer only when the true answer was on the list.
 
-The seven tree rules are all read off the four tables in the same way: in how many rows is the line true? One row, stack; more than one, branch. The three new ones are for a NOT in front of a compound: NOT (P AND Q) branches, NOT (P OR Q) stacks, NOT (IF P THEN Q) stacks P and NOT Q. Stack before you branch, and when several lines branch, take first the one that closes soonest: the verdict is the same in any order, but the tree is smaller.
+The seven tree rules are all read off the four tables in the same way: in how many rows is the line true? One row, stack; more than one, branch. The three new ones are for a NOT in front of a compound: NOT (P AND Q) branches, NOT (P OR Q) stacks, NOT (IF P THEN Q) stacks P and NOT Q. Stack first, then branch where one side closes at once: the verdict is the same in any order, but the tree is smaller.
 
-Three forms got their names: disjunctive syllogism (P OR Q; NOT P; so Q), hypothetical syllogism (IF P THEN Q; IF Q THEN R; so IF P THEN R) and the dilemma (P OR Q; IF P THEN R; IF Q THEN S; so R OR S). All are valid; the look-alike that says yes to one option is not, because OR allows both. Real arguments with these forms go wrong at a premise: an OR whose row 4 really happens (a false dilemma), or a chain of IFs nobody argued for (a slippery slope). A dilemma is answered between the horns or by a horn. And the Euthyphro, set out in five lines, closes: so whoever wants to keep "the holy is what the gods love" must say which line to deny.
+Three forms got their names: disjunctive syllogism (P OR Q; NOT P; so Q), hypothetical syllogism (IF P THEN Q; IF Q THEN R; so IF P THEN R) and the dilemma (P OR Q; IF P THEN R; IF Q THEN S; so R OR S). All are valid; the look-alike that says yes to one option is not, because OR allows both. Real arguments with valid forms go wrong at a premise: an OR whose options could both be false (a false dilemma), or a chain of IFs asserted without reasons (a slippery slope fallacy). A dilemma is answered between the horns or by a horn. And the Euthyphro, set out in four premises, closes: so whoever wants to keep "the holy is what the gods love" must say which premise to deny.
 
 Note: One minute.
 
@@ -1263,14 +1361,17 @@ Note: One minute.
 | **The three NOT rules** | NOT (P AND Q) branches NOT P · NOT Q; NOT (P OR Q) stacks NOT P, NOT Q; NOT (IF P THEN Q) stacks P, NOT Q. |
 | **Disjunctive syllogism** | P OR Q. NOT P. So Q. Valid. |
 | **Hypothetical syllogism** | IF P THEN Q. IF Q THEN R. So IF P THEN R. Valid. |
-| **Dilemma** (constructive dilemma) | P OR Q. IF P THEN R. IF Q THEN S. So R OR S. Valid. |
-| **Sound** | Valid, with true premises. A tree shows valid, never sound. |
-| **False dilemma** | An argument whose OR premise is false: the row with both parts F really happens. |
-| **Slippery slope** | A chain of IFs whose links are asserted, not argued. |
+| **Dilemma** | P OR Q. IF P THEN R. IF Q THEN S. So R OR S. Valid. |
+| **Sound** | Valid, and every premise actually true. A tree shows valid, never sound. |
+| **False dilemma** | An argument resting on an OR premise that is false: both options can be false. |
+| **Slippery slope fallacy** | A chain of IFs whose links are asserted with no reasons. |
 | **Between the horns; by a horn** | Answering a dilemma by denying its OR; or by denying one of its IFs. |
+| **Definition** | What makes a thing that kind of thing, not just something true of it. |
+
+This lecture's terms only; 5A's tree words are in 5A's glossary.
 
 Reading:
-This is your glossary for the lecture, alongside the terms from lecture 5A (the four operators and their tables, antecedent and consequent, truth tree, stack, branch, CLOSED and OPEN, the three-step test, and the four forms with IF) and unit 4 (valid, invalid, counterexample, sound). If you can explain each term and give an example of your own, you are ready for the unit activity. Notice that every form on this list is valid: in this lecture, the mistakes were almost all in the premises.
+This is your glossary for the lecture, alongside the terms from lecture 5A (the four operators and their tables, antecedent and consequent, truth tree, stack, branch, CLOSED and OPEN, the three-step test, and the four forms with IF) and unit 4 (valid, invalid, counterexample). If you can explain each term and give an example of your own, you are ready for the unit activity. Notice that every form on this list is valid: in this lecture, the mistakes were almost all in the premises.
 
 Note: Reference.
 
@@ -1284,22 +1385,22 @@ Note: Reference.
 
 Q: Grow a tree. Can these two lines both be true? **NOT (IF P THEN Q)** and **NOT (P AND NOT Q)**.
 
-Q: *Candor Island.* Test it with a tree and name its form: "If the kites are flying, the wind is up. If the wind is up, the ferry leaves late. So if the kites are flying, the ferry leaves late."
+Q: *On the island.* Test it with a tree and name its form: "If the kites are flying, the wind is up. If the wind is up, the ferry leaves late. So if the kites are flying, the ferry leaves late."
 
-Q: "You either join a gym or you'll never get fit. You won't join a gym. So you'll never get fit." Its tree closes. Is it sound? Name the fault.
+Q: "You either join a gym or you'll never get fit. You won't join a gym. So you'll never get fit." Its tree closes. Is it sound? Name the fault, and the case that shows it.
 
-Q: A reply to Socrates: "If the gods had loved cruelty, cruelty would have been holy. That is hard to accept, but it is true." Which numbered line of the Euthyphro argument does it deny?
+Q: A reply to Socrates: "If the gods had loved cruelty, cruelty would have been holy. That is hard to accept, but it is true." Which numbered premise of the Euthyphro argument does it deny?
 
 Reading:
 Answers. One question for each outcome, in order.
 
-(1) **No, they cannot both be true.** Stack before you branch: NOT (IF P THEN Q) stacks P and NOT Q. Then NOT (P AND NOT Q) branches: NOT P, which closes against P, and NOT NOT Q, which closes against NOT Q. Every path is closed.
+(1) **No, they cannot both be true.** Stack first: NOT (IF P THEN Q) stacks P and NOT Q. Then NOT (P AND NOT Q) branches: NOT P, which closes against P, and NOT NOT Q, which closes against NOT Q. Every path is closed.
 
 (2) **Valid: hypothetical syllogism.** Key: K, the kites are flying; W, the wind is up; F, the ferry leaves late. NOT (IF K THEN F) stacks K and NOT F; IF K THEN W branches NOT K (closes) and W; IF W THEN F branches NOT W (closes) and F (closes). Every path is closed.
 
-(3) **Valid, not sound: a false dilemma.** Key: G, you join a gym; F, you get fit. The form is G OR NOT F; NOT G; so NOT F, a disjunctive syllogism, and the tree closes. But the OR premise is false: its row 4 really happens, when you don't join a gym and you get fit anyway, by running, cycling, swimming or walking to work.
+(3) **Valid, not sound: a false dilemma.** Key: G, you join a gym; F, you get fit. The form is G OR NOT F; NOT G; so NOT F, a disjunctive syllogism, and the tree closes. But could both options be false? Yes: you don't join a gym, and you get fit anyway, by running, cycling, swimming or walking to work. So the OR premise is false.
 
-(4) **Line 4, NOT A.** The reply accepts A, that anything the gods loved would be holy, even cruelty. That is taking the second horn, the view of al-Ash'ari and Ockham.
+(4) **Premise 4, NOT A.** The reply accepts A, that anything the gods loved would be holy, even cruelty. That is taking option two by the horn, the view of al-Ash'ari and Ockham.
 
 Note: Five minutes at the end of class, or leave for the reading. All four written for the course and checked with the tree engine (item 3's form, G OR NOT F, closes: the branch NOT F clashes with NOT NOT F). One question per outcome, in order.
 
@@ -1311,12 +1412,12 @@ Note: Five minutes at the end of class, or leave for the reading. All four writt
 
 In the unit activity you will:
 
-- break down lines with the **three NOT rules**, and solve a **door-sign puzzle** with a tree;
+- break down lines with the **three NOT rules**, and solve an island puzzle with a tree;
 - grow your own trees for **disjunctive syllogism**, its look-alike, **hypothetical syllogism** and a **dilemma**;
 - find the link with no reason in a **slippery slope**, and the missing case in a **false dilemma**;
 - finish the **Euthyphro's tree**, and say which premise each reply denies.
 
 Reading:
-The unit's graded activity, "NOT, AND, OR, IF", uses both lectures of this unit. From this lecture you need the three NOT rules (each read off its table), the habit of stacking before you branch, the three named forms and the look-alike that fails, the difference between valid and sound, how to spot a false dilemma (an OR premise whose row 4 really happens) and a slippery slope (a chain of IFs nobody argued for), the two ways to answer a dilemma, and the Euthyphro set out in five lines. The rule card is one tap away in the activity, so you do not need to memorize the rules; you do need to know how to use them. As always, read each argument charitably before you judge it: if an OR premise is better read as a narrower claim, as with "with us or with the terrorists", give the argument its best version first.
+The unit's graded activity, "NOT, AND, OR, IF", uses both lectures of this unit. From this lecture you need the three NOT rules (each read off its table), the procedure for choosing which line to break down first, the three named forms and the look-alike that fails, the difference between valid and sound, the two tests (for an OR premise: could both be false?; for a chain: why would that follow?), the two ways to answer a dilemma, and the Euthyphro set out in four premises. The rule card is one tap away in the activity, so you do not need to memorize the rules; you do need to know how to use them. As always, read each argument charitably before you judge it: if an OR premise is better read as a narrower claim, as with "with us or with the terrorists", give the argument its best version first.
 
 Note: Thirty seconds. The activity's contents follow the outline's plan for activity 5 (steps 14–22 use this lecture).

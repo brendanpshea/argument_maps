@@ -250,32 +250,62 @@ topics:
   - { id: suffering-contrast, unit: 3, home: u03, match: [nobody ever suffered] }
   - { id: divine-hiddenness,  unit: 3, home: u03, match: [honestly looked for him] }
   - { id: gradual-replacement, unit: 3, home: u03, match: [brain made entirely of chips] }
-  # lecture 5A: four operators and a first tree (Semmelweis, the tea party and Bessie the cow are callbacks, listed with also: ['05a'];
+  # lecture 5A: four operators and a first tree (Semmelweis and Bessie the cow are callbacks, listed with also: ['05a'];
   # the island itself is unit 5's practice world, below)
-  - { id: island-i-am-a-fibber, unit: 5, home: 05a, match: ['"I am a Fibber\."'] }
-  - { id: island-amara-both-fibbers, unit: 5, home: 05a, also: ['05b'], match: [Bo and I are both Fibbers, Neither Bo nor I] }
-  - { id: island-chidi-or-dalia, unit: 5, home: 05a, also: ['05b'], match: [I am a Fibber OR Dalia is a Candid] }
-  - { id: island-emeka-if-farah, unit: 5, home: 05a, also: ['05b'], match: [IF I am a Candid THEN Farah is a Candid] }
-  - { id: island-farah-goro, unit: 5, home: 05a, match: ['Farah:\*\* "Goro is a Fibber'] }
-  - { id: island-hana-and, unit: 5, home: 05a, match: [I am a Fibber AND Goro is a Candid] }
-  - { id: island-emeka-or, unit: 5, home: 05a, match: [I am a Fibber OR Goro is a Fibber] }
-  - { id: promise-help-move, unit: 5, home: 05a, also: [u05], match: [help me move] }
+  - { id: island-goro-lighthouse, unit: 5, home: 05a, match: [has no lighthouse] }
+  - { id: island-amara-both-fibbers, unit: 5, home: 05a, also: ['05b'], match: ['Bo and I are both (Fibbers|knaves)', Neither Bo nor I] }
+  - { id: island-chidi-or-dalia, unit: 5, home: 05a, also: ['05b'], match: ['I am a (Fibber|knave) OR Dalia is a (Candid|knight)'] }
+  - { id: island-emeka-if-farah, unit: 5, home: 05a, also: ['05b'], match: ['IF I am a (Candid|knight) THEN Farah is a (Candid|knight)'] }
+  - { id: island-farah-goro, unit: 5, home: 05a, match: ['Farah:\*\* "Goro is a (Fibber|knave)'] }
+  - { id: island-hana-and, unit: 5, home: 05a, match: ['I am a (Fibber|knave) AND Goro is a (Candid|knight)'] }
+  - { id: island-emeka-or, unit: 5, home: 05a, match: ['I am a (Fibber|knave) OR Goro is a (Fibber|knave)'] }
+  - { id: island-bo-hana, unit: 5, home: 05a, match: ['Bo:\*\* "Hana is a knave'] }
+  - { id: island-bun-contest, unit: 5, home: 05a, match: [bun-eating contest] }
+  - { id: island-bun-sold-out, unit: 5, home: 05a, match: [bun is sold out] }
+  - { id: island-emeka-ferry-market, unit: 5, home: 05a, match: [reaches the market by nine] }
+  - { id: promise-help-move, unit: 5, home: 05a, also: [u05, '05b'], match: [help me move] }
   - { id: wason-four-cards, unit: 5, home: 05a, also: [u05], match: [Wason, four cards, 'A, K, 4'] }
   - { id: drinking-age-cards, unit: 5, home: 05a, also: [u05], match: [drinks? beer, drinking beer] }
   - { id: carroll-tortoise, unit: 5, home: 05a, match: [Tortoise, Achilles] }
   - { id: ladd-franklin,   unit: 5, home: 05a, also: ['05b'], match: [Ladd-Franklin] }
   - { id: bessie-the-cow,  unit: 4, home: 04b, also: ['05a'], match: [Bessie the cow] }
-  # everyday examples in 5A
-  - { id: heat-pump-grant, unit: 5, home: 05a, match: [heat pump, the grant covers] }
+  # everyday examples in 5A (worked examples, forms, operators)
+  - { id: rain-game-canceled, unit: 5, home: 05a, match: [the game is canceled] }
+  - { id: milk-sour,       unit: 5, home: 05a, match: [milk smells sour, milk has gone bad] }
+  - { id: package-front-desk, unit: 5, home: 05a, match: [front desk] }
+  - { id: blender-cheap-good, unit: 5, home: 05a, match: [both cheap and good] }
+  - { id: rent-paid-lights, unit: 5, home: 05a, match: [rent is paid] }
+  - { id: bus-late-missed, unit: 5, home: 05a, match: [bus is late or I missed it] }
+  - { id: rent-late-fee,   unit: 5, home: 05a, match: ['\$50 fee'] }
+  - { id: red-light-cars,  unit: 5, home: 05a, match: [light is red, the cars stop] }
+  - { id: street-cleaner-converse, unit: 5, home: 05a, match: [street cleaner, street gets wet] }
+  - { id: grade-a-passed,  unit: 5, home: 05a, match: [got an A, you passed] }
+  - { id: meter-flashes-red, unit: 5, home: 05a, match: [meter flashes red] }
+  - { id: plant-wilts,     unit: 5, home: 05a, match: [plant wilts] }
+  - { id: onions-garlic,   unit: 5, home: 05a, match: [onions or garlic] }
+  - { id: bus-train-late,  unit: 5, home: 05a, match: [train is late] }
+  - { id: cat-inside-yard, unit: 5, home: 05a, match: [cat is inside] }
+  - { id: chicago-illinois, unit: 5, home: 05a, match: [live in Chicago, live in Illinois] }
+  - { id: alarm-door-refund, unit: 5, home: 05a, match: [alarm sounds if the door, refund if the flight] }
+  - { id: car-gas-lease,   unit: 5, home: 05a, match: [gas in the tank, credit check] }
+  - { id: pizza-wings,     unit: 5, home: 05a, match: [the wings] }
+  - { id: gym-pool-neither, unit: 5, home: 05a, match: [nor the pool] }
+  - { id: soup-or-salad,   unit: 5, home: 05a, match: [soup or salad] }
+  - { id: pizza-noodles-coupon, unit: 5, home: 05a, match: [coupon, noodles] }
+  - { id: cold-windy,      unit: 5, home: 05a, match: ["it's windy"] }
+  - { id: dog-trash,       unit: 5, home: 05a, match: [got into the trash] }
+  - { id: fridge-power,    unit: 5, home: 05a, match: [fridge is quiet] }
+  - { id: express-bus,     unit: 5, home: 05a, match: [express bus] }
   - { id: lost-luggage-scan, unit: 5, home: 05a, match: [gate scan, suitcase] }
   - { id: water-bills-leak, unit: 5, home: 05a, match: [water bills?, leak under] }
   - { id: law-degree,      unit: 5, home: 05a, match: [study law, law degree] }
-  - { id: lamp-dark-ferry-calm, unit: 5, home: 05a, match: [lamp goes on, sea is calm, market is shut] }
   # practice items in 5A (Try-its and Check yourself; island items are set on Candor Island)
-  - { id: soup-onions,     unit: 5, home: 05a, match: [onions are soft] }
-  - { id: bakery-cafe-open, unit: 5, home: 05a, match: [nor the café] }
-  - { id: bus-bell,        unit: 5, home: 05a, match: [rings the bell] }
-  - { id: bo-amara-chidi-but, unit: 5, home: 05a, match: [but Chidi is a Candid] }
+  - { id: library-closed,  unit: 5, home: 05a, match: ["library isn't open"] }
+  - { id: dog-cat-fed,     unit: 5, home: 05a, match: ["the cat hasn't"] }
+  - { id: oven-light,      unit: 5, home: 05a, match: [oven is hot if] }
+  - { id: board-ticket,    unit: 5, home: 05a, match: [board only if] }
+  - { id: neither-hana-amara, unit: 5, home: 05a, match: [Neither Hana nor Amara] }
+  - { id: meeting-monday-tuesday, unit: 5, home: 05a, match: [Monday or on Tuesday] }
   - { id: ferry-horn,      unit: 5, home: 05a, match: [horn sounds twice, horn didn't sound] }
   - { id: goats-cabbages,  unit: 5, home: 05a, match: [cabbages] }
   - { id: bakery-oven-bun, unit: 5, home: 05a, match: [oven isn't broken] }
@@ -306,12 +336,34 @@ topics:
   - { id: kites-wind-ferry, unit: 5, home: 05b, match: [kites are flying] }
   - { id: gym-get-fit,     unit: 5, home: 05b, match: [join a gym, get fit] }
   - { id: pie-judges,      unit: 5, home: 05b, match: [best pie, pie contest] }
+  - { id: airport-terminal-ab, unit: 5, home: 05b, match: [Terminal A, Terminal B] }
+  - { id: final-saturday-sunday, unit: 5, home: 05b, match: [final is on Saturday] }
+  - { id: job-degree-experience, unit: 5, home: 05b, match: ["two years' experience"] }
+  - { id: soup-salt-pepper, unit: 5, home: 05b, match: [more salt or more pepper] }
+  - { id: bus-shift-bonus, unit: 5, home: 05b, match: [7:40 bus, lose my bonus] }
+  - { id: cactus-watering, unit: 5, home: 05b, match: [cactus] }
+  - { id: oil-change-chain, unit: 5, home: 05b, match: [oil changes?] }
+  - { id: summer-job-camp-cafe, unit: 5, home: 05b, match: [camp job, learn to sail] }
+  - { id: highway-back-road, unit: 5, home: 05b, match: [back road, roadwork] }
+  - { id: car-seat-false-dilemma, unit: 5, home: 05b, match: [car seat] }
+  - { id: package-mailroom, unit: 5, home: 05b, match: [mailroom] }
+  - { id: largest-ocean, unit: 5, home: 05b, match: [largest ocean] }
+  - { id: australia-capital, unit: 5, home: 05b, match: [Canberra, Sydney or Melbourne] }
+  - { id: square-rectangle, unit: 5, home: 05b, match: [long rectangle] }
+  - { id: definition-triangle-grandmother, unit: 5, home: 05b, match: [road signs, mother of one of your parents] }
+  - { id: bank-library-not-both, unit: 5, home: 05b, match: [bank and the library] }
+  - { id: student-senior-discount, unit: 5, home: 05b, match: [senior discount] }
+  - { id: bus-train-neither, unit: 5, home: 05b, match: [bus nor the train] }
+  - { id: cash-card-neither, unit: 5, home: 05b, match: [neither cash nor a card] }
+  - { id: neither-goro-hana, unit: 5, home: 05b, match: [Neither Goro nor Hana] }
+  - { id: gate-pay-get-in, unit: 5, home: 05b, match: ['If you pay, you get in'] }
+  - { id: order-by-noon-ships, unit: 5, home: 05b, match: [order by noon] }
   # activity 5 (u05): kept from the first activity for reuse
   - { id: obama-iran-deal,    unit: 5, home: u05, match: [American University, Iran deal, vestiges, nuclear infrastructure, diplomacy or] }
   # --- fictional worlds for practice sets (see course/worlds.yaml); each is a family of works
   - { id: world-space-crews, unit: 3,  match: [Star Trek, Starfleet, Spock, Star Wars, Jedi, The Martian, Arrakis] }
   - { id: world-classic-fantasy, unit: 4, also: ['05a'], match: [Wonderland, Mad Hatter, Cheshire, Looking-Glass, Land of Oz, Emerald City, Neverland] }
-  - { id: world-candor-island, unit: 5, match: [Candor Island, '\bFibbers?\b'] }
+  - { id: world-candor-island, unit: 5, match: [Candor Island] }
   - { id: world-games,       unit: 6,  match: ['Pok[eé]mon', Minecraft, Animal Crossing, Mario Kart] }
   - { id: world-marvel,      unit: 7,  match: [Spider-Man, Spider-Verse, Daily Bugle, Avengers, Ms\. Marvel, X-Men] }
   - { id: world-animal-fables, unit: 8, match: [Zootopia, Animal Farm, Aesop, Lion King] }
