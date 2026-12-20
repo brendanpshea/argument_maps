@@ -827,6 +827,163 @@ entries:
     why: "A good argument: a closed puzzle in which the list of options really is complete, so ruling out rivals proves the answer. It contrasts with Holmes' 'when you have eliminated the impossible' in the same file, where nobody can check that the list is complete. Hermione's comment that most wizards would be stuck shows reasoning as a different skill from magic."
     use: exercise
     difficulty: 2
+  # ---------------- SOURCES OF FUN FOR THE REWRITTEN UNIT (see outlines/u05.md) ----------------
+  - id: "u05-carroll-tortoise"
+    pattern: modus ponens as a rule, not a premise (regress)
+    field: philosophy
+    domain: logic (dialogue)
+    era: past
+    author: "Lewis Carroll"
+    work: "What the Tortoise Said to Achilles, Mind 4 (14), 1895, pp. 278-280"
+    year: 1895
+    where: "https://en.wikisource.org/wiki/What_the_Tortoise_Said_to_Achilles (text on the page scans 'Carroll (Mind, 1895).djvu', pages 1-3)"
+    quote: "Well, now, I want you to consider me as a reader of the second kind, and to force me, logically, to accept Z as true. … [Achilles] must ask you to accept C. … I'll do so, as soon as you've entered it in that note-book of yours. … [If A and B and C are true, Z must be true.] That's another Hypothetical, isn't it? And, if I failed to see its truth, I might accept A and B and C, and still not accept Z, mightn't I?"
+    paraphrase: false
+    checked: page
+    checked_against: "https://en.wikisource.org/w/index.php?title=Page:Carroll_(Mind,_1895).djvu/1 and /2 and /3 (action=raw), downloaded 2026-12-20; the proofread page scans (quality level 4). Italics dropped; the Tortoise's speech is rejoined across Achilles' interruptions with ellipses, and the bracketed words are the Tortoise's repetition of Achilles' line, supplied for the reader. Letters A, B, C, Z as in the original: (A) Things that are equal to the same are equal to each other. (B) The two sides of this Triangle are things that are equal to the same. (Z) The two sides of this Triangle are equal to each other. (C) If A and B are true, Z must be true."
+    context: >
+      The Tortoise and Achilles are discussing a step from Euclid. Achilles says that anyone who accepts A and B must accept Z. The Tortoise says he accepts A and B but not the 'if A and B, then Z' principle that links them, and asks Achilles to write that down as a further premise C. Then he asks the same about the new argument, and so on.
+    standard_form:
+      - "P1 (A): Things that are equal to the same are equal to each other."
+      - "P2 (B): The two sides of this Triangle are things that are equal to the same."
+      - "P3 (C, the Tortoise's demand): If A and B are true, then Z must be true."
+      - "P4 (D, the next demand): If A and B and C are true, then Z must be true. (And then E, and so on without end.)"
+      - "C (Z): The two sides of this Triangle are equal to each other."
+    reconstructed: true
+    map: "P1 + P2 -> C (and each added 'if...then' premise needs another to link it, forever)"
+    why: "Plain-words lesson: modus ponens is a rule you follow, not one more premise. Writing 'IF the premises are true THEN the conclusion is true' down as a further premise does not help, because you would then need a rule to get from that premise to the conclusion, and so on without end. The reasoner has to simply follow the rule. Use as a reference slide with one short quotation, not as a full argument to map."
+    use: story
+    difficulty: 3
+
+  - id: "u05-wason-four-cards"
+    pattern: testing an if-then (modus ponens and modus tollens, not the converse)
+    field: psychology
+    domain: psychology of reasoning
+    era: past
+    author: "Peter C. Wason"
+    work: "'Reasoning', in B. M. Foss (ed.), New Horizons in Psychology (Penguin, 1966); 'Reasoning about a rule', Quarterly Journal of Experimental Psychology 20 (3), 1968, pp. 273-281"
+    year: 1966
+    where: "https://en.wikipedia.org/wiki/Wason_selection_task, which cites both papers and Wason 1977, 'Self-contradictions'"
+    quote: null
+    paraphrase: true
+    checked: summary
+    checked_against: "Wikipedia 'Wason selection task' (https://en.wikipedia.org/w/index.php?title=Wason_selection_task&action=raw, downloaded 2026-12-20), which gives the 1966 date and cites the 1966 and 1968 papers; I did not see either paper. The article's own example uses numbers and colours: cards showing 3, 8, blue, red; rule 'if a card shows an even number on one face, then its opposite face is blue'; correct choice the 8 and the red card. It says the original task 'dealt with numbers (even, odd) and letters (vowels, consonants)'. The vowel/even-number wording (cards A, K, 4, 7; correct choice A and 7) is the usual textbook form and is from memory, not seen on a page. Figure: the article says 'In Wason's study, not even 10% of subjects found the correct solution' (citing Wason 1977, which I did not see) and that this was replicated in 1993 (citing Evans, Newstead and Byrne). Use 'fewer than 10% in Wason's study, according to Wikipedia' and check the primary source before putting a precise figure on a slide."
+    context: >
+      Subjects see four cards, each with a letter on one side and a number on the other, and a rule: 'If a card has a vowel on one side, then it has an even number on the other.' The visible faces are A, K, 4 and 7. Which cards must be turned over to find out whether the rule is broken?
+    standard_form:
+      - "P1: If a card has a vowel on one side, then it has an even number on the other."
+      - "P2: A card that is a vowel could break the rule (if its other side is odd), so turn A (modus ponens: check the cases where IF is met)."
+      - "P3: A card with an odd number could break the rule (if its other side is a vowel), so turn 7 (modus tollens: check the cases where THEN fails)."
+      - "P4 (unstated): K and 4 cannot break the rule, whatever is on their other sides (the rule says nothing about consonants, and says only that a vowel needs an even number, not that an even number needs a vowel)."
+      - "C: Turn the A and the 7 only."
+    reconstructed: true
+    map: "P1 + P2 + P3 + P4 -> C"
+    why: "A one-minute test of the IF table. Most people turn A and 4, which confirms the rule instead of trying to break it, and the 4 is exactly the converse mistake. Turning the 7 is modus tollens. Pair with the drinking-age version (u05-griggs-cox-drinking-age) in which the same logic feels easy."
+    use: activity
+    difficulty: 2
+
+  - id: "u05-griggs-cox-drinking-age"
+    pattern: testing an if-then in a familiar social setting
+    field: psychology
+    domain: psychology of reasoning
+    era: past
+    author: "Richard A. Griggs and James R. Cox"
+    work: "'The elusive thematic-materials effect in Wason's selection task', British Journal of Psychology 73 (3), 1982, pp. 407-420"
+    year: 1982
+    where: "Cited by Wikipedia's article 'Wason selection task' only indirectly (the drinking-age example there is attributed to Cosmides and Tooby 1992); the Griggs and Cox paper itself was not seen"
+    quote: null
+    paraphrase: true
+    checked: memory
+    checked_against: "Not verified. Wikipedia 'Wason selection task' (downloaded 2026-12-20) gives the drinking-age rule ('If you are drinking alcohol, then you must be over 18'), cards such as '16', 'drinking beer', '25', 'drinking soda', correct choice '16' and 'drinking beer', and says that most people have no difficulty with it, but attributes this to Cosmides and Tooby (1992), and does not mention Griggs and Cox. That the drinking-age (beer / coke / age) version comes from Griggs and Cox 1982, and the proportion who solved it, are from memory (my recollection is that about three-quarters of subjects were correct, but this figure is not confirmed and should not go on a slide). A search of the paper's abstract (e.g. via archive.org or the publisher) is still needed."
+    context: >
+      Subjects imagine they are police officers checking a rule in a bar: 'If a person is drinking beer, then the person must be over 19 years of age.' Four cards show 'drinking a beer', 'drinking a coke', '22 years of age' and '16 years of age'. Which cards must you turn over to check whether anyone is breaking the rule?
+    standard_form:
+      - "P1: If a person is drinking beer, then the person must be over the age limit."
+      - "P2: Someone drinking beer could break the rule (if too young), so check the beer-drinker's age."
+      - "P3: Someone under the age limit could break the rule (if drinking beer), so check what the under-age person is drinking."
+      - "P4 (unstated): A coke drinker or an older person cannot break the rule."
+      - "C: Turn over the beer card and the under-age card only."
+    reconstructed: true
+    map: "P1 + P2 + P3 + P4 -> C"
+    why: "The same logical form as the vowel-and-even-number cards, in a setting where almost everyone sees at once which cases can break the rule. It shows that IF is something we already use well in familiar situations, and the lecture's point is to bring the same care to unfamiliar ones. Say 'the original paper's wording and figures are not yet checked' on the instructor's sheet; the course's own drinking-age cards are written fresh."
+    use: activity
+    difficulty: 1
+
+  - id: "u05-ladd-franklin"
+    pattern: testing an argument by looking for an inconsistency
+    field: philosophy
+    domain: history of logic
+    era: past
+    author: "Christine Ladd-Franklin (1847-1930)"
+    work: "'On the Algebra of Logic', in C. S. Peirce (ed.), Studies in Logic by Members of the Johns Hopkins University (Boston: Little, Brown, 1883), pp. 17-71"
+    year: 1883
+    where: "https://en.wikipedia.org/wiki/Christine_Ladd-Franklin; https://en.wikiquote.org/wiki/Christine_Ladd-Franklin; Studies in Logic is on archive.org (https://archive.org/details/studiesinlogic00peiruoft) but the full text could not be fetched here"
+    quote: "What gives significance and value to truths is that they permit of interesting predictions."
+    paraphrase: false
+    checked: page
+    checked_against: "Wikiquote (https://en.wikiquote.org/w/index.php?title=Christine_Ladd-Franklin&action=raw, downloaded 2026-12-20): the quotation is listed there, attributed to her paper 'Epistemology for the Logician', Bericht über den III. Internationalen Kongress für Philosophie zu Heidelberg (1909), p. 669. Wikiquote's attribution was not checked against the 1909 volume. Biographical facts below are from Wikipedia 'Christine Ladd-Franklin' (https://en.wikipedia.org/w/index.php?title=Christine_Ladd-Franklin&action=raw, downloaded 2026-12-20, summary level): born 1 December 1847, Windsor, Connecticut; died 5 March 1930, New York; A.B., Vassar 1869; admitted to Johns Hopkins in 1878; took classes with C. S. Peirce in 1879-1880; completed the requirements for a PhD in mathematics and logic but was refused the degree because she was a woman, and was officially awarded it in 1926, at age 78 (the article cites Scientific American, 2020); married Fabian Franklin in 1882. The article lists 'On the Algebra of Logic' as pp. 17-71 of Peirce's Studies in Logic (1883). NOT VERIFIED: the 'antilogism' (inconsistent triad) claim. The Wikipedia article, the Wikipedia 'Syllogism' article and the Wikiquote page do not mention it, and the archive.org full-text download was blocked here, so this rests on memory. Check a source (e.g. the Stanford Encyclopedia of Philosophy or the 1883 text) before the slide says it."
+    context: >
+      Ladd (later Ladd-Franklin) studied mathematics at Johns Hopkins under Sylvester and logic under Charles Sanders Peirce. The Johns Hopkins degree she earned was withheld until 1926. In 1883 she published 'On the Algebra of Logic' in Peirce's Studies in Logic.
+    standard_form:
+      - "P1 (from memory, unverified): In a valid syllogism, the two premises together with the denial of the conclusion cannot all be true (they form an inconsistent triad, which Ladd-Franklin called an 'antilogism')."
+      - "P2: To test an argument, assume the premises and deny the conclusion, and look for a contradiction."
+      - "C: If a contradiction is found, the argument is valid."
+    reconstructed: true
+    map: "P1 + P2 -> C"
+    why: "A portrait slide for the unit's trees: testing an argument by assuming the premises and the denial of the conclusion, then looking for an inconsistency, is the same idea as her antilogism. A woman logician from the same century as Carroll, whose degree was withheld for forty-four years. The single short quotation is on logic, not an argument, and is listed on Wikiquote with a 1909 source; if the antilogism claim cannot be confirmed, keep to the dated facts."
+    use: story
+    difficulty: 1
+
+  - id: "u05-shakespeare-caskets"
+    pattern: puzzle of three claims, only one right (solved by a tree)
+    field: fiction
+    domain: drama
+    era: past
+    author: "William Shakespeare"
+    work: "The Merchant of Venice, Act 2, scene 7 (the inscriptions as Morocco reads them)"
+    year: 1598
+    where: "Project Gutenberg ebook 2243 (the First Folio text, original spelling, Act 2 ('Actus Secundus'; scene numbers are not marked in that edition); scene 2.7 per Wikipedia's article, which cites Act 2, scene 7 for the silver inscription)"
+    quote: "The first of gold, who this inscription beares, / Who chooseth me, shall gaine what men desire. / The second siluer, which this promise carries, / Who chooseth me, shall get as much as he deserues. / This third, dull lead, with warning all as blunt, / Who chooseth me, must giue and hazard all he hath."
+    paraphrase: false
+    checked: page
+    checked_against: "https://www.gutenberg.org/cache/epub/2243/pg2243.txt, downloaded 2026-12-20; the three inscriptions read out by the Prince of Morocco, c. lines 1346-1351, in the First Folio spelling (the same three lines are repeated in Morocco's and Aragon's later speeches, with 'many men' in the gold line). Modern spelling: 'Who chooseth me shall gain what many men desire' (gold), 'Who chooseth me shall get as much as he deserves' (silver), 'Who chooseth me must give and hazard all he hath' (lead). The scene number 2.7 comes from Wikipedia (https://en.wikipedia.org/w/index.php?title=The_Merchant_of_Venice&action=raw, downloaded 2026-12-20), which cites 2.7.8 for the silver inscription; the Gutenberg text itself marks acts but not scenes. Portia's picture is in the lead casket (Act 3, scene 2): from memory, not checked here, and not needed for this entry."
+    context: >
+      Portia's dead father has set a test for her suitors. There are three caskets, gold, silver and lead, each with an inscription, and only one holds her portrait. A suitor who chooses it wins her; the Prince of Morocco reads the inscriptions aloud before he chooses.
+    standard_form:
+      - "P1: The gold casket says 'Who chooseth me shall gain what many men desire.'"
+      - "P2: The silver casket says 'Who chooseth me shall get as much as he deserves.'"
+      - "P3: The lead casket says 'Who chooseth me must give and hazard all he hath.'"
+      - "P4 (unstated): Exactly one casket holds Portia's portrait."
+      - "C: (a puzzle for the class) Which casket is it, and what in the inscriptions lets the suitor tell?"
+    reconstructed: true
+    map: "P1 + P2 + P3 + P4 -> C"
+    why: "Source of the 'Portia's chests' puzzles: the course's own island versions (with true and false inscriptions) are solved with a tree by supposing each casket holds the portrait. Quote only the inscriptions on a slide, with act and scene, and say the course's puzzles are in the same spirit and not Shakespeare's."
+    use: story
+    difficulty: 1
+
+  - id: "u05-smullyan-name-of-book"
+    pattern: truth-teller / liar puzzles (inspiration only)
+    field: fiction
+    domain: logic puzzle
+    era: recent
+    author: "Raymond M. Smullyan (1919-2017)"
+    work: "What Is the Name of This Book? The Riddle of Dracula and Other Logical Puzzles (Englewood Cliffs, NJ: Prentice-Hall, 1978)"
+    year: 1978
+    where: "https://en.wikipedia.org/wiki/Raymond_Smullyan (bibliography); not seen"
+    quote: null
+    paraphrase: true
+    checked: memory
+    checked_against: "Wikipedia 'Raymond Smullyan' (https://en.wikipedia.org/w/index.php?title=Raymond_Smullyan&action=raw, downloaded 2026-12-20): dates and Smullyan as a logician and puzzle writer (born 25 May 1919, died 6 February 2017). The publication details of the 1978 book are from memory; the book itself was not seen. Inspiration only: none of his puzzles or wording is used."
+    context: >
+      The course's island puzzles, in which every islander is either a Candid (always tells the truth) or a Fibber (always lies), are in the tradition of Smullyan's knights-and-knaves puzzles, but every puzzle and sentence on the island is the course's own.
+    standard_form:
+      - "P1: Inspiration only. No argument from the book is used."
+    reconstructed: false
+    map: "none"
+    why: "Acknowledgement entry only, so that the course credits the tradition of the island puzzles. Not for quotation."
+    use: story
+    difficulty: 1
+
   # ---------------- COURSE-WRITTEN (current issues) ----------------
   # Written for the course, not quotations: never put in quotation marks or attribute to anyone.
   # See "Course-written entries" in README.md. checked: written, author: course.
