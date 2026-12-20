@@ -9,9 +9,11 @@ import type { TreeState, TreeStepData } from '../model/types';
  *
  * The cycle, for each rule application: (1) choose the line to break down (`guided`: the app chooses, stack before branch, and says
  * why; `own`: the student taps any line that can be broken down); (2) choose what it becomes from options drawn as tiny trees; the app
- * writes the result on every open path; (3) close the paths that now hold a statement and its NOT (tap CLOSED on the path, then the
- * two lines that clash), or press "Nothing closes yet". When nothing is left to break down: (4) the verdict, and (5) for an invalid
- * argument the counterexample: T or F for each letter.
+ * writes the result on every open path. Rules follow one another with no question between them. At any time the student may mark a
+ * path CLOSED (tap CLOSED on the path, then the two lines that clash); while a path holds an unmarked clash, a rule is not applied
+ * (the student is nudged to close it first, and this is not a wrong answer). When nothing is left to break down on any unclosed path
+ * (the tree is fully grown): (3) the student marks any paths still closable and, if a path stays open, says "Nothing else closes";
+ * (4) the verdict, and (5) for an invalid argument the counterexample: T or F for each letter.
  *
  * A step's state is its history (`TreeState.moves`); `viewTree` replays it on the engine in `./tree` and says what the screen shows and
  * what is asked next, so saving, restoring, the play-test script and the screen all agree. `actTree` is the one place an action is
@@ -164,14 +166,14 @@ export interface TreeView {
   moves: number[];
   /** Paths (leaves) that hold a statement and its NOT but are not yet marked CLOSED. */
   closable: number[];
-  /** A rule application was just made and the student has still to say "nothing closes" or close something. */
-  awaiting: boolean;
+  /** Nothing is left to break down on any unclosed path: the tree is fully grown. */
+  grown: boolean;
   phase: TreePhase;
   /** The line being broken down: the app's choice (guided) or the student's (own); null while the student has not chosen. */
   target: number | null;
   /** The lines written by the last rule application. */
   added: number[];
-  /** The tree has nothing left to break down and no unmarked closed path. */
+  /** The tree is fully grown, no path is left to mark, and (if a path is open) the student has said "Nothing else closes". */
   finished: boolean;
 }
 
@@ -192,45 +194,44 @@ export function viewTree(d: TreeStepData, state: Pick<TreeState, 'moves' | 'pick
   const marks = new Set<number>(d.done > 0 ? closedLeaves(tree) : []);
   const moves: number[] = [];
   let added: number[] = [];
-  let awaiting = false;
+  const unmarked = () => closedLeaves(tree).filter((l) => !marks.has(l));
+  const hasOpen = () => paths(tree).some((p) => p.status === 'open');
+  // A tree that opens already grown (`done`) has had its closing done for the student: nothing is asked about it.
+  let said = d.done > 0 && applicable(tree).length === 0;
   for (const m of state.moves) {
     if (!Number.isInteger(m)) continue;
     if (m > 0) {
-      if (awaiting || closedLeaves(tree).some((l) => !marks.has(l))) continue;
+      if (unmarked().length) continue;
       const r = apply(tree, m);
       if ('error' in r) continue;
       tree = r.tree;
       added = r.step.added;
-      awaiting = true;
       moves.push(m);
     } else if (m < 0) {
       const leaf = -m;
       if (!closedLeaves(tree).includes(leaf) || marks.has(leaf)) continue;
       marks.add(leaf);
       moves.push(m);
-      if (!closedLeaves(tree).some((l) => !marks.has(l))) awaiting = false;
     } else {
-      if (!awaiting || closedLeaves(tree).some((l) => !marks.has(l))) continue;
-      awaiting = false;
+      // "Nothing else closes": only when the tree is fully grown, no path is left to mark and a path stays open.
+      if (applicable(tree).length || unmarked().length || !hasOpen() || said) continue;
+      said = true;
       moves.push(0);
     }
   }
-  const closable = closedLeaves(tree).filter((l) => !marks.has(l));
-  // A rule application is followed by closing (or "nothing closes yet") unless the tree is finished and nothing closes.
-  const done = verdict(tree) !== null;
-  if (awaiting && !closable.length && done) awaiting = false;
-  const finished = done && !closable.length && !awaiting;
+  const closable = unmarked();
+  const grown = applicable(tree).length === 0;
+  const finished = grown && !closable.length && (!hasOpen() || said);
   const guided = d.mode === 'guided';
-  const target = finished ? null : guided ? nextLine(tree) : state.pick > 0 && applicable(tree).includes(state.pick) ? state.pick : null;
+  const target = grown ? null : guided ? nextLine(tree) : state.pick > 0 && applicable(tree).includes(state.pick) ? state.pick : null;
   const P = treeParts(d);
   let phase: TreePhase;
-  if (closable.length || awaiting) phase = 'close';
-  else if (!finished) phase = target ? 'result' : 'line';
+  if (!finished) phase = grown ? 'close' : target ? 'result' : 'line';
   else if (P.verdict < 0) phase = 'done';
   else if (!state.verdict) phase = 'verdict';
   else if (P.cx >= 0 && !state.right[P.cx]) phase = 'cx';
   else phase = 'done';
-  return { tree, marks, moves, closable, awaiting, phase, target: phase === 'result' ? target : null, added, finished };
+  return { tree, marks, moves, closable, grown, phase, target: phase === 'result' ? target : null, added, finished };
 }
 
 /** "x" ends a path: its status for the screen: closed and marked, closed but not yet marked, open, or still being worked on. */
@@ -514,6 +515,11 @@ function tapLine(tree: Tree, n: number): string | null {
   return `Line ${n}: ${reason}.`;
 }
 
+/** Said when a line is to be broken down while a path holds an unmarked clash (not a wrong answer: nothing is counted). */
+export const CLOSE_FIRST = 'A path can be closed already. Find the statement and its NOT, and mark that path CLOSED first.';
+/** Said when "Nothing else closes" is pressed while a line can still be broken down (not a wrong answer). */
+export const NOT_YET = 'Not needed yet. A line can still be broken down.';
+
 const pathLeafText = (n: number) => `the path ending at line ${n}`;
 
 /** Judges one action. */
@@ -528,8 +534,9 @@ export function actTree(d: TreeStepData, saved: TreeState, action: TreeAction): 
   switch (action.t) {
     case 'break': {
       if (d.mode === 'guided') return keep(info('In this step the app chooses the line to break down; you choose what it becomes.'));
-      if (view.phase === 'close') return keep(info('First deal with the paths: tap CLOSED on a path that holds a statement and its NOT, or press "Nothing closes yet".'));
+      if (view.phase === 'close') return keep(info('Nothing is left to break down. Mark the paths that close, then answer the question below the tree.'));
       if (view.phase !== 'line' && view.phase !== 'result') return keep(info(view.phase === 'done' ? 'The tree is finished.' : 'The tree is finished: answer the question below it.'));
+      if (view.closable.length) return keep(info(CLOSE_FIRST));
       const problem = tapLine(view.tree, action.n);
       if (problem) return keep(info(problem));
       next.pick = action.n;
@@ -540,6 +547,7 @@ export function actTree(d: TreeStepData, saved: TreeState, action: TreeAction): 
       return done(info('Choose a line to break down.'));
     case 'result': {
       if (view.phase !== 'result' || !view.target) return keep(info(view.phase === 'line' ? 'Choose the line to break down first.' : 'There is no line to break down right now.'));
+      if (view.closable.length) return keep(info(CLOSE_FIRST));
       const { options, correct } = resultOptions(view.tree, view.target);
       const opt = options[action.option];
       if (!opt) return keep(info(`There are ${options.length} options: choose one of them.`));
@@ -558,7 +566,7 @@ export function actTree(d: TreeStepData, saved: TreeState, action: TreeAction): 
       return done({ kind: 'wrong', message: `${base}${extra}`, focus: hinted(P.rules) ? view.target : undefined });
     }
     case 'close': {
-      if (view.phase !== 'close') return keep(info('Close a path only after you have written something new on it.'));
+      if (view.phase !== 'line' && view.phase !== 'result' && view.phase !== 'close') return keep(info('The tree is finished: answer the question below it.'));
       const p = paths(view.tree).find((x) => x.leaf === action.leaf);
       if (!p) return keep(info('Choose a path to close.'));
       if (view.marks.has(p.leaf)) return keep(info(`The path ending at line ${p.leaf} is closed already.`));
@@ -583,7 +591,8 @@ export function actTree(d: TreeStepData, saved: TreeState, action: TreeAction): 
       return done({ kind: 'right', message: `Right: lines ${clash[0]} (${fmt(lineOf(view.tree, clash[0]).formula)}) and ${clash[1]} (${fmt(lineOf(view.tree, clash[1]).formula)}) contradict each other, so this path is CLOSED: it cannot be the way things are.` });
     }
     case 'nothing': {
-      if (view.phase !== 'close') return keep(info('There is nothing to close yet: break a line down first.'));
+      if (view.phase === 'line' || view.phase === 'result') return keep(info(NOT_YET));
+      if (view.phase !== 'close') return keep(info('Nothing else needs closing.'));
       if (view.closable.length) {
         next.misses[P.closing] += 1;
         const leaf = view.closable[0];
@@ -591,7 +600,7 @@ export function actTree(d: TreeStepData, saved: TreeState, action: TreeAction): 
         return done({ kind: 'wrong', message: `${d.hints.close ?? `Something does close. A path closes when it holds a statement and the same statement with NOT in front. Look along each path for a pair like that.`}${direct}` });
       }
       next.moves.push(0);
-      return done({ kind: 'right', message: 'Right: no path holds a statement and its NOT yet, so every path stays open for now.' });
+      return done({ kind: 'right', message: 'Right: no other path holds a statement and its NOT, and nothing is left to break down.' });
     }
     case 'verdict': {
       if (view.phase !== 'verdict') return keep(info(view.finished ? 'The verdict is answered.' : 'Finish the tree first: there is still something to break down or to close.'));
@@ -702,16 +711,14 @@ export function modelActions(d: TreeStepData): TreeAction[] {
   for (let guard = 0; guard < 400; guard++) {
     const view = viewTree(d, state);
     if (view.phase === 'done') break;
-    if (view.phase === 'line') push({ t: 'break', n: nextLine(view.tree)! });
+    if (view.closable.length && view.phase !== 'verdict' && view.phase !== 'cx') {
+      // Close a path as soon as it can be closed, so that no tree grows under it.
+      const p = paths(view.tree).find((x) => x.leaf === view.closable[0])!;
+      push({ t: 'close', leaf: p.leaf, a: p.clash![0], b: p.clash![1] });
+    } else if (view.phase === 'line') push({ t: 'break', n: nextLine(view.tree)! });
     else if (view.phase === 'result') push({ t: 'result', option: resultOptions(view.tree, view.target!).correct });
-    else if (view.phase === 'close') {
-      const leaf = view.closable[0];
-      if (leaf === undefined) push({ t: 'nothing' });
-      else {
-        const p = paths(view.tree).find((x) => x.leaf === leaf)!;
-        push({ t: 'close', leaf, a: p.clash![0], b: p.clash![1] });
-      }
-    } else if (view.phase === 'verdict') push({ t: 'verdict', valid: d.valid });
+    else if (view.phase === 'close') push({ t: 'nothing' });
+    else if (view.phase === 'verdict') push({ t: 'verdict', valid: d.valid });
     else if (view.phase === 'cx') {
       const p = open0(view.tree)!;
       const c = counterexample(view.tree, p);

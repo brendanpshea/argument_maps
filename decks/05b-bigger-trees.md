@@ -4,7 +4,7 @@
 
 Unit 5: NOT, AND, OR, IF
 
-Note: 75 minutes. Holmes, the outcomes, the review slide 5 · disjunctive syllogism and its look-alike 6 · the three NOT rules, the card of seven, Try-it 12 · hypothetical syllogism, stack before you branch, the chain and the slippery slope, Try-it 11 · the two doors (the breather) 4 · the dilemma and its tree, valid is not sound, the two ways to answer, false dilemmas, "nothing to hide", Try-it 15 · the Euthyphro: setting, question, letters, two steps, the tree, what it shows, the replies 15 · Lisbon, what trees cannot do, the chart, mixed practice, close 7. The deck doubles as the textbook chapter, so it is longer than you will show: slides marked "Reference" in their notes can be left for the reading. Students arrive from 5A with: the four operators (NOT, AND, OR, IF…THEN) in capitals, each defined by its truth table (AND true in one row; OR false in one row; IF…THEN false in one row); letters for whole statements with a key every time; parentheses; antecedent and consequent; the four tree rules (AND stacks; OR branches; IF…THEN branches NOT P · Q; NOT NOT P gives P); a path that holds a statement and its NOT is CLOSED, a finished path with no contradiction is OPEN; the three-step test (premises; NOT the conclusion; break down) and the habit "stack before you branch"; "suppose, follow, look for a contradiction"; modus ponens, modus tollens, affirming the consequent, denying the antecedent; Candor Island, where Candids say only true things and Fibbers only false ones. 5B uses all of this and re-teaches it only on "Where we are". New in 5B: the three NOT rules (each read off its table, as in 5A), disjunctive syllogism, hypothetical syllogism and the dilemma (each named after its tree), and the hinge of the lecture: **a closed tree shows the form is valid; whether the premises are true is a separate question that no tree can answer.** False dilemmas (an OR premise that is false) and slippery slopes (a chain of IF premises nobody argued for) are the two ways it goes wrong in real arguments. The Euthyphro is the lecture's big example, taught as an argument: its steps listed, one slide a step, then the whole as one tree, then what it shows and what it does not, then the replies matched to the line each one denies. Everyday arguments have no speaker and are referred to by subject (the keys argument, the printer argument, the rent argument, the suitors argument); island puzzles keep their names, and the island's facts stay as 5A fixed them (`course/worlds.yaml`): Amara, Goro and Hana are Fibbers; Bo, Chidi, Dalia, Emeka and Farah are Candids. Voices: Arthur Conan Doyle (Holmes, callback from 2A), Merrilee Salmon, George W. Bush, Eric Schmidt, Edward Snowden, Dwight Eisenhower, Plato's Socrates and Euthyphro, Steven Cahn, al-Ash'ari and William of Ockham (Reading), David Hume (callback), Julian of Norwich and Rabbi Harold Kushner (callbacks), the island cast. Living people are quoted, never drawn. The deck takes no side on any policy or on whether God exists.
+Note: 75 minutes. Holmes, the outcomes, the review slide 5 · disjunctive syllogism and its look-alike 6 · the three NOT rules, the card of seven, Try-it 12 · hypothetical syllogism, stack before you branch, the chain and the slippery slope, Try-it 11 · the two doors (the breather) 4 · the dilemma and its tree, valid is not sound, the two ways to answer, false dilemmas, "nothing to hide", Try-it 15 · the Euthyphro: setting, question, letters, two steps, the tree, what it shows, the replies 15 · Lisbon, what trees cannot do, the chart, mixed practice, close 7. The deck doubles as the textbook chapter, so it is longer than you will show: slides marked "Reference" in their notes can be left for the reading. Students arrive from 5A with: the four operators (NOT, AND, OR, IF…THEN) in capitals, each defined by its truth table (AND true in one row; OR false in one row; IF…THEN false in one row); letters for whole statements with a key every time; parentheses; antecedent and consequent; the four tree rules (AND stacks; OR branches; IF…THEN branches NOT P · Q; NOT NOT P gives P); a path that holds a statement and its NOT is CLOSED, a finished path with no contradiction is OPEN; the three-step test (premises; NOT the conclusion; break down) and the habit "stack before you branch"; "suppose, follow, look for a contradiction"; modus ponens, modus tollens, affirming the consequent, denying the antecedent; Candor Island, where knights say only true things and knaves only false ones. 5B uses all of this and re-teaches it only on "Where we are". New in 5B: the three NOT rules (each read off its table, as in 5A), disjunctive syllogism, hypothetical syllogism and the dilemma (each named after its tree), and the hinge of the lecture: **a closed tree shows the form is valid; whether the premises are true is a separate question that no tree can answer.** False dilemmas (an OR premise that is false) and slippery slopes (a chain of IF premises nobody argued for) are the two ways it goes wrong in real arguments. The Euthyphro is the lecture's big example, taught as an argument: its steps listed, one slide a step, then the whole as one tree, then what it shows and what it does not, then the replies matched to the line each one denies. Everyday arguments have no speaker and are referred to by subject (the keys argument, the printer argument, the rent argument, the suitors argument); island puzzles keep their names, and the island's facts stay as 5A fixed them (`course/worlds.yaml`): Amara, Goro and Hana are knaves; Bo, Chidi, Dalia, Emeka and Farah are knights. Voices: Arthur Conan Doyle (Holmes, callback from 2A), Merrilee Salmon, George W. Bush, Eric Schmidt, Edward Snowden, Dwight Eisenhower, Plato's Socrates and Euthyphro, Steven Cahn, al-Ash'ari and William of Ockham (Reading), David Hume (callback), Julian of Norwich and Rabbi Harold Kushner (callbacks), the island cast. Living people are quoted, never drawn. The deck takes no side on any policy or on whether God exists.
 
 ---
 
@@ -236,7 +236,7 @@ More than one way to be true means the path **splits** (click 1): NOT P on one s
 
 Compare the AND rule from 5A. A true AND stacks, because there is one way for both to be true. A false AND branches, because there are several ways for "both" to fail: the first fails, or the second does. "Not both of us will be there" leaves open which one is missing.
 
-The rule in one sentence: **NOT (P AND Q) branches: NOT P on one side, NOT Q on the other.** It finishes a puzzle from 5A. Amara said "Bo and I are both Fibbers"; she turned out to be a Fibber, so her sentence is false, and to work out Bo from a false AND you need exactly this rule. You will grow that tree yourself in a few slides.
+The rule in one sentence: **NOT (P AND Q) branches: NOT P on one side, NOT Q on the other.** It finishes a puzzle from 5A. Amara said "Bo and I are both knaves"; she turned out to be a knave, so her sentence is false, and to work out Bo from a false AND you need exactly this rule. You will grow that tree yourself in a few slides.
 
 Note: The rule sentence comes first; the tree grows on click 1. Ask "how many rows make NOT (P AND Q) true?" before the click. The common slip is to stack NOT P and NOT Q ("not both" read as "neither"): send students back to row 2, where only one part is false.
 
@@ -354,9 +354,9 @@ Q: NOT (IF R THEN S)
 
 Q: NOT (NOT P AND Q)
 
-**Key for the last item:** A, Amara is a Candid; B, Bo is a Candid.
+**Key for the last item:** A, Amara is a knight; B, Bo is a knight.
 
-Q: Amara's puzzle, second half: she is a Fibber, so her sentence is false. Grow the tree for **NOT A** and **NOT (NOT A AND NOT B)**. What kind is Bo?
+Q: Amara's puzzle, second half: she is a knave, so her sentence is false. Grow the tree for **NOT A** and **NOT (NOT A AND NOT B)**. What kind is Bo?
 
 Reading:
 This practice uses the three new rules, one line at a time, and then a whole small tree. If you are unsure, read the rule off the card: in how many rows is the line true? Do all four before reading on.
@@ -367,7 +367,7 @@ This practice uses the three new rules, one line at a time, and then a whole sma
 
 (3) **NOT AND: branch.** On one side, NOT in front of the first part: NOT NOT P. On the other, NOT Q. The first part already had a NOT, so the new line is a double NOT, which you would then turn into P.
 
-(4) **Bo is a Candid.** Line 1, NOT A; line 2, NOT (NOT A AND NOT B). Line 2 is a NOT in front of an AND, so it branches: NOT NOT A on the left, NOT NOT B on the right. The left path holds NOT NOT A and, on line 1, NOT A: CLOSED. The right path has NOT NOT B, which becomes B, and nothing clashes: OPEN. The open path says A is F and B is T: Amara is a Fibber and Bo is a Candid. That is the answer 5A reached in words, now grown as a tree, and the half 5A said would need a rule from this lecture.
+(4) **Bo is a knight.** Line 1, NOT A; line 2, NOT (NOT A AND NOT B). Line 2 is a NOT in front of an AND, so it branches: NOT NOT A on the left, NOT NOT B on the right. The left path holds NOT NOT A and, on line 1, NOT A: CLOSED. The right path has NOT NOT B, which becomes B, and nothing clashes: OPEN. The open path says A is F and B is T: Amara is a knave and Bo is a knight. That is the answer 5A reached in words, now grown as a tree, and the half 5A said would need a rule from this lecture.
 
 Note: Five minutes. Items 1–3 written for the course; item 3 is the one to watch (students drop the inner NOT, writing P instead of NOT NOT P, which is harmless, or write NOT P, which is wrong). Item 4 is bank puzzle 2's second half (`u05-island.md`, "From puzzle to tree"), checked with the tree engine: one closed path, one open path with A false, B true. Amara and Bo stay as 5A fixed them.
 
@@ -539,7 +539,7 @@ Note: Six minutes. Both written for the course and checked with the tree engine 
 
 <!-- .slide: class="compact" -->
 
-Two storerooms, each with buns or nothing. **Dalia**, a Candid: "The signs are both true or both false."
+Two storerooms, each with buns or nothing. **Dalia**, a knight: "The signs are both true or both false."
 
 | Door 1 | "At least one of these rooms holds buns." | **A OR B** |
 |---|---|---|
@@ -568,7 +568,7 @@ lines: A OR B "both true" | NOT A
 <p class="fragment" data-fragment-index="3"><strong>What this shows:</strong> "both false" closes, so both are true: the buns are in room 2.</p>
 
 Reading:
-Time for a breather: a puzzle on Candor Island, solved with two small trees. Behind the island's famous bakery are two storerooms. Each holds buns or is empty. Each door has a sign. Dalia, who works at the bakery and is a Candid (so what she says is true), tells you that the two signs are both true or both false. Sign 1 says: "At least one of these rooms holds buns." Sign 2 says: "Room 1 is empty." Where are the buns? Try it before reading on.
+Time for a breather: a puzzle on Candor Island, solved with two small trees. Behind the island's famous bakery are two storerooms. Each holds buns or is empty. Each door has a sign. Dalia, who works at the bakery and is a knight (so what she says is true), tells you that the two signs are both true or both false. Sign 1 says: "At least one of these rooms holds buns." Sign 2 says: "Room 1 is empty." Where are the buns? Try it before reading on.
 
 **The key.** A stands for "room 1 holds buns" and B for "room 2 holds buns". Sign 1 says A OR B; sign 2 says NOT A.
 
@@ -580,7 +580,7 @@ Notice that the right tree is a disjunctive syllogism. Sign 1 says the buns are 
 
 What this shows: supposing both signs false leads to a contradiction, so by Dalia's word both are true, and the open path says where the buns are: room 2.
 
-Note: Four minutes, the midpoint breather. Bank puzzle 14 ("Two storerooms", `u05-island.md`), with the baker named as Dalia, a Candid as 5A fixed her (recorded in `course/worlds.yaml`); checked by trying all four cases (only "room 1 empty, room 2 buns" makes the two signs agree) and by the tree engine. Both trees grow together: one rule on click 1, the right tree's verdict on click 2, the takeaway on click 3. The left tree has `verdict: off` so that the slide fits; its CLOSED mark is the verdict (say "these lines cannot all be true"). The right tree's verdict reads "can all be true" with A is F, B is T under the open path (the trees have no letter lines, to keep the verdict to one line; the key is on the slide). The outline calls this slide "Two doors". The picture of two doors with blank signs was planned here but left off: the slide needs the room; the bank's two-door puzzle (13) is the same shape as Amara's tree on the Try-it, so the storerooms are used instead.
+Note: Four minutes, the midpoint breather. Bank puzzle 14 ("Two storerooms", `u05-island.md`), with the baker named as Dalia, a knight as 5A fixed her (recorded in `course/worlds.yaml`); checked by trying all four cases (only "room 1 empty, room 2 buns" makes the two signs agree) and by the tree engine. Both trees grow together: one rule on click 1, the right tree's verdict on click 2, the takeaway on click 3. The left tree has `verdict: off` so that the slide fits; its CLOSED mark is the verdict (say "these lines cannot all be true"). The right tree's verdict reads "can all be true" with A is F, B is T under the open path (the trees have no letter lines, to keep the verdict to one line; the key is on the slide). The outline calls this slide "Two doors". The picture of two doors with blank signs was planned here but left off: the slide needs the room; the bank's two-door puzzle (13) is the same shape as Amara's tree on the Try-it, so the storerooms are used instead.
 
 ---
 
@@ -1210,9 +1210,9 @@ Note: Five clicks. Leave the chart up for the mixed practice and Check yourself.
 
 Do: Use the chart. Write a key, grow a tree, and give a verdict; then judge the premises or answer the question.
 
-**Key for the first item:** E, Emeka is a Candid; F, Farah is a Candid.
+**Key for the first item:** E, Emeka is a knight; F, Farah is a knight.
 
-Q: Emeka's IF puzzle from 5A: suppose he is a Fibber, so his sentence is false. Grow the tree for **NOT E** and **NOT (IF E THEN F)**. What kind is Emeka?
+Q: Emeka's IF puzzle from 5A: suppose he is a knave, so his sentence is false. Grow the tree for **NOT E** and **NOT (IF E THEN F)**. What kind is Emeka?
 
 Q: *Candor Island.* "Goro takes the cliff path or the beach path. If he takes the cliff path, he meets the goats. If he takes the beach path, he gets wet feet. So he meets the goats or gets wet feet." Valid? Then answer it both ways.
 
@@ -1221,13 +1221,13 @@ Q: A defender of Euthyphro says: "The gods love what is holy because it is holy.
 Reading:
 This practice mixes the lecture's tools: a puzzle tree with a new rule, a dilemma, and a reply to the Euthyphro. Use the chart to decide what to do before you do it. Do all three before reading on.
 
-(1) **Emeka is a Candid.** Key: E, Emeka is a Candid; F, Farah is a Candid. Line 2 is a NOT IF, which stacks: E, then NOT F. Now the path holds E and, on line 1, NOT E: CLOSED. So the supposition that Emeka is a Fibber fails, and he is a Candid. Then his sentence is true, and its antecedent is true, so by modus ponens Farah is a Candid too. This is 5A's challenge puzzle, and the half that 5A said needed a rule from this lecture.
+(1) **Emeka is a knight.** Key: E, Emeka is a knight; F, Farah is a knight. Line 2 is a NOT IF, which stacks: E, then NOT F. Now the path holds E and, on line 1, NOT E: CLOSED. So the supposition that Emeka is a knave fails, and he is a knight. Then his sentence is true, and its antecedent is true, so by modus ponens Farah is a knight too. This is 5A's challenge puzzle, and the half that 5A said needed a rule from this lecture.
 
 (2) **Valid: a dilemma.** Key: C, Goro takes the cliff path; B, he takes the beach path; G, he meets the goats; W, he gets wet feet. The tree is the suitors tree with new letters: NOT (G OR W) stacks NOT G and NOT W; the IFs and the OR branch; every path closes. Now answer it. **Between the horns:** deny the OR. He could stay home, or take the road. **By a horn:** deny an IF. If the tide is out, the beach path is dry, so the beach path does not mean wet feet.
 
 (3) **Line 2, IF H THEN NOT D.** The defender grants the first option (H) but says that "what the gods love" can still be the definition. Socrates' answer is the pie contest: a perfect guide to something is not the same as what that thing is. "The pie the judges picked" may always point to the best pie without saying what makes a pie good. If the defender only means that the gods' love is a reliable sign of holiness, Socrates can agree, and still say Euthyphro has not told him what holiness *is*.
 
-Note: Eight minutes. Item 1 is bank puzzle 4 (Emeka), checked with the tree engine (the stack closes at once); 5A held it back as a challenge and said its Fibber half needs this lecture's NOT IF rule. Item 2 is the bank's dilemma (`u05-island.md`, "Everyday island arguments"), with the bank's answers between the horns (he stays home) and by a horn (the tide is out). Item 3 is written for the course; it is the one reply not on "Three replies, three premises", so that every numbered line of the Euthyphro is placed somewhere in the lecture.
+Note: Eight minutes. Item 1 is bank puzzle 4 (Emeka), checked with the tree engine (the stack closes at once); 5A held it back as a challenge and said its knave half needs this lecture's NOT IF rule. Item 2 is the bank's dilemma (`u05-island.md`, "Everyday island arguments"), with the bank's answers between the horns (he stays home) and by a horn (the tide is out). Item 3 is written for the course; it is the one reply not on "Three replies, three premises", so that every numbered line of the Euthyphro is placed somewhere in the lecture.
 
 ---
 

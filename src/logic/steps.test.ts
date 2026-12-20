@@ -216,6 +216,54 @@ describe('tree step: the cycle', () => {
     expect(open.feedback.message).toMatch(/statement and the same statement with NOT/);
     expect(actTree(e, after, { t: 'close', leaf: 4 }).feedback.kind).toBe('wrong');
   });
+  it('ask only at the end: rules follow one another, "nothing else closes" is not asked or needed while a line can be broken down', () => {
+    const d = tree({ premises: ['P OR Q', 'IF P THEN R', 'IF Q THEN S'], conclusion: 'R OR S', mode: 'own' });
+    let s = run(d, [{ t: 'break', n: 1 }]);
+    s = run(d, [{ t: 'result', option: resultOptions(viewTree(d, s).tree, 1).correct }], s);
+    const v = viewTree(d, s);
+    expect(v.phase).toBe('line');
+    expect(v.grown).toBe(false);
+    const stray = actTree(d, s, { t: 'nothing' });
+    expect(stray.feedback.kind).toBe('info');
+    expect(stray.feedback.message).toMatch(/Not needed yet/);
+    expect(stray.state.misses).toEqual(s.misses);
+    expect(stray.state.moves).toEqual(s.moves);
+    expect(actTree(d, s, { t: 'break', n: 2 }).state.pick).toBe(2); // straight to the next line
+    // A stored "nothing" in the middle of a tree is dropped.
+    expect(normalizeTree(d, { ...s, moves: [...s.moves, 0] }).moves).toEqual(s.moves);
+  });
+  it('a line is not broken down while a path holds an unmarked clash: a nudge, no penalty; closing is possible at any time', () => {
+    const d = tree({ lines: ['P OR Q', 'NOT P', 'R AND S'], mode: 'own' });
+    let s = run(d, [{ t: 'break', n: 1 }]);
+    s = run(d, [{ t: 'result', option: resultOptions(viewTree(d, s).tree, 1).correct }], s);
+    const v = viewTree(d, s);
+    expect(v.grown).toBe(false);
+    expect(v.closable).toEqual([4]);
+    const nudge = actTree(d, s, { t: 'break', n: 3 });
+    expect(nudge.feedback.kind).toBe('info');
+    expect(nudge.feedback.message).toBe('A path can be closed already. Find the statement and its NOT, and mark that path CLOSED first.');
+    expect(nudge.state).toEqual(s);
+    // Close, then the rest of the tree goes on.
+    s = actTree(d, s, { t: 'close', leaf: 4, a: 2, b: 4 }).state;
+    expect(viewTree(d, s).closable).toEqual([]);
+    expect(actTree(d, s, { t: 'break', n: 3 }).state.pick).toBe(3);
+    expect(s.misses[1]).toBe(0);
+  });
+  it('the end: nothing else closes is asked once the tree is fully grown and a path stays open; all paths closed goes straight to the verdict', () => {
+    const open = tree({ premises: ['P OR Q'], conclusion: 'P' });
+    let s = emptyTreeState(open);
+    const acts = modelActions(open);
+    const nothing = acts.findIndex((x) => x.t === 'nothing');
+    expect(nothing).toBeGreaterThan(0);
+    for (const a of acts.slice(0, nothing)) s = actTree(open, s, a).state;
+    expect(viewTree(open, s).phase).toBe('close');
+    expect(viewTree(open, s).grown).toBe(true);
+    s = actTree(open, s, { t: 'nothing' }).state;
+    expect(viewTree(open, s).phase).toBe('verdict');
+    expect(treePassed(s)).toBe(false);
+    const closed = tree({ premises: ['IF P THEN Q', 'P'], conclusion: 'Q' });
+    expect(modelActions(closed).some((x) => x.t === 'nothing')).toBe(false);
+  });
   it('the verdict and counterexample are judged; any assignment that makes every line true is accepted', () => {
     const d = tree({ premises: ['P OR Q'], conclusion: 'P' });
     expect(d.valid).toBe(false);
@@ -242,16 +290,16 @@ describe('tree step: the cycle', () => {
       for (let guard = 0; guard < 80 && !treePassed(s); guard++) {
         const v = viewTree(d, s);
         let a: TreeAction;
-        if (v.phase === 'line') {
+        if (v.closable.length) {
+          const p = paths(v.tree).find((x) => x.leaf === v.closable[0])!;
+          a = { t: 'close', leaf: p.leaf, a: p.clash![0], b: p.clash![1] };
+        } else if (v.phase === 'line') {
           const open = v.tree.lines.filter((l) => !l.checked && l.formula.kind !== 'letter' && !(l.formula.kind === 'not' && l.formula.a.kind === 'letter')).map((l) => l.n);
           const ok = open.filter((n) => 'error' in apply(v.tree, n) === false);
           a = { t: 'break', n: pickLine(ok) };
         } else if (v.phase === 'result') a = { t: 'result', option: resultOptions(v.tree, v.target!).correct };
-        else if (v.phase === 'close') {
-          const leaf = v.closable[0];
-          const p = paths(v.tree).find((x) => x.leaf === leaf);
-          a = leaf ? { t: 'close', leaf, a: p!.clash![0], b: p!.clash![1] } : { t: 'nothing' };
-        } else if (v.phase === 'verdict') a = { t: 'verdict', valid: d.valid };
+        else if (v.phase === 'close') a = { t: 'nothing' };
+        else if (v.phase === 'verdict') a = { t: 'verdict', valid: d.valid };
         else break;
         s = actTree(d, s, a).state;
       }

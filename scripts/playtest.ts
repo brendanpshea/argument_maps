@@ -58,7 +58,7 @@
  *                 (only the ones the student fills in). A call checks the columns in order and stops at the first one that is wrong.
  *   tree step     {"do":"result 2"} or {"do":["break 3","result 2","close 7 2 5","nothing","verdict invalid","counterexample P=T Q=F"]}   one action or a list, applied in
  *                 order, stopping at the first that is wrong. break <line> (own mode); result <option number> (what the line becomes); close <the line the path ends at>
- *                 <line> <line> (the two lines that contradict); nothing ("Nothing closes yet"); verdict valid|invalid; counterexample P=T Q=F (or set P T ... then check).
+ *                 <line> <line> (the two lines that contradict, any time); nothing ("Nothing else closes", only once the tree is fully grown); verdict valid|invalid; counterexample P=T Q=F (or set P T ... then check).
  *   quiz          {"1":2,"2":[1,3],"3":"Straw man"}   keyed by question number; an option number
  *                 (or its exact text), a list of them for "choose all that apply".
  *   Not playable in text: highlight claim mode and reword steps.
@@ -881,17 +881,17 @@ function treeNext(d: TreeStepData, view: TreeView, state: ReturnType<typeof norm
   const out: string[] = [];
   switch (view.phase) {
     case 'line':
-      out.push(`NOW: choose a line to break down (own mode). Lines you can tap to break down: ${applicable(view.tree).join(', ') || 'none'}. Answer {"do":"break <line number>"}.`);
+      out.push(`NOW: choose a line to break down (own mode). Lines you can tap to break down: ${applicable(view.tree).join(', ') || 'none'}. Answer {"do":"break <line number>"}. You may also mark a path CLOSED at any time: {"do":"close <end> <line> <line>"}. Paths not yet marked CLOSED end at line(s): ${paths(view.tree).filter((p) => !view.marks.has(p.leaf)).map((p) => p.leaf).join(', ')}.`);
       break;
     case 'result': {
       const { options } = resultOptions(view.tree, view.target!);
-      out.push(`NOW: line ${view.target}, ${formatFormula(lineOf(view.tree, view.target!).formula)}. ${d.mode === 'guided' ? `${whyChosen(view.tree, view.target!)} ` : ''}What does it become? Answer {"do":"result <option number>"}.`);
+      out.push(`NOW: line ${view.target}, ${formatFormula(lineOf(view.tree, view.target!).formula)}. ${d.mode === 'guided' ? `${whyChosen(view.tree, view.target!)} ` : ''}What does it become? Answer {"do":"result <option number>"}. You may also mark a path CLOSED at any time: {"do":"close <end> <line> <line>"}.`);
       options.forEach((o, k) => out.push(`   Option ${k + 1} (${o.shape}): ${tinyWords(o.shape, o.lines)}`));
       break;
     }
     case 'close': {
       const open = paths(view.tree).filter((p) => !view.marks.has(p.leaf));
-      out.push(`NOW: close paths. Does any path hold a statement and its NOT? To close one: {"do":"close <the line number the path ends at> <line> <line>"} (the two lines that contradict). Paths that are not marked CLOSED end at line${open.length === 1 ? '' : 's'}: ${open.map((p) => p.leaf).join(', ')}. If none closes: {"do":"nothing"}.`);
+      out.push(`NOW: the tree is fully grown: nothing is left to break down. Can any more paths be closed? To close one: {"do":"close <the line number the path ends at> <line> <line>"} (the two lines that contradict). Paths that are not marked CLOSED end at line${open.length === 1 ? '' : 's'}: ${open.map((p) => p.leaf).join(', ')}. If none closes: {"do":"nothing"} ("Nothing else closes").`);
       break;
     }
     case 'verdict':
@@ -921,8 +921,8 @@ function renderTree(step: Step): string[] {
   out.push('  Stack (one way): the lines go one under the other. Branch (more than one way): the path splits. A path is CLOSED when it holds a statement and the same statement with NOT in front.');
   out.push('', d.mode === 'guided' ? 'MODE: guided. The app chooses the line to break down (stack before you branch) and says why; you choose what it becomes.' : 'MODE: own. You choose the line to break down, and what it becomes. Any correct order is accepted.');
   out.push('', ...treeNext(d, view, state));
-  out.push('', 'ANSWER FORMAT', 'One action at a time, or several in order: {"do":"result 2"} or {"do":["break 3","result 2","nothing"]}. The actions apply in order and stop at the first one that is wrong. Actions:');
-  out.push('  break <line>          (own mode) choose a line to break down', '  result <option>       choose what the line becomes (the option numbers are shown after each step)', '  close <end> <a> <b>   close the path ending at line <end>, naming the two lines <a> and <b> that contradict', '  nothing               press "Nothing closes yet"', '  verdict valid|invalid', '  counterexample P=T Q=F    (or "set P T" for each letter, then "check")');
+  out.push('', 'ANSWER FORMAT', 'One action at a time, or several in order: {"do":"result 2"} or {"do":["break 3","result 2","close 7 2 5"]}. The actions apply in order and stop at the first one that is wrong. Actions:');
+  out.push('  break <line>          (own mode) choose a line to break down', '  result <option>       choose what the line becomes (the option numbers are shown after each step)', '  close <end> <a> <b>   close the path ending at line <end>, naming the two lines <a> and <b> that contradict', '  nothing               press "Nothing else closes" (only once the tree is fully grown and no path is left to close)', '  verdict valid|invalid', '  counterexample P=T Q=F    (or "set P T" for each letter, then "check")');
   return out;
 }
 
@@ -991,16 +991,21 @@ function answerTree(lesson: Lesson, i: number, raw: unknown, prior: ActivityStat
   let state = normalizeTree(d, prior);
   const lines: string[] = [];
   let stopped = false;
+  let lastWrong = false;
   for (const a of actions) {
     if (treePassed(state)) {
       lines.push('(the step is finished: the remaining actions were not used)');
       break;
     }
     if (a.t === 'nothing') {
-      // The app skips the closing question when the last rule closes nothing new: "nothing" there is a harmless no-op, not a wrong attempt.
+      // "Nothing else closes" is asked only at the end: earlier, or after it was said, it is a harmless no-op, not a wrong attempt.
       const v = viewTree(d, state);
-      if (v.phase !== 'close' && v.finished && !v.closable.length) {
-        lines.push('(Nothing closes there, as you say: the app skips that question here, so there was nothing to press.)');
+      if (!v.grown) {
+        lines.push('(Not needed yet: a line can still be broken down. Go on with the tree.)');
+        continue;
+      }
+      if (v.finished) {
+        lines.push('(Nothing else closes, as you say: that question is answered already.)');
         continue;
       }
     }
@@ -1010,6 +1015,7 @@ function answerTree(lesson: Lesson, i: number, raw: unknown, prior: ActivityStat
     if (out.feedback.message) lines.push(`${out.feedback.kind === 'wrong' ? wrongLine(out.feedback.message) : out.feedback.kind === 'right' ? `✓ ${out.feedback.message}` : `(${out.feedback.message})`}`);
     if (out.feedback.kind === 'wrong' || (out.feedback.kind === 'info' && !changed && out.feedback.message)) {
       stopped = true;
+      lastWrong = out.feedback.kind === 'wrong';
       break;
     }
   }
@@ -1017,7 +1023,7 @@ function answerTree(lesson: Lesson, i: number, raw: unknown, prior: ActivityStat
   const view = viewTree(d, state);
   const names = ['The tree (every rule applied)', 'Closing the paths', ...(treeParts(d).verdict >= 0 ? ['The verdict'] : []), ...(treeParts(d).cx >= 0 ? ['The counterexample'] : [])];
   const status = names.map((n, k) => `${n}: ${state.right[k] ? '✓ right' : '… not done yet'}`);
-  const head = `Result: ${state.right.filter(Boolean).length} of ${state.right.length} parts done${passed ? '. Step complete.' : stopped ? '. The last action was not right: fix it and go on.' : '.'}`;
+  const head = `Result: ${state.right.filter(Boolean).length} of ${state.right.length} parts done${passed ? '. Step complete.' : stopped ? (lastWrong ? '. The last action was not right: fix it and go on.' : '. The last action was not used (nothing was counted against you): go on from here.') : '.'}`;
   return {
     text: [head, ...status, '', ...lines, '', 'THE TREE NOW', ...treeText(view.tree, view.marks), '', ...treeNext(d, view, state), ...(passed && lesson.steps[i].explain ? ['', lesson.steps[i].explain!] : [])].join('\n'),
     correct: passed,

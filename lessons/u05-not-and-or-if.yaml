@@ -10,8 +10,8 @@ description: >-
   argument. Goes with lectures 5A and 5B. About an hour and a half.
 
 # Practice is set on Candor Island (course/worlds.yaml, unit 5), written for the course. The island's
-# fixed kinds are kept: Amara, Goro and Hana are Fibbers; Bo, Chidi, Dalia, Emeka and Farah are
-# Candids. Every puzzle here was checked by trying all the cases (the report lists them); none is
+# fixed kinds are kept: Amara, Goro and Hana are knaves; Bo, Chidi, Dalia, Emeka and Farah are
+# knights. Every puzzle here was checked by trying all the cases (the report lists them); none is
 # taken from the lecture, and none from Smullyan.
 # The everyday island arguments for the guided trees, disjunctive syllogism, the chain and the
 # dilemma are the ones reserved for the activity at the end of course/outlines/u05-island.md.
@@ -35,91 +35,91 @@ parts:
       - task: quiz
         title: "Suppose, follow, look for a contradiction"
         instructions: >-
-          Welcome to Candor Island. Every islander is a Candid, who says only
-          true things, or a Fibber, who says only false things. You can't tell
+          Welcome to Candor Island. Every islander is a knight, who says only
+          true things, or a knave, who says only false things. You can't tell
           them apart by looking.
 
-          To solve a puzzle here, suppose the speaker is a Candid and follow
-          what that forces. Then suppose a Fibber and do the same. A
+          To solve a puzzle here, suppose the speaker is a knight and follow
+          what that forces. Then suppose a knave and do the same. A
           supposition that leads to a contradiction (something and its
           opposite, both at once) can't be right. If both suppositions survive,
           the honest answer is "can't tell".
 
           The first operator is NOT. NOT flips a statement: if "Amara is a
-          Candid" is true, then NOT (Amara is a Candid) is false, and the other
-          way round. On the island, NOT a Candid means a Fibber.
+          knight" is true, then NOT (Amara is a knight) is false, and the other
+          way round. On the island, NOT a knight means a knave.
         questions:
-          - prompt: 'Bo says: "I am a Candid." What can you tell about Bo?'
+          - prompt: 'Bo says: "I am a knight." What can you tell about Bo?'
             options:
               - text: "Can't tell: either kind could say it."
                 correct: true
-              - text: Bo is a Candid.
+              - text: Bo is a knight.
                 why: >-
-                  Suppose Bo is a Fibber. Then his sentence is false, so he is
-                  not a Candid. Is that a contradiction, or does it fit?
-              - text: Bo is a Fibber.
+                  Suppose Bo is a knave. Then his sentence is false, so he is
+                  not a knight. Is that a contradiction, or does it fit?
+              - text: Bo is a knave.
                 why: >-
-                  Suppose Bo is a Candid. Then his sentence is true, and he is
-                  a Candid. Is anything contradicted?
+                  Suppose Bo is a knight. Then his sentence is true, and he is
+                  a knight. Is anything contradicted?
               - text: No islander could say this.
                 why: Try each supposition in turn. Does either one lead to a contradiction?
             hint: Suppose each kind in turn, and look for a contradiction.
             explain: >-
-              Suppose Bo is a Candid: his sentence is true, which fits. Suppose
-              he is a Fibber: his sentence is false, so he is not a Candid,
+              Suppose Bo is a knight: his sentence is true, which fits. Suppose
+              he is a knave: his sentence is false, so he is not a knight,
               which also fits. Neither supposition breaks. What this shows: a
               puzzle can leave something open, and "can't tell" is then the
               right answer.
 
-          - prompt: 'Dalia says: "Amara is a Fibber." What can you tell?'
+          - prompt: 'Dalia says: "Amara is a knave." What can you tell?'
             options:
               - text: They are different kinds, but you can't tell which is which.
                 correct: true
-              - text: Dalia is a Candid and Amara is a Fibber.
+              - text: Dalia is a knight and Amara is a knave.
                 why: >-
-                  That is one possibility. Now suppose Dalia is a Fibber: her
+                  That is one possibility. Now suppose Dalia is a knave: her
                   sentence is false. What does that make Amara? Is there a
                   contradiction?
-              - text: Both are Fibbers.
+              - text: Both are knaves.
                 why: >-
-                  If Dalia is a Fibber, her sentence is false, so "Amara is a
-                  Fibber" is false. What is Amara, then?
-              - text: Both are Candids.
-                why: If Dalia is a Candid, her sentence is true. What is Amara, then?
-            hint: Suppose Dalia is a Candid, then suppose she is a Fibber. What is Amara each time?
+                  If Dalia is a knave, her sentence is false, so "Amara is a
+                  knave" is false. What is Amara, then?
+              - text: Both are knights.
+                why: If Dalia is a knight, her sentence is true. What is Amara, then?
+            hint: Suppose Dalia is a knight, then suppose she is a knave. What is Amara each time?
             explain: >-
-              Suppose Dalia is a Candid: her sentence is true, so Amara is a
-              Fibber. Suppose Dalia is a Fibber: her sentence is false, so
-              Amara is NOT a Fibber, which means a Candid. Both suppositions
+              Suppose Dalia is a knight: her sentence is true, so Amara is a
+              knave. Suppose Dalia is a knave: her sentence is false, so
+              Amara is NOT a knave, which means a knight. Both suppositions
               work, and in each the two are different kinds. What this shows:
-              NOT flips the sentence, so a Fibber's "Amara is a Fibber" tells
-              you Amara is a Candid.
+              NOT flips the sentence, so a knave's "Amara is a knave" tells
+              you Amara is a knight.
 
           - classify:
-              prompt: Could an islander say this? (Remember that NOT a Candid means a Fibber.)
+              prompt: Could an islander say this? (Remember that NOT a knight means a knave.)
               categories: ["Yes, an islander could say it", "No islander could say it"]
               items:
-                - text: I am not a Candid.
+                - text: I am not a knight.
                   answer: "No islander could say it"
                   hint: >-
-                    Suppose a Candid says it: would it be true? Suppose a Fibber
+                    Suppose a knight says it: would it be true? Suppose a knave
                     says it: would it be false?
                   explain: >-
-                    NOT a Candid is a Fibber. A Candid saying it would be saying
-                    something false, and a Fibber saying it would be saying
+                    NOT a knight is a knave. A knight saying it would be saying
+                    something false, and a knave saying it would be saying
                     something true. Neither can.
-                - text: I am not a Fibber.
+                - text: I am not a knave.
                   answer: "Yes, an islander could say it"
-                  hint: Try a Candid saying it (is it true?), then a Fibber (is it false?).
+                  hint: Try a knight saying it (is it true?), then a knave (is it false?).
                   explain: >-
-                    A Candid says it truly. A Fibber says it falsely, since he
-                    is a Fibber. Either kind could say it.
-                - text: Bo is not a Fibber.
+                    A knight says it truly. A knave says it falsely, since he
+                    is a knave. Either kind could say it.
+                - text: Bo is not a knave.
                   answer: "Yes, an islander could say it"
-                  hint: This sentence is about Bo, not the speaker. Could a Candid say it? Could a Fibber?
+                  hint: This sentence is about Bo, not the speaker. Could a knight say it? Could a knave?
                   explain: >-
-                    A Candid could say it if Bo is a Candid, and a Fibber could
-                    say it if Bo is a Fibber. Nothing stops anyone.
+                    A knight could say it if Bo is a knight, and a knave could
+                    say it if Bo is a knave. Nothing stops anyone.
 
       - task: quiz
         title: AND, by supposing
@@ -133,28 +133,28 @@ parts:
           look for a contradiction.
         questions:
           - prompt: >-
-              Emeka says: "Goro is a Fibber." Goro says: "Emeka and I are both
-              Candids." What kinds are they?
+              Emeka says: "Goro is a knave." Goro says: "Emeka and I are both
+              knights." What kinds are they?
             options:
-              - text: Emeka is a Candid and Goro is a Fibber.
+              - text: Emeka is a knight and Goro is a knave.
                 correct: true
-              - text: Both are Candids.
-                why: If both are Candids, Emeka's sentence is true. What does it say about Goro?
-              - text: Emeka is a Fibber and Goro is a Candid.
+              - text: Both are knights.
+                why: If both are knights, Emeka's sentence is true. What does it say about Goro?
+              - text: Emeka is a knave and Goro is a knight.
                 why: >-
                   Then Goro's sentence is true, so both parts of his AND are
                   true. What does the first part say about Emeka?
-              - text: Both are Fibbers.
+              - text: Both are knaves.
                 why: >-
-                  Then Emeka's sentence is false, so "Goro is a Fibber" is
-                  false. Does that fit with Goro being a Fibber?
-            hint: Start with Goro. Suppose he is a Candid, and follow what his AND forces.
+                  Then Emeka's sentence is false, so "Goro is a knave" is
+                  false. Does that fit with Goro being a knave?
+            hint: Start with Goro. Suppose he is a knight, and follow what his AND forces.
             explain: >-
-              Suppose Goro is a Candid. Then his AND is true, so Emeka is a
-              Candid too, and Emeka's "Goro is a Fibber" is true: a
-              contradiction. So Goro is a Fibber, which makes Emeka's sentence
-              true, so Emeka is a Candid. Goro's AND is false, as a Fibber's
-              must be, because one part of it ("I am a Candid") is false. What
+              Suppose Goro is a knight. Then his AND is true, so Emeka is a
+              knight too, and Emeka's "Goro is a knave" is true: a
+              contradiction. So Goro is a knave, which makes Emeka's sentence
+              true, so Emeka is a knight. Goro's AND is false, as a knave's
+              must be, because one part of it ("I am a knight") is false. What
               this shows: one false part is enough to make an AND false.
 
           - prompt: Which of these are true about AND?
@@ -164,12 +164,12 @@ parts:
                 correct: true
               - text: One false part is enough to make an AND false.
                 correct: true
-              - text: '"Bo is a Candid, but Amara is a Fibber" is an AND.'
+              - text: '"Bo is a knight, but Amara is a knave" is an AND.'
                 correct: true
               - text: An AND is true if at least one of its parts is true.
                 why: >-
-                  Take "Bo is a Candid AND Amara is a Fibber". Suppose Bo is a
-                  Candid and Amara is a Candid. One part is true. Has the AND
+                  Take "Bo is a knight AND Amara is a knave". Suppose Bo is a
+                  knight and Amara is a knight. One part is true. Has the AND
                   claimed both things correctly?
             hint: An AND makes two claims. When is the pair of claims true?
             explain: >-
@@ -211,56 +211,56 @@ parts:
         title: Puzzles with the tables
         instructions: >-
           Three islanders speak, one after another. Start from one fact: Emeka
-          is a Candid. Use what you know about the tables: AND is true in one
+          is a knight. Use what you know about the tables: AND is true in one
           row only (both parts true), and OR is false in one row only (both
           parts false).
         questions:
-          - prompt: 'Emeka says: "Hana is a Fibber." What is Hana?'
+          - prompt: 'Emeka says: "Hana is a knave." What is Hana?'
             options:
-              - text: A Fibber.
+              - text: A knave.
                 correct: true
-              - text: A Candid.
-                why: Emeka is a Candid, so what he says is true. What did he say?
+              - text: A knight.
+                why: Emeka is a knight, so what he says is true. What did he say?
               - text: Can't tell.
                 why: You know what kind Emeka is. Does that settle whether his sentence is true?
-            explain: Emeka is a Candid, so his sentence is true. Hana is a Fibber.
+            explain: Emeka is a knight, so his sentence is true. Hana is a knave.
 
           - prompt: >-
-              Hana says: "Bo is a Fibber OR Dalia is a Fibber." Hana is a
-              Fibber, so her sentence is false. What follows?
+              Hana says: "Bo is a knave OR Dalia is a knave." Hana is a
+              knave, so her sentence is false. What follows?
             options:
-              - text: Bo and Dalia are both Candids.
+              - text: Bo and Dalia are both knights.
                 correct: true
-              - text: At least one of them is a Candid.
+              - text: At least one of them is a knight.
                 why: >-
                   True, but you can say more. An OR is false in only one row.
                   What does that row say about both parts?
-              - text: Bo and Dalia are both Fibbers.
-                why: Then her sentence would be true. Can a Fibber say something true?
+              - text: Bo and Dalia are both knaves.
+                why: Then her sentence would be true. Can a knave say something true?
               - text: Can't tell.
                 why: Her OR is false, and an OR is false in exactly one row. Which row?
             hint: In which row of the table is an OR false?
             explain: >-
               Her OR is false, and an OR is false in only one row: both parts
-              false. So "Bo is a Fibber" is false and "Dalia is a Fibber" is
-              false. Both are Candids.
+              false. So "Bo is a knave" is false and "Dalia is a knave" is
+              false. Both are knights.
 
-          - prompt: 'Dalia says: "Goro is a Fibber AND Amara is a Fibber." What follows?'
+          - prompt: 'Dalia says: "Goro is a knave AND Amara is a knave." What follows?'
             options:
-              - text: Goro and Amara are both Fibbers.
+              - text: Goro and Amara are both knaves.
                 correct: true
-              - text: At least one of them is a Fibber, but you can't tell which.
+              - text: At least one of them is a knave, but you can't tell which.
                 why: >-
-                  Dalia is a Candid (from the last question), so her AND is
+                  Dalia is a knight (from the last question), so her AND is
                   true. In how many rows is an AND true, and what does that row
                   say?
               - text: Can't tell.
                 why: What kind is Dalia? Then is her AND true or false?
             hint: You found Dalia's kind in the last question. Is her AND true or false?
             explain: >-
-              Dalia is a Candid (we found that in the last question), so her
+              Dalia is a knight (we found that in the last question), so her
               AND is true, and an AND is true in only
-              one row: both parts true. Goro and Amara are both Fibbers. What
+              one row: both parts true. Goro and Amara are both knaves. What
               this shows: a table is a tool for puzzles. A false OR and a true
               AND each pin down both parts.
 
@@ -985,9 +985,9 @@ parts:
         mode: own
         instructions: >-
           A puzzle, solved by a tree. Two doors stand at the end of the old
-          pier, each with a sign. Hana, a Fibber, painted the sign on the left
+          pier, each with a sign. Hana, a knave, painted the sign on the left
           door: "The treasure is not behind this door, and there is a goat
-          behind the other door." Farah, a Candid, painted the sign on the right
+          behind the other door." Farah, a knight, painted the sign on the right
           door: "There is a goat behind this door."
 
           Where is the treasure? Guess: behind the left door. Test the guess as
@@ -1266,7 +1266,7 @@ parts:
             shuffle: false
             options:
               - text: The island puzzles
-                why: Suppose each kind in turn. A Candid's sentence goes in as it is; a Fibber's goes in with NOT in front.
+                why: Suppose each kind in turn. A knight's sentence goes in as it is; a knave's goes in with NOT in front.
               - text: Filling in the tables
                 why: "Three facts rebuild the card: AND is true in one row, OR is false in one row, IF…THEN is false in one row."
               - text: Putting English into operators

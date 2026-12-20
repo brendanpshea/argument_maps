@@ -819,17 +819,23 @@ The student's cycle (nothing typed, nothing dragged; every action is a button, t
    option gets the operator's table fact and a question, never the answer: `That puts the pieces one under the other, which says they are
    true together. IF P THEN Q is false only when P is T and Q is F. So what are the ways for IF P THEN Q to be true? Is there only one
    way (stack), or more than one (branch)?` A right one is explained and written on every open path.
-3. **Close paths.** Tap **Close this path** under a path, then the two lines that contradict; or press **Nothing closes yet**. A path with
-   no clash, a pair that does not clash, or "nothing closes" while a path closes each get a specific message.
+3. **Close paths, at any time.** Rules follow one another with no question between them. Tap **Close this path** under a path, then the two
+   lines that contradict, whenever a path holds a statement and its NOT. If the student tries to break a line down while some path holds an
+   unmarked clash, the rule is not applied; the app says `A path can be closed already. Find the statement and its NOT, and mark that path
+   CLOSED first.` (it does not say which path, and it is not counted as a wrong answer). A path with no clash, or a pair that does not clash,
+   gets a specific message. When nothing is left to break down on any unclosed path (the tree is fully grown), the student marks the paths that
+   still close and, if at least one path stays open, presses **Nothing else closes** (pressed while a path still closes: a specific message;
+   pressed while a line can still be broken down: `Not needed yet. A line can still be broken down.`, no penalty). If every path is closed, the
+   step goes straight to the verdict. A step that opens already grown (`done`) skips the question.
 4. **Verdict** (valid or invalid; for lines: they cannot / can all be true), then for an invalid argument the **counterexample**: T or F
    for each letter, with the key's words on the buttons; any assignment that makes every starting line true is accepted.
 
 The rule card (all seven rules, stacks and branches in two columns, each with its reason from the table) is one tap away. Parts: the
 tree (2), closing the paths (1), the verdict (1), the counterexample (1, invalid arguments only). Under `generous` grading a passed
-step earns full credit. Saving: the history of moves is stored (suspend data version 6).
+step earns full credit. Saving: the history of moves is stored (suspend data version 6; a stored "nothing" before the tree is fully grown, from the earlier flow, is dropped on load).
 
 Play-test answers: `{"do":"result 2"}` or a list `{"do":["break 3","result 2","close 7 2 5","nothing","verdict invalid","counterexample P=T Q=F"]}`.
-`break <line>` (own mode), `result <option number>`, `close <line the path ends at> <line> <line>`, `nothing`, `verdict valid|invalid`,
+`break <line>` (own mode), `result <option number>`, `close <line the path ends at> <line> <line>`, `nothing` ("Nothing else closes": only once the tree is fully grown; a stray one earlier gets a gentle reply, no penalty), `verdict valid|invalid`,
 `counterexample P=T Q=F` (or `set P T` per letter, then `check`). Actions apply in order and stop at the first that is wrong. `show` prints
 the tree as indented text and the options; the self-test plays the engine's own finish. See `sample-trees.yaml`.
 

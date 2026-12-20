@@ -975,7 +975,7 @@ entries:
     checked: memory
     checked_against: "Wikipedia 'Raymond Smullyan' (https://en.wikipedia.org/w/index.php?title=Raymond_Smullyan&action=raw, downloaded 2026-12-20): dates and Smullyan as a logician and puzzle writer (born 25 May 1919, died 6 February 2017). The publication details of the 1978 book are from memory; the book itself was not seen. Inspiration only: none of his puzzles or wording is used."
     context: >
-      The course's island puzzles, in which every islander is either a Candid (always tells the truth) or a Fibber (always lies), are in the tradition of Smullyan's knights-and-knaves puzzles, but every puzzle and sentence on the island is the course's own.
+      The course's island puzzles, in which every islander is either a knight (always tells the truth) or a knave (always lies), are in the tradition of Smullyan's knights-and-knaves puzzles, but every puzzle and sentence on the island is the course's own.
     standard_form:
       - "P1: Inspiration only. No argument from the book is used."
     reconstructed: false

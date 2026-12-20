@@ -271,7 +271,7 @@ export function TreeStep({ stepIndex, data, state, feedback, showModel, onAct }:
         </div>
       );
     }
-    if (!model && phase === 'close') {
+    if (!model && (phase === 'line' || phase === 'result' || phase === 'close')) {
       const here = closing === leaf;
       return (
         <button type="button" className={`tr-closebtn${here ? ' is-here' : ''}`} onClick={() => { setClosing(here ? null : leaf); setPicks([]); }} aria-pressed={here} aria-label={`${here ? 'Stop closing' : 'Close'} the path ending at line ${leaf}`}>
@@ -354,7 +354,14 @@ export function TreeStep({ stepIndex, data, state, feedback, showModel, onAct }:
 
   let question: ReactNode = null;
   if (model) question = <p className="tr-prompt"><b>Model answer.</b> The finished tree, with every path closed or open as it should be.</p>;
-  else if (phase === 'line') {
+  else if (closingPath && (phase === 'line' || phase === 'result' || phase === 'close')) {
+    question = (
+      <p className="tr-prompt">
+        <b>Tap the two lines on this path that contradict each other.</b> {picks.length ? `You have picked line ${picks[0]}.` : 'They are highlighted.'}{' '}
+        <button type="button" className="tr-link" onClick={() => { setClosing(null); setPicks([]); }}>Cancel</button>
+      </p>
+    );
+  } else if (phase === 'line') {
     question = (
       <p className="tr-prompt">
         <b>Choose a line to break down.</b> Tap any line that has an operator in it (not a letter, and not a line with a check mark).
@@ -369,7 +376,7 @@ export function TreeStep({ stepIndex, data, state, feedback, showModel, onAct }:
         </p>
         <div className="tr-options" role="group" aria-label={`What line ${view.target} becomes`}>
           {options.options.map((o, i) => (
-            <button key={i} type="button" className={`tr-option${tried.includes(i) ? ' is-tried' : ''}`} disabled={tried.includes(i)} onClick={() => { if (i !== options.correct) setTried((t) => [...t, i]); onAct({ t: 'result', option: i }); }} aria-label={`Option ${i + 1}: ${tinyWords(o.shape, o.lines)}${tried.includes(i) ? ' (you tried this one)' : ''}`}>
+            <button key={i} type="button" className={`tr-option${tried.includes(i) ? ' is-tried' : ''}`} disabled={tried.includes(i)} onClick={() => { if (i !== options.correct && !view.closable.length) setTried((t) => [...t, i]); onAct({ t: 'result', option: i }); }} aria-label={`Option ${i + 1}: ${tinyWords(o.shape, o.lines)}${tried.includes(i) ? ' (you tried this one)' : ''}`}>
               <TinyTree shape={o.shape} lines={o.lines} />
               <span className="tr-opt-cap" aria-hidden="true">{o.shape === 'stack' ? 'stack' : 'branch'}</span>
             </button>
@@ -383,19 +390,14 @@ export function TreeStep({ stepIndex, data, state, feedback, showModel, onAct }:
       </>
     );
   } else if (phase === 'close') {
-    question = closingPath ? (
-      <p className="tr-prompt">
-        <b>Tap the two lines on this path that contradict each other.</b> {picks.length ? `You have picked line ${picks[0]}.` : 'They are highlighted.'}{' '}
-        <button type="button" className="tr-link" onClick={() => { setClosing(null); setPicks([]); }}>Cancel</button>
-      </p>
-    ) : (
+    question = (
       <>
         <p className="tr-prompt">
-          <b>Does any path now hold a statement and its NOT?</b> If so, tap <b>Close this path</b> under it. If not, press the button.
+          <b>The tree is fully grown: nothing is left to break down.</b> Can any more paths be closed? If so, tap <b>Close this path</b> under one. If not, press the button.
         </p>
         <div className="tr-actions">
           <button type="button" className="tr-choice tr-nothing" onClick={() => onAct({ t: 'nothing' })}>
-            <b>Nothing closes yet</b>
+            <b>Nothing else closes</b>
           </button>
         </div>
       </>
@@ -447,7 +449,7 @@ export function TreeStep({ stepIndex, data, state, feedback, showModel, onAct }:
         <button type="button" className="tr-card-btn" aria-expanded={cardOpen} onClick={() => setCardOpen((v) => !v)}>
           {cardOpen ? 'Hide the rule card' : 'Rule card'}
         </button>
-        <span className="hint">{own ? 'You choose the line and what it becomes.' : 'The app chooses the line; you choose what it becomes.'}</span>
+        <span className="hint">{own ? 'You choose the line and what it becomes.' : 'The app chooses the line; you choose what it becomes.'} Mark a path CLOSED whenever it holds a statement and its NOT.</span>
       </div>
       {cardOpen && <RuleCard rules={data.rules} />}
       <div className="tr-panel" ref={panel}>

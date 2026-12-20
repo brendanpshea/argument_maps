@@ -450,7 +450,7 @@ export interface TreeStepData {
 
 /**
  * A student's work on a tree step. `moves` is the history, in order, and everything else on the screen follows from it: a positive
- * number is a line broken down; a negative number -n is the path ending at line n marked CLOSED; 0 is "Nothing closes yet". `pick` is
+ * number is a line broken down; a negative number -n is the path ending at line n marked CLOSED; 0 is "Nothing else closes" (only once the tree is fully grown). `pick` is
  * the line chosen to break down (own mode) and not yet given its result (0 for none). `verdict` is kept only when right. `cx` is the
  * student's counterexample, one entry for each letter (0 not chosen, 1 T, 2 F). Parts: the tree (rules), the closings, then (as the step
  * asks) the verdict and the counterexample.
