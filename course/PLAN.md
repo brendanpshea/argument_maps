@@ -5,7 +5,10 @@ built and is the model for the rest. This file records what the model is, what
 each remaining unit covers, and how a unit gets made.
 
 Audience: first-year students and late high-schoolers, many of them wary of
-anything that looks like math. No formal logic beyond unit 5.
+anything that looks like math. No formal logic beyond unit 5. Unit 5's notation (decided
+2026-12-20): operators in capitals (NOT, AND, OR, IF…THEN), letters for statements,
+parentheses, T and F in truth tables; no other symbols. Arguments carry their standard
+names (modus ponens and so on).
 
 ## What a lecture deck contains
 
@@ -237,7 +240,7 @@ argument pool (below).
 | 2 | Structure | Reasons that work alone, together, and in chains | Unstated premises | Sherlock Holmes and the dog that did nothing (2A); the problem of evil (2B) | Sugar tax; paid plasma; minimum wage | The cover test in full; finding the missing premise | A step type for standard form |
 | 3 | Objections and replies | Objecting to a premise or to the step | Replies, and when a debate is settled | 3A goes from objections to stated premises (Lovelace and Turing, 1950) to objections to the step, where the Lisbon argument from 2B returns for one block so its replies can be mapped onto the premise the class supplied | Can a chatbot understand? | Where does the objection land? | None (objections and rebuttals exist) |
 | 4 | Guarantee and likelihood | Deductive and inductive | Counterexamples | Black swans; Russell's chicken | None in 4B (the "every study shows…" slides are parked for units 6 and 9: `course/outlines/parked-u04-studies.md`) | Imagine the premises true: could the conclusion be false? | None (evaluate steps exist) |
-| 5 | If, only if, either-or | Conditionals; necessary and sufficient | Dilemmas and false dilemmas | Euthyphro | "If you have nothing to hide…"; "with us or against us" | Naming the pattern | Pattern-naming question |
+| 5 | NOT, AND, OR, IF | Four operators, truth tables, a first truth tree | Bigger trees, dilemmas and false dilemmas | Euthyphro | "If you have nothing to hide…"; "with us or against us" | Testing an argument with a truth tree | Truth table and truth tree steps |
 | 6 | Generalizing | From sample to population | Polls, anecdotes and hasty generalization | The 1936 *Literary Digest* poll | Online reviews; who gets studied in psychology | Three questions for a sample | Icon-array graphic |
 | 7 | Whom to trust | Authority and testimony | Consensus; attacking the person | Hume on miracles; Linus Pauling and vitamin C | Scientific consensus; influencers; the AI statement from unit 1 | Five questions for a source | None |
 | 8 | Analogy | How arguments from analogy work | Testing an analogy | Paley's watch (may point back briefly to the problem of evil in 2B: the same strategy from the other side); Thomson's violinist | Is social media like tobacco? Precedent in court | Listing likenesses and relevant differences | Side-by-side comparison layout |
