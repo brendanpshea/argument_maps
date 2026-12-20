@@ -289,3 +289,61 @@ cite.ref { font-style: normal; }
 .reveal .outcome-locator { position: absolute; left: 112px; bottom: 11px; right: 150px; margin: 0; z-index: 30; font-size: 15px; line-height: 24px; color: #4a5058; text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; pointer-events: none; }
 .reveal .outcome-locator[hidden] { display: none; }
 @media print { .reveal .outcome-locator { display: none; } }
+
+/* Truth tables (```truthtable) and truth trees (```tree), unit 5; see decks/README.md and src/logic. Text is large on purpose:
+   these are read from the back of a lecture hall. The letters of the formulas use the form grid's chip colours. */
+.reveal .slides section figure.truthtable { margin: 0.3em auto; }
+.reveal .tt-table { border-collapse: separate; border-spacing: 0; margin: 0 auto; font-size: 1.1em; }
+.reveal .tt-table th, .reveal .tt-table td { padding: 0.12em 0.7em; border: 2px solid #8a9099; text-align: center; line-height: 1.25; }
+.reveal .tt-table tbody tr:last-child td { border-bottom: 2px solid #8a9099; }
+.reveal .tt-table th { background: #f1efe8; font-weight: 700; }
+.reveal .tt-table .tt-formula { font-size: 0.7em; letter-spacing: 0.01em; }
+.reveal .tt-table .tt-formula .op { font-weight: 800; font-size: 0.8em; letter-spacing: 0.06em; margin: 0 0.15em; }
+.reveal .tt-table .tt-formula .chip { font-size: 1em; }
+.reveal .tt-table td.tt-in { background: #fafaf7; }
+.reveal .tt-table td.tt-out { border-left: 2px solid #8a9099; }
+.reveal .tt-table th.tt-letter + th.tt-formula, .reveal .tt-table td.tt-in:last-of-type + td.tt-out { border-left: 5px double #3d434b; }
+.reveal .tt-t { font-weight: 500; }
+.reveal .tt-f { font-weight: 800; display: inline-block; min-width: 1.15em; border: 2px solid currentColor; border-radius: 50%; line-height: 1.05; }
+.reveal .tt-mark { background: #fff1c2 !important; outline: 4px solid #3d434b; outline-offset: -4px; }
+.reveal .tt-key { font-size: 0.55em; margin-top: 0.5em; line-height: 1.7; }
+.reveal .tt-key .chip { font-size: 0.9em; }
+.reveal .tt-1 .tt-table { font-size: 1.1em; }
+
+.reveal .lt { font-weight: 800; }
+.reveal .lt-P { color: #2f66a3; } .reveal .lt-Q { color: #b5600d; } .reveal .lt-R { color: #2d7a34; } .reveal .lt-S { color: #7a3fa0; }
+.reveal figure.tree { --tfs: 0.95em; display: block; margin: 0.2em auto; font-size: var(--tfs); text-align: center; line-height: 1.2; }
+.reveal figure.tree-md { --tfs: 0.86em; }
+.reveal figure.tree-sm { --tfs: 0.7em; }
+.reveal figure.tree-xs { --tfs: 0.6em; }
+.reveal figure.tree-xxs { --tfs: 0.5em; }
+.reveal figure.tree .op { font-weight: 700; letter-spacing: 0.03em; }
+.reveal figure.tree .tree-body { display: flex; justify-content: center; }
+.reveal figure.tree .tn { display: flex; flex-direction: column; align-items: center; min-width: 0; }
+.reveal figure.tree .tl { position: relative; display: flex; align-items: baseline; justify-content: center; gap: 0.35em; padding: 0.06em 0.5em; border-radius: 0.4em; white-space: nowrap; }
+.reveal figure.tree .tl-num { font-size: 0.6em; font-weight: 700; color: #4a5058; min-width: 1.1em; text-align: right; }
+.reveal figure.tree .tl-f { font-weight: 500; }
+.reveal figure.tree .tl-check { font-weight: 800; color: #2d7a34; font-size: 0.8em; }
+.reveal figure.tree .tl-from { font-size: 0.5em; color: #4a5058; font-style: italic; }
+.reveal figure.tree .tl-words { position: absolute; left: 100%; top: 50%; transform: translateY(-50%); margin-left: 0.5em; width: max-content; max-width: 16em; white-space: normal; text-align: left; font-size: 0.5em; font-style: italic; color: #4a5058; line-height: 1.15; }
+.reveal figure.tree .tl-clash { display: none; }
+.reveal figure.tree .tl:has(.tl-clash:is(:not(.fragment), .visible)) { background: #fff1c2; outline: 3px solid #3d434b; outline-offset: -2px; }
+.reveal figure.tree .tl-blank { display: inline-block; min-width: 3.2em; border: 3px dashed #6b7078; border-radius: 0.3em; padding: 0 0.3em; background: #fff; }
+.reveal figure.tree .tl-blank:has(.tl-ft.visible) { border-style: solid; border-color: transparent; background: none; }
+.reveal figure.tree .tend { display: inline-block; margin: 0.15em 0 0.1em; padding: 0 0.6em; font-size: 0.62em; font-weight: 800; letter-spacing: 0.1em; border: 3px solid #3d434b; border-radius: 0.3em; line-height: 1.25; }
+.reveal figure.tree .tend-closed { background: #3d434b; color: #fff; }
+.reveal figure.tree .tend-open { border-style: dashed; background: #fff; }
+.reveal figure.tree .tend-cx { display: block; font-size: 0.8em; font-weight: 600; letter-spacing: 0; }
+.reveal figure.tree .tbr { display: flex; justify-content: center; align-items: flex-start; position: relative; padding-top: 0.55em; }
+.reveal figure.tree .tbr::before { content: ''; position: absolute; top: 0; left: 50%; height: 0.55em; border-left: 3px solid #5b6470; }
+.reveal figure.tree .tarm { position: relative; display: flex; flex-direction: column; align-items: center; padding: 0.5em 0.3em 0; flex: 0 1 auto; min-width: 0; }
+.reveal figure.tree .tarm::before { content: ''; position: absolute; top: 0; left: 50%; height: 0.5em; border-left: 3px solid #5b6470; }
+.reveal figure.tree .tarm::after { content: ''; position: absolute; top: 0; left: 0; right: 0; border-top: 3px solid #5b6470; }
+.reveal figure.tree .tarm:first-child::after { left: 50%; }
+.reveal figure.tree .tarm:last-child::after { right: 50%; }
+.reveal figure.tree .tbr::after { content: ''; display: none; }
+.reveal figure.tree .tverdict { margin: 0.5em auto 0; font-size: 0.8em; }
+.reveal figure.tree .tv-line { display: inline-block; margin: 0; padding: 0 0.8em; font-weight: 800; border: 3px solid #3d434b; border-radius: 1em; }
+.reveal figure.tree .tv-invalid .tv-line { border-style: dashed; }
+.reveal figure.tree .tv-cx { display: block; margin-top: 0.3em; font-size: 0.8em; }
+.reveal figure.tree .tv-letters { font-weight: 700; margin-left: 0.4em; }

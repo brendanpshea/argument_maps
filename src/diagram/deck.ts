@@ -15,6 +15,8 @@ import { parseForm, renderFormFigure, type FormBlock } from '../groups/formBlock
 import { parseWorld, renderWorldFigure } from '../groups/world';
 import { isStatementForm, parseStatementForm, renderStatementFormFigure, type StatementFormBlock } from '../statements/formBlock';
 import { parseCases, renderCasesFigure } from '../statements/cases';
+import { parseTruthTable, renderTruthTableFigure } from '../logic/truthTableBlock';
+import { parseTree, renderTreeFigure } from '../logic/treeBlock';
 
 /** One ```argmap or ```flow block in a deck, numbered from 1 in the order they appear (one sequence for both). */
 export interface DeckDiagram {
@@ -159,6 +161,8 @@ const VENN_FENCE = /^```venn(?![\w-])[ \t]*([^\n]*)\n([\s\S]*?)^```[ \t]*$/gm;
 
 const FORM_FENCE = /^```form(?![\w-])[ \t]*([^\n]*)\n([\s\S]*?)^```[ \t]*$/gm;
 const CASES_FENCE = /^```cases(?![\w-])[ \t]*([^\n]*)\n([\s\S]*?)^```[ \t]*$/gm;
+const TRUTHTABLE_FENCE = /^```truthtable(?![\w-])[ \t]*([^\n]*)\n([\s\S]*?)^```[ \t]*$/gm;
+const TREE_FENCE = /^```tree(?![\w-])[ \t]*([^\n]*)\n([\s\S]*?)^```[ \t]*$/gm;
 const WORLD_FENCE = /^```world(?![\w-])[ \t]*([^\n]*)\n([\s\S]*?)^```[ \t]*$/gm;
 
 const PASSAGE_FENCE = /^```passage(?![\w-])[ \t]*([^\n]*)\n([\s\S]*?)^```[ \t]*$/gm;
@@ -338,8 +342,39 @@ export function buildDeck(
     }
     return `\n${renderCasesFigure(block)}\n`;
   });
+  // ```truthtable and ```tree blocks (src/logic): truth tables and truth trees for unit 5.
+  let tableCount = 0;
+  const withTables = withCases.replace(TRUTHTABLE_FENCE, (_, info: string, body: string, offset: number) => {
+    const index = ++tableCount;
+    const problems: string[] = [];
+    if (info.trim()) problems.push(`unknown option "${info.trim()}" (a truthtable block has no options on its first line)`);
+    const { block, errors: found } = parseTruthTable(body);
+    problems.push(...found);
+    if (!block || problems.length) {
+      const slide = slideAt(withCases, offset);
+      for (const message of problems) errors.push({ slide, message: `truth table ${index}: ${message}` });
+      const list = problems.map((e) => `<li>${esc(e)}</li>`).join('');
+      return `\n<div class="argmap-error"><strong>Truth table ${index} has errors:</strong><ul>${list}</ul></div>\n`;
+    }
+    return `\n${renderTruthTableFigure(block)}\n`;
+  });
+  let treeCount = 0;
+  const withTrees = withTables.replace(TREE_FENCE, (_, info: string, body: string, offset: number) => {
+    const index = ++treeCount;
+    const problems: string[] = [];
+    if (info.trim()) problems.push(`unknown option "${info.trim()}" (a tree block has no options on its first line)`);
+    const { block, errors: found } = parseTree(body);
+    problems.push(...found);
+    if (!block || problems.length) {
+      const slide = slideAt(withTables, offset);
+      for (const message of problems) errors.push({ slide, message: `truth tree ${index}: ${message}` });
+      const list = problems.map((e) => `<li>${esc(e)}</li>`).join('');
+      return `\n<div class="argmap-error"><strong>Truth tree ${index} has errors:</strong><ul>${list}</ul></div>\n`;
+    }
+    return `\n${renderTreeFigure(block)}\n`;
+  });
   const diagrams: DeckDiagram[] = [];
-  const withDiagrams = withCases.replace(FENCE, (_, type: 'argmap' | 'flow', info: string, body: string) => {
+  const withDiagrams = withTrees.replace(FENCE, (_, type: 'argmap' | 'flow', info: string, body: string) => {
     const index = diagrams.length + 1;
     const options = parseOptions(info);
     let result: { diagram?: Diagram; chart?: FlowChart; errors: string[] };

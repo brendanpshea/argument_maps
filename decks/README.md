@@ -368,6 +368,76 @@ premises leave open: valid" or "…false in a case the premises leave open: inva
 not named, a missing denial, a fourth letter) appear on the slide and in `npm run check:decks` with the slide number. The table
 fits a 1280x720 slide under a heading and about two lines of text; the chapter page and the handout show the final state.
 
+### Truth tables (`truthtable`)
+
+A `truthtable` block draws a truth table for one or more formulas. It defines an operator (unit 5); it is never used to test an
+argument (that is what trees are for). Parser and drawing: `src/logic/truthTableBlock.ts`; the formulas are read by
+`src/logic/formula.ts`.
+
+````markdown
+```truthtable
+P: you pass | you do not pass
+Q: I buy you dinner | I do not buy you dinner
+columns: P AND Q @1 | P OR Q @2 | IF P THEN Q @3
+mark: IF P THEN Q: 2
+```
+````
+
+| Line | Meaning |
+|---|---|
+| `P: words \| denial` | Optional key, shown under the table. The denial is not used here but is allowed, so a deck can share its letter lines with a `tree`. |
+| `columns: P AND Q @1 \| …` | One or more formulas. `@n` is the click on which a column's T and F appear (no `@`: visible at once). One letter gives two rows, two letters four, in the fixed order TT, TF, FT, FF. A third letter is a deck error ("tables in this course have two letters"). |
+| `mark: IF P THEN Q: 2` | Highlights those rows (numbers from 1, comma separated) in that column: the "one false row". The formula must be one of the columns. |
+| `rows: click` | Reveal the table one row a click instead. Cannot be combined with `@` on the columns. |
+
+Formulas are written with capitalized operators, letters (any single capital) and parentheses: `NOT P`, `P AND Q`, `P OR Q`,
+`IF P THEN Q`, `NOT (P AND Q)`, `IF (P AND Q) THEN R`, `NOT NOT P`. NOT binds tightest; `AND` and `OR` are never mixed without
+parentheses (an error that says so); an IF inside anything else needs parentheses. OR is inclusive. No arrows, wedges or tildes
+appear anywhere. T and F differ by more than colour (F is bold in a ring) and each cell carries "true" or "false" for a screen
+reader. A header cell shows the formula with the operators as small bold capitals and each letter as the same coloured chip as the
+statement `form` grid.
+
+### Truth trees (`tree`)
+
+A `tree` block draws a truth tree grown one rule a click. The tree is computed by the engine in `src/logic/tree.ts` (seven rules,
+closing, verdict, counterexample); the block only chooses what to show when. Parser and drawing: `src/logic/treeBlock.ts`.
+
+````markdown
+```tree
+P: there is a leak under our road | there is no leak under our road
+Q: all our water bills go up | our water bills do not all go up
+premises: IF P THEN Q "If there were a leak, all our bills would go up" | Q "Our bills have gone up"
+so: P "So there is a leak"
+order: 1
+blanks: 5, 6
+```
+````
+
+| Line | Meaning |
+|---|---|
+| `P: words \| denial` | What each letter stands for, used for the counterexample in words ("there is no leak under our road; all our water bills go up"). The denial is optional (without it the words read "it is not the case that …"). Give every letter or none (with none, only the letters "P is F, Q is T" are shown). |
+| `premises: IF P THEN Q "…" \| Q` and `so: P` | An argument. The block writes the line `NOT (conclusion)` itself, labelled "NOT the conclusion" (the negation of `NOT P` is `NOT NOT P`, so the NOT NOT rule gets used). A quoted ordinary wording after a formula is shown small beside its line. |
+| `lines: P AND Q \| …` | Instead of `premises:`/`so:`: a bare list of starting lines (puzzles; rule slides). The verdict then reads "Every path is CLOSED: these lines cannot all be true" or "A path is OPEN: these lines can all be true". |
+| `order: 1, 3` | Line numbers to break down first, one a click (lines are numbered 1, 2, 3 … in the order they are written, across the whole tree). Anything left is broken down in the engine's own order (stack rules before branching rules, lowest line first). A line that cannot be broken down at that point is a deck error. |
+| `start: click` | The premises appear on click 1 and the NOT-conclusion line on click 2 (a `lines:` tree: all lines on click 1). Otherwise the starting lines are visible at once. |
+| `stop: n` | End after n rule applications, with no verdict (for rule slides: `lines: P AND Q` with `stop: 1`). |
+| `verdict: off` | No verdict line and no OPEN marks. `rule: off` hides the "from n" notes. |
+| `blanks: 5, 6` | These lines are drawn as empty boxes until the last click (for "your turn" slides). |
+
+The starting lines are on screen at once. Then **one rule application a click**: the used line gets its check mark, the new lines
+appear on every open path below it with a small "from 3" note, and a path that closes gets CLOSED with the two clashing lines
+outlined and shaded. The last click shows the verdict and, under an open path, its counterexample. A path is CLOSED when it holds
+a formula and its negation; it is OPEN when it is not closed and every compound line on it has been broken down.
+
+The seven rules: `NOT NOT A` gives `A`; `A AND B` stacks `A`, `B`; `A OR B` branches `A` | `B`; `IF A THEN B` branches `NOT A` | `B`;
+`NOT (A AND B)` branches `NOT A` | `NOT B`; `NOT (A OR B)` stacks `NOT A`, `NOT B`; `NOT (IF A THEN B)` stacks `A`, `NOT B`.
+
+Layout: a real tree, branches side by side, drawn in HTML so the type stays large. The size is chosen from the tree's estimated
+width and height and shrinks in steps only when it must (`lg` for a tree of about six lines under a two-line passage, `md` for a
+12-line, 4-path tree on a slide of its own, then `sm`, `xs`, `xxs`). A screen reader gets the finished tree as a nested list (the
+drawn tree is hidden from it). The chapter page and handout show the final state. `npm run check:decks` counts neither block's text
+as slide words, and reports their errors with the slide number.
+
 ### World tables (cases, crossing out, and a truth table)
 
 A `world` block shows the test for validity as a table of **cases**: each row is one way things could be, named in words.
