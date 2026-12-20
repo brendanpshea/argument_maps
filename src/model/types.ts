@@ -4,6 +4,8 @@ import type { GroupId, Names, Region, Statement } from '../groups/model';
 import type { VennBlock } from '../groups/venn';
 import type { WorldBlock, WorldRow } from '../groups/world';
 import type { CasesBlock, CasesRow } from '../statements/cases';
+import type { Formula } from '../logic/formula';
+import type { LetterKey } from '../logic/html';
 import type { Key as StatementKey, Letter as StatementLetter, Statement as FormStatement } from '../statements/model';
 
 export type RelationType = 'support' | 'objection' | 'explanation';
@@ -82,10 +84,10 @@ export interface Mistake {
   message: string;
 }
 
-export type StepTask = 'conclusion' | 'structure' | 'reword' | 'evaluate' | 'quiz' | 'venn' | 'count' | 'counterexample' | 'world' | 'cases';
+export type StepTask = 'conclusion' | 'structure' | 'reword' | 'evaluate' | 'quiz' | 'venn' | 'count' | 'counterexample' | 'world' | 'cases' | 'table' | 'tree';
 
 /** Steps with no map: the student answers questions or draws a picture. */
-export const isActivityTask = (t: StepTask) => t === 'quiz' || t === 'venn' || t === 'count' || t === 'counterexample' || t === 'world' || t === 'cases';
+export const isActivityTask = (t: StepTask) => t === 'quiz' || t === 'venn' || t === 'count' || t === 'counterexample' || t === 'world' || t === 'cases' || t === 'table' || t === 'tree';
 
 export type InferenceType = 'deductive' | 'inductive';
 export type InferenceQuality = 'valid' | 'invalid' | 'strong' | 'weak';
@@ -392,7 +394,78 @@ export interface CasesState {
   misses: number[];
 }
 
-export type ActivityState = VennState | CountState | CounterexampleState | WorldState | CasesState;
+/** A `task: table` step as compiled: truth table columns for the student to fill in (src/logic/tableStep.ts). */
+export interface TableStepData {
+  /** One or two capital letters, alphabetical. */
+  letters: string[];
+  /** What each letter stands for (empty when the lesson gives no key). */
+  key: Record<string, LetterKey>;
+  /** Columns shown already filled in, then the columns the student fills in, one at a time. */
+  given: Formula[];
+  columns: Formula[];
+  /** The rows in the course's fixed order (TT, TF, FT, FF): each letter's value. */
+  rows: boolean[][];
+  /** The key: givenValues[g][row] and answers[c][row]. */
+  givenValues: boolean[][];
+  answers: boolean[][];
+  /** Author's message `cells`: replaces the automatic one for a wrong row. */
+  hints: Record<string, string>;
+}
+
+/**
+ * A student's work on a table step. `cells` is column-major (column c, row r at c * rows + r): 0 not answered, 1 T, 2 F. One part for
+ * each column the student fills in; a part that is right is locked and shows the key.
+ */
+export interface TableState {
+  kind: 'table';
+  cells: number[];
+  right: boolean[];
+  misses: number[];
+}
+
+/** A `task: tree` step as compiled: a truth tree the student grows by choosing lines and what they become (src/logic/treeStep.ts). */
+export interface TreeStepData {
+  /** `guided`: the app chooses the line to break down (stack before branch); `own`: the student does. */
+  mode: 'guided' | 'own';
+  /** `basic`: only the four rules of lecture 5A are on the rule card (and the tree may use only those). */
+  rules: 'basic' | 'all';
+  /** What follows the tree: the verdict; the verdict and (for an invalid argument) the counterexample; or nothing. */
+  ask: 'verdict' | 'counterexample' | 'none';
+  /** An argument (premises, then NOT conclusion) or a bare list of starting lines. */
+  argument: boolean;
+  /** The starting lines (for an argument the last is NOT the conclusion), with the ordinary words shown beside them. */
+  start: Formula[];
+  words: (string | undefined)[];
+  /** The conclusion's own wording (the last starting line is NOT the conclusion). */
+  conclusionWords?: string;
+  key: Record<string, LetterKey>;
+  letters: string[];
+  /** Rule applications (in the engine's own order) already made when the step opens. */
+  done: number;
+  /** The key: does every path close (a valid argument; for bare lines, "they cannot all be true")? */
+  valid: boolean;
+  /** Author's messages: `result`, `close`, `verdict`, `counterexample`. They replace the automatic ones. */
+  hints: Record<string, string>;
+}
+
+/**
+ * A student's work on a tree step. `moves` is the history, in order, and everything else on the screen follows from it: a positive
+ * number is a line broken down; a negative number -n is the path ending at line n marked CLOSED; 0 is "Nothing closes yet". `pick` is
+ * the line chosen to break down (own mode) and not yet given its result (0 for none). `verdict` is kept only when right. `cx` is the
+ * student's counterexample, one entry for each letter (0 not chosen, 1 T, 2 F). Parts: the tree (rules), the closings, then (as the step
+ * asks) the verdict and the counterexample.
+ */
+export interface TreeState {
+  kind: 'tree';
+  moves: number[];
+  pick: number;
+  verdict: 'valid' | 'invalid' | null;
+  cx: number[];
+  right: boolean[];
+  misses: number[];
+}
+
+export type ActivityState = VennState | CountState | CounterexampleState | WorldState | CasesState | TableState | TreeState;
 
 /** When a coach instruction is done. Claim ids as in the lesson file. */
 export type CoachCondition =
@@ -438,6 +511,10 @@ export interface Step {
   statementCx?: StatementCxData;
   /** Cases steps: the table of cases and its key. */
   cases?: CasesStepData;
+  /** Table steps: the columns to fill in and their key. */
+  table?: TableStepData;
+  /** Tree steps: the starting lines and how the student works. */
+  tree?: TreeStepData;
   /** Shown once the step is right (venn, count, counterexample, world, structure, conclusion and evaluate steps). */
   explain?: string;
   /** Conclusion and structure steps: instructions shown one at a time (empty if the step is not coached). */

@@ -169,16 +169,28 @@ export const leaves = allLeaves;
 // ---------------------------------------------------------------------------------------------
 // Closing
 
-/** A clash among the given lines: a formula and its negation (any formula). The pair is [earlier, later] by position in the list. */
+/**
+ * A clash among the given lines: a formula and its negation (any formula). The pair is [earlier, later] by position in the list.
+ * When a path holds several clashes, the one between the simplest statements is reported (P against NOT P, rather than
+ * NOT P against NOT NOT P), since that is the one a student should point at.
+ */
 export function clashOn(tree: Tree, nums: number[]): [number, number] | null {
+  let best: [number, number] | null = null;
+  let bestSize = Infinity;
   for (let j = 1; j < nums.length; j++) {
     for (let i = 0; i < j; i++) {
       const a = lineOf(tree, nums[i]).formula;
       const b = lineOf(tree, nums[j]).formula;
-      if ((b.kind === 'not' && sameFormula(b.a, a)) || (a.kind === 'not' && sameFormula(a.a, b))) return [nums[i], nums[j]];
+      const plain = b.kind === 'not' && sameFormula(b.a, a) ? a : a.kind === 'not' && sameFormula(a.a, b) ? b : null;
+      if (!plain) continue;
+      const size = JSON.stringify(plain).length;
+      if (size < bestSize) {
+        best = [nums[i], nums[j]];
+        bestSize = size;
+      }
     }
   }
-  return null;
+  return best;
 }
 
 function pathStatus(tree: Tree, leaf: number): Path {

@@ -80,6 +80,11 @@ const clearedActivity = (s: ActivityState): ActivityState => {
     case 'cases':
       // A cases step's key columns are filled in again when the state is fitted to the step.
       return { kind: 'cases', cells: s.cells.map(() => 0), verdict: null, pick: null, right, misses };
+    case 'table':
+      return { kind: 'table', cells: s.cells.map(() => 0), right, misses };
+    case 'tree':
+      // A tree step's work is its history: clearing it starts the tree again.
+      return { kind: 'tree', moves: [], pick: 0, verdict: null, cx: s.cx.map(() => 0), right, misses };
   }
 };
 
@@ -112,6 +117,8 @@ function validActivity(a: unknown): a is ActivityState {
   if (s.kind === 'count') return Array.isArray(s.picks) && s.picks.length === (s.right as unknown[]).length && s.picks.every((p) => p === null || isCount(p));
   if (s.kind === 'counterexample') return Array.isArray(s.picks) && s.picks.every((p) => p === null || typeof p === 'string') && (s.show === null || isCount(s.show)) && (s.formPick === null || isCount(s.formPick));
   if (s.kind === 'cases') return Array.isArray(s.cells) && s.cells.every((c) => c === 0 || c === 1) && (s.verdict === null || s.verdict === 'valid' || s.verdict === 'invalid') && (s.pick === null || isCount(s.pick));
+  if (s.kind === 'table') return Array.isArray(s.cells) && s.cells.every((c) => c === 0 || c === 1 || c === 2);
+  if (s.kind === 'tree') return Array.isArray(s.moves) && s.moves.every((m) => Number.isInteger(m)) && isCount(s.pick) && (s.verdict === null || s.verdict === 'valid' || s.verdict === 'invalid') && Array.isArray(s.cx) && s.cx.every((c) => c === 0 || c === 1 || c === 2);
   if (s.kind === 'world') return Array.isArray(s.cells) && s.cells.every((c) => c === 0 || c === 1) && (s.pick === null || isCount(s.pick));
   return false;
 }

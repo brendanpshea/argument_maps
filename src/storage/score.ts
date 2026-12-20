@@ -81,6 +81,13 @@ export const worldPartWeights = (mode: 'fill' | 'read') => (mode === 'fill' ? [2
  * "valid or invalid", then "which case is the counterexample" (invalid arguments only).
  */
 export const casesWeights = (mode: 'fill' | 'read', columns: number, valid: boolean) => new Array((mode === 'fill' ? columns : 1) + (valid ? 1 : 2)).fill(1) as number[];
+/** A table step: each column the student fills in is worth 1 point. */
+export const tableWeights = (columns: number) => new Array(columns).fill(1) as number[];
+/**
+ * A tree step: the tree (every rule application, as one part) 2, the closing of paths 1, then the verdict 1 (when asked) and the
+ * counterexample 1 (asked for, and the argument is invalid).
+ */
+export const treeWeights = (ask: 'verdict' | 'counterexample' | 'none', valid: boolean): number[] => [2, 1, ...(ask === 'none' ? [] : [1]), ...(ask === 'counterexample' && !valid ? [1] : [])];
 /** Every part of a count step is worth 1 point. */
 export const countWeights = (ask: unknown[]) => ask.map(() => 1);
 
@@ -93,6 +100,8 @@ const activityWeights = (step: ScoredStep): number[] => {
   }
   if (step.task === 'world') return worldPartWeights(step.world?.mode ?? 'fill');
   if (step.task === 'cases') return casesWeights(step.cases?.mode ?? 'fill', step.cases?.columns ?? 1, step.cases?.valid ?? false);
+  if (step.task === 'table') return tableWeights(step.table?.columns.length ?? 1);
+  if (step.task === 'tree') return treeWeights(step.tree?.ask ?? 'counterexample', step.tree?.valid ?? false);
   return countWeights(step.count?.ask ?? []);
 };
 
@@ -108,7 +117,7 @@ export function activityCredit(weights: number[], misses: number[], grading: Gra
   return weights.reduce((n, w, i) => n + w * questionCredit(misses[i] ?? 0, grading), 0) / total;
 }
 
-type ScoredStep = { task: StepTask; questions?: Pick<Question, 'poll'>[]; venn?: { mode: 'draw' | 'read' }; count?: { ask: unknown[] }; counterexample?: { valid: boolean; findForm?: unknown }; statementCx?: { valid: boolean; findForm?: unknown }; world?: { mode: 'fill' | 'read' }; cases?: { mode: 'fill' | 'read'; columns: number; valid: boolean } };
+type ScoredStep = { task: StepTask; questions?: Pick<Question, 'poll'>[]; venn?: { mode: 'draw' | 'read' }; count?: { ask: unknown[] }; counterexample?: { valid: boolean; findForm?: unknown }; statementCx?: { valid: boolean; findForm?: unknown }; world?: { mode: 'fill' | 'read' }; cases?: { mode: 'fill' | 'read'; columns: number; valid: boolean }; table?: { columns: unknown[] }; tree?: { ask: 'verdict' | 'counterexample' | 'none'; valid: boolean } };
 
 /** The lesson score, 0–100: every step is worth the same, and earns credit only once passed. */
 export function lessonScore(
@@ -121,7 +130,7 @@ export function lessonScore(
   const credit = (step: (typeof lesson.steps)[number], i: number) => {
     const passed = progress.scores[i] === 1;
     if (step.task === 'quiz') return passed ? quizCredit(step.questions ?? [], progress.quiz?.[i]?.misses ?? [], grading) : 0;
-    if (step.task === 'venn' || step.task === 'count' || step.task === 'counterexample' || step.task === 'world' || step.task === 'cases') {
+    if (step.task === 'venn' || step.task === 'count' || step.task === 'counterexample' || step.task === 'world' || step.task === 'cases' || step.task === 'table' || step.task === 'tree') {
       const weights = activityWeights(step);
       return passed ? activityCredit(weights, progress.activity?.[i]?.misses ?? [], grading) : 0;
     }
@@ -141,7 +150,7 @@ export function scoreFloor(lesson: { grading?: Grading; steps: ScoredStep[] }, m
     misses: lesson.steps.map(() => misses),
     quiz: lesson.steps.map((s) => (s.task === 'quiz' ? { picks: [], right: [], misses: (s.questions ?? []).map(() => misses) } : null)),
     activity: lesson.steps.map((s) =>
-      s.task === 'venn' || s.task === 'count' || s.task === 'counterexample' || s.task === 'world' || s.task === 'cases'
+      s.task === 'venn' || s.task === 'count' || s.task === 'counterexample' || s.task === 'world' || s.task === 'cases' || s.task === 'table' || s.task === 'tree'
         ? ({ kind: s.task, shaded: [], picks: [], cells: [], mark: null, verdict: null, show: null, formPick: null, pick: null, right: [], misses: activityWeights(s).map(() => misses) } as unknown as ActivityState)
         : null,
     ),

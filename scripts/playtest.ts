@@ -54,6 +54,11 @@
  *                 (read mode: only "1"), the cases it rules out; "verdict": is the conclusion true in every case left (valid) or not
  *                 (invalid); "case": the counterexample case (asked only once an invalid verdict is right). A call checks the parts
  *                 in order and stops at the first one that is wrong.
+ *   table step    {"columns":{"1":["T","F","F","T"]}}   the open column, one "T" or "F" for each row (rows in order TT, TF, FT, FF); columns are numbered from 1
+ *                 (only the ones the student fills in). A call checks the columns in order and stops at the first one that is wrong.
+ *   tree step     {"do":"result 2"} or {"do":["break 3","result 2","close 7 2 5","nothing","verdict invalid","counterexample P=T Q=F"]}   one action or a list, applied in
+ *                 order, stopping at the first that is wrong. break <line> (own mode); result <option number> (what the line becomes); close <the line the path ends at>
+ *                 <line> <line> (the two lines that contradict); nothing ("Nothing closes yet"); verdict valid|invalid; counterexample P=T Q=F (or set P T ... then check).
  *   quiz          {"1":2,"2":[1,3],"3":"Straw man"}   keyed by question number; an option number
  *                 (or its exact text), a list of them for "choose all that apply".
  *   Not playable in text: highlight claim mode and reword steps.
@@ -72,6 +77,10 @@ import { coachProgress } from '../src/grading/coach';
 import { feedbackText, canCheckCount, canCheckVenn, casesFraction, casesPassed, casesStage, checkCases, checkCount, checkCounterexample, checkStatementCx, checkVenn, checkWorld, counterexampleFraction, counterexampleFractionStatement, counterexamplePassed, countFraction, countPassed, normalizeCases, normalizeCount, normalizeCounterexample, normalizeStatementCx, normalizeVenn, normalizeWorld, vennFraction, vennPassed, worldFraction, worldPassed } from '../src/grading/activity';
 import { canCheckTerms, differentNote, filledSentences, formText, keyAnswer as cxKeyAnswer, keyText, partsOf, termLabel } from '../src/groups/counterexampleStep';
 import { openCases, rowLabel, verdictLine } from '../src/groups/worldStep';
+import { cellAt, checkTable, normalizeTable, tableFraction, tablePassed, tableStage } from '../src/logic/tableStep';
+import { actTree, ALL_RULES, BASIC_RULES, modelActions, normalizeTree, emptyTreeState, resultOptions, RULE_NAMES, tinyWords, treeFraction, treeParts, treePassed, treeText, verdictLine as treeVerdictLine, viewTree, whyChosen, type TreeAction, type TreeView } from '../src/logic/treeStep';
+import { formatFormula } from '../src/logic/formula';
+import { applicable, lineOf, paths } from '../src/logic/tree';
 import { casesParts, rowLabel as casesRowLabel, ruledOutBy, verdictLine as casesVerdictLine } from '../src/statements/casesStep';
 import { complete as stmtComplete, filledSentences as stmtFilled, formText as stmtFormText, keyText as stmtKeyText, statementKeyAnswer } from '../src/statements/counterexampleStep';
 import { formatStatement } from '../src/statements/model';
@@ -84,7 +93,7 @@ import { ESCAPE, ESCAPE_TASKS } from '../src/storage/score';
 import { stableShuffle } from '../src/model/shuffle';
 import { vocab } from '../src/model/vocab';
 import * as ops from '../src/model/ops';
-import { emptyMap, isBank, QUALITIES, partIndexOf, partOf, type ArgumentMap, type ActivityState, type ClaimSource, type Lesson, type QuizState, type RelationType, type Step } from '../src/model/types';
+import { emptyMap, isBank, QUALITIES, partIndexOf, partOf, type ArgumentMap, type ActivityState, type ClaimSource, type Lesson, type QuizState, type RelationType, type Step, type TreeStepData } from '../src/model/types';
 
 const ROOT = resolve(import.meta.dirname, '..');
 const SCRATCH = process.env.PLAYTEST_DIR ?? join(tmpdir(), 'playtest');
@@ -790,6 +799,225 @@ function answerCases(lesson: Lesson, i: number, raw: unknown, prior: ActivitySta
   return { text: [head, ...status, ...lines, ...extra].join('\n'), correct: passed, score: casesFraction(d, state), activity: state };
 }
 
+// ---------------------------------------------------------------- table steps
+
+function tableText(step: Step, state?: ReturnType<typeof normalizeTable>): string[] {
+  const d = step.table!;
+  const head = [...d.letters, ...d.given.map(formatFormula), ...d.columns.map((c) => formatFormula(c))].join(' | ');
+  const out = [`  ${head}`];
+  d.rows.forEach((row, r) => {
+    const cells = [
+      ...row.map((v) => (v ? 'T' : 'F')),
+      ...d.givenValues.map((col) => (col[r] ? 'T' : 'F')),
+      ...d.columns.map((_, c) => {
+        const v = state?.cells[cellAt(d, c, r)] ?? 0;
+        return v === 1 ? 'T' : v === 2 ? 'F' : '?';
+      }),
+    ];
+    out.push(`  Row ${r + 1}: ${cells.join(' | ')}`);
+  });
+  return out;
+}
+
+function renderTable(step: Step): string[] {
+  const d = step.table!;
+  const out: string[] = ['', 'THE TABLE (each row is one way things could be; T = true, F = false; the "?" cells are the ones you fill in, one column at a time)'];
+  for (const l of d.letters) if (d.key[l]) out.push(`  ${l} stands for: ${d.key[l].text}${d.key[l].denial ? `  (F: ${d.key[l].denial})` : ''}`);
+  out.push(...tableText(step));
+  out.push('', 'ANSWER FORMAT', `Fill in the open column, rows 1 to ${d.rows.length}, as T or F. A call checks the columns in order and stops at the first one that is wrong. Columns are numbered from 1 (only the ones you fill in).`, `  (the shape only, not an answer: {"columns":{${d.columns.map((_, k) => `"${k + 1}":[${d.rows.map(() => '"T"|"F"').join(',')}]`).join(',')}}})`);
+  return out;
+}
+
+function answerTable(lesson: Lesson, i: number, raw: unknown, prior: ActivityState | undefined): Outcome {
+  const d = lesson.steps[i].table!;
+  const fail = (text: string): Outcome => ({ text, correct: false, score: 0, invalid: true });
+  const shape = 'e.g. {"columns":{"1":["T","F","F","T"]}}';
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return fail(`The answer must be a JSON object, ${shape}`);
+  const cols = (raw as Json).columns;
+  if (!cols || typeof cols !== 'object' || Array.isArray(cols)) return fail(`"columns" is an object keyed by column number, ${shape}`);
+  let state = normalizeTable(d, prior);
+  const supplied = new Set<number>();
+  const locked: string[] = [];
+  for (const [key, values] of Object.entries(cols as Json)) {
+    const c = Number(key) - 1;
+    if (!Number.isInteger(c) || c < 0 || c >= d.columns.length) return fail(`"columns" has columns 1 to ${d.columns.length}, not "${key}".`);
+    if (!Array.isArray(values) || values.length !== d.rows.length) return fail(`Column ${key} needs a list of ${d.rows.length} values, one for each row, each "T" or "F".`);
+    const cells = values.map((v) => (v === true || String(v).trim().toUpperCase() === 'T' ? 1 : v === false || String(v).trim().toUpperCase() === 'F' ? 2 : 0));
+    if (cells.includes(0)) return fail(`Column ${key}: every value is "T" or "F".`);
+    if (state.right[c]) {
+      locked.push(`column ${key}`);
+      continue;
+    }
+    cells.forEach((v, r) => (state.cells[cellAt(d, c, r)] = v));
+    supplied.add(c);
+  }
+  if (!supplied.size) return fail(`Give the column now open (${shape}).`);
+  const lines: string[] = [];
+  for (let n = 0; n < 6; n++) {
+    const stage = tableStage(state);
+    if (stage === null) break;
+    if (!supplied.has(stage)) {
+      if (n === 0) return fail(`The column now open is column ${stage + 1} (${formatFormula(d.columns[stage])}); answer that one first.`);
+      break;
+    }
+    const out = checkTable(d, state, ESCAPE.hintAfter);
+    state = out.state;
+    if (out.feedback && !out.feedback.right) {
+      lines.push(`Column ${stage + 1} (${formatFormula(d.columns[stage])}): ${wrongLine(out.feedback.message)}`);
+      break;
+    }
+  }
+  const passed = tablePassed(state);
+  const status = d.columns.map((c, k) => `Column ${k + 1} (${formatFormula(c)}): ${state.right[k] ? '✓ right (locked)' : '✗ not right yet'}`);
+  if (locked.length) lines.push(`Not changed (already right and locked): ${locked.join(', ')}.`);
+  const head = `Result: ${state.right.filter(Boolean).length} of ${state.right.length} columns right${passed ? '. Step complete.' : '. Fix what is marked ✗ and check again.'}`;
+  return { text: [head, ...status, ...lines, '', 'THE TABLE NOW', ...tableText(lesson.steps[i], state), ...(passed && lesson.steps[i].explain ? ['', lesson.steps[i].explain!] : [])].join('\n'), correct: passed, score: tableFraction(state), activity: state };
+}
+
+// ---------------------------------------------------------------- tree steps
+
+/** What the student is asked now, with the choices as the app draws them. */
+function treeNext(d: TreeStepData, view: TreeView, state: ReturnType<typeof normalizeTree>): string[] {
+  const out: string[] = [];
+  switch (view.phase) {
+    case 'line':
+      out.push(`NOW: choose a line to break down (own mode). Lines you can tap to break down: ${applicable(view.tree).join(', ') || 'none'}. Answer {"do":"break <line number>"}.`);
+      break;
+    case 'result': {
+      const { options } = resultOptions(view.tree, view.target!);
+      out.push(`NOW: line ${view.target}, ${formatFormula(lineOf(view.tree, view.target!).formula)}. ${d.mode === 'guided' ? `${whyChosen(view.tree, view.target!)} ` : ''}What does it become? Answer {"do":"result <option number>"}.`);
+      options.forEach((o, k) => out.push(`   Option ${k + 1} (${o.shape}): ${tinyWords(o.shape, o.lines)}`));
+      break;
+    }
+    case 'close': {
+      const open = paths(view.tree).filter((p) => !view.marks.has(p.leaf));
+      out.push(`NOW: close paths. Does any path hold a statement and its NOT? To close one: {"do":"close <the line number the path ends at> <line> <line>"} (the two lines that contradict). Paths that are not marked CLOSED end at line${open.length === 1 ? '' : 's'}: ${open.map((p) => p.leaf).join(', ')}. If none closes: {"do":"nothing"}.`);
+      break;
+    }
+    case 'verdict':
+      out.push(`NOW: the tree is finished (nothing left to break down). ${d.argument ? 'Is the argument valid (every path CLOSED) or invalid (some path OPEN)?' : 'Can the starting lines all be true (a path is OPEN) or not (every path CLOSED)?'} Answer {"do":"verdict valid"} (every path CLOSED) or {"do":"verdict invalid"} (some path OPEN).`);
+      break;
+    case 'cx': {
+      out.push(`NOW: ${d.argument ? 'the counterexample' : 'a way they can all be true'}: choose T or F for each letter so that ${d.argument ? 'the premises are true and the conclusion false' : 'every starting line is true'}. Answer {"do":"counterexample ${d.letters.map((l) => `${l}=T|F`).join(' ')}"}.`);
+      for (const l of d.letters) if (d.key[l]) out.push(`   ${l}: T means "${d.key[l].text}"; F means "${d.key[l].denial ?? `it is not the case that ${d.key[l].text}`}"`);
+      if (state.cx.some(Boolean)) out.push(`   (chosen so far: ${d.letters.map((l, k) => `${l}=${state.cx[k] === 1 ? 'T' : state.cx[k] === 2 ? 'F' : '?'}`).join(' ')})`);
+      break;
+    }
+    case 'done':
+      out.push(`DONE. ${treeVerdictLine(d, view.tree)}`);
+  }
+  return out;
+}
+
+function renderTree(step: Step): string[] {
+  const d = step.tree!;
+  const state = emptyTreeState(d);
+  const view = viewTree(d, state);
+  const out: string[] = ['', d.argument ? 'THE ARGUMENT, AS A TRUTH TREE: the premises, then NOT the conclusion (suppose the premises true and the conclusion false)' : 'THE STARTING LINES (a truth tree for a list of statements)'];
+  for (const l of d.letters) if (d.key[l]) out.push(`  ${l} stands for: ${d.key[l].text}${d.key[l].denial ? `  (F: ${d.key[l].denial})` : ''}`);
+  out.push(...treeText(view.tree, view.marks, new Map(d.words.flatMap((w, k) => (w ? [[k + 1, `   [${w}]`] as [number, string]] : [])))));
+  out.push('', `RULES (the rule card${d.rules === 'basic' ? ', lecture 5A: four rules' : ': seven rules'}; a rule is the operator's truth table read two ways)`);
+  for (const r of d.rules === 'basic' ? BASIC_RULES : ALL_RULES) out.push(`  ${RULE_NAMES[r]}`);
+  out.push('  Stack (one way): the lines go one under the other. Branch (more than one way): the path splits. A path is CLOSED when it holds a statement and the same statement with NOT in front.');
+  out.push('', d.mode === 'guided' ? 'MODE: guided. The app chooses the line to break down (stack before you branch) and says why; you choose what it becomes.' : 'MODE: own. You choose the line to break down, and what it becomes. Any correct order is accepted.');
+  out.push('', ...treeNext(d, view, state));
+  out.push('', 'ANSWER FORMAT', 'One action at a time, or several in order: {"do":"result 2"} or {"do":["break 3","result 2","nothing"]}. The actions apply in order and stop at the first one that is wrong. Actions:');
+  out.push('  break <line>          (own mode) choose a line to break down', '  result <option>       choose what the line becomes (the option numbers are shown after each step)', '  close <end> <a> <b>   close the path ending at line <end>, naming the two lines <a> and <b> that contradict', '  nothing               press "Nothing closes yet"', '  verdict valid|invalid', '  counterexample P=T Q=F    (or "set P T" for each letter, then "check")');
+  return out;
+}
+
+/** One action in the play-test's words. */
+function parseTreeAction(text: string, d: TreeStepData): TreeAction | string {
+  const w = text.trim().replace(/[,.]$/, '').split(/\s+/);
+  const verb = (w[0] ?? '').toLowerCase();
+  const num = (s?: string) => (s !== undefined && /^\d+$/.test(s) ? Number(s) : null);
+  switch (verb) {
+    case 'break':
+    case 'line': {
+      const n = num(w[1]);
+      return n ? { t: 'break', n } : `"${text}": say which line, e.g. "break 3"`;
+    }
+    case 'unpick':
+      return { t: 'unpick' };
+    case 'result': {
+      const n = num(w[1]);
+      return n ? { t: 'result', option: n - 1 } : `"${text}": say which option, e.g. "result 2"`;
+    }
+    case 'close': {
+      const [leaf, a, b] = [num(w[1]), num(w[2]), num(w[3])];
+      return leaf ? { t: 'close', leaf, ...(a && b ? { a, b } : {}) } : `"${text}": say which path (the line it ends at) and the two lines that contradict, e.g. "close 7 2 5"`;
+    }
+    case 'nothing':
+      return { t: 'nothing' };
+    case 'verdict': {
+      const v = (w[1] ?? '').toLowerCase();
+      return v === 'valid' || v === 'invalid' ? { t: 'verdict', valid: v === 'valid' } : `"${text}": "verdict valid" or "verdict invalid"`;
+    }
+    case 'set': {
+      const l = (w[1] ?? '').toUpperCase();
+      const v = (w[2] ?? '').toUpperCase();
+      return d.letters.includes(l) && (v === 'T' || v === 'F') ? { t: 'cx', letter: l, value: v } : `"${text}": e.g. "set P T"`;
+    }
+    case 'check':
+      return { t: 'cxcheck' };
+    default:
+      return `"${text}": I do not know that action (break, result, close, nothing, verdict, counterexample, set, check)`;
+  }
+}
+
+function answerTree(lesson: Lesson, i: number, raw: unknown, prior: ActivityState | undefined): Outcome {
+  const d = lesson.steps[i].tree!;
+  const fail = (text: string): Outcome => ({ text, correct: false, score: 0, invalid: true });
+  const shape = 'e.g. {"do":"result 2"} or {"do":["break 3","result 2","nothing"]}';
+  const list = Array.isArray(raw) ? raw : raw && typeof raw === 'object' ? (raw as Json).do : undefined;
+  if (list === undefined) return fail(`The answer is an object with "do": an action or a list of actions, ${shape}`);
+  const texts = (Array.isArray(list) ? list : [list]).map(String);
+  if (!texts.length) return fail(`"do" lists no actions, ${shape}`);
+  const actions: TreeAction[] = [];
+  for (const t of texts) {
+    // "counterexample P=T Q=F" is a shorthand for setting each letter and checking.
+    const m = t.trim().match(/^(?:counterexample|cx)\s+(.*)$/i);
+    if (m) {
+      const pairs = m[1].split(/[\s,]+/).filter(Boolean).map((p) => p.split('='));
+      if (!pairs.length || pairs.some(([l, v]) => !d.letters.includes((l ?? '').toUpperCase()) || !['T', 'F'].includes((v ?? '').toUpperCase()))) return fail(`"${t}": give T or F for each letter, e.g. "counterexample ${d.letters.map((l) => `${l}=T`).join(' ')}" (letters: ${d.letters.join(', ')})`);
+      for (const [l, v] of pairs) actions.push({ t: 'cx', letter: l.toUpperCase(), value: v.toUpperCase() as 'T' | 'F' });
+      actions.push({ t: 'cxcheck' });
+      continue;
+    }
+    const a = parseTreeAction(t, d);
+    if (typeof a === 'string') return fail(a);
+    actions.push(a);
+  }
+  let state = normalizeTree(d, prior);
+  const lines: string[] = [];
+  let stopped = false;
+  for (const a of actions) {
+    if (treePassed(state)) {
+      lines.push('(the step is finished: the remaining actions were not used)');
+      break;
+    }
+    const out = actTree(d, state, a);
+    const changed = JSON.stringify(out.state) !== JSON.stringify(state);
+    state = out.state;
+    if (out.feedback.message) lines.push(`${out.feedback.kind === 'wrong' ? wrongLine(out.feedback.message) : out.feedback.kind === 'right' ? `✓ ${out.feedback.message}` : `(${out.feedback.message})`}`);
+    if (out.feedback.kind === 'wrong' || (out.feedback.kind === 'info' && !changed && out.feedback.message)) {
+      stopped = true;
+      break;
+    }
+  }
+  const passed = treePassed(state);
+  const view = viewTree(d, state);
+  const names = ['The tree (every rule applied)', 'Closing the paths', ...(treeParts(d).verdict >= 0 ? ['The verdict'] : []), ...(treeParts(d).cx >= 0 ? ['The counterexample'] : [])];
+  const status = names.map((n, k) => `${n}: ${state.right[k] ? '✓ right' : '… not done yet'}`);
+  const head = `Result: ${state.right.filter(Boolean).length} of ${state.right.length} parts done${passed ? '. Step complete.' : stopped ? '. The last action was not right: fix it and go on.' : '.'}`;
+  return {
+    text: [head, ...status, '', ...lines, '', 'THE TREE NOW', ...treeText(view.tree, view.marks), '', ...treeNext(d, view, state), ...(passed && lesson.steps[i].explain ? ['', lesson.steps[i].explain!] : [])].join('\n'),
+    correct: passed,
+    score: treeFraction(d, state),
+    activity: state,
+  };
+}
+
 // ---------------------------------------------------------------- evaluate steps
 
 /** The links an evaluate step asks about, in the step's order, on the map built in the step before (that step's model map). */
@@ -882,8 +1110,8 @@ export function cmdShow(id: string, n: number, draft?: string): string {
   if (why) return [...out, '', `NOT PLAYABLE IN TEXT: ${why}.`].join('\n');
   if (step.image?.alt) out.push(`[Picture: ${step.image.alt}]`);
   out.push('', 'INSTRUCTIONS', step.instructions);
-  if (step.task === 'venn' || step.task === 'count' || step.task === 'counterexample' || step.task === 'world' || step.task === 'cases') {
-    out.push(...(step.task === 'venn' ? renderVenn(step) : step.task === 'count' ? renderCount(step) : step.task === 'counterexample' ? (step.statementCx ? renderStatementCx(step) : renderCounterexample(step)) : step.task === 'cases' ? renderCases(step) : renderWorld(step)));
+  if (step.task === 'venn' || step.task === 'count' || step.task === 'counterexample' || step.task === 'world' || step.task === 'cases' || step.task === 'table' || step.task === 'tree') {
+    out.push(...(step.task === 'table' ? renderTable(step) : step.task === 'tree' ? renderTree(step) : step.task === 'venn' ? renderVenn(step) : step.task === 'count' ? renderCount(step) : step.task === 'counterexample' ? (step.statementCx ? renderStatementCx(step) : renderCounterexample(step)) : step.task === 'cases' ? renderCases(step) : renderWorld(step)));
     return out.join('\n');
   }
   const passage = step.task === 'quiz' && !lesson.steps.slice(part.start, i + 1).some((s) => s.passage) ? '' : renderPassage(lesson, i);
@@ -1190,7 +1418,7 @@ export function gradeAnswer(lesson: Lesson, n: number, json: string, session: st
   const solved = mine.some((a) => a.correct);
   const step = lesson.steps[i];
   // A finished step is locked, as in the app: a later answer is not graded (it could not change the step, and its feedback would contradict the lock).
-  if (solved && (step.task === 'quiz' || step.task === 'venn' || step.task === 'count' || step.task === 'counterexample' || step.task === 'world' || step.task === 'cases')) {
+  if (solved && (step.task === 'quiz' || step.task === 'venn' || step.task === 'count' || step.task === 'counterexample' || step.task === 'world' || step.task === 'cases' || step.task === 'table' || step.task === 'tree')) {
     return { text: `This step is already complete; your new answer was not graded (a finished step stays finished). To play it again: playtest.ts reset ${lesson.id} --session ${session}`, correct: false, score: 0, invalid: true };
   }
   const priorActivity = [...mine].reverse().find((a) => a.activity)?.activity;
@@ -1203,6 +1431,10 @@ export function gradeAnswer(lesson: Lesson, n: number, json: string, session: st
           ? answerCount(lesson, i, raw, priorActivity)
           : step.task === 'counterexample'
             ? step.statementCx ? answerStatementCx(lesson, i, raw, priorActivity) : answerCounterexample(lesson, i, raw, priorActivity)
+            : step.task === 'table'
+              ? answerTable(lesson, i, raw, priorActivity)
+              : step.task === 'tree'
+                ? answerTree(lesson, i, raw, priorActivity)
             : step.task === 'cases'
               ? answerCases(lesson, i, raw, priorActivity)
             : step.task === 'world'
@@ -1308,6 +1540,26 @@ export function modelAnswer(lesson: Lesson, i: number, k: number): string {
     const k = statementKeyAnswer(d);
     return JSON.stringify({ ...(d.findForm ? { form: d.findForm.correct + 1 } : {}), terms: Object.fromEntries(d.letters.map((l, j) => [l, d.choices[l]!.find((c) => c.id === k.picks[j])!.text])), show: k.show! + 1 });
   }
+  if (step.task === 'table') {
+    const d = step.table!;
+    return JSON.stringify({ columns: Object.fromEntries(d.answers.map((col, c) => [String(c + 1), col.map((v) => (v ? 'T' : 'F'))])) });
+  }
+  if (step.task === 'tree') {
+    const d = step.tree!;
+    const words = (a: TreeAction): string[] => {
+      switch (a.t) {
+        case 'break': return [`break ${a.n}`];
+        case 'unpick': return [];
+        case 'result': return [`result ${a.option + 1}`];
+        case 'close': return [`close ${a.leaf} ${a.a} ${a.b}`];
+        case 'nothing': return ['nothing'];
+        case 'verdict': return [`verdict ${a.valid ? 'valid' : 'invalid'}`];
+        case 'cx': return [`set ${a.letter} ${a.value}`];
+        case 'cxcheck': return ['check'];
+      }
+    };
+    return JSON.stringify({ do: modelActions(d).flatMap(words) });
+  }
   if (step.task === 'cases') {
     const d = step.cases!;
     const P = casesParts(d);
@@ -1369,7 +1621,7 @@ export function cmdSelftest(id: string): { text: string; failures: number } {
       lines.push(`  step ${i + 1}: skipped (${unplayable(lesson, i)})`);
       return;
     }
-    const variants = step.task === 'quiz' || step.task === 'evaluate' || step.task === 'venn' || step.task === 'count' || step.task === 'counterexample' || step.task === 'world' || step.task === 'cases' ? 1 : step.answers.length;
+    const variants = step.task === 'quiz' || step.task === 'evaluate' || step.task === 'venn' || step.task === 'count' || step.task === 'counterexample' || step.task === 'world' || step.task === 'cases' || step.task === 'table' || step.task === 'tree' ? 1 : step.answers.length;
     for (let k = 0; k < variants; k++) {
       const json = modelAnswer(lesson, i, k);
       const out = gradeAnswer(lesson, i + 1, json, 'selftest', false);

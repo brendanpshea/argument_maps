@@ -98,9 +98,10 @@ export const stepSchema = z.object({
    * `evaluate`: judge the links; `quiz`: answer ordinary questions (no map);
    * `venn`: draw (or read) a Venn diagram for an argument about groups; `count`: read a count picture;
    * `counterexample`: build a counterexample to a form with terms from a list (or statements, for if/or/not forms); `world`: read a world table of cases;
-   * `cases`: fill in (or read) a table of cases for an argument about statements.
+   * `cases`: fill in (or read) a table of cases for an argument about statements;
+   * `table`: fill in truth table columns by tapping T or F; `tree`: grow a truth tree for an argument (or a list of lines) by choosing lines and what they become.
    */
-  task: z.enum(['conclusion', 'structure', 'reword', 'evaluate', 'quiz', 'venn', 'count', 'counterexample', 'world', 'cases']).default('structure'),
+  task: z.enum(['conclusion', 'structure', 'reword', 'evaluate', 'quiz', 'venn', 'count', 'counterexample', 'world', 'cases', 'table', 'tree']).default('structure'),
   instructions: z.string(),
   /** Text added to the passage at this step, if any. Claims are marked `{{id|text}}`. */
   passage: z.string().default(''),
@@ -109,7 +110,7 @@ export const stepSchema = z.object({
   /** Conclusion steps: a hint to show when a student picks this claim, overriding the automatic one. */
   conclusionHints: z.record(z.string(), z.string()).optional(),
   /** Evaluate steps: `type` asks only deductive/inductive; `full` (default) also asks valid/invalid or strong/weak. Count steps: a list of what to ask. */
-  ask: z.union([z.enum(['type', 'full']), z.array(z.enum(['count', 'strength', 'weaken'])).min(1)]).optional(),
+  ask: z.union([z.enum(['type', 'full', 'verdict', 'counterexample', 'none']), z.array(z.enum(['count', 'strength', 'weaken'])).min(1)]).optional(),
   /** Evaluate steps: the support links to evaluate, with the expected answers. */
   evaluations: z
     .array(
@@ -129,7 +130,7 @@ export const stepSchema = z.object({
   /** Quiz steps: the questions. Each entry is a question, a `classify` block or a `match` block; checked in compile.ts. */
   questions: z.array(z.unknown()).optional(),
   /** Venn steps: `draw` (default) or `read`. World steps: `read`. Cases steps: `fill` (default) or `read`. */
-  mode: z.enum(['draw', 'read', 'fill']).optional(),
+  mode: z.enum(['draw', 'read', 'fill', 'guided', 'own']).optional(),
   /** Venn and count steps: the groups, "A: plural name | singular name". */
   groups: z.record(z.string(), z.union([z.string(), z.number()]).transform(String)).optional(),
   /** Venn and count steps: the individual ("x"), by name. */
@@ -167,6 +168,14 @@ export const stepSchema = z.object({
   seed: z.number().int().optional(),
   /** Counterexample steps: draw the whole step from the term bank by seed instead of authoring it. */
   generate: z.object({ forms: z.array(z.string()).min(1), seed: z.number().int() }).strict().optional(),
+  /** Table steps: the formulas whose columns the student fills in, in order (for example `IF P THEN Q`). */
+  columns: z.array(z.string()).optional(),
+  /** Tree steps: a bare list of starting lines (instead of `premises` and `conclusion`). */
+  lines: z.array(z.string()).optional(),
+  /** Tree steps: `basic` puts only the four rules of lecture 5A on the rule card (and the tree may use only those); `all` (default) has all seven. */
+  rules: z.enum(['basic', 'all']).optional(),
+  /** Tree steps: rule applications already made (in the engine's order) when the step opens. */
+  done: z.number().int().min(0).optional(),
   /** Venn steps: show the argument's form (All A are B ...) with lettered chips above the diagram. */
   show_form: z.boolean().optional(),
   /** World steps: premises whose crossing out is done already (`p1`, `p2`, ...). */

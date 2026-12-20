@@ -760,6 +760,79 @@ Play-test answers: statement counterexample `{"form":<n>,"terms":{"P":"<statemen
 checks the parts in order and stops at the first wrong one; if the argument is valid, a `"case"` sent with a verdict is ignored, with a note,
 and the verdict is graded). See `sample-cases.yaml`.
 
+### `task: table`: fill in a truth table column
+
+```yaml
+- task: table
+  instructions: ...
+  terms:                           # optional key; give every letter or none ("statement | denial")
+    P: you pass the test | you do not pass the test
+    Q: I buy you dinner | I do not buy you dinner
+  given: [P AND Q]                 # optional: columns shown already filled in
+  columns: [IF P THEN Q]           # the columns the student fills in, one at a time
+  hints: { cells: ... }            # optional; replaces the automatic wrong-row message
+  explain: ...
+```
+
+Formulas use capitalized operators: `P`, `NOT P`, `P AND Q`, `P OR Q`, `IF P THEN Q`, with parentheses (`NOT (P AND Q)`); AND and OR are
+not mixed without parentheses. At most two letters (four rows, in the fixed order TT, TF, FT, FF). The student taps a cell to make it
+T, taps again for F, then presses Check; a column that is right locks. Parts: one per column, 1 point each.
+
+A wrong column gets a message about ONE row (the first wrong): `Row 2: P is T and Q is F. There, the antecedent, P, is T and the
+consequent, Q, is F. Is IF P THEN Q true there? An IF…THEN is false only when its antecedent is true and its consequent false. In
+every other row it is true.` After two wrong checks it adds `Hint: it is F there.` The rule sentence is chosen from the formula's top
+operator (NOT, AND, OR, IF…THEN, or a plain letter).
+
+Play-test answer: `{"columns":{"1":["T","F","T","T"]}}`, columns numbered from 1 (only the ones the student fills in), one value per row.
+
+### `task: tree`: grow a truth tree
+
+```yaml
+- task: tree
+  mode: guided                     # guided (default): the app chooses the line; own: the student does
+  rules: basic                     # basic: only the four 5A rules on the rule card (NOT NOT, AND, OR, IF…THEN); all (default)
+  ask: counterexample              # verdict | counterexample | none; default counterexample for an argument, verdict for lines
+  done: 0                          # rule applications already made when the step opens (engine order)
+  instructions: ...
+  terms:                           # optional key (all letters or none); the denial words appear in the counterexample part
+    P: the Duchess is cooking | the Duchess is not cooking
+    Q: there is pepper in the air | there is no pepper in the air
+  premises:                        # an argument ... (optional quoted wording after a formula)
+    - 'IF P THEN Q "If the Duchess is cooking, there is pepper in the air"'
+    - 'P "The Duchess is cooking"'
+  conclusion: 'Q "So there is pepper in the air"'
+  # ... or a bare list of starting lines instead of premises + conclusion:
+  # lines: ['P OR Q', 'NOT P']
+  hints: { result: ..., close: ..., verdict: ..., counterexample: ... }   # optional; replace the automatic messages
+  explain: ...
+```
+
+The tree starts from the premises and `NOT (conclusion)` (or from `lines`). `rules: basic` is checked: the tree may need only NOT NOT, AND,
+OR and IF…THEN (a conclusion such as `R OR S` needs `NOT (… OR …)`, so use `rules: all`). Trees over 30 lines are an error.
+
+The student's cycle (nothing typed, nothing dragged; every action is a button, the tree is a nested list, messages are announced):
+1. **Choose a line.** `guided`: the app chooses (stack rules before branch rules, then the lowest line) and says why ("I chose line 3:
+   stack before you branch."). `own`: tap any line (a letter or NOT letter says "nothing to break down here"; a used line says so). Any
+   correct order is accepted.
+2. **Choose what it becomes** from three or four options drawn as tiny trees (stack: one under the other; branch: side by side), the right
+   result and look-alikes (stack for branch and the reverse, a NOT missing or extra, `P` in place of `NOT P` in the IF rule). A wrong
+   option gets the operator's table fact and a question, never the answer: `That puts the pieces one under the other, which says they are
+   true together. IF P THEN Q is false only when P is T and Q is F. So what are the ways for IF P THEN Q to be true? Is there only one
+   way (stack), or more than one (branch)?` A right one is explained and written on every open path.
+3. **Close paths.** Tap **Close this path** under a path, then the two lines that contradict; or press **Nothing closes yet**. A path with
+   no clash, a pair that does not clash, or "nothing closes" while a path closes each get a specific message.
+4. **Verdict** (valid or invalid; for lines: they cannot / can all be true), then for an invalid argument the **counterexample**: T or F
+   for each letter, with the key's words on the buttons; any assignment that makes every starting line true is accepted.
+
+The rule card (all seven rules, stacks and branches in two columns, each with its reason from the table) is one tap away. Parts: the
+tree (2), closing the paths (1), the verdict (1), the counterexample (1, invalid arguments only). Under `generous` grading a passed
+step earns full credit. Saving: the history of moves is stored (suspend data version 6).
+
+Play-test answers: `{"do":"result 2"}` or a list `{"do":["break 3","result 2","close 7 2 5","nothing","verdict invalid","counterexample P=T Q=F"]}`.
+`break <line>` (own mode), `result <option number>`, `close <line the path ends at> <line> <line>`, `nothing`, `verdict valid|invalid`,
+`counterexample P=T Q=F` (or `set P T` per letter, then `check`). Actions apply in order and stop at the first that is wrong. `show` prints
+the tree as indented text and the options; the self-test plays the engine's own finish. See `sample-trees.yaml`.
+
 ### `task: world`: read the cases
 
 ```yaml

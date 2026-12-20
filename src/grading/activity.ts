@@ -9,6 +9,10 @@ import type { CasesState, CasesStepData, CounterexampleState, CounterexampleStep
 import { casesWeights, counterexampleWeights, ESCAPE, vennWeights, worldPartWeights } from '../storage/score';
 import { gradeQuestion, type Verdict } from './quiz';
 
+// The table and tree steps (src/logic) keep their grading beside their logic; the player and the stores take it from here.
+export { canCheckTable, checkTable, emptyTableState, isTableEmpty, normalizeTable, tableFraction, tablePassed, tableStage, tableHint } from '../logic/tableStep';
+export { actTree, emptyTreeState, isTreeEmpty, normalizeTree, treeFraction, treePassed } from '../logic/treeStep';
+
 /*
  * Grading and state for `task: venn` and `task: count`, built like a quiz: each part (the diagram, the
  * verdict; the count, strong or weak, the weaken question) locks once it is right and counts its own wrong

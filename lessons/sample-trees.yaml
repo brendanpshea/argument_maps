@@ -1,0 +1,125 @@
+id: sample-trees
+title: "Sample: truth tables and truth trees"
+description: >-
+  A demonstration of the two unit 5 activities. Fill in a truth table column (T and F, by tapping), then grow truth trees for
+  arguments built with NOT, AND, OR and IF...THEN: the app chooses the line to break down (guided), then you choose it yourself
+  (own). A tree that closes everywhere shows a valid argument; one that stays open gives a counterexample. About 15 minutes.
+
+steps:
+  # ------------------------------------------------------------------
+  - task: table
+    title: IF...THEN, row by row
+    instructions: >-
+      A promise made with IF...THEN is broken in exactly one case. Each row is one way things could turn out: T means the
+      statement is true, F means it is false. Fill in the last column: is the whole promise true or false in each row?
+    terms:
+      P: you pass the test | you do not pass the test
+      Q: I buy you dinner | I do not buy you dinner
+    given: [P AND Q]
+    columns: [IF P THEN Q]
+    explain: >-
+      IF P THEN Q is false in one row only: P is T and Q is F (you pass and I do not buy dinner: a broken promise). In the
+      other three rows the promise is not broken, so it is T. In particular, when you do not pass, nothing was promised.
+
+  - task: table
+    title: NOT with a bracket
+    instructions: >-
+      NOT flips T and F. Work from the inside out: first decide P AND Q in each row, then flip it.
+    terms:
+      P: it is raining | it is not raining
+      Q: it is cold | it is not cold
+    given: [P AND Q]
+    columns: [NOT (P AND Q)]
+
+  # ------------------------------------------------------------------
+  - task: tree
+    title: Modus ponens, grown as a tree
+    mode: guided
+    rules: basic
+    instructions: >-
+      To test an argument, suppose the premises are true and the conclusion is false: that is the starting list, with NOT put
+      in front of the conclusion. Break the lines down by the operator's table. If every path ends in a contradiction, there
+      is no way to have true premises and a false conclusion: the argument is valid.
+    terms:
+      P: the Duchess is cooking | the Duchess is not cooking
+      Q: there is pepper in the air | there is no pepper in the air
+    premises:
+      - 'IF P THEN Q "If the Duchess is cooking, there is pepper in the air"'
+      - 'P "The Duchess is cooking"'
+    conclusion: 'Q "So there is pepper in the air"'
+    explain: >-
+      Every path is CLOSED, so no way of making the premises true makes the conclusion false. This pattern has a name:
+      modus ponens.
+
+  - task: tree
+    title: Affirming the consequent
+    mode: guided
+    rules: basic
+    instructions: >-
+      The same method on a look-alike. Read each message: it tells you which line the app chose, and why.
+    terms:
+      P: the Queen is angry | the Queen is not angry
+      Q: someone has lost a head | nobody has lost a head
+    premises:
+      - 'IF P THEN Q "If the Queen is angry, someone loses a head"'
+      - 'Q "Someone has lost a head"'
+    conclusion: 'P "So the Queen is angry"'
+    explain: >-
+      A path stayed OPEN: the Queen is not angry and someone lost a head anyway. That is a counterexample, so the argument
+      is invalid. This pattern is called affirming the consequent.
+
+  # ------------------------------------------------------------------
+  - task: tree
+    title: Disjunctive syllogism, your own order
+    mode: own
+    rules: basic
+    instructions: >-
+      This time you choose the line to break down. Any order works, but stacking before branching keeps the tree small.
+    terms:
+      P: the treasure is in the red chest | the treasure is not in the red chest
+      Q: the treasure is in the blue chest | the treasure is not in the blue chest
+    premises:
+      - 'P OR Q "The treasure is in the red chest or the blue chest"'
+      - 'NOT P "It is not in the red chest"'
+    conclusion: 'Q "So it is in the blue chest"'
+    explain: >-
+      Both paths close, so the argument is valid. This pattern is called disjunctive syllogism: when one of two possibilities
+      is out, the other must be so.
+
+  - task: tree
+    title: The dilemma
+    mode: own
+    instructions: >-
+      A longer tree. Look for the stacking lines first. The rule card (one tap) has all seven rules.
+    terms:
+      P: we take the red door | we do not take the red door
+      Q: we take the blue door | we do not take the blue door
+      R: the guard catches us | the guard does not catch us
+      S: the bridge falls | the bridge does not fall
+    premises:
+      - 'P OR Q "We take the red door or the blue door"'
+      - 'IF P THEN R "If we take the red door, the guard catches us"'
+      - 'IF Q THEN S "If we take the blue door, the bridge falls"'
+    conclusion: 'R OR S "So the guard catches us or the bridge falls"'
+    explain: >-
+      Every path is CLOSED: valid. Whichever door we take, one of the two bad things happens. This pattern is called the
+      dilemma.
+
+  - task: tree
+    title: Can these all be true?
+    mode: guided
+    rules: basic
+    ask: counterexample
+    instructions: >-
+      A tree can also test a list of statements with no conclusion. If every path closes, the statements cannot all be true.
+      If a path stays open, it shows one way they can.
+    terms:
+      P: Amara is telling the truth | Amara is lying
+      Q: Bo is telling the truth | Bo is lying
+      R: the ferry runs today | the ferry does not run today
+    lines:
+      - 'P OR Q "Amara or Bo is telling the truth"'
+      - 'IF P THEN R "If Amara is truthful, the ferry runs"'
+      - 'NOT Q "Bo is lying"'
+    explain: >-
+      An OPEN path is a way for all three statements to be true at once: Amara tells the truth, Bo lies, and the ferry runs.

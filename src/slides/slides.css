@@ -327,7 +327,8 @@ cite.ref { font-style: normal; }
 .reveal figure.tree .tl-from { font-size: 0.5em; color: #4a5058; font-style: italic; }
 .reveal figure.tree .tl-words { position: absolute; left: 100%; top: 50%; transform: translateY(-50%); margin-left: 0.5em; width: max-content; max-width: 16em; white-space: normal; text-align: left; font-size: 0.5em; font-style: italic; color: #4a5058; line-height: 1.15; }
 .reveal figure.tree .tl-clash { display: none; }
-.reveal figure.tree .tl:has(.tl-clash:is(:not(.fragment), .visible)) { background: #fff1c2; outline: 3px solid #3d434b; outline-offset: -2px; }
+/* Yellow only on the click where the path closes (reveal.js marks the newest fragment `current-fragment`); later clicks leave only the CLOSED label. */
+.reveal figure.tree .tl:has(.tl-clash.current-fragment) { background: #fff1c2; outline: 3px solid #3d434b; outline-offset: -2px; }
 .reveal figure.tree .tl-blank { display: inline-block; min-width: 3.2em; border: 3px dashed #6b7078; border-radius: 0.3em; padding: 0 0.3em; background: #fff; }
 .reveal figure.tree .tl-blank:has(.tl-ft.visible) { border-style: solid; border-color: transparent; background: none; }
 .reveal figure.tree .tend { display: inline-block; margin: 0.15em 0 0.1em; padding: 0 0.6em; font-size: 0.62em; font-weight: 800; letter-spacing: 0.1em; border: 3px solid #3d434b; border-radius: 0.3em; line-height: 1.25; }

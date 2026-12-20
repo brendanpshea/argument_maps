@@ -7,7 +7,7 @@ import { canCheckQuiz, checkQuiz, isQuizEmpty, normalizeQuiz, pickMatch, pickOpt
 import { mapFromAnswer } from '../model/layout';
 import * as ops from '../model/ops';
 import { stableShuffle } from '../model/shuffle';
-import { emptyMap, isActivityTask, isBank, partIndexOf, type ActivityState, type ArgumentMap, type CasesState, type ClaimSource, type CounterexampleState, type CountState, type Lesson, type LessonKind, type Span, type VennState, type WorldState } from '../model/types';
+import { emptyMap, isActivityTask, isBank, partIndexOf, type ActivityState, type ArgumentMap, type CasesState, type TableState, type TreeState, type ClaimSource, type CounterexampleState, type CountState, type Lesson, type LessonKind, type Span, type VennState, type WorldState } from '../model/types';
 import { vocab } from '../model/vocab';
 import { describeChanges } from '../model/describe';
 import { freshProgress, resetKeepingCredit, type LessonProgress, type ProgressStore } from '../storage/progress';
@@ -27,6 +27,10 @@ import { CountStep } from './CountStep';
 import { CounterexampleStep } from './CounterexampleStep';
 import { WorldStep } from './WorldStep';
 import { CasesStep } from './CasesStep';
+import { TableStep } from './TableStep';
+import { TreeStep } from './TreeStep';
+import { canCheckTable, checkTable, isTableEmpty, normalizeTable, tableFraction, tableHint, tablePassed } from '../logic/tableStep';
+import { actTree, isTreeEmpty, normalizeTree, treeFraction, treePassed, type TreeAction, type TreeFeedback } from '../logic/treeStep';
 import { casesHint } from '../statements/casesStep';
 import { StatementCounterexampleStep } from './StatementCounterexampleStep';
 import { Coach } from './Coach';
@@ -75,7 +79,7 @@ const OUTLINE_MODE_KEY = 'argument-maps:outline-mode';
 
 const fresh = freshProgress;
 const untouched = (p: LessonProgress) =>
-  p.stepIndex === 0 && !p.completed && p.maps.length === 1 && !p.maps[0].nodes.length && p.scores.every((s) => s == null) && p.misses.every((m) => m === 0) && p.quiz.every(isQuizEmpty) && (p.activity ?? []).every((a) => !a || (a.kind === 'venn' ? isVennEmpty(a) : a.kind === 'count' ? isCountEmpty(a) : a.kind === 'counterexample' ? isCounterexampleEmpty(a) : a.kind === 'cases' ? isCasesEmpty(a) : isWorldEmpty(a)));
+  p.stepIndex === 0 && !p.completed && p.maps.length === 1 && !p.maps[0].nodes.length && p.scores.every((s) => s == null) && p.misses.every((m) => m === 0) && p.quiz.every(isQuizEmpty) && (p.activity ?? []).every((a) => !a || (a.kind === 'venn' ? isVennEmpty(a) : a.kind === 'count' ? isCountEmpty(a) : a.kind === 'counterexample' ? isCounterexampleEmpty(a) : a.kind === 'cases' ? isCasesEmpty(a) : a.kind === 'table' ? isTableEmpty(a) : a.kind === 'tree' ? isTreeEmpty(a) : isWorldEmpty(a)));
 
 export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚Üê All lessons' }: Props) {
   const [progress, setProgress] = useState<LessonProgress>(() => {
@@ -113,11 +117,17 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚
   const isCxStep = task === 'counterexample';
   const isWorldStep = task === 'world';
   const isCasesStep = task === 'cases';
+  const isTableStep = task === 'table';
+  const isTreeStep = task === 'tree';
   const isStmtCx = isCxStep && !!step.statementCx;
   const vennState = useMemo(() => (step.venn ? normalizeVenn(step.venn, progress.activity?.[stepIndex]) : null) as VennState, [step, progress.activity, stepIndex]);
   const countState = useMemo(() => (step.count ? normalizeCount(step.count, progress.activity?.[stepIndex]) : null) as CountState, [step, progress.activity, stepIndex]);
   const cxState = useMemo(() => (step.statementCx ? normalizeStatementCx(step.statementCx, progress.activity?.[stepIndex]) : step.counterexample ? normalizeCounterexample(step.counterexample, progress.activity?.[stepIndex]) : null) as CounterexampleState, [step, progress.activity, stepIndex]);
   const casesState = useMemo(() => (step.cases ? normalizeCases(step.cases, progress.activity?.[stepIndex]) : null) as CasesState, [step, progress.activity, stepIndex]);
+  const tableState = useMemo(() => (step.table ? normalizeTable(step.table, progress.activity?.[stepIndex]) : null) as TableState, [step, progress.activity, stepIndex]);
+  const treeState = useMemo(() => (step.tree ? normalizeTree(step.tree, progress.activity?.[stepIndex]) : null) as TreeState, [step, progress.activity, stepIndex]);
+  const [tableFeedback, setTableFeedback] = useState<{ right: boolean; message?: string; focus?: number } | null>(null);
+  const [treeFeedback, setTreeFeedback] = useState<TreeFeedback | null>(null);
   const worldState = useMemo(() => (step.world ? normalizeWorld(step.world, progress.activity?.[stepIndex]) : null) as WorldState, [step, progress.activity, stepIndex]);
   const [cxCheckResult, setCxCheckResult] = useState<CounterexampleCheck | StatementCxCheck | null>(null);
   const [casesFeedback, setCasesFeedback] = useState<{ right: boolean; message?: string } | null>(null);
@@ -195,8 +205,8 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚
   };
 
   const freeReword = task === 'reword' && part.rewording === 'free';
-  const passed = isQuizStep ? quizPassed(quizState) : isVennStep ? vennPassed(vennState) : isCountStep ? countPassed(countState) : isCxStep ? counterexamplePassed(cxState) : isWorldStep ? worldPassed(worldState) : isCasesStep ? casesPassed(casesState) : !!result && result.earned === result.possible && (!freeReword || compared);
-  const canCheckActivity = isVennStep ? canCheckVenn(vennState) : isStmtCx ? canCheckStatementCx(step.statementCx!, cxState) : isCxStep ? canCheckCounterexample(step.counterexample!, cxState) : isCasesStep ? canCheckCases(step.cases!, casesState) : isWorldStep ? canCheckWorld(step.world!, worldState) : isCountStep ? canCheckCount(countState) : false;
+  const passed = isQuizStep ? quizPassed(quizState) : isVennStep ? vennPassed(vennState) : isCountStep ? countPassed(countState) : isCxStep ? counterexamplePassed(cxState) : isWorldStep ? worldPassed(worldState) : isCasesStep ? casesPassed(casesState) : isTableStep ? tablePassed(tableState) : isTreeStep ? treePassed(treeState) : !!result && result.earned === result.possible && (!freeReword || compared);
+  const canCheckActivity = isVennStep ? canCheckVenn(vennState) : isStmtCx ? canCheckStatementCx(step.statementCx!, cxState) : isCxStep ? canCheckCounterexample(step.counterexample!, cxState) : isCasesStep ? canCheckCases(step.cases!, casesState) : isTableStep ? canCheckTable(step.table!, tableState) : isWorldStep ? canCheckWorld(step.world!, worldState) : isCountStep ? canCheckCount(countState) : false;
   /** Steps unlock one at a time: a student moves on only after getting the current step fully right. */
   const unlocked = (index: number) => authorMode || index < progress.maps.length;
   const canAdvance = !isLast && (passed || unlocked(stepIndex + 1));
@@ -239,6 +249,8 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚
     setCxCheckResult(null);
     setWorldFeedback(null);
     setCasesFeedback(null);
+    setTableFeedback(null);
+    setTreeFeedback(null);
     setHintOpen(false);
     setProgress((p) => {
       const maps = [...p.maps];
@@ -449,6 +461,46 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚
     announce(stage === 'done' ? `Correct. ${isLast ? 'Lesson complete.' : 'Step complete: you can go on to the next step.'}` : stage === 'step' ? 'Right. On to the next question.' : wrongAnnouncement(out.feedback?.message));
   };
 
+  const changeTable = (next: TableState) => {
+    setTableFeedback(null);
+    setActivity(next);
+  };
+
+  const checkTableStep = () => {
+    const d = step.table!;
+    const out = checkTable(d, tableState, ESCAPE.hintAfter);
+    const fraction = tableFraction(out.state);
+    setTableFeedback(out.feedback ?? null);
+    setProgress((p) => {
+      const scores = [...p.scores];
+      scores[p.stepIndex] = fraction;
+      const activity = [...(p.activity ?? [])];
+      while (activity.length <= p.stepIndex) activity.push(null);
+      activity[p.stepIndex] = out.state;
+      return { ...p, scores, activity, completed: p.completed || (tablePassed(out.state) && p.stepIndex === lesson.steps.length - 1) };
+    });
+    const gained = out.state.right.filter(Boolean).length > tableState.right.filter(Boolean).length;
+    announce(tablePassed(out.state) ? `Correct. ${isLast ? 'Lesson complete.' : 'Step complete: you can go on to the next step.'}` : gained ? 'Right. On to the next column.' : wrongAnnouncement(out.feedback?.message));
+  };
+
+  /** One tap in a tree step: judged at once (there is no Check button), saved, and spoken. */
+  const actTreeStep = (action: TreeAction) => {
+    const d = step.tree!;
+    if (treePassed(treeState)) return;
+    const out = actTree(d, treeState, action);
+    setTreeFeedback(out.feedback.message ? out.feedback : null);
+    setProgress((p) => {
+      const scores = [...p.scores];
+      scores[p.stepIndex] = treeFraction(d, out.state);
+      const activity = [...(p.activity ?? [])];
+      while (activity.length <= p.stepIndex) activity.push(null);
+      activity[p.stepIndex] = out.state;
+      return { ...p, scores, activity, completed: p.completed || (treePassed(out.state) && p.stepIndex === lesson.steps.length - 1) };
+    });
+    if (treePassed(out.state)) announce(`${out.feedback.message} ${isLast ? 'Lesson complete.' : 'Step complete: you can go on to the next step.'}`);
+    else if (out.feedback.message) announce(out.feedback.kind === 'wrong' ? wrongAnnouncement(out.feedback.message) : out.feedback.message);
+  };
+
   const pickWorld = (pick: number) => {
     if (worldState.right[worldState.right.length - 1]) return;
     setWorldFeedback(null);
@@ -509,6 +561,8 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚
     setCxCheckResult(null);
     setWorldFeedback(null);
     setCasesFeedback(null);
+    setTableFeedback(null);
+    setTreeFeedback(null);
     // Where the score is reported to a course, a reset must not let a student retry for full credit:
     // the wrong-try counts stay (and the best score already reported is never lowered).
     if (keeps) setProgress(resetKeepingCredit);
@@ -797,13 +851,17 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚
           {message && <p className="message">{message}</p>}
         </section>
 
-        {isVennStep || isCountStep || isCxStep || isWorldStep || isCasesStep ? (
-          <section className="canvas quiz-main" aria-label={isVennStep ? 'Venn diagram' : isCountStep ? 'Count picture' : isCxStep ? 'Counterexample' : isCasesStep ? 'Table of cases' : 'Cases'}>
+        {isVennStep || isCountStep || isCxStep || isWorldStep || isCasesStep || isTableStep || isTreeStep ? (
+          <section className="canvas quiz-main" aria-label={isVennStep ? 'Venn diagram' : isCountStep ? 'Count picture' : isCxStep ? 'Counterexample' : isCasesStep ? 'Table of cases' : isTableStep ? 'Truth table' : isTreeStep ? 'Truth tree' : 'Cases'}>
             {showModel && <div className="model-banner">Model answer (read-only)</div>}
             {isVennStep ? (
               <VennStep key={stepIndex} stepIndex={stepIndex} data={step.venn!} state={vennState} check={vennCheckResult} showModel={showModel} onChange={changeVenn} />
             ) : isStmtCx ? (
               <StatementCounterexampleStep stepIndex={stepIndex} data={step.statementCx!} state={cxState} check={cxCheckResult as StatementCxCheck | null} showModel={showModel} onChange={changeCx} onDeclare={() => checkCxStep(true)} />
+            ) : isTableStep ? (
+              <TableStep data={step.table!} state={tableState} feedback={tableFeedback} showModel={showModel} onChange={changeTable} />
+            ) : isTreeStep ? (
+              <TreeStep key={stepIndex} stepIndex={stepIndex} data={step.tree!} state={treeState} feedback={treeFeedback} showModel={showModel} onAct={actTreeStep} />
             ) : isCasesStep ? (
               <CasesStep stepIndex={stepIndex} data={step.cases!} state={casesState} feedback={casesFeedback} showModel={showModel} onChange={changeCases} />
             ) : isCxStep ? (
@@ -817,10 +875,11 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚
             <div className="actions">
               <button
                 className="primary"
-                onClick={isVennStep ? checkVennStep : isCxStep ? () => checkCxStep() : isWorldStep ? checkWorldStep : isCasesStep ? checkCasesStep : checkCountStep}
+                onClick={isVennStep ? checkVennStep : isCxStep ? () => checkCxStep() : isWorldStep ? checkWorldStep : isCasesStep ? checkCasesStep : isTableStep ? checkTableStep : checkCountStep}
                 disabled={showModel || passed || !canCheckActivity}
+                hidden={isTreeStep}
               >
-                {isVennStep || isCxStep || isWorldStep || isCasesStep ? 'Check' : 'Check answers'}
+                {isVennStep || isCxStep || isWorldStep || isCasesStep || isTableStep ? 'Check' : 'Check answers'}
               </button>
               {authorMode && (
                 <button onClick={() => setShowModel((v) => !v)} aria-pressed={showModel}>
@@ -833,7 +892,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚
                 </button>
               )}
             </div>
-            {!passed && !canCheckActivity && <p className="hint">{isVennStep ? 'Answer the valid or invalid question to check.' : isCxStep ? `Make a choice to check${step.counterexample && differentNote(step.counterexample) ? ` (${differentNote(step.counterexample, 'term')})` : ''}.` : isCasesStep ? casesHint(step.cases!, casesState) : isWorldStep ? 'Choose an answer to check.' : 'Answer every question to check.'}</p>}
+            {!passed && !canCheckActivity && !isTreeStep && <p className="hint">{isTableStep ? tableHint(tableState) : isVennStep ? 'Answer the valid or invalid question to check.' : isCxStep ? `Make a choice to check${step.counterexample && differentNote(step.counterexample) ? ` (${differentNote(step.counterexample, 'term')})` : ''}.` : isCasesStep ? casesHint(step.cases!, casesState) : isWorldStep ? 'Choose an answer to check.' : 'Answer every question to check.'}</p>}
             {passed && !isLast && <p className="done">Step complete. Continue to the next step when you're ready.</p>}
             {passed && isLast && <p className="done">Lesson complete. Nice work!</p>}
           </section>
