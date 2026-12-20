@@ -60,14 +60,11 @@ units:
     activity: u04-guarantee-and-likelihood
 
   - number: 5
-    title: If, only if, either-or
-    summary: Conditionals, necessary and sufficient conditions, and the dilemmas real and false that they build.
+    title: NOT, AND, OR, IF
+    summary: Four small words with exact meanings, truth tables that define them, and truth trees that test an argument.
     lectures:
-      - title: "Conditionals; necessary and sufficient"
-        deck: 05a-if-then
-      - title: "Dilemmas and false dilemmas"
-        deck: 05b-either-or
-    activity: u05-if-and-either-or
+      - title: "Four operators and a first tree"
+      - title: "Bigger trees, dilemmas and the Euthyphro"
 
   - number: 6
     title: Generalizing
