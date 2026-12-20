@@ -615,7 +615,7 @@ Note: Board: "ONLY IF: WHAT FOLLOWS IS THE CONSEQUENT." "Unless" is left out of 
 With more than one operator, you need to know what goes with what.
 
 - **NOT** applies only to what comes right after it.
-- **Parentheses** group: a NOT (or any operator) in front of parentheses applies to everything inside them. Work out the inside first.
+- **Parentheses** group: a NOT in front of parentheses applies to everything inside them; with AND, OR and IF, parentheses show which parts are joined. Work out the inside first.
 
 | English | With letters |
 |---|---|
@@ -1036,9 +1036,9 @@ This tree asks: **can these lines all be true?** (Testing an argument comes next
 
 **P**: we order pizza. **N**: we order noodles. **C**: we use the coupon.
 
-1. Line 2 is an AND: stack it first. NOT C and P OR N.
-2. Line 1, the IF, branches: NOT P and C. The C side clashes with NOT C: CLOSED.
-3. Line 4, the OR, goes under the one open path: P and N. P clashes with NOT P: CLOSED.
+1. Line 2 is an AND: stack it first. It gives NOT C, then (P OR N).
+2. Line 1, the IF, branches: NOT P on the left, C on the right. The C side clashes with NOT C: CLOSED.
+3. Line 4, the OR, branches under the one open path: P on the left, N on the right. P clashes with NOT P: CLOSED.
 4. The N path is OPEN: N is T, P is F, C is F.
 
 </div>
