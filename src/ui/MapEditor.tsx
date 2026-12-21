@@ -691,6 +691,16 @@ function Editor(props: MapEditorProps) {
     setEdges((prev) => buildEdges(map, prev, !!fixed, props.kind ?? 'argument'));
   }, [map, readOnly, locked, props.pointAt?.join()]);
 
+  /** Zooms to show the whole map, clear of the toolbar over its top edge (which wraps on narrow screens). */
+  const fitAll = () => {
+    setTimeout(() => {
+      const top = wrapper.current?.getBoundingClientRect().top ?? 0;
+      const toolbar = wrapper.current?.querySelector('.map-toolbar')?.getBoundingClientRect().bottom ?? top + 60;
+      const duration = matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 300;
+      void flow.fitView({ padding: { top: `${Math.round(toolbar - top + 12)}px`, right: 0.08, bottom: 0.08, left: 0.08 }, maxZoom: 1, duration });
+    }, 50);
+  };
+
   // A claim just added from the passage or the claim bank gets a default spot that may be
   // off screen (after panning or zooming, or on a small screen). Move it to a free spot in view.
   const knownIds = useRef<Set<string> | null>(null);
@@ -700,6 +710,8 @@ function Editor(props: MapEditorProps) {
     if (!known || readOnly) return;
     const added = map.nodes.filter((n) => !known.has(n.id));
     const rect = wrapper.current?.getBoundingClientRect();
+    // A whole new map (shown to the student, or loaded from a file): bring all of it into view.
+    if (added.length > 1) return fitAll();
     if (added.length !== 1 || !rect) return;
     // The visible area in map coordinates, below the toolbar (which wraps on narrow screens).
     const toolbarBottom = wrapper.current?.querySelector('.map-toolbar')?.getBoundingClientRect().bottom ?? rect.top + 60;
@@ -718,7 +730,7 @@ function Editor(props: MapEditorProps) {
     const spot = freeSpotInView(map, added[0].id, view, avoid);
     if (spot) {
       commit(ops.setPositions(map, { [added[0].id]: { x: spot.x, y: spot.y } }));
-      if (spot.crowded) setTimeout(() => flow.fitView({ padding: 0.15, maxZoom: 1, duration: matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 300 }), 50);
+      if (spot.crowded) fitAll();
     }
   }, [map]);
 
@@ -802,7 +814,7 @@ function Editor(props: MapEditorProps) {
 
   const arrange = () => {
     commit(autoLayout(mapRef.current));
-    setTimeout(() => flow.fitView({ padding: 0.15, duration: matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 300 }), 50);
+    fitAll();
   };
 
   return (

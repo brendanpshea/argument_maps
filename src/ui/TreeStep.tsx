@@ -255,10 +255,12 @@ export function TreeStep({ stepIndex, data, state, feedback, showModel, onAct }:
     }
     if (st === 'open') {
       const cx = counterexample(tree, p);
+      // Reading the values off the path is the question asked next: show them only once it is answered.
+      const showValues = model || phase === 'done';
       const short = tree.letters.filter((l) => cx[l] !== 'either').map((l) => ({ l, v: !!cx[l] }));
       return (
         <div className="tr-end tr-open">
-          OPEN{view.finished && short.length > 0 && (
+          OPEN{showValues && short.length > 0 && (
             <span className="tr-end-note" aria-hidden="true">
               {' '}
               {short.map((x, i) => (
@@ -266,7 +268,7 @@ export function TreeStep({ stepIndex, data, state, feedback, showModel, onAct }:
               ))}
             </span>
           )}
-          {view.finished && short.length > 0 && <span className="visually-hidden">. {short.map((x) => `${x.l} is ${x.v ? 'T' : 'F'}`).join(', ')}.</span>}
+          {showValues && short.length > 0 && <span className="visually-hidden">. {short.map((x) => `${x.l} is ${x.v ? 'T' : 'F'}`).join(', ')}.</span>}
           <span className="visually-hidden">. This path is OPEN: nothing on it contradicts anything and nothing is left to break down.</span>
         </div>
       );

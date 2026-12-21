@@ -215,7 +215,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
   const [hintOpen, setHintOpen] = useState(false);
   const stepMisses = progress.misses[stepIndex] ?? 0;
   const revealed = !!progress.revealed?.[stepIndex];
-  const canEscape = lesson.grading === 'generous' && ESCAPE_TASKS.has(task) && !freeReword && !passed && !showModel;
+  const canEscape = lesson.grading === 'generous' && ESCAPE_TASKS.has(task) && !freeReword && !passed && progress.scores[stepIndex] !== 1 && !showModel;
   const offerHint = canEscape && stepMisses >= ESCAPE.hintAfter;
   const offerReveal = canEscape && stepMisses >= ESCAPE.revealAfter;
 
@@ -278,13 +278,23 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
     setMap({ ...withNode, conclusion: withNode.nodes[0].id });
   };
 
-  // After a reload, a step the student already got right stays passed (if the map still is right).
+  // After a reload, or on coming back to it, a step the student already got right stays passed (if the map still is right).
   useEffect(() => {
     if (progress.scores[stepIndex] !== 1 || freeReword || noMap) return;
     const r = gradeStep(lesson, stepIndex, map);
     if (r.earned === r.possible) setResult(r);
-    // Only on opening the lesson.
-  }, []);
+    // Only on opening the step, not on every edit.
+  }, [stepIndex]);
+
+  // Feedback often lands off screen (a long quiz, a full side panel): after a check, bring it into view.
+  const body = useRef<HTMLElement>(null);
+  const [checks, setChecks] = useState(0);
+  const showFeedback = () => setChecks((n) => n + 1);
+  useEffect(() => {
+    if (!checks) return;
+    const target = body.current?.querySelector('.feedback, .quiz-main .match-row.is-wrong, .quiz-main .quiz-question.is-wrong') ?? body.current?.querySelector('.quiz-main .done');
+    target?.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  }, [checks]);
 
   const recordScore = (fraction: number) => {
     setProgress((p) => {
@@ -301,6 +311,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
   const check = () => {
     const r = gradeStep(lesson, stepIndex, map);
     setResult(r);
+    showFeedback();
     const notes = r.items.filter((i) => i.status !== 'correct').length;
     announce(
       r.earned === r.possible && !freeReword
@@ -318,6 +329,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
     const model = revealMap(lesson, stepIndex);
     setMap(model);
     setResult(gradeStep(lesson, stepIndex, model));
+    showFeedback();
     setHintOpen(false);
     setProgress((p) => {
       const scores = [...p.scores];
@@ -350,6 +362,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
     const { state, verdicts: checked } = checkQuiz(step.questions, quizState);
     const fraction = quizFraction(state);
     setVerdicts(checked);
+    showFeedback();
     setProgress((p) => {
       const scores = [...p.scores];
       scores[p.stepIndex] = fraction;
@@ -381,6 +394,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
     const out = checkVenn(d, vennState);
     const fraction = vennFraction(d, out.state);
     setVennCheckResult(out);
+    showFeedback();
     setProgress((p) => {
       const scores = [...p.scores];
       scores[p.stepIndex] = fraction;
@@ -406,6 +420,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
     const d = step.count!;
     const out = checkCount(d, countState);
     setCountFeedback(out.feedback);
+    showFeedback();
     setProgress((p) => {
       const scores = [...p.scores];
       scores[p.stepIndex] = countFraction(out.state);
@@ -428,6 +443,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
     const out = stmt ? checkStatementCx(stmt, cxState, declare) : checkCounterexample(step.counterexample!, cxState, declare);
     const fraction = stmt ? counterexampleFractionStatement(stmt, out.state) : counterexampleFraction(step.counterexample!, out.state);
     setCxCheckResult(out);
+    showFeedback();
     setProgress((p) => {
       const scores = [...p.scores];
       scores[p.stepIndex] = fraction;
@@ -449,6 +465,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
     const out = checkCases(d, casesState);
     const fraction = casesFraction(d, out.state);
     setCasesFeedback(out.feedback ?? null);
+    showFeedback();
     setProgress((p) => {
       const scores = [...p.scores];
       scores[p.stepIndex] = fraction;
@@ -471,6 +488,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
     const out = checkTable(d, tableState, ESCAPE.hintAfter);
     const fraction = tableFraction(out.state);
     setTableFeedback(out.feedback ?? null);
+    showFeedback();
     setProgress((p) => {
       const scores = [...p.scores];
       scores[p.stepIndex] = fraction;
@@ -512,6 +530,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
     const out = checkWorld(d, worldState);
     const fraction = worldFraction(d, out.state);
     setWorldFeedback(out.row ?? out.cells ?? null);
+    showFeedback();
     setProgress((p) => {
       const scores = [...p.scores];
       scores[p.stepIndex] = fraction;
@@ -699,7 +718,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
         )}
       </header>
 
-      <main className="player-body">
+      <main className="player-body" ref={body}>
         <section className="side" aria-label="Lesson">
           {lesson.parts.length > 1 && (
             <p className="part-context">
@@ -852,7 +871,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
         </section>
 
         {isVennStep || isCountStep || isCxStep || isWorldStep || isCasesStep || isTableStep || isTreeStep ? (
-          <section className="canvas quiz-main" aria-label={isVennStep ? 'Venn diagram' : isCountStep ? 'Count picture' : isCxStep ? 'Counterexample' : isCasesStep ? 'Table of cases' : isTableStep ? 'Truth table' : isTreeStep ? 'Truth tree' : 'Cases'}>
+          <section key={`activity-${stepIndex}`} className="canvas quiz-main" aria-label={isVennStep ? 'Venn diagram' : isCountStep ? 'Count picture' : isCxStep ? 'Counterexample' : isCasesStep ? 'Table of cases' : isTableStep ? 'Truth table' : isTreeStep ? 'Truth tree' : 'Cases'}>
             {showModel && <div className="model-banner">Model answer (read-only)</div>}
             {isVennStep ? (
               <VennStep key={stepIndex} stepIndex={stepIndex} data={step.venn!} state={vennState} check={vennCheckResult} showModel={showModel} onChange={changeVenn} />
@@ -897,7 +916,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
             {passed && isLast && <p className="done">Lesson complete. Nice work!</p>}
           </section>
         ) : isQuizStep ? (
-          <section className="canvas quiz-main" aria-label="Questions">
+          <section key={`quiz-${stepIndex}`} className="canvas quiz-main" aria-label="Questions">
             {showModel && <div className="model-banner">Model answer (read-only)</div>}
             <Quiz stepIndex={stepIndex} questions={step.questions} state={quizState} verdicts={verdicts} showModel={showModel} onPick={pickAnswer} onMatch={matchAnswer} />
             <div className="actions">
@@ -915,6 +934,11 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = 'â
                 </button>
               )}
             </div>
+            {verdicts.some((v) => v && !v.right) && (
+              <p className="quiz-tally">
+                {quizState.right.filter(Boolean).length} of {quizState.right.length} right. Change the {quizState.right.filter((r) => !r).length === 1 ? 'answer' : 'answers'} marked <span aria-hidden="true">âœ—</span><span className="visually-hidden">wrong</span> and check again.
+              </p>
+            )}
             {!passed && !canCheckQuiz(step.questions, quizState) && <p className="hint">Answer every question to check.</p>}
             {passed && !isLast && <p className="done">Step complete. Continue to the next step when you're ready.</p>}
             {passed && isLast && <p className="done">Lesson complete. Nice work!</p>}

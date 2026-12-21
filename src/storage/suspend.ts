@@ -308,10 +308,14 @@ function build(lesson: Lesson, p: LessonProgress, flags: number): string {
     encoded.push(json === previous ? 1 : JSON.parse(json));
     previous = json;
   }
-  const scores = p.scores.map((s) => (s == null ? -1 : s >= 1 ? 100 : Math.min(99, Math.floor(s * 100))));
+  // One entry for every step with anything recorded. After a reset that keeps credit, `scores` is short but the
+  // wrong tries and shown maps of later steps are still there, and must not be dropped.
+  const count = Math.min(lesson.steps.length, Math.max(p.scores.length, p.quiz.length, p.activity?.length ?? 0, p.revealed?.length ?? 0));
+  const steps = Array.from({ length: count }, (_, i) => i);
+  const scores = steps.map((i) => p.scores[i]).map((s) => (s == null ? -1 : s >= 1 ? 100 : Math.min(99, Math.floor(s * 100))));
   // A number, not a list: suspend_data is small. (2 ** i is exact far beyond any lesson's step count.)
   const revealed = (p.revealed ?? []).reduce((mask, r, i) => (r ? mask + 2 ** i : mask), 0);
-  return JSON.stringify([VERSION, flags, p.stepIndex, p.completed ? 1 : 0, scores, p.misses, lessonKey(lesson), p.scores.map((_, i) => encodeQuiz(lesson, p.quiz[i], i)), revealed, p.scores.map((_, i) => encodeActivity(lesson, p.activity?.[i], i)), ...encoded]);
+  return JSON.stringify([VERSION, flags, p.stepIndex, p.completed ? 1 : 0, scores, p.misses, lessonKey(lesson), steps.map((i) => encodeQuiz(lesson, p.quiz[i], i)), revealed, steps.map((i) => encodeActivity(lesson, p.activity?.[i], i)), ...encoded]);
 }
 
 /** Progress as suspend_data text, degrading (positions, then earlier maps) to stay under SUSPEND_TARGET. */

@@ -8,7 +8,7 @@ import { autoLayout, mapFromAnswer } from '../model/layout';
 import { emptyQuizState } from '../grading/quiz';
 import { keyAnswer } from '../groups/vennStep';
 import { emptyMap, isActivityTask, partOf, type ActivityState, type ArgumentMap, type Lesson, type QuizState, type StepTask } from '../model/types';
-import { validProgress, type LessonProgress } from './progress';
+import { resetKeepingCredit, validProgress, type LessonProgress } from './progress';
 import { createScormStore, findApi, formatSessionTime, type ScormApi } from './scorm';
 import { DECAYING_TASKS, lessonScore, MISS_FACTOR, stepCredit } from './score';
 import { decodeProgress, encodeProgress, SUSPEND_LIMIT, SUSPEND_TARGET } from './suspend';
@@ -160,6 +160,26 @@ describe('suspend_data encoding', () => {
     const back = decodeProgress(lesson, encodeProgress(lesson, partial))!;
     expect(back.scores).toEqual([0.5]);
     expect(canonProgress(back)).toEqual(canonProgress(partial));
+  });
+
+  it.each(lessons.map((l) => [l.id, l] as const))('%s keeps wrong tries and shown maps through a reset and a reload', (_id, lesson) => {
+    const done = modelProgress(lesson);
+    const spoiled: LessonProgress = {
+      ...done,
+      misses: done.misses.map(() => 3),
+      quiz: done.quiz.map((q) => q && { ...q, misses: q.misses.map(() => 3) }),
+      activity: (done.activity ?? []).map((a) => a && { ...a, misses: a.misses.map(() => 3) }),
+      revealed: lesson.steps.map((s) => s.task === 'structure'),
+    };
+    const reset = resetKeepingCredit(spoiled);
+    const back = decodeProgress(lesson, encodeProgress(lesson, reset))!;
+    expect(back.misses).toEqual(reset.misses);
+    lesson.steps.forEach((_, i) => {
+      expect(back.quiz[i]?.misses).toEqual(reset.quiz[i]?.misses);
+      expect(back.activity?.[i]?.misses).toEqual(reset.activity?.[i]?.misses);
+      expect(!!back.revealed?.[i]).toBe(!!reset.revealed?.[i]);
+      expect(back.scores[i] ?? null).toBeNull();
+    });
   });
 
   it('never reads a partial score as a pass', () => {

@@ -320,6 +320,10 @@ h3.new-tag { margin: 0; }
 /* Quiz steps: the questions take the place of the map */
 .quiz-main { overflow-y: auto; padding: 1rem 16px 2rem; display: flex; flex-direction: column; gap: 1rem; background: var(--bg); }
 .quiz-main > * { width: 100%; max-width: 46rem; margin-left: auto; margin-right: auto; box-sizing: border-box; }
+.quiz-tally { margin: 0; font-weight: 600; color: var(--objection); }
+/* After a check these are scrolled into view: leave room around them (on phones the coach card covers the bottom). */
+.feedback, .match-row, .quiz-question, .quiz-main .done { scroll-margin: 1rem; }
+@media (max-width: 800px) and (orientation: landscape), (max-width: 600px) { .feedback { scroll-margin-bottom: 38vh; } }
 .quiz { display: flex; flex-direction: column; gap: 1rem; }
 .quiz-question { margin: 0; padding: 0.8rem 1rem; background: var(--panel); border: 1px solid var(--border); border-left-width: 4px; border-radius: 8px; min-width: 0; }
 /* A floated legend wraps inside the box instead of sitting on its border. */
