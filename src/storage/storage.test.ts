@@ -8,10 +8,10 @@ import { autoLayout, mapFromAnswer } from '../model/layout';
 import { emptyQuizState } from '../grading/quiz';
 import { keyAnswer } from '../groups/vennStep';
 import { emptyMap, isActivityTask, partOf, type ActivityState, type ArgumentMap, type Lesson, type QuizState, type StepTask } from '../model/types';
-import { resetKeepingCredit, validProgress, type LessonProgress } from './progress';
+import { localProgressStore, resetKeepingCredit, validProgress, type LessonProgress } from './progress';
 import { createScormStore, findApi, formatSessionTime, type ScormApi } from './scorm';
 import { DECAYING_TASKS, lessonScore, MISS_FACTOR, stepCredit } from './score';
-import { decodeProgress, encodeProgress, SUSPEND_LIMIT, SUSPEND_TARGET } from './suspend';
+import { decodeProgress, encodeProgress, lessonStamp, SUSPEND_LIMIT, SUSPEND_TARGET } from './suspend';
 
 const lessonsDir = join(__dirname, '../../lessons');
 const lessons = readdirSync(lessonsDir)
@@ -358,4 +358,38 @@ describe('findApi', () => {
     expect(findApi({ opener: top } as never)).toBe(api);
     expect(findApi({} as never)).toBeNull();
   });
+});
+
+describe('browser progress and lesson edits', () => {
+  const items = new Map<string, string>();
+  const [file] = readdirSync(join(import.meta.dirname, '../../lessons')).filter((f) => /^u01-.*\.yaml$/.test(f));
+  const source = readFileSync(join(import.meta.dirname, '../../lessons', file), 'utf8');
+  const lesson = compileLesson(source, file, { images: lessonImageFiles });
+  const progress: LessonProgress = { stepIndex: 0, maps: [emptyMap()], scores: [1], misses: [2], quiz: [null], completed: false };
+  const withStorage = (run: () => void) => {
+    items.clear();
+    vi.stubGlobal('localStorage', { getItem: (k: string) => items.get(k) ?? null, setItem: (k: string, v: string) => void items.set(k, v), removeItem: (k: string) => void items.delete(k) });
+    try {
+      run();
+    } finally {
+      vi.unstubAllGlobals();
+    }
+  };
+
+  it('keeps work on the same version, and sets it aside when the steps, questions or claims change', () =>
+    withStorage(() => {
+      localProgressStore.save(lesson.id, progress, lessonStamp(lesson));
+      expect(localProgressStore.load(lesson.id, lessonStamp(lesson))).toEqual(progress);
+      const shorter = { ...lesson, steps: lesson.steps.slice(1) } as Lesson;
+      const fewerClaims = { ...lesson, claims: Object.fromEntries(Object.entries(lesson.claims).slice(1)) } as Lesson;
+      for (const edited of [shorter, fewerClaims]) expect(localProgressStore.load(lesson.id, lessonStamp(edited))).toBeNull();
+      // Wording alone does not lose a student's work.
+      expect(lessonStamp({ ...lesson, title: 'Another title' })).toBe(lessonStamp(lesson));
+    }));
+
+  it('keeps work saved before versions were recorded', () =>
+    withStorage(() => {
+      localProgressStore.save(lesson.id, progress);
+      expect(localProgressStore.load(lesson.id, lessonStamp(lesson))).toEqual(progress);
+    }));
 });

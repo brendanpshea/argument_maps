@@ -1,5 +1,6 @@
 import type { Lesson } from '../model/types';
 import type { LessonProgress, ProgressStore } from '../storage/progress';
+import { lessonStamp } from '../storage/suspend';
 
 /** How far the student has got, in words, or undefined before they start. */
 export function progressText(lesson: Lesson, progress: LessonProgress | null | undefined): string | undefined {
@@ -31,7 +32,7 @@ export function LessonList({ lessons, store }: Props) {
   return (
     <ul className="lesson-cards">
       {lessons.map((lesson) => {
-        const progress = store.load(lesson.id);
+        const progress = store.load(lesson.id, lessonStamp(lesson));
         return (
           <li key={lesson.id}>
             <a href={`#/lesson/${lesson.id}`}>

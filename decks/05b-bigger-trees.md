@@ -468,55 +468,13 @@ It is invalid because **OR allows both**: the printer can be out of paper **and*
 Reading:
 Disjunctive syllogism says **no** to one option. This slide shows the argument that imitates it by saying **yes** to one option, and explains why that fails. In letters: **P OR Q; P; so NOT Q.**
 
-It is invalid for this reason. Go back to the OR table from 5A. P OR Q is true in rows 1, 2 and 3, and row 1 is the world where **both** P and Q are true. In this course, as in most English, **OR allows both**. So the premises, P OR Q and P, are both true in row 1, and in row 1 the conclusion, NOT Q, is false. That world is a counterexample, and the argument is invalid.
+It is invalid for this reason. Go back to the OR table from 5A. P OR Q is true in rows 1, 2 and 3, and row 1 is the world where **both** P and Q are true. In this course, as in most English, **OR allows both**. So the premises, P OR Q and P, are both true in row 1, and in row 1 the conclusion, NOT Q, is false. That world is a counterexample, and the argument is invalid. A tree finds the same world: for the printer, the lines are P OR Q, P, and NOT NOT Q, which gives Q. When the OR branches, neither side clashes with anything, so both paths stay **OPEN**, and each holds P and Q.
 
 Three tempting cases follow. The office printer has stopped; someone finds the tray empty and decides that at least it isn't jammed. But a printer can be out of paper and jammed at once; a jam is often why someone opens the tray in the first place. An applicant got past the first round, so she has a degree or two years' experience; she has a degree, and someone concludes she doesn't have the experience. But many people have both. A cook tastes the soup and decides it needs salt, so it must not need pepper. It might need both. Each argument sounds reasonable because we often hear "or" as "one or the other, but not both". The words do not say that.
 
 The form would be valid in one case. If a speaker really means "not both", that is an extra premise: NOT (P AND Q). With it written in, the argument is valid. Without it, the form is invalid. This form has **no standard name**; remember it by what goes wrong: it treats OR as if it ruled out both.
 
 Note: A teach slide: the form, the reason, three examples, all written for the course (the printer is registered as `printer-paper-jam`). The outline asks that the look-alike get no invented name; say plainly that it has none. Put the keys and printer arguments side by side on the board: "no to one option" closes, "yes to one option" does not.
-
----
-
-## The look-alike: the tree
-
-<!-- outcome: 2 model -->
-<!-- outcome: 1 model -->
-
-<!-- .slide: class="compact" -->
-
-```passage marks=off
-"The printer is out of paper **or** it's jammed. It's out of paper. So it **isn't** jammed."
-```
-
-```tree
-P: the printer is out of paper | the printer is not out of paper
-Q: the printer is jammed | the printer is not jammed
-premises: P OR Q | P
-so: NOT Q
-start: click
-key: show
-step: Premises: out of paper or jammed, and out of paper.
-step: Suppose the conclusion is false: NOT NOT Q.
-step: Line 3 stacks first: NOT NOT Q gives Q.
-step: Line 1 branches: P on the left, Q on the right. No clash.
-step: Both paths stay OPEN: the printer can be out of paper and jammed.
-```
-
-<p class="fragment" data-fragment-index="6"><strong>What this shows:</strong> a path stays open: invalid. The open path is the world where the printer is out of paper <em>and</em> jammed.</p>
-
-Reading:
-This slide checks the look-alike with a tree, on the printer argument, and shows the counterexample the last slide described.
-
-P stands for "the printer is out of paper" and Q for "the printer is jammed". The premises are P OR Q and P; the conclusion is NOT Q.
-
-Step 1 writes lines 1 and 2. Step 2 puts NOT in front of the conclusion. The conclusion is NOT Q, so line 3 is **NOT NOT Q**. In step 3, stack before you branch. First the double NOT: line 4, Q. Then the OR: P on the left, Q on the right. Now look for a statement and its NOT on one path. The left path holds P OR Q, P, NOT NOT Q, Q and P: no clash. The right path holds the same, with Q again: no clash either. Nothing is left to break down, so both paths are **OPEN**, and the argument is **invalid**.
-
-**Read the counterexample** off an open path: P and Q both stand alone, so both are T. The printer is out of paper, **and** it is jammed. That is row 1 of the OR table, the row where OR allows both.
-
-What this shows: a path stays open, so the printer argument is invalid: the tray can be empty and the paper jammed at once. It does not show that the printer is jammed, only that an empty tray cannot rule a jam out.
-
-Note: Six clicks: premises, NOT the conclusion (a double NOT), NOT NOT Q to Q, the OR branch, both paths OPEN with the counterexample, then the takeaway.
 
 ---
 
@@ -1224,41 +1182,9 @@ Notice that option two needs two premises, not one: premise 3 says where it lead
 
 Which parts are Plato's? Premise 1 is Socrates' question in the dialogue, and premise 2 is the step Socrates takes there (option one slide). Premises 3 and 4 are the modern way of pressing option two (option two slide), which this course uses because it is clearer than Plato's own route. So the argument on this slide is a **reconstruction**: Plato's argument in its main lines, with one step put in the modern way.
 
-Look at the shape: an OR, and an IF for each option, like a dilemma. But premise 4 then denies where option two leads, so instead of ending "one result or the other", the argument shuts one road and walks down the other. The next slide puts it in letters.
+Look at the shape: an OR, and an IF for each option, like a dilemma. But premise 4 then denies where option two leads, so instead of ending "one result or the other", the argument shuts one road and walks down the other. For the tree on the next slide it needs a key of four letters. **H** is "the gods love the holy because it is holy" (option one). **L** is "things are holy because the gods love them" (option two). **D** is "'what the gods love' is the definition of holy", the claim under attack. **A** is "anything the gods loved would be holy, even cruelty". The premises are H OR L; IF H THEN NOT D; IF L THEN A; NOT A. The conclusion is NOT D.
 
 Note: The standard block: four premises and the conclusion, each premise separate (the first 5B hid premises 3 and 4 in one step). Read it aloud, pointing back at the option slides. Say plainly which parts are Plato's and which the modern reconstruction.
-
----
-
-## The argument in letters
-
-<!-- outcome: 4 model -->
-
-<!-- .slide: class="compact" -->
-
-| Key | |
-|---|---|
-| **H** | The gods love the holy **because it is holy**. |
-| **L** | Things are holy **because the gods love them**. |
-| **D** | "What the gods love" is the **definition** of holy. |
-| **A** | **Anything** the gods loved would be holy, even cruelty. |
-
-| Premise | In letters |
-|---|---|
-| **1** | H OR L |
-| **2** | IF H THEN NOT D |
-| **3** | IF L THEN A |
-| **4** | NOT A |
-| **So** | NOT D |
-
-Reading:
-This slide does to the Euthyphro argument what you have done to every argument in this unit: a key, then the lines with operators. It needs four letters. **H** stands for "the gods love the holy because it is holy" (option one). **L** stands for "things are holy because the gods love them" (option two). **D** stands for "'what the gods love' is the definition of holy": Euthyphro's answer, the claim under attack. **A** stands for "anything the gods loved would be holy, even cruelty".
-
-Now the premises, in the same order as the last slide. Premise 1 is the OR: H OR L. Premise 2 is IF H THEN NOT D. Premise 3 is IF L THEN A. Premise 4 is NOT A. And the conclusion is **NOT D**.
-
-You might already see how it goes, using forms you know. Premises 3 and 4 rule out L (modus tollens, from 5A). Premise 1 then leaves H (disjunctive syllogism). And premise 2 turns H into NOT D (modus ponens). A tree checks all of that at once.
-
-Note: Two tables: the key and the five lines. Read the key aloud, then the lines, pointing back at the standard form ("the same list, in letters"). The letters and lines are the outline's (checked there: the tree closes with the four 5A rules).
 
 ---
 
@@ -1291,7 +1217,7 @@ step: Every path is closed, so the argument is valid.
 <p class="fragment" data-fragment-index="8"><strong>What this shows:</strong> valid. To keep Euthyphro's answer, deny a premise.</p>
 
 Reading:
-This slide tests the whole Euthyphro argument with a tree, one rule at a time, using the five lines from the last slide.
+This slide tests the whole Euthyphro argument with a tree, one rule at a time, using the five lines from the last slide. You might already see how it goes: premises 3 and 4 rule out L (modus tollens), premise 1 then leaves H (disjunctive syllogism), and premise 2 turns H into NOT D (modus ponens). The tree checks all of that at once.
 
 Step 1 writes lines 1 to 4, the premises. Step 2 puts NOT in front of the conclusion, line 5. The conclusion is NOT D, so line 5 is **NOT NOT D**. The world we are looking for: all four premises are true, and yet "what the gods love" *is* the definition of holy.
 
@@ -1301,32 +1227,11 @@ Look at what each path says. The path that closed at once is option one leading 
 
 What this shows: every path closes, so the Euthyphro argument is **valid**. If all four premises are true, "what the gods love" is not the definition of holy. So anyone who wants to keep Euthyphro's answer cannot fault the step; they must deny a premise.
 
-Note: Eight clicks: premises, NOT the conclusion, NOT NOT D to D, three branches, the verdict, the takeaway. The `order:` (5, then 2, 1, 3) was chosen by trying every order with the tree engine for the first 5B: stacking first and then branching the line that closes soonest gives twelve lines and four paths. The short key on the slide is for reading the tree; the full key is on the last slide.
+The verdict does not show everything. A closed tree never shows that the premises are true: whether there really are only two options (premise 1), or whether not just anything would be holy (premise 4), is for you to judge. It does not show that there are no gods, because the argument is about a definition. And it does not show that believers have no account of goodness, only that this one, put this simply, will not do.
 
----
+That leaves a question for anyone who likes Euthyphro's answer: which premise will you deny?
 
-## What the tree shows, and what it does not
-
-<!-- outcome: 4 teach -->
-
-<!-- .slide: class="compact" -->
-
-| It shows | It does **not** show |
-|---|---|
-| The argument is **valid**: if all four premises are true, "what the gods love" is not the definition of holy. | that the premises **are** true: that is for you to judge. |
-| To keep Euthyphro's answer, you must **deny a premise** (or accept the conclusion). | that there are no gods: the argument is about a definition. |
-| | that believers have no account of goodness: only that this one, put this simply, will not do. |
-
-Reading:
-The last slide showed that the Euthyphro argument is valid. This slide says what that verdict shows, and what it does not, in the way you met for Hume's argument in lecture 4B.
-
-The step is valid: if premises 1 to 4 are true, the conclusion is true, and "what the gods love" is not the definition of holy. So the argument cannot be answered by saying the conclusion "doesn't follow". As with any dilemma, there are only two honest responses: deny a premise, or accept the conclusion.
-
-The verdict does not show everything. First, a closed tree never shows that the premises are true; that is the lesson of "Valid versus sound". Whether there really are only the two options (premise 1), or whether not just anything would be holy (premise 4), are questions for you, not for the tree. Second, the argument is about a definition, not about whether gods exist. Socrates was on trial for impiety, but nothing in this argument says there are no gods. Third, it does not show that believers have no account of goodness. It shows only that this one account, "the holy is what the gods love", put this simply, will not do as a definition.
-
-That leaves a clear question for anyone who likes Euthyphro's answer: which premise will you deny, or will you accept the conclusion? The next slide shows the answers people have actually given.
-
-Note: Read the table across. This is the "shows / does not show" slide of the 4B Hume model, recast around the tree. The deck takes no side; every position in the room is welcome.
+Note: Eight clicks: premises, NOT the conclusion, NOT NOT D to D, three branches, the verdict, the takeaway. The `order:` (5, then 2, 1, 3) was chosen by trying every order with the tree engine for the first 5B: stacking first and then branching the line that closes soonest gives twelve lines and four paths. The short key on the slide is for reading the tree; the full key is in the last slide's Reading.
 
 ---
 
@@ -1478,6 +1383,8 @@ The seven tree rules are all read off the four tables in the same way: in how ma
 
 Three forms got their names: disjunctive syllogism (P OR Q; NOT P; so Q), hypothetical syllogism (IF P THEN Q; IF Q THEN R; so IF P THEN R) and the dilemma (P OR Q; IF P THEN R; IF Q THEN S; so R OR S). All are valid; the look-alike that says yes to one option is not, because OR allows both. Real arguments with valid forms go wrong at a premise: an OR that leaves out a real option (a false dilemma), or a chain of IFs asserted without reasons (a slippery slope fallacy). A dilemma is answered between the horns or by a horn. And the Euthyphro, set out in four premises, closes: so whoever wants to keep "the holy is what the gods love" must say which premise to deny.
 
+The unit's graded activity, "NOT, AND, OR, IF", uses both lectures of this unit. You will use the three NOT rules, grow trees for the named forms and the look-alike, find the link with no reason in a slippery slope and the missing case in a false dilemma, and finish the Euthyphro's tree. The rule card is one tap away as you work. As always, read each argument charitably before you judge it.
+
 Note: One minute.
 
 ---
@@ -1560,20 +1467,3 @@ Answers. One question for each outcome, in order.
 
 Note: Five minutes at the end of class, or leave for the reading. All four written for the course and checked with the tree engine (item 3's form, G OR NOT F, closes: the branch NOT F clashes with NOT NOT F). One question per outcome, in order.
 
----
-
-## Your activity
-
-<!-- outcome: none -->
-
-In the unit activity you will:
-
-- break down lines with the **three NOT rules**, and solve an island puzzle with a tree;
-- grow your own trees for **disjunctive syllogism**, its look-alike, **hypothetical syllogism** and a **dilemma**;
-- find the link with no reason in a **slippery slope**, and the missing case in a **false dilemma**;
-- finish the **Euthyphro's tree**, and say which premise each reply denies.
-
-Reading:
-The unit's graded activity, "NOT, AND, OR, IF", uses both lectures of this unit. From this lecture you need the three NOT rules (each read off its table), the procedure for choosing which line to break down first, the three named forms and the look-alike that fails, the difference between valid and sound, the two tests (for an OR premise: could both be false?; for a chain: why would that follow?), the two ways to answer a dilemma, and the Euthyphro set out in four premises. The rule card is one tap away in the activity, so you do not need to memorize the rules; you do need to know how to use them. As always, read each argument charitably before you judge it: if an OR premise is better read as a narrower claim, as with "with us or with the terrorists", give the argument its best version first.
-
-Note: Thirty seconds. The activity's contents follow the outline's plan for activity 5 (steps 14–22 use this lecture).

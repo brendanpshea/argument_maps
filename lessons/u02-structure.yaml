@@ -301,7 +301,7 @@ parts:
                 correct: true
               - text: It is the last thing Sally says about the wet base.
                 why: Does the position of a claim tell you what it does?
-              - text: It is the claim Sally most wants the board to accept.
+              - text: It is the claim that Sally most wants the board to accept in the end.
                 why: Which claim is that? Look at what the board is being asked to do.
               - text: It has no reason given for it.
                 why: Look at the word "So" in front of it. What comes before?
@@ -902,11 +902,11 @@ parts:
             options:
               - text: Richard would not accept it. It pins on him a claim that is easy to knock down, so it is a straw man.
                 correct: true
-              - text: It doesn't close the gap.
+              - text: It doesn't close the gap. Even with it added, Richard's conclusion would not follow from his reasons.
                 why: Add it to Richard's premises. Do they now reach "e-bikes should be kept off"?
-              - text: It is too weak.
+              - text: It is too weak. It claims less than Richard needs to reach his conclusion.
                 why: Does it claim less than Richard needs, or something he never meant?
-              - text: Richard says it in the passage.
+              - text: Richard says it in the passage, so it isn't unstated.
                 why: Read the passage again. Is it there?
             hint: >-
               A good unstated premise must pass two tests: it closes the gap,
@@ -925,7 +925,7 @@ parts:
             options:
               - text: The unstated premise, that fast bikes should be kept off narrow paths with blind bends.
                 correct: true
-              - text: The claim that an e-bike can climb the paths at twenty miles an hour.
+              - text: The premise that an e-bike can climb the forest paths at as much as twenty miles an hour.
                 why: Does the biker deny how fast an e-bike can go? Or deny that its speed makes the paths unsafe?
               - text: The claim that the paths are one person wide, with blind bends.
                 why: Does the biker say the paths are wide?
@@ -1049,7 +1049,7 @@ parts:
                 correct: true
               - text: How much does Allan pay on his mortgage?
                 why: That tests Allan's own case. Is his own case the part he left unsaid?
-              - text: Do people who buy apartments usually live in them?
+              - text: Do the people who buy apartments from small landlords usually live in them?
                 why: That tests a premise Allan stated. Which premise did you add from the bank?
               - text: Is Allan a good landlord?
                 why: Does any claim on Allan's map, stated or unstated, say what kind of landlord he is?

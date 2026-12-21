@@ -5,6 +5,7 @@ import { outcomeLabel, outcomesOf } from '../diagram/outcomeLabel';
 import { parseBibtex, type Reference } from '../diagram/refs';
 import { findLesson } from '../lesson/registry';
 import { course, deckLinks } from '../course/course';
+import { planSections, type SectionPlan } from './sections';
 
 /**
  * A lecture as a chapter (chapter.html?deck=<id>): one page that reads top to bottom, with
@@ -49,38 +50,19 @@ function readSlide(source: string, info: DeckSlide): Part {
   return { info, heading: mdInline(info.heading), shown: md(shown), reading: md(reading) };
 }
 
-/**
- * Groups the slides into the chapter's sections: an introduction, one section for each outcome
- * (titled with the outcome), "Putting it together" for slides that practise several outcomes,
- * and a review. The generated References slides become one last section.
- */
+/** The chapter's sections (see `planSections`), with their titles; the generated References slides become one last section. */
 function sections(parts: Part[], outcomes: string[]): { sections: Section[]; references: Part[] } {
-  const references = parts.filter((p) => p.info.generated);
   const body = parts.filter((p) => !p.info.generated);
-  const single = (p: Part) => {
-    const all = [...new Set(p.info.tags.flatMap((t) => t.outcomes))];
-    const check = p.info.tags.some((t) => t.role === 'check');
-    return all.length === 1 && !check ? all[0] : undefined;
+  const titles = { lecture: 'The lecture', intro: 'Introduction', together: 'Putting it together', review: 'Review' };
+  const title = (plan: SectionPlan) => {
+    if (plan.kind !== 'outcome') return titles[plan.kind];
+    const text = outcomes[plan.outcome! - 1];
+    return text ? `${plan.outcome}. ${mdInline(text).replace(/\.$/, '')}` : `Outcome ${plan.outcome}`;
   };
-  const lastSingle = body.reduce((last, p, i) => (single(p) !== undefined ? i : last), -1);
-  const out: Section[] = [];
-  const put = (title: string, part: Part) => {
-    const last = out[out.length - 1];
-    if (last?.title === title) last.parts.push(part);
-    else out.push({ title, parts: [part] });
+  return {
+    sections: planSections(body.map((p) => p.info)).map((plan) => ({ title: title(plan), parts: plan.slides.map((i) => body[i]) })),
+    references: parts.filter((p) => p.info.generated),
   };
-  // A deck with no outcome tags has nothing to group by: one section.
-  let current = lastSingle < 0 ? 'The lecture' : 'Introduction';
-  body.forEach((part, i) => {
-    const n = single(part);
-    const several = part.info.tags.some((t) => t.outcomes.length > 1);
-    const check = part.info.tags.some((t) => t.role === 'check');
-    if (n !== undefined) current = outcomes[n - 1] ? `${n}. ${mdInline(outcomes[n - 1]).replace(/\.$/, '')}` : `Outcome ${n}`;
-    else if (check || (i > lastSingle && !several && lastSingle >= 0)) current = 'Review';
-    else if (several && current !== 'Review') current = 'Putting it together';
-    put(current, part);
-  });
-  return { sections: out, references };
 }
 
 /** Finishing touches that are easier on the DOM than in the Markdown. */

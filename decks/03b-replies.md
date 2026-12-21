@@ -224,54 +224,13 @@ Melinda is hosting a party and planning dessert. Her argument has one stated pre
 
 Melinda does not deny it or argue that it falls short. She **concedes**: the objection lands. Then she **repairs** the plan. She keeps what was good in her argument (a cake she knows how to make) and changes the part the objection hit (the flour), and she adds a check of her own: a test bake on Thursday.
 
+A repair is not drawn as a reply. Melinda aims no arrow at Richard's objection: she grants it. Instead she draws a **new map**, with a narrower conclusion (she should bake an almond-flour version), a new premise (almond flour has no wheat), and a new dashed box (a cake that turns out well and has no wheat suits the guests). Richard's objection has nothing left to hit on it.
+
 Notice how different that is from giving up. Her new conclusion is narrower and better supported than the old one. A cracked cup mended with gold, like the one in the picture, is sometimes valued more than one that never broke: you can see where it was tested.
-
-Note: Two clicks. Written for the course. The mended cup is the Japanese craft of kintsugi; do not develop it. The point to stress: conceding is a move in the debate, not the end of it.
-
----
-
-## Building maps: before and after the repair
-
-<!-- outcome: 1, 2 model -->
-
-<div class="map-pair">
-<div>
-
-```argmap
-C*: Melinda should bake her chocolate cake for the party
-P: Her chocolate cake always turns out
-U (unstated): A cake that turns out well suits the guests
-O: Half the guests can't eat wheat
-P + U -> C
-O -x U
-```
-
-</div>
-<div>
-
-```argmap
-C*: Melinda should bake an almond-flour version for the party
-P: Her chocolate cake always turns out
-P2: Almond flour has no wheat
-U (unstated): A cake that turns out well and has no wheat suits the guests
-P + P2 + U -> C
-```
-
-</div>
-</div>
-
-The repair is a new argument. The old objection has nothing to aim at in it.
-
-Reading:
-On the left is Melinda's first argument with Richard's objection on its dashed box, which is challenged. On the right is her repaired argument. It is not the same argument with an answer added. It has a different conclusion, narrower than the first, a new premise about almond flour, and a new unstated premise that Richard's objection does not touch. The test on Thursday is not on the map. It is not a reason to bake the cake; it is how she will check that the cake still turns out with the new flour.
-
-That is why a repair is not drawn as a reply. Melinda does not aim an arrow at Richard's objection: she grants it. Instead she draws a new map, and the objection has nothing left to hit: a cake with no wheat in it suits guests who cannot eat wheat. The new argument might have weak points of its own (will almond flour work in this recipe?), and that is exactly what her test on Thursday is for.
-
-There are two ways to repair. You can change a premise, as Melinda changed the flour, or you can narrow the conclusion, claiming less than you did. You will see both again before the lecture is over.
 
 Serious thinkers repair in public. In 1948, at a debating society in Oxford, the philosopher Elizabeth Anscombe (1919–2001) criticized an argument in C. S. Lewis's book *Miracles* (1947) [@anscombe-1948]. Lewis (1898–1963), best known now for the Narnia books, rewrote the chapter for a new edition in 1960 [@lewis-1947], and Anscombe later said the rewrite showed his honesty and seriousness. Conceding made his argument better.
 
-Note: Reference if short of time. Written for the course. Two maps side by side; no arrows between them. Some students will want to draw Melinda's "Good point" as an arrow: ask what claim of Richard's it says is false (none). Anscombe and Lewis follow Wikipedia, "G. E. M. Anscombe" (Socratic Club, 1948) and "Miracles (book)" (published 1947, revised 1960; Anscombe on the rewrite's "honesty and seriousness"); Sayer's claim that Lewis was crushed is disputed, so leave it out.
+Note: Two clicks. Written for the course. The mended cup is the Japanese craft of kintsugi; do not develop it. The point to stress: conceding is a move in the debate, not the end of it. Some students will want to draw "Good point" as an arrow: ask what claim of Richard's it says is false (none). Anscombe and Lewis follow Wikipedia, "G. E. M. Anscombe" and "Miracles (book)"; Sayer's claim that Lewis was crushed is disputed, so leave it out. The side-by-side maps are parked in `course/outlines/parked-long-lectures.md`.
 
 ---
 
@@ -842,31 +801,11 @@ In 1959 the statistician Jerome Cornfield and five colleagues published a long r
 
 So Cornfield's reply does not deny that genes matter. It says the common-cause objection, to work, needs a trait that strong to exist, and the evidence does not support that. On the map his reply aims at Fisher's objection. Read the marks: Fisher's objection is challenged, and the dashed box (nothing else explains the link) is marked answered.
 
+What closed the debate was not one clever argument, and not the last word. Every objection that stood was answered with figures anyone could check, and other evidence pointed the same way: the more people smoked, the higher their risk, and people who quit lowered it. By 1964 a U.S. government committee called smoking a cause of lung cancer.
+
+Some people had wanted to dismiss Fisher because tobacco companies paid him as a consultant. Use 3A's test: does anything rest on taking his word? Nothing did. His objection was about what the figures could show, so it needed an answer, and Cornfield gave it one.
+
 Note: Two clicks: the reply's mark in the passage and its box on the map. The passage and boxes are our plain-words summaries; nothing is quoted. Cornfield's condition is described after White 1990, p. 40 ("the proportion of smokers with this genotype must be at least r times as great as the proportion of non-smokers"), and Ding and VanderWeele 2016. "Five colleagues": the 1959 paper has six authors (Cornfield, Haenszel, Hammond, Lilienfeld, Shimkin and Wynder),, as in the refs.bib entry. The reverse-direction objection (early illness leads people to smoke) is left out of this lecture; unit 9 treats it.
-
----
-
-## What closing it took
-
-<!-- outcome: 4 model -->
-
-<img class="sticker" src="deck-images/u03/cigarettes.png" alt="A plain cigarette pack on a wooden table beside a glass ashtray holding one smoking cigarette">
-
-| Objection | Reply | What made it land |
-|---|---|---|
-| A shared inherited cause | It would need a trait ten times as common in smokers | No such trait was found |
-| "Fisher was paid by tobacco firms" | Not a reply at all | Nothing: it lands nowhere |
-
-By 1964 a U.S. government committee called smoking a cause of lung cancer.
-
-Reading:
-What did it take to close this debate? Not one clever argument, and not the last word. Every objection that stood was answered, and each answer rested on evidence: figures that anyone could check, from studies that followed tens of thousands of people for years. Other evidence pointed the same way: the more cigarettes a day people smoked, and the longer they smoked, the higher their risk, and people who quit lowered their risk, more the longer they stayed quit. In January 1964 an advisory committee to the U.S. Public Health Service reported that cigarette smoking is a cause of lung cancer, and that smoking raises the risk of it ten to twenty times [@surgeon-general-1964]. Since then, new evidence has only added to the case. The debate is **settled**.
-
-The table's last row is about something else people said at the time. Fisher had been paid as a consultant by tobacco companies, and some said that this was enough to dismiss his objections. Use the test from lecture 3A for an attack on the speaker: does anything rest on taking this person's word? Fisher's objection did not. It was an argument about what the figures could show, and anyone could check it. So dismissing it because of his pay would have been the fallacy from 3A: attacking the speaker when nothing rests on his word. His pay was not what answered him; the evidence was. His biographers, for their part, thought his real motive was his dislike of anything puritanical, and his own love of his pipe.
-
-Notice, too, what Fisher did right. He raised a real rival explanation, one that had to be ruled out. Ruling it out is what made the conclusion secure.
-
-Note: Reference if short of time. Fisher's consultancy follows Wikipedia, "Ronald Fisher", which quotes his biographers Yates and Mather (1963): "the fact that Fisher was employed as consultant by the tobacco firms in this controversy" and "his dislike and mistrust of puritanical tendencies of all kinds; and perhaps also the personal solace he had always found in tobacco". Dose and quitting follow Wikipedia, "Health effects of smoking tobacco" (risk rises with years smoked and cigarettes per day) and "Lung cancer" (quitting lowers risk, more the longer one goes without smoking). The 1964 report: Wikipedia, "Smoking and Health" (published January 11, 1964; "increases the chance of developing lung cancer by 10 to 20 times"; a causal relationship). Keep the tone neutral about Fisher.
 
 ---
 
@@ -1141,6 +1080,8 @@ Note: Six minutes. All three are written for the course; nothing is quoted. A st
 Reading:
 If you remember one thing, remember that nobody's word is final just because it came last. Every objection is a claim with a reason, and so is every reply, so you can ask of each one what you learned to ask in 3A: where does it land? When a reply says an objection falls short, do what you did with "that doesn't follow": write down the premise the objection needs, and ask whether it is true. When an objection lands, conceding it and repairing your argument is a strength, not a defeat: the other side at Data's hearing narrowed its premise, and C. S. Lewis rewrote a chapter when Elizabeth Anscombe found a flaw in it. And when you want to know where a debate stands, map it and read what is left standing. Smoking and lung cancer closed because every objection was answered with evidence. Searle's room, the problem of evil and the question underneath the hearing on Data are still open, and saying so is the honest answer.
 
+The unit's graded activity, "Where does the objection land?", uses both lectures. You will map arguments with objections and replies, placing each where it lands; supply the premise behind "that doesn't follow"; give counterfeits a box and no arrow; and say whether each debate is settled, open or stalled. Keep two flow charts in front of you as you work: 3A's "Where does the objection land?" and this lecture's "What is left standing?".
+
 Note: One minute.
 
 ---
@@ -1191,22 +1132,3 @@ Answers. All three are written for the course; nothing is quoted.
 
 Note: Five minutes at the end of class, or leave for the reading. Question 1 covers outcomes 1 and 2, question 2 outcome 3, question 3 outcome 4. Teddy and Mitch are NASA officials in *The Martian*; whether to tell the crew is part of the story, the words are ours. Sisko commands the space station in *Star Trek: Deep Space Nine*, and Kira is his first officer.
 
----
-
-## Your activity: Where does the objection land?
-
-<!-- outcome: none -->
-
-<img class="sticker" src="deck-images/extra/android-face.png" alt="Close portrait of a modern humanoid android with a small open panel at its temple">
-
-In the unit activity you will:
-
-- map arguments with objections **and replies**, placing each where it lands;
-- supply the premise behind "that doesn't follow", for an argument or an objection;
-- give counterfeits a box and no arrow;
-- read what is left standing, and say whether each debate is settled, open or stalled.
-
-Reading:
-The unit's graded activity is called "Where does the objection land?" It uses both lectures. From 3A you need the targets: a stated premise, or the premise supplied for "that doesn't follow", and the test for counterfeits and attacks on the speaker. From this lecture you need the three replies: saying the objection is false (deny it), saying it is true but doesn't hurt the argument (it falls short), and accepting it and changing the plan (concede and repair); and the procedure "What is left standing?". Keep both flow charts in front of you as you work. As always, map the argument charitably before you place anything on it: an objection or a reply that only works against a weaker version has not hit the argument at all.
-
-Note: Thirty seconds. Point students to the two flow charts: 3A's "Where does the objection land?" and this lecture's "What is left standing?".

@@ -35,6 +35,7 @@ import { casesHint } from '../statements/casesStep';
 import { StatementCounterexampleStep } from './StatementCounterexampleStep';
 import { Coach } from './Coach';
 import { coachHow, coachProgress, coachTargets } from '../grading/coach';
+import { lessonStamp } from '../storage/suspend';
 
 interface Props {
   lesson: Lesson;
@@ -83,7 +84,7 @@ const untouched = (p: LessonProgress) =>
 
 export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚Üê All lessons' }: Props) {
   const [progress, setProgress] = useState<LessonProgress>(() => {
-    const saved = store.load(lesson.id);
+    const saved = store.load(lesson.id, lessonStamp(lesson));
     // Saved before the lesson was shortened: start again rather than point past the last step.
     return saved && saved.stepIndex < lesson.steps.length ? saved : fresh();
   });
@@ -140,7 +141,7 @@ export function LessonPlayer({ lesson, store, authorMode, onExit, exitLabel = '‚
   const [verdicts, setVerdicts] = useState<(Verdict | null)[]>([]);
 
   // Just opening a lesson (or resetting it) leaves nothing to remember.
-  useEffect(() => (untouched(progress) ? store.clear(lesson.id) : store.save(lesson.id, progress)), [store, lesson.id, progress]);
+  useEffect(() => (untouched(progress) ? store.clear(lesson.id) : store.save(lesson.id, progress, lessonStamp(lesson))), [store, lesson, progress]);
   const score = lessonScore(lesson, progress);
   useEffect(() => store.report?.(score, progress.completed), [store, score, progress.completed]);
 

@@ -813,7 +813,8 @@ site. It is one plain HTML page (no reveal.js) that reads top to bottom:
 - everything each slide shows, with every click already made, in a panel;
 - the slide's `Reading:` as the main text under it (teacher `Note:`s are left out);
 - slides grouped into sections by their outcome tags: an Introduction, one section per
-  outcome (titled with the outcome), "Putting it together", Review, References;
+  outcome (titled with the outcome), "Putting it together", Review, References. Each heading
+  appears once and in order, so a slide that serves another outcome stays in the section around it;
 - a contents list, a skip link, real heading levels, tables with column headers, and a
   "This diagram in words" description under every map and flow chart;
 - on a `Try it` or `Check yourself` slide the reading holds the answers, so it stays shut

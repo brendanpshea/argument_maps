@@ -38,8 +38,12 @@ export interface LessonProgress {
  * cmi.core.score.raw, cmi.core.lesson_status).
  */
 export interface ProgressStore {
-  load(lessonId: string): LessonProgress | null;
-  save(lessonId: string, progress: LessonProgress): void;
+  /**
+   * `stamp` (see `lessonStamp`) says which version of the lesson the progress is for: work saved for a version whose claims,
+   * questions or steps were different is not loaded, since its scores would land on the wrong steps. (The SCORM store checks this itself.)
+   */
+  load(lessonId: string, stamp?: string): LessonProgress | null;
+  save(lessonId: string, progress: LessonProgress, stamp?: string): void;
   clear(lessonId: string): void;
   /** Called by the player whenever progress changes, with the lesson score (0–100). Optional (LMS stores). */
   report?(score: number, completed: boolean): void;
@@ -157,17 +161,21 @@ export function validProgress(data: unknown): LessonProgress | null {
 }
 
 export const localProgressStore: ProgressStore = {
-  load(lessonId) {
+  load(lessonId, stamp) {
     try {
       const raw = localStorage.getItem(key(lessonId));
-      return raw ? validProgress(JSON.parse(raw)) : null;
+      if (!raw) return null;
+      const data = JSON.parse(raw);
+      // Progress saved before stamps existed has none: we can't tell, so the student keeps it.
+      if (stamp !== undefined && data?.stamp !== undefined && data.stamp !== stamp) return null;
+      return validProgress(data);
     } catch {
       return null;
     }
   },
-  save(lessonId, progress) {
+  save(lessonId, progress, stamp) {
     try {
-      localStorage.setItem(key(lessonId), JSON.stringify(progress));
+      localStorage.setItem(key(lessonId), JSON.stringify(stamp === undefined ? progress : { ...progress, stamp }));
     } catch {
       // Storage full or blocked (e.g. private browsing): work continues unsaved.
     }

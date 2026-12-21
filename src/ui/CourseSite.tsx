@@ -4,6 +4,7 @@ import type { Lesson } from '../model/types';
 import type { ProgressStore } from '../storage/progress';
 import { LessonList, progressText } from './LessonList';
 import './course-site.css';
+import { lessonStamp } from '../storage/suspend';
 
 // The public face of the site: the course home (units in order) and the samples page.
 // Both read course/course.yaml (src/course/course.ts). The deck index in src/slides/main.ts
@@ -60,7 +61,7 @@ const lectureCode = (unit: Unit, i: number) => `${unit.number}${String.fromCharC
 
 function BuiltUnit({ unit, findLesson, store }: { unit: Unit; findLesson: (id: string) => Lesson | undefined; store: ProgressStore }) {
   const activity = unit.activity ? findLesson(unit.activity) : undefined;
-  const progress = activity ? store.load(activity.id) : null;
+  const progress = activity ? store.load(activity.id, lessonStamp(activity)) : null;
   const status = activity && progressText(activity, progress);
   return (
     <li className="cs-unit cs-unit-built">

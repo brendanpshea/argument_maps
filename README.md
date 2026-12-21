@@ -116,14 +116,28 @@ What is reported to the LMS:
   (`cmi.core.exit` is `suspend` until the lesson is passed).
 
 The score: each step is worth the same and earns credit only once it is passed.
-Mapping steps (structure, reword) earn full credit however many tries it took.
-Pick steps (conclusion, evaluate) earn 0.8 per wrong Check, compounding: 100%,
-80%, 64%, and so on. Quiz steps decay per question: once every question is
-right, the step earns the mean over its non-poll questions of 0.8 per wrong
-Check on that question (polls are never wrong). The score is round(100 x credit / steps), and it is shown
-in the lesson header. In a package, "Reset lesson" clears the maps and quiz answers but keeps the
-wrong-try counts and the best score, so resetting cannot be used to retry for
-full credit. The constants are in `src/storage/score.ts`.
+It is round(100 x credit / steps), and it is shown in the lesson header. How much
+a passed step earns depends on the lesson's `grading`:
+
+- **`generous`** (the default): a map or activity step (Venn, table, tree and so
+  on) earns full credit however many tries it took. On a quiz, each question's
+  first wrong Check is free and each later one costs 10%, down to 60%; the step
+  earns the mean over its non-poll questions. A student stuck on a map is
+  offered a stronger hint after 2 wrong Checks and, after 6, "Show me the map
+  and move on", which passes the step for half credit.
+- **`strict`**: every wrong Check on a pick step (conclusion, evaluate), a quiz
+  question or a part of an activity step multiplies what it can earn by 0.8
+  (100%, 80%, 64%, and so on). Structure and reword steps still earn full
+  credit. The map is never shown.
+
+In a package, "Reset lesson" clears the maps and answers but keeps the wrong-try
+counts, the "map was shown" flags and the best score, so resetting cannot be used
+to retry for full credit. The constants are in `src/storage/score.ts`.
+
+On the website, progress is kept in the student's browser. If you change a
+lesson's claims, questions or steps, work saved for the old version is set aside
+and the student starts that lesson again (a package does the same). Changing
+only wording keeps it.
 
 SCORM 1.2 limits `suspend_data` to 4096 characters. A finished lesson with the
 model answer in every step is under 1,300 characters for the current lessons.

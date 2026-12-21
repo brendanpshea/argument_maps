@@ -521,11 +521,11 @@ parts:
             options:
               - text: It sets out the view she is about to argue against.
                 correct: true
-              - text: It gives a reason for keeping museums free.
+              - text: It gives her first reason for keeping museums free.
                 why: Would someone who wants museums to stay free offer that as their reason?
               - text: It is her main conclusion.
                 why: She says "I disagree" straight after it. Can she be arguing for it?
-              - text: It explains why museums are short of money.
+              - text: It explains why so many national museums are short of money.
                 why: Does it say why museums are short of money, or what some people want to do about it?
             explain: >-
               Writers often start with the view they oppose. It tells you what the
@@ -825,9 +825,9 @@ parts:
             options:
               - text: Arguing that compensation does not apply, with the cause of the delay as a premise.
                 correct: true
-              - text: Explaining why the flight was late.
+              - text: Explaining why the flight was late, with the weather as the cause of the delay.
                 why: The flight's lateness is explained earlier. What new claim does this sentence add?
-              - text: Explaining why the airline is sorry.
+              - text: Explaining why the airline is sorry, with the late arrival as the cause.
                 why: Does the sentence mention being sorry at all?
             explain: >-
               The word "because" appears twice in the email, doing different
@@ -924,7 +924,7 @@ parts:
                   cost is passed on to customers. So the city should not bring in
                   the peak-time charge.
                 correct: true
-              - text: Edward doesn't want to pay the charge himself, so nobody should have to pay to drive anywhere.
+              - text: Edward has to drive and doesn't want to pay the charge himself. If he shouldn't have to pay it, then nobody else should either. So nobody should have to pay to drive anywhere, at any time of day.
                 why: >-
                   Did Edward argue about driving anywhere, or about one charge?
                   And is "he doesn't want to pay" the reason he gave?
@@ -953,9 +953,9 @@ parts:
             options:
               - text: Offered a rival explanation of the decision, without showing that the manager's reason is false.
                 correct: true
-              - text: Shown that new hires don't really learn more slowly.
+              - text: Shown that new hires don't really learn more slowly, so that the manager's reason is false.
                 why: Does Charlotte's reply mention new hires at all?
-              - text: Given an argument that everyone should keep working from home.
+              - text: Given an argument of her own that everyone should be allowed to keep working from home.
                 why: Does Charlotte say what should happen? Look for a conclusion.
               - text: Restated the manager's reason in her own words.
                 why: Compare the two. Is "keeping an eye on us" the reason the manager gave?

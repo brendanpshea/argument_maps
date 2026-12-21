@@ -109,6 +109,9 @@ export function lessonKey(lesson: Lesson): number {
   return h >>> 0;
 }
 
+/** Which version of a lesson browser progress belongs to: changes with `lessonKey`, or when the kinds or number of steps do. */
+export const lessonStamp = (lesson: Lesson): string => `${lessonKey(lesson)}:${lesson.steps.map((s) => s.task).join(',')}`;
+
 const sameSource = (a: ClaimSource, b: ClaimSource) =>
   isBank(a) || isBank(b) ? isBank(a) && isBank(b) && a.bank === b.bank : a.segment === b.segment && a.start === b.start && a.end === b.end;
 

@@ -4,7 +4,7 @@
 
 Unit 5: NOT, AND, OR, IF
 
-Note: 75 minutes. Knights and knaves, the harder puzzle, outcomes, why four words 6 · statements, letters, possible worlds 8 · NOT, AND and the "suppose" move, OR and Chidi, Try-it 14 · the promise, the IF table (reading IFs, "Q if P"), the converse, "only if", parentheses and the main operator, Try-it 15 · validity, what a tree is, how to grow a tree, the four rules, closing and open paths, a whole tree 15 · the three-step test, forms, the four named forms each with its tree, the table of names, Try-it 15 · close 2. The deck doubles as the textbook chapter, so it is longer than you will show: slides marked "Reference" can be left for the reading. Students arrive from unit 4 with valid, invalid, counterexample, finding the form, and Bessie the cow. Notation (the instructor's): operators in capitals; letters for whole statements with a key every time; parentheses; T and F; no other symbols and no arrows. Truth tables define the operators; trees test arguments. Practice is set on Candor Island, where knights say only true things and knaves only false ones, an old genre made famous by Raymond Smullyan; no puzzle or wording of his is used. The island's facts are fixed: Amara, Goro and Hana are knaves; Bo, Chidi, Dalia, Emeka and Farah are knights (`course/worlds.yaml`). Everyday examples are nameless and are referred to by subject (the rain argument, the lost-bag argument, the water-bill argument, the law-degree argument).
+Note: 75 minutes. Knights and knaves, the harder puzzle, outcomes 5 · statements, letters, possible worlds 8 · NOT, AND and the "suppose" move, OR and Chidi, Try-it 14 · the promise, the IF table (reading IFs, "Q if P"), the converse, "only if", parentheses and the main operator, Try-it 15 · validity, what a tree is, how to grow a tree, the four rules, closing and open paths, a whole tree, a short Try-it 17 · the three-step test, forms, the four named forms each with its tree, the table of names, Try-it 15 · close 2. The deck doubles as the textbook chapter, so it is longer than you will show: slides marked "Reference" can be left for the reading. Students arrive from unit 4 with valid, invalid, counterexample, finding the form, and Bessie the cow. Notation (the instructor's): operators in capitals; letters for whole statements with a key every time; parentheses; T and F; no other symbols and no arrows. Truth tables define the operators; trees test arguments. Practice is set on Candor Island, where knights say only true things and knaves only false ones, an old genre made famous by Raymond Smullyan; no puzzle or wording of his is used. The island's facts are fixed: Amara, Goro and Hana are knaves; Bo, Chidi, Dalia, Emeka and Farah are knights (`course/worlds.yaml`). Everyday examples are nameless and are referred to by subject (the rain argument, the lost-bag argument, the water-bill argument, the law-degree argument).
 
 ---
 
@@ -92,35 +92,6 @@ Reading:
 These four outcomes are what the lecture is for. First come four small words, **NOT**, **AND**, **OR** and **IF…THEN**, which logicians call **operators**. Each gets an exact meaning from a small table. Next you learn to put English sentences into these operators, with letters, a key and parentheses. Then comes the method of this unit, the **truth tree**, which is the puzzle move from the island written down. Last, you use trees to test arguments, and four common kinds of argument with IF get their standard names. As always, you see each idea first, then worked examples, and only then a question to try alone. The "Check yourself" slide at the end has one question for each outcome.
 
 Note: Thirty seconds.
-
----
-
-## Why four small words
-
-<!-- outcome: 1 teach -->
-
-<!-- .slide: class="compact" -->
-
-Many arguments stand or fall on four small words: **not**, **and**, **or**, **if**.
-
-| An argument | The small words it turns on |
-|---|---|
-| "If the milk smells sour, it has gone bad. It smells sour. So it has gone bad." | if |
-| "The package is at the front desk or still on the truck. It isn't at the desk. So it's on the truck." | or, not |
-| "This blender isn't both cheap and good. It's cheap. So it isn't good." | not, and |
-
-Unit 4 tested words about groups (all, some, no) with circles. These four join **whole statements**.
-
-The plan is to define each word exactly, with a table, and then test arguments with a tree. This lecture tests the milk argument; the other two need rules from the next lecture.
-
-Reading:
-This slide says why the lecture spends so long on four little words. Look at the three arguments. Whether each conclusion follows has nothing to do with milk, packages or blenders. It depends on how the small words join the statements: "if… then", "or", "not", "and". Swap in different content and keep those words, and the conclusion follows just as well, or just as badly.
-
-In unit 4 you studied arguments about groups, built with **all**, **some** and **no**, and you tested them with circles. The four words here work differently: they join whole statements ("the milk smells sour", "it has gone bad") into bigger statements. They need their own tools.
-
-The plan has two halves. In the first half, each word gets an exact meaning, given by a small table that shows when a statement made with it is true and when it is false. In the second half, you use those meanings to test arguments with a **truth tree**. By the end of this lecture you will be able to test the milk argument and name its form (on the slide "Modus ponens"). The other two arguments need three more tree rules, which come in the next lecture.
-
-Note: One minute. Do not settle the three arguments now: the first is the form named modus ponens later in the lecture; the second is lecture 5B's disjunctive syllogism; the third is valid too (5B's NOT AND rule). All written for the course.
 
 ---
 
@@ -948,6 +919,7 @@ Note: One rule, one click.
 ## Closing a path, and reading an open one
 
 <!-- outcome: 3 teach -->
+<!-- outcome: 3 model -->
 
 <!-- .slide: class="compact" -->
 
@@ -1021,6 +993,29 @@ Note: Four clicks of the tree, then the takeaway. Ask before each click: "which 
 
 ---
 
+## Try it: grow your first trees
+
+<!-- outcome: 3 practice -->
+
+Do: Write a key and grow the tree. Can both sentences be true together? If they can, read the world off the open path.
+
+Q: "The dishwasher is running **and** the heater is running. **If** the dishwasher is running, the heater **isn't**."
+
+Q: "**If** the match is on TV, the café is full. The café **isn't** full."
+
+Reading:
+This practice is two small trees, before trees are used to test arguments. Follow "How to grow a tree", and keep the rules in view. Do both before reading on.
+
+(1) **No**, they cannot both be true. Key: D, the dishwasher is running; H, the heater is running. Line 1 is D AND H, and line 2 is IF D THEN NOT H. Stack before you branch: line 1 gives D and H. Then line 2 branches: NOT D on the left, which clashes with D, and NOT H on the right, which clashes with H. Every path is CLOSED.
+
+(2) **Yes**, they can. Key: M, the match is on TV; C, the café is full. Line 1 is IF M THEN C, and line 2 is NOT C. Only line 1 can be broken down. It branches: NOT M on the left, C on the right. C clashes with NOT C: CLOSED. The left path holds NOT C and NOT M, with no contradiction: OPEN. Read it: M is F, and C is F. In words, the match is not on TV and the café is not full.
+
+If you wrote M on the left branch instead of NOT M, look back at the IF rule: only the antecedent gets a NOT.
+
+Note: Five minutes. Both written for the course and checked by hand against the four rows. Item 1 uses the AND stack, item 2 the IF branch; neither has a conclusion, so nobody can forget step 2 of the test yet.
+
+---
+
 ## Testing an argument in three steps
 
 <!-- outcome: 4 teach -->
@@ -1046,46 +1041,6 @@ Then read the result. If **every path is CLOSED**, the supposed counterexample h
 Forgetting step 2 is the commonest mistake. If you write the conclusion as it stands, you are looking for a world where everything is true, which proves nothing.
 
 Note: Board: "1 PREMISES. 2 NOT THE CONCLUSION. 3 BREAK DOWN. ALL CLOSED: VALID. ONE OPEN: INVALID." Say it the same way every time.
-
----
-
-## What an argument form is
-
-<!-- outcome: 4 teach -->
-
-<!-- .slide: class="compact" -->
-
-An argument's **form** is the pattern left when each statement is replaced by a letter and the operators are kept.
-
-<div class="standard-pair">
-
-```standard
-P AND Q
-So, Q
-```
-
-```standard
-It's cold **and** it's windy.
-So, it's windy.
-```
-
-```standard
-Bo is a knight **and** Farah is a knight.
-So, Farah is a knight.
-```
-
-</div>
-
-Different content, same form (left). **The same letter always stands for the same statement.** A tree looks only at the form, so every argument with the same form gets the same verdict. The named forms next all use IF.
-
-Reading:
-Before the named forms, this slide says what a form is. An argument's **form** is the pattern left when each statement in it is replaced by a letter and the operators are kept. It is the same idea as in unit 4, where a form kept "all", "some" and "no" and put letters for groups.
-
-The two arguments on the slide are about different things: one about the weather, one about the island. But put a letter for each statement, and they come out the same: P AND Q, so Q. (In the first, P is "it's cold" and Q is "it's windy"; in the second, P is "Bo is a knight" and Q is "Farah is a knight".) Same pattern, different content.
-
-That matters because a tree never looks at the content. It looks only at the operators and at which letters repeat. So any two arguments with the same form get the same tree, and the same verdict. That is why some forms are worth a name: once you recognize the form, you know the verdict for every argument that has it. The next seven slides give four forms with IF, each defined with examples and tested with a tree.
-
-Note: The AND form is valid (the tree is one stack and closes), but it is not tested here; the point is "same pattern, same verdict".
 
 ---
 
@@ -1130,9 +1085,11 @@ So, what she says is true.
 In **modus ponens** you affirm (say true) the antecedent, and the consequent follows. Valid.
 
 Reading:
+An argument's **form** is the pattern left when each statement in it is replaced by a letter and the operators are kept. It is the same idea as in unit 4, where a form kept "all", "some" and "no" and put letters for groups. A tree looks only at the form, so every argument with the same form gets the same verdict. That is why a few forms are worth a name.
+
 This is the first of four named forms of argument with IF, and the simplest. **Modus ponens** has two premises, IF P THEN Q and P, and the conclusion Q. The second premise affirms (says true) the antecedent of the first, and the conclusion is its consequent. The first card is the form; the other three are arguments with that form.
 
-Read the cards. "If it rains, the game is canceled. It rains. So the game is canceled." "If the milk smells sour, it has gone bad. It smells sour. So it has gone bad." (That is the milk argument from the start of the lecture, which this lecture promised to test.) On the island: "If Farah is a knight, what she says is true. Farah is a knight. So what she says is true." Different content, the same pattern: an IF, then its antecedent, then its consequent.
+Read the cards. "If it rains, the game is canceled. It rains. So the game is canceled." "If the milk smells sour, it has gone bad. It smells sour. So it has gone bad." On the island: "If Farah is a knight, what she says is true. Farah is a knight. So what she says is true." Different content, the same pattern: an IF, then its antecedent, then its consequent.
 
 Why it feels right: the IF premise says the antecedent never comes without the consequent; it rules out only the world where the antecedent is true and the consequent false. The second premise says the antecedent has come. So the consequent must have come too. You reason this way many times a day. The name is Latin, roughly "the way of affirming": you affirm the antecedent, and the consequent follows. The next slide tests it with a tree.
 
@@ -1230,47 +1187,9 @@ Read the cards. A traveler has landed without a suitcase: "If my suitcase was lo
 
 Why it feels right: the IF rules out the world where the antecedent happens and the consequent does not. So if the antecedent had happened, the consequent would have too. The second premise says the consequent did not happen. So the antecedent cannot have happened. This is how a failed prediction counts against an idea: if the idea were right, we would see the result; we do not; so the idea is wrong.
 
-Note: The suitcase argument carried over from the first 5A (pool `u05-cw-lost-luggage`). The other two written for the course.
+A tree agrees. For the suitcase, write IF P THEN Q and NOT Q, then NOT in front of the conclusion: **NOT NOT P**. Stack first: NOT NOT P gives P. Then the IF branches: NOT P closes against P, and Q closes against NOT Q. Every path is closed, so the form is **valid**. You will grow one yourself in the practice below.
 
----
-
-## Modus tollens: the tree
-
-<!-- outcome: 4 model -->
-<!-- outcome: 3 model -->
-
-<!-- .slide: class="compact" -->
-
-```passage marks=off
-"**If** my suitcase was loaded onto my flight, the app shows a gate scan. It shows none. So it **wasn't** loaded."
-```
-
-```tree
-P: my suitcase was loaded onto my flight | my suitcase was not loaded
-Q: the app shows a gate scan | the app shows no gate scan
-premises: IF P THEN Q | NOT Q
-so: NOT P
-start: click
-key: show
-step: Suppose both premises are true.
-step: The conclusion is NOT P, so line 3 is NOT NOT P.
-step: Line 3 stacks first: NOT NOT P gives P.
-step: Line 1 branches: NOT P, or Q. Each side clashes with a line above.
-step: Every path is CLOSED: valid.
-```
-
-<p class="fragment"><strong>What this shows:</strong> every path closes, so the lost-bag argument is valid.</p>
-
-Reading:
-The steps are the same as for modus ponens; what is new is that the conclusion already has a NOT in it, so step 2 makes a double NOT, and the NOT NOT rule gets used. The key: P stands for "my suitcase was loaded onto my flight" and Q for "the app shows a gate scan". The premises are IF P THEN Q and NOT Q; the conclusion is NOT P.
-
-First, line 1, IF P THEN Q; line 2, NOT Q. Next, NOT in front of the conclusion. The conclusion is NOT P, so line 3 is **NOT NOT P**.
-
-Last, two lines can be broken down. **Stack before you branch**, so the double NOT goes first. NOT NOT P gives P, line 4. Then the IF…THEN: NOT P on the left, Q on the right. The left path holds NOT P, which clashes with P on line 4 (and with NOT NOT P on line 3): CLOSED. The right path holds Q, which clashes with NOT Q on line 2: CLOSED. Every path is closed, so the argument is **valid**.
-
-What this shows: every path closes, so the lost-bag argument is valid. If both premises are true, the suitcase was not on this flight, so the search should start where it was last scanned.
-
-Note: Clicks: premises, NOT the conclusion (a double NOT), NOT NOT P to P, the IF branch, the verdict, the takeaway. Point at the order: "stack before you branch".
+Note: The suitcase argument carried over from the first 5A (pool `u05-cw-lost-luggage`). The other two written for the course. Grow the tree on the board from the Reading: it is the first with a double NOT in line 3. Its step-by-step slide is parked in `course/outlines/parked-long-lectures.md`.
 
 ---
 

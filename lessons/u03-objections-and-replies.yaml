@@ -470,7 +470,7 @@ parts:
             options:
               - text: An objection to that premise stands, and nobody has answered it yet.
                 correct: true
-              - text: That premise has been shown to be false.
+              - text: That premise has been shown to be false, so it should come off the map.
                 why: The map works the mark out from its arrows. Does it know whether Zeb's pump really works?
               - text: Sabine has won the argument.
                 why: >-
@@ -697,11 +697,11 @@ parts:
         questions:
           - prompt: Why is "Every jug of water on Arrakis is clean" a poor premise to supply for Harah?
             options:
-              - text: Harah would not accept it. She checks the stamp because not all water is clean, and it claims far more than her argument needs.
+              - text: Harah would not accept it. She checks the stamp because not all water is clean.
                 correct: true
-              - text: It doesn't close the gap.
+              - text: It doesn't close the gap. Even with it added, her conclusion would not follow.
                 why: Add it to Harah's premise. Does her conclusion now follow?
-              - text: It is too weak.
+              - text: It is too weak. It claims less than her argument needs.
                 why: Does it claim less than Harah needs, or much more?
               - text: Harah says it in the passage.
                 why: Read the passage again. Is it there?
@@ -719,7 +719,7 @@ parts:
                 correct: true
               - text: Is Harah's premise true?
                 why: Does Mapes say the jugs have no stamp?
-              - text: "Neither: it is a counterfeit."
+              - text: Neither. It gives no reason, so it is a counterfeit.
                 why: Does Mapes give a reason against something in the argument? Where does her arrow point?
             hint: What does Mapes grant?
             explain: >-
@@ -734,7 +734,7 @@ parts:
             options:
               - text: The path farther from fresh sandworm tracks is the safer one to take.
                 correct: true
-              - text: Sandworms never go west of the ridge.
+              - text: Sandworms never go west of the ridge, even when the wind is from the east.
                 why: It would close the gap. But does Gurney need a claim that large? Would he stake his band's lives on "never"?
               - text: Some paths are safer than others.
                 why: Suppose that's true. Does it tell you which path to take?
@@ -886,9 +886,9 @@ parts:
         questions:
           - prompt: Which objection answers the question "If Bashir's premises were true, would they support his conclusion?"
             options:
-              - text: Dax's, because she grants the twelve cures and doubts what they show about everyone else.
+              - text: Dax's, because she doubts what the twelve cures show about everyone else.
                 correct: true
-              - text: Odo's, because he points to Bashir's own notes.
+              - text: Odo's, because he uses Bashir's own notes to show that a premise is false.
                 why: Does Odo grant that there are no side effects? Which question does denying a premise answer?
               - text: Both of them.
                 why: Do both objectors grant everything Bashir said?
@@ -902,9 +902,9 @@ parts:
               to land on.
           - prompt: Suppose Bashir checks his notes and finds that Odo is right. Which reply would accept Odo's point and change the plan?
             options:
-              - text: Grant it, and narrow the plan, for example to give the treatment only to the worst cases and watch each of them for fainting.
+              - text: Say that only the worst cases will be treated, and each of them watched for fainting.
                 correct: true
-              - text: Point out that the treatment cured all twelve patients.
+              - text: Point out that the treatment cured all twelve patients, whatever else it did to them.
                 why: Does that answer anything Odo said about fainting?
               - text: Say that Odo is no doctor.
                 why: Does anything in Odo's objection rest on his word? He is reading Bashir's own notes.
@@ -978,15 +978,15 @@ parts:
         questions:
           - prompt: Kynes and Alia both answer Gurney. Why does Kynes's reply get an arrow and Alia's does not?
             options:
-              - text: Gurney's report of the guards rests on his word alone, so his eagerness for a fight is a reason to doubt it. Alia attacks a plan nobody proposed.
+              - text: Kynes gives a reason to doubt a report that rests on Gurney's word. Alia attacks a plan nobody proposed.
                 correct: true
               - text: Kynes is more polite than Alia.
                 why: Does politeness decide where an objection lands?
-              - text: Kynes attacks Gurney, and attacks on the speaker always land.
+              - text: Kynes attacks Gurney himself, and an attack on the speaker always lands on every one of his premises.
                 why: >-
                   An attack on the speaker lands only on a premise that depends
                   on taking the speaker's word. Is that true of every attack?
-              - text: Alia's reply is a question, and questions can never be objections.
+              - text: Alia's reply is only a question, and a question can never be an objection, because it claims nothing.
                 why: '"Isn''t the gate guarded now?" is a question too. Would it have a target?'
             hint: For each reply, ask where on the map its arrow could point.
             explain: >-
@@ -995,13 +995,13 @@ parts:
               isn't in the argument.
           - prompt: Which change would turn Harah's "No. We should not." into a real objection?
             options:
-              - text: 'Adding a reason against something in the argument, such as "There were a dozen guards on that gate last night: the others were inside, out of the wind."'
+              - text: 'Adding "There were a dozen guards on that gate last night. The others were inside."'
                 correct: true
               - text: Saying it louder, and more than once.
                 why: Does repeating a bare "no" give anyone a reason?
-              - text: Adding "Everyone here agrees with me."
+              - text: "Adding \"Everyone here agrees with me, and most of them have fought beside Gurney.\""
                 why: Does that give a reason against a premise, or against the step?
-              - text: Adding "Gurney always wants to fight."
+              - text: "Adding \"Gurney always wants to fight, and he never stops to think about it first.\""
                 why: Kynes already made that point. Would Harah's "no" then have a reason of its own?
             hint: A real objection is a claim with a reason that doubts a premise or the step.
             explain: >-
@@ -1009,13 +1009,13 @@ parts:
               Gurney's report of only two guards: an objection to a premise.
           - prompt: 'Gurney answers Kynes: "Come with me tonight and see the gate for yourself before we decide." What does that do to Kynes''s objection?'
             options:
-              - text: It takes away what Kynes's objection depends on. If Kynes sees the gate, the premise no longer rests on Gurney's word.
+              - text: It answers it. If Kynes sees the gate, the premise no longer rests on Gurney's word.
                 correct: true
               - text: Nothing. Kynes's objection still stands, however many people see the gate.
                 why: What made Kynes's point land in the first place?
               - text: It is a counterfeit reply, because it doesn't deny anything.
                 why: Does it give Kynes a way to check the premise? Is that the same as a bare "no"?
-              - text: It proves that there are only two guards.
+              - text: It proves that there are only two guards on the gate, so the premise is true.
                 why: Has anyone looked yet?
             hint: Why did an attack on Gurney land at all?
             explain: >-
@@ -1112,9 +1112,9 @@ parts:
               us?" If you added her reply to the map, aimed at Rex's reply, what
               would happen to the marks?
             options:
-              - text: Rex's reply would be challenged, so Ahsoka's objection would stand again, and his premise would be challenged again.
+              - text: Rex's reply and his premise would both be challenged, and Ahsoka's objection would stand again.
                 correct: true
-              - text: Nothing would change, because Rex had already answered her.
+              - text: Nothing would change, because Rex had already answered her, and an answered objection stays answered.
                 why: Does an answer stay an answer once someone objects to it?
               - text: Only Rex's reply would change. His premise would stay answered.
                 why: >-
@@ -1249,13 +1249,13 @@ parts:
               Kynes answers Paul: "The Baron is off-world. While he is away,
               each captain sets the patrol's hours." What does her answer do?
             options:
-              - text: It denies Paul's reply, so his reply is challenged, her objection stands again, and the premise about noon is challenged again.
+              - text: It denies Paul's reply, so her objection stands again and the premise about noon is challenged.
                 correct: true
               - text: "Nothing: it is a counterfeit, because it gives no reason."
                 why: Does it give a reason? Against which box?
               - text: It accepts Paul's point and changes her objection to fit.
                 why: Does Kynes grant what Paul said about the Baron?
-              - text: Nothing changes, because Paul already answered her.
+              - text: Nothing changes, because Paul already answered her, and she can't object to the same thing twice.
                 why: Does an answer stay an answer once someone objects to it with a reason?
             hint: Which box would her new arrow point at? Then follow the arrows down.
             explain: >-
@@ -1539,11 +1539,11 @@ parts:
               and nobody has answered her.
           - prompt: What would move this debate forward?
             options:
-              - text: New evidence about the supplied premise, such as a security scan of the trader's ship and cargo.
+              - text: New evidence, such as a security scan of the trader's ship and cargo.
                 correct: true
-              - text: Troi saying "That's not true" again, more firmly.
+              - text: "Troi saying \"That's not true\" again, more firmly, until Worf agrees with her."
                 why: Would a bare denial land any better the second time?
-              - text: Worf pointing out that Troi trusts everyone.
+              - text: Worf pointing out that Troi trusts everyone she meets, traders included.
                 why: Does Ro's objection rest on Troi's word? Would a remark about Troi touch it?
               - text: Waiting to see who speaks last.
                 why: Do the marks depend on who speaks last?
