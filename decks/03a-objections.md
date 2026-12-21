@@ -184,7 +184,7 @@ Note: Four clicks: the marks, the stated boxes, the dashed box and arrow, the ob
 
 Do: Map each argument and add the objection to it.
 
-Q: **Rey:** "Unkar pays more for engine parts than any other trader here, and he pays on the spot. So I should sell this one to him." **Finn:** "A trader down the road paid twice Unkar's price last week."
+Q: **Rey:** "I have to sell this engine part for food today, and Unkar is the only trader here who pays on the spot. So I should sell it to him." **Finn:** "The trader down the road pays on the spot too. She paid me that way last week."
 
 Q: NASA is rushing a supply rocket to a stranded astronaut. **Kapoor:** "The rocket has passed every safety test, and the launch window closes in two weeks. So we can launch on schedule." **Park:** "It hasn't passed every test. The final inspection was skipped."
 
@@ -193,7 +193,7 @@ From this unit on, the practice arguments are set in stories about space crews: 
 
 Both items have the form of the worked examples: two stated premises that work together, and an objection that says one of them is false. Draw both maps before reading on.
 
-(1) Conclusion: Rey should sell this part to Unkar. Premises: Unkar pays more for engine parts than any other trader here; he pays on the spot. They share an arrow (a quick payment matters only if the price is good, and a good price only if she gets it). Finn's objection, "a trader down the road paid twice Unkar's price last week", aims at the first premise. He does not deny that being paid on the spot matters.
+(1) Conclusion: Rey should sell this part to Unkar. Premises: she has to sell it for food today; Unkar is the only trader here who pays on the spot. They share an arrow: cover the first, and paying on the spot no longer matters; cover the second, and nothing points to Unkar. Finn's objection, "the trader down the road pays on the spot too", aims at the second premise. He does not deny that she needs food today.
 
 (2) Conclusion: the rocket can be launched on schedule. Premises: it has passed every safety test; the launch window closes in two weeks. Park's objection, "the final inspection was skipped", aims at the first premise. If a box closes the gap ("a rocket that has passed every test and is ready before the window closes can be launched"), she leaves it alone.
 
@@ -486,10 +486,10 @@ Note: Three clicks. Augustine is described, not quoted, after Wikipedia, "August
 
 <p class="credit">[@turing-1950, p. 433]</p>
 
-Alan Turing claims that machines will be able to think. Then he lists nine objections to his own view.
+Alan Turing predicts that machines will one day hold a conversation well enough to pass for people. Then he lists nine objections to the idea of a thinking machine.
 
 Reading:
-The second debate is about machines. In 1950 the English mathematician Alan Turing published a paper that opens: "I propose to consider the question, 'Can machines think?'" Turing had helped break German codes in the Second World War and was building some of the first electronic computers. His answer is yes: his paper predicts that machines will one day hold typed conversations well enough to pass for people. That is his claim.
+The second debate is about machines. In 1950 the English mathematician Alan Turing published a paper that opens: "I propose to consider the question, 'Can machines think?'" Turing had helped break German codes in the Second World War and was building some of the first electronic computers. He does not simply answer yes. He says the question is too vague to be worth discussing as it stands, and trades it for one that can be tested: could a machine hold a typed conversation well enough to pass for a person? He predicts that machines will, and that by the year 2000 people will speak of machines thinking without expecting anyone to object. That prediction is his claim.
 
 Then he does something unusual, and it is why the paper belongs in this lecture. Instead of only arguing for his view, he sets out the objections against it: "I now proceed to consider opinions opposed to my own" [@turing-1950, p. 443]. He lists nine, gives each its own section, and answers each one. Some are weak: the one he calls "Heads in the Sand" says only "The consequences of machines thinking would be too dreadful. Let us hope and believe that they cannot do so" [@turing-1950, p. 444], which is a reason to hope, not a reason to believe.
 
@@ -628,7 +628,7 @@ Note: One click. Quotation checked against *Mind* 59 on archive.org, p. 451. The
 | Kind | Sounds like | What it does |
 |---|---|---|
 | **Bare denial** | "No, it isn't." | Gives no reason. |
-| **Straw man** | "So you want to ban everything?" | Attacks a weaker claim than the one the speaker made. |
+| **Straw man** | "So you want to ban everything?" | Attacks a distorted claim, not the one the speaker made. |
 | **Ad hominem** | "You would say that." | Attacks the speaker when nothing in the argument depends on the speaker's word. |
 
 Reading:
@@ -636,7 +636,7 @@ Some replies sound like objections and do nothing to the argument. Call them *co
 
 A **bare denial** is just the opposite conclusion, with nothing under it: "No, it isn't." An objection has to give a reason to doubt something in the argument, and a bare "no" gives none.
 
-A **straw man** attacks a weaker claim than the one the speaker made: a claim the speaker would reject, pinned on them because it is easier to knock down. You met the straw man in 2B, as a way of breaking the principle of charity. On a map you can see what has happened: the objection's target is a box that is not in the argument at all, and the real argument is untouched.
+A **straw man** attacks a distorted claim in place of the one the speaker made: a claim the speaker would reject, pinned on them because it is easier to knock down. Often the distortion makes the claim more extreme, as in "so you want to ban everything?" You met the straw man in 2B, as a way of breaking the principle of charity. On a map you can see what has happened: the objection's target is a box that is not in the argument at all, and the real argument is untouched.
 
 An **ad hominem** (Latin for "to the person") attacks the speaker (their character, their motives, their past) when nothing in the argument depends on the speaker's word. Then the attack lands nowhere, because the premises and the step are the same whoever says them. An ad hominem is a fallacy. But not every remark about a speaker is an ad hominem: when a premise rests on the speaker's word, doubting the speaker can be a fair objection. The slides after the next one show when. First, all three kinds at one town meeting.
 
@@ -830,21 +830,52 @@ Note: Four minutes. Both are written for the course. In the 2015 film *The Marti
 
 ---
 
+## A counterargument gets its own map
+
+<!-- outcome: 4 teach -->
+
+<!-- .slide: class="compact" -->
+
+A **counterargument** is a separate argument for the opposite conclusion. It gives reasons, so it is not a counterfeit. But it leaves the first argument's premises and step alone, so it is not an objection either.
+
+| A neighbor answers the garden argument | What it is |
+|---|---|
+| "The waiting list is out of date." | an **objection**, to a premise |
+| "No, it shouldn't." | a **counterfeit**: no reason |
+| "The clinic next door needs parking, and the lot is the only open land beside it. So the town should not make it a garden." | a **counterargument** |
+
+**What this shows:** two arguments can pull in opposite directions with nothing wrong in either one. Map each, then ask which gives the stronger support.
+
+Reading:
+Go back to Jemima's argument: thirty families are waiting for garden plots, and the lot on Pine Street has stood empty for six years, so the town should turn it into a community garden. A neighbor can answer her in more than one honest way.
+
+"The waiting list is out of date" doubts something Jemima said. It has a target on her map, so it is an objection. "No, it shouldn't" gives no reason, so it is a counterfeit. The third reply is different from both. The neighbor does not deny that families are waiting or that the lot is empty, and does not say that Jemima's reasons fail to support a garden. The neighbor gives reasons of their own for the opposite conclusion. That is a **counterargument**.
+
+You have seen a pair like this. In 2B, the preacher argued that the Lisbon earthquake was a punishment, and Voltaire argued that it was not. Each argument got its own map, because each stands on its own premises.
+
+A counterargument does not show that the first argument is a bad one. It shows that there is something on the other side. When you face two arguments like these, judge each by the two questions from 1A, and then compare: which has the better support, once all the reasons are on the table? You may still decide for the garden, or for the parking.
+
+Note: Two minutes. Written for the course. Students often think that whatever is not an objection is a counterfeit; this slide closes that gap. The tool draws objections to claims, so a counterargument is drawn as a separate map with the opposite conclusion.
+
+---
+
 ## Where does the objection land?
 
 <!-- outcome: 1, 2, 3, 4 teach -->
 
 ```flow dir=down
-q1: Does it give a reason against something the argument says?   [question]
+q1: Does it give a reason against a premise, or against the step?   [question]
 q2: Is the reason about the speaker?                          [question] @2
 q3: Does a premise rest on their word?                        [question] @3
 q4: What does it say?                                         [question] @4
 fake1: Counterfeit: bare denial or straw man                  [out]
+own: Counterargument: a map of its own                        [key]
 fake2: Counterfeit: ad hominem                                [out] @3
 prem1: Aim at that premise                                    [key] @3
 prem2: Aim at that premise                                    [key] @4
 step: Supply the missing premise; aim at it                   [key] @4
 q1 -> fake1 : no
+q1 -> own : only for the opposite conclusion
 q1 -> q2 : yes   @2
 q2 -> q3 : yes   @3
 q3 -> fake2 : no  @3
@@ -857,7 +888,7 @@ q4 -> step : that doesn't follow   @4
 Reading:
 Here is the whole lecture as one procedure. It is also the name of this unit's activity. Before you start, map the argument, dashed boxes included: an objection can only land on something that is on the map.
 
-First: does the objection give a reason against something the argument says? A bare denial gives no reason, and a straw man attacks a claim the argument never made. Both are counterfeits. Second: is the reason about the speaker? If so, ask whether any premise rests on that person's word. If one does, aim at that premise; if none does, the attack is an ad hominem, a counterfeit. Third, if the reason is about the argument itself, what does it say? If it says a stated premise is false, aim at that premise, as with the gas tank. If it grants the premises and says the conclusion could still be false, it is saying "that doesn't follow": ask what would have to be true for it to follow, supply that premise as a dashed box if your map does not have it yet, and aim at it, as with the written test.
+First: does the reply give a reason against a premise, or against the step? A bare denial gives no reason, and a straw man attacks a claim the argument never made. Both are counterfeits. A reason for the opposite conclusion is a counterargument: give it a map of its own. Second: is the reason about the speaker? If so, ask whether any premise rests on that person's word. If one does, aim at that premise; if none does, the attack is an ad hominem, a counterfeit. Third, if the reason is about the argument itself, what does it say? If it says a stated premise is false, aim at that premise, as with the gas tank. If it grants the premises and says the conclusion could still be false, it is saying "that doesn't follow": ask what would have to be true for it to follow, supply that premise as a dashed box if your map does not have it yet, and aim at it, as with the written test.
 
 That order matters for one more reason: charity. Before you place an objection, make sure the argument on your map is the strongest version its speaker would accept, the 2B way. An objection that only works against a weaker version has not hit the argument at all. The next slide gives you one exchange to run through the whole chart.
 
@@ -937,7 +968,7 @@ Three arguments from three different stories. Decide on all three before reading
 
 (1) The step. Dr. McCoy grants that every test came back clean. His point is that the tests could all be clean and the crew still infected, with something the tests cannot detect. The missing premise: "if every test is clean, the crew carries no infection". His objection goes there.
 
-(2) Nowhere: an ad hominem. The officer's reply is about Lady Jessica. Does either premise depend on her word? No: what the desert people know and how many of them there are can be learned from others, and the Duke's own people have been among them. So her membership in the sisterhood, whatever its plans, leaves the argument untouched. (If she had said "I have seen their numbers myself, and nobody else has", the answer would change: the doubt would be a fair objection to that premise.)
+(2) Nowhere: an ad hominem. The officer's reply is about Lady Jessica. Does either premise depend on her word? No: what the desert people know and how many of them there are can be learned from others: the Duke can send scouts to find out. So her membership in the sisterhood, whatever its plans, leaves the argument untouched. (If she had said "I have seen their numbers myself, and nobody else has", the answer would change: the doubt would be a fair objection to that premise.)
 
 (3) A premise. The trader denies that R2-D2 chose to stay. Leia's premise says he did. The trader says that what looked like a choice was a machine carrying out orders. Whether that is right is a hard question, but the aim is clear: the arrow goes to "he chose to stay with us".
 
@@ -1025,7 +1056,8 @@ Note: One minute.
 | **Objection to a premise** | Says that one of the speaker's reasons is false. |
 | **Objection to the step** | Says that even if the reasons are true, the conclusion could be false. |
 | **Counterfeit objection** | Sounds like disagreement but gives no reason against any part of the argument. |
-| **Straw man** | Attacks a weaker claim than the one the speaker made. |
+| **Straw man** | Attacks a distorted claim, easier to knock down than the one the speaker made. |
+| **Counterargument** | A separate argument for the opposite conclusion. It gets a map of its own. |
 | **Ad hominem** | A fallacy: attacks the speaker when nothing in the argument depends on taking the speaker's word. |
 
 Reading:

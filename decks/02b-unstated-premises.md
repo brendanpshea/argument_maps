@@ -518,7 +518,7 @@ A new passport takes six weeks to arrive.
 So, Berish can't fly to the conference in Lima next week.
 ```
 
-In the map, all three share one arrow: cover any one and the other two no longer reach the conclusion. That unstated premise is also exactly where to push. Many countries offer a rushed passport for an extra fee, in days rather than weeks. If one does, then the second premise is not the whole story.
+In the map, all three share one arrow: cover any one and the other two no longer reach the conclusion. That unstated premise is also exactly where to push: could Berish travel on an emergency document instead? A stated premise can be doubted too. Many countries offer a rushed passport for an extra fee, in days rather than weeks. If Berish's does, the second premise is false.
 
 Note: Five minutes; have one student draw theirs on the board. The passage is written for the course. Two stated premises and one unstated premise on a shared arrow: the same form as the map just built.
 
@@ -762,7 +762,7 @@ P3: A pharmacist will see you the same day, without an appointment     @3
 P4: Letting pharmacists prescribe would get sick children treated days sooner   @3
 U1 (unstated): Sick children should not wait days for treatment someone could give sooner   @4
 P5: Pharmacists train for years in how medicines work                  @5
-U2 (unstated): Knowing medicines well is enough to decide safely who needs one   @6
+U2 (unstated): Anyone who knows medicines well should be allowed to prescribe for simple infections   @6
 P1 -> P2   @2
 P2 + P3 -> P4   @3
 P4 + U1 -> C   @4
@@ -774,7 +774,7 @@ Step 6: which premise, stated or unstated, is weakest?
 Reading:
 Here is the passage built into a map, one step at a time: the chain, the shared arrow, the first gap, then the separate reason and its own gap. The chain runs up the left: doctors are booked up, so a sick child waits days; that, together with the same-day pharmacist, means faster treatment if pharmacists could prescribe. P2 and P3 share an arrow, because neither alone says anything about getting treated sooner.
 
-Now step 4: look for gaps, one arrow at a time. The top-left arrow jumps from a fact (children would be treated sooner) to a *should* (let pharmacists prescribe). The unstated premise U1 closes it, and the parent would accept it. The training reason has its own arrow: cover the whole chain and it is still some reason. But it has a gap too. Knowing how medicines work is not the same as knowing what is wrong with a patient, so the step needs U2.
+Now step 4: look for gaps, one arrow at a time. The top-left arrow jumps from a fact (children would be treated sooner) to a *should* (let pharmacists prescribe). The unstated premise U1 closes it, and the parent would accept it. The training reason has its own arrow: cover the whole chain and it is still some reason. But it has a gap too. The premise says what pharmacists know, and the conclusion says what they should be allowed to do, so the step needs U2.
 
 Step 6: judge. Which premise is weakest? Most people would accept U1. A doctor would doubt U2: diagnosing an illness, not knowing the medicine, is the hard part. That is the weak spot, and the parent would need an answer to it, for example by limiting the change to a short list of infections that are easy to recognize.
 
@@ -840,7 +840,7 @@ Note: Ten minutes. Both slide passages are written for the course. Malagrida's w
 ```argmap
 CP*: The earthquake was God's punishment on Lisbon
 P: Lisbon was full of sin
-UP (unstated): God punishes a sinful city by destroying it
+UP (unstated): When a sinful city is destroyed, God is punishing it
 P + UP -> CP
 ```
 
@@ -851,7 +851,7 @@ P + UP -> CP
 CV*: The earthquake was not a punishment
 V1: Babies died in Lisbon too
 V2: Babies have done nothing wrong
-UV (unstated): A just punishment falls only on those who have done wrong
+UV (unstated): God punishes only those who have done wrong
 V1 + V2 + UV -> CV
 ```
 
@@ -861,7 +861,7 @@ V1 + V2 + UV -> CV
 They agree that babies died and disagree about what neither says aloud. Unit 3 shows how to draw that.
 
 Reading:
-Each argument has a gap, and each gap is filled by a claim about justice. The preacher's premise is about sin and his conclusion is about an earthquake, so he needs a premise about how God punishes: a sinful city is destroyed, everyone in it together. Voltaire's premises are about babies and his conclusion is about punishment, so he needs a premise about what punishment is: it falls only on those who have done wrong. Both premises are ones the speakers would accept, and each closes its gap. Voltaire's two stated premises share an arrow with his unstated one, because neither fact alone says anything about punishment.
+Each argument has a gap, and each gap is filled by a claim about justice. The preacher's premise is about sin and his conclusion is about an earthquake, so he needs a premise that joins them: when a sinful city is destroyed, that is God punishing it. ("God punishes sinful cities" would not be enough: this earthquake might still have had some other cause.) Voltaire's premises are about babies and his conclusion is about punishment, so he needs a premise about whom God punishes: only those who have done wrong. Both premises are ones the speakers would accept, and each closes its gap. Voltaire's two stated premises share an arrow with his unstated one, because neither fact alone says anything about punishment.
 
 Now compare the two maps. Nobody denies that Lisbon had sinners in it, or that babies died. Where the two men really disagree is in the dashed boxes, the claims neither of them says aloud. Many believers side with Voltaire on this: in the Gospel of Luke, Jesus says that eighteen people killed when a tower fell were not worse sinners than anyone else in Jerusalem (Luke 13:4–5), and in Elie Wiesel's play *The Trial of God* (1979) the stranger who defends God by blaming the victims' own sins turns out to be the Devil [@wiesel-1979].
 
@@ -927,6 +927,6 @@ Q: "House prices in this town have gone up every year I've lived here, so buying
 Q: "The hay crop failed this summer, so hay will cost more this winter. So we should sell some of the cows before winter. Besides, the barn roof needs fixing." Find the chain, the separate reason, and one unstated premise.
 
 Reading:
-Answers. (1) Yes: the conclusion is about the food, which the premise does not mention. The missing claim is roughly "a restaurant with a long line has good food". (Or the line might be for a cheap special, or the restaurant might be slow.) (2) (c). It closes the gap, and Maria would accept it. (a) also closes the gap, but it claims far more than she needs and is false: a straw man. (b) is true, but it does not close the gap: there is still no *should*. (3) 1. Maria's knee is swollen. 2. *(unstated)* Someone with a swollen knee shouldn't run a marathon. So, 3. Maria shouldn't run the marathon on Sunday. On a map they share one arrow, as every unstated premise does with the premise it completes. (4) The unstated premise is "what has gone up every year will keep going up". It is the doubtful part, not the stated premise: it is the same premise as "it flew before", and it fails for the same reason Feynman gave with Russian roulette. (5) The chain: the hay crop failed, so hay will cost more; so sell some cows. The separate reason: the barn roof needs fixing. One unstated premise, at the step to "sell some cows": "when feed will cost more than we can afford, we should keep fewer animals." The roof reason has one too: "selling cows is the way to pay for the roof."
+Answers. (1) Yes: the conclusion is about the food, which the premise does not mention. The missing claim is roughly "a restaurant with a long line has good food". (Or the line might be for a cheap special, or the restaurant might be slow.) (2) (c). It closes the gap, and Maria would accept it. (a) also closes the gap, but it claims far more than she needs and is false: a straw man. (b) is true, but it does not close the gap: there is still no *should*. (3) 1. Maria's knee is swollen. 2. *(unstated)* Someone with a swollen knee shouldn't run a marathon. So, 3. Maria shouldn't run the marathon on Sunday. On a map they share one arrow, as every unstated premise does with the premise it completes. (4) The unstated premise is "what has gone up every year will keep going up". It is the doubtful part, not the stated premise: it is the same premise as "it flew before", and it fails for the same reason Feynman gave with Russian roulette. (5) The chain: the hay crop failed, so hay will cost more; so sell some cows. The separate reason: the barn roof needs fixing. One unstated premise, at the step to "sell some cows": "when hay will cost more, we should keep fewer cows." The roof reason has one too: "selling cows is the way to pay for the roof."
 
 Note: Five minutes at the end of class, or leave for the reading. One question per outcome, in order. All five are written for the course.

@@ -165,7 +165,7 @@ Note: Ask students to say each pair aloud; the stress falls differently, and the
 Reading:
 Here is the doubt test set out as a procedure. Step 1: find the two claims that "because", "so" or "since" joins. Step 2: decide which of them the passage is about. Step 3: ask whether the speaker treats that claim as doubtful or as known. Step 4: draw the conclusion.
 
-It takes very little to switch jobs. Change one word: "The game *will be* called off, because the field is flooded." A claim about the future cannot be treated as already known, so "the game will be called off" needs reasons, and the flooded field is offered as one.
+It takes very little to switch jobs. Change one word: "The game *will be* called off, because the field is flooded." Most claims about the future are not yet known, and this one is not, so "the game will be called off" needs reasons, and the flooded field is offered as one. (A few are: everyone already knows the sun will set tonight.)
 
 Note: Four clicks. Then say the "will be" version aloud and ask what changed.
 
@@ -359,7 +359,7 @@ One explanandum: **more mothers die in the First Clinic.** The doctors of Vienna
 | **Fear** | A priest walks through the First Clinic ringing a bell on his way to the dying, and terrifies the patients |
 | **Rough handling** | Medical students examine the women more roughly than midwives do |
 
-One fact can have many proposed explanations. At most one of these is the right one.
+One fact can have many proposed explanations. Proposing one does not make it right: each needs evidence.
 
 Reading:
 Here is why it helps to keep the two parts apart. The explanandum was fixed: the death rates were on record. What the doctors disagreed about was the explanans, and there were at least four on offer. Each was a sensible suggestion for its time.

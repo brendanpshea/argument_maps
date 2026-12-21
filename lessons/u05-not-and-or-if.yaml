@@ -1049,8 +1049,8 @@ parts:
 
           An OR premise that leaves out a real option is a false dilemma. The
           argument can be valid (P OR Q; NOT Q; so P is disjunctive syllogism),
-          and still fail, because its OR is false: the case where both parts
-          are F really can happen.
+          and still fail, because its OR can't be trusted: the case where both
+          parts are F is a real option that nobody has ruled out.
         questions:
           - prompt: Which reply to Chidi's dilemma goes between the horns?
             options:

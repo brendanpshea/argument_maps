@@ -79,7 +79,7 @@ parts:
                   meaning: A fallacy. Attacks the speaker when nothing in the argument depends on taking the speaker's word.
                   hint: The Latin means "to the person".
                 - term: Straw man
-                  meaning: Attacks a weaker claim than the one the speaker made.
+                  meaning: Attacks a distorted claim in place of the one the speaker made.
                   hint: It is easy to knock down, because it isn't the real thing.
                 - term: Reply
                   meaning: A reason to think an objection is wrong.
@@ -266,7 +266,7 @@ parts:
                   hint: Did Mon Mothma say to wait forever?
                   explain: >-
                     Han attacks a plan nobody proposed. That is a straw man: an
-                    attack on a weaker claim than the one the speaker made. It
+                    attack on a distorted claim, not the one the speaker made. It
                     has no box to land on.
                 - text: >-
                     Paul: "The storm will reach the ridge by nightfall, so we
@@ -995,7 +995,7 @@ parts:
               isn't in the argument.
           - prompt: Which change would turn Harah's "No. We should not." into a real objection?
             options:
-              - text: 'Adding a reason against something in the argument, such as "The Harkonnens moved forty soldiers into the store this morning."'
+              - text: 'Adding a reason against something in the argument, such as "There were a dozen guards on that gate last night: the others were inside, out of the wind."'
                 correct: true
               - text: Saying it louder, and more than once.
                 why: Does repeating a bare "no" give anyone a reason?
@@ -1005,7 +1005,7 @@ parts:
                 why: Kynes already made that point. Would Harah's "no" then have a reason of its own?
             hint: A real objection is a claim with a reason that doubts a premise or the step.
             explain: >-
-              With a reason about the soldiers, Harah's reply would land on
+              With a reason about last night's guards, Harah's reply would land on
               Gurney's report of only two guards: an objection to a premise.
           - prompt: 'Gurney answers Kynes: "Come with me tonight and see the gate for yourself before we decide." What does that do to Kynes''s objection?'
             options:

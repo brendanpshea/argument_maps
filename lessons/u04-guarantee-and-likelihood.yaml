@@ -30,8 +30,8 @@ description: >-
 # completion text (`explain`, "What this shows: ..."), activity steps in `explain`, quiz questions
 # in their own `explain`.
 
-# The two sentences of Wells's count say the same thing from opposite sides (348 charged with rape;
-# the rest, nearly 700, lynched for other reasons), so either can carry the count.
+# The two sentences of Wells's count make the same point from opposite sides (348 of 1,115 charged with
+# rape; the rest lynched for other reasons), so either can carry the count. The rest is 767; her "nearly 700" is low.
 equivalent:
   - [w1, w2]
 
@@ -739,9 +739,11 @@ parts:
           Map Wells's argument: mark the conclusion, draw one arrow from the
           count to it, and put the unstated premise from the claim bank on
           the same arrow. Two of her sentences give the same count from
-          opposite sides (348 charged with rape; so nearly 700 for other
-          reasons). Use ONE of them on the arrow, either one, and leave the
-          other off the map. Leave off any sentence that is not a reason.
+          opposite sides: 348 of the 1,115 were charged with rape, and the
+          rest were lynched for other reasons. (She writes "nearly 700"; the
+          subtraction gives 767, which makes her point even stronger.) Use ONE
+          of them on the arrow, either one, and leave the other off the map.
+          Leave off any sentence that is not a reason.
         passage: |
           Wells: "{{w0|…the situation demands that the facts be given, and they will speak for themselves.}} {{w1|Of the 1,115 Negro men, women and children … from January 1, 1882, to January 1, 1894, inclusive, only 348 of that number were charged with rape.}} {{w2|Nearly 700 of these persons were lynched for any other reason which could be manufactured by a mob wishing to indulge in a lynching bee.}}"
 
@@ -759,7 +761,7 @@ parts:
           - relation: { type: support, from: [w1, w2, wb1], to: wc }
             message: >-
               Two of Wells's sentences give the same count from opposite
-              sides: 348 charged with rape, so nearly 700 for other reasons.
+              sides: 348 of the 1,115 charged with rape, the rest lynched for other reasons.
               The second adds no new reason. Keep one of them on the arrow and
               take the other off the map.
           - relation: { type: support, from: [w1], to: wc }

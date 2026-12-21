@@ -450,9 +450,9 @@ So, it **isn't** jammed.
 <div class="standard-pair">
 
 ```standard
-The job needs a degree **or** two years' experience.
+She has a degree **or** two years' experience.
 She has a degree.
-So, she has **no** experience.
+So, she **doesn't** have the experience.
 ```
 
 ```standard
@@ -470,7 +470,7 @@ Disjunctive syllogism says **no** to one option. This slide shows the argument t
 
 It is invalid for this reason. Go back to the OR table from 5A. P OR Q is true in rows 1, 2 and 3, and row 1 is the world where **both** P and Q are true. In this course, as in most English, **OR allows both**. So the premises, P OR Q and P, are both true in row 1, and in row 1 the conclusion, NOT Q, is false. That world is a counterexample, and the argument is invalid.
 
-Three tempting cases follow. The office printer has stopped; someone finds the tray empty and decides that at least it isn't jammed. But a printer can be out of paper and jammed at once; a jam is often why someone opens the tray in the first place. A job ad asks for a degree or two years' experience; an applicant has a degree, and someone concludes she has no experience. But many people have both. A cook tastes the soup and decides it needs salt, so it must not need pepper. It might need both. Each argument sounds reasonable because we often hear "or" as "one or the other, but not both". The words do not say that.
+Three tempting cases follow. The office printer has stopped; someone finds the tray empty and decides that at least it isn't jammed. But a printer can be out of paper and jammed at once; a jam is often why someone opens the tray in the first place. An applicant got past the first round, so she has a degree or two years' experience; she has a degree, and someone concludes she doesn't have the experience. But many people have both. A cook tastes the soup and decides it needs salt, so it must not need pepper. It might need both. Each argument sounds reasonable because we often hear "or" as "one or the other, but not both". The words do not say that.
 
 The form would be valid in one case. If a speaker really means "not both", that is an extra premise: NOT (P AND Q). With it written in, the argument is valid. Without it, the form is invalid. This form has **no standard name**; remember it by what goes wrong: it treats OR as if it ruled out both.
 
@@ -950,24 +950,26 @@ Note: The table is the slide; the takeaway on one click. Salmon's comment that "
 
 <!-- .slide: class="compact" -->
 
-A **false dilemma** is an argument resting on a false OR premise: **both options can be false**, because the list leaves out a case.
+A **false dilemma** is an argument resting on an OR premise that **leaves out a real option**.
 
-To test an OR premise, ask whether both could be false, and name the case. Not every either-or fails: some lists are complete.
+To test an OR premise, ask whether both options could be false, and name the case. Then ask whether that case is a **real option** here: one that is true, or that nobody has ruled out. Not every either-or fails: some lists are complete.
 
-| The OR premise | Could both be false? | Verdict |
+| The OR premise | Is a real option left out? | Verdict |
 |---|---|---|
 | "Either we buy the priciest car seat, or we don't care about our baby's safety." | Yes: a cheaper seat that passes the same tests. | **false dilemma** |
 | "The building leaves every package at the front door or in the mailroom." | No: by the building's rule, there is nowhere else. | **a real either-or** |
 | "Either you are with us, or you are with the terrorists." | The next slide asks. | ? |
 
 Reading:
-"Valid versus sound" showed that a valid argument goes wrong only through a false premise. When the false premise is an OR, the argument has a name. A **false dilemma** is an argument that rests on an OR premise that is false. An OR is false in only one row of its table, the row where **both** parts are false. So an OR premise is false exactly when that world really can happen: when the list of options leaves out a case.
+"Valid versus sound" showed that a valid argument goes wrong only through a false premise. When the faulty premise is an OR, the argument has a name. A **false dilemma** is an argument that rests on an OR premise that leaves out a real option. An OR is false in only one row of its table, the row where **both** parts are false. So the danger is always the same: a case that is on neither side of the OR.
 
-**The test** follows from that. Ask: **could both options be false? Try to name the case.** If you can name a real case where neither option holds, the OR premise is false, and any argument resting on it is a false dilemma. If you cannot, because the two options really do cover everything, the OR premise may be true.
+**The test** follows from that. Ask: **could both options be false? Try to name the case.** Then ask whether that case is a real option here. If the left-out case is the true one, the OR premise is false. If it might well be the true one, and nobody has ruled it out, you have no good reason to accept the OR. Either way the argument has not shown its conclusion, and it is a false dilemma.
 
-Look at the three examples. A salesperson in a baby store says: either you buy the most expensive car seat, or you don't care about your baby's safety. The argument it invites is disjunctive syllogism: you care about safety, so buy the expensive seat. Name the case where both options are false: a parent who buys a cheaper seat that passes the same safety tests, and cares a great deal. So the OR is false: a **false dilemma**. Second, a building that has a rule for deliveries: every package is left at the front door or in the mailroom. It isn't at the door, so it's in the mailroom. Could both be false? Not if the rule is followed: those are the only two places. That is **a real either-or**, and the disjunctive syllogism built on it is sound (if the rule really is followed). Third, a famous sentence from public life, which the next slide examines.
+Being able to **imagine** a left-out case is not enough. "My keys are in my coat or in the car" leaves out the kitchen table, and keys *could* be on a table. But if you have already searched the kitchen, that case is ruled out, and the OR is a good premise. If you have not looked, it is a real option, and the OR needs more support.
 
-Not every either-or is false. Sometimes there really are only two options: a coin lands heads or tails; a light is on or off. The test is not "is there an OR?" but "could both be false?"
+Look at the three examples. A salesperson in a baby store says: either you buy the most expensive car seat, or you don't care about your baby's safety. The argument it invites is disjunctive syllogism: you care about safety, so buy the expensive seat. Name the case where both options are false: a parent who buys a cheaper seat that passes the same safety tests, and cares a great deal. That is something any parent in the store can do, so it is a real option: a **false dilemma**. Second, a building that has a rule for deliveries: every package is left at the front door or in the mailroom. It isn't at the door, so it's in the mailroom. Could both be false? Not if the rule is followed: those are the only two places. That is **a real either-or**, and the disjunctive syllogism built on it is sound (if the rule really is followed). Third, a famous sentence from public life, which the next slide examines.
+
+Not every either-or is false. Sometimes there really are only two options: a coin lands heads or tails; a light is on or off. The test is not "is there an OR?" but "does it leave out a real option?"
 
 Note: A teach slide: the definition, the test, two examples, and the third as a lead-in. The car-seat and package examples are written for the course. Bush's sentence is shown here once, worked on the next slide.
 
@@ -1383,7 +1385,7 @@ This chart puts the unit's method in order, so that you can take any argument ma
 
 First, read the argument charitably: the best version its author would accept. Next, write a key, a letter for each plain statement, and put the argument into operators, with parentheses wherever a NOT or another operator covers more than one letter. Then grow the tree: premises; NOT the conclusion; break lines down, stacking before you branch and then branching first on a line with a side that closes at once. Last, read the verdict. Every path closed: valid. A path open: invalid, and the open path is a counterexample you can say in words. If you like, name the form: modus ponens, modus tollens, disjunctive syllogism, hypothetical syllogism, dilemma, or one of the invalid look-alikes.
 
-If it is valid, the tree's work is done, and yours begins. Are the premises true? For any OR, ask: could both options be false? Name the case; if you can, it is a false dilemma. For any IF, especially in a chain, ask: why would that follow? If there is no reason, it may be a slippery slope fallacy. **To answer a valid argument**, you must deny a premise: for a dilemma, go between the horns (deny the OR) or take it by a horn (deny an IF).
+If it is valid, the tree's work is done, and yours begins. Are the premises true? For any OR, ask: could both options be false? Name the case; if it is a real option, one that is true or that nobody has ruled out, it is a false dilemma. For any IF, especially in a chain, ask: why would that follow? If there is no reason, it may be a slippery slope fallacy. **To answer a valid argument**, you must deny a premise: for a dilemma, go between the horns (deny the OR) or take it by a horn (deny an IF).
 
 A tree also has limits. A letter stands for a whole statement, so a tree cannot see the words "all", "no" or "some" inside it: "All whales are mammals; this animal is a whale; so it is a mammal" is valid, but in letters it is P; Q; so R, and the tree stays open. For arguments about groups, unit 4's Venn diagram is the tool. A tree tests the step, never the premises: "I must marry A or B" is false, and no tree will tell you so. And every operator has a table of T and F, but "probably" does not, so inductive arguments are judged by strength, as in unit 4.
 
@@ -1466,7 +1468,7 @@ Note: Three minutes. Written for the course; it is the one reply not on "Answeri
 - **Seven rules**, read off the tables. Stack first; then branch.
 - **Disjunctive syllogism**, **hypothetical syllogism** and the **dilemma** are valid. "P OR Q; P; so NOT Q" is not: OR allows both.
 - A closed tree shows **valid**, never **sound**.
-- For a **false dilemma**, ask: could both be false? For a **slippery slope**, ask: why would that follow?
+- For a **false dilemma**, ask: is a real option left out? For a **slippery slope**, ask: why would that follow?
 - The **Euthyphro** is valid: to keep Euthyphro's answer, deny a premise.
 
 Reading:
@@ -1474,7 +1476,7 @@ If you remember one thing, remember the hinge of the lecture: a tree tells you w
 
 The seven tree rules are all read off the four tables in the same way: in how many rows is the line true? One row, stack; more than one, branch. The three new ones are for a NOT in front of a compound: NOT (P AND Q) branches, NOT (P OR Q) stacks, NOT (IF P THEN Q) stacks P and NOT Q. Stack first, then branch where one side closes at once: the verdict is the same in any order, but the tree is smaller.
 
-Three forms got their names: disjunctive syllogism (P OR Q; NOT P; so Q), hypothetical syllogism (IF P THEN Q; IF Q THEN R; so IF P THEN R) and the dilemma (P OR Q; IF P THEN R; IF Q THEN S; so R OR S). All are valid; the look-alike that says yes to one option is not, because OR allows both. Real arguments with valid forms go wrong at a premise: an OR whose options could both be false (a false dilemma), or a chain of IFs asserted without reasons (a slippery slope fallacy). A dilemma is answered between the horns or by a horn. And the Euthyphro, set out in four premises, closes: so whoever wants to keep "the holy is what the gods love" must say which premise to deny.
+Three forms got their names: disjunctive syllogism (P OR Q; NOT P; so Q), hypothetical syllogism (IF P THEN Q; IF Q THEN R; so IF P THEN R) and the dilemma (P OR Q; IF P THEN R; IF Q THEN S; so R OR S). All are valid; the look-alike that says yes to one option is not, because OR allows both. Real arguments with valid forms go wrong at a premise: an OR that leaves out a real option (a false dilemma), or a chain of IFs asserted without reasons (a slippery slope fallacy). A dilemma is answered between the horns or by a horn. And the Euthyphro, set out in four premises, closes: so whoever wants to keep "the holy is what the gods love" must say which premise to deny.
 
 Note: One minute.
 
@@ -1493,7 +1495,7 @@ Note: One minute.
 | **Hypothetical syllogism** | IF P THEN Q. IF Q THEN R. So IF P THEN R. Valid. |
 | **Dilemma** | P OR Q. IF P THEN R. IF Q THEN S. So R OR S. Valid. |
 | **Sound** | Valid, and every premise actually true. A tree shows valid, never sound. |
-| **False dilemma** | An argument resting on an OR premise that is false: both options can be false. |
+| **False dilemma** | An argument resting on an OR premise that leaves out a real option: a case that is true, or that nobody has ruled out, where both parts are false. |
 | **Slippery slope fallacy** | A chain of IFs whose links are asserted with no reasons. |
 | **Between the horns; by a horn** | Answering a dilemma by denying its OR; or by denying one of its IFs. |
 | **Definition** | What makes a thing that kind of thing, not just something true of it. |
@@ -1552,7 +1554,7 @@ Answers. One question for each outcome, in order.
 
 (2) This is a valid hypothetical syllogism. Key: K, the kites are flying; W, the wind is up; F, the ferry leaves late. NOT (IF K THEN F) stacks K and NOT F; IF K THEN W branches NOT K (closes) and W; IF W THEN F branches NOT W (closes) and F (closes). Every path is closed.
 
-(3) This is valid but not sound: a false dilemma. Key: G, you join a gym; F, you get fit. The form is G OR NOT F; NOT G; so NOT F, a disjunctive syllogism, and the tree closes. But could both options be false? Yes: you don't join a gym, and you get fit anyway, by running, cycling, swimming or walking to work. So the OR premise is false.
+(3) This is valid, but it is a false dilemma. Key: G, you join a gym; F, you get fit. The form is G OR NOT F; NOT G; so NOT F, a disjunctive syllogism, and the tree closes. But could both options be false? Yes: you don't join a gym, and you get fit anyway, by running, cycling, swimming or walking to work. Plenty of people do, so it is a real option, and the OR premise leaves it out.
 
 (4) It denies premise 4, NOT A. The reply accepts A, that anything the gods loved would be holy, even cruelty. That is taking option two by the horn, the view of al-Ash'ari and Ockham.
 

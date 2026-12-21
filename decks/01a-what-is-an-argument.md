@@ -264,7 +264,7 @@ They are clues, not proof: in "I've lived here **since** 2019", the word marks a
 Reading:
 Certain words often signal that a premise or a conclusion is coming. They are called *indicator words* (some books say "signal words"). Learn the two lists. A word from the left column usually introduces a reason; a word from the right column usually introduces what the reasons are for.
 
-Treat them as clues. The two examples at the bottom use "since" and "because" with no argument in sight. The second one, about the glass, is an explanation: it says why something happened, not why you should believe it happened. Telling arguments from explanations is the subject of the next lecture.
+Treat them as clues. The example at the bottom uses "since" with no argument in sight. "Because" can do the same: "the glass broke because it fell" is an explanation. It says why something happened, not why you should believe it happened. Telling arguments from explanations is the subject of the next lecture.
 
 Note: "For" as a premise word is old-fashioned; students meet it in the Holmes example next.
 

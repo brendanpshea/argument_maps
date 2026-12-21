@@ -850,14 +850,21 @@ step: Line 1 is an OR, true when at least one part is true.
 step: There is more than one way, so it branches: L on one side, M on the other.
 ```
 
-<p class="fragment"><strong>What this shows:</strong> the Left column marks the rows the left side allows; Right, the rows the right side allows. Together: rows 1, 2, 3, never row 4.</p>
+| Row | L | M | L OR M | Left: L | Right: M |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| 1 | T | T | **T** | ✓ | ✓ |
+| 2 | T | F | **T** | ✓ |  |
+| 3 | F | T | **T** |  | ✓ |
+| 4 | F | F | F |  |  |
+
+<p class="fragment"><strong>What this shows:</strong> a ✓ marks a row that side allows. Together the two sides allow rows 1, 2 and 3, never row 4.</p>
 
 Reading:
 Same question, new table: **in which rows is P OR Q true?** Three rows: 1, 2 and 3. In each of them, P is true or Q is true (or both). So if a line says P OR Q, there is more than one way for it to be true, and the tree cannot tell which. Instead the path **splits**: P goes on one side and Q on the other. That is a **branch**, and each side is one possibility, followed on its own.
 
 In English: "the bus is late or I missed it" could be true because the bus is late, or because I missed it. The left side follows the first possibility, the right side the second. The branch does not say both are true; it says "one way or the other", and the tree checks each way.
 
-The two extra columns show which possible worlds each side allows. The left side says only that L is true; it says nothing about M, so it allows every row where L is true: rows 1 and 2. The right side allows every row where M is true: rows 1 and 3. Row 1 appears on both sides because in row 1 both parts are true, and that is fine: the sides are possibilities, and a world may fit more than one. Between them they allow exactly the three rows where the OR is true, and leave out row 4, the one false row. **The rule: OR branches, P on one side, Q on the other.** Compare AND: one way to be true, stack; more than one way, branch.
+The last two columns of the table show which possible worlds each side allows. The left side says only that L is true; it says nothing about M, so it allows every row where L is true: rows 1 and 2. The right side allows every row where M is true: rows 1 and 3. Row 1 appears on both sides because in row 1 both parts are true, and that is fine: the sides are possibilities, and a world may fit more than one. Between them they allow exactly the three rows where the OR is true, and leave out row 4, the one false row. **The rule: OR branches, P on one side, Q on the other.** Compare AND: one way to be true, stack; more than one way, branch.
 
 Note: Point at the three rows, then at the two sides of the tree.
 
@@ -883,7 +890,14 @@ step: Line 1 is an IF, false only when R is true and C is false.
 step: It branches: NOT R on the left, C on the right. Only the antecedent gets a NOT.
 ```
 
-<p class="fragment"><strong>What this shows:</strong> Left (NOT R) allows rows 3, 4; Right (C) allows rows 1, 3. Row 2 is on neither.</p>
+| Row | R | C | IF R THEN C | Left: NOT R | Right: C |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| 1 | T | T | **T** |  | ✓ |
+| 2 | T | F | F |  |  |
+| 3 | F | T | **T** | ✓ | ✓ |
+| 4 | F | F | **T** | ✓ |  |
+
+<p class="fragment"><strong>What this shows:</strong> NOT R allows rows 3 and 4; C allows rows 1 and 3. Row 2, the one false row, is on neither side.</p>
 
 Reading:
 This is the hardest rule, so take it slowly. In which rows is IF P THEN Q true? Rows 1, 3 and 4: every row except row 2. More than one way, so it branches. But what goes on each side?

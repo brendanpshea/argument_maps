@@ -111,7 +111,7 @@ Note: Three clicks. A template map: the worked examples fill it in. The marks ar
 <!-- outcome: 1, 2 model -->
 
 ```passage
-**Phillipa:** [p1: Riverside Field is free for us on Saturday], [p2: it has lights for an evening practice], and [p3: it's a short walk from the school]. {So} [c: our team should practice there].
+**Phillipa:** [p1: We need a field with lights for Saturday evening], [p2: Riverside Field has lights], and [p3: it's free all day Saturday]. {So} [c: our team should practice there].
 
 **Austin:** [o@3: A tournament has Riverside booked all day Saturday.]
 
@@ -120,13 +120,13 @@ Note: Three clicks. A template map: the worked examples fill it in. The marks ar
 
 ```argmap
 C*: Our team should practice at Riverside on Saturday   @2
-P1: Riverside Field is free for us on Saturday                @2
-P2: It has lights for an evening practice                     @2
-P3: It's a short walk from the school                         @2
+P1: We need a field with lights for Saturday evening          @2
+P2: Riverside Field has lights                                @2
+P3: Riverside is free all day Saturday                        @2
 O: A tournament has Riverside booked all Saturday         @3
 R: It moved to Sunday, as the parks office posted   @4
 P1 + P2 + P3 -> C   @2
-O -x P1        @3
+O -x P3        @3
 R -x O         @4
 ```
 
@@ -135,13 +135,13 @@ Phillipa says the objection is false (she denies it), with a reason Austin can c
 Reading:
 Phillipa coaches a youth soccer team and is planning Saturday's practice. Read the exchange plainly first, then mark it.
 
-Her argument has three premises that work together and no gap. Austin's objection, in 3A's terms, lands on a stated premise: if a tournament has the field all day, it is not free for her team. So his box gets an arrow to P1, and P1 is challenged.
+Her argument has three premises that work together: what the team needs, and two facts that show Riverside meets the need. Cover any one of them and the other two no longer point to Riverside. Austin's objection, in 3A's terms, lands on a stated premise: if a tournament has the field all day, it is not free. So his box gets an arrow to P3, and P3 is challenged.
 
-Phillipa's reply does not touch her own argument at all. She aims at Austin's objection and says it is false: the tournament has moved, and she gives her reason, a notice from the parks office. That is the first kind of reply: **deny it**. On the map it is an arrow from her reply to his objection, labeled "rebuts". Now his objection is the challenged one, and P1 is marked answered.
+Phillipa's reply does not touch her own argument at all. She aims at Austin's objection and says it is false: the tournament has moved, and she gives her reason, a notice from the parks office. That is the first kind of reply: **deny it**. On the map it is an arrow from her reply to his objection, labeled "rebuts". Now his objection is the challenged one, and P3 is marked answered.
 
 Notice that the reply, like any objection, needs a reason. "No, it isn't booked" would have been a bare denial, a counterfeit. "The parks office posted it" is something Austin can check, and if it is true, his objection is finished.
 
-Note: Four clicks: the marks, the argument, the objection, the reply. Written for the course. The first example of a reply has nothing else in it: stated premises, no gap, a reply that denies the objection's claim.
+Note: Four clicks: the marks, the argument, the objection, the reply. Written for the course. The first example of a reply has nothing else in it: stated premises only, a reply that denies the objection's claim.
 
 ---
 
@@ -253,8 +253,8 @@ O -x U
 C*: Melinda should bake an almond-flour version for the party
 P: Her chocolate cake always turns out
 P2: Almond flour has no wheat
-P3: She will test the new version on Thursday
-P + P2 + P3 -> C
+U (unstated): A cake that turns out well and has no wheat suits the guests
+P + P2 + U -> C
 ```
 
 </div>
@@ -263,7 +263,7 @@ P + P2 + P3 -> C
 The repair is a new argument. The old objection has nothing to aim at in it.
 
 Reading:
-On the left is Melinda's first argument with Richard's objection on its dashed box, which is challenged. On the right is her repaired argument. It is not the same argument with an answer added. It has a different conclusion, narrower than the first, and two new premises, one of them (the test on Thursday) a promise to check her own work.
+On the left is Melinda's first argument with Richard's objection on its dashed box, which is challenged. On the right is her repaired argument. It is not the same argument with an answer added. It has a different conclusion, narrower than the first, a new premise about almond flour, and a new unstated premise that Richard's objection does not touch. The test on Thursday is not on the map. It is not a reason to bake the cake; it is how she will check that the cake still turns out with the new flour.
 
 That is why a repair is not drawn as a reply. Melinda does not aim an arrow at Richard's objection: she grants it. Instead she draws a new map, and the objection has nothing left to hit: a cake with no wheat in it suits guests who cannot eat wheat. The new argument might have weak points of its own (will almond flour work in this recipe?), and that is exactly what her test on Thursday is for.
 
@@ -680,7 +680,7 @@ Ask what is left standing, not who spoke last.
 Reading:
 Before the judge in the hearing rules, you need three words. Once a debate is mapped, the marks tell you how to describe where it stands.
 
-A debate is **settled** when nothing on the map is still in dispute. That can happen two ways. Every objection may have been answered, with replies that land and stand. Or an objection may stand and the arguer may concede it, giving the argument up or repairing it. Either way, nobody has a live reason left. Settled does not mean settled forever: new evidence can always reopen a question. But until it does, the reasonable thing is to accept where it came out.
+A debate is **settled** when nothing on the map is still in dispute. That can happen two ways. Every objection may have been answered, with replies that land and stand. Or an objection may stand and the arguer may concede it, giving the argument up or repairing it. Either way, nobody has a live reason left. Settled does not mean settled forever: new evidence can always reopen a question. But until it does, and as long as the replies hold up when you check them, the reasonable thing is to accept where it came out. The marks show that every objection was answered; whether the answers are true is still for you to check.
 
 A debate is **open** when an objection still stands and the latest moves are still adding something: new evidence, new cases, a new premise supplied and tested. An open debate is a healthy one. Many of the most important questions people ask are open, and saying so is honest, not weak.
 
@@ -1109,7 +1109,7 @@ Note: Four clicks. Written for the course; the step-by-step model for the proced
 
 Do: Is each debate settled, open or stalled? What is left standing?
 
-Q: **Duncan:** "Your stillsuit is torn at the knee, so it won't keep you alive out in the desert." **Paul:** "It's fine." **Duncan:** "It's torn."
+Q: **Duncan:** "Your stillsuit is torn at the knee, so it won't keep you alive out in the desert." **Paul:** "That's a patch, not a tear. I sewed it on myself." **Duncan:** "It's torn." **Paul:** "It is not."
 
 Q: **Vogel:** "The water recycler has failed, so we must ration water." **Beck:** "It hasn't failed. The tank is full: I checked it by hand twice." **Vogel:** "You're right. I was reading the spare gauge, and it's broken too."
 
@@ -1118,7 +1118,7 @@ Q: **Seven:** "The Doctor is a program, so he cannot truly care about his patien
 Reading:
 Use the procedure: map, check each move, read what is left standing. Decide on all three before reading on.
 
-(1) This one is **stalled**. Duncan's argument rests on a stated premise, that the suit is torn. Paul's "It's fine" is a bare denial: it gives no reason, so it gets no arrow, and Duncan's repeat adds nothing either. Nothing has been objected to with a reason, so nothing has changed since Duncan spoke. What it needs is a look at the knee.
+(1) This one is **stalled**. Duncan's argument rests on a stated premise, that the suit is torn. Paul's first reply gives a reason (what Duncan sees is a patch he sewed on), so it lands on that premise, and the premise is challenged. The next two moves are a repeat and a bare denial: they get no arrows and change no marks. Paul's objection still stands, and nobody is adding anything new. What the debate needs is a close look at the knee.
 
 (2) This one is **settled**. Beck's reply lands on Vogel's premise that the recycler has failed, with a reason (two checks by hand). Vogel concedes, and gives a reason of his own for his mistake. Nothing is left in dispute. Notice that a debate can be settled against the person who started it.
 
@@ -1185,7 +1185,7 @@ Answers. All three are written for the course; nothing is quoted.
 
 (1) It **denies** the objection. Cassian's argument: their sensors can't see past the moon, so land behind it. Jyn's objection lands on that premise: a station behind the moon would see past it. Cassian says her claim is no longer true, and gives a reason: the raid destroyed the station. On the map his reply's arrow goes to Jyn's box and reads "rebuts". Marks: Jyn's objection is challenged; the premise is answered.
 
-(2) Mitch's argument: the crew have a right to know, so tell them Watney is alive. Teddy's objection lands on the step (supply "it is right to tell them now"): the news could distract them at a dangerous time. Mitch **concedes and repairs**: he narrows the conclusion to "tell them Saturday". The repair is a new argument (they have a right to know, and by Saturday the news cannot distract them, so tell them Saturday), and Teddy's objection has nothing left to aim at in it.
+(2) Mitch's argument: the crew have a right to know, so tell them Watney is alive. Teddy's objection lands on the step (supply "if people have a right to know something, they should be told at once"): the news could distract them at a dangerous time, so telling them at once may be wrong even though they have the right. Mitch **concedes and repairs**: he narrows the conclusion to "tell them Saturday". The repair is a new argument (they have a right to know, and by Saturday the news cannot distract them, so tell them Saturday), and Teddy's objection has nothing left to aim at in it.
 
 (3) This one is **open**. Kira's first objection doubts the premise that the colony is really calling. Sisko's reply says it falls short (an old code does not mean a fake call, because distant colonies use old codes). But Kira's new objection lands on the same premise with a new reason, and nobody has answered it yet. Something stands, and new reasons are still coming.
 
